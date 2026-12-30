@@ -47,3 +47,22 @@ jobs:
         with:
           name: lean-verification-logs
           path: ${{ runner.temp }}/tft-lean-logs
+
+  gr_sm_exact:
+    needs: integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned symbolic dependency
+        run: python -m pip install sympy==1.14.0
+      - name: Rerun exact GR + SM bridge certificates
+        run: |
+          mkdir -p "$RUNNER_TEMP/gr-sm-exact"
+          cp computational/gr-sm/exact_bridge_certificate.py computational/bridge-004/haar_endpoint_certificate.py "$RUNNER_TEMP/gr-sm-exact/"
+          python "$RUNNER_TEMP/gr-sm-exact/exact_bridge_certificate.py"
+          cmp computational/gr-sm/exact_bridge_results.json "$RUNNER_TEMP/gr-sm-exact/exact_bridge_results.json"
+          python "$RUNNER_TEMP/gr-sm-exact/haar_endpoint_certificate.py"
+          cmp computational/bridge-004/haar_endpoint_results.json "$RUNNER_TEMP/gr-sm-exact/haar_endpoint_results.json"

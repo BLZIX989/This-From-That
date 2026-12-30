@@ -1,0 +1,237 @@
+\documentclass[11pt,letterpaper]{article}
+\ifdefined\pdfmapfile\pdfmapfile{+cm.map}\pdfmapfile{+cmextra.map}\pdfmapfile{+symbols.map}\fi
+\usepackage[margin=0.82in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}\definecolor{teal}{HTML}{126A68}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal,hypertexnames=false}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily THIS FROM THAT}\fancyhead[R]{\small\sffamily TFT-BRIDGE-004}
+\fancyfoot[C]{\thepage}\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\renewcommand{\theequation}{SA.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\newcommand{\tr}{\operatorname{Tr}}\newcommand{\cov}{\operatorname{Cov}}\newcommand{\var}{\operatorname{Var}}
+\newcommand{\Gm}{\Gamma_{\rm micro}}
+\begin{document}
+\begin{center}
+{\color{teal}\sffamily TFT-BRIDGE-004 / SOURCE RESPONSE CERTIFICATE}\par\vspace{6pt}
+{\huge\bfseries\color{navy}This From That}\par\vspace{5pt}
+{\Large Microscopic scalar alignment and mixed gauge response}\par
+December 30, 2026
+\end{center}\hrule
+\textbf{Abstract.} We recover the archived weighted shared Hermitian transport action and derive its two-doublet source dependence exactly at finite size. Its dimensionless effective action has strictly positive scalar-discrepancy slope and nonpositive second derivative. A relative noncentral link probe generates a mixed connected response; a common Abelian phase in adjoint transport does not. A continuous Haar-triangle rational interval certifies a strictly negative mixed curvature in an equal-weight specialization; independent sampling probes the original unequal-weight model at alignment. The full electronic embedding and identification with the measured $c_R$ remain open.
+
+\section{Recovering the two-doublet source}
+Take fixed $r_i=H_i^\dagger H_i>0$ and $G=g_2^2 g_Y^2>0$; these are inputs. Set
+\begin{equation}
+ Q=H_qH_q^\dagger+H_\ell H_\ell^\dagger,\quad
+ s=\frac{\det Q}{r_qr_\ell}
+ =1-\frac{|H_q^\dagger H_\ell|^2}{r_qr_\ell},\quad
+ \delta=G r_qr_\ell s.
+\end{equation}
+By Cauchy--Schwarz, $0\le s\le1$. The archived two-column identity also gives $\det Q=|H_q^T\epsilon H_\ell|^2$, with $\epsilon_{12}=1=-\epsilon_{21}$. At fixed norms $s=0$ is alignment. The archived source is not the unweighted $Q$: it is
+\begin{equation}
+ P_i=H_i H_i^\dagger/r_i,\quad J=\kappa_qP_q+\kappa_\ell P_\ell,\quad
+ \tau=\kappa_q+\kappa_\ell,\quad
+ \alpha=\frac{\kappa_q\kappa_\ell}{G r_qr_\ell}.
+\end{equation}
+Here $\kappa_q,\kappa_\ell>0$. Since $P_i$ are rank-one orthogonal projectors, $\tr J=\tau$ and $\det J=\kappa_q\kappa_\ell s$. Its eigenvalue difference obeys
+\begin{equation}
+ h^2=\tau^2-4\kappa_q\kappa_\ell s
+     =\tau^2-4\alpha\delta
+     =(\kappa_q-\kappa_\ell)^2+4\kappa_q\kappa_\ell(1-s).
+\end{equation}
+In a homogeneous source frame, $J=\tau I/2+hN$, $N=\sigma_3/2$. The same orientation frame may be used along the entire scalar path until $h=0$; at that endpoint the probe axis is retained as a specified external direction.
+\section{Gaussian integration and finite-size bounds}
+For a finite graph with $V$ vertices, edge weights $w_e\ge0$ and $U_e\in SU(2)$, let $E_e m=m_x-\operatorname{Ad}(U_e)m_y$ in orthonormal Pauli coordinates ($\tr T_i T_j=\delta_{ij}$). The archive uses a shared Hermitian variable with local action $\sum_i\kappa_i\tr(M_x-P_i)^2/2$ and link action $\sum_e w_e\tr(M_x-U_e M_yU_e^\dagger)^2/2$. The trace direction decouples. The traceless quadratic operator and source response are
+\begin{equation}
+ K=\tau I+L_U,\quad L_U=\sum_e w_e E_e^TE_e,\qquad
+ z=(e_3,\dots,e_3),\quad R=\tfrac12 z^T K^{-1}z.
+\end{equation}
+The constant terms $\sum_{x,i}\kappa_i\tr(P_i^2)/2$ are independent of $s$. Completing the square and integrating over the Gaussian yields the transport density
+\begin{equation}
+ Z(\delta)=\int (\det K)^{-1/2} \exp\bigl(\tfrac12 h^2 R\bigr)
+ \exp[\beta W(U)]\,dU,\qquad \Gm=-\log Z.
+\end{equation}
+Constants independent of the sources are omitted. $W$ is a bounded Wilson weight and $dU$ is product normalized Haar measure. This is the archived auxiliary shared-response model, not a new term in FM.18.
+\newpage
+\section{Exact scalar-alignment theorem}
+For $\Lambda=2\max_x\sum_{e\ni x}w_e$, Cauchy--Schwarz on each edge gives
+$0\preceq L_U\preceq\Lambda I$. Hence
+\begin{equation}
+ \frac{V}{2(\tau+\Lambda)}\le R(U)\le\frac{V}{2\tau}.
+\end{equation}
+Expectations below use the normalized positive density of (SA.05). Compactness, the positive mass $\tau$, and smooth bounded source derivatives allow differentiation under the finite-dimensional integral. As $\partial_\delta(\frac12 h^2 R)=-2\alpha R$, we get
+\begin{align}
+ \boxed{\partial_\delta\Gm=2\alpha\langle R\rangle>0},\\
+ \boxed{\partial_\delta^2\Gm=-4\alpha^2\var(R)\le0},\\
+ \boxed{\frac{\alpha}{\tau+\Lambda}\le
+       \frac{\partial_\delta\Gm}{V}\le\frac{\alpha}{\tau}}.
+\end{align}
+For non-unit site volumes replace $V$ by the corresponding consistent source norm and operator normalization. These equations prove global alignment within this action, and finite response bounds with no infinite-size limit. They do not assert an electronic ground-state or thermal identity outside this action.
+
+\section{Which gauge source can couple to alignment?}
+A common phase $U_e\mapsto e^{i\theta}U_e$ is invisible to the conjugation of $M$. Further, twisting an integrated link in \emph{every} occurrence of that link is a Haar change of variables with identically unchanged partition function. Such a twist cannot generate the desired response. This explains why the BRIDGE-003 electronic number-current calculation cannot simply be substituted for the scalar response.
+
+Choose a triangle with edges $(0,1),(1,2),(2,0)$ and $W=\frac12\Re\tr(U_{01}U_{12}U_{20})$. Our new relative external probe rotates the shared Gaussian transport on edge $(0,1)$ by $q_\theta$ but leaves the original Wilson term untouched. The adjoint rotation axis is the homogeneous source axis at vertex 0. Under a simultaneous change of local frame the source and axis transform along with the links; the prescription is covariant with these external spurions. It is not a physical electromagnetic phase. A Haar shift absorbs the Gaussian twist, converting the Wilson term to
+\begin{equation}
+ W_\theta=\tfrac12\Re\tr(q_\theta^{-1}U_{01}U_{12}U_{20})
+ =u\cos(\theta/2)+v\sin(\theta/2).
+\end{equation}
+The holonomy quaternion is $(u,v_1,v_2,v_3)$ with $v=v_3$, and $q_\theta$ has components $(\cos(\theta/2),0,0,\sin(\theta/2))$. In this shifted representation $R$ and $\det K$ have no $\theta$ dependence. At zero twist the two logarithmic weight derivatives are
+\begin{equation}
+ X=\beta v/2,\qquad Y=-\beta u/4.
+\end{equation}
+The effective action curvature contains both the direct source term and the connected fluctuation:
+\begin{equation}
+ \partial_\theta^2\Gm=-\langle Y\rangle-\var(X)
+ =\beta\langle u\rangle/4-\beta^2\var(v)/4 .
+\end{equation}
+We keep the direct (contact) term. Omitting it would not give the free-energy Hessian. The two probe sectors are distinct and no dynamical electromagnetic field is postulated.
+\newpage
+\section{Mixed scalar-current response}
+For any source-independent observable $F$, quotient differentiation yields $\partial_\theta\langle F\rangle=\cov(F,X)$ at zero twist. Differentiating again, accounting for normalization and $\partial_\theta X=Y$, gives
+\begin{align}
+ \partial_\delta\partial_\theta\Gm&=2\alpha\cov(R,X),\\
+ \partial_\delta\partial_\theta^2\Gm&=
+ 2\alpha\{\cov(R,Y)+\cov(R,(X-\langle X\rangle)^2)\}.
+\end{align}
+Simultaneous conjugation by a rotation flipping $e_3$ to $-e_3$ leaves $R$, $\det K$, and $u$ unchanged but reverses $v$. Thus $\langle X\rangle=0$ and $\cov(R,X)=0$ at $\theta=0$. The remaining response is
+\begin{equation}
+ \boxed{\partial_\delta\partial_\theta^2\Gm\big|_0=
+ \frac{\alpha}{2}\bigl[-\beta\cov(R,u)+\beta^2\cov(R,v^2)\bigr].}
+\end{equation}
+This is a calculable static mixed relative-transport response. Define $j=-\partial_\theta\Gm$; then $\partial_\delta j|_0=0$ and $\partial_\delta\partial_\theta j|_0=-\partial_\delta\partial_\theta^2\Gm|_0$. These are dimensionless generating-functional derivatives, not the real-time electronic current operator. No general sign for (SA.15) is presumed. If $\beta=0$ or $w=0$ (all links), the mixed derivative vanishes identically by Haar invariance or constancy of $R$.
+
+\section{Continuous Haar reduction at a symmetric endpoint}
+To obtain a non-sampled sign certificate, specialize to $\kappa_q=\kappa_\ell=k=\tau/2$ and $s=1$, so $h=0$. The remaining formula (SA.15), understood by analytic extension or the one-sided derivative in $s$, retains the external axis. Gauge-fix two links of the triangle using two independent Haar frames. The remaining holonomy $q=(u,\sqrt{1-u^2}\,n)$ has $n$ uniform on $S^2$ and $u$ distributed as $\frac2\pi\sqrt{1-u^2}\,du$ on $[-1,1]$. At $h=0$ the two other frames are independently Haar because the weight is gauge invariant at fixed based holonomy. They randomize the other two site source directions in the calculation of $R$.
+
+For a common link weight $w$, split the covariant Laplacian into the holonomy axis and its perpendicular plane. The cycle determinant identity, with $\cos\varphi=2u^2-1$, is
+\begin{align}
+ D_\parallel&=\tau(\tau+3w)^2,\\
+ D_\perp&=(\tau+2w)^3-3w^2(\tau+2w)-2w^3\cos\varphi\\
+ &=D_\parallel+4w^3(1-u^2),\qquad
+ \det K=D_\parallel D_\perp^2.
+\end{align}
+The inverse diagonal blocks have eigenvalues $d_\parallel=b/D_\parallel$, $d_\perp=b/D_\perp$, with $b=(\tau+2w)^2-w^2$, by taking principal minors. The mean of $R$ over the two free frames is obtained by dropping off-diagonal blocks (mean zero) and angularly averaging their diagonal quadratic forms:
+\begin{equation}
+ R_*(u,n)=\tfrac12\left[
+ \tfrac23d_\parallel+\tfrac73d_\perp+
+ (d_\parallel-d_\perp)n_3^2\right].
+\end{equation}
+The root axis is fixed. Since $\langle n_3^2\rangle=1/3$ and $\langle n_3^4\rangle=1/5$, this implies
+\begin{align}
+ \mathbb E_nR_* &=d_\parallel/2+d_\perp,\\
+ \mathbb E_n(R_*v^2)&=(1-u^2)(19d_\parallel/90+13d_\perp/45),\\
+ \mathbb E_nv^2&=(1-u^2)/3.
+\end{align}
+\newpage
+\section{Rational interval certificate}
+The holonomy density at $h=0$ is proportional to $e^{\beta u}/D_\perp$ relative to the semicircle law. Write
+$A=D_\parallel+4w^3$, $\lambda=4w^3/A$. Every expectation in (SA.15) is a ratio of finite combinations of
+\begin{equation}
+ I_{m,p}=\mathbb E_{\rm Haar}\frac{u^m e^{\beta u}}{(1-\lambda u^2)^p},
+ \qquad p=1,2.
+\end{equation}
+The exact moments are $\mathbb E u^{2j}=\binom{2j}{j}/[(j+1)4^j]$ and odd moments vanish (by the semicircle beta integral). Truncate the exponential at degree $N$ and binomial at degree $M$. The error in each integral is bounded by
+\begin{equation}
+ 8 T_p(M)+\frac{8\beta^{N+1}}{(N+1)!(1-\lambda)^p},
+ \quad 0\le\beta<2,
+\end{equation}
+where $T_1=\lambda^{M+1}/(1-\lambda)$ and
+$T_2=\lambda^{M+1}(M+2-(M+1)\lambda)/(1-\lambda)^2$.
+This follows from uniform remainders and $e^2<8$, independently checked by a positive Taylor sum plus geometric tail. The exact rational arithmetic script uses $N=35$, $M=18$ and outward interval propagation through every ratio and covariance. The endpoints in the JSON certificate are exact fractions, not floating estimates.
+
+\textbf{Certified benchmark.} Preserve archived $\tau=43/77$, $w=1/13$, $\beta=17/10$, but symmetrize the archived unequal weights to $k=43/154$. At $s=1$:
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Quantity & Certified value (rounded)\\
+\midrule
+$\langle R\rangle$ & $2.15738002920791$\\
+$\partial_s\Gm$ & $0.336397004048358$\\
+$\partial_\theta^2\Gm$ & $0.000266658156001605$\\
+$\partial_s\partial_\theta^2\Gm$ & $-3.98448698495895\cdot10^{-5}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The exact sign enclosure for the last row has width less than $6.4\cdot10^{-33}$. For the archive's illustrative normalization $G=(13/20)^2(9/25)^2$, $r_q=3/8$, $r_\ell=1/8$, we get
+\begin{equation}
+ \boxed{-0.015523849261<\partial_\delta\partial_\theta^2\Gm
+ <-0.015523849260},\qquad
+ \partial_\delta\Gm\simeq131.062704.
+\end{equation}
+This nonzero mixed response is a certificate on the actual continuous compact Haar group of a finite triangle, not a replacement by a finite set of rotations or a spacetime continuum limit.
+
+\section{Leading mechanism near weak transport}
+At the same symmetric endpoint, for fixed $\tau>0$ and small $w$,
+\begin{equation}
+ R_*=\tfrac32d_\parallel+
+ \frac{2w^3}{\tau^4}\left(\tfrac73u^2+v^2-\tfrac73\right)+O(w^4).
+\end{equation}
+The Haar quartic covariances are $\var(u^2)=1/16$ and $\cov(u^2,v^2)=-1/48$. The $w=0$ response is constant, and the $h=0$ measure differs from Haar at $\beta=0$ only by a relative $O(w^3)$ density correction after normalization. Thus
+$\cov_0(R,u^2)=w^3/(4\tau^4)+O(w^4)$ and
+$\cov_0(R,v^2)=w^3/(36\tau^4)+O(w^4)$.
+Center symmetry gives $\cov_\beta(R,u)=\beta\cov_0(R,u^2)+O(\beta^3w^3)$ and $\cov_\beta(R,v^2)=\cov_0(R,v^2)+O(\beta^2w^3)$. Consequently
+\begin{equation}
+ \boxed{\partial_\delta\partial_\theta^2\Gm
+ =-\frac{\alpha\beta^2w^3}{9\tau^4}
+ +O(\beta^2w^4+\beta^4w^3).}
+\end{equation}
+The mixed response is therefore strictly negative for sufficiently small positive $w,\beta$ at fixed $\tau,\alpha>0$ in this specialization. The cycle length three enters through the cubic transport correction; no universal coefficient for other graphs follows from this calculation.
+\newpage
+\section{Original unequal-weight diagnostic and matching}
+The original archive uses $\kappa_q=2/7$, $\kappa_\ell=3/11$, $w=1/13$, $\beta=1.7$. We independently integrated the full $SU(2)^3$ triangle with eight scrambled Sobol replicates of $2^{16}$ points, pairing center and axis-flip symmetries analytically. Each sample solves the original $9$-dimensional Gaussian system. The table gives the mean and replicate standard deviation (not a rigorous error bound).
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Scalar point & $\partial_s\Gm$ & $10^5\partial_s\partial_\theta^2\Gm$\\
+\midrule
+Original $s=0$ (aligned) & $0.3368384$ & $-4.404\ \pm0.940$\\
+Original $s=0.37$ & $0.3366075$ & $-4.292\ \pm0.929$\\
+Original $s=1$ & $0.3362156$ & $-4.102\ \pm0.911$\\
+Equal weights, $s=1$ & $0.3363972$ & $-4.104\ \pm0.912$\\
+\bottomrule
+\end{tabular}
+\end{center}
+A centered $\theta$ difference of the scalar slope agrees with the connected-response formula within $10^{-8}$ in every replicate. The exact equal-weight endpoint independently validates the integration trend. Only the interval computation, not this QMC table, certifies a sign. The mixed sign at physical alignment $s=0$ in the original model is numerical evidence; its scalar derivative is rigorously positive by (SA.07).
+
+At alignment define the candidate coefficient in dimensionless unit-site action density
+\begin{equation}
+ c_{\rm aux}:=\frac{1}{V}\partial_\delta\Gm(0)
+     =\frac{2\alpha}{V}\langle R\rangle_{0}.
+\end{equation}
+Its dependence on the fixed source norms, shared transport weights and Wilson measure is derived. For example the archived illustrative $k_q=k_\ell=1/50000$ and $\Lambda=2k$ with the earlier $G,r_i$ give $80/41067\le c_{\rm aux}\le160/41067$ by (SA.09). This is an input-dependent bound, not a measurement or fit of the physical $c_R$.
+
+For comparison, the archived physical convention uses $\delta=G\det Q$ and $c_R=c(\mu)+\frac{3}{32\pi^2}\log(\mu^2/m_Z^2)$. Matching requires identifying the microscopic doublet operators and their normalization, the coefficient multiplying $\delta$ in the physical action density (with the proper time and volume units), the electromagnetic source normalization, and remaining field contributions plus the renormalization prescription. $\Gm=-\log Z$ is dimensionless; a thermal free energy is $\Gm/\beta_{\rm therm}$ if an actual inverse temperature $\beta_{\rm therm}$ has been identified. The archive's Wilson parameter $\beta$ need not be that temperature. The relative $SU(2)$ probe cannot be equated to the FM.18 common Abelian current.
+
+\newpage
+\section{Verification status and next obligation}
+\begin{tabular}{@{}p{0.52\linewidth}p{0.43\linewidth}@{}}
+\toprule
+Layer & Status\\\midrule
+Weighted archived Gaussian source and positive alignment slope & Exact derivation; existing coupling retained\\
+Mixed connected relative transport derivative & Exact identity; finite Haar sign certified in specialization\\
+Lean 4.19 / Mathlib 4.19 algebra & 14 kernel-checked declarations; only standard axioms\\
+Original aligned mixed sign & Numerical diagnostic, not certified\\
+Electronic source dressing, physical $c_R$ & Not derived / not identified\\
+\bottomrule
+\end{tabular}
+
+The Lean file checks algebra, finite-sum monotonicity and bounds, variance and cumulant identities, determinant algebra and rational coefficients; it does not formalize the continuous integration or full physical Hamiltonian. The independent rational computation supplies the Haar sign enclosure. Archived inputs: \texttt{TFT\_AF\_Bottom\_Certificate.py} and \texttt{TFT\_CAL\_Shared\_Transport\_Certificate.py}; rerun copies and results are included in the archive. The next obligation is deriving the map $(H_q,H_\ell,A_{\rm em})\mapsto H_{\rm phys}(H_q,H_\ell,A_{\rm em})$ on the actual electronic physical sector. Only then can mixed scalar/electronic-current response determine a physically normalized matching coefficient.
+
+\subsection*{Proposed next bridge: an electronic source map}
+A concrete target is to construct gauge-invariant source insertions $V_q,V_\ell$ as operators on the archived projected electronic Fock space, rather than prescribing $J$ only in an auxiliary integral. For a differentiable finite Hamiltonian family $\mathcal H(\delta,\theta)$, take a physical thermal trace at fixed inverse temperature $b_T>0$ and denote $\mathcal F=-\log\tr_{\rm phys} e^{-b_T\mathcal H}$. If the physical projector is independent of the external sources and commutes with $\mathcal H$, Duhamel differentiation and cyclicity give
+\begin{equation}
+ \partial_\delta\mathcal F=b_T\langle\partial_\delta\mathcal H\rangle,\qquad
+ \partial_\theta\partial_\delta\mathcal F=
+ b_T\langle\partial_\theta\partial_\delta\mathcal H\rangle
+ -b_T^2\,\mathcal C_{\rm KM}(\partial_\delta\mathcal H,\partial_\theta\mathcal H),
+\end{equation}
+where $\mathcal C_{\rm KM}(A,B)=\int_0^1
+ \tr(\rho^{1-t}(A-\langle A\rangle)\rho^t(B-\langle B\rangle))\,dt$,
+ with $\rho=e^{-b_T\mathcal H}/\tr e^{-b_T\mathcal H}$. This is the Kubo--Mori connected covariance. The formula requires a differentiable scalar-invariant source; if only doublet components are smooth, differentiate along an explicit source family with fixed norms before taking the aligned limit. The next derivative includes both three-insertion imaginary-time response and contact derivatives. In general these are not the classical covariances of (SA.15); recovering those would itself require a controlled reduction.
+
+\textbf{Decisive test.} Fix the source operators and physical projector from the canonical action, demonstrate the scalar-to-auxiliary mapping with a controlled error for the free-energy derivatives, then compare the electronic Abelian mixed response with a normalized gauge-effective action. If that mapping fails, the positive Gaussian alignment slope remains valid for the auxiliary model but does not establish $c_R$. No continuum extrapolation is necessary for this finite-model test.
+
+\subsection*{Reproduction}
+The accompanying archive contains exact rational interval endpoints, independently scrambled numerical integration, the original executable baseline, the kernel-checked Lean source and its axiom report, and this manuscript's \LaTeX{} source. Lean version 4.19.0 uses Mathlib revision \texttt{c44e0c8ee63ca166450922a3}\allowbreak\texttt{73c7409c5d26b00b}. Refer to the README for rerun commands and a verification-scope matrix. All analysis is at fixed finite graph size; Haar integration over internal compact variables is not an infinite spacetime limit.
+
+\end{document}

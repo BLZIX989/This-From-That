@@ -18,10 +18,12 @@
 | --- | --- |
 | [Canonical equations and research specification](docs/canonical-equations.md) | Complete original equation reference, FM.01–FM.36, B.1–B.43, dependencies and open problems |
 | [Proof manuscript index](docs/research-index.md) | Curated analytical proofs, formal statements, exact certificates, and their original archives |
+| [GR + SM constructive bridge map](docs/gr-sm/README.md) | 26 proof obligations, complete register routing, conditional field equations and exact identities |
 | [Proof lineage and open obligations](docs/proof-lineage.md) | Evidence hierarchy, corrections, conditional results, and the next research target |
 | [Integrated proof collection](manuscripts/formal-foundations/TFT_Integrated_Proof_Collection.pdf) | Corrected C00–C22 proof campaign with stated hypotheses |
 | [Kernel-verified spectral foundation](manuscripts/formal-foundations/TFT_Kernel_Verified_Foundation.pdf) | Spectral-edge reconstruction, response distinction and Euclidean inverse moments |
 | [Invariant generators and spectral response](manuscripts/spectral-universality/This_From_That_Invariant_Generators_and_Spectral_Response.pdf) | Research manuscript |
+| [Bridge 004 — scalar alignment](manuscripts/bridges/TFT_BRIDGE_004_Scalar_Alignment.pdf) | Exact auxiliary scalar slope and finite mixed SU(2) response; physical matching open |
 | [Bridge 003 — gauge-dressed current](manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | External-link phase response and controlled finite-model limit |
 | [C36 finite microscopic model](manuscripts/finite-microscopic/This_From_That_C36.pdf) | Explicit finite gauge benchmark, Gauss constraints and interacting plaquette |
 | [Lean 4 formalization](formal/README.md) | Browsable source versions, archived kernel-check logs and instructions |
@@ -85,7 +87,7 @@ lake exe cache get
 bash verify.sh
 ```
 
-The default verification target includes 14 source versions with archived checks. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
+The default verification target includes 15 source versions with archived checks. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
 
 Python certificates are organized by their original experiment; see [computational instructions](computational/README.md). Exact and floating-point calculations are distinguished.
 
@@ -107,6 +109,8 @@ scripts/                   Repository integrity checks
 Research manuscripts, source packages and reproducibility archives are organized by topic. The [migration ledger](docs/archive-import-manifest.csv) records renamed paths and exact duplicate dispositions. Retained research bytes are unchanged; earlier paths remain available in Git history. Superseded notes, speculative syntheses, and unrelated media are excluded from this proof checkpoint.
 
 ## Open research questions
+
+See the [GR + SM obstruction campaign](docs/gr-sm/obstruction-campaign.md) and [bridge register](docs/gr-sm/bridge-register.csv). The next proposed finite step is Bridge 005: derive the electronic scalar-source map and use the exact third mixed source identity, without assuming the auxiliary SU(2) probe is electromagnetic.
 
 - Establish controlled transfer from finite spin benchmarks to the full electronic Hamiltonian.
 - Recover and test the original spin transporter; determine geometry selection without adding an unjustified term to the microscopic action.
