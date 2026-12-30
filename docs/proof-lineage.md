@@ -19,6 +19,10 @@ This is a proof-centered checkpoint. The repository retains the exact source sta
 
 [GR + SM constructive bridge map](gr-sm/README.md) now links the original equation registries to 26 acceptance tests, with conditional derivations and exact finite certificates. The next finite target is an actual electronic scalar-source map on the FM.18 physical sector. The new third mixed electronic Gibbs derivative (GRSM.T05) supplies all necessary contact/cumulant terms, but deriving the electronic insertion family, identifying the physical electromagnetic phase and c_R, and controlling the matching remain open.
 
+## Bridge 005 result and proposed Bridge 006
+
+[Electronic scalar alignment and geometric mixed response](gr-sm/bridge-005-electronic-source.md) supplies GRSM.T06–T12. Strict alignment for a shared microscopic spin source, zero alignment for split orbit probes at a=0, the polarized atomic character trace and the exact full finite Gibbs loop coefficient have analytical proofs with integer/rational certificates. The selected phase-edge coefficient has opposite leading high-temperature signs on the 600-cell and seam graphs. The source is a candidate external spin dictionary, not a physical Higgs assignment; exact auxiliary functional equality is excluded for it. Continue Bridge 006 on independent orbit-resolved channels and low-energy electronic pair vertices. The physical GR/SM acceptance map is unchanged. No new Lean run is claimed.
+
 ## Exclusion policy
 
 - Retain analytical results, exact certificates, documented numerical checks, corrections, negative results, and required source dependencies.

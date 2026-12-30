@@ -66,3 +66,7 @@ Parameter estimates calibrated to data must be labeled calibrated; only independ
 
 When a new proof is established, record its exact hypotheses, statement, proof and scope; add original source IDs and the relevant GRSM.B nodes. Commit source, regenerated certificates, verification logs and provenance. For Lean, archive the toolchain and actual kernel results; do not call an unchecked theorem verified. For numerical tests report error and distinguish diagnostics from interval/exact results. Mark a bridge solved only once its acceptance test—not merely an ingredient—has been demonstrated. Keep counterexamples, and keep the next unresolved obligation visible.
 
+
+## Bridge 005 checkpoint (subsequent result)
+
+The [electronic source proof](bridge-005-electronic-source.md) now supplies one explicit gauge-invariant homogeneous source family and its exact finite, mixed and high-temperature loop results, GRSM.T06–T12. It rejects exact auxiliary matching for this candidate and establishes source nonselection at zero hopping. Do not promote B15 or B04: the actual weak q/l channel dictionary and controlled continuum matching are still missing. The next proposed Bridge 006 tests independently defined electronic channels, their pair-source vertices, contact insertions, actual transport and intensive bounds.
