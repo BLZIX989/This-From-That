@@ -1,0 +1,273 @@
+{
+  "source": [],
+  "basis_labels": [
+    "C+",
+    "C-",
+    "H",
+    "M+",
+    "M-"
+  ],
+  "particle_bimodules": {
+    "Q": [
+      "H",
+      "M-",
+      -1
+    ],
+    "u": [
+      "C+",
+      "M-",
+      1
+    ],
+    "d": [
+      "C-",
+      "M-",
+      1
+    ],
+    "L": [
+      "H",
+      "C+",
+      -1
+    ],
+    "e": [
+      "C-",
+      "C+",
+      1
+    ],
+    "nu": [
+      "C+",
+      "C+",
+      1
+    ]
+  },
+  "plus_modules": [
+    [
+      "bar_Q",
+      "M-",
+      "H"
+    ],
+    [
+      "u",
+      "C+",
+      "M-"
+    ],
+    [
+      "d",
+      "C-",
+      "M-"
+    ],
+    [
+      "bar_L",
+      "C+",
+      "H"
+    ],
+    [
+      "e",
+      "C-",
+      "C+"
+    ],
+    [
+      "nu",
+      "C+",
+      "C+"
+    ]
+  ],
+  "checks": {
+    "real_dimension": {
+      "pass": true
+    },
+    "complexification_dimensions": {
+      "pass": true
+    },
+    "bimodule_types": {
+      "pass": true
+    },
+    "particle_dimension": {
+      "pass": true
+    },
+    "balanced_chiral_dimension": {
+      "pass": true
+    },
+    "J_squared": {
+      "pass": true
+    },
+    "J_grading": {
+      "pass": true
+    },
+    "grading_commutation": {
+      "pass": true
+    },
+    "order_zero": {
+      "pass": true
+    },
+    "faithful_real_representation": {
+      "pass": true,
+      "rank": 24
+    },
+    "exact_first_order_rank": {
+      "pass": true,
+      "complex_rank": 120,
+      "complex_nullity": 16,
+      "constraint_rows": 490
+    },
+    "SM_Yukawa_Majorana_first_order": {
+      "pass": true
+    },
+    "SM_D_selfadjoint": {
+      "pass": true
+    },
+    "SM_D_odd": {
+      "pass": true
+    },
+    "SM_D_real": {
+      "pass": true
+    },
+    "canonical_D_complex_dimension": {
+      "pass": true,
+      "complex_dimension": 5
+    },
+    "color_em_preserving_D_dimension": {
+      "pass": true,
+      "complex_rank": 11,
+      "complex_dimension": 5
+    },
+    "canonical_D_equals_color_em_preserving_space": {
+      "pass": true
+    },
+    "Dirac_scaling_nonuniqueness": {
+      "pass": true
+    },
+    "neutral_pair_equal_left_right": {
+      "pass": true
+    },
+    "orientability_obstruction": {
+      "pass": true
+    },
+    "unimodularity_exponents": {
+      "pass": true,
+      "lambda_exponent": 4,
+      "central_color_phase_exponent": -12
+    },
+    "relative_center_charges": {
+      "pass": true
+    },
+    "anomaly_selects_unimodular_Lie_algebra": {
+      "pass": true
+    },
+    "SU3_mixed_anomaly": {
+      "pass": true
+    },
+    "mixed_gravity_anomaly": {
+      "pass": true
+    },
+    "cubic_anomaly_factor": {
+      "pass": true,
+      "cubic": "6*alpha**2*(alpha - 3*beta)"
+    },
+    "SM_hypercharges": {
+      "pass": true
+    },
+    "general_hypercharge_gravitational": {
+      "pass": true
+    },
+    "general_hypercharge_cubic": {
+      "pass": true
+    },
+    "Majorana_removes_BminusL": {
+      "pass": true
+    },
+    "canonical_inner_fluctuation_real_dimension": {
+      "pass": true,
+      "dimension": 4
+    },
+    "trace2": {
+      "pass": true,
+      "formula": "2*M_R**2 + 12*r**2*y_d**2 + 4*r**2*y_e**2 + 4*r**2*y_n**2 + 12*r**2*y_u**2"
+    },
+    "trace4": {
+      "pass": true,
+      "formula": "2*M_R**4 + 8*M_R**2*r**2*y_n**2 + 12*r**4*y_d**4 + 4*r**4*y_e**4 + 4*r**4*y_n**4 + 12*r**4*y_u**4"
+    },
+    "gauge_trace_indices": {
+      "pass": true
+    },
+    "generation_replication": {
+      "pass": true
+    },
+    "color_family_cubic_anomaly": {
+      "pass": true
+    },
+    "color_family_trace_ratio": {
+      "pass": true
+    },
+    "conditional_color_three": {
+      "pass": true
+    }
+  },
+  "pass_count": 39,
+  "D_space": {
+    "complex_variables": 136,
+    "complex_rank": 120,
+    "complex_dimension": 16,
+    "real_dimension": 32,
+    "canonical_complex_dimension": 5,
+    "color_em_preserving_complex_dimension": 5,
+    "color_em_constraint_rank": 11,
+    "block_projection_support": [
+      {
+        "plus_A": "bar_Q",
+        "plus_B": "u",
+        "complex_projection_dimension": 2
+      },
+      {
+        "plus_A": "bar_Q",
+        "plus_B": "d",
+        "complex_projection_dimension": 2
+      },
+      {
+        "plus_A": "u",
+        "plus_B": "e",
+        "complex_projection_dimension": 3
+      },
+      {
+        "plus_A": "u",
+        "plus_B": "nu",
+        "complex_projection_dimension": 3
+      },
+      {
+        "plus_A": "bar_L",
+        "plus_B": "e",
+        "complex_projection_dimension": 2
+      },
+      {
+        "plus_A": "bar_L",
+        "plus_B": "nu",
+        "complex_projection_dimension": 2
+      },
+      {
+        "plus_A": "e",
+        "plus_B": "nu",
+        "complex_projection_dimension": 1
+      },
+      {
+        "plus_A": "nu",
+        "plus_B": "nu",
+        "complex_projection_dimension": 1
+      }
+    ]
+  },
+  "center_charges": {
+    "Q": "beta",
+    "u": "alpha + beta",
+    "d": "-alpha + beta",
+    "L": "-alpha",
+    "e": "-2*alpha",
+    "nu": "0"
+  },
+  "anomalies": {
+    "SU2^2U1": "-alpha/2 + 3*beta/2",
+    "SU3^2U1": "0",
+    "grav^2U1": "0",
+    "U1^3": "6*alpha**2*(alpha - 3*beta)"
+  },
+  "note": "Candidate satisfies checked real-even KO6 algebraic conditions, but neutral-pair orientability obstruction; no claim of all spectral-triple axioms or automatic dynamical selection."
+}

@@ -1,0 +1,26 @@
+PASS T01 common symbol accepts factorized blocks
+PASS T01 common symbol rejects species-dependent block
+PASS R80 densitized metric reconstruction
+PASS R108-R109 conditional two-polarization dimension
+PASS T02 five independent constraints
+PASS SU3 cubic anomaly
+PASS SU3 squared hypercharge
+PASS SU2 squared hypercharge
+PASS cubic hypercharge
+PASS mixed gravitational hypercharge
+PASS SU2 doublet parity
+PASS T03 maximal common central kernel
+PASS P0314 photon eigenmode
+PASS P0314 Z eigenmode
+PASS P0314 orthogonal neutral eigenmodes
+PASS P0202 Higgs stationarity
+PASS P0202 Higgs mass squared
+PASS unbroken Q on lower Higgs
+PASS SM electric charges
+PASS SM one-loop b coefficients canonical gY
+PASS GUT-normalized b1
+PASS T05 C2 zz
+PASS T05 C2 xx
+PASS T05 C3 zxx
+PASS T05 exact noncommuting mixed derivative incl contacts
+PASS T05 published scalar expression

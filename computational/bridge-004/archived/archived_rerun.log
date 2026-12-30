@@ -1,0 +1,109 @@
+PASS real_dimension
+PASS complexification_dimensions
+PASS bimodule_types
+PASS particle_dimension
+PASS balanced_chiral_dimension
+PASS J_squared
+PASS J_grading
+PASS grading_commutation
+PASS order_zero
+PASS faithful_real_representation
+PASS exact_first_order_rank
+PASS SM_Yukawa_Majorana_first_order
+PASS SM_D_selfadjoint
+PASS SM_D_odd
+PASS SM_D_real
+PASS canonical_D_complex_dimension
+PASS color_em_preserving_D_dimension
+PASS canonical_D_equals_color_em_preserving_space
+PASS Dirac_scaling_nonuniqueness
+PASS neutral_pair_equal_left_right
+PASS orientability_obstruction
+PASS unimodularity_exponents
+PASS relative_center_charges
+PASS anomaly_selects_unimodular_Lie_algebra
+PASS SU3_mixed_anomaly
+PASS mixed_gravity_anomaly
+PASS cubic_anomaly_factor
+PASS SM_hypercharges
+PASS general_hypercharge_gravitational
+PASS general_hypercharge_cubic
+PASS Majorana_removes_BminusL
+PASS canonical_inner_fluctuation_real_dimension
+PASS trace2
+PASS trace4
+PASS gauge_trace_indices
+PASS generation_replication
+PASS color_family_cubic_anomaly
+PASS color_family_trace_ratio
+PASS conditional_color_three
+PASS 39 checks
+{
+  "complex_variables": 136,
+  "complex_rank": 120,
+  "complex_dimension": 16,
+  "real_dimension": 32,
+  "canonical_complex_dimension": 5,
+  "color_em_preserving_complex_dimension": 5,
+  "color_em_constraint_rank": 11,
+  "block_projection_support": [
+    {
+      "plus_A": "bar_Q",
+      "plus_B": "u",
+      "complex_projection_dimension": 2
+    },
+    {
+      "plus_A": "bar_Q",
+      "plus_B": "d",
+      "complex_projection_dimension": 2
+    },
+    {
+      "plus_A": "u",
+      "plus_B": "e",
+      "complex_projection_dimension": 3
+    },
+    {
+      "plus_A": "u",
+      "plus_B": "nu",
+      "complex_projection_dimension": 3
+    },
+    {
+      "plus_A": "bar_L",
+      "plus_B": "e",
+      "complex_projection_dimension": 2
+    },
+    {
+      "plus_A": "bar_L",
+      "plus_B": "nu",
+      "complex_projection_dimension": 2
+    },
+    {
+      "plus_A": "e",
+      "plus_B": "nu",
+      "complex_projection_dimension": 1
+    },
+    {
+      "plus_A": "nu",
+      "plus_B": "nu",
+      "complex_projection_dimension": 1
+    }
+  ]
+}
+anomalies {'SU2^2U1': '-alpha/2 + 3*beta/2', 'SU3^2U1': '0', 'grav^2U1': '0', 'U1^3': '6*alpha**2*(alpha - 3*beta)'}
+NEW PASS 16_complex_dimensions {}
+NEW PASS 8_plus_8_partition {}
+NEW PASS zero_WW_block {}
+NEW PASS B_C_projection_dimensions {}
+NEW PASS right_hypercharges {}
+NEW PASS charged_C_rank_seven {}
+NEW PASS C_channels {'channels': {'u-e': [3, '-1/3'], 'u-nu': [3, '2/3'], 'e-nu': [1, '-1'], 'nu-nu': [1, '0']}}
+NEW PASS Gaussian_completion {}
+NEW PASS Lagrange_complex {}
+NEW PASS projector_discrepancy {}
+NEW PASS anisotropy_square {}
+NEW PASS aligned_canonical_subspace {}
+NEW PASS 27_exact_noncommuting_transport_inverse_bounds {'minimum': '3003/1426', 'maximum': '231/86', 'lower': '1001/578', 'upper': '231/86'}
+NEW PASS samplewise_inverse_bounds {'samples': 2048}
+NEW PASS sampled_connected_response {'analytic': np.float64(0.3364843777847061), 'centered_difference': np.float64(0.33648437778310836), 'abs_error': np.float64(1.5977219547380628e-12), 'concavity_second': np.float64(-0.0005744376718964097)}
+NEW PASS illustrative_matching_bound {'lower': '80/41067', 'upper': '160/41067', 'lower_decimal': 0.001948036136070324, 'upper_decimal': 0.003896072272140648}
+ALL NEW CHECKS PASSED: 16

@@ -1,0 +1,18 @@
+{
+  "rows": 5540,
+  "by_registry": {
+    "Bridge-001-relation": 43,
+    "Bridge-004-SA": 29,
+    "C36": 36,
+    "FM": 39,
+    "URS-canonical-raw": 2290,
+    "URS-concordance": 2720,
+    "URS-correction": 18,
+    "URS-phase": 18,
+    "URS-publication": 324,
+    "claim-card": 23
+  },
+  "raw_groups_with_original_publication_match": 383,
+  "bridge_nodes": 26,
+  "scope": "Complete routing of supplied registers; no equation-specific proof or equivalence follows from this index."
+}

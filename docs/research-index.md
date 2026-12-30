@@ -4,6 +4,12 @@ This catalog is a curated proof checkpoint, not a dump of the full archive. It r
 
 **Important:** The gauge-theory collection retains finite and conditional results, with continuum-gap obligations explicitly open. No proof of the continuum Yang–Mills mass gap is certified by this repository organization.
 
+## GR + SM proof campaign
+
+- [Constructive bridge map](gr-sm/README.md)
+- [Conditional derivation and new bridge results](gr-sm/conditional-reconstruction.md)
+- [Obstruction campaign](gr-sm/obstruction-campaign.md)
+
 ## Manuscripts
 
 ### Microscopic-to-physical bridge program
@@ -15,6 +21,7 @@ This catalog is a curated proof checkpoint, not a dump of the full archive. It r
 | [TFT BRIDGE 001 Phases V VI](../manuscripts/bridges/TFT_BRIDGE_001_Phases_V_VI.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_001_Phases_V_VI.tex) |
 | [TFT BRIDGE 002 Microscopic Response](../manuscripts/bridges/TFT_BRIDGE_002_Microscopic_Response.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_002_Microscopic_Response.tex) |
 | [TFT BRIDGE 003 Gauge Dressed Current](../manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.tex) |
+| [TFT BRIDGE 004 Scalar Alignment](../manuscripts/bridges/TFT_BRIDGE_004_Scalar_Alignment.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_004_Scalar_Alignment.tex) |
 
 ### Calibration, alignment and geometry
 
@@ -84,6 +91,7 @@ Original ZIPs are retained intact, including bundled copies necessary for a self
 - [TFT BRIDGE 001 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_001_Reproducibility.zip)
 - [TFT BRIDGE 002 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_002_Reproducibility.zip)
 - [TFT BRIDGE 003 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_003_Reproducibility.zip)
+- [TFT BRIDGE 004 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_004_Reproducibility.zip)
 
 ### Calibration, alignment and geometry
 

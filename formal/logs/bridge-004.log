@@ -1,0 +1,18 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+../../TFT_BRIDGE_004/AlignmentCore.lean:81:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.Bridge004.gaussian_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.two_column_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.anisotropy_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.finite_partition_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.normalized_mean_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.variance_concavity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.mixed_cumulant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.cycle_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.angular_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.quartic_sphere_covariances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.leading_covariance_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.mixed_leading_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.negative_small_parameter_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge004.exact_illustrative_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

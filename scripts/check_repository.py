@@ -4,6 +4,9 @@ import csv
 import hashlib
 import re
 import zipfile
+import subprocess
+import sys
+import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -88,6 +91,12 @@ def main():
         require(git_sha == row["git_blob_sha"], f"Import ledger hash mismatch: {path}")
         checked += 1
     print(f"OK: {checked} active archive-migration occurrences")
+    with tempfile.TemporaryDirectory() as tmp:
+        checker = ROOT / "computational/gr-sm/build_crosswalk.py"
+        subprocess.run([sys.executable, str(checker), "--root", str(ROOT), "--out", tmp], check=True)
+        for name in ("equation-bridge-crosswalk.csv", "registry-coverage.json"):
+            require((Path(tmp) / name).read_bytes() == (ROOT / "docs/gr-sm" / name).read_bytes(),
+                    f"Registry routing output changed: {name}")
     print(f"OK: {len(paths)} distinct Lean sources, {len(source_records)} direct origins, "
           f"{len(comp_paths)} computational files ({len(comp_records)} origins).")
 
