@@ -22,3 +22,5 @@ In the voxel track, extend the source response to nonzero magnetic coupling,
 derive geometry dynamics and constraints from a specified common action and
 test tensor/static infrared responses. The two tracks share abstract
 operator foundations but neither model is silently substituted for the other.
+
+COSMO-023 contributes [13 freshly verified finite-positive-sum and conditional residue theorems](../../formal/lean-4.19/cosmo-023/VoxelResidue.lean), including a generic finite spectral moment split and an abstract many-source frame criterion. They complement rather than replace the tensor-factor core; the spin-two sector spectral certificates remain open.

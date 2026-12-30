@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations and COSMO-024; COSMO-023 residue, BRIDGE-014 scaling and metric dynamics open
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations and COSMO-024; COSMO-023 uniform local residue proved; momentum scaling, BRIDGE-014 scaling and metric dynamics open
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -28,7 +28,7 @@
 | [Bridge 003 — gauge-dressed current](manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | External-link phase response and controlled finite-model limit |
 | [C36 finite microscopic model](manuscripts/finite-microscopic/This_From_That_C36.pdf) | Explicit finite gauge benchmark, Gauss constraints and interacting plaquette |
 | [Lean 4 formalization](formal/README.md) | Browsable source versions, archived kernel-check logs and instructions |
-| [COSMO-019–024 — discrete–continuum voxel program](docs/cosmo/README.md) | Exact fourth-order SU(2) cube and bulk operator, metric tangent obstruction, fixed-regulator gap, shear-sensitive metric sources, Lean certificates and next-stage plan |
+| [COSMO-019–024 — discrete–continuum voxel program](docs/cosmo/README.md) | Exact fourth-order SU(2) cube and bulk operator, metric tangent obstruction, fixed-regulator gap, uniform local residue, shear-sensitive metric sources, Lean certificates and next-stage plan |
 | [Computational reproducibility](computational/README.md) | Exact certificates, numerical diagnostics, recorded JSON outputs and commands |
 
 ## Mathematical architecture
@@ -115,7 +115,7 @@ where delta = 8 c2 |gamma| ≤ 1/32 and the coupling threshold is existential. T
 - [Lean sources](formal/lean-4.19/cosmo-019-022/) and [verification register](formal/README.md)
 - [Complete package](reproducibility/gravity-cosmology/TFT_COSMO_022_Uniform_Stability_Reproducibility.zip)
 
-**Next: TFT-COSMO-023** — establish a uniform nonzero projected plaquette-source residue beyond the already proved upper Euclidean correlation/susceptibility bounds. The explicit strong-coupling threshold, uniform perturbative error, RG/refinement, BRIDGE-014 and original-action source identification remain separate obligations.
+**TFT-COSMO-023: uniform physical spectral residue.** [Manuscript](manuscripts/gravity-cosmology/TFT_COSMO_023_Spectral_Residue.pdf) · [Lean proofs](formal/lean-4.19/cosmo-023/VoxelResidue.lean) · [reproducibility](reproducibility/gravity-cosmology/TFT_COSMO_023_Spectral_Residue_Reproducibility.zip). The local first-band residue is uniformly bounded below by 5363/16384 within the COSMO-022 coupling window intersected with |gamma| <= 3/54525952. Thirteen fresh Lean declarations cover the finite-sum and scalar consequences. Momentum-resolved frame estimates, explicit inherited stability constants, RG/refinement and original-action source identification remain open. COSMO-024 has established local electric-limit metric-source reconstruction; BRIDGE-014 continues many-body sector certification.
 
 ### COSMO-024 / BRIDGE-014 — many-body foundations and local metric sources
 
@@ -125,7 +125,7 @@ A centered SU(2) electric/magnetic metric-source extension preserves the rigid H
 - [Metric-source Lean module](formal/lean-4.19/cosmo-024/MetricSource.lean) (24 fresh declarations)
 - [BRIDGE-014 many-body core](formal/lean-4.19/bridge-014/ManyBodyCore.lean) (8 fresh declarations), preserving the original certified-scaling target.
 
-The research tracks now proceed in parallel: COSMO-023 (physical source residues); COSMO-024A (nonzero-coupling stress response), COSMO-024B (microscopic geometric stiffness/constraints); BRIDGE-014 (certified scaling and algebraic foundations). The original action bridge and continuum gravitational targets remain open.
+The research tracks now proceed in parallel: COSMO-023 (many-source frame and momentum scaling); COSMO-024A (nonzero-coupling stress response), COSMO-024B (microscopic geometric stiffness/constraints); BRIDGE-014 (certified scaling and algebraic foundations). The original action bridge and continuum gravitational targets remain open.
 
 ### BRIDGE-012 — geometric softness is not quantum gap closure
 

@@ -1,0 +1,217 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{\textbf{This From That}\\[3pt] TFT-COSMO-023\\Uniform Physical Spectral Residue and Excitation Survival}
+\author{Keith Blaze}
+\date{December 30, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend the fixed-regulator spectral stability theorem of COSMO-022 to a
+uniform lower spectral residue for an elementary plaquette. A local
+variational vacuum reset controls the ground-state marginal independently
+of volume; a Casimir double commutator reduces the first positive spectral
+moment to a bounded local expectation. Combining the first moment with
+separation of the isolated physical band and its complement yields
+$Z_p\geq5363/16384$ on an explicit additional coupling interval intersected
+with the existential COSMO-022 window. We derive two-sided Euclidean
+correlator and susceptibility bounds, without a link-spin cutoff. The
+operator proof is analytic; the accompanying Lean 4.19 source formalizes
+13 finite-sum and scalar statements, freshly kernel-checked with Lean
+4.19.0 and the repository's pinned Mathlib revision. The
+result is neither a continuum gauge reconstruction nor a proof of
+emergent gravity.
+\end{abstract}
+
+\section{Inherited model and hypotheses}
+Fix a finite open cubic lattice with all boundary vertices subject to Gauss
+law. Set $\mathcal H=\bigotimes_e L^2(\SU)$ and use the conventions of
+COSMO-022~\cite{cosmo22}:
+\begin{equation}
+ H(\gamma)=T-\gamma\sum_pW_p,\qquad T=\sum_e C_e,\quad
+ C_e|_j=j(j+1),\quad W_p=\Tr U_p,\quad \norm{W_p}\le2.
+\end{equation}
+The normalized unique full vacuum $\Omega$ is physical by COSMO-022.
+Write $K=H-E_0$ and let $P_B$ denote the first physical excitation band.
+We use the full-Hamiltonian enclosure and rank transport of that
+checkpoint, based on Yarotsky's theorem~\cite{yarotsky}.\par With
+$\delta=8c_2|\gamma|\in[0,1/32]$, the band lies in $[a,u]$ and the
+positive physical complement in $[b,\infty)$, where
+\begin{equation}\label{eq:floors}
+    a=3(1-\delta),\qquad u=3(1+\delta),\qquad b=\tfrac{13}{4}(1-\delta).
+\end{equation}
+In particular $b>a$, $a\ge93/32$, $u\le99/32$ and $b\ge403/128$.
+We retain the existential window $|\gamma|\le\gamma_*$ of COSMO-022.
+All energies and time in this work are dimensionless unless specified.
+
+\section{Local reset estimate (CV.26)}
+For a selected plaquette $p$, let $S$ be its four edges. Write $T_S$ for the
+sum of their Casimirs and $P_S$ for their product electric vacuum projector.
+The full ground state (not merely a constrained variational minimum) is
+used in the following comparison. The trial state
+\[
+\rho'=|0_S\rangle\langle0_S|\otimes\Tr_S(|\Omega\rangle\langle\Omega|)
+\]
+need not be gauge invariant. Its expectation of $H$ is nevertheless at
+least $E_0$ by the full-space variational principle. It has finite electric
+energy since the complement is unchanged and the reset edges have zero
+Casimir. Every magnetic term avoiding $S$ has unchanged expectation.
+Each of the four edges is contained in at most four plaquettes, one of
+which is $p$. Thus at most $1+4(4-1)=13$ distinct terms can change, each by
+at most $4|\gamma|$ in energy. Hence
+\begin{equation}
+0\le\Tr(\rho'H)-E_0\le-\langle T_S\rangle+52|\gamma|,
+\qquad \langle T_S\rangle\le52|\gamma|.
+\end{equation}
+The product electric Hamiltonian on $S$ has gap $3/4$, independently of
+all link-spin cutoffs. Set $\epsilon=1-\langle P_S\rangle$.
+Then $T_S\succeq(3/4)(I-P_S)$ and
+\begin{equation}\boxed{\epsilon\le\frac{208}{3}|\gamma|.}\label{eq:reset}\end{equation}
+For $\epsilon<1$, the normalized projected vector
+$P_S\Omega/\sqrt{1-\epsilon}$ has vacuum marginal on $S$ and overlap
+$\sqrt{1-\epsilon}$ with $\Omega$. The trace norm of the difference of
+the corresponding pure-state density operators is $2\sqrt\epsilon$;
+this follows by diagonalizing their difference on their two-dimensional
+span. Consequently, for every bounded operator $A$ supported on $S$,
+\begin{equation}
+|\langle A\rangle_\Omega-\langle A\rangle_{0_S}|
+\le2\norm{A}\sqrt\epsilon.
+\end{equation}
+The endpoint $\epsilon=1$ follows trivially from the triangle inequality.
+By normalized Haar measure $\langle W_p\rangle_{0_S}=0$ and
+$\langle W_p^2\rangle_{0_S}=1$, since multiplication of four independent
+Haar variables preserves Haar distribution and the real fundamental
+character has unit squared norm. Denoting $\mu=\langle W_p\rangle$ and
+$q=\langle W_p^2\rangle$ gives
+\begin{equation}\boxed{|\mu|\le4\sqrt\epsilon,\qquad |q-1|\le8\sqrt\epsilon.}\label{eq:deviation}\end{equation}
+
+\section{Exact first moment (CV.27)}
+Let $v=(W_p-\mu)\Omega$, which is physical and orthogonal to the vacuum.
+The positive spectral measure of $K$ in $v$ has total mass
+$m_0=q-\mu^2$ and first moment
+\begin{equation}
+ m_1=\langle v,Kv\rangle=\tfrac12\langle[W_p,[H,W_p]]\rangle.
+\end{equation}
+The identities can be evaluated on smooth functions: the sum of link
+Casimirs is elliptic on the compact product group, the potential is
+smooth and the finite-volume eigenvectors are smooth by elliptic
+regularity. Equivalently, the commutator identity follows from the
+Casimir Dirichlet form. Magnetic multiplication operators commute, so
+only the four Casimirs in $S$ contribute. In the normalization
+$X^a$ generated by $i\sigma_a/2$ and $C=-\sum_a(X^a)^2$,
+\[
+  \tfrac12[f,[C,f]]=\sum_a(X^af)^2.
+\]
+If $U_p=tI+i\mathbf r\cdot\boldsymbol\sigma$ with
+$t^2+|\mathbf r|^2=1$, then $W_p=2t$ and the squared gradient in any
+one constituent link is $|\mathbf r|^2=1-W_p^2/4$.
+Insertion at a different position conjugates the generator by a group
+rotation; reversed link orientation changes the sign and rotates the
+generators, preserving their squared norm. Summing four edges yields
+\begin{equation}\boxed{m_1=4-q.}\label{eq:moment}\end{equation}
+No truncation in the representation basis is used. At zero coupling,
+$m_0=1$, $m_1=3$ and the source lies entirely in the first band.
+
+\section{Uniform residue theorem (CV.28)}
+Let $Z=\norm{P_Bv}^2$. Since the excited complement carries weight
+$m_0-Z$, positivity and the floors in \eqref{eq:floors} give
+\begin{equation}
+ m_1\ge aZ+b(m_0-Z),\qquad
+ Z\ge\frac{bm_0-m_1}{b-a}
+ =\frac{(b+1)q-b\mu^2-4}{b-a}.
+\label{eq:residue}
+\end{equation}
+\begin{theorem}
+For $|\gamma|\le\min(\gamma_*,3/54525952)$, all finite open cubic boxes
+and every elementary plaquette therein satisfy
+\begin{equation}\boxed{Z\ge\frac{5363}{16384}=0.32733154296875.}\end{equation}
+\end{theorem}
+\begin{proof}
+The additional coupling cap is $3/(208\cdot512^2)$, so
+\eqref{eq:reset} implies $\sqrt\epsilon\le1/512$ and
+\eqref{eq:deviation} gives $q\ge63/64$, $\mu^2\le1/16384$.
+Also $403/128\le b\le13/4$ and $0<b-a\le1/4$. Thus
+\begin{align*}
+ (b+1)q-b\mu^2-4
+ &\ge b-3-\frac{34}{512}-\frac{52}{512^2}\\
+ &\ge\frac{19}{128}-\frac{34}{512}-\frac{52}{512^2}
+  =\frac{5363}{65536}>0.
+\end{align*}
+Equation \eqref{eq:residue} now yields the claimed bound.
+\end{proof}
+The explicit extra cap is approximately $5.5019672100\,10^{-8}$;
+it is not an estimate of the sharp domain, nor does it replace the
+existential $\gamma_*$ in COSMO-022. The theorem is uniform in the
+number of voxels including boundaries with the stated Gauss law.
+
+\section{Two-sided response and limits (CV.29)}
+For dimensionless Euclidean time $t\ge0$, spectral positivity gives
+$C_p(t)=\langle v,e^{-tK}v\rangle$.
+The first band has upper endpoint $u\le99/32$ and weight at least
+$Z_*=5363/16384$. The entire excited spectrum has lower endpoint at
+least $93/32$, and $m_0\le4$. Therefore
+\begin{equation}\boxed{
+\frac{5363}{16384}e^{-99t/32}\le C_p(t)\le4e^{-93t/32}.}
+\end{equation}
+With $\chi_p=2\int_0^\infty C_p(t)\,dt$, direct integration yields
+\begin{equation}\boxed{\frac{5363}{25344}\le\chi_p\le\frac{256}{93}.}\end{equation}
+The local source spectral threshold belongs to the isolated band, since
+there is nonzero weight there and no intervening physical spectrum. Its
+value need not coincide with the lowest eigenvalue in the band. These
+bounds do not prove a uniform positive pole residue for each momentum.
+For example, a Gram matrix with all entries one has unit diagonal but
+rank one; diagonal overlap estimates alone do not bound the smallest
+eigenvalue of a many-source Gram matrix. The next spectral obligation
+is to control the full band-projected source Gram matrix, including its
+infrared and boundary dependence, before scale setting. A useful sufficient condition (CV.30) for every smearing
+vector $c$ is
+\[
+ m_0(c)\ge g_*\norm{c}^2,\qquad
+ m_1(c)\le(b-\eta)m_0(c),\qquad g_*,\eta>0.
+\]
+The same moment split then gives
+\[
+ Z(c)\ge\frac{\eta g_*}{b-a}\norm{c}^2.
+\]
+This is a conditional many-source frame theorem, not evidence that the
+hypotheses hold in the interacting bulk. A continuum
+limit on the asymptotically free trajectory is not covered by this
+strong-coupling result.
+
+\section{Formal many-body foundations and next geometry target}
+The accompanying \texttt{VoxelResidue.lean} includes a generic finite
+positive spectral sum theorem, explicit local-reset and moment inputs,
+scalar band separation, the end-to-end rational residue implication and
+conditional correlation arithmetic. These are mathematics applicable to
+BRIDGE-014, but do not yet certify spin-two cycle sector ordering or
+finite-size numerical enclosures. The operator reset, Haar identities,
+Casimir form identity, trace distance, spectral integral and the inherited
+spectral enclosure remain analytic rather than Lean-encoded. The source was freshly checked using Lean 4.19.0 (commit
+\texttt{6caaee842e94}) and Mathlib revision
+\texttt{c44e0c8ee63ca166450922a373c7409c5d26b00b}. All 13 dependency
+reports list only \texttt{propext}, \texttt{Classical.choice} and
+\texttt{Quot.sound}; no custom axioms or incomplete proofs occur.
+
+The parallel COSMO-024 investigation now supplies an external shear-sensitive
+metric candidate and local rank-six electric-limit tomography. Actual
+nonzero-coupling stress response, physical stiffness and kinetic form
+remain open.
+One must distinguish the support of a local massive observable from a
+gapless dynamical geometry sector. The reciprocal coupling, constraints,
+transverse-traceless propagation, stress response and continuum physical
+identification all remain open. No modification of the fixed-grid
+Hamiltonian has been made here.
+
+\begin{thebibliography}{9}
+\bibitem{cosmo22} K. Blaze, \emph{TFT-COSMO-022: Volume-Uniform Physical Spectral Stability}, This From That, December 30, 2026. \url{https://github.com/BLZIX989/This-From-That}.
+\bibitem{yarotsky} D. A. Yarotsky, \emph{Quasi-particles in weak perturbations of non-interacting quantum lattice systems}, Theorem 1, \href{https://arxiv.org/abs/math-ph/0411042}{arXiv:math-ph/0411042} (2004).
+\end{thebibliography}
+\end{document}
