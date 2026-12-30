@@ -66,3 +66,33 @@ GRSM.T19,Explicit finite high-temperature sign interval,PROVED_CONDITIONAL_FINIT
               \frac{|c_n|\rho^{n+1}}{4M}\right)
  \quad\Longrightarrow\quad
  \operatorname{sgn}\mathcal D_{XY}=\operatorname{sgn}c_n.}",a2a2c39138e0319003ba57b6e641980a65ab25c43a99094b77ed6e175152cf6c,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Complex trace bounds and Cauchy coefficient estimate; Fixed finite volume and nonzero leading coefficient; no uniform limit
+GRSM.T20,Static susceptibility and strict staggered sign,PROVED_CONDITIONAL_FINITE,GRSM.B02;GRSM.B15;GRSM.B22,FM.34–35;EX.03–14;OR.01;OR.08,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,47,2,"\boxed{\eta_i\eta_j\widehat\chi_{ij}>0
+\quad\text{for every }i,j\text{ in a connected cover}.}",4f3c41f2dbe797c04ea10498866985a9e0ff4c803b7185d14aa144f77d88ccf0,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,"Ground-state perturbation, spin isotropy, irreducible Marshall inverse; Connected bipartite lift with archived maximal-spin singlet; identity spin"
+GRSM.T21,Exact source null space and unique trace-normalized spatial response,PROVED_CONDITIONAL_FINITE,GRSM.B02;GRSM.B15;GRSM.B22,MS.02–03;EX.05;OR.05,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,63,3,"\boxed{\max_{\|\mathbf f\|_2=1}\mathbf f^T\widehat\chi\mathbf f
+ =\lambda_1,\qquad
+ \mathbf f_*=\pm D_\eta\mathbf v,\quad v_i>0.}",73333359bc1c7f70ac0f407b5f3ca2eb207e17129bf32249cc0c0b084e37bb67,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,"Vacuum support, inverse-energy Gram, Perron–Frobenius; Spatial ray only; specified local trace norm; spin-axis degeneracy"
+GRSM.T22,Source metric nonselection obstruction,PROVED_OBSTRUCTION,GRSM.B02;GRSM.B07;GRSM.B15;GRSM.B24,B.38–43;GRSM.T01;MS.04–05,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,71,3,"\boxed{G=C^{1/2}(I-\varepsilon\mathbf w\mathbf w^T)C^{1/2}>0,
+\quad
+\underset{\mathbf f^TG\mathbf f=1}{\arg\max}
+\,\mathbf f^TC\mathbf f
+ =\operatorname{span}(\mathbf f_0)\cap\{\mathbf f^TG\mathbf f=1\}.}",2abe01f2b9e9dca1ea850f44b73dace2623cf11c6bff630139694a29135f6073,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Constructive positive metric giving any quotient ray; Physical normalization not selected; no spontaneous source dynamics
+GRSM.T23,Finite projected strong-coupling response transfer,PROVED_CONDITIONAL_FINITE,GRSM.B04;GRSM.B15;GRSM.B22,FM.33–35;EX.13–14;MS.02–05,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,82,4,"\boxed{\lim_{a\to0,\;a\ne0}J_{\rm ex}(a)\,
+ \chi^{\rm full}_{ij}(a)=\widehat\chi_{ij}.}",9b92724a4f00f68c81be1d3ec1a32a73772cd51e672070b94c02684840e9a06b,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,"Analytic spectral projection and scaled reduced resolvent; Fixed finite size, a tends to zero; no uniform bound"
+GRSM.T24,Conditional microscopic static scalar matching contribution,PROVED_CONDITIONAL_FINITE,GRSM.B15;GRSM.B17;GRSM.B24,OR.08;ES.04;SA.05;MS.07;CAL.446,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,89,4,"\boxed{c_{R,\mathrm{spin}}^{\rm conditional}
+ =\frac{2jk\,\chi^{\rm full}_{ij}}{V_{\rm phys}G_{\rm ew}r_qr_\ell}.}",14d89fa9ffcebbdecf858aa4578726408e6afb80a1a05e8bfc95009872c497e1,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Quadratic source energy and scalar-discrepancy chain rule; Requires independently derived source dictionary and volume/time calibration; not full physical c_R
+GRSM.T25,Covariant second-order exchange for original spin transporter,PROVED_CONDITIONAL_FINITE,GRSM.B03;GRSM.B04;GRSM.B15;GRSM.B22,FM.34;EX.03–06;CAL.524–529,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,97,4,"\boxed{H_2^{V}=J_{\mathrm{ex}}\sum_{(i,j)\in E(\widetilde{\mathcal G})}
+ \big(\mathbf S_j\cdot R_{ji}\mathbf S_i-4I\big).}",8b80043c4c8783108aca79144f3cfa134cd544ed753ccd59369094e22d7d9cfb,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,"Single-edge unitary frame conjugation and two-hop occupation repair; Exact second-order, arbitrary spin rotation on edge; not an all-order result"
+GRSM.T26,Exact nonflat original 600-cell lifted spin holonomy obstruction,PROVED_OBSTRUCTION,GRSM.B03;GRSM.B04;GRSM.B06;GRSM.B15,FM.03;CAL.524;MS.09,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,112,5,"\boxed{\begin{aligned}
+ Q_{\gamma}&\ \propto\
+ -(4181+6765\phi)\,\mathrm i-(6765+10946\phi)\,\mathrm j\\
+ &\hspace{16mm}-(2584+4181\phi)\,\mathrm k,\quad
+ \Re Q_\gamma=0,\quad \operatorname{Ad}Q_\gamma\ne I .
+\end{aligned}}",692503e8924139b217dbb027854c7ed4bc52d11c82ac9b0f7977adf6f2405afd,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Exact Z[phi] quaternion product on verified closed lifted loop; Regular 600-cell original full hopping; cannot remove by local spin frames; no no-go for other selectors
+GRSM.T27,Exact dimer and balanced four-node response spectra,PROVED_FINITE_IDENTITY,GRSM.B02;GRSM.B15;GRSM.B22,EX.03–06;MS.02–05,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,124,5,"\boxed{\begin{aligned}
+ \widehat\chi_{K_{1,1}}&=\begin{pmatrix}4&-4\\-4&4\end{pmatrix},
+ &\operatorname{spec}&=(8,0),\\
+ \widehat\chi_{K_{2,2}}&=\frac1{15}
+ \begin{pmatrix}52&48&-50&-50\\48&52&-50&-50\\
+ -50&-50&52&48\\-50&-50&48&52\end{pmatrix},
+ &\operatorname{spec}&=(40/3,4/15,4/15,0).
+\end{aligned}}",8fda6728e024d4b15fd713c0c05901462f61bf8e9a56d69f67bc2cc343c0e249,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Exact rational inverse and Gram metric; analytic angular-momentum ground state; Identity spin small exact systems; not full many-body graph spectra

@@ -1,0 +1,140 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.83in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}\definecolor{proofred}{HTML}{912E35}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily THIS FROM THAT}\fancyhead[R]{\small\sffamily TFT-BRIDGE-007}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}\setlength{\emergencystretch}{3em}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\theequation}{MS.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\sgn}{\operatorname{sgn}}
+\begin{document}
+\begin{center}
+{\color{proofred}\sffamily TFT-BRIDGE-007 / SOURCE SELECTION AND GEOMETRIC OBSTRUCTION}\par\vspace{8pt}
+{\huge\bfseries\color{navy}This From That}\par\vspace{6pt}
+{\Large Microscopic low-energy source selection\\and the nonflat spin-transport obstruction}\par\vspace{6pt}
+Keith Blaze\quad December 30, 2026
+\end{center}
+\textbf{Abstract.} The archived FM.34--35 and EX.03--06 exchange construction yields a finite low-energy source selection theorem. For the identity-spin transporter, on a connected balanced bipartite lifted graph with the previously established maximal-spin singlet ground state, the static collective-spin susceptibility is strictly sign-staggered, has precisely the homogeneous spatial null direction, and has a simple maximal spatial eigenvalue. Under the normalized local spin trace norm its maximizer is a staggered positive-amplitude profile, obtained from the Hamiltonian rather than prescribed as a probe. The result transfers to the full finite projected Hamiltonian at sufficiently small hopping. An independent exact spin-2 dimer and four-node calculation give leading eigenvalues $8$ and $40/3$ in exchange units. Extending the exchange calculation to the archived nontrivial spin transporter exposes an exact obstruction: a ten-edge loop in the regular 600-cell lift has purely imaginary quaternion holonomy, hence a rotation by $\pi$ in $SO(3)$. The original transporter cannot be removed by local spin frames on that graph, and the identity-spin selection theorem cannot be imported unchanged. Past GR and Standard Model reconstructions are reconciled without identifying spin with weak isospin or assuming a physical metric, coupling or source norm.
+
+\section{Prior results recovered and scope}
+The reference is the canonical FM.18 fixed-number Hamiltonian on the exact physical gauge projection. The finite identity-spin case of EX.03--06 has
+\begin{equation}
+\boxed{H_2=J_{\mathrm{ex}} K,\qquad
+ K=\sum_{ij\in E(\widetilde{\mathcal G})}(\mathbf S_i\cdot\mathbf S_j-4I),
+ \quad J_{\mathrm{ex}}=\frac{a^2}{4}
+ \left(\frac1U+\frac3{U+\kappa}\right)>0.}\label{ms:exchange}
+\end{equation}
+Here the orbit graph has $6N$ nodes, $\mathbf S_i$ sums four microscopic spins and $a$ is the hopping energy, not lattice spacing. The EX.05--14 theorem gives the unique spin-singlet ground state in the physical atomic sector, maximal local spin $s=2$, on the five tested connected balanced bipartite covers. We use that archived finite theorem as an antecedent. The new calculations independently reconstruct the graph bipartitions but do not diagonalize the macroscopic many-body Hamiltonians. The $s=2$ representation on a flag orbit is microscopic spin, not a graviton.
+
+The earlier reconstruction monograph (Dec. 19, sections R and SM, source lines 221--340 and 386--450) derives Einstein variation and Friedmann reduction from specified geometry, and chiral hypercharges, anomalies and Yukawa terms from specified representations. Its abstract explicitly leaves dimension, common characteristic cone, physical state and representation unforced. The GRSM conditional reconstruction and map maintain distinct gates for these inputs. The previous common-quaternion fluctuation supplies one common doublet, whereas independent $q,\ell$ doublets enlarge the source space. The archived renormalized selection proof gives an endpoint comparison in a specified auxiliary determinant, not a microscopic matching coefficient. The reconciled geometry/fields manuscript reports the numerical pair-source contact splitting $\Delta_{ST}=0.0738332745840107$ at $U=\kappa=1,a=0.3$, with the complementary Schur correction CAL.446. The positivity of a contact compression alone is not its full excitation spectrum.
+
+In the gravity path the archived seven-resource model has an exact rank-six metric tangent and a $2/25$ directional band separation in a selected state, but no spatial-diffeomorphism null directions and no spatial dispersion in its product refinement. The emergence-of-gravity manuscript derives a Schur-reduced inverse response and conditional tensor roots, not dynamical metric selection. The cosmology manuscript derives a Friedmann-like pair for a candidate volume/clock, not an Einstein physical volume operator. These results do not identify the seven-resource system with FM.18. The separate CAL geometry response and spin-connection reconstruction (CAL.524,529,554,557,564--568) concern actual transport on assumed spherical geometry and cannot be added as independent energy terms without a joint action.
+
+\section{Static susceptibility: exact source architecture}
+Let $|0\rangle$ be the unique singlet for $K$ in the physical atomic sector and $\epsilon_0$ its energy. Write $R_K=(K-\epsilon_0)^{-1}_{0^\perp}$, extended by zero on the vacuum. This inverse is well defined at fixed finite size. The spin source $O_f=\sum_i f_i S_i^z$ is gauge invariant and number preserving. It preserves every local $S_i^2$, so when applied to the maximal-spin vacuum it lies in the spin-2 product sector. The spin-2 orbit representation has trivial $V_4$ character by EX.05; no additional Gauss restriction acts on this entire product sector. Differentiation of the simple ground energy of $J_{\rm ex}K-\sum_i h_i S_i^z$ gives
+\begin{equation}
+\boxed{\begin{aligned}
+ E(\mathbf h)&=E(0)-\tfrac12\mathbf h^T\chi\mathbf h+O(\|\mathbf h\|^3),\\
+ J_{\rm ex}\chi_{ij}&=\widehat\chi_{ij}
+ =2\langle0|S_i^z R_K S_j^z|0\rangle
+ =\langle0|S_i^- R_K S_j^+|0\rangle .
+\end{aligned}}\label{ms:response}
+\end{equation}
+The energy expansion follows from first-order perturbation of the vacuum, with $\langle0|S_i^z|0\rangle=0$. The second equality follows by global spin-rotation invariance of $K,R_K,|0\rangle$; the two transverse components have equal contractions and cross components vanish. All quantities here are real in the standard $S^z$ basis.
+
+Let $\eta_i=+1$ on the first bipartition and $-1$ on the second. The unitary $M=\prod_{\eta_i=-1}e^{i\pi S_i^z}$ changes $S_i^\pm$ to $\eta_i S_i^\pm$ and leaves $S_i^z$ unchanged. In each sector of fixed total $S^z$, all off-diagonal matrix entries of $MKM^\dagger$ are nonpositive. Its spin transfer graph is connected: the edge operation moves one unit of occupation $n_i=m_i+2\in\{0,\ldots,4\}$ to a neighboring nonfull vertex. On a connected graph any two bounded occupation configurations with the same total are linked by such moves. One proof transports units from surplus to deficit along a path; vacancies can be moved backwards along the path, preserving the intermediate site occupations after the unit passes. Repeating reduces the distance to the target. Thus in the zero-magnetization sector the simple ground vector $M|0\rangle$ has strictly positive coordinates by Perron--Frobenius. In the magnetization-one sector, $M(K-\epsilon_0)M^\dagger$ is positive definite (the vacuum singlet is unique), with nonpositive off-diagonals and irreducible transfer matrix. Its inverse is strictly positive entrywise: choose a real scalar $c$ large enough that $cI-M(K-\epsilon_0)M^\dagger$ is nonnegative and irreducible; then its exponential at positive time is strictly positive. Integrating the exponential of the negative positive-definite operator gives the inverse. Each vector $S_i^+M|0\rangle$ has nonnegative entries and is nonzero. Therefore the transverse representation in MS.02 proves
+\begin{equation}
+\boxed{\eta_i\eta_j\widehat\chi_{ij}>0
+\quad\text{for every }i,j\text{ in a connected cover}.}\label{ms:sign}
+\end{equation}
+This is an all-distance, zero-temperature result in the finite identity-spin model. It does not supply uniform decay, a critical exponent or an infinite-volume order parameter.
+
+The susceptibility is a Gram matrix in the inverse-energy inner product, hence positive semidefinite. Since the vacuum is a singlet, $\sum_i S_i^z|0\rangle=0$. Conversely if $O_f|0\rangle=0$, every magnetization-zero product configuration has nonzero vacuum coefficient after the Marshall rotation. The configuration $m_i=1,m_j=-1$, all other $m_k=0$, forces $f_i=f_j$. Thus
+\begin{equation}
+\boxed{\widehat\chi\succeq0,\qquad
+ \ker\widehat\chi=\operatorname{span}\{\mathbf1\},\qquad
+ \operatorname{rank}\widehat\chi=6N-1.}\label{ms:kernel}
+\end{equation}
+The rank formula uses $6N$ connected orbit nodes; the same proof applies with any connected finite node count. The absence of a uniform susceptibility is not spontaneous breaking of the microscopic spin symmetry.
+
+\section{What is uniquely selected, and under which norm}
+The normalized trace of $S_i^z S_j^z$ on the maximal-spin product space is $2\delta_{ij}$, since $s(s+1)/3=2$ and each spin has zero trace. For local spin sources of fixed microscopic trace norm, the susceptibility Rayleigh maximum is thus equivalent to $\|\mathbf f\|_2=1$. Let $D_\eta=\mathrm{diag}(\eta_i)$. By MS.03 the real symmetric matrix $D_\eta\widehat\chi D_\eta$ is strictly positive entrywise. Its largest eigenvalue $\lambda_1$ is simple and has a strictly positive normalized eigenvector $\mathbf v$. Consequently
+\begin{equation}
+\boxed{\max_{\|\mathbf f\|_2=1}\mathbf f^T\widehat\chi\mathbf f
+ =\lambda_1,\qquad
+ \mathbf f_*=\pm D_\eta\mathbf v,\quad v_i>0.}\label{ms:select}
+\end{equation}
+The uniform vector is a null direction and $\mathbf f_*\perp\mathbf1$. The amplitudes need not be equal on a nontransitive graph. For simultaneous spatial and spin directions the susceptibility is $\widehat\chi\otimes I_3$ by global spin symmetry; the spatial profile is unique up to overall sign but the direction in spin space is not selected.
+
+The criterion is derived response maximization at fixed source norm, not autonomous vacuum selection. For example, a classical source with energy cost $\frac12\mathbf h^T B\mathbf h$ becomes unstable only when the Hessian $B-\chi$ has a negative direction; the source cost $B$ must come from actual dynamics. Nothing in the electronic Hamiltonian alone supplies that classical-source action. The physical normalization obstruction can be stated exactly. On the quotient $\mathbf1^\perp$ let $C=\widehat\chi|_{\mathbf1^\perp}>0$. Given any nonzero candidate $\mathbf f_0$ in that quotient, put $\mathbf w=C^{1/2}\mathbf f_0/\|C^{1/2}\mathbf f_0\|$ and choose a norm with $0<\varepsilon<1$,
+\begin{equation}
+\boxed{G=C^{1/2}(I-\varepsilon\mathbf w\mathbf w^T)C^{1/2}>0,
+\quad
+\underset{\mathbf f^TG\mathbf f=1}{\arg\max}
+\,\mathbf f^TC\mathbf f
+ =\operatorname{span}(\mathbf f_0)\cap\{\mathbf f^TG\mathbf f=1\}.}\label{ms:metric}
+\end{equation}
+Indeed in $C^{1/2}\mathbf f$ coordinates the denominator is smaller by factor $1-\varepsilon$ on $\mathbf w$ alone. This constructs an arbitrary preferred quotient ray if norms are freely chosen. Coordinate changes transform both $C$ and $G$ by congruence and preserve the generalized eigenvalues; independently changing $G$ is not a coordinate change. The local trace norm in MS.05 is natural and explicitly specified, but has not been derived to equal the physical scalar kinetic metric. This same distinction matters for the earlier rank-six gravity tangent and tensor residues.
+
+\section{Strong-coupling transfer to FM.18}
+Let $H(a)=H_0+aT$ on the whole finite physical number sector, $P$ the isolated zero-energy atomic band, and assume $U,\kappa>0$ fixed so the positive complementary gap is nonzero. Shift the atomic reference energy to zero. The spectral projection $P(a)$ onto the perturbed atomic band exists analytically for sufficiently small $a$, by the resolvent contour and finite-dimensional norm convergence. A unitary $W(a)$ maps $P$ to $P(a)$ with $W(0)=I$ and $W(a)=I+O(a)$; for instance the polar factor of $P(a)P+(I-P(a))(I-P)$ works near zero. The rotated low block is $a^2 P[-TQ(QH_0Q)^{-1}QT]P+O(a^3)$, by differentiating the block-diagonalization equation and using $PTP=0$. FM.34--35 and EX.06 identify this coefficient as $J_{\rm ex}K$. Thus the scaled finite block $W(a)^\dagger H(a)W(a)/J_{\rm ex}$ restricted to $P$ converges in norm to $K$. The unique ground projection and all inverse gaps within the complement of that ground projection converge after this scaling. The high block has gap bounded away from zero, so its contribution to the scaled reduced inverse vanishes. Gauge-preserving collective spin operators are bounded, and the rotated source matrices converge to the atomic projections. This gives
+\begin{equation}
+\boxed{\lim_{a\to0,\;a\ne0}J_{\rm ex}(a)\,
+ \chi^{\rm full}_{ij}(a)=\widehat\chi_{ij}.}\label{ms:transfer}
+\end{equation}
+Here $\chi^{\rm full}$ is the zero-temperature response of the full projected Hamiltonian, not a thermal trace at fixed $\beta$. The full unique ground state is a singlet because global spin rotations commute with the identity-spin Hamiltonian and the ground representation is one-dimensional. Since the finite matrix in MS.03 has finitely many strictly positive signed entries, all persist for sufficiently small nonzero $a$ (possibly graph-dependent). Its top spatial mode also remains simple. The homogeneous susceptibility is exactly zero while the ground remains a singlet; all other response eigenvalues are positive for sufficiently small $a$ by continuity and MS.04. No uniform small-hopping threshold is obtained along the five refinements.
+
+In the two-source energy expansion the cross term is $-\chi_{ij}jk\,\mathbf u\cdot\mathbf v$. With $s=(1-\mathbf u\cdot\mathbf v)/2$, positive infinitesimal weights $j,k$, and opposite sublattices, the coefficient of $s$ is $2jk\chi_{ij}<0$; this agrees with the independent-source high-temperature sign for adjacent orbits in OR.08. The shared homogeneous source instead has zero ground-state response below the first level crossing, even though its finite-temperature alignment slope is positive (ES.04). The two regimes are distinct. If an independent physical scalar dictionary supplies $\delta=G_{\rm ew}r_qr_\ell s$ and $V_{\rm phys}$ with energy and time calibrated, the corresponding term in the static matching slope would be
+\begin{equation}
+\boxed{c_{R,\mathrm{spin}}^{\rm conditional}
+ =\frac{2jk\,\chi^{\rm full}_{ij}}{V_{\rm phys}G_{\rm ew}r_qr_\ell}.}\label{ms:matching}
+\end{equation}
+This is only the infinitesimal-source quadratic contribution, not the complete renormalized scalar potential, nor a measured or independently derived $c_R$. The archived matching coefficient remains needed.
+
+\section{Returning to the original nontrivial transporter}
+The original hopping is not just the identity-spin benchmark. In CAL.524--529, for unit sphere circumcenters $p_x,p_y$ its full spin factor is the $SU(2)$ representation of the unit quaternion $V_{yx}=\overline p_y(p_x-p_y)/|p_x-p_y|$. This is distinct from the separated Levi-Civita spin factor. Let $R_{yx}=\operatorname{Ad} V_{yx}\in SO(3)$, with the convention that it transports a spin vector from $x$ to $y$. For a single edge, rotate the electron spin frame at the target by $V_{yx}^\dagger$; the atomic onsite costs, gauge projector and link Fourier weights are unaffected. The identity-spin exchange derivation on that edge therefore conjugates exactly. At second order only pairs of hops on the same bond can repair the occupation defects in the atomic band. Applying the single-edge result to every bond yields
+\begin{equation}
+\boxed{H_2^{V}=J_{\mathrm{ex}}\sum_{(i,j)\in E(\widetilde{\mathcal G})}
+ \big(\mathbf S_j\cdot R_{ji}\mathbf S_i-4I\big).}\label{ms:rotated}
+\end{equation}
+The direction convention is fixed by the spin-vector transformation of $V_{yx}$. The coefficient is the same virtual-energy factor because spin rotations do not affect $U,\kappa$. This is an exact second-order operator, not an exact all-orders spin Hamiltonian.
+
+Under independently rotated microscopic orbit frames $r_i\in SO(3)$, the edge matrix becomes $r_j R_{ji}r_i^{-1}$. All edges can be transformed to identity if and only if all closed lifted-loop holonomies are identity. Necessity follows by telescoping the frame rotations. For sufficiency, choose one frame at a root, transport it along a spanning tree and use the closed-cycle condition on every non-tree edge. This is the ordinary flatness criterion on a connected graph; central $SU(2)$ signs do not affect the exchange operator.
+
+We computed a counterexample to that condition for the actual full hopping transporter on the regular 600-cell. Use the exact integer field $\mathbb Z[\phi]$, $\phi^2=\phi+1$ and the vertex ordering of \texttt{geometry\_base.py}. For an equilateral tetrahedron, the normalized circumcenter equals its normalized vertex sum. All tetrahedral sums $c_x$ have the same norm, so $\overline c_y(c_x-c_y)$ is proportional by a strictly positive real scalar to $V_{yx}$. Products can be computed with no square roots, suppressing positive scalar denominators. With the orbit numbering of \texttt{exchange\_certificate.py}, the zero-based lifted loop is
+\[
+(1,25,12,18,6,0,900,121,213,45,1).
+\]
+Every edge and closure is checked exactly in the reconstructed cover. The base walk is
+\[(0,4,2,3,1,0,150,20,35,7,0).\]
+Multiplying the ten quaternions in travel order, suppressing positive real integer factors, gives
+\begin{equation}
+\boxed{\begin{aligned}
+ Q_{\gamma}&\ \propto\
+ -(4181+6765\phi)\,\mathrm i-(6765+10946\phi)\,\mathrm j\\
+ &\hspace{16mm}-(2584+4181\phi)\,\mathrm k,\quad
+ \Re Q_\gamma=0,\quad \operatorname{Ad}Q_\gamma\ne I .
+\end{aligned}}\label{ms:holonomy}
+\end{equation}
+The displayed quaternion is not unit-normalized; its imaginary part is nonzero and its normalized real part is exactly zero. The corresponding $SO(3)$ rotation angle is $\pi$, since conjugation by a unit purely imaginary quaternion rotates orthogonal vectors by $\pi$. Holonomy is invariant up to conjugation under local frames. Hence flat-frame reduction to EX.06 fails on the original 600-cell transporter, despite bipartiteness of the orbit cover. This does not prove that the rotated exchange cannot have a preferred source pattern by another mechanism or another basis. Nor does it determine the holonomy on every connected-sum geometry. It identifies the exact next physical obstacle rather than silently replacing the original transporter by identity.
+
+\section{Exact checks and implications for GR and SM}
+Independent rational calculations construct magnetization-zero and magnetization-one matrices using a polynomial spin basis with $S^\pm|m\rangle=(2\mp m)|m\pm1\rangle$ and Gram weight $\binom4{2+m}^{-1}$. The ground state for each complete balanced bipartite graph $K_{k,k}$, $k=1,2$, is the singlet of two maximal sublattice spins $2k$ because $K$ without its constant is $\frac12[S_{\rm tot}^2-S_A^2-S_B^2]$. The certificate solves the exact inverse matrix on magnetization one, including its Gram metric. For the dimer and square the results are
+\begin{equation}
+\boxed{\begin{aligned}
+ \widehat\chi_{K_{1,1}}&=\begin{pmatrix}4&-4\\-4&4\end{pmatrix},
+ &\operatorname{spec}&=(8,0),\\
+ \widehat\chi_{K_{2,2}}&=\frac1{15}
+ \begin{pmatrix}52&48&-50&-50\\48&52&-50&-50\\
+ -50&-50&52&48\\-50&-50&48&52\end{pmatrix},
+ &\operatorname{spec}&=(40/3,4/15,4/15,0).
+\end{aligned}}\label{ms:examples}
+\end{equation}
+For the archived two-cell six-orbit second-order model the ground state is a product of six dimer singlets (each has trivial character) and the response is six copies of the first matrix, with sixfold maximal spatial degeneracy. This illustrates why the connectedness hypothesis of MS.05 matters. The two-cell dimer coefficient is not the full nonzero-hopping pair-contact numerical value.
+
+The certificate executes 333,905 exact assertions, overwhelmingly edge-by-edge bipartition checks on the five actual covers, plus exact rational linear solves on the two small systems and the exact geometric holonomy comparison. No large spin spectrum was computed. The five lifted graph sizes are 3,600; 7,188; 14,364; 28,716 and 57,420, with equal bipartitions. No new Lean kernel check is claimed. The older renormalized-selection Lean log is retained as evidence of its own arithmetic and dephasing theorems, not this proof.
+
+The recovered GR reconstruction requires both the constrained Hessian $K_{qq}-K_{qb}K_{bb}^{-1}K_{bq}$ and its physical metric normalization, not just nonzero response. The recovered SM construction similarly requires the physical representation and canonical kinetic normalization. The new rotated exchange connects the geometry-dependent spin frames to the electronic response without identifying them with the weak $SU(2)$ gauge field. In the nonflat system the source tensor must be evaluated as a frame-covariant operator, with all spin directions and exact ground-state multiplet resolved before any comparison. A positive static susceptibility alone cannot imply a relativistic characteristic cone, massless tensor pole or Higgs vacuum.
+
+The next proof obligation is to compute the actual covariant rotated-exchange response on increasing lifted subgraphs with rigorous finite gap/resolvent enclosures, then establish bounds that survive refinement. GRSM.B02, B03, B04, B15, B22 and B24 advance at the finite or obstruction level; B06--10 and B11--20 are not closed. The original full SM and GR conditional reconstruction is preserved. No physical $c_R$, Newton constant, gauge coupling, Lorentzian metric or spontaneous vacuum selection has been derived here.
+\end{document}
