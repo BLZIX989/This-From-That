@@ -1,0 +1,422 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.82in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,tabularx,array,longtable,graphicx,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}
+\definecolor{teal}{HTML}{1D7874}
+\definecolor{muted}{HTML}{516371}
+\definecolor{red}{HTML}{912E35}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily THIS FROM THAT}\fancyhead[R]{\small\sffamily COSMO-019--021}
+\fancyfoot[C]{\small\thepage}\setlength\headheight{15pt}
+\setlength\parindent{0pt}\setlength\parskip{5pt}
+\setlength\emergencystretch{3em}
+\renewcommand{\arraystretch}{1.17}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\renewcommand{\theequation}{VX.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\begin{document}
+\begin{center}
+{\color{red}\sffamily\small RESEARCH CHECKPOINT $\cdot$ 30 DECEMBER 2026}\par
+\vspace{12pt}
+{\huge\bfseries\color{navy} This From That}\par
+\vspace{8pt}
+{\LARGE\bfseries The Discrete--Continuum Voxel Program}\par
+\vspace{5pt}
+{\large Exact fourth-order non-Abelian spectral reconstruction,\par
+connected bulk dynamics and the path to a common effective theory}\par
+\vspace{8pt}
+Keith Blaze \quad $\vert$ \quad TFT-COSMO-019--021
+\end{center}
+\begin{abstract}
+We reconcile the current repository and the supplied COSMO-013--018 ledger. For the specified open cubic $SU(2)$ Hamiltonian, the three outstanding symmetry-resolved inverse spectral moments are computed by exact Haar harmonic projection, without a spin cutoff. This verifies the previously provisional two-face coefficients, corrects the $E_g$ unsubtracted second-order coefficient and completes the canonical fourth-order cube operator. An embedded-cluster calculation gives the fourth-order infinite cubic stencil, its zero-momentum coefficient and long-wavelength stiffness. A two-cell direct calculation independently checks all 121 entries of the cluster assembly. A form comparison locates the minimum of the truncated bulk symbol in a stated coupling interval. Exact source moments and a rank-three metric-probe obstruction sharpen the spectral and gravitational interfaces. None of these results establishes a volume-uniform all-order gap, continuum Yang--Mills existence, a dynamical metric, or equivalence to the archived electronic action. A staged research program makes these remaining obligations executable.
+\end{abstract}
+
+\begin{center}
+\fbox{\begin{minipage}{.92\linewidth}
+\textbf{New result: dimensionless bulk spectral branch, through fourth order}
+\[
+\boxed{\begin{aligned}
+d^{[4]}(\gamma,\mathbf q)={}&3-\tfrac{71}{105}\gamma^2
+-\tfrac{12097402853}{3972969000}\gamma^4\\
+&+\left(\tfrac4{63}\gamma^2+\tfrac{2441857}{8334900}\gamma^4\right)|\mathbf q|^2
++O_{\gamma}(|\mathbf q|^4).
+\end{aligned}}
+\]
+This is a statement about the fourth-order effective plaquette operator; the $O_{\gamma}$ term denotes its momentum expansion, not an all-order coupling error bound.
+\end{minipage}}
+\end{center}
+\begingroup\small\setcounter{tocdepth}{1}\setlength{\parskip}{0pt}\makeatletter\renewcommand*\l@section{\@dottedtocline{1}{0em}{1.7em}}\makeatother\tableofcontents\endgroup
+\newpage
+\section{Repository reconciliation and evidence hierarchy}
+The frozen GitHub checkpoint is \href{https://github.com/BLZIX989/This-From-That/tree/2f61ce572a08e004fd93a4da81d368c712693534}{\texttt{2f61ce572a08e004fd93a4da81d368c712693534}} (branch main at retrieval). Its locally verified tree is \texttt{371385ce6f83c6ee1616d7b3b0a9400d30dd5949}. The repository was cloned and read, not changed. All counts below refer to tracked occurrences rather than independent proofs.
+
+\begin{tabularx}{\linewidth}{l r Y}
+\toprule
+Evidence & Count & What was actually checked\\
+\midrule
+Tracked paths & 360 & Bytes, SHA-256 and Git blob hashes recorded.\\
+PDF files & 44 & All extracted; 583 pages; title and first-page text indexed.\\
+CSV files & 48 & All parsed; 48,422 data-row occurrences, zero width mismatches.\\
+ZIP archives & 34 & All CRC checks passed; 460 file member occurrences hashed.\\
+Archive-only material & 63 & PDF/CSV occurrences inside archives including two nested ZIPs; all parsed/extracted, 55 unique PDF/CSV byte contents.\\
+Duplicate groups & 38 & Identical tracked byte groups; 214 top-level member occurrences match tracked bytes.\\
+Lean sources & 21 & Existing versions preserved; 15 archived checked versions; no new kernel run.\\
+Python rechecks & 12 & All selected default/exact scripts succeeded; 11 output JSONs matched byte-for-byte, Bridge 005 exact sections matched with optional numerics omitted.\\
+\bottomrule
+\end{tabularx}
+\medskip
+
+The repository's own integrity program succeeded: 147 active migration occurrences, 35 direct origins of 21 distinct Lean versions and 62 computational sources with 62 archive origins. Its register crosswalk routes 5,540 records to 26 active GRSM obligations; repeated rows and raw equation strings are not independent theorems. The ZIP member manifest retains duplicate and distinct versions. The supplied nine current-chat attachments are indexed separately by hash and included in the package. The newest attached consolidated PDF is COSMO-013--018; the newest COSMO PDF actually in the tracked repository is COSMO-006. BRIDGE-009 is a root PDF, BRIDGE-010 and 011 are root ZIPs, and the README reports BRIDGE-012 and proposes 013 without importing every recent paper. The distinction matters.
+
+\subsection{Architecture and crosswalk}
+Always keep the original chain:
+\[
+\begin{gathered}\text{configurations}\to\text{admissible transformations}\to\text{interactions}\\\Downarrow\\\text{constrained operators}\to\text{connected responses}\to\text{physical dynamics}.\end{gathered}
+\]
+The three levels are mathematical theorem, microscopic derivation and independent physical identification. The companion \texttt{claim\_crosswalk.csv} preserves original anchors, source paths and missing dependencies.
+
+\begin{tabularx}{\linewidth}{p{.22\linewidth}YY}
+\toprule
+Lineage & What the documents establish & Unresolved interface\\
+\midrule
+FM.01--36, B.1--43, C36 & Finite gauge and chain structures, exact projected benchmarks, current and exchange identities. & Residual $V_4$, untwisted C36 and continuous $SU(2)$ are distinct models. No identification by naming them gauge theories.\\
+C00--22; spectral foundation & Positive spectral measures, inverse moments, dense-probe threshold reconstruction under hypotheses; archived Lean checks. & Physical probes and continuum state; the cube measures below are a concrete instance.\\
+CAL.343, 387--389, 464--486 & Conditional regular geometry, atomic seam penalty; competing short-cycle and curvature signs. & A unique refining geometry and positive curvature selection do not follow.\\
+BRIDGE-002--004 & Finite gauge-dressed current; auxiliary scalar alignment and mixed response. & Actual electronic doublet and common current map; $c_R$ not derived physically.\\
+BRIDGE-005--008 & Finite electronic source selection/obstruction, orbit locality, nonflat spin transport; rank and normalization issues. & Full flag-lift response; no unqualified extension of isolated loop ray.\\
+BRIDGE-009--013 & Quantum/geometric comparison, soft-mode criteria, finite spin-2 response and conditional decoupling. & Ten-site pole discrepancy; source variance and scaling; no many-body gap from geometric floor alone.\\
+COSMO-006--018 & Acoustic/Simon model distinction; voxel quantum spectra, second-order propagation and exact cube-surface amplitudes. & Prior three inverse moments and pair verification now resolved; full gap and metric dynamics remain open.\\
+\bottomrule
+\end{tabularx}
+
+The old archived spin-2 pole at 60 Lanczos steps is $0.07568453334115684$ in exchange units (BRIDGE-011), with the reported infrared fraction $0.99899717$; this is a finite numerical source result, not the verified floor of the voxel Hamiltonian. The README's ten-site discrepancy with its external benchmark remains open. In particular, the new Yang--Mills calculation neither resolves it nor uses it as a fitting input.
+
+\section{Microscopic specification and canonical perturbation}
+On the oriented open cubical graph $\Gamma$ with distinct edges and elementary faces counted once, take normalized Haar measure and gauge transformations at every vertex:
+\begin{equation}
+\begin{aligned}
+\mathcal H_\Gamma&=L^2(SU(2)^{N_e},d\mu_H)^{SU(2)^{N_v}},\\
+H_{\rm phys}&=\frac{g^2}{2a}\big[T+\gamma\sum_p(2-W_p)\big],
+\quad T=\sum_e(-\Delta_e),\quad W_p=\Tr U_p,\quad\gamma=4/g^4 .
+\end{aligned}
+\end{equation}
+Here $\hbar=c=1$ unless restored explicitly, and $-\Delta_e$ has eigenvalue $j(j+1)$. We work with $\widehat H=T-M(\boldsymbol\gamma)$, $M(\boldsymbol\gamma)=\sum_p\gamma_pW_p$; the removed scalar does not affect gaps. The chain boundary identities $\partial_1\partial_2=\partial_2\partial_3=0$ hold independently of dynamics. A cube has $(N_v,N_e,N_p,N_c)=(8,12,6,1)$ and cycle rank five. An open $n^3$ box has $((n+1)^3,3n(n+1)^2,3n^2(n+1),n^3)$.
+
+At zero magnetic coupling, the unique electric vacuum is constant. Nontrivial gauge-invariant spin supports have no degree-one vertices. The smallest support is a square, four spin-$1/2$ edges, with energy three. Any other support has at least six edges, or is a square with spin at least one. Thus the energy-three space $P_1$ is the span of the normalized face characters, and its next electric energy is at least $9/2$. The kinetic operator on the finite product of compact group manifolds has compact resolvent; the bounded real potential preserves this property. Positivity improvement on the connected configuration space implies a unique ground state, gauge invariant by symmetry. A finite-volume positive gap follows, not a uniform lower bound.
+
+Write $M=\sum_pW_p$ in the uniform case, $R=Q_1(3-T)^{-1}Q_1$ and $Q_1=I-P_1$. Conjugating by center flips on edge variables gives selection by mod-two boundary. The canonical Hermitian effective coefficients are
+\begin{equation}
+\begin{aligned}
+B_2&=P_1MRMP_1,&D_2&=P_1MR^2MP_1,\\
+H_4&=P_1MRMRMRMP_1-\tfrac12\{D_2,B_2\}.
+\end{aligned}
+\end{equation}
+We use the same effective-isometry convention as COSMO-014--018. Odd total powers vanish on the plaquette band by center reversal; on the open cubic complex the boundary of any closed face chain has even face count. For a normalized sector vector $\psi$, put $\alpha=RM\psi$ and $\beta=Q_1M\alpha$, so
+\begin{equation}
+h_{4,\psi}=\langle\beta,R\beta\rangle-h_{2,\psi}\norm{\alpha}^2.
+\end{equation}
+This holds for simultaneous $B_2,D_2$ eigenvectors, as in the cube symmetry decomposition. The connected fourth-order coefficient subtracts the vacuum coefficient $E_0^{(4)}=5N_p/216-2N_{\rm adj}/1053$.
+
+\section{Exact Haar algorithm: no spin cutoff}
+The new evaluation does not build a truncated representation basis. Each term in $M\alpha$ is a product of Wilson loops, with at most three fundamental matrices on any edge. For adjacent faces the shared-edge singlet is $L_{pq}=\tfrac12W_{p\triangle q}$, where the symmetric difference is the six-edge union loop; $H_{pq}=W_pW_q-L_{pq}$ is the triplet part. The first-insertion column is
+\begin{align}
+\alpha_p={}&\frac{8}{15}-\frac15W_p^2
+-\sum_{q\sim p}\left(\frac27W_pW_q+\frac4{21}W_{p\triangle q}\right)
+-\sum_{q\not\sim p,\ q\ne p}\frac13W_pW_q .
+\end{align}
+This follows from resolvent denominators $3, -5, -3/2,-7/2,-3$ for the vacuum, spin-one self-channel, adjacent singlet/triplet and disjoint pairs, respectively. The nonuniform column simply multiplies each term involving $W_q$ by $\gamma_q$.
+
+For each edge $U=q_0I+i\sum_{a=1}^3q_a\sigma_a$ with $q\in S^3$. Independent Haar moments are rational:
+\begin{equation}
+\int_{S^3}\prod_{i=0}^3q_i^{2k_i}\,d\mu
+=\frac{\prod_i(2k_i-1)!!}{4\cdot6\cdots(4+2\sum_i k_i-2)},
+\end{equation}
+with the zero-degree product one and odd-coordinate moments zero. The degree-$n$ spherical harmonics have electric eigenvalue $n(n+2)/4$. The only lower projections required are
+\begin{equation}
+\Pi_0(q_iq_j)=\frac{\delta_{ij}}4,\qquad
+\Pi_1(q_iq_jq_k)=\frac{\delta_{ij}q_k+\delta_{ik}q_j+\delta_{jk}q_i}{6}.
+\end{equation}
+Subtract these from the homogeneous degree two and three monomials to get the upper harmonics. For a pair of products of loops $f,g$, local spin projectors commute; assign degree $h_e$ per edge and contract
+\[
+\langle f,\Pi_{\mathbf h}g\rangle=\int f\,\prod_e\Pi_{h_e}g\,d\mu,
+\qquad E(\mathbf h)=\tfrac14\sum_e h_e(h_e+2).
+\]
+Opposite edge-center parities give zero. Each remaining contraction is a finite tensor network of two-index Wilson trace matrices and rational quaternion moments. Matrix transforms use exactly representable small Gaussian integers; the script contracts scaled integer tensors with conservative overflow tests and falls back to arbitrary-precision Python integers. Denominators and final sums are exact \texttt{Fraction} values. This is a finite coefficient calculation in the full Hilbert space, not numerical quadrature or a representation-cutoff extrapolation.
+
+Checks include weights $(1/4,3/4)$ at energies $(9/2,13/2)$ of an adjacent pair, the six-face integral $1/16$, the archived first-insertion norms, and removed $E=3$ weights $h_2^2$.
+
+\section{COSMO-019: complete fourth-order cube}
+For faces $(x+,x-,y+,y-,z+,z-)$ the cubic representation decomposes $A_{1g}\oplus T_{1u}\oplus E_g$, of dimensions $1,3,2$. Let $A$ be edge-sharing adjacency and $O$ the opposite-face involution. Their eigenvalue pairs are $(4,1),(0,-1),(-2,1)$. The previous second-order result is
+\[
+K_2=\tfrac{29}{105}I-\tfrac1{21}A,
+\qquad E_0^{(2)}=-2.
+\]
+\textbf{Correction to COSMO-018:} $h_{2,E}=13/35-2=-57/35$, not $-23/15$. The removed spectral weight is $3249/1225$, exactly the square of $-57/35$. The other two values $-67/35,-181/105$ agree.
+
+Define $w_\sigma(E)=\norm{P_E\beta_\sigma}^2$. The computed weights above three are nonnegative; no omitted higher spin can appear at this insertion order. Listing the finite spectrum explicitly makes the inverse moments independently auditable.
+\begin{center}
+\small
+\begin{tabular}{r r r r}
+\toprule
+$E$ & $w_S(E)$ & $w_O(E)$ & $w_E(E)$\\
+\midrule
+$9/2$&$8/3$&0&0\\
+6&$25/9$&0&$1/36$\\
+8&$243/49$&$116/147$&$73/49$\\
+$17/2$&$676/147$&$236/147$&$16/147$\\
+9&$8836/3675$&$4516/3675$&$2356/3675$\\
+10&$361/98$&$18/49$&$127/98$\\
+$21/2$&$72/49$&$24/49$&0\\
+11&$169/225$&$1/25$&$169/225$\\
+12&$1944/1225$&$3112/3675$&$584/1225$\\
+15&$1/25$&$1/25$&$1/25$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Consequently the formerly missing inverse moments are
+\begin{equation}
+\boxed{\begin{aligned}
+r_S&=-\frac{120780061}{20374200},&
+r_O&=-\frac{17822041}{20374200},&
+r_E&=-\frac{15671431}{20374200}.
+\end{aligned}}
+\end{equation}
+Using $E_0^{(4)}=163/1404$ and $d_\sigma=\norm{\alpha_\sigma}^2$, the complete fourth-order gap results are
+\[
+c_{4,\sigma}=r_\sigma-h_{2,\sigma}d_\sigma-163/1404.
+\]
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Sector & $d_\sigma$ & $c_{4,\sigma}$ & Decimal\\
+\midrule
+$A_{1g}$ & $25441/11025$ & $-2154448411/1324323000$ & $-1.62683002$\\
+$T_{1u}$ & $8041/11025$ & $117606403/441441000$ & $0.26641477$\\
+$E_g$ & $6691/11025$ & $19503917/189189000$ & $0.10309224$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The fixed-cube band has canonical form
+\begin{equation}
+\boxed{K=3I+\gamma^2\left(\frac{29}{105}I-\frac{A}{21}\right)+
+\gamma^4\left(-\frac{19593713}{189189000}I-
+\frac{178009}{617400}A-\frac{17132}{46305}O\right)+O(\gamma^6).}
+\end{equation}
+The exact coefficients are reconstructed from $(s,o,e)=(a+4b+c,a-c,a-2b+c)$. The leading symmetric branch at sufficiently small $\gamma$ is the lowest. At $\gamma=1/2$ its fourth-order polynomial is $2.9197516953$, not the exact spectral gap at that coupling.
+
+\subsection{Independent pair and surface reconciliation}
+The two-face operator with independent couplings is recovered by computing with $(x,y)=(1,0),(0,1),(1,1)$ and applying the monomial parity restrictions. All four provisional COSMO-014--018 coefficients are reproduced exactly:
+\[
+(a_4,b_4,c_4,t_4)=\left(-\frac{1259}{27000},-\frac{1993}{3611790},
+\frac{1357}{74088},\frac{1858}{231525}\right).
+\]
+Here the diagonal is $a_4x^4+b_4x^2y^2+c_4y^4$, the off-diagonal $t_4(x^3y+xy^3)$. This verifies the operator-level ledger, not merely its arithmetic. Coplanar and perpendicular two-face embeddings agree. The distinct complementary four-face amplitude retains the earlier exact values $\kappa_{\rm adj}=-53/216$, $\kappa_{\rm opp}=-10/27$, with trace-zero cube surface operator and signed coefficients multiplied by $\gamma^4$ only once.
+
+\section{COSMO-020: connected embedded clusters and bulk}
+The fourth-order matrix-element parity condition is
+\[
+\partial_2(p+q+r_1+r_2+r_3+r_4)=0\pmod2 .
+\]
+In the infinite simple cubical lattice, a nonempty closed finite face chain with at most six faces is the boundary of a unit cube. The smallest such boundary has six faces: closing any face requires its four edge-neighbors and at least one remaining face; equality closes their exterior boundary with the opposite face. Therefore the possible ordinary diagonal monomials involve at most two distinct active face labels, and ordinary off-diagonals are $\gamma_p^3\gamma_q$, $\gamma_p\gamma_q^3$, $\gamma_p\gamma_q\gamma_r^2$. Distinct complementary surface terms are exactly the cube exception.
+
+For external $p$, define $F_4(S)$ with active face set $S$ on the same graph. M\"obius subtraction cancels smaller supports. A disconnected collection of face loops on disjoint edge sets factorizes on the subspace generated by the electric resolvent and magnetic operators from the chosen face states; shared vertices alone do not give a shared integration variable. In disconnected components the exact perturbed one-excitation band is the direct sum of one excited component times vacuum factors. Comparing its product isometry with the canonical isometry, $P_1W$ has positive diagonal blocks to second order, and off-block overlaps at order two are symmetric products of the first-order vacuum/excited overlaps, $-\gamma_p\gamma_q/9$. Thus its polar rotation has no order-two antisymmetric part; an order-three or higher rotation does not change the order-four effective coefficient, since the leading band term is scalar. Vacuum subtraction removes the spectator vacuum energies. This establishes disconnected cancellation at this order, not an all-order connected-expansion theorem.
+
+The actual enumeration fixes a horizontal face. There are 12 adjacent faces, 62 faces within one or two adjacency steps, and 158 unordered connected triples involving the external face. Quotienting by the 16 symmetries of the fixed face yields 19 diagonal classes and 31 ordered off-diagonal classes. For each representative the full harmonic projector calculation is repeated with appropriate active sets:
+\[
+D_{p;rs}=K_{4,pp}(\{r,s\})-K_{4,pp}(\{r\})-K_{4,pp}(\{s\}),
+\quad
+U_{pq;r}=K_{4,pq}(\{p,q,r\})-K_{4,pq}(\{p,q\}).
+\]
+The zero-active diagonal is zero. Add pairs and surface monomials separately. The package contains every representative, multiplicity, rational monomial coefficient, and full row. Disconnected adjacency patterns were also tested. For a single cube, the assembly reproduces the independently calculated row. For two adjacent cubes, every one of the 121 canonical fourth-order matrix entries agrees with the direct resolvent computation.
+
+\subsection{Exact bulk row and long-wavelength coefficient}
+Let $Q=D+A$ be signless adjacency, $D=12I$ in the regular bulk, and $C_4$ be the union of the fourth-order connected terms. The coefficient of the identity is $-649057373/3972969000$. The remaining 62 row positions are classified by relative center and face orientation. The following is an aggregate of the exact row, not a fitted hopping model.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Off-diagonal class (coefficient) & Multiplicity & Value\\
+\midrule
+Coplanar nearest &4&$14408/694575$\\
+Perpendicular nearest &8&$-31649/113400$\\
+Parallel opposite across cube &2&$-17132/46305$\\
+Other distance-two links &28&$1/10290$\\
+Other distance-two links &16&$1/3430$\\
+Other distance-two links &4&$1/5145$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The detailed CSV row gives individual displacements. The CV.01--13 identifiers in the machine register are claim identifiers; VX-numbered equations are local to this manuscript. Summing the exact stencil and its squared displacement moment yields
+\begin{align}
+s_{4,\infty}&=-\frac{12097402853}{3972969000},\
+b_{4,\infty}&=-\frac16\sum_{q}C_{4,pq}|\mathbf x_q-\mathbf x_p|^2
+=\frac{2441857}{8334900},
+\end{align}
+where positions are face centers in lattice units. At zero momentum the uniform orientation vector is an eigenvector by cubic symmetry; center inversion makes the first derivative of the orientation Bloch matrix vanish. Its simple lowest branch for sufficiently small positive $\gamma$ therefore has the averaged second derivative above. With $\mathbf q=a\mathbf k$, the expression on the title page follows. The sign of the fourth-order stiffness is positive, while the rest-energy coefficient is negative. They are independent spectral observables.
+
+\subsection{A uniform bound on the truncated bulk operator}
+Write $K^{[4]}(\gamma)=3I+\gamma^2K_2+\gamma^4C_4$ on the infinite regular plaquette lattice and $\lambda_\Gamma=3-(71/105)\gamma^2+s_{4,\infty}\gamma^4$. Let $L=12I-A$ be the ordinary plaquette graph Laplacian. For any finitely supported complex amplitudes $f$, a symmetric row-constant matrix $C_4$ satisfies
+\[
+\langle f,(C_4-s_{4,\infty}I)f\rangle
+=-\tfrac12\sum_{p,q} C_{4,pq}|f_p-f_q|^2.
+\]
+Positive entries can oppose the nearest-neighbor restoring form. Their maximum at nearest distance is $w_1=14408/694575$ and at graph distance two is $w_2=1/3430$; there are no positive entries farther away. For a length-two path $p,r,q$, $|f_p-f_q|^2\le2(|f_p-f_r|^2+|f_r-f_q|^2)$. Summation over all ordered nonbacktracking length-two paths of a degree-12 graph gives a bound $4(12-1)$ times the ordered edge form. Negative entries help. It follows that
+\begin{equation}
+\boxed{
+K^{[4]}(\gamma)-\lambda_\Gamma I\succeq
+\gamma^2\left(\frac1{21}-\gamma^2\frac{23318}{694575}\right)L.}
+\end{equation}
+For $0<\gamma\le1.1909794761$ (the exact threshold is $\sqrt{694575/(21\cdot23318)}$), the bottom of this bounded translationally invariant truncated operator is $\lambda_\Gamma$. Extended constant trial functions on large boxes approach it. No assertion that the truncated bottom is positive throughout that entire interval is made; at $\gamma=1/2$ it is $2.6406444077>0$. Crucially, this is a volume-uniform form statement for the truncated effective band, not an all-order theorem for the interacting physical Hamiltonian.
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/bulk_and_scaling.pdf}
+\caption{New calculations of the fourth-order open-box lowest eigenvalues and the three branches of the bulk Bloch symbol. Dashed levels are exact bulk zero-momentum coefficients evaluated at the indicated coupling. Finite-box eigenvalues are floating-point diagnostics; no unknown higher-order remainder is plotted.}
+\end{figure}
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$n$ & Plaquette dimension & Lowest at $\gamma=1/2$ & Difference from bulk\\
+\midrule
+1&6&2.91975170&0.27910729\\
+2&36&2.77687978&0.13623537\\
+3&108&2.71652298&0.07587857\\
+4&240&2.68818344&0.04753903\\
+5&450&2.67301967&0.03237527\\
+6&756&2.66404866&0.02340426\\
+7&1176&2.65832804&0.01768364\\
+8&1728&2.65446573&0.01382132\\
+\bottomrule
+\end{tabular}
+\end{center}
+An open box modifies boundary terms, not merely samples the periodic bulk dispersion. The table suggests approach to the bulk polynomial; it does not prove absence of boundary-localized states for arbitrary geometries, uniform truncation error or continuum convergence.
+
+\section{What can and cannot be taken to the continuum}
+For fixed finite volume, let $N_p$ be the face count. $\norm{M}\le2N_p$. The isolated electric band has a contour of radius $3/4$ around energy three; the vacuum has a radius $3/2$. The Neumann resolvent argument works for
+\[
+|\gamma|<R_\Gamma:=3/(8N_p).
+\]
+For the single cube, $R=1/16$. Each cube sector has one copy of its irreducible representation in the band; symmetry keeps the associated eigenvalue analytic even for complex coupling in this disk. The vacuum-subtracted analytic branch differs from 3 by at most $9/4$ there. Cauchy coefficient estimates give, for $|\gamma|<r<R$ and after fourth order,
+\begin{equation}
+|\Delta_\sigma(\gamma)-\Delta^{[4]}_\sigma(\gamma)|
+\le\frac94\frac{(|\gamma|/r)^6}{1-(|\gamma|/r)^2}.
+\end{equation}
+This deliberately conservative bound establishes a controlled fixed-cube domain; it does not control any displayed $\gamma=1/2$ value and vanishes in usefulness as $N_p\to\infty$. The central next step is a locality-sensitive uniform remainder or a nonperturbative gap estimate, not additional digits of the polynomial.
+
+Restore a physical energy scale $J(a)>0$ and denote the dimensionless rest energy and stiffness by $d_a,b_a$. If $E_a(k)=J(a)[d_a+b_a a^2 k^2+o(a^2k^2)]$, then a finite relativistic massive dispersion at small physical momentum requires
+\begin{equation}
+\boxed{J(a)d_a\to mc_*^2,\qquad
+\frac{2J(a)^2d_ab_a a^2}{\hbar^2}\to c_*^2.}
+\end{equation}
+At a fixed positive strong-coupling floor with $J(a)\propto1/a$, mass diverges. The weak-coupling asymptotically free trajectory $g(a)\to0$ has $\gamma(a)=4/g(a)^4\to\infty$, outside the strong-coupling expansion. Neither an accidental polynomial zero nor the extrapolation of $b_a$ into this regime is valid. The target is a nontrivial continuum state from physical correlation functions, with a spectral gap in physical units and a finite normalized scale. The appropriate continuum criterion is
+\[
+\liminf_{a\downarrow0}\liminf_{L\to\infty}J(a)\Delta_{a,L}>0
+\]
+along a specified renormalization trajectory, with existence, locality and positivity established separately. See the official Jaffe--Witten problem description \cite{clay}; our regulator calculation is not a solution of it.
+
+\section{COSMO-021: spectral and geometric interfaces}
+\subsection{Positive spectral measure and source distinction}
+Transfer the archived spectral-positivity identities to the actual second-insertion source $\beta_\sigma$. With $\epsilon=E-3$, $m_k=\sum_E w_\sigma(E)\epsilon^k$,
+\[
+m_{-1}=-r_\sigma,\qquad m_{-1}^2\le m_{-2}m_0,\qquad
+\mathcal R=\frac{m_0m_2}{m_1^2}-1>0 .
+\]
+All weights and five moments for $k=-2,-1,0,1,2$ are in the exact JSON. The source support edges above three are $3/2,5,3$ in $S,O,E$ respectively. They are edges of the electric second-insertion measures, not the physical interacting ground-state gap. In all three sectors the relative spectral variance is strictly positive, since more than one positive energy has nonzero weight. Thus a common Hamiltonian produces distinct, non-degenerate source responses without identifying them as different particles.
+
+The vacuum energy as a multivariate function defines an exact static susceptibility to external plaquette couplings:
+\[
+-\partial_{\gamma_p}\partial_{\gamma_q}E_0
+=\tfrac23I+\gamma^2\left[\left(-\tfrac5{18}+\tfrac{16}{1053}\right)I+\tfrac8{1053}A\right]+O(\gamma^4)
+\]
+on a uniform cube. The order-$\gamma^2$ sector coefficients are $-163/702,-553/2106,-5/18$. This is the finite projected external-source response. It is not a stress-energy tensor or the microscopic electronic alignment coefficient $c_R$.
+
+\subsection{A rank obstruction to the metric reconstruction}
+Introduce a positive Gram matrix $g_{ij}=e_i\cdot e_j$ as a kinematic external chart. Coordinate edge squared lengths are $g_{ii}$, coordinate face squared areas are $g_{jj}g_{kk}-g_{jk}^2$ and squared volume is $\det g$. At the orthogonal unit background $g=I$, their derivatives with respect to $(g_{11},g_{22},g_{33},g_{12},g_{13},g_{23})$ are
+\[
+J=\begin{pmatrix}
+1&0&0&0&0&0\\0&1&0&0&0&0\\0&0&1&0&0&0\\
+0&1&1&0&0&0\\1&0&1&0&0&0\\1&1&0&0&0&0\\1&1&1&0&0&0
+\end{pmatrix}.
+\]
+\textbf{Exact obstruction:} rank $J=3$, and all three shear directions lie in its kernel. Therefore changing only the coordinate lengths, areas and volume does not furnish a locally invertible six-component metric source dictionary. This is a separate issue from metric positivity or constraints.
+
+A candidate full-rank kinematic probe system uses the three squared coordinate lengths and the three squared pair-diagonal lengths $\norm{e_i+e_j}^2=g_{ii}+g_{jj}+2g_{ij}$. Its Jacobian has determinant eight in the specified chart. This fixes the rank deficiency mathematically, but does not introduce extra terms into the original action or establish physical diagonal transport. The action must supply actual shear-sensitive gauge-invariant observables, the proper inner-product metric in source space, and the joint stress response. Pure $SU(2)$ on a fixed graph supplies neither a dynamical geometry nor a massless physical tensor mode by itself.
+
+\section{Target program: staged derivation and falsification gates}
+We retain the active 26-node GRSM register unchanged. The following additional stages map the voxel calculation onto it; dependency arrows indicate necessary inputs, not proof by association. Full machine-readable stages and acceptance tests are in \texttt{target\_program.csv}.
+
+\begin{tabularx}{\linewidth}{p{.13\linewidth}p{.19\linewidth}Y}
+\toprule
+Gate & Status / output & Exact acceptance test and next calculation\\
+\midrule
+S0--S2 & Done: finite perturbative certificates & Reconcile bytes; complete cube and bulk row; two-voxel direct check; form comparison and finite-volume diagnostics.\\
+S3--S4 & Open: uniform quantum control & Prove a volume-independent linked-cluster bound or local spectral stability theorem for the full electric Hamiltonian. Bound vacuum-subtracted excited complement and residual beyond order four. Independently calculate cutoff-convergent variational spectra and physical Wilson correlation residues; certify errors.\\
+S5--S6 & Open: gauge continuum & Choose $g(a)$ by a physical scale-setting prescription. Track mass, velocity, correlation length, renormalized observables, local Schwinger functions and positivity. Prove convergence, nontriviality, Euclidean invariance/locality and positive physical gap on the same trajectory.\\
+S7 & Open: original model transfer & Start from FM.18, fixed Gauss projector and original transporter. Exhibit an actual intertwiner or controlled transfer-matrix equality to the voxel effective sector, including sources. If no map exists, preserve two separate models.\\
+S8--S9 & Partial: metric chart; dynamics open & Derive independent shear-sensitive sources; compute full Hessian and physical quotient. Require Ward identities, constraint closure, two non-gauge TT polarizations, common cone and nonzero residue; derive curvature and stress coefficients from the same action.\\
+S10 & Open: matter and alignment & Derive the electronic weak doublets, chiral spectrum, anomaly cancellation and joint scalar/current derivative with contacts. Compute physical $c_R$ only after normalization and controlled matching; no substitution of an auxiliary spin probe.\\
+S11 & Open: joint identification & Establish one source functional, shared metric, gauge and stress Ward identities, GR+SM kinetic terms and interactions, independently normalized coefficients and controlled EFT errors. Validate held-out observables.\\
+\bottomrule
+\end{tabularx}
+
+\subsection{Immediate targeted next investigation: TFT-COSMO-022}
+A volume-independent remainder is the next logically necessary step. Target in the strong-coupling regime an inequality such as
+\[
+\inf\spec K_{\rm phys}(\gamma)\big|_{\Omega^\perp}
+\ge 3-\tfrac{71}{105}\gamma^2+s_{4,\infty}\gamma^4-C|\gamma|^6>0
+\]
+with $C$ and the permitted coupling window independent of volume, or a different rigorous uniform positive estimate. This displayed form is a proposed target, not derived. It presupposes comparison of the full excited space including states outside the plaquette band and appropriate boundary conditions; boundary or topological sectors must not be discarded. In finite periodic tests distinguish winding electric flux sectors from local plaquette excitations.
+
+The specific work plan:
+\begin{enumerate}
+\item Construct the relative local electric form bound and cluster resolvent estimates under a gauge-invariant projection; prove how the vacuum extensive term cancels at general order. Track cluster growth, energy denominators and recoupling norms. Do not use $\norm{M}\le2N_p$ as a uniform bound.
+\item Independently test sixth-order vacuum and band terms on connected motifs (including cube boundary and multiple plaquettes on one edge). The existing quaternion algorithm can extend to harmonic degree 4 or 5 using spherical harmonic projection; verify it on exact single-plaquette continued fractions and small-cell direct spectra.
+\item Build a rigorously controlled block-diagonal or gap-stability scheme with uniform estimates on both the low band and high complement. If the series cannot be bounded, try a different nonperturbative estimate rather than claiming the fourth-order approximation is the gap.
+\item Use a sequence of normalized dense physical probes with connected Euclidean correlators $\langle O(t)O(0)\rangle_c$ and volume-uniform decay, estimate source threshold, residue and infrared fractions; compare reconstructed spectral edge against variational bounds. Extend to a declared weak-coupling trajectory only after scale and errors are controlled.
+\end{enumerate}
+
+\subsection{End-goal target functional}
+After S7, S8 and S10 produce source dictionaries, let
+\[
+\mathcal W_{a,L}[J_g,J_A,J_H,J_\psi]=
+\log \Tr_{\mathcal H_{\rm phys}}\mathcal T
+\exp\{-\int_0^\beta H_a[J(\tau)]\,d\tau\}.
+\]
+Fix normalization and the preparation/state; use a suitable Legendre transform and physical gauge quotient. The target is controlled convergence of the resulting effective functional and derivatives to
+\[
+\Gamma_{\rm eff}[g,A,H,\psi]
+=\int d^4x\sqrt{-g}\left[
+\frac{R-2\Lambda}{16\pi G}
++\mathcal L_{\rm gauge}+\mathcal L_{\rm Higgs}
++\mathcal L_{\rm chiral\ matter}\right]+\Gamma_{\rm corrections}.
+\]
+This is the archived GRSM target, not an action derived or inserted into the voxel. The same normalized microscopic source functional must produce the tensor dispersion $\omega_{\rm TT}^2=c_*^2|\mathbf k|^2+o(k^2)$, the gauge residues and vertices, the coefficient $c_R$ and all needed Ward identities. For pure Yang--Mills, such gapless physical tensor excitations are not assumed; a separate dynamical geometry sector must be derived. The regulator must become physically irrelevant; the geometry selection counterexamples in CAL remain part of the acceptance gates.
+
+\section{Verification, reproducibility and scope}
+\textbf{Executed now.} Repository inventory and archive checks; repository integrity script; 12 selected exact/default repository reruns in disposable copies; full rational cube and pair calculations; exact connected three-face cluster enumeration; direct two-adjacent-cube comparison; exact bulk row and stiffness; numerical open-box and Bloch eigenvalues; exact source moment and metric-rank calculations. The source files and output logs are supplied, together with the compiled source document and original attachment ledger.
+
+\textbf{Not executed or proved.} A full fresh Lean kernel build; every archived simulation; exhaustive theorem-by-theorem audit of all 583 tracked PDF pages or every archive equation; nonperturbative spectrum at $\gamma=1/2$; physical continuum-limit RG; microscopic FM.18 equality to the continuous group regulator; massless tensor modes; realistic chiral matter; gravitational and electroweak normalization. The new exact results are novelty relative to the supplied research record, not a claim of precedence in the lattice-gauge literature.
+
+For reproducibility run from the package root:
+\begin{verbatim}
+python calculations/cube_resolvent.py
+python calculations/bulk_clusters.py
+python calculations/continuum_diagnostics.py
+python calculations/source_metric_tests.py
+python calculations/plot_results.py
+pdflatex TFT_COSMO_019_021_Discrete_Continuum.tex
+\end{verbatim}
+The first command uses NumPy integer tensor contraction and exact fractions; cluster and source scripts record exact coefficients. The open-box eigensolver uses SciPy and is floating point. The archival inventory scripts take a frozen repository checkout as their argument. See \texttt{README.md} for versions and verification.
+
+\begin{thebibliography}{9}
+\bibitem{repo} K. Blaze, \emph{This From That}, repository checkpoint 2f61ce5, December 30, 2026. \url{https://github.com/BLZIX989/This-From-That}.
+\bibitem{cosmo} K. Blaze, \emph{Uniform Spectral Coercivity and Quantum Confinement}, TFT-COSMO-006; and \emph{Non-Abelian Voxel Spectral Dynamics}, reconciled TFT-COSMO-013--018, supplied December 30, 2026.
+\bibitem{ks} J. Kogut and L. Susskind, Hamiltonian formulation of Wilson's lattice gauge theories, \emph{Physical Review D} 11, 395--408 (1975), \href{https://doi.org/10.1103/PhysRevD.11.395}{doi:10.1103/PhysRevD.11.395}.
+\bibitem{kato} T. Kato, \emph{Perturbation Theory for Linear Operators}, Springer, 1995.
+\bibitem{clay} A. Jaffe and E. Witten, \emph{Quantum Yang--Mills Theory}, Clay Mathematics Institute, official problem description; \url{https://www.claymath.org/millennium/yang-mills-the-maths-gap/}.
+\end{thebibliography}
+\end{document}

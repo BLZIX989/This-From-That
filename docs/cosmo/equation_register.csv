@@ -1,0 +1,14 @@
+identifier,statement,evidence,scope,dependency
+CV.01,H=T-gamma M; physical Gauss invariant Hilbert,archived and analytical,finite open cubic SU2,COSMO-009
+CV.02,alpha=R3 M psi; beta=Q1 M alpha; r=<beta,R3 beta>,archived and analytical,fixed volume,COSMO-018
+CV.03,Eg unsubtracted h2=-57/35,exact correction,cube,COSMO-017;CV.02
+CV.04,rS=-120780061/20374200; rO=-17822041/20374200; rE=-15671431/20374200,exact rational tensor contraction,cube,CV.02
+CV.05,a=-19593713/189189000; b=-178009/617400; c=-17132/46305,exact rational,cube canonical gap operator,CV.03;CV.04
+CV.06,Two-face a4 b4 c4 t4 reproduce provisional ledger,exact rational,two-face interaction,COSMO-014
+CV.07,bulk row sum=-12097402853/3972969000,exact rational,coefficientwise bulk limit,CV.05;CV.06
+CV.08,bulk q2 coefficient at fourth order=2441857/8334900,exact rational,canonical bulk fourth-order symbol,CV.07
+CV.09,positive quartic weight form bound C=23318/694575,exact coefficient and analytic inequality,truncated bulk operator,CV.07
+CV.10,physical mass J*d and c^2=2J^2*a^2*d*b/hbar^2,conditional scaling,quadratic infrared expansion,CV.08
+CV.11,sector inverse moment dispersion strict positivity,exact rational,second-insertion source states,CV.04
+CV.12,rank of edge face and volume metric map at I is 3; augmented squared-length map det 8,exact symbolic,kinematic geometry chart,COSMO-008
+CV.13,chi=-Hess E0 sector response through gamma^2,exact analytic,external face couplings; not physical stress,COSMO-018

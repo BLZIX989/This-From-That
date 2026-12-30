@@ -79,6 +79,7 @@ This catalog is a curated proof checkpoint, not a dump of the full archive. It r
 
 | PDF | Editable source (where supplied) |
 | --- | --- |
+| [TFT COSMO 019–021: discrete–continuum voxel program](../manuscripts/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.pdf) | [TeX](../sources/latex/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.tex) |
 | [This From That Cosmology Connection 001](../manuscripts/gravity-cosmology/This_From_That_Cosmology_Connection_001.pdf) | [TeX](../sources/latex/gravity-cosmology/This_From_That_Cosmology_Connection_001.tex) |
 | [This From That Propagation Metric 001](../manuscripts/gravity-cosmology/This_From_That_Propagation_Metric_001.pdf) | [TeX](../sources/latex/gravity-cosmology/This_From_That_Propagation_Metric_001.tex) |
 
@@ -135,6 +136,7 @@ Original ZIPs are retained intact, including bundled copies necessary for a self
 
 ### Gravity, metric and cosmology
 
+- [TFT COSMO 019–021 Reproducibility](../reproducibility/gravity-cosmology/TFT_COSMO_019_021_Reproducibility.zip) — [claim and target program](cosmo/README.md)
 - [This From That Cosmology Connection 001 Complete](../reproducibility/gravity-cosmology/This_From_That_Cosmology_Connection_001_Complete.zip)
 - [This From That Propagation Metric 001 Complete](../reproducibility/gravity-cosmology/This_From_That_Propagation_Metric_001_Complete.zip)
 

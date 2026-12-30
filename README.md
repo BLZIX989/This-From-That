@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-012; proposed BRIDGE-013
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-012 and COSMO-019–021; proposed BRIDGE-013 and COSMO-022
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -27,6 +27,7 @@
 | [Bridge 003 — gauge-dressed current](manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | External-link phase response and controlled finite-model limit |
 | [C36 finite microscopic model](manuscripts/finite-microscopic/This_From_That_C36.pdf) | Explicit finite gauge benchmark, Gauss constraints and interacting plaquette |
 | [Lean 4 formalization](formal/README.md) | Browsable source versions, archived kernel-check logs and instructions |
+| [COSMO-019–021 — discrete–continuum voxel program](docs/cosmo/README.md) | Exact fourth-order SU(2) cube and bulk operator, metric tangent obstruction, reproducibility and next-stage plan |
 | [Computational reproducibility](computational/README.md) | Exact certificates, numerical diagnostics, recorded JSON outputs and commands |
 
 ## Mathematical architecture
@@ -70,7 +71,7 @@ A **mathematical theorem** concerns precise hypotheses. A **microscopic derivati
 
 ## Current frontier — spectral reconstruction and continuum admissibility
 
-The current research checkpoint extends the finite-model program through BRIDGE-012. The following status describes the research record and subsequent analytical work; it does not assert that every recent manuscript has been imported into this repository.
+The current research checkpoint extends the finite-model program through BRIDGE-012 and COSMO-019–021. The following status describes the research record and subsequent analytical work; it does not assert that every recent manuscript has been imported into this repository.
 
 | Investigation | Current result | Evidence status |
 | --- | --- | --- |
@@ -82,6 +83,23 @@ The current research checkpoint extends the finite-model program through BRIDGE-
 | Finite-size scaling (BRIDGE-012) | Exact geometric spectral closure; independent numerical evidence for a positive spin-2 quantum gap | Geometric theorem; quantum thermodynamic gap not proved |
 | Spectral decoupling (proposed BRIDGE-013) | Uniform suppression of unrenormalized Euclidean response under a positive quantum gap and the earlier soft-mode hypotheses | Analytical consequence; not yet kernel-verified or archived as a completed bridge |
 | Full flag lift | Intersecting holonomies on the 3,600-vertex model | Many-body spectrum and physical continuum limit open |
+
+### COSMO-019–021 — connected voxel spectral dynamics
+
+The [new checkpoint](docs/cosmo/README.md) completes the three missing symmetry-resolved inverse spectral moments of the open SU(2) cube, independently reproduces the provisional two-face coefficients, corrects the unsubtracted E_g second-order shift to −57/35, and computes the exact fourth-order connected bulk stencil. The 158 embedded connected triples are checked against all 121 fourth-order matrix elements of two adjacent cubes. The long-wavelength branch of the truncated bulk operator is
+
+```math
+\Delta^{[4]}(\gamma,\mathbf q)=3-\frac{71}{105}\gamma^2-\frac{12097402853}{3972969000}\gamma^4+
+\left(\frac{4}{63}\gamma^2+\frac{2441857}{8334900}\gamma^4\right)|\mathbf q|^2+O_\gamma(|\mathbf q|^4).
+```
+
+Here q = ak. Open-box scaling through 512 voxels is a numerical diagnostic of this truncated operator only. The coordinate length/area/volume tangent map has rank three at an orthogonal background; adding squared diagonal length probes supplies a rank-six kinematic map, not a dynamical metric. The original FM.18/electronic source map and continuum physical identification remain open.
+
+- [Manuscript](manuscripts/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.pdf)
+- [Reproducibility ZIP](reproducibility/gravity-cosmology/TFT_COSMO_019_021_Reproducibility.zip)
+- [Claim register](docs/cosmo/equation_register.csv) and [target program](docs/cosmo/target_program.csv)
+
+**Next: TFT-COSMO-022** — obtain a volume-uniform remainder or nonperturbative stability estimate for the full physical excitation spectrum, rather than extrapolating the positive fourth-order band to a continuum Yang–Mills mass gap. Continue BRIDGE-013 and original-action source identification as distinct dependencies.
 
 ### BRIDGE-012 — geometric softness is not quantum gap closure
 
