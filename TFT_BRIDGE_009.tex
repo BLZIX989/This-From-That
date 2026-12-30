@@ -1,0 +1,114 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}\definecolor{proofred}{HTML}{912E35}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small THIS FROM THAT}\fancyhead[R]{\small TFT-BRIDGE-009}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}\newtheorem{proposition}{Proposition}
+\renewcommand{\theequation}{QG.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\begin{document}
+\begin{center}
+{\color{proofred}\sffamily TFT-BRIDGE-009 / QUANTUM--GEOMETRIC COMPARISON}\par
+{\huge\bfseries\color{navy}This From That}\par
+{\Large Microscopic quantum response, covariant coercivity\\and controlled low-temperature reconstruction}\par
+Keith Blaze\quad December 30, 2026
+\end{center}
+\begin{abstract}
+We derive an exact commutator bridge from the transported exchange interaction MS.09 of Bridge 008 to its adjoint connection Laplacian. The resulting source-generated second spectral moment is bounded above by the geometric Dirichlet form. A variational excitation bound and an inverse-energy susceptibility lower bound follow. A separate exact operator criterion characterizes the proposed quantum coercivity inequality SC.20, without presuming it. The finite geometric holonomy bound and gap-independent thermal free-energy estimate SC.01--20 are reconciled. No full atomic Hamiltonian reduction, uniform many-body gap, continuum field identification or physical coupling is asserted.
+\end{abstract}
+\section{Microscopic hypotheses and lineage}
+Use the connected finite graph $G=(V,E)$ of Bridge 008, with $m=|E|$, and the adjoint rotations $R_{ji}\in SO(3)$ of CAL.524. Orient each edge once. Work in a fixed local spin-$s$ sector, $s>0$, with dimensionless spin operators satisfying $[S_i^a,S_j^b]=i\delta_{ij}\epsilon_{abc}S_i^c$. The archived MS.09 exchange, for $s=2$, is
+\begin{equation}
+H=J\sum_{(i,j)\in E}(\mathbf S_j\cdot R_{ji}\mathbf S_i-4I),\qquad J=J_{\rm ex}>0.
+\end{equation}
+The constant is irrelevant to all excitation energies. The following results hold for any fixed spin $s$ with any additive scalar. This is the second-order exchange model, not an identification with the full FM.18 Hamiltonian. The sector choice and the reduction error are separate obligations. Assume a simple ground state $\Omega$ whenever a reduced inverse is used. Set $K=H-E_0I$, $Q=I-|\Omega\rangle\langle\Omega|$, and $K_Q=K|_{Q\mathcal H}$. For real sources $x\in\mathbb R^{3|V|}$ put
+\begin{equation}
+O_x=\sum_i x_i\cdot\mathbf S_i,\quad Tx=QO_x\Omega,\quad
+\mathcal E_R(x)=\sum_{(i,j)}\norm{x_j-R_{ji}x_i}^2=x^TL_Rx.
+\end{equation}
+Complexify the real source map linearly when using complex operator inequalities. The real static susceptibility is the real part of its Hermitian Gram matrix. No identification of spin with electroweak isospin is made.
+\section{Exact geometric coercivity (SC.01--12)}
+For an edge-simple based cycle $\gamma$ of length $\ell_\gamma$, telescoping covariant differences in the root frame and applying Cauchy--Schwarz gives
+\begin{equation}
+\norm{(I-R_\gamma)x_o}^2\leq \ell_\gamma\mathcal E_R(x).
+\end{equation}
+For a collection of such cycles set $B_o=\sum_\gamma(I-R_\gamma)^T(I-R_\gamma)$, $b=\lambda_{\min}(B_o)>0$, and $\ell=\sum_\gamma\ell_\gamma$. Then $\norm{x_o}^2\leq(\ell/b)\mathcal E_R(x)$. Along a shortest path to $v$, the same telescoping argument yields $\norm{x_v}\leq(\sqrt{\ell/b}+\sqrt{d(o,v)})\sqrt{\mathcal E_R(x)}$. Summing squares proves
+\begin{equation}
+\boxed{L_R\succeq C^{-1}I,\qquad C=\sum_v(\sqrt{\ell/b}+\sqrt{d(o,v)})^2.}
+\end{equation}
+Bridge 008 reports two length-ten cycles with orthogonal half-turn axes on the 3600-vertex, 7200-edge lift. In their common root frame $B_o=\operatorname{diag}(4,4,8)$, so $\ell/b=5$. This application uses the archived holonomy certificate as input. Without computing distances, $d(o,v)\le3599$ gives $C\le3600(\sqrt5+\sqrt{3599})^2$. The geometric spectral measure of $f$ is positive, and $m_j=\langle f,L_R^{-j}f\rangle\le C^j\norm f^2$ for $j\ge0$. Cauchy--Schwarz gives $m_j^2\le m_{j-1}m_{j+1}$ for $j\ge1$. These are geometric, not many-body, inverse moments.
+\section{Exact exchange commutator}
+\begin{theorem}[Covariant source identity]
+For the exchange Hamiltonian above,
+\begin{equation}
+\boxed{[H,O_x]=iJ\sum_{(i,j)\in E}\underbrace{(x_j-R_{ji}x_i)}_{\text{covariant difference}}\cdot(\mathbf S_j\times R_{ji}\mathbf S_i).}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Write $A=\mathbf S_j$, $B=R_{ji}\mathbf S_i$, $u=x_j$, $v=R_{ji}x_i$. The two spin triples commute with each other and separately obey the spin algebra because $R_{ji}$ is a proper rotation. Direct component expansion gives $[A\cdot B,u\cdot A]=i u\cdot(A\times B)$ and $[A\cdot B,v\cdot B]=-i v\cdot(A\times B)$. Adding the identities and summing the bonds proves the claim. In particular, no flatness or replacement of the transporter is needed.
+\end{proof}
+For real $d$, rotate both spin triples to place $d$ along the third axis. Since each spin component has operator norm $s$,
+\begin{equation}
+\norm{d\cdot(A\times B)}\leq 2s^2\norm d.
+\end{equation}
+The triangle and Cauchy--Schwarz inequalities give the exact finite estimate
+\begin{equation}
+\boxed{\norm{[H,O_x]}\leq 2Js^2\sqrt{m}\sqrt{x^TL_Rx}.}
+\end{equation}
+For complex $x$, apply the real estimate to its real and imaginary parts in the vector norm below; a factor $\sqrt2$ is sufficient for the complex extension. The real-source estimate is the one used in all following moment bounds.
+\section{Quantum spectral moments and collective excitations}
+Define $v=Tx$, $g(x)=\norm v^2$, and $M_p(x)=\langle v,K_Q^p v\rangle$ for integer $p$. Since $K\Omega=0$, $K_QTx=[H,O_x]\Omega$. Consequently,
+\begin{equation}
+\boxed{\underbrace{M_2(x)}_{\text{quantum second moment}}\leq\underbrace{4J^2s^4m}_{\text{exchange scale}}\underbrace{x^TL_Rx}_{\text{geometric energy}}=:B(x).}
+\end{equation}
+This is a genuine quantum-geometric comparison in the source-generated sector. It has the opposite direction to a coercive lower bound on $K_Q$.
+\begin{theorem}[Variational and response bounds]
+For $g(x)>0$, the excitation gap $\Delta=\lambda_{\min}(K_Q)$ and static susceptibility $\chi(x)=2M_{-1}(x)$ satisfy
+\begin{equation}
+\boxed{\Delta\leq\frac{M_1(x)}{g(x)}\leq\sqrt{\frac{B(x)}{g(x)}},\qquad
+\chi(x)\geq\frac{2g(x)^{3/2}}{\sqrt{B(x)}}.}
+\end{equation}
+\end{theorem}
+\begin{proof}
+The Rayleigh principle gives the first inequality. Cauchy--Schwarz gives $M_1^2\le gM_2$. Applying Cauchy--Schwarz to $K_Q^{1/2}v$ and $K_Q^{-1/2}v$ gives $g^2\le M_1M_{-1}$. Combining with the second moment estimate proves both assertions. The assumption $g>0$ implies $B>0$ because $K_Q$ is positive definite.
+\end{proof}
+For the archived lift with $s=2$, $m=7200$, the coefficient $4s^4m=460800$ is exact. It is not a measured coupling. If a sequence of sources satisfies $4J_h^2s^4m_h\mathcal E_{R,h}(x_h)/g_h(x_h)\to0$, then $\Delta_h\to0$. This sufficient criterion is not yet verified for a refining TFT geometry. It does not determine momentum, polarization or relativistic dispersion. The extensive factor $m_h$ may render the estimate too weak; locality and correlation estimates are needed to improve it.
+\section{Exact criterion for the proposed SC.20 comparison}
+A natural source-induced positive operator on the excited Hilbert space is $A=T L_R T^\dagger$. It is derived from the spin-source map and geometry, but is generally only semidefinite and has units fixed by the source convention. It is not a canonical full-space geometric Hamiltonian.
+\begin{theorem}[Optimal comparison constant]
+For $c>0$,
+\begin{equation}
+\boxed{K_Q\succeq cT L_R T^\dagger\quad\Longleftrightarrow\quad c\norm{L_R^{1/2}T^\dagger K_Q^{-1}T L_R^{1/2}}\leq1.}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Congruence by $K_Q^{-1/2}$ transforms the left inequality into $I\succeq cXX^\dagger$ with $X=K_Q^{-1/2}TL_R^{1/2}$. Since $XX^\dagger$ and $X^\dagger X$ have equal nonzero spectra, the condition is equivalent to $c\norm{X^\dagger X}\le1$. This proves the statement, including the zero-map case.
+\end{proof}
+For nonzero $X$, the optimal constant is the reciprocal of this norm. If $L_R\succ0$, the same criterion is equivalent to
+\begin{equation}
+T^\dagger K_Q^{-1}T\preceq c^{-1}L_R^{-1}.
+\end{equation}
+Thus the desired upper response bound is exactly equivalent to this source-induced coercivity, not a consequence of geometric positivity alone. A full-space inverse inequality requires a strictly positive comparison operator; one cannot invert $A$ on the entire excited space if it has a kernel. A computable but nonuniform sufficient constant is $c=\Delta/(\norm T^2\norm{L_R})$ when the denominator is nonzero. This uses the unknown quantum gap and does not solve the original problem.
+\begin{proposition}[Obstruction to inference from geometry alone]
+No strictly positive lower bound on the many-body excitation gap can depend only on $L_R$ for all positive exchange scales $J$.
+\end{proposition}
+\begin{proof}
+Fix the graph, rotations and spin sector. Replacing $J$ by $\epsilon J$, $\epsilon>0$, preserves $L_R$, all holonomies and the ground eigenspaces, but multiplies every excitation energy by $\epsilon$. Letting $\epsilon\downarrow0$ disproves a positive scale-independent bound. Even fixing $J$, a comparison for the full atomic Hamiltonian requires control of the sectors omitted in the exchange reduction. The scaling counterexample does not rule out a bound depending on $J$ and additional microscopic data.
+\end{proof}
+\section{Thermal and history reconciliation (SC.13--18)}
+For finite physical dimension $D_h$ independent of source, the exact time-sliced history sum follows by inserting resolutions of identity into $(e^{-itH_h/(N\hbar)})^N$. Imaginary time yields $Z_h(\beta,J)=\operatorname{Tr}e^{-\beta H_h[J]}$. With $F_{h,\beta}[J]=-\beta^{-1}\log(Z_h(\beta,J)/Z_h(\beta,0))$, the bounds $1\le e^{\beta E_{0,h}(J)}Z_h(\beta,J)\le D_h$ imply
+\begin{equation}
+\boxed{|F_{h,\beta}[J]-(E_{0,h}(J)-E_{0,h}(0))|\le\beta^{-1}\log D_h.}
+\end{equation}
+The difference of two errors in $[0,\beta^{-1}\log D_h]$ is bounded by the interval length, not twice its length. If $a_h>0$, $a_h\log D_h/\beta(h)\to0$, and $a_h(E_{0,h}(J)-E_{0,h}(0))\to F[J]$, then $a_h F_{h,\beta(h)}[J]\to F[J]$. No uniform gap is needed for this conditional static limit. Derivative convergence does not follow: $f_n(t)=\sqrt{t^2+n^{-2}}$ converges uniformly to $|t|$ but $f_n''(0)=n$. Uniform source response and dynamical reconstruction remain separate requirements.
+\section{Remaining proof obligation}
+The next calculation must estimate the source Gram $T^\dagger T$, the exchange commutator correlations and the reduced inverse in the actual nonflat interacting model, with physical source normalization and a specified refinement family. The isolated-loop numerical susceptibilities of Bridge 008 are not certified full-lift bounds. A positive geometric Laplacian alone does not establish a quantum gap, a graviton pole, or an emergent gauge group. The present result supplies an exact source-sector identity and a falsifiable sufficient soft-mode criterion, not the missing uniform lower comparison. No new Lean verification or full-lift diagonalization is claimed. The QG identifiers are provisional; no repository changes were made.
+\begin{thebibliography}{9}
+\bibitem{gf} K. Blaze, \emph{This From That: Geometrically frustrated electronic response and covariant vacuum selection}, TFT-BRIDGE-008 (2026), GF.01--GF.09 and MS.09 lineage, supplied archive.
+\bibitem{path} K. Blaze, \emph{The microscopic sum over histories and the emergence of continuous physical law}, TFT-BRIDGE-007 (2026), supplied manuscript.
+\bibitem{sc} K. Blaze, \emph{The next continuum bridge}, SC.01--SC.20, supplied research notes (2026).
+\bibitem{kato} T. Kato, \emph{Perturbation Theory for Linear Operators}, Springer (1995).
+\bibitem{reed} M. Reed and B. Simon, \emph{Methods of Modern Mathematical Physics I: Functional Analysis}, Academic Press (1980).
+\end{thebibliography}
+\end{document}
