@@ -1,0 +1,25 @@
+equation_id,proof_id,title,source_file,start_line,end_line,pdf_page,raw_tex,raw_sha256,source_sha256,scope,status
+GF.01,GRSM.T28,Exact rotated spin-2 loop and magnetization bound,TFT_BRIDGE_008_Geometric_Frustration.tex,20,22,1,"\boxed{K=\sum_{i=0}^{8}\mathbf S_{i+1}\cdot\mathbf S_i
+ + S_0^z S_9^z-S_0^x S_9^x-S_0^y S_9^y,
+ \qquad H_2^V=J_{\rm ex}(K-40I).}",32fa1f07a85ed3ca25face1078dd2b2e56e4f5a24122e050e4f35da570711814,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Isolated ten-edge cycle in maximal local spin sector,PROVED_CONDITIONAL_FINITE
+GF.02,GRSM.T28,Exact rotated spin-2 loop and magnetization bound,TFT_BRIDGE_008_Geometric_Frustration.tex,28,28,1,\boxed{K|_M\geq -60+\frac{M^2}{5}.},964c5f6a258d7a32d9154490ce0f6ea838523904e68216b470c624ed7c4b0f10,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Isolated ten-edge cycle in maximal local spin sector,PROVED_CONDITIONAL_FINITE
+GF.03,GRSM.T29,Covariant static response and magnetic translation symmetry,TFT_BRIDGE_008_Geometric_Frustration.tex,34,36,1,"\boxed{\chi_{ij}^{ab}=2\operatorname{Re}\langle0|S_i^a Q
+ (K-E_0)^{-1}_{Q}Q S_j^b|0\rangle,\quad
+ E(h)=E_0-\tfrac12 h^T\chi h+O(\|h\|^3).}",36a8bce784443267d11e349dd83f8f772015f39b85941525aacdb9f8e3b8b604,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Assumes simple loop vacuum; trace metric not physical normalization,PROVED_CONDITIONAL_FINITE
+GF.04,GRSM.T29,Covariant static response and magnetic translation symmetry,TFT_BRIDGE_008_Geometric_Frustration.tex,42,43,2,"\boxed{\chi=X\oplus X\oplus Z,\quad [X,T]=[Z,P]=0,
+ \quad T^{10}=-I,\quad Z\mathbf 1=0.}",77d5d8105284824943b81ac4b6e80952d9436ca3d0cf7363e3bf3a5a16e254a5,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Assumes simple loop vacuum; trace metric not physical normalization,PROVED_CONDITIONAL_FINITE
+GF.05,GRSM.T30,Numerical isolated-loop axial response selection,TFT_BRIDGE_008_Geometric_Frustration.tex,50,56,2,"\boxed{\begin{gathered}
+ E_0^{\rm Ritz}=-47.4113590481071,\
+ E_1^{(M=0)}-E_0\simeq0.0756845333411,\
+ E_0^{(M=1)}-E_0\simeq1.2402727300054,\\
+ \lambda_{z,\max}\simeq590.623722609237,\
+ \lambda_{\perp,\max}\simeq8.11406445791218.
+\end{gathered}}",87ca0a0b5db99d445eeabf4c4960301b2a88b03e8c028c62c2f573a36f570061,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Not interval-certified; isolated cycle; dimensionless exchange units,NUMERICAL_EVIDENCE
+GF.06,GRSM.T31,Exact orthogonal based half-turn holonomies,TFT_BRIDGE_008_Geometric_Frustration.tex,66,67,2,"\boxed{\operatorname{Fix} R_{\gamma_1}\cap\operatorname{Fix} R_{\gamma_2}
+ =\{0\}.}",0074e5388cc30ef4569f62919ddf0e645543e4aa77945a0b9028c6e99929b90b,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,No common parallel adjoint vector; regular 600-cell only,PROVED_OBSTRUCTION
+GF.07,GRSM.T32,Positive connection Laplacian and strict coherent-product frustration,TFT_BRIDGE_008_Geometric_Frustration.tex,73,74,3,"\boxed{\langle x,L_R x\rangle=\sum_{ij}\|x_j-R_{ji}x_i\|^2,
+ \qquad L_R\succ0.}",8520732a1893a9e3964a2076df2d85111f4bcf252069fbcd4bd975f0cf57c9dc,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Classical coherent products; no quantum or continuum spectral gap,PROVED_FINITE
+GF.08,GRSM.T32,Positive connection Laplacian and strict coherent-product frustration,TFT_BRIDGE_008_Geometric_Frustration.tex,78,79,3,"\boxed{\frac{E_{\rm coh}}{J_{\rm ex}}=-(s^2+4)|E|
+ +\frac{s^2}{2}D(x)\ge -(s^2+4)|E|+\frac{s^2}{10}.}",6f441da779866fbdb5184ddf8d9d6eec95cb852b3586b199d900cfa5317e1703,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Classical coherent products; no quantum or continuum spectral gap,PROVED_FINITE
+GF.09,GRSM.T33,Covariant generalized source selection and scalar pullback,TFT_BRIDGE_008_Geometric_Frustration.tex,86,87,3,"\boxed{\chi h=\lambda G h,\qquad
+ \delta E_{\rm scalar}^{(2)}=-\frac{1}{2J_{\rm ex}}\xi^TB^T\chi B\xi.}",27820597038b365a8f1ccd86f8fe13a9ae30e800385dde771d52802a8dc645fd,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Physical metric and scalar source dictionary remain open,PROVED_CONDITIONAL_FINITE

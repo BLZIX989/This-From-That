@@ -3165,3 +3165,27 @@ MS.11,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin tr
  -50&-50&52&48\\-50&-50&48&52\end{pmatrix},
  &\operatorname{spec}&=(40/3,4/15,4/15,0).
 \end{aligned}}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+GF.01,TFT-BRIDGE-008,Geometrically frustrated electronic response and covariant vacuum selection,TFT_BRIDGE_008_Geometric_Frustration.tex,20,22,GF.01,explicit,Exact rotated spin-2 loop and magnetization bound [PROVED_CONDITIONAL_FINITE],GF,GF.01,4b50a8a617dbd45db30022223696f9f44e8530c9fdc373e99c8921333453449f,"\boxed{K=\sum_{i=0}^{8}\mathbf S_{i+1}\cdot\mathbf S_i
+ + S_0^z S_9^z-S_0^x S_9^x-S_0^y S_9^y,
+ \qquad H_2^V=J_{\rm ex}(K-40I).}",52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca
+GF.02,TFT-BRIDGE-008,Geometrically frustrated electronic response and covariant vacuum selection,TFT_BRIDGE_008_Geometric_Frustration.tex,28,28,GF.02,explicit,Exact rotated spin-2 loop and magnetization bound [PROVED_CONDITIONAL_FINITE],GF,GF.02,4ab11134807a270ed45c3618db1fdc2af5892f919629ebe284c2ad8ed63f816d,\boxed{K|_M\geq -60+\frac{M^2}{5}.},52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca
+GF.03,TFT-BRIDGE-008,Geometrically frustrated electronic response and covariant vacuum selection,TFT_BRIDGE_008_Geometric_Frustration.tex,34,36,GF.03,explicit,Covariant static response and magnetic translation symmetry [PROVED_CONDITIONAL_FINITE],GF,GF.03,2132e51c7d9cb81c137f4117e0e8ca1900c883e86c026436db71300946bf4079,"\boxed{\chi_{ij}^{ab}=2\operatorname{Re}\langle0|S_i^a Q
+ (K-E_0)^{-1}_{Q}Q S_j^b|0\rangle,\quad
+ E(h)=E_0-\tfrac12 h^T\chi h+O(\|h\|^3).}",52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca
+GF.04,TFT-BRIDGE-008,Geometrically frustrated electronic response and covariant vacuum selection,TFT_BRIDGE_008_Geometric_Frustration.tex,42,43,GF.04,explicit,Covariant static response and magnetic translation symmetry [PROVED_CONDITIONAL_FINITE],GF,GF.04,c31f2e46ccaecff8f34cdb0cc8951a2f6abfbb947a50b659385e4a3e475c14c9,"\boxed{\chi=X\oplus X\oplus Z,\quad [X,T]=[Z,P]=0,
+ \quad T^{10}=-I,\quad Z\mathbf 1=0.}",52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca
+GF.05,TFT-BRIDGE-008,Geometrically frustrated electronic response and covariant vacuum selection,TFT_BRIDGE_008_Geometric_Frustration.tex,50,56,GF.05,explicit,Numerical isolated-loop axial response selection [NUMERICAL_EVIDENCE],GF,GF.05,b4187c50a1ce9b84549704c4cb46e11eade247f377492f8870992f3667b2d1eb,"\boxed{\begin{gathered}
+ E_0^{\rm Ritz}=-47.4113590481071,\
+ E_1^{(M=0)}-E_0\simeq0.0756845333411,\
+ E_0^{(M=1)}-E_0\simeq1.2402727300054,\\
+ \lambda_{z,\max}\simeq590.623722609237,\
+ \lambda_{\perp,\max}\simeq8.11406445791218.
+\end{gathered}}",52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca
+GF.06,TFT-BRIDGE-008,Geometrically frustrated electronic response and covariant vacuum selection,TFT_BRIDGE_008_Geometric_Frustration.tex,66,67,GF.06,explicit,Exact orthogonal based half-turn holonomies [PROVED_OBSTRUCTION],GF,GF.06,f8ca2ce66e415424aea9d34dd3147a60134b99c930a45a504043fd4057001105,"\boxed{\operatorname{Fix} R_{\gamma_1}\cap\operatorname{Fix} R_{\gamma_2}
+ =\{0\}.}",52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca
+GF.07,TFT-BRIDGE-008,Geometrically frustrated electronic response and covariant vacuum selection,TFT_BRIDGE_008_Geometric_Frustration.tex,73,74,GF.07,explicit,Positive connection Laplacian and strict coherent-product frustration [PROVED_FINITE],GF,GF.07,3efbe6775a928f306af9ade3f1947cd70c3b3351d19f1fb613061a35533714aa,"\boxed{\langle x,L_R x\rangle=\sum_{ij}\|x_j-R_{ji}x_i\|^2,
+ \qquad L_R\succ0.}",52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca
+GF.08,TFT-BRIDGE-008,Geometrically frustrated electronic response and covariant vacuum selection,TFT_BRIDGE_008_Geometric_Frustration.tex,78,79,GF.08,explicit,Positive connection Laplacian and strict coherent-product frustration [PROVED_FINITE],GF,GF.08,5a0f6116d21bc384bac6bc21628cb2e6cabcf16f23701533a9c0b4aa1fcffd08,"\boxed{\frac{E_{\rm coh}}{J_{\rm ex}}=-(s^2+4)|E|
+ +\frac{s^2}{2}D(x)\ge -(s^2+4)|E|+\frac{s^2}{10}.}",52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca
+GF.09,TFT-BRIDGE-008,Geometrically frustrated electronic response and covariant vacuum selection,TFT_BRIDGE_008_Geometric_Frustration.tex,86,87,GF.09,explicit,Covariant generalized source selection and scalar pullback [PROVED_CONDITIONAL_FINITE],GF,GF.09,e3e51a0b25eb6de61552c46f99192dd6172552d96bb0835e08bb65f630f80f3f,"\boxed{\chi h=\lambda G h,\qquad
+ \delta E_{\rm scalar}^{(2)}=-\frac{1}{2J_{\rm ex}}\xi^TB^T\chi B\xi.}",52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca
