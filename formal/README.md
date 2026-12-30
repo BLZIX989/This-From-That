@@ -1,6 +1,6 @@
 # Formal verification
 
-This collection exposes **21 historical Lean source versions** recovered from the existing repository (35 historical archive source occurrences), plus one new BRIDGE-009–013 formalization candidate and two freshly checked COSMO sources (24 total distinct versions, 38 archive source occurrences). Source bytes are preserved exactly; duplicate bytes have one organized location. Both versions of `TFT_Core_Proofs.lean` are kept separately.
+This collection exposes **21 historical Lean source versions** recovered from the existing repository (35 historical archive source occurrences), plus one new BRIDGE-009–013 formalization candidate and four freshly checked COSMO/BRIDGE sources (26 total distinct versions, 40 archive source occurrences). Source bytes are preserved exactly; duplicate bytes have one organized location. Both versions of `TFT_Core_Proofs.lean` are kept separately.
 
 | Source group | Files | Status | Evidence |
 | --- | ---: | --- | --- |
@@ -13,6 +13,8 @@ This collection exposes **21 historical Lean source versions** recovered from th
 | [Bridge 004](lean-4.19/bridge-004/) | 1 | Archived check | [Log](logs/bridge-004.log) |
 | [BRIDGE-009–013](lean-4.19/bridge-009-013/) | 1 | Pending fresh kernel check | [Lean source](lean-4.19/bridge-009-013/SpectralDecoupling.lean); no archived log |
 | [COSMO-019–022](lean-4.19/cosmo-019-022/) | 2 | Fresh check (2026-12-30) | [22 exact statements](logs/cosmo-019-021.log); [12 conditional implications](logs/cosmo-022.log) |
+| [COSMO-024](lean-4.19/cosmo-024/) | 1 | Fresh check (2026-12-30) | [24 source and backreaction algebra declarations](logs/cosmo-024.log) |
+| [BRIDGE-014 core](lean-4.19/bridge-014/) | 1 | Fresh check (2026-12-30) | [8 tensor and constraint declarations](logs/bridge-014-core.log) |
 | [Finite canonical and exchange drafts](lean-4.19/drafts/) | 2 | Not verified in their supplied archives | Not included in default verification |
 | [Separate Lean companion](companion/) | 4 | Archived, unverified here | Original toolchain/configuration preserved |
 
@@ -33,7 +35,7 @@ lake exe cache get
 bash verify.sh
 ```
 
-The script checks each of the 17 previously or freshly checked source versions and the new BRIDGE-009–013 pending-check candidate independently (so overlapping declaration names do not collide). It rejects failed compilation, admitted-proof diagnostics, unexpected axiom dependencies or missing dependency reports for explicit `#print axioms` commands. Standard reported dependencies allowed are `propext`, `Classical.choice` and `Quot.sound`. The script writes fresh logs under a temporary directory by default (or a path supplied in `TFT_LOG_DIR`); archived logs remain untouched.
+The script checks each of the 19 previously or freshly checked source versions and the new BRIDGE-009–013 pending-check candidate independently (so overlapping declaration names do not collide). It rejects failed compilation, admitted-proof diagnostics, unexpected axiom dependencies or missing dependency reports for explicit `#print axioms` commands. Standard reported dependencies allowed are `propext`, `Classical.choice` and `Quot.sound`. The script writes fresh logs under a temporary directory by default (or a path supplied in `TFT_LOG_DIR`); archived logs remain untouched.
 
 The default target attempts the new BRIDGE-009–013 source and validates its explicit axiom reports, but does not attempt the two historical drafts. Its pending-check status is not a claim of successful fresh verification. To examine them independently, run `lake env lean drafts/TFT_Finite_Canonical_Draft.lean` or `lake env lean drafts/TFT_Constructive_Exchange_Draft.lean`. Do not interpret a successful compilation of a sublemma as a full proof of the corresponding physical claim.
 
@@ -44,3 +46,5 @@ The companion has its own archived Lean 4.37.1 configuration. Its import-compati
 Archived outputs record prior verification. Fresh CI is a separate check, and its outcome must be observed rather than presumed. A finite, conditional Lean theorem is not a proof of a physical continuum limit.
 
 COSMO-019–022 verifies rational consequences of archived weights and stencil entries, geometric probe linear algebra and scalar implications of a spectral enclosure. The external analytic stability theorem, Gauss-invariant spin-network argument, projector-rank transport, and continuum limit are not kernel-formalized. See [COSMO checkpoint](../docs/cosmo/README.md).
+
+COSMO-024 and BRIDGE-014 formalize the paired metric-source/inverse identities, conditional bilinear-form backreaction, algebraic tensor factors, physical projector range and simultaneous constraint preservation. The SU(2) operator construction is analytic; geometric dynamics, nonzero-coupling spectral response, and a fully formalized interacting Hilbert-space theory remain open.

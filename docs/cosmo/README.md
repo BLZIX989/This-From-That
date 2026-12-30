@@ -1,4 +1,4 @@
-# COSMO-019–022 — Discrete–continuum voxel checkpoint
+# COSMO-019–024 — Discrete–continuum voxel checkpoint
 
 **Research checkpoint:** December 30, 2026. Reconciled research snapshot: `2f61ce572a08e004fd93a4da81d368c712693534`. This checkpoint preserves the existing BRIDGE and GRSM obligations; it does not identify the continuous SU(2) voxel regulator with the original residual-V4/electronic action.
 
@@ -7,7 +7,7 @@
 - [Compiled manuscript](../../manuscripts/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.pdf)
 - [Editable LaTeX source](../../sources/latex/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.tex) and [figure](../../sources/latex/gravity-cosmology/figures/bulk_and_scaling.pdf)
 - [Complete reproducibility package](../../reproducibility/gravity-cosmology/TFT_COSMO_019_021_Reproducibility.zip): calculations, exact rational results, numerical diagnostics, CSV inventories and provenance, original supplied COSMO notes, and verification logs.
-- [Claim crosswalk](claim_crosswalk.csv), [CV.01–19 claim/equation register](equation_register.csv), and [dependency/acceptance plan](target_program.csv).
+- [Claim crosswalk](claim_crosswalk.csv), [CV.01–25 claim/equation register](equation_register.csv), and [dependency/acceptance plan](target_program.csv).
 
 Extract the ZIP into a disposable directory, verify its `SHA256SUMS`, install the pinned Python requirements and run `bash run_all.sh`. For the manuscript, run `latexmk -pdf TFT_COSMO_019_021_Discrete_Continuum.tex` in the extracted directory or in the gravity-cosmology LaTeX source directory. The figure is included at its expected relative path. The original artifact bytes are retained.
 
@@ -30,3 +30,13 @@ Extract the ZIP into a disposable directory, verify its `SHA256SUMS`, install th
 For the full untruncated SU(2) rotor Hamiltonian, the cited Yarotsky stability theorem gives a quarter-grid spectral enclosure after site blocking. Gauss-invariant projector rank transport counts exactly Np first-band eigenvalues at sufficiently strong coupling and proves Δ_phys ≥ 93/32 uniformly in open-box volume. The coupling threshold is existential; there is no claimed explicit numerical threshold or uniform fourth-order truncation error. Lean verifies the algebra and conditional scalar statements, not the external theorem or the operator-theoretic proof steps.
 
 The bounded plaquette probe also satisfies C(t) ≤ 4 exp(−93t/32) and χ ≤ 256/93 in dimensionless units. S3's existential fixed-regulator gap obligation is satisfied by an alternate nonperturbative estimate. **Next: COSMO-023** (S4): prove a uniform nonzero projected plaquette-source residue and determine its spectral and volume dependence. Scale setting, continuum Yang–Mills gap, gravitational tensor dynamics, and the original-action-to-voxel matching remain open. All original BRIDGE/GRSM identifiers remain intact.
+
+
+## COSMO-024 — shear-sensitive metric sources (parallel with COSMO-023)
+
+- [Analytic manuscript](../../manuscripts/gravity-cosmology/TFT_COSMO_024_Metric_Source.pdf), [LaTeX](../../sources/latex/gravity-cosmology/TFT_COSMO_024_Metric_Source.tex), [reproducibility ZIP](../../reproducibility/gravity-cosmology/TFT_COSMO_024_Metric_Source_Reproducibility.zip).
+- [24 metric-source and backreaction Lean declarations](../../formal/lean-4.19/cosmo-024/MetricSource.lean) and [8 BRIDGE-014 many-body algebra declarations](../../formal/lean-4.19/bridge-014/ManyBodyCore.lean), freshly checked. [Metric log](../../formal/logs/cosmo-024.log), [many-body log](../../formal/logs/bridge-014-core.log).
+
+An external metric coefficient M = g/sqrt(det g) is used in a centered-electric/clover magnetic extension preserving the rigid Hamiltonian at g=I. For a single interior vertex and gamma=0, six gauge-invariant elementary plaquette electric energy branches reconstruct all six components of g nonlinearly; the linearized paired source Gram is (9/32)I. The exact four-corner shear force cancels under uniform shear and factors as -(3/8)(1-exp(-iak_i))(1-exp(-iak_j)). This is a local source completeness result, not an interacting vacuum susceptibility, a derivation of the geometric stiffness, or a graviton.
+
+COSMO-023 retains the physical source residue obligation. COSMO-024A targets nonzero-coupling stress response and infrared scaling; COSMO-024B targets dynamical geometry (derived stiffness and kinetic term, shared metric compatibility and constraints). BRIDGE-014's certified scaling program remains open, with its first algebraic many-body core now verified. S8a is a candidate-regulator source branch preceding S8, not a substitute for the original-action bridge S7.
