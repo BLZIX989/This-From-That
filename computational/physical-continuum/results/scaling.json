@@ -1,0 +1,42 @@
+{
+  "exact_N4": {
+    "dimension": 625,
+    "ground": -20,
+    "first_excitation": -19,
+    "ground_multiplicity": 1,
+    "triplet_multiplicity": 3
+  },
+  "fits": [
+    {
+      "model": "constant+N^-1",
+      "intercept_J": 0.08972699119915657,
+      "rms_J": 0.0005483110381196617,
+      "N10_holdout_J": 0.4548002174683923,
+      "N10_holdout_error_J": 0.00157544350123473
+    },
+    {
+      "model": "constant+N^-2",
+      "intercept_J": 0.38132692896781983,
+      "rms_J": 0.023981562572740547,
+      "N10_holdout_J": 0.507794490703867,
+      "N10_holdout_error_J": 0.054569716736709406
+    },
+    {
+      "model": "constant+N^-1+N^-2",
+      "intercept_J": 0.08376089435211266,
+      "rms_J": 0.00024543614614492225,
+      "N10_holdout_J": 0.4544149140606652,
+      "N10_holdout_error_J": 0.0011901400935076523
+    },
+    {
+      "model": "sqrt(gap_inf^2+A/N^2)",
+      "intercept_J": 0.23988116196199963,
+      "rms_J": 0.003908319307165542,
+      "N10_holdout_J": 0.46403924239348987,
+      "N10_holdout_error_J": 0.010814468426332324
+    }
+  ],
+  "largest_N_over_published_xi": 0.20408163265306123,
+  "largest_gap_over_reference": 5.08314359283192,
+  "interpretation": "Small N diagnostics; unconstrained negative intercepts are not physical estimates; no fit is a certified thermodynamic limit."
+}

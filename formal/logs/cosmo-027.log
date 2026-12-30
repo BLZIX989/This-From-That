@@ -1,0 +1,17 @@
+'TFT.COSMO.PhaseSpace.axial_residual' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.PhaseSpace.axial_displacement_residual' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.PhaseSpace.chart_det_nonzero' depends on axioms: [propext]
+'TFT.COSMO.PhaseSpace.axial_gauge_shear_nonzero' depends on axioms: [propext]
+'TFT.COSMO.PhaseSpace.body_residual_inverse' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.PhaseSpace.ward_static_coefficient' does not depend on any axioms
+'TFT.COSMO.PhaseSpace.ward_second_cleared' does not depend on any axioms
+'TFT.COSMO.PhaseSpace.ward_inertia_cleared' does not depend on any axioms
+'TFT.COSMO.PhaseSpace.pure_frame_contact' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.PhaseSpace.trace_commutator_two' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.PhaseSpace.trace_obstruction_two' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.PhaseSpace.string_cell_product' depends on axioms: [propext]
+'TFT.COSMO.PhaseSpace.second_order_refinement' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.PhaseSpace.four_site_floor' does not depend on any axioms
+'TFT.COSMO.PhaseSpace.four_site_gap_no_intermediate' does not depend on any axioms
+'TFT.COSMO.PhaseSpace.four_site_ground' does not depend on any axioms
+'TFT.COSMO.PhaseSpace.four_site_triplet' does not depend on any axioms

@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations and COSMO-026; local residue proved; momentum scaling, constrained metric dynamics and continuum reconstruction open
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations, COSMO-027 and PCV-001/002; local residue proved; momentum scaling, constrained metric dynamics and continuum reconstruction open
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -146,6 +146,16 @@ An independent shared-edge Freudenthal simplicial regulator instead admits intri
 - [26 fresh Lean 4.19 Std statements](formal/lean-4.19/cosmo-026/ConstrainedGeometry.lean), [axiom log](formal/logs/cosmo-026.log), [exact certificate](computational/cosmo-026/)
 
 **Next: COSMO-027.** Derive shared-edge source pullback and physical constraint generators from the common microscopic action; first-class closure or its controlled continuum restoration, and universal matter coupling remain open. S7, S8, S9 are not complete.
+
+### COSMO-027 / PCV-001–002 — phase space and physical continuum validation
+
+[New research supplement](manuscripts/gravity-cosmology/TFT_COSMO_027_Phase_Space_and_Continuum.pdf) · [Reproducibility archive](reproducibility/gravity-cosmology/TFT_COSMO_027_Phase_Space_and_Continuum_Reproducibility.zip) · [17 new Lean statements](formal/lean-4.19/cosmo-027/PhaseSpace.lean).
+
+- [Preserved 19-page GR–SM manuscript](manuscripts/gravity-cosmology/TFT_SM_GR_Derivations.pdf) and [reconciliation](docs/gr-sm/reconstruction-manuscript-reconciliation.md): current 26-obligation register distinguishes mathematical identities from microscopic physical emergence.
+- [Physical continuum controls](computational/physical-continuum/): conventional string reaches 49.999921563 Hz at 512 intervals, observed second-order convergence 1.999998; illustrative SI inputs, no measured data. Untwisted spin-two N=4,6,8,10 gaps 1, 0.697294541, 0.545569280, 0.453224774 J; exact N=4 and numerical triplet/sector check. Larger controlled thermodynamic scaling remains open.
+- [Geometric phase-space checks](computational/cosmo-027/): original fixed-chart FM.18 has no independent edge momentum. Exact axial shared-edge metric pullback has chart determinant (1+z)^3 and leaves the spatial Ward obstruction. Pure spin-frame rotation is statically isospectral but can have positive induced inertia; new projected four-flag 3270-dimensional electronic response checks this at a=0.3. Source inertia is not an independent symplectic metric phase space.
+
+**Next:** COSMO-028 actual microscopic shared-edge relational/source map and geometric state manifold, physical symplectic reduction and constraint closure; independent string observations and long-chain spin scaling in parallel. No gravitational or SM continuum derivation is claimed.
 
 ### BRIDGE-012 — geometric softness is not quantum gap closure
 

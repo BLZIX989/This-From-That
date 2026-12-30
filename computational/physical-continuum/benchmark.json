@@ -1,0 +1,4 @@
+{
+  "string": {"L_m": 1, "T_N": 100, "mu_kg_m": 0.01, "intervals": [8,16,32,64,128,256,512], "modes": [1,2,3], "input_kind": "illustrative fixed SI inputs, not measured"},
+  "spin_two": {"J_units": 1, "boundary": "periodic untwisted", "sizes": [4,6,8,10], "reference_gap_J": 0.0891623, "reference_uncertainty_J": 0.0000009, "reference_kind": "published DMRG estimate, not experiment", "reference_doi": "10.1103/PhysRevB.84.054446", "correlation_length_sites_1996": 49, "correlation_length_uncertainty_sites": 1, "correlation_length_doi": "10.1103/PhysRevB.54.4038"}
+}
