@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations, COSMO-027 and PCV-001/002; local residue proved; momentum scaling, constrained metric dynamics and continuum reconstruction open
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations, COSMO-028 and PCV-001/002; local residue proved; momentum scaling, constrained metric dynamics and continuum reconstruction open
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -156,6 +156,13 @@ An independent shared-edge Freudenthal simplicial regulator instead admits intri
 - [Geometric phase-space checks](computational/cosmo-027/): original fixed-chart FM.18 has no independent edge momentum. Exact axial shared-edge metric pullback has chart determinant (1+z)^3 and leaves the spatial Ward obstruction. Pure spin-frame rotation is statically isospectral but can have positive induced inertia; new projected four-flag 3270-dimensional electronic response checks this at a=0.3. Source inertia is not an independent symplectic metric phase space.
 
 **Next:** COSMO-028 actual microscopic shared-edge relational/source map and geometric state manifold, physical symplectic reduction and constraint closure; independent string observations and long-chain spin scaling in parallel. No gravitational or SM continuum derivation is claimed.
+
+
+### COSMO-028 / FD-001B — microscopic collective phase space
+
+[New manuscript](manuscripts/gravity-cosmology/TFT_COSMO_028_Collective_Phase_Space.pdf), [reproducibility ZIP](reproducibility/gravity-cosmology/TFT_COSMO_028_Collective_Phase_Space_Reproducibility.zip), [10 fresh Lean checks](formal/lean-4.19/cosmo-028/CollectivePhase.lean), [numerical and exact calculations](computational/cosmo-028/). The supplied [FD-001 manuscript](manuscripts/bridges/TFT_FD_001.pdf) and [source archive](reproducibility/bridges/TFT_FD_001_Source.zip) are byte-preserved; its symbolic certificate was rerun.
+
+The FD two-state model has an exact canonical Bloch chart with Hamiltonian Delta/2 times (1-sqrt(1-q²/g²)cos(2gp)); it reproduces the static Legendre potential and dynamical kernel. For a physical finite observable Q, P=i[H,Q] gives physical expectation bracket 2m1. The induced tangent Hamiltonian has M=1/(2m1), C=m3/(2m1²), frequency squared m3/m1. A genuine single transition requires K²v=omega²v. The four-flag electronic hopping and imbalance have nonzero physical brackets but relative closure defects .737 and .470, respectively; neither is an exact single-mode excitation. These are not identified with geometrical lengths. Next COSMO-029 derives actual joint relational-coordinate observables and their symplectic/energy moment matrices plus constraint nulls. No GR identification.
 
 ### BRIDGE-012 — geometric softness is not quantum gap closure
 

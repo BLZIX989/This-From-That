@@ -1,4 +1,4 @@
-# COSMO-019–027 — Discrete–continuum voxel checkpoint
+# COSMO-019–028 — Discrete–continuum voxel checkpoint
 
 **Research checkpoint:** December 30, 2026. Reconciled research snapshot: `2f61ce572a08e004fd93a4da81d368c712693534`. This checkpoint preserves the existing BRIDGE and GRSM obligations; it does not identify the continuous SU(2) voxel regulator with the original residual-V4/electronic action.
 
@@ -7,7 +7,7 @@
 - [Compiled manuscript](../../manuscripts/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.pdf)
 - [Editable LaTeX source](../../sources/latex/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.tex) and [figure](../../sources/latex/gravity-cosmology/figures/bulk_and_scaling.pdf)
 - [Complete reproducibility package](../../reproducibility/gravity-cosmology/TFT_COSMO_019_021_Reproducibility.zip): calculations, exact rational results, numerical diagnostics, CSV inventories and provenance, original supplied COSMO notes, and verification logs.
-- [Claim crosswalk](claim_crosswalk.csv), [CV.01–48 claim/equation register](equation_register.csv), and [dependency/acceptance plan](target_program.csv).
+- [Claim crosswalk](claim_crosswalk.csv), [CV.01–52 claim/equation register](equation_register.csv), and [dependency/acceptance plan](target_program.csv).
 
 Extract the ZIP into a disposable directory, verify its `SHA256SUMS`, install the pinned Python requirements and run `bash run_all.sh`. For the manuscript, run `latexmk -pdf TFT_COSMO_019_021_Discrete_Continuum.tex` in the extracted directory or in the gravity-cosmology LaTeX source directory. The figure is included at its expected relative path. The original artifact bytes are retained.
 
@@ -70,3 +70,7 @@ The COSMO-022 gap excludes gapless connected composites of that fixed Hamiltonia
 [Report](../../manuscripts/gravity-cosmology/TFT_COSMO_027_Phase_Space_and_Continuum.pdf), [editable LaTeX](../../sources/latex/gravity-cosmology/TFT_COSMO_027_Phase_Space_and_Continuum.tex), [ZIP](../../reproducibility/gravity-cosmology/TFT_COSMO_027_Phase_Space_and_Continuum_Reproducibility.zip), [Lean 4.19 Std proof module](../../formal/lean-4.19/cosmo-027/PhaseSpace.lean), [axiom log](../../formal/logs/cosmo-027.log), [exact/numerical phase-space checks](../../computational/cosmo-027/), [two continuum controls](../../computational/physical-continuum/).
 
 Fixed FM.18 data do not support independent edge-length momentum; a state-manifold symplectic pullback is a separate obligation. The axial shared-edge map with body-diagonal residual gives det=(1+z)^3 and an exact nonzero spatial Ward response for the six-source pullback. The statically isospectral single-edge spin-frame family permits positive driven inertia, numerically checked in the archived four-flag comparison. This is not the full FM.18 or autonomous geometry. COSMO-028 targets the actual shared-edge operator/state dictionary and constraint dynamics. PCV-001/002 establish conventional string convergence and finite periodic spin-two spectra with an explicit extrapolation obstruction; no physical measurements or continuum gauge identification.
+
+## COSMO-028 / FD-001B
+
+[Manuscript](../../manuscripts/gravity-cosmology/TFT_COSMO_028_Collective_Phase_Space.pdf), [ZIP](../../reproducibility/gravity-cosmology/TFT_COSMO_028_Collective_Phase_Space_Reproducibility.zip), [Lean](../../formal/lean-4.19/cosmo-028/CollectivePhase.lean), [calculation](../../computational/cosmo-028/). FD exact canonical chart; physical Q and commutator P form conditional nondegenerate quantum variational plane. Spectral closure requires a single positive line. Projected hopping and imbalance fail closure despite nonzero brackets. The actual relational length dictionary and full constrained geometry remain open (COSMO-029).
