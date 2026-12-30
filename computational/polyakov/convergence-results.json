@@ -1,0 +1,164 @@
+[
+  {
+    "signature": "euclidean",
+    "n": 2,
+    "faces": 8,
+    "action": "5/4",
+    "continuum": "4/3",
+    "absolute_error": "1/12",
+    "previous_error_ratio": null
+  },
+  {
+    "signature": "euclidean",
+    "n": 4,
+    "faces": 32,
+    "action": "21/16",
+    "continuum": "4/3",
+    "absolute_error": "1/48",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "euclidean",
+    "n": 8,
+    "faces": 128,
+    "action": "85/64",
+    "continuum": "4/3",
+    "absolute_error": "1/192",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "euclidean",
+    "n": 16,
+    "faces": 512,
+    "action": "341/256",
+    "continuum": "4/3",
+    "absolute_error": "1/768",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "euclidean",
+    "n": 32,
+    "faces": 2048,
+    "action": "1365/1024",
+    "continuum": "4/3",
+    "absolute_error": "1/3072",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "euclidean",
+    "n": 64,
+    "faces": 8192,
+    "action": "5461/4096",
+    "continuum": "4/3",
+    "absolute_error": "1/12288",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "lorentzian",
+    "n": 2,
+    "faces": 8,
+    "action": "-9/8",
+    "continuum": "-7/6",
+    "absolute_error": "1/24",
+    "previous_error_ratio": null
+  },
+  {
+    "signature": "lorentzian",
+    "n": 4,
+    "faces": 32,
+    "action": "-37/32",
+    "continuum": "-7/6",
+    "absolute_error": "1/96",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "lorentzian",
+    "n": 8,
+    "faces": 128,
+    "action": "-149/128",
+    "continuum": "-7/6",
+    "absolute_error": "1/384",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "lorentzian",
+    "n": 16,
+    "faces": 512,
+    "action": "-597/512",
+    "continuum": "-7/6",
+    "absolute_error": "1/1536",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "lorentzian",
+    "n": 32,
+    "faces": 2048,
+    "action": "-2389/2048",
+    "continuum": "-7/6",
+    "absolute_error": "1/6144",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "lorentzian",
+    "n": 64,
+    "faces": 8192,
+    "action": "-9557/8192",
+    "continuum": "-7/6",
+    "absolute_error": "1/24576",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "euclidean_nonconformal",
+    "n": 2,
+    "faces": 8,
+    "action": "27/16",
+    "continuum": "7/4",
+    "absolute_error": "1/16",
+    "previous_error_ratio": null
+  },
+  {
+    "signature": "euclidean_nonconformal",
+    "n": 4,
+    "faces": 32,
+    "action": "111/64",
+    "continuum": "7/4",
+    "absolute_error": "1/64",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "euclidean_nonconformal",
+    "n": 8,
+    "faces": 128,
+    "action": "447/256",
+    "continuum": "7/4",
+    "absolute_error": "1/256",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "euclidean_nonconformal",
+    "n": 16,
+    "faces": 512,
+    "action": "1791/1024",
+    "continuum": "7/4",
+    "absolute_error": "1/1024",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "euclidean_nonconformal",
+    "n": 32,
+    "faces": 2048,
+    "action": "7167/4096",
+    "continuum": "7/4",
+    "absolute_error": "1/4096",
+    "previous_error_ratio": "4"
+  },
+  {
+    "signature": "euclidean_nonconformal",
+    "n": 64,
+    "faces": 8192,
+    "action": "28671/16384",
+    "continuum": "7/4",
+    "absolute_error": "1/16384",
+    "previous_error_ratio": "4"
+  }
+]
