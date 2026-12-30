@@ -1,0 +1,320 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype,xcolor,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{142C42}
+\definecolor{teal}{HTML}{087E82}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={Tensor Criticality},pdfauthor={Keith Blaze}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{navy} THIS FROM THAT}
+\fancyhead[R]{\small\color{navy} TENSOR CRITICALITY 001}
+\fancyfoot[L]{\small Keith Blaze | December 2026}
+\fancyfoot[R]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{.24em}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\allowdisplaybreaks
+\begin{document}
+\thispagestyle{empty}
+\vspace*{.48in}
+{\large\sffamily\color{teal} THIS FROM THAT}\par
+\vspace{.2in}
+{\huge\bfseries\color{navy} Tensor Criticality}\par
+\vspace{.12in}
+{\Large Canonical switches, directional geometry and the spectral conditions for massless tensor propagation}\par
+\vspace{.28in}
+{\large Keith Blaze}\par
+December 29, 2026
+\vspace{.27in}
+
+\noindent\textbf{Abstract.} The exact seven-resource switch generator gives a dynamical intrinsic resistance geometry on quantum expectation values. Its permutation-symmetric vacuum does not select a three-dimensional spectral subspace. An explicit pure state, realized by strictly positive probabilities on all 465 canonical graph configurations, separates a three-dimensional directional band by the rational gap $2/25$. Its metric tangent has rank six, as does the limiting tangent in the selected frame at the symmetric vacuum. The complete symmetric frequency-dependent inverse response of the latter tangent is computed by compressing the previously certified four-pole edge response. Both algebraic transverse-traceless directions have positive spectral weights, with an exact residue ratio $10/3$ in a common Frobenius normalization. The static inverse kernel is strictly positive and contains no spatial diffeomorphism null directions. A product refinement of the unchanged local switches has no momentum dispersion at any population. More generally, in a permutation-invariant regular-graph vacuum the normalized linear edge-response spectrum is the same in every active direction, even for permutation-invariant coupled matter. Thus no tensor-selective softening follows from this symmetric linear response alone. The calculation isolates the need for dynamical geometric phase selection, intercell propagation, constraints and an infrared critical spectral measure. The massless Einstein tensor dispersion is not assumed or obtained by adjusting the static stiffness.
+
+\vspace{.2in}
+\[
+\boxed{\delta_{\rm dir}=\frac{2}{25},\qquad
+\operatorname{rank}\mathcal J=6,\qquad
+\frac{\chi_\times}{\chi_+}=\frac{10}{3}.}
+\]
+\noindent The directional band gap is a Laplacian separation, not a quantum energy gap. The rank and ratio pertain to the explicitly specified geometry and response; they do not constitute an empirical gravitational prediction.
+\clearpage
+
+\section{Canonical microscopic switches}
+
+The starting point is the unchanged four-regular simple connected graph sector on seven labeled vertices, with switch
+\begin{equation}
+(ab,bc,cd)\longleftrightarrow(ac,bc,bd),\qquad
+H_0=J_*(M-B),\quad J_*>0.
+\end{equation}
+Here $B$ counts allowed central-edge transitions with multiplicity and $M$ is its row sum. The reference is $\eta=0$ in the original $J_*[(1+\eta)M-B]$ law. It is not a claim that $\eta$ is selected dynamically. The previous exact enumeration gives 465 configurations on seven vertices, the complements of the two-regular graphs with cycles $7$ or $3+4$. The switch graph is connected and reversible. The quadratic form of $H_0$ is a sum of $J_*B_{GH}|\psi_G-\psi_H|^2/2$ over ordered pairs; its unique normalized vacuum has constant amplitudes $1/\sqrt{465}$. The companion certificate reruns the enumeration and verifies reversibility and connectivity.
+
+On this Hilbert space let $X_e$ be the diagonal occupation operator for an unordered potential edge $e$. Let $U$ be the unsigned vertex-edge incidence of the complete potential graph $K_7$. The vector of expectations $q_e=\langle\Psi|X_e|\Psi\rangle$ satisfies the exact constraints
+\begin{equation}
+UX=4\one I,\qquad Uq=4\one,\qquad
+U\dot q=U\ddot q=0 .
+\end{equation}
+The equations of motion are not assumptions about a continuous strain; they follow by differentiating under the switch Schr\"odinger evolution:
+\begin{equation}
+\dot q_e=\frac{i}{\hbar}\langle[H_0,X_e]\rangle,
+\qquad
+\ddot q_e=-\frac1{\hbar^2}\langle[H_0,[H_0,X_e]]\rangle.
+\end{equation}
+These equations are not a closed second-order system in $q$ alone. Relative phases in the microscopic wave function can change $\dot q$ while leaving $q$ unchanged. The same conservation identities hold when the earlier oscillator coupling diagonal in graph configurations is included, since it commutes with each $X_e$. The geometry included here is an expectation geometry, not a simultaneous sharp configuration.
+
+For $K_7$, $UU^{\mathsf T}=5I+\one\one^{\mathsf T}$ is invertible. The active linear deformation space and projection are
+\begin{equation}
+\mathcal T=\ker U,\quad
+P=I-U^{\mathsf T}(UU^{\mathsf T})^{-1}U,
+\qquad \dim\mathcal T=14.
+\end{equation}
+Permutation invariance gives $q^0_e=2/3$. The covariance of the centered $X_e$ in the uniform vacuum is exactly $P/3$ (diagonal $2/9$, shared-vertex entries $-2/45$, disjoint entries $1/45$). These numbers also follow from the seven exact degree constraints and pair-exchange symmetry. In particular every direction in $\mathcal T$ is accessible locally as an expectation change; below this is realized by an explicit positive distribution.
+
+\section{Dynamical directional geometry}
+
+Write $L(q)=4I-A(q)$ where $A(q)$ is symmetric with off-diagonal entries $q_e$ and zero diagonal. Equivalently $L(q)=\sum_e q_e b_e b_e^{\mathsf T}$ with $b_{ij}=e_i-e_j$. For positive expected weights, the null space is precisely $\mathbb R\one$. An intrinsic Euclidean distance geometry is given by $Y(q)=(L(q)^+)^{1/2}$ with row vectors $y_i$. Then
+\begin{equation}
+d_{ij}^2=\|y_i-y_j\|^2=b_{ij}^{\mathsf T}L(q)^+ b_{ij}.
+\end{equation}
+This is the effective-resistance distance squared in the chosen Euclidean embedding. It is defined without assigning an external position to the vertices. On the positive region it evolves by the original quantum expectation dynamics. In particular a nonzero $\delta L$ on $\one^\perp$ produces a nonzero derivative of its inverse. All distances together determine that centered inverse by double centering. The embedding is intrinsically six-dimensional at this reference. Let $P_0=I-\one\one^{\mathsf T}/7$ and $\ell=14/3$. Then
+\begin{equation}
+L(q^0)=\ell P_0,\quad
+\delta Y=-\frac{1}{2\ell^{3/2}}\delta L
+\quad\text{on }\one^\perp.
+\end{equation}
+The derivative here holds because the reference is a scalar on that subspace. It shows explicitly that the directional vectors can evolve without adding independent strain variables.
+
+There is an exact selection obstruction at $q^0$. Any vertex-space projector invariant under all vertex permutations has constant diagonal and constant off-diagonal entries. On $\one^\perp$ it is a scalar multiple of the identity, hence its rank there is either zero or six. Thus a permutation-equivariant rank-three spectral projector defined at the symmetric vacuum cannot exist. Choosing three eigenvectors from this degenerate band is not a selection law. This excludes this class of smooth intrinsic spectral selectors at the symmetric point; it is not a no-go argument for phase selection in an infinite system.
+
+A realizable split state provides a constructive alternative. Partition the seven labels into three pairs and a remaining label. Define the seven rows of a matrix $V$ as
+\begin{equation}
+V=\frac1{\sqrt2}
+\begin{pmatrix}
+1&0&0\\-1&0&0\\0&1&0\\0&-1&0\\0&0&1\\0&0&-1\\0&0&0
+\end{pmatrix}.
+\end{equation}
+This is an explicitly chosen chart, with $V^{\mathsf T}V=I$ and $V^{\mathsf T}\one=0$. Define $t_e=\|V^{\mathsf T}b_e\|^2$ and $r=Pt$. Evaluation of the projection gives
+\begin{equation}
+r_{ij}=\begin{cases}
+4/5& i,j\text{ form a pair},\\
+-1/5& i,j\text{ are in different pairs},\\
+0&\text{one is the remaining vertex}.
+\end{cases}
+\end{equation}
+Every row sums to zero. With $u=1/10$ put $q^u=q^0+ur$. This is not only a feasible weighted adjacency; it is an exact expectation of the unchanged quantum system. With $A(G)$ the edge-occupation vector of a sharp graph, define
+\begin{equation}
+p_G=\frac{1+3u\,r^{\mathsf T}(A(G)-q^0)}{465}.
+\end{equation}
+The vacuum mean and covariance give $\sum p_G=1$ and $\sum p_G A(G)=q^0+ur$. Enumeration gives the exact probability range $[2/2325,13/4650]$, entirely positive. Thus $|\psi\rangle=\sum_G\sqrt{p_G}|G\rangle$ is a pure normalized state with the specified expected adjacency.
+
+The perturbation of the Laplacian acts on the three pair-difference directions as $4u/5$, on the two centered pair-sum differences as $-6u/5$, on the contrast between the remaining vertex and the paired vertices as zero, and on the constant as zero. Therefore
+\begin{equation}
+\operatorname{Spec}L(q^u)=
+\left\{0,\left(\frac{341}{75}\right)^{[2]},
+\frac{14}{3},\left(\frac{356}{75}\right)^{[3]}\right\}.
+\end{equation}
+The multiplicity-three band is isolated by $2/25$. This is spectral geometry, not an energy splitting of $H_0$. Its projector persists under sufficiently small changes of the state by spectral continuity. For a moving state, one may use its largest three-dimensional band whenever it remains isolated; the choice of this band as the geometry is still a reconstruction convention. A permutation-equivariant projector exists locally near such split states.
+
+The state can be made genuinely dynamical without changing the Hamiltonian. Put $O_G=r^{\mathsf T}A(G)$ and assign phases $\psi_G=\sqrt{p_G}\exp(i\theta O_G)$ for a sufficiently small positive real $\theta$. At this initial time the expectation $q^u$ is unchanged, while
+\begin{equation}
+\frac{\mathrm d}{\mathrm dt}\langle O\rangle
+=\frac{2J_*}{\hbar}\sum_{G<H}B_{GH}\sqrt{p_Gp_H}
+(O_H-O_G)\sin[\theta(O_H-O_G)]>0.
+\end{equation}
+Here the order on configurations is arbitrary and $\theta$ is sufficiently small that all nonzero summands are positive. The variance of $O$ in the uniform state is $\|r\|^2/3>0$ and connectedness ensures some switch has $O_H\ne O_G$. Reversing $\theta$ reverses the derivative, explicitly displaying the phase dependence. Continuity preserves the directional band for a nonzero time interval. Neither this construction nor the Laplacian band proves that such states minimize the quantum energy; in fact the reference vacuum of $H_0$ is uniform.
+
+\section{Rank-six metric tangent}
+
+At the split state let $\ell_u=356/75$. On its isolated spectral band choose a locally continuous orthonormal frame $V(q)$ with $V(q^u)=V$. Use the dimensionless metric candidate
+\begin{equation}
+h(q)=\ell_u V(q)^{\mathsf T}L(q)^+V(q).
+\end{equation}
+At the reference $h=I$. In a smooth frame the two frame derivative terms cancel because the inverse is a scalar on the reference band and $\delta(V^{\mathsf T}V)=0$. Thus the tangent at the split state, and its limiting fixed-chart tangent at $q^0$ with $\ell_u$ replaced by $\ell$, is
+\begin{equation}
+\delta h= -\frac1{\ell_u}V^{\mathsf T}\delta L V.
+\end{equation}
+Let $T$ denote the $6\times21$ linear map from edge weights into the raw components $(11,22,33,23,13,12)$ of $V^{\mathsf T}\delta L V$, so $T_{(ab),e}=(V^{\mathsf T}b_e)_a(V^{\mathsf T}b_e)_b$. Then
+\begin{equation}
+TPT^{\mathsf T}=
+\begin{pmatrix}
+2/3&1/15&1/15&0&0&0\\
+1/15&2/3&1/15&0&0&0\\
+1/15&1/15&2/3&0&0&0\\
+0&0&0&1&0&0\\
+0&0&0&0&1&0\\
+0&0&0&0&0&1
+\end{pmatrix}.
+\end{equation}
+For example the diagonal trace vector is projected to $r$, so its norm squared is $12/5$. The off-diagonal rows have zero incidence sum, two distinct such rows are orthogonal and each has squared norm one. The diagonal rows have zero inner products with the off-diagonal rows. Applying $P=I-U^{\mathsf T}(5I+\one\one^{\mathsf T})^{-1}U$ to the three diagonal rows gives the displayed diagonal block. The certificate verifies every matrix entry using exact rational arithmetic.
+
+In an orthonormal Frobenius basis of symmetric tensors the off-diagonal rows are multiplied by $\sqrt2$, and the diagonal block is diagonalized into trace and traceless directions. Denote the corresponding map by $T_F$ and Gram matrix by $G_F$. Its eigenvalues are
+\begin{equation}
+\operatorname{Spec}G_F=
+\left\{\frac45,\frac35,\frac35,2,2,2\right\},
+\qquad
+\boxed{\operatorname{rank}(T_FP)=6.}
+\end{equation}
+Hence the rank-six result holds at the split state's moving-frame tangent and in the fixed-frame symmetric-vacuum limit. This is a metric candidate derived from resistance geometry, not yet a physical Lorentzian metric. The same algebraic tangent (up to sign and normalization) governs compression of the Laplacian into $V$, so it can be probed by the archived scalar quadratic law.
+
+Specifically the earlier coupled oscillator Hamiltonian has quadratic stiffness $Z(\Delta^2I+\gamma_s^2\widehat L)$, with $\gamma_s^2=\kappa/Z$. The projected expected stiffness depends on $V^{\mathsf T}L(q)V$ exactly. In the full quantum response this is the corresponding normalized spectral moment, not the full propagator. The previous investigation already showed that the interacting oscillator response contains a nonzero complementary Schur term. Consequently it is not valid to identify this compression with a physical acoustic tensor without calculating that term and deriving a spatial momentum and physical clock.
+\section{Direct stiffness and the gravitational constraints}
+
+Exact vacuum response is now calculated in the fixed chart at $q^0$. We do not transfer the vacuum response unchanged to the time-dependent split state. Define the centered linear metric observable, in Frobenius coordinates, by
+\begin{equation}
+Y_h=-\ell^{-1} T_F(X-q^0 I).
+\end{equation}
+The use of linearized observables is important: the nonlinear expectation-dependent resistance map is not identical to the expectation of an operator-valued pseudoinverse.
+
+With source $H(f)=H_0-f^{\mathsf T}Y_h$, let $E(f)$ be its ground energy. Its zero source gradient is zero and its negative Hessian is the static connected susceptibility $\chi_h(0)$. Define $U_h(s)=\sup_f[E(f)+f^{\mathsf T}s]$ for expected $Y_h=s$. The simple isolated vacuum and the positive susceptibility give local invertibility of $s=-\nabla_f E$. Differentiating the Legendre transform yields
+\begin{equation}
+\nabla_s U_h=f,\qquad
+K_h=\nabla_s^2 U_h=\chi_h(0)^{-1}.
+\end{equation}
+This is the direct static energy curvature of an expectation constraint. It is not an independently added bare spring. The frequency kernel for linear response is likewise the inverse of the connected susceptibility where invertible. In particular, the negative Hessian of an externally sourced energy is not the stiffness of the expectation itself.
+
+The previous exact edge calculation \cite{sg} in units $z=(\hbar\omega/J_*)^2$ gives
+\begin{align}
+J_*\chi_X(i\omega)&=X(z)P,\\
+X(z)&=\frac{N(z)}{D(z)},\\
+N(z)&=\frac{48}{31}(7z^3+44744z^2+81805824z
++31900682240),\nonumber\\
+D(z)&=z^4+6720z^3+13647168z^2\notag\\
+&\hspace{2em}+7873586176z+1172629094400.
+\end{align}
+This formula uses energy-valued sources $-f_eX_e$; dimensionless sources $-J_*q_eX_e$ have a different normalization. Its first two coefficients are
+\begin{equation}
+X_1=X(0)=\frac{66283}{1573560},\qquad
+X_3=-X'(0)=\frac{10161500077}{58127590656000}.
+\end{equation}
+Both are strictly positive. By linear push-forward of the response and inversion,
+\begin{align}
+J_*\chi_h(i\omega)&=\ell^{-2}X(z)G_F,\\
+\boxed{\mathcal K_h(i\omega)=J_*\ell^2\frac{D(z)}{N(z)}G_F^{-1}.}
+\end{align}
+The six-by-six inverse response is exact for the linear metric observables of this vacuum. The induced expectation inertia and static stiffness follow:
+\begin{equation}
+K_h=\frac{J_*\ell^2}{X_1}G_F^{-1},\qquad
+\mathcal G_h=\frac{\hbar^2\ell^2}{J_*}
+\frac{X_3}{X_1^2}G_F^{-1}.
+\end{equation}
+Both are positive definite. The microscopic degree constraints leave 14 directions and do not supply the gravitational Hamiltonian and momentum constraints. The compression has eight invisible directions in $\mathcal T$, not proved gauge redundancies; their elimination by response projection does not generate a diffeomorphism group.
+
+To test the spatial Ward condition of an ungauge-fixed covariant candidate, take $\delta s_{ij}=k_i\xi_j+k_j\xi_i$ at zero frequency with $k\ne0$. For nonzero $\xi$ the norm squared is $2|k|^2|\xi|^2+2(k\cdot\xi)^2>0$. The derived static six-component kernel gives a strictly positive quadratic energy rather than zero. For a static flat reference the spatial diffeomorphism directions would be null in an ungauge-fixed invariant action, with the corresponding lapse and shift constraints. The computed kernel does not have this property; it could at most describe constrained observables or a gauge-fixed representation if a separate derivation of the missing constraints were supplied. No lapse or shift variables or such gauge fixing have been derived here. This is a concrete failed Ward-null test for the proposed identification, not a proof that no larger gravitational theory can exist.
+
+\section{Momentum-resolved tensor susceptibility}
+
+The seven-resource model has no intrinsic translation group in three spatial dimensions. To test a completely specified refinement without silently adding intercell stiffness, consider $L_c^3$ independent copies of the canonical cell on a periodic index set $\Lambda=(\mathbb Z/L_c\mathbb Z)^3$. The Hamiltonian is $H_\Lambda=\sum_x H_{0,x}$, with switches restricted to each copy. This is a declared tensor-product comparator, not the original globally unrestricted graph sector or a connected physical-space construction. The ground state is the product vacuum. The normalized discrete Fourier transform of $Y_h(x)$ is $|\Lambda|^{-1/2}\sum_x e^{-ik\cdot x}Y_h(x)$. Connected cross-cell correlations vanish at every time, since the dynamics factorizes. Hence at every allowed momentum and every $L_c$,
+\begin{equation}
+\chi_h(i\omega,k)=\chi_h(i\omega),\qquad
+\mathcal K_h(i\omega,k)=\mathcal K_h(i\omega).
+\end{equation}
+This computes the whole symmetric frequency and index-momentum dependence for the product comparator. The companion code verifies the discrete orthogonality at $L_c=2$; the proof holds at all $L_c$. Intra-cell coupled matter does not change the factorization if cells remain independent, though it changes the local frequency kernel. No assertion is made here about uncomputed intercell interactions.
+
+For index-momentum along axis one, use the orthonormal Frobenius tensors
+\begin{equation}
+E_+=\frac1{\sqrt2}\operatorname{diag}(0,1,-1),
+\qquad
+E_\times=\frac1{\sqrt2}(e_2e_3^{\mathsf T}+e_3e_2^{\mathsf T}).
+\end{equation}
+They satisfy $k_iE_{ij}=0$, $\tr E=0$ and $\tr E_AE_B=\delta_{AB}$. At this direction their response block is decoupled from the other four Frobenius directions. The algebraic transverse-traceless (TT) susceptibility and inverse are
+\begin{equation}
+\boxed{
+J_*\chi_{\rm TT}(i\omega,k)=X(z)
+\begin{pmatrix}27/980&0\\0&9/98\end{pmatrix},
+\qquad
+\mathcal K_{\rm TT}=\chi_{\rm TT}^{-1}.}
+\end{equation}
+The two directions have exactly the same pole positions but different residues in one declared metric normalization:
+\begin{equation}
+\boxed{\chi_\times/\chi_+=10/3.}
+\end{equation}
+The mismatch cannot be removed by a common scalar clock or metric rescaling. Independent rescalings of the polarizations would alter the declared Frobenius metric normalization. Since this is a chosen chart and not a physically calibrated metric, the ratio is a reproducible model diagnostic, not a prediction for gravitational waves in nature.
+
+For example the plus static susceptibility in units $1/J_*$ is enclosed by
+\[
+\begin{gathered}
+0.001160530444161192273752328659672516\\
+\le J_*\chi_+(0)\le\\
+0.001160530444161192273752328659672517.
+\end{gathered}
+\]
+The cross susceptibility is exactly $10/3$ times larger. The full certificate retains 36-decimal rational enclosures for these static quantities and their inverses. The stiffnesses in units $J_*$ are approximately $861.674939275531$ and $258.502481782659$, respectively. Both stay strictly positive in the entire tensor-product refinement. Consequently
+\begin{equation}
+\lim_{k\to0}|k|^2\chi_{\rm TT}(0,k)=0
+\end{equation}
+in the infinite product index lattice. The requested nonzero $|k|^{-2}$ singularity does not occur in this construction.
+
+\section{Dispersion and physical residue}
+
+The four positive dimensionless excitation energies $r_j$ that couple to the edge probes are precisely the roots of
+\begin{equation}
+r^4-148r^3+7592r^2-155936r+1082880=0.
+\end{equation}
+For completeness the certificate repeats graph enumeration and the stabilizer quotient: the seven orbit populations are $(20,10,15,120,120,60,120)$. The centered edge vector generates a four-dimensional Krylov space. Its annihilating polynomial is the one above and the weighted graph Laplacian is self-adjoint, so every one of its four distinct eigenspaces has nonzero edge weight. The roots lie respectively in the outward intervals
+\[
+\begin{gathered}
+[15.224994576038271,15.224994576038272],\\
+[24.095180959411336,24.095180959411337],\\
+[53.347523228385184,53.347523228385185],\\
+[55.332301236165207,55.332301236165208].
+\end{gathered}
+\]
+The exact scalar response is $X(z)=\sum_j A_j/(z+r_j^2)$, where $A_j=N(-r_j^2)/D'(-r_j^2)>0$. Positivity follows from the spectral sum and is verified directly by interval evaluation of the rational expression at the isolated roots. With $a_+=27/980$, $a_\times=9/98$, for example,
+\begin{align*}
+a_+A_1&\in[0.252223112670677,0.252223112670678],\\
+a_\times A_1&\in[0.840743708902258,0.840743708902259].
+\end{align*}
+These are residues of the dimensionless $J_*\chi$ relative to $z$, not calibrated gravitational residues. All four poles have positive weights in both channels. Analytic continuation $z\mapsto-(\hbar(\omega+i0)/J_*)^2$ gives
+\begin{equation}
+\omega_j(k)=J_*r_j/\hbar
+\end{equation}
+at every index momentum. The derivative approximation gives the common positive squared characteristic frequency $(\hbar\omega_{\rm quad}/J_*)^2=X_1/X_3$, with the certified square-root enclosure
+\[ [15.522857595236683,15.522857595236684]. \]
+It is not the exact pole because the full kernel is rational with four coupled poles. There is no massless dispersion, and the index-momentum derivative of each pole is zero, not a measured physical velocity.
+
+The corresponding target in a physically normalized tensor sector would be a pole
+\begin{equation}
+\chi_{\rm TT}(i\omega,k)=
+\frac{I_2}{Z_T(\omega^2+c_*^2|k|^2)}+\chi_{\rm reg}(i\omega,k),
+\quad Z_T,c_*^2>0,
+\end{equation}
+with subleading regular contributions in the appropriate joint infrared limit. It requires $|k|^2\chi_{\rm TT}(0,k)\to I_2/(Z_Tc_*^2)$ and, under control of the frequency moment of the regular part, $|k|^4[-\partial_{\omega^2}\chi_{\rm TT}(0,k)]\to I_2/(Z_Tc_*^4)$. These are necessary response checks for the specified pole; the static singularity alone is not sufficient to prove a massless pole. For finite excitation gap $d$ the exact spectral positivity inequality is
+\begin{equation}
+0\preceq-\partial_{\omega^2}\chi(0,k)
+\preceq\frac{\hbar^2}{d^2}\chi(0,k).
+\end{equation}
+For the product comparator $d$ may be taken as its lowest probe-accessible energy $J_*r_1$ independently of $L_c$. Thus the two target nonzero limits cannot arise here. A uniform spectral lower bound in any normalized accessible channel excludes physical poles below it, irrespective of susceptibility magnitude. With a uniform covariance bound $C$ it additionally implies $\chi(0,k)\preceq 2C I/d$. To obtain a massless tensor pole with nonzero weight one needs accessible energies tending to zero in common physical units, with the correct spectral-weight scaling.
+
+\section{A population-independent symmetry restriction}
+
+A stronger restriction applies to the unrestricted original regular-graph law, not just the product comparator. Consider $n\ge4$ vertices of fixed degree and any Hamiltonian equivariant under all vertex permutations, in a permutation-invariant vacuum. This includes the stated graph-oscillator law if the symmetric vacuum and permutation-invariant oscillator coupling are retained. For a symmetric energy spectral projection in the centered edge response, its matrix entries can depend only on the intersection size of unordered potential edges, namely identical, sharing one vertex or disjoint. The same holds for any even-frequency susceptibility or moment. Write the three entries as $a,b,c$.
+
+If $v\in\ker U_n$ then $\sum_e v_e=0$. For fixed $e=ij$ the sum of $v_f$ over distinct edges sharing one endpoint with $e$ is $-2v_e$ by the row constraints. The sum over disjoint edges is $v_e$. Therefore
+\begin{equation}
+Wv=(a-2b+c)v.
+\end{equation}
+The degree identities make the range perpendicular to $\operatorname{ran}U_n^{\mathsf T}$. Since $U_nU_n^{\mathsf T}=(n-2)I+\one\one^{\mathsf T}$ is invertible, the centered symmetric spectral response is
+\begin{equation}
+\boxed{W(dE)=w(dE)P_n,\qquad
+P_n=I-U_n^{\mathsf T}(U_nU_n^{\mathsf T})^{-1}U_n.}
+\end{equation}
+This conclusion does not require a perturbative expansion or an estimate of the actual scalar measure $w$. It holds for the full interacting response whenever the hypotheses hold, not just for the bare switch vacuum. Hence every normalized linear edge-deformation direction in $\ker U_n$ has the same scalar spectral measure. A chosen momentum decomposition of linear edge probes cannot turn their pole positions into a momentum-dependent dispersion inside this symmetric finite representation. A nonsingular pushed-forward tensor metric changes Gram factors but not the accessible pole positions. A common physically normalized limit that preserves this property cannot selectively soften only its TT directions while keeping other normalized active edge modes gapped. This is a conditional obstruction: symmetry-broken limiting states, nonlinear observables, changes in the metric reconstruction, nonuniform normalizations and new local interactions can invalidate the hypotheses. It neither proves a uniform gap for all unrestricted graph populations nor excludes a critical phase.
+
+\section{The required microscopic continuation}
+
+The six stages have now been tested in order. Exact switches produce evolving expected adjacency and intrinsic directional distances. A split state realizes an isolated rank-three subspace, and the metric tangent in that state has rank six. The finite reference response gives both algebraically transverse-traceless directions, positive residues and positive static stiffness without tuning. The unsupplied ingredients are physical gravitational constraints, a dynamical selection law for the directional phase, and a connected refinement with a derived physical translation structure. The independent-cell comparator fails to yield tensor criticality or any dispersion, while the symmetric unrestricted response does not differentiate its normalized edge directions spectrally.
+
+The next research objective is not to set one element of $K_h$ to zero. It is to identify a sequence of microscopic states or invariant phases under the original coupled dynamics for which relational locality is established, the directional band is stable at the appropriate scale and the permutation-invariant linear-response obstruction no longer applies. In that phase one must calculate the full momentum-resolved mixed metric and matter response, derive the constraints before reduction, and verify a finite positive $Z_T$ and a common measured clock. A nontrivial continuum limit must then control the physical spectral measures uniformly in the volume and regulator. The Yang--Mills gap problem is independent of the required tensor-channel gap closure. Nothing in the present proof fixes Newton's constant or a cosmological evolution law.
+
+\section*{Reproducibility}
+The companion program invokes the unchanged preceding spectral certificate, verifies the 465-state probability construction, diagonalizes the directional Laplacian by exact invariant subspaces, calculates the metric Gram matrix with rational arithmetic, reproduces the rational response moments and certifies pole positions and residues by rational interval arithmetic. The program requires Python's standard library only. It verifies a finite Fourier orthogonality test in addition to the analytic product proof. Run \texttt{python3 certify\_tensor.py} in the archive directory and compare its output with \texttt{certificate.txt}. All pure-mathematical decimal intervals in the output use outward rounding; the excitation and residue intervals use 15 decimal places, without claiming physical unit calibration.
+
+\begin{thebibliography}{9}
+\bibitem{sg} K. Blaze, \emph{This From That: Spectral Gravitation 001}, Dec. 29, 2026, exact switch response, oscillator coupling and geometric source ranks.
+\bibitem{prop} K. Blaze, \emph{This From That: Propagation Metric 001}, Dec. 29, 2026, equations F004--F006 and the periodic propagation comparator.
+\bibitem{cosmo} K. Blaze, \emph{This From That: Cosmology Connection 001}, Dec. 29, 2026, the seven-resource switch sector and clock-volume problem.
+\bibitem{uni} K. Blaze, \emph{This From That: Dynamical Metric Universality 001}, Dec. 29, 2026, the conditional common-propagation mechanism.
+\end{thebibliography}
+\end{document}

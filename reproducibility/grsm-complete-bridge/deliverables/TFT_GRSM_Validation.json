@@ -1,0 +1,39 @@
+{
+  "nodes": 45,
+  "edges": 116,
+  "status_counts": {
+    "PROVED_IDENTITY": 2,
+    "ARCHIVED_CONDITIONAL": 6,
+    "PROVED_CONDITIONAL": 14,
+    "OPEN": 20,
+    "PROVED_OBSTRUCTION": 2,
+    "AUDITED_OBSTRUCTION": 1
+  },
+  "acyclic": true,
+  "variational_history": 2720,
+  "historical_identifier_history": 4412,
+  "canonical_string_groups": 2290,
+  "concordance_rows": 2720,
+  "directly_anchored_source_ids": 80,
+  "non_direct_routing_rows": 2640,
+  "provisional_routing_rows": 2439,
+  "unmapped_source_rows": 201,
+  "historical_routing_rows": 4412,
+  "historical_provisional_rows": 3436,
+  "new_proof_rows": 18,
+  "updated_eq_count": 2738,
+  "updated_identifier_count": 4430,
+  "canonical_repo_crossrefs": 89,
+  "source_hashes": {
+    "sources/This_From_That_Equation_Register.csv": "2c160cf53c8f7a904df3e1938c60063263ddeda37c40206aa366983e9b79aa01",
+    "sources/Equation_Identifier_Registry.csv": "de0af9cc6bc463a40994b0226e9acd1a38423d9be9b27b51cf7f6241382c6039",
+    "sources/This_From_That_Master_Source_Manifest.csv": "526effafd8d8b4924b6121aff42e302bf3667a145d1e4d0a219a7f62fa93b882",
+    "deliverables/TFT_GRSM_Bridge_Map.tex": "e5250088c73c474791b3991a394fee79c71e2ac259a214462f7b821b8961ec8b",
+    "deliverables/TFT_GRSM_Bridge_Map.pdf": "0a67b2a7464abe65e21c8951487ec74a856b883a75964428534968dcc744b07f",
+    "deliverables/This_From_That_Equation_Register.csv": "58097cead2883946a258564a178e2d3a3465b90e7fe4ab87b060618949912594",
+    "deliverables/Equation_Identifier_Registry.csv": "c032696277487c15320f2b31685b316c823dd9bcb7b22c1eefa385b6f6371b7f"
+  },
+  "github_commit": "5c85bb58d232643558a7e8d5c7fd826eb2dcdd65",
+  "github_access": "public README, canonical-equations and proof-lineage inspected; direct git refused TLS verification; no remote edits; no fresh Lean checks",
+  "hash_convention": "Previous normalized_sha256 values untouched; new GRSM rows use SHA256 of exact raw_tex UTF-8 bytes as specified in proof register."
+}

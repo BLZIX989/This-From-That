@@ -1,0 +1,19 @@
+﻿phase,result,required_inputs,output,status,open_dependency
+I,abstract stationarity,differentiable admissible curves,intrinsic differential; no metric selection,derived,boundary and topology
+II,relative entropy and Gibbs,normalized distributions; support; measure,log-sum; constrained maximum,derived,physical measure
+III,switch and graph Hamiltonian,distinct edges; admissibility; activity definition,"rank-two update, positivity",tested finite example,configuration selection and original activity proofs
+IV,Hodge and heat geometry,chain branch; inner product; compact manifold,Hodge decomposition; short-time coefficients,conditional,uniform continuum control
+V,inverse variational calculus,regular smooth multiplier; topology,Helmholtz and homotopy,historical derivations retained,global inverse problem
+VI,metric reconstruction,holonomy; nondegenerate symbols,signature and conformal conditions,conditional,universal scale and dimension
+VII,spectral geometry,self-adjoint operator; bounded commutators,"functional calculus, heat coefficients",conditional,selection of spectral triple and convergence
+VIII,quantum dynamics,self-adjoint generator; CP semigroup,unitarity and CCR obstruction,derived,Lorentzian reconstruction and microscopic quantum measure
+IX,gauge structure,unitary link representation; algebra,"covariance, commutant, loop variation",conditional,unique algebra and global group
+X,matter,specific chiral representations,"anomaly sums, Higgs potential",tested finite benchmark,generations and representation selection
+XI,microscopic action,causal mesh weights; field content,coupled stationarity ansatz,open,"signed boosts, corners, Pfaffian, complete saddle"
+XII,effective action,invertibility; measures; derivative consistency,Schur and conditional stationary limit,derived conditional,"compactness, Hessian/correlation convergence"
+XIII,gravity,Lorentzian metric; diffeomorphism invariance,Einstein and TT benchmark,established conditional,independent microscopic massless modes
+XIV,particle physics,"measured boundary, scheme and content","EW masses; RG equations, seesaw",established conditional,"full two-loop flows, thresholds, independent parameters"
+XV,cosmology,FLRW; Einstein equations; matter state,Friedmann and perturbations,established conditional,microscopic cosmological observables
+XVI,correspondence,maps; convergence; likelihood,conditional observable theorem,conditional,independent experimental discrimination
+XVII,inverse program,physical benchmarks; model class,admissible inverse families,derived conditional,solve joint microscopic inverse
+XVIII,structural elimination,finite regular charts; weights,rank and residual Hessian,derived conditional,nonempty solution set and out-of-sample predictions

@@ -1,0 +1,127 @@
+{
+  "original_zip_sha256": "b9422a3c87b7a1afafaa34837325d14c98655b16897d62ca7a52d96d09b60386",
+  "new_entry_count": 30,
+  "github_commit": "5c85bb58d232643558a7e8d5c7fd826eb2dcdd65",
+  "files": {
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/additional_sources/Formal_Supersession_Register.csv": {
+      "sha256": "4f6b5af23d2b49c34bf55489ac02c4bcd397bd6ff51bce3feb6b5e0d301adf44",
+      "size": 8086
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/additional_sources/TFT_Reconciled_Geometry_and_Fields(2).tex": {
+      "sha256": "ae0227f2e15ea5d98aa409be460efdb76a39c8139e74efb8d489157ed68b8aa9",
+      "size": 23471
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/additional_sources/TFT_Renormalized_Selection_Reproducibility.zip": {
+      "sha256": "c54e68c994feec829fe5b3f408fe5f7a0d47881ee5b587a1acdbdbfeba3b36a6",
+      "size": 119908
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/additional_sources/This_From_That_Tensor_Criticality_001.tex": {
+      "sha256": "4c8e3fce21296cfa993b1be4d5db808c093509586e114a88c745753888f92459",
+      "size": 29755
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/archive/Final Drafts/URS_MASTER_003_Canonical_Equation_Registry.csv": {
+      "sha256": "c4df5900cba4b5635dccb808daaaa68eac79057ebf3d38080a4adf6d0e2a5d00",
+      "size": 1169089
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/archive/Final Drafts/URS_MASTER_003_Correction_Ledger.csv": {
+      "sha256": "0dc483c70e1a3a3551ce20a9adc3e986f0449cd5fcb518b180b1124552043ee9",
+      "size": 2693
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/archive/Final Drafts/URS_MASTER_003_Dependency_Matrix.csv": {
+      "sha256": "ad55b43190779d8e386e2beca5dae582faf3a9d120294692702be3eb8227c67c",
+      "size": 2765
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/archive/Final Drafts/URS_MASTER_003_Equation_Concordance.csv": {
+      "sha256": "d6df470365c24682a739c257a15c11d9b3e6963e44e183692bf1b98685623a35",
+      "size": 1266788
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/archive/Final Drafts/URS_MASTER_003_Publication_Equation_Index.csv": {
+      "sha256": "c0811ce856bbba1c5a57ee4311068d423464741d53cb27b1fd88b2f2bdc6ae37",
+      "size": 47466
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/Equation_Identifier_Registry.csv": {
+      "sha256": "c032696277487c15320f2b31685b316c823dd9bcb7b22c1eefa385b6f6371b7f",
+      "size": 1489298
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/Exact_Bridge_Certificate.txt": {
+      "sha256": "a8604405740cc856b7a39adfe9c38f3e88db331f5870571994f12078daf2cc9d",
+      "size": 1909
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/README_GRSM.md": {
+      "sha256": "c3196a9ac46479acba60b512b314d4a730bd0aa70d14c5d9d39dd77970085114",
+      "size": 4945
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Bridge_Map.pdf": {
+      "sha256": "0a67b2a7464abe65e21c8951487ec74a856b883a75964428534968dcc744b07f",
+      "size": 357563
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Bridge_Map.tex": {
+      "sha256": "e5250088c73c474791b3991a394fee79c71e2ac259a214462f7b821b8961ec8b",
+      "size": 49095
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Canonical_Crosswalk.csv": {
+      "sha256": "a2214a3a6ef628bd571a9d56657509404c1f3a9b21345d5f26349003ae2b53f9",
+      "size": 16735
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Dependency_Edges.csv": {
+      "sha256": "36f378d8baff7d668b12f62c213ea2548c53718a33232813f2fce3e0387784b8",
+      "size": 6525
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Dependency_Graph.dot": {
+      "sha256": "62a7521e0fd039439c3adfb238c38c6ebf9602793b00e3fa9cdcbe44cd8d02cb",
+      "size": 6991
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Dependency_Graph.pdf": {
+      "sha256": "b3fc9ef49741207b3a95c3c670aa1b2529414fd9244ff6718b4d4e5524ac95fd",
+      "size": 33896
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Dependency_Map.csv": {
+      "sha256": "92e56e3c81948ea9a65c352308e471d01c098b55003ea58e36c59a99899bbda0",
+      "size": 15263
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Historical_Routing.csv": {
+      "sha256": "406264720c4df7b74e8a14f3663fbc3d337a679a84e6a9e021172a819a83e557",
+      "size": 1294527
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Proof_Register.csv": {
+      "sha256": "c262d31608fceb26d13d5fa9eccb6da55e5dea32cf2f70b58736ed2a9da0e3c5",
+      "size": 7399
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Source_Routing.csv": {
+      "sha256": "ab554397beb5344c73ad92c9b2ad6190c46c133111a8d24cd701ee07db5a620b",
+      "size": 878864
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/TFT_GRSM_Validation.json": {
+      "sha256": "13cb3de01008a6022cc93be3f737207e3e8be272be11a7de1a065e5e12f29407",
+      "size": 1946
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/This_From_That_Equation_Register.csv": {
+      "sha256": "58097cead2883946a258564a178e2d3a3465b90e7fe4ab87b060618949912594",
+      "size": 965608
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/bridge_nodes.tsv": {
+      "sha256": "21bbf8dd63e23d6aa4c748bead185eb8acbcb46ef26ea9aff624183b1dea2597",
+      "size": 15009
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/build_grsm_registers.py": {
+      "sha256": "fef9a959d90f362ad097c636c270de242caa6a0a658098a6007efdf970e17162",
+      "size": 13650
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/deliverables/verify_grsm_bridges.py": {
+      "sha256": "c597c50e3a13e87bc470989729746442f747e75292062b0161c6bc333da417b6",
+      "size": 7016
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/sources/Equation_Identifier_Registry.csv": {
+      "sha256": "de0af9cc6bc463a40994b0226e9acd1a38423d9be9b27b51cf7f6241382c6039",
+      "size": 1485130
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/sources/This_From_That_Equation_Register.csv": {
+      "sha256": "2c160cf53c8f7a904df3e1938c60063263ddeda37c40206aa366983e9b79aa01",
+      "size": 958679
+    },
+    "Final Drafts/GRSM_Bridge_Campaign_20261230/sources/This_From_That_Master_Source_Manifest.csv": {
+      "sha256": "526effafd8d8b4924b6121aff42e302bf3667a145d1e4d0a219a7f62fa93b882",
+      "size": 21441
+    }
+  }
+}

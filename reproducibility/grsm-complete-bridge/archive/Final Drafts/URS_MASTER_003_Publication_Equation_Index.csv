@@ -1,0 +1,453 @@
+﻿publication_id,phase,publication_label,historical_tag,raw_tex,source_line
+P0001,Front matter,eq:bridge,,"\label{eq:bridge}
+\underbrace{\delta S_h[C_h]=0}_{\text{Microscopic dynamics}}
+\quad\xrightarrow[h\to0]{\text{controlled limit}}\quad
+\underbrace{\delta S_{\rm eff}[\varphi]=0}_{\text{Effective dynamics}}.",27
+P0002,Phase I: Primitive mathematical structures,eq:abstract,,"\label{eq:abstract}
+\underbrace{S}_{\text{Action}}:\underbrace{\mathcal C}_{\text{Domain}}\longrightarrow\mathbb R,
+\qquad
+\delta S[C;X]=\left.\frac{\dd}{\dd\epsilon}S[C_\epsilon]\right|_0 .",39
+P0003,Phase I: Primitive mathematical structures,eq:distinction,,"\label{eq:distinction}
+\Delta(x,y)=1-\delta_{xy},\qquad
+I(x,y)=\delta_{xy}.",45
+P0004,Phase II: Information and distinction,eq:shannon;eq:relative,,"H(p)&=-\sum_i p_i\log p_i,\label{eq:shannon}\\
+D(p\Vert q)&=\sum_{i:p_i>0}p_i\log(p_i/q_i).\label{eq:relative}",52
+P0005,Phase II: Information and distinction,eq:dataproc,,"\label{eq:dataproc}
+\underbrace{D(Tp\Vert Tq)}_{\text{Output distinction}}
+\le\underbrace{D(p\Vert q)}_{\text{Input distinction}}.",57
+P0006,Phase II: Information and distinction,eq:gibbs,,"p_i&=Z^{-1}e^{-\beta E_i},\quad Z=\sum_i e^{-\beta E_i},\label{eq:gibbs}\\
+U&=-\partial_\beta\log Z,\quad
+\partial_\beta^2\log Z=\operatorname{Var}(E),\quad
+F=-\beta^{-1}\log Z.",64
+P0007,Phase II: Information and distinction,pub:eq:1,,"\label{pub:eq:1}
+D(p_\theta\Vert p_{\theta+\delta\theta})
+=\tfrac12\mathcal I_{ab}\delta\theta^a\delta\theta^b+O(|\delta\theta|^3).",71
+P0008,Phase III: Configuration-space mathematics,eq:switch,,"u&=e_a-e_d,\quad v=e_c-e_b,\\
+A'-A&=uv^T+vu^T,\label{eq:switch}\\
+L'-L&=-(uv^T+vu^T),\quad \|L'-L\|_2=2.",78
+P0009,Phase III: Configuration-space mathematics,eq:micH,,"\label{eq:micH}
+\widehat H_N=\underbrace{M_N-B_N}_{\text{Configuration Laplacian}}
++\underbrace{\eta M_N}_{\text{Activity potential}}.",86
+P0010,Phase IV: Relational and cellular geometry,eq:dirichlet,,"\label{eq:dirichlet}
+\langle f,Lf\rangle=\tfrac12\sum_{xy}w_{xy}|f_x-f_y|^2\ge0 .",93
+P0011,Phase IV: Relational and cellular geometry,eq:hodge,,"\label{eq:hodge}
+\Delta_k=d_{k-1}d_{k-1}^\dagger+d_k^\dagger d_k,\qquad
+\langle u,\Delta_ku\rangle=\|du\|^2+\|d^\dagger u\|^2 .",97
+P0012,Phase IV: Relational and cellular geometry,eq:ds,,"\label{eq:ds}
+d_{s,N}(s)=-2\frac{\dd\log P_N}{\dd\log s}
+=2s\frac{\sum_j\lambda_je^{-s\lambda_j}}{\sum_j e^{-s\lambda_j}}.",104
+P0013,Phase IV: Relational and cellular geometry,eq:heat,,"\label{eq:heat}
+\Tr e^{-s\Delta}\sim(4\pi s)^{-d/2}
+\left[\operatorname{Vol}(M)+\tfrac{s}{6}\int_M R\,\dd V+O(s^2)\right].",111
+P0014,Phase V: General variational foundations,pub:eq:2,,"\label{pub:eq:2}\delta S[C;X]=\left.\frac{d}{d\epsilon}S[C_\epsilon]\right|_0,\qquad dS_C(X)=0\quad\text{for every admissible }X.",119
+P0015,Phase V: General variational foundations,,,"\delta S[q;u]&=\int (L_{q^i}u^i+L_{\dot q^i}\dot u^i)\,dt\\
+&=\int (L_{q^i}-d_tL_{\dot q^i})u^i\,dt.",126
+P0016,Phase V: General variational foundations,pub:eq:3,,"\label{pub:eq:3}S[q]=\int_0^1\langle q,\mathcal F[\lambda q]\rangle\,d\lambda.",131
+P0017,Phase V: General variational foundations,,,"\delta S[q;u]&=\int_0^1\langle u,\mathcal F[\lambda q]+\lambda D\mathcal F[\lambda q]q\rangle\,d\lambda\\
+&=\int_0^1\left\langle u,\frac{d}{d\lambda}(\lambda\mathcal F[\lambda q])\right\rangle d\lambda\\
+&=\langle u,\mathcal F[q]\rangle.",133
+P0018,Phase V: General variational foundations,,,"\Gamma&=\partial_t+v^i\partial_{q^i}+f^i\partial_{v^i},\\
+N^i{}_j&=-\tfrac12 f^i_{v^j},\\
+\Phi&=-f_q-\Gamma(N)-N^2.",141
+P0019,Phase V: General variational foundations,,,"C&=C^{\mathsf T},& B+B^{\mathsf T}&=2\dot C,\\
+A-A^{\mathsf T}&=\ddot C-\dot B^{\mathsf T}.",147
+P0020,Phase V: General variational foundations,pub:eq:4,,"\label{pub:eq:4}\boxed{\begin{gathered}g=g^{\mathsf T},\quad \det g\ne0,\quad
+\partial_{v^k}g_{ij}=\partial_{v^j}g_{ik},\\
+\Gamma g=N^{\mathsf T}g+gN,\qquad g\Phi=\Phi^{\mathsf T}g.\end{gathered}}",152
+P0021,Phase V: General variational foundations,pub:eq:5,,"\label{pub:eq:5}L_0=\int_0^1(1-s)g_{ij}(t,q,sv)v^iv^j\,ds.",156
+P0022,Phase V: General variational foundations,,,"\partial_jr_i-\partial_ir_j&=\partial_t r_{ij},\\
+\partial_jr_{ik}-\partial_ir_{jk}&=\partial_k r_{ij}.",158
+P0023,Phase V: General variational foundations,pub:eq:6,,"\label{pub:eq:6}L=\tfrac m2e^{\gamma t}(v^2-\omega_0^2q^2),\qquad \mathscr E=me^{\gamma t}(\ddot q+\gamma v+\omega_0^2q).",168
+P0024,Phase V: General variational foundations,pub:eq:7,,\label{pub:eq:7}A(t)=\begin{pmatrix}t^2&1\\t&-t^2\end{pmatrix}.,172
+P0025,Phase V: General variational foundations,pub:eq:8,,\label{pub:eq:8}\delta^2S=\int [u^{\mathsf T}L_{qq}u+2u^{\mathsf T}L_{qv}\dot u+\dot u^{\mathsf T}g\dot u]dt.,178
+P0026,Phase V: General variational foundations,pub:eq:9,,\label{pub:eq:9}H=p_iv^i-L=\tfrac12g^{ij}(p_i-A_i)(p_j-A_j)+V.,185
+P0027,Phase V: General variational foundations,pub:eq:10,,"\label{pub:eq:10}\omega_F=dq^i\wedge d\pi_i-\tfrac12 F_{ij}dq^i\wedge dq^j,\qquad H=\tfrac12g^{ij}\pi_i\pi_j+V.",187
+P0028,Phase V: General variational foundations,,,"\dot q^i&=H_{\pi_i},\\\dot\pi_i&=-H_{q^i}+F_{ij}H_{\pi_j}.",191
+P0029,Phase V: General variational foundations,pub:eq:11,,"\label{pub:eq:11}\{a,b\}=a_{q^i}b_{\pi_i}-a_{\pi_i}b_{q^i}+F_{ij}a_{\pi_i}b_{\pi_j}.",193
+P0030,Phase VI: Emergent geometric dynamics,,,"g^{(Q)}_{ij}(q),",207
+P0031,Phase VI: Emergent geometric dynamics,,,"g^{(\mathrm{prop})}_{\mu\nu}(x),",211
+P0032,Phase VI: Emergent geometric dynamics,,,"g^{(\mathrm{grav})}_{\mu\nu}(x),",215
+P0033,Phase VI: Emergent geometric dynamics,,R1,"{ \begin{aligned} g^{(Q)}&:\text{ variational kinetic geometry},\\ g^{(\mathrm{prop})}&:\text{ characteristic geometry},\\ g^{(\mathrm{grav})}&:\text{ dynamical geometry}. \end{aligned} } \tag{R1}",223
+P0034,Phase VI: Emergent geometric dynamics,,R2,{ g^{(Q)}_{\mu\nu} \propto g^{(\mathrm{prop})}_{\mu\nu} \propto g^{(\mathrm{grav})}_{\mu\nu}. } \tag{R2},227
+P0035,Phase VI: Emergent geometric dynamics,,R3,{ \ddot q^i = -C^i{}_{jk}(q)\dot q^j\dot q^k +D^i{}_j(q)\dot q^j +E^i(q). } \tag{R3},235
+P0036,Phase VI: Emergent geometric dynamics,,R4,"L(q,\dot q) = \frac12g_{ij}(q)\dot q^i\dot q^j +A_i(q)\dot q^i-V(q). \tag{R4}",241
+P0037,Phase VI: Emergent geometric dynamics,,R5,\frac{\partial L}{\partial\dot q^i} = g_{ij}\dot q^j+A_i. \tag{R5},245
+P0038,Phase VI: Emergent geometric dynamics,,R6,\begin{aligned} \frac{d}{dt} \frac{\partial L}{\partial\dot q^i} ={}&g_{ij}\ddot q^j\\ &+\partial_k g_{ij}\dot q^k\dot q^j\\ &+\partial_kA_i\dot q^k. \end{aligned} \tag{R6},249
+P0039,Phase VI: Emergent geometric dynamics,,R7,\frac{\partial L}{\partial q^i} = \frac12\partial_i g_{jk}\dot q^j\dot q^k +\partial_iA_j\dot q^j -\partial_iV. \tag{R7},253
+P0040,Phase VI: Emergent geometric dynamics,,R8,"\begin{aligned} 0={}&g_{ij}\ddot q^j\\ &+\frac12 \left( \partial_jg_{ik} +\partial_kg_{ij} -\partial_ig_{jk} \right)\dot q^j\dot q^k\\ &-F_{ij}\dot q^j+\partial_iV, \end{aligned} \tag{R8}",257
+P0041,Phase VI: Emergent geometric dynamics,,R9,F_{ij}=\partial_iA_j-\partial_jA_i. \tag{R9},261
+P0042,Phase VI: Emergent geometric dynamics,,R10,{ \ddot q^i = -\Gamma^i{}_{jk}(g)\dot q^j\dot q^k +g^{ij}F_{jk}\dot q^k -g^{ij}\partial_jV. } \tag{R10},265
+P0043,Phase VI: Emergent geometric dynamics,,R11,"\begin{aligned} C^i{}_{jk}&=\Gamma^i{}_{jk}(g),\\ F_{ij}&=g_{ik}D^k{}_j,\\ g_{ij}E^j&=-\partial_iV. \end{aligned} \tag{R11}",269
+P0044,Phase VI: Emergent geometric dynamics,,R12,"{ \begin{aligned} \nabla^C g&=0,\\ gD+D^{\mathsf T}g&=0,\\ dF&=0,\\ de&=0,\\ \det g&\neq0, \end{aligned} } \tag{R12}",273
+P0045,Phase VI: Emergent geometric dynamics,,R13,"F=gD,\qquad e=gE. \tag{R13}",277
+P0046,Phase VI: Emergent geometric dynamics,,R14,"F=dA,\qquad e=-dV. \tag{R14}",281
+P0047,Phase VI: Emergent geometric dynamics,,R15,"[F]=0\in H^2_{\mathrm{dR}}(Q), \qquad [e]=0\in H^1_{\mathrm{dR}}(Q). \tag{R15}",285
+P0048,Phase VI: Emergent geometric dynamics,,R16,"\mathscr C_f(g) = \begin{pmatrix} \nabla^C g\\ gD+D^{\mathsf T}g\\ d(gD)\\ d(gE) \end{pmatrix}, \tag{R16}",298
+P0049,Phase VI: Emergent geometric dynamics,,R17,{ \mathcal V_f=\ker\mathscr C_f. } \tag{R17},304
+P0050,Phase VI: Emergent geometric dynamics,,R18,{ \mathcal M_f = \left\{ g\in\mathcal V_f:\det g\neq0 \right\}. } \tag{R18},308
+P0051,Phase VI: Emergent geometric dynamics,,R19,{ \dim\mathcal V_f \leq \frac{n(n+1)}2. } \tag{R19},316
+P0052,Phase VI: Emergent geometric dynamics,,R20,\ddot q^i=0. \tag{R20},324
+P0053,Phase VI: Emergent geometric dynamics,,R21,"L=\frac12g_{0,ij}\dot q^i\dot q^j. \tag{R21}",328
+P0054,Phase VI: Emergent geometric dynamics,,R22,"g_{0,ij}\ddot q^j=0. \tag{R22}",332
+P0055,Phase VI: Emergent geometric dynamics,,R23,\ddot q^i=0 \tag{R23},336
+P0056,Phase VI: Emergent geometric dynamics,,,"g_1=\operatorname{diag}(1,1,1,1),",342
+P0057,Phase VI: Emergent geometric dynamics,,,"g_2=\operatorname{diag}(-1,1,1,1),",344
+P0058,Phase VI: Emergent geometric dynamics,,,"g_3=\operatorname{diag}(-1,-1,1,1).",346
+P0059,Phase VI: Emergent geometric dynamics,,R24,{ \text{Regular variational integrability} \not\Rightarrow \text{unique metric signature}. } \tag{R24},352
+P0060,Phase VI: Emergent geometric dynamics,,,"g:[0,1]\longrightarrow\operatorname{Sym}(n)",365
+P0061,Phase VI: Emergent geometric dynamics,,,"\lambda_1(s),\ldots,\lambda_n(s).",369
+P0062,Phase VI: Emergent geometric dynamics,,,\lambda_a(s_\star)=0.,373
+P0063,Phase VI: Emergent geometric dynamics,,R25,{ \det g(s_\star)=0. } \tag{R25},377
+P0064,Phase VI: Emergent geometric dynamics,,R26,"g(s)=\operatorname{diag}(1-2s,1,1,1). \tag{R26}",383
+P0065,Phase VI: Emergent geometric dynamics,,,\det g(s)=1-2s.,387
+P0066,Phase VI: Emergent geometric dynamics,,,"s_\star=\frac12,",391
+P0067,Phase VI: Emergent geometric dynamics,,R27,P_\gamma:T_{q_0}Q\longrightarrow T_qQ \tag{R27},405
+P0068,Phase VI: Emergent geometric dynamics,,R28,{ g(q)=P_\gamma^{-\mathsf T}g_0P_\gamma^{-1}. } \tag{R28},411
+P0069,Phase VI: Emergent geometric dynamics,,R29,"g(q)(P_\gamma u,P_\gamma v)=g_0(u,v). \tag{R29}",415
+P0070,Phase VI: Emergent geometric dynamics,,R30,H=P_{\gamma_2}^{-1}P_{\gamma_1}. \tag{R30},421
+P0071,Phase VI: Emergent geometric dynamics,,,"P_{\gamma_1}=P_{\gamma_2}H,",425
+P0072,Phase VI: Emergent geometric dynamics,,R31,g_{\gamma_1} = P_{\gamma_2}^{-\mathsf T} H^{-\mathsf T}g_0H^{-1} P_{\gamma_2}^{-1}. \tag{R31},429
+P0073,Phase VI: Emergent geometric dynamics,,R32,g_{\gamma_2} = P_{\gamma_2}^{-\mathsf T} g_0P_{\gamma_2}^{-1}. \tag{R32},433
+P0074,Phase VI: Emergent geometric dynamics,,,H^{-\mathsf T}g_0H^{-1}=g_0.,437
+P0075,Phase VI: Emergent geometric dynamics,,R33,{ H^{\mathsf T}g_0H=g_0. } \tag{R33},441
+P0076,Phase VI: Emergent geometric dynamics,,R34,"{ \begin{aligned} &\text{A global parallel metric of signature }(p,q)\\ &\qquad\Longleftrightarrow\\ &\text{The holonomy representation preserves}\\ &\text{a nondegenerate symmetric form of inertia }(p,q). \end{aligned} } \tag{R34}",445
+P0077,Phase VI: Emergent geometric dynamics,,R35,"\nabla g=0, \qquad \nabla\widetilde g=0. \tag{R35}",461
+P0078,Phase VI: Emergent geometric dynamics,,R36,T^i{}_j=g^{ik}\widetilde g_{kj}. \tag{R36},465
+P0079,Phase VI: Emergent geometric dynamics,,,\nabla_\ell T^i{}_j = (\nabla_\ell g^{ik})\widetilde g_{kj} + g^{ik}\nabla_\ell\widetilde g_{kj}.,469
+P0080,Phase VI: Emergent geometric dynamics,,R37,{\nabla T=0.} \tag{R37},473
+P0081,Phase VI: Emergent geometric dynamics,,,"HTH^{-1}=T,",477
+P0082,Phase VI: Emergent geometric dynamics,,R38,"{[T,H]=0.} \tag{R38}",481
+P0083,Phase VI: Emergent geometric dynamics,,,\widetilde g^{\mathsf T}=\widetilde g.,485
+P0084,Phase VI: Emergent geometric dynamics,,R39,{T^{\mathsf T}g=gT.} \tag{R39},489
+P0085,Phase VI: Emergent geometric dynamics,,R40,"{ \widetilde g=gT, \quad \begin{cases} [T,H]=0 & \forall H\in\operatorname{Hol}(C),\\ T^{\mathsf T}g=gT,\\ \det T\neq0. \end{cases} } \tag{R40}",495
+P0086,Phase VI: Emergent geometric dynamics,,,T=\lambda I.,509
+P0087,Phase VI: Emergent geometric dynamics,,R41,{\widetilde g=\lambda g.} \tag{R41},513
+P0088,Phase VI: Emergent geometric dynamics,,R42,"g= \begin{pmatrix} 1&0\\ 0&-1 \end{pmatrix}, \qquad T= \begin{pmatrix} 0&1\\ -1&0 \end{pmatrix}. \tag{R42}",523
+P0089,Phase VI: Emergent geometric dynamics,,,T^{\mathsf T}g=gT.,527
+P0090,Phase VI: Emergent geometric dynamics,,,"T^2=-I,",531
+P0091,Phase VI: Emergent geometric dynamics,,,\lambda_\pm=\pm i.,535
+P0092,Phase VI: Emergent geometric dynamics,,R43,{ \dim\mathcal V_{\mathrm{hol}}=1 \quad\Longrightarrow\quad \widetilde g=\lambda g. } \tag{R43},541
+P0093,Phase VI: Emergent geometric dynamics,,,e^{sX^{\mathsf T}}g e^{sX}=g.,549
+P0094,Phase VI: Emergent geometric dynamics,,R44,{X^{\mathsf T}g+gX=0.} \tag{R44},553
+P0095,Phase VI: Emergent geometric dynamics,,,\frac{d}{ds} \left(e^{sX^{\mathsf T}}g e^{sX}\right) = e^{sX^{\mathsf T}} (X^{\mathsf T}g+gX)e^{sX} =0.,557
+P0096,Phase VI: Emergent geometric dynamics,,,"J= \begin{pmatrix} 0&-1\\ 1&0 \end{pmatrix}, \qquad g= \begin{pmatrix} a&b\\ b&c \end{pmatrix},",565
+P0097,Phase VI: Emergent geometric dynamics,,R45,J^{\mathsf T}g+gJ = \begin{pmatrix} 2b&c-a\\ c-a&-2b \end{pmatrix}. \tag{R45},569
+P0098,Phase VI: Emergent geometric dynamics,,,\ker\mathscr H_J = \operatorname{span} \left\{ \begin{pmatrix} 1\\0\\1 \end{pmatrix} \right\}.,573
+P0099,Phase VI: Emergent geometric dynamics,,R46,{g=aI_2.} \tag{R46},577
+P0100,Phase VI: Emergent geometric dynamics,,,"B= \begin{pmatrix} 0&1\\ 1&0 \end{pmatrix},",585
+P0101,Phase VI: Emergent geometric dynamics,,R47,B^{\mathsf T}g+gB = \begin{pmatrix} 2b&a+c\\ a+c&2b \end{pmatrix}. \tag{R47},589
+P0102,Phase VI: Emergent geometric dynamics,,,\ker\mathscr H_B = \operatorname{span} \left\{ \begin{pmatrix} -1\\0\\1 \end{pmatrix} \right\}.,593
+P0103,Phase VI: Emergent geometric dynamics,,R48,{ g=a \begin{pmatrix} -1&0\\ 0&1 \end{pmatrix}. } \tag{R48},597
+P0104,Phase VI: Emergent geometric dynamics,,R49,"B_i=E_{0i}+E_{i0}, \qquad i=1,2,3. \tag{R49}",605
+P0105,Phase VI: Emergent geometric dynamics,,R50,B_i^{\mathsf T}g+gB_i=0 \qquad \forall i. \tag{R50},609
+P0106,Phase VI: Emergent geometric dynamics,,,\dim\ker\mathscr H_B=10-9=1.,615
+P0107,Phase VI: Emergent geometric dynamics,,R51,"{ g=a\operatorname{diag}(-1,1,1,1). } \tag{R51}",619
+P0108,Phase VI: Emergent geometric dynamics,,R52,"[B_i,B_j]=E_{ij}-E_{ji}. \tag{R52}",625
+P0109,Phase VI: Emergent geometric dynamics,,R53,"{ \operatorname{Lie}\langle B_1,B_2,B_3\rangle = \mathfrak{so}(1,3). } \tag{R53}",629
+P0110,Phase VI: Emergent geometric dynamics,,R54,"X_\sigma= \begin{pmatrix} 0&1\\ -\sigma&0 \end{pmatrix}, \qquad \sigma\in\mathbb R. \tag{R54}",641
+P0111,Phase VI: Emergent geometric dynamics,,R55,{X_\sigma^2=-\sigma I.} \tag{R55},645
+P0112,Phase VI: Emergent geometric dynamics,,,g= \begin{pmatrix} a&b\\ b&c \end{pmatrix}.,649
+P0113,Phase VI: Emergent geometric dynamics,,R56,X_\sigma^{\mathsf T}g+gX_\sigma = \begin{pmatrix} -2\sigma b&a-\sigma c\\ a-\sigma c&2b \end{pmatrix}. \tag{R56},653
+P0114,Phase VI: Emergent geometric dynamics,,,"b=0,\qquad a=\sigma c.",657
+P0115,Phase VI: Emergent geometric dynamics,,R57,{ g=c \begin{pmatrix} \sigma&0\\ 0&1 \end{pmatrix}. } \tag{R57},661
+P0116,Phase VI: Emergent geometric dynamics,,R58,{\det g=c^2\sigma.} \tag{R58},665
+P0117,Phase VI: Emergent geometric dynamics,,R59,e^{sX_\sigma} = I\cos(\sqrt{\sigma}s) + \frac{X_\sigma}{\sqrt{\sigma}} \sin(\sqrt{\sigma}s). \tag{R59},673
+P0118,Phase VI: Emergent geometric dynamics,,R60,e^{sX_\sigma} = I\cosh(\sqrt{-\sigma}s) + \frac{X_\sigma}{\sqrt{-\sigma}} \sinh(\sqrt{-\sigma}s). \tag{R60},677
+P0119,Phase VI: Emergent geometric dynamics,,,"X_0^2=0,",681
+P0120,Phase VI: Emergent geometric dynamics,,R61,e^{sX_0}=I+sX_0. \tag{R61},685
+P0121,Phase VI: Emergent geometric dynamics,,R62,"{ \begin{aligned} \sigma>0&\Longrightarrow\text{elliptic transport},\\ \sigma=0&\Longrightarrow\text{parabolic transport},\\ \sigma<0&\Longrightarrow\text{hyperbolic transport}. \end{aligned} } \tag{R62}",689
+P0122,Phase VI: Emergent geometric dynamics,,,P^{\mu\nu}(x).,705
+P0123,Phase VI: Emergent geometric dynamics,,R63,{ p_x(k)=P^{\mu\nu}(x)k_\mu k_\nu. } \tag{R63},709
+P0124,Phase VI: Emergent geometric dynamics,,,p_x(\tau)\neq0.,713
+P0125,Phase VI: Emergent geometric dynamics,,R64,p_x(k+\lambda\tau)=0 \tag{R64},717
+P0126,Phase VI: Emergent geometric dynamics,,R65,"p_x(\tau)\lambda^2 + 2P(k,\tau)\lambda + p_x(k)=0. \tag{R65}",723
+P0127,Phase VI: Emergent geometric dynamics,,R66,"\Delta = 4\left[ P(k,\tau)^2-p_x(\tau)p_x(k) \right]. \tag{R66}",727
+P0128,Phase VI: Emergent geometric dynamics,,,"k=k_\perp+a\tau,",731
+P0129,Phase VI: Emergent geometric dynamics,,,"P(k_\perp,\tau)=0.",735
+P0130,Phase VI: Emergent geometric dynamics,,R67,p_x(k+\lambda\tau) = p_x(k_\perp) + (a+\lambda)^2p_x(\tau). \tag{R67},739
+P0131,Phase VI: Emergent geometric dynamics,,R68,{ \lambda_\pm = -a\pm \sqrt{ -\frac{p_x(k_\perp)}{p_x(\tau)} }. } \tag{R68},743
+P0132,Phase VI: Emergent geometric dynamics,,R69,-p_x(\tau)p_x(k_\perp)\geq0. \tag{R69},747
+P0133,Phase VI: Emergent geometric dynamics,,,"p_x(\tau)<0,",753
+P0134,Phase VI: Emergent geometric dynamics,,R70,"{ \operatorname{sig}(P)=(-,+,\ldots,+). } \tag{R70}",757
+P0135,Phase VI: Emergent geometric dynamics,,R71,"{ \begin{gathered} \text{Real nondegenerate quadratic symbol}\\ +\text{Existence of a hyperbolicity direction}\\ \Updownarrow\\ \text{Lorentzian signature, up to overall sign}. \end{gathered} } \tag{R71}",763
+P0136,Phase VI: Emergent geometric dynamics,,R72,"S^{(2)}[u] = -\frac12\int d^Dx \left[ f^{\mu\nu}(x) \partial_\mu u\\,\partial_\nu u + M(x)u^2 \right]. \tag{R72}",775
+P0137,Phase VI: Emergent geometric dynamics,,,"\delta S^{(2)} = -\int d^Dx \left[ f^{\mu\nu}\partial_\mu u\\, \partial_\nu\delta u + Mu\\,\delta u \right].",781
+P0138,Phase VI: Emergent geometric dynamics,,,\delta S^{(2)} = \int d^Dx \left[ \partial_\mu (f^{\mu\nu}\partial_\nu u) -Mu \right]\delta u.,785
+P0139,Phase VI: Emergent geometric dynamics,,R73,{ \partial_\mu (f^{\mu\nu}\partial_\nu u)-Mu=0. } \tag{R73},789
+P0140,Phase VI: Emergent geometric dynamics,,R74,{p_x(k)=f^{\mu\nu}k_\mu k_\nu.} \tag{R74},793
+P0141,Phase VI: Emergent geometric dynamics,,R75,"f^{\mu\nu} = \sqrt{|\det g|}\\,g^{\mu\nu}. \tag{R75}",797
+P0142,Phase VI: Emergent geometric dynamics,,,\det f = |\det g|^{D/2} (\det g)^{-1}.,801
+P0143,Phase VI: Emergent geometric dynamics,,R76,|\det f| = |\det g|^{(D-2)/2}. \tag{R76},805
+P0144,Phase VI: Emergent geometric dynamics,,R77,|\det g| = |\det f|^{2/(D-2)}. \tag{R77},809
+P0145,Phase VI: Emergent geometric dynamics,,R78,{ g^{\mu\nu} = |\det f|^{-1/(D-2)} f^{\mu\nu}. } \tag{R78},813
+P0146,Phase VI: Emergent geometric dynamics,,R79,{ g_{\mu\nu} = |\det f|^{1/(D-2)} (f^{-1})_{\mu\nu}. } \tag{R79},817
+P0147,Phase VI: Emergent geometric dynamics,,R80,{ g_{\mu\nu} = \sqrt{|\det f|} (f^{-1})_{\mu\nu}. } \tag{R80},821
+P0148,Phase VI: Emergent geometric dynamics,,,"\sqrt{|g|}\\,g^{\mu\nu}",827
+P0149,Phase VI: Emergent geometric dynamics,,R81,S^{(2)} = -\frac12\int d^Dx \left[ K_{AB}^{\mu\nu} \partial_\mu u^A\partial_\nu u^B + M_{AB}u^Au^B \right]. \tag{R81},839
+P0150,Phase VI: Emergent geometric dynamics,,R82,"{ \mathcal P_{AB}(x,k) = K_{AB}^{\mu\nu}(x)k_\mu k_\nu. } \tag{R82}",843
+P0151,Phase VI: Emergent geometric dynamics,,R83,"\det\mathcal P(x,k)=0. \tag{R83}",847
+P0152,Phase VI: Emergent geometric dynamics,,R84,"{ K_{AB}^{\mu\nu} = \sqrt{|g|}\\,Z_{AB}g^{\mu\nu}, } \tag{R84}",853
+P0153,Phase VI: Emergent geometric dynamics,,R85,"\mathcal P_{AB} = \sqrt{|g|}\\,Z_{AB} \left(g^{\mu\nu}k_\mu k_\nu\right). \tag{R85}",859
+P0154,Phase VI: Emergent geometric dynamics,,R86,\det\mathcal P = |g|^{N/2}\det Z \left(g^{\mu\nu}k_\mu k_\nu\right)^N. \tag{R86},863
+P0155,Phase VI: Emergent geometric dynamics,,R87,{g^{\mu\nu}k_\mu k_\nu=0.} \tag{R87},867
+P0156,Phase VI: Emergent geometric dynamics,,R88,[g] = \{\Omega^2g:\Omega>0\}. \tag{R88},881
+P0157,Phase VI: Emergent geometric dynamics,,R89,\widetilde\Gamma^\rho{}_{\mu\nu} = \Gamma^\rho{}_{\mu\nu} + \delta^\rho_\mu\alpha_\nu + \delta^\rho_\nu\alpha_\mu. \tag{R89},885
+P0158,Phase VI: Emergent geometric dynamics,,R90,\widetilde g_{\mu\nu} = e^{2\phi}g_{\mu\nu}. \tag{R90},894
+P0159,Phase VI: Emergent geometric dynamics,,R91,\begin{aligned} \widetilde\Gamma^\rho{}_{\mu\nu} -\Gamma^\rho{}_{\mu\nu} ={}& \delta^\rho_\mu\partial_\nu\phi + \delta^\rho_\nu\partial_\mu\phi\\ &-g_{\mu\nu}\partial^\rho\phi. \end{aligned} \tag{R91},898
+P0160,Phase VI: Emergent geometric dynamics,,R92,\begin{aligned} \delta^\rho_\mu\alpha_\nu +\delta^\rho_\nu\alpha_\mu ={}& \delta^\rho_\mu\partial_\nu\phi +\delta^\rho_\nu\partial_\mu\phi\\ &-g_{\mu\nu}\partial^\rho\phi. \end{aligned} \tag{R92},902
+P0161,Phase VI: Emergent geometric dynamics,,R93,(D+1)\alpha_\nu = D\partial_\nu\phi. \tag{R93},906
+P0162,Phase VI: Emergent geometric dynamics,,R94,\alpha_\nu = \frac{D}{D+1}\partial_\nu\phi. \tag{R94},910
+P0163,Phase VI: Emergent geometric dynamics,,R95,g_{\mu\nu}\partial^\rho\phi = \frac{1}{D+1} \left( \delta^\rho_\mu\partial_\nu\phi + \delta^\rho_\nu\partial_\mu\phi \right). \tag{R95},914
+P0164,Phase VI: Emergent geometric dynamics,,,D\partial^\rho\phi = \frac{2}{D+1}\partial^\rho\phi.,918
+P0165,Phase VI: Emergent geometric dynamics,,R96,\left[D(D+1)-2\right]\partial^\rho\phi=0. \tag{R96},922
+P0166,Phase VI: Emergent geometric dynamics,,,"D(D+1)-2=(D-1)(D+2),",926
+P0167,Phase VI: Emergent geometric dynamics,,R97,{\partial_\mu\phi=0.} \tag{R97},932
+P0168,Phase VI: Emergent geometric dynamics,,R98,"{\widetilde g=Cg,\qquad C>0.} \tag{R98}",936
+P0169,Phase VI: Emergent geometric dynamics,,R99,{ \begin{gathered} \text{Identical conformal geometry}\\ +\text{Identical projective geometry}\\ \Downarrow\\ \text{Metric uniqueness up to constant scale}. \end{gathered} } \tag{R99},940
+P0170,Phase VI: Emergent geometric dynamics,,R100,p_D(k) = -k_0^2+\sum_{i=1}^{D-1}k_i^2 \tag{R100},952
+P0171,Phase VI: Emergent geometric dynamics,,R101,{ \text{Variational admissibility} + \text{Lorentzian hyperbolicity} \not\Rightarrow D=4. } \tag{R101},958
+P0172,Phase VI: Emergent geometric dynamics,,R102,P(s) = \frac{1}{N}\operatorname{Tr}(e^{-sL}) \tag{R102},964
+P0173,Phase VI: Emergent geometric dynamics,,R103,{ d_s(s) = -2\frac{d\ln P(s)}{d\ln s}. } \tag{R103},970
+P0174,Phase VI: Emergent geometric dynamics,,R104,{ d_s(s) = 2s \frac{ \sum_a\lambda_a e^{-s\lambda_a} }{ \sum_a e^{-s\lambda_a} }. } \tag{R104},974
+P0175,Phase VI: Emergent geometric dynamics,,,"P(s)\sim Cs^{-D/2},",978
+P0176,Phase VI: Emergent geometric dynamics,,R105,d_s(s)\longrightarrow D. \tag{R105},982
+P0177,Phase VI: Emergent geometric dynamics,,R106,"\lim_{s\to0}d_s(s)=0, \qquad \lim_{s\to\infty}d_s(s)=0. \tag{R106}",986
+P0178,Phase VI: Emergent geometric dynamics,,R107,SO(D-2). \tag{R107},998
+P0179,Phase VI: Emergent geometric dynamics,,,"m=D-2,",1004
+P0180,Phase VI: Emergent geometric dynamics,,,\frac{m(m+1)}2,1008
+P0181,Phase VI: Emergent geometric dynamics,,,N_{\mathrm{grav}} = \frac{m(m+1)}2-1.,1012
+P0182,Phase VI: Emergent geometric dynamics,,,\begin{aligned} N_{\mathrm{grav}} &= \frac{(D-2)(D-1)}2-1\\ &= \frac{D^2-3D+2-2}{2}. \end{aligned},1016
+P0183,Phase VI: Emergent geometric dynamics,,R108,{ N_{\mathrm{grav}}(D) = \frac{D(D-3)}2. } \tag{R108},1020
+P0184,Phase VI: Emergent geometric dynamics,,,\frac{D(D-3)}2=2.,1024
+P0185,Phase VI: Emergent geometric dynamics,,,"D^2-3D-4=0,",1028
+P0186,Phase VI: Emergent geometric dynamics,,,(D-4)(D+1)=0.,1030
+P0187,Phase VI: Emergent geometric dynamics,,R109,{D=4.} \tag{R109},1034
+P0188,Phase VI: Emergent geometric dynamics,,R110,{ \begin{gathered} \text{Independently derived physical spectrum}\\ +\text{Massless spin-two representation}\\ +\text{Exactly two polarization states}\\ \Downarrow\\ D=4. \end{gathered} } \tag{R110},1042
+P0189,Phase VI: Emergent geometric dynamics,,R181,"\Gamma^{(2)}[u_\star+\delta u] = \frac12 \int d^Dx\\,d^Dy\\, \delta u^A(x) \mathcal K_{AB}(x,y) \delta u^B(y). \tag{R181}",1056
+P0190,Phase VI: Emergent geometric dynamics,,R182,\mathcal K_{AB} = \partial_\mu \left( K_{AB}^{\mu\nu} \partial_\nu \right) -M_{AB} +\cdots. \tag{R182},1060
+P0191,Phase VI: Emergent geometric dynamics,,R183,"{ \mathcal P_{AB}(x,k) = K_{AB}^{\mu\nu}(x)k_\mu k_\nu, } \tag{R183}",1066
+P0192,Phase VII: Spectral and operator geometry,eq:distance,,"\label{eq:distance}
+d(\omega_1,\omega_2)=\sup_{a=a^*,\,\|[D,a]\|\le1}|\omega_1(a)-\omega_2(a)|.",1078
+P0193,Phase VII: Spectral and operator geometry,eq:connlap,,"(\widehat L\psi)_x&=\sum_y w_{xy}(\psi_x-U_{xy}\psi_y),\label{eq:connlap}\\
+\langle\psi,\widehat L\psi\rangle&=\tfrac12\sum_{xy}w_{xy}\|\psi_x-U_{xy}\psi_y\|^2.",1084
+P0194,Phase VII: Spectral and operator geometry,eq:dk,,"\label{eq:dk}
+D_A^2=\underbrace{d_A^\dagger d_A+d_A d_A^\dagger}_{\text{Covariant Hodge Laplacian}}
++\underbrace{d_A^2+(d_A^\dagger)^2}_{\text{Curvature-dependent terms}} .",1091
+P0195,Phase VII: Spectral and operator geometry,eq:a4,,"a_0(P)&=(4\pi)^{-2}\int\sqrt g\,\tr I,\\
+a_2(P)&=(4\pi)^{-2}\int\sqrt g\,\tr(\mathcal E+R/6),\\
+a_4(P)&=\frac1{360(4\pi)^2}\int\sqrt g\,\tr\left[
+60R\mathcal E+180\mathcal E^2+30\Omega_{\mu\nu}\Omega^{\mu\nu}\right.\nonumber\\
+&\left.\qquad+(5R^2-2R_{\mu\nu}R^{\mu\nu}
++2R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma})I\right],
+\label{eq:a4}",1096
+P0196,Phase VIII: Quantum mathematical dynamics,eq:disp,,"\label{eq:disp}
+E^2=c^2|\mathbf p|^2+m^2c^4 .",1108
+P0197,Phase VIII: Quantum mathematical dynamics,eq:ccr,,"\label{eq:ccr}
+\Tr[X,P]=0\ne i\hbar n=\Tr(i\hbar I_n)",1114
+P0198,Phase VIII: Quantum mathematical dynamics,eq:lindblad,,"\dot\rho={}&\underbrace{-\frac{i}{\hbar}[\widehat H,\rho]}_{\text{Unitary evolution}}
++\underbrace{\sum_a\gamma_a\big(L_a\rho L_a^\dagger-
+\tfrac12\{L_a^\dagger L_a,\rho\}\big)}_{\text{Dissipation}},\label{eq:lindblad}",1120
+P0199,Phase IX: Internal symmetry and gauge structure,,,"\mathcal F_{\mu\nu}&=\partial_\mu\mathcal A_\nu-\partial_\nu\mathcal A_\mu-i[\mathcal A_\mu,\mathcal A_\nu],\\
+\mathcal A'_\mu&=G\mathcal A_\mu G^{-1}-i(\partial_\mu G)G^{-1},\\
+\mathcal F'_{\mu\nu}&=G\mathcal F_{\mu\nu}G^{-1},\quad
+D_{[\mu}\mathcal F_{\nu\rho]}=0.",1132
+P0200,Phase IX: Internal symmetry and gauge structure,eq:loopder,,"\label{eq:loopder}
+\delta W_p=\sum_{j=1}^n U_{e_1}\cdots U_{e_{j-1}}(\delta U_{e_j})U_{e_{j+1}}\cdots U_{e_n}.",1141
+P0201,Phase X: Scalar and fermionic matter,,,"[SU(3)]^2U(1)&:\quad 2(1/6)-2/3+1/3=0,\\
+[SU(2)]^2U(1)&:\quad 3(1/6)-1/2=0,\\
+[U(1)]^3&:\quad6(1/6)^3+3(-2/3)^3+3(1/3)^3+2(-1/2)^3+1=0,\\
+[\mathrm{grav}]^2U(1)&:\quad 6/6-2+1-1+1=0 .",1149
+P0202,Phase X: Scalar and fermionic matter,eq:higgspot,,"V(H)&=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2,\label{eq:higgspot}\\
+\mathcal L_Y&=-\bar Q_LY_dHd_R-\bar Q_LY_u\tilde H u_R
+-\bar L_LY_eHe_R+\mathrm{h.c.},\\
+\mathcal L_N&=-\bar L_LY_\nu\tilde H N_R-
+\tfrac12\overline{N_R^c}M_R N_R+\mathrm{h.c.}",1158
+P0203,Phase XI: Microscopic master action,eq:master,,"\label{eq:master}
+\boxed{\begin{aligned}
+S_h={}&\underbrace{S_{\rm Regge}[q]}_{\text{Geometry}}
++\underbrace{S_{\rm gauge}[q,U]}_{\text{Gauge}}
++\underbrace{S_{\rm scalar}[q,U,\Phi]}_{\text{Scalar}}\\
+&+\underbrace{S_{\rm fermion}[q,U,\psi,\bar\psi]}_{\text{Fermions}}
++\underbrace{S_Y+S_M}_{\text{Mass interactions}}
++\underbrace{S_{\rm con}}_{\text{Constraints}} .
+\end{aligned}}",1170
+P0204,Phase XI: Microscopic master action,eq:regge,,"\label{eq:regge}
+S_{\rm Regge}=\frac1{8\pi G_h}\left(\sum_{f\,\rm int}A_f\epsilon_f
++\sum_{f\,\partial}A_f\Theta_f-\Lambda_h\sum_\sigma V_\sigma\right).",1181
+P0205,Phase XI: Microscopic master action,eq:wilson,,"\label{eq:wilson}
+S_{\rm gauge}^{E}=\frac2{g_h^2}\sum_p w_p(q)\operatorname{Re}\tr(I-W_p).",1188
+P0206,Phase XI: Microscopic master action,,,"S_{\rm scalar}^E&=\sum_{e=(xy)}w_e\|\Phi_x-U_{xy}\Phi_y\|^2
++\sum_x V_x V_h(\Phi_x),\\
+S_{\rm fermion}^E&=\sum_{xy}\bar\psi_x\mathsf D_{h,xy}[q,U]\psi_y ,",1192
+P0207,Phase XI: Microscopic master action,eq:statall,,"\label{eq:statall}
+\underbrace{\partial_{q_e}S_h=0}_{\text{Geometric}}
+\quad
+\underbrace{\delta_{U_e}S_h=0}_{\text{Gauge}}
+\quad
+\underbrace{\delta_{\Phi^*}S_h=0}_{\text{Scalar}}
+\quad
+\underbrace{\delta_{\bar\psi}S_h=0}_{\text{Matter}} .",1198
+P0208,Phase XII: Effective action reconstruction,eq:schur,,"S_{\rm red}(x)&=S(x,y_*(x)),\quad
+D_x S_{\rm red}=S_x,\\
+K_{\rm red}&=\underbrace{K_{xx}}_{\text{Direct response}}
+-\underbrace{K_{xy}K_{yy}^{-1}K_{yx}}_{\text{Eliminated response}}.
+\label{eq:schur}",1210
+P0209,Phase XII: Effective action reconstruction,pub:eq:12,,"\label{pub:eq:12}
+\int\dd^ny\,e^{-S/\hbar}=(2\pi\hbar)^{n/2}(\det C)^{-1/2}
+e^{-x^T(A-BC^{-1}B^T)x/(2\hbar)} .",1220
+P0210,Phase XII: Effective action reconstruction,eq:wilsonian,,"\label{eq:wilsonian}
+e^{-S_{\rm W}[x]/\hbar}\,\dd\mu_x(x)
+=(\pi_x)_*\big(e^{-S_h/\hbar}\dd\mu_h\big).",1227
+P0211,Phase XIII: Continuum geometry and gravitation,,R111,"S[q;g] = \int dt\\, \frac12g_{ij}(q)\dot q^i\dot q^j, \tag{R111}",1241
+P0212,Phase XIII: Continuum geometry and gravitation,,R112,\ddot q^i + \Gamma^i{}_{jk}\dot q^j\dot q^k=0. \tag{R112},1245
+P0213,Phase XIII: Continuum geometry and gravitation,,,"S[g,\Phi],",1251
+P0214,Phase XIII: Continuum geometry and gravitation,,R113,"{ \frac{\delta S}{\delta g^{\mu\nu}}=0, \qquad \frac{\delta S}{\delta\Phi^A}=0. } \tag{R113}",1257
+P0215,Phase XIII: Continuum geometry and gravitation,,R114,"\begin{aligned} S_g = \int d^Dx\\,\sqrt{|g|} \big[ &a_0+a_1R+a_2R^2\\ &+a_3R_{\mu\nu}R^{\mu\nu}\\ &+a_4R_{\mu\nu\rho\sigma} R^{\mu\nu\rho\sigma} +\cdots \big]. \end{aligned} \tag{R114}",1269
+P0216,Phase XIII: Continuum geometry and gravitation,,,"S_{R^2} = \int d^Dx\\,\sqrt{|g|}R^2",1275
+P0217,Phase XIII: Continuum geometry and gravitation,,R115,\begin{aligned} \mathcal E_{\mu\nu}^{R^2} ={}&2RR_{\mu\nu} -\frac12g_{\mu\nu}R^2\\ &+2g_{\mu\nu}\Box R -2\nabla_\mu\nabla_\nu R. \end{aligned} \tag{R115},1279
+P0218,Phase XIII: Continuum geometry and gravitation,,R116,{ \mathcal E_{\mu\nu} = aG_{\mu\nu}+bg_{\mu\nu}. } \tag{R116},1285
+P0219,Phase XIII: Continuum geometry and gravitation,,R117,"G_{\mu\nu}+\Lambda g_{\mu\nu} = \kappa_{\mathrm{eff}}T_{\mu\nu}, \tag{R117}",1291
+P0220,Phase XIII: Continuum geometry and gravitation,,,\Lambda=\frac ba.,1295
+P0221,Phase XIII: Continuum geometry and gravitation,,R118,{ \mathcal G = R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma} -4R_{\mu\nu}R^{\mu\nu} +R^2. } \tag{R118},1301
+P0222,Phase XIII: Continuum geometry and gravitation,,,"c=\hbar=1,",1317
+P0223,Phase XIII: Continuum geometry and gravitation,,R119,\kappa=8\pi G. \tag{R119},1321
+P0224,Phase XIII: Continuum geometry and gravitation,,R120,"{ S_g = \frac{1}{2\kappa} \int d^4x\\,\sqrt{-g}(R-2\Lambda). } \tag{R120}",1325
+P0225,Phase XIII: Continuum geometry and gravitation,,,"S_g = \alpha\int d^4x\\,\sqrt{-g}(R-2\Lambda).",1329
+P0226,Phase XIII: Continuum geometry and gravitation,,R121,{ \alpha=\frac{1}{2\kappa} =\frac{1}{16\pi G}. } \tag{R121},1333
+P0227,Phase XIII: Continuum geometry and gravitation,,R122,\delta g_{\mu\nu} = -g_{\mu\rho}g_{\nu\sigma} \delta g^{\rho\sigma}. \tag{R122},1337
+P0228,Phase XIII: Continuum geometry and gravitation,,,"\delta g = g\\,g^{\mu\nu}\delta g_{\mu\nu}.",1341
+P0229,Phase XIII: Continuum geometry and gravitation,,R123,{ \delta\sqrt{-g} = -\frac12\sqrt{-g} g_{\mu\nu}\delta g^{\mu\nu}. } \tag{R123},1345
+P0230,Phase XIII: Continuum geometry and gravitation,,R124,{ \begin{aligned} \delta\Gamma^\rho{}_{\mu\nu} =\frac12g^{\rho\sigma}\big( &\nabla_\mu\delta g_{\sigma\nu}\\ +&\nabla_\nu\delta g_{\sigma\mu}\\ -&\nabla_\sigma\delta g_{\mu\nu} \big). \end{aligned} } \tag{R124},1349
+P0231,Phase XIII: Continuum geometry and gravitation,,R125,\delta R_{\mu\nu} = \nabla_\rho\delta\Gamma^\rho{}_{\mu\nu} - \nabla_\nu\delta\Gamma^\rho{}_{\mu\rho}. \tag{R125},1353
+P0232,Phase XIII: Continuum geometry and gravitation,,,"R=g^{\mu\nu}R_{\mu\nu},",1357
+P0233,Phase XIII: Continuum geometry and gravitation,,R126,\delta R = R_{\mu\nu}\delta g^{\mu\nu} + g^{\mu\nu}\delta R_{\mu\nu}. \tag{R126},1361
+P0234,Phase XIII: Continuum geometry and gravitation,,R127,"g^{\mu\nu}\delta R_{\mu\nu} = \nabla_\rho W^\rho, \tag{R127}",1365
+P0235,Phase XIII: Continuum geometry and gravitation,,R128,W^\rho = g^{\mu\nu}\delta\Gamma^\rho{}_{\mu\nu} - g^{\rho\mu}\delta\Gamma^\nu{}_{\mu\nu}. \tag{R128},1369
+P0236,Phase XIII: Continuum geometry and gravitation,,R129,"\begin{aligned} \delta S_g ={}& \frac{1}{2\kappa} \int d^4x\\,\sqrt{-g}\\ &\times \left( R_{\mu\nu} -\frac12Rg_{\mu\nu} +\Lambda g_{\mu\nu} \right)\delta g^{\mu\nu}\\ &+ \frac{1}{2\kappa} \int d^4x\\,\sqrt{-g}\\,\nabla_\rho W^\rho. \end{aligned} \tag{R129}",1373
+P0237,Phase XIII: Continuum geometry and gravitation,,R130,{ \frac{\delta S_g}{\delta g^{\mu\nu}} = \frac{\sqrt{-g}}{2\kappa} (G_{\mu\nu}+\Lambda g_{\mu\nu}). } \tag{R130},1379
+P0238,Phase XIII: Continuum geometry and gravitation,,R131,"S_m[g,\Phi] = \int d^4x\\,\sqrt{-g}\\, \mathcal L_m. \tag{R131}",1387
+P0239,Phase XIII: Continuum geometry and gravitation,,R132,{ T_{\mu\nu} = -\frac{2}{\sqrt{-g}} \frac{\delta S_m}{\delta g^{\mu\nu}}. } \tag{R132},1391
+P0240,Phase XIII: Continuum geometry and gravitation,,R133,"\delta_gS_m = -\frac12 \int d^4x\\,\sqrt{-g} T_{\mu\nu}\delta g^{\mu\nu}. \tag{R133}",1395
+P0241,Phase XIII: Continuum geometry and gravitation,,R134,"{ \begin{aligned} \delta S_{\mathrm{tot}} ={}& \int d^4x\\,\sqrt{-g} \Bigg[ \underbrace{ \frac{G_{\mu\nu}+\Lambda g_{\mu\nu}}{2\kappa} }_{\text{Geometric response}} - \underbrace{ \frac12T_{\mu\nu} }_{\text{Matter response}} \Bigg]\delta g^{\mu\nu}\\ &+ \int d^4x\\, \underbrace{ \frac{\delta S_m}{\delta\Phi^A} }_{\text{Matter dynamics}} \delta\Phi^A. \end{aligned} } \tag{R134}",1399
+P0242,Phase XIII: Continuum geometry and gravitation,,R135,{ G_{\mu\nu}+\Lambda g_{\mu\nu} = \kappa T_{\mu\nu} } \tag{R135},1403
+P0243,Phase XIII: Continuum geometry and gravitation,,R136,{ \frac{\delta S_m}{\delta\Phi^A}=0. } \tag{R136},1407
+P0244,Phase XIII: Continuum geometry and gravitation,,R137,{ R_{\mu\nu} -\frac12Rg_{\mu\nu} +\Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu}. } \tag{R137},1411
+P0245,Phase XIII: Continuum geometry and gravitation,,R138,"S_g = \frac{c^3}{16\pi G} \int d^4x\\,\sqrt{-g}(R-2\Lambda). \tag{R138}",1415
+P0246,Phase XIII: Continuum geometry and gravitation,,R139,"\delta_gS_m = -\frac{1}{2c} \int d^4x\\,\sqrt{-g} T_{\mu\nu}\delta g^{\mu\nu}. \tag{R139}",1419
+P0247,Phase XIII: Continuum geometry and gravitation,,,[S]=ML^2T^{-1}.,1427
+P0248,Phase XIII: Continuum geometry and gravitation,,,"[d^4x]=L^4, \qquad [R]=[\Lambda]=L^{-2}.",1431
+P0249,Phase XIII: Continuum geometry and gravitation,,,"[G]=L^3M^{-1}T^{-2},",1435
+P0250,Phase XIII: Continuum geometry and gravitation,,,[c]=LT^{-1}.,1439
+P0251,Phase XIII: Continuum geometry and gravitation,,,\left[\frac{c^3}{G}\right] = MT^{-1}.,1443
+P0252,Phase XIII: Continuum geometry and gravitation,,,"\left[ \int d^4x\\,\sqrt{-g}R \right] = L^2.",1447
+P0253,Phase XIII: Continuum geometry and gravitation,,,"[S_g] = MT^{-1}L^2,",1451
+P0254,Phase XIII: Continuum geometry and gravitation,,,[G_{\mu\nu}] = L^{-2}.,1457
+P0255,Phase XIII: Continuum geometry and gravitation,,,[T_{\mu\nu}] = ML^{-1}T^{-2}.,1461
+P0256,Phase XIII: Continuum geometry and gravitation,,,\left[\frac{G}{c^4}\right] = M^{-1}L^{-1}T^2.,1465
+P0257,Phase XIII: Continuum geometry and gravitation,,R140,{ \left[ \frac{8\pi G}{c^4}T_{\mu\nu} \right] = L^{-2}. } \tag{R140},1469
+P0258,Phase XIII: Continuum geometry and gravitation,,R141,{\nabla^\mu G_{\mu\nu}=0.} \tag{R141},1477
+P0259,Phase XIII: Continuum geometry and gravitation,,R142,\nabla^\mu g_{\mu\nu}=0. \tag{R142},1481
+P0260,Phase XIII: Continuum geometry and gravitation,,R143,{\nabla^\mu T_{\mu\nu}=0.} \tag{R143},1485
+P0261,Phase XIII: Continuum geometry and gravitation,,R144,\delta_\xi g^{\mu\nu} = -\nabla^\mu\xi^\nu-\nabla^\nu\xi^\mu. \tag{R144},1491
+P0262,Phase XIII: Continuum geometry and gravitation,,,"\begin{aligned} \delta_\xi S_m &= -\frac12\int d^4x\\,\sqrt{-g} T_{\mu\nu}\delta_\xi g^{\mu\nu}\\ &= \int d^4x\\,\sqrt{-g} T_{\mu\nu}\nabla^\mu\xi^\nu. \end{aligned}",1495
+P0263,Phase XIII: Continuum geometry and gravitation,,R145,"\delta_\xi S_m = -\int d^4x\\,\sqrt{-g} (\nabla^\mu T_{\mu\nu})\xi^\nu. \tag{R145}",1499
+P0264,Phase XIII: Continuum geometry and gravitation,,,\nabla^\mu T_{\mu\nu}=0.,1503
+P0265,Phase XIII: Continuum geometry and gravitation,,R146,R^\rho{}_{\sigma\mu\nu} = \partial_\mu\Gamma^\rho{}_{\nu\sigma} -\partial_\nu\Gamma^\rho{}_{\mu\sigma} +\Gamma^\rho{}_{\mu\lambda} \Gamma^\lambda{}_{\nu\sigma} -\Gamma^\rho{}_{\nu\lambda} \Gamma^\lambda{}_{\mu\sigma}. \tag{R146},1515
+P0266,Phase XIII: Continuum geometry and gravitation,,R147,F_{\mu\nu} = \partial_\mu A_\nu-\partial_\nu A_\mu. \tag{R147},1519
+P0267,Phase XIII: Continuum geometry and gravitation,,R148,"S_A = -\frac14 \int d^4x\\,\sqrt{-g} F_{\mu\nu}F^{\mu\nu} - \int d^4x\\,\sqrt{-g} J^\mu A_\mu, \tag{R148}",1527
+P0268,Phase XIII: Continuum geometry and gravitation,,,"\delta F_{\mu\nu} = \nabla_\mu\delta A_\nu -\nabla_\nu\delta A_\mu,",1533
+P0269,Phase XIII: Continuum geometry and gravitation,,,"\begin{aligned} \delta S_A ={}& -\frac12\int d^4x\\,\sqrt{-g} F^{\mu\nu}\delta F_{\mu\nu}\\ &-\int d^4x\\,\sqrt{-g} J^\nu\delta A_\nu. \end{aligned}",1537
+P0270,Phase XIII: Continuum geometry and gravitation,,,"\delta S_A = -\int d^4x\\,\sqrt{-g} F^{\mu\nu}\nabla_\mu\delta A_\nu -\int d^4x\\,\sqrt{-g} J^\nu\delta A_\nu.",1541
+P0271,Phase XIII: Continuum geometry and gravitation,,R149,"\delta S_A = \int d^4x\\,\sqrt{-g} (\nabla_\mu F^{\mu\nu}-J^\nu) \delta A_\nu. \tag{R149}",1545
+P0272,Phase XIII: Continuum geometry and gravitation,,R150,{\nabla_\mu F^{\mu\nu}=J^\nu.} \tag{R150},1549
+P0273,Phase XIII: Continuum geometry and gravitation,,R151,{\nabla_{[\lambda}F_{\mu\nu]}=0.} \tag{R151},1553
+P0274,Phase XIII: Continuum geometry and gravitation,,R152,{ T_{\mu\nu}^{(A)} = F_{\mu\rho}F_\nu{}^\rho -\frac14g_{\mu\nu} F_{\rho\sigma}F^{\rho\sigma}. } \tag{R152},1559
+P0275,Phase XIII: Continuum geometry and gravitation,,R153,\nabla^\mu T_{\mu\nu}^{(A)} = F_{\nu\rho}J^\rho. \tag{R153},1563
+P0276,Phase XIII: Continuum geometry and gravitation,,,\Lambda=0.,1575
+P0277,Phase XIII: Continuum geometry and gravitation,,R154,"g_{\mu\nu} = \eta_{\mu\nu}+h_{\mu\nu}, \qquad |h_{\mu\nu}|\ll1. \tag{R154}",1579
+P0278,Phase XIII: Continuum geometry and gravitation,,R155,g^{\mu\nu} = \eta^{\mu\nu}-h^{\mu\nu} +O(h^2). \tag{R155},1583
+P0279,Phase XIII: Continuum geometry and gravitation,,R156,\Gamma^{(1)\rho}{}_{\mu\nu} = \frac12\eta^{\rho\sigma} \left( \partial_\mu h_{\sigma\nu} +\partial_\nu h_{\sigma\mu} -\partial_\sigma h_{\mu\nu} \right). \tag{R156},1587
+P0280,Phase XIII: Continuum geometry and gravitation,,R157,{ \begin{aligned} R_{\mu\nu}^{(1)} =\frac12\big( &\partial_\rho\partial_\mu h^\rho{}_\nu +\partial_\rho\partial_\nu h^\rho{}_\mu\\ &-\Box h_{\mu\nu} -\partial_\mu\partial_\nu h \big). \end{aligned} } \tag{R157},1591
+P0281,Phase XIII: Continuum geometry and gravitation,,R158,R^{(1)} = \partial_\mu\partial_\nu h^{\mu\nu} -\Box h. \tag{R158},1595
+P0282,Phase XIII: Continuum geometry and gravitation,,R159,{ G_{\mu\nu}^{(1)} = R_{\mu\nu}^{(1)} -\frac12\eta_{\mu\nu}R^{(1)}. } \tag{R159},1599
+P0283,Phase XIII: Continuum geometry and gravitation,,R160,{ \begin{aligned} S_g^{(2)} = \frac{1}{8\kappa}\int d^4x\big[ &-\partial_\lambda h_{\mu\nu} \partial^\lambda h^{\mu\nu}\\ &+2\partial_\mu h^{\mu\nu} \partial^\rho h_{\rho\nu}\\ &-2\partial_\mu h^{\mu\nu}\partial_\nu h\\ &+\partial_\lambda h\partial^\lambda h \big]. \end{aligned} } \tag{R160},1603
+P0284,Phase XIII: Continuum geometry and gravitation,,R161,\frac{\delta S_g^{(2)}}{\delta h_{\mu\nu}} = -\frac{1}{2\kappa}G^{(1)\mu\nu}. \tag{R161},1607
+P0285,Phase XIII: Continuum geometry and gravitation,,R162,{ \delta h_{\mu\nu} = \partial_\mu\xi_\nu+\partial_\nu\xi_\mu. } \tag{R162},1611
+P0286,Phase XIII: Continuum geometry and gravitation,,R163,\bar h_{\mu\nu} = h_{\mu\nu} -\frac12\eta_{\mu\nu}h. \tag{R163},1619
+P0287,Phase XIII: Continuum geometry and gravitation,,R164,\partial^\mu\bar h_{\mu\nu}=0. \tag{R164},1623
+P0288,Phase XIII: Continuum geometry and gravitation,,R165,G_{\mu\nu}^{(1)} = -\frac12\Box\bar h_{\mu\nu}. \tag{R165},1627
+P0289,Phase XIII: Continuum geometry and gravitation,,R166,{\Box\bar h_{\mu\nu}=0.} \tag{R166},1631
+P0290,Phase XIII: Continuum geometry and gravitation,,,"\bar h_{\mu\nu} = \epsilon_{\mu\nu}e^{ik_\rho x^\rho},",1635
+P0291,Phase XIII: Continuum geometry and gravitation,,R167,\eta^{\mu\nu}k_\mu k_\nu=0. \tag{R167},1639
+P0292,Phase XIII: Continuum geometry and gravitation,,R168,{\omega^2=c^2|\mathbf k|^2.} \tag{R168},1643
+P0293,Phase XIII: Continuum geometry and gravitation,,R169,h_{ij}^{\mathrm{TT}} = \begin{pmatrix} h_+&h_\times&0\\ h_\times&-h_+&0\\ 0&0&0 \end{pmatrix}. \tag{R169},1647
+P0294,Phase XIII: Continuum geometry and gravitation,,,"\epsilon^{(+)} = \begin{pmatrix} 1&0&0\\ 0&-1&0\\ 0&0&0 \end{pmatrix},",1651
+P0295,Phase XIII: Continuum geometry and gravitation,,R170,\epsilon^{(\times)} = \begin{pmatrix} 0&1&0\\ 1&0&0\\ 0&0&0 \end{pmatrix}. \tag{R170},1653
+P0296,Phase XIII: Continuum geometry and gravitation,,R171,"k^i\epsilon_{ij}=0, \qquad \delta^{ij}\epsilon_{ij}=0. \tag{R171}",1657
+P0297,Phase XIII: Continuum geometry and gravitation,,R172,{ S_{\mathrm{TT}}^{(2)} = \frac{1}{8\kappa} \int d^4x \left[ \dot h_{ij}^{\mathrm{TT}} \dot h_{ij}^{\mathrm{TT}} - \partial_kh_{ij}^{\mathrm{TT}} \partial_kh_{ij}^{\mathrm{TT}} \right]. } \tag{R172},1661
+P0298,Phase XIII: Continuum geometry and gravitation,,R173,{ H_{\mathrm{TT}}^{(2)} = \frac{1}{8\kappa} \int d^3x \left[ \dot h_{ij}^{\mathrm{TT}} \dot h_{ij}^{\mathrm{TT}} + \partial_kh_{ij}^{\mathrm{TT}} \partial_kh_{ij}^{\mathrm{TT}} \right]. } \tag{R173},1667
+P0299,Phase XIII: Continuum geometry and gravitation,,R174,"S[q_\star+x] = S_\star +\frac12K_{IJ}x^Ix^J +\frac16V_{IJK}x^Ix^Jx^K +\cdots, \tag{R174}",1681
+P0300,Phase XIII: Continuum geometry and gravitation,,,K_{IJ} = \left. \frac{\partial^2S} {\partial q^I\partial q^J} \right|_{q_\star},1685
+P0301,Phase XIII: Continuum geometry and gravitation,,,V_{IJK} = \left. \frac{\partial^3S} {\partial q^I\partial q^J\partial q^K} \right|_{q_\star}.,1689
+P0302,Phase XIII: Continuum geometry and gravitation,,R175,R_\alpha^I(x) = r_\alpha^I + A_\alpha^I{}_Jx^J +O(x^2). \tag{R175},1693
+P0303,Phase XIII: Continuum geometry and gravitation,,R176,"S_{,I}R_\alpha^I=0. \tag{R176}",1697
+P0304,Phase XIII: Continuum geometry and gravitation,,R177,{K_{IJ}r_\alpha^J=0.} \tag{R177},1701
+P0305,Phase XIII: Continuum geometry and gravitation,,R178,{ V_{IJK}r_\alpha^I + K_{IJ}A_\alpha^I{}_K + K_{IK}A_\alpha^I{}_J =0. } \tag{R178},1705
+P0306,Phase XIII: Continuum geometry and gravitation,,,(B_\alpha)_{JK} = V_{IJK}r_\alpha^I.,1709
+P0307,Phase XIII: Continuum geometry and gravitation,,R179,{ KA_\alpha+A_\alpha^{\mathsf T}K = -B_\alpha. } \tag{R179},1713
+P0308,Phase XIII: Continuum geometry and gravitation,,,QKA_\alpha Q + QA_\alpha^{\mathsf T}KQ = -QB_\alpha Q.,1717
+P0309,Phase XIII: Continuum geometry and gravitation,,,"KQ=QK=0,",1721
+P0310,Phase XIII: Continuum geometry and gravitation,,R180,{QB_\alpha Q=0.} \tag{R180},1727
+P0311,Phase XIII: Continuum geometry and gravitation,,,"S_g&=\int\sqrt{-g}\left[\frac{R-2\Lambda}{2\kappa}+\alpha C_{abcd}C^{abcd}+\beta R^2\right]\dd^4x,\\
+\frac{G_{\mu\nu}+\Lambda g_{\mu\nu}}{\kappa}
++2\alpha\mathfrak B_{\mu\nu}+2\beta\mathcal E^{R^2}_{\mu\nu}&=T_{\mu\nu}.",1737
+P0312,Phase XIII: Continuum geometry and gravitation,,,"S_{\rm ADM}&=\frac1{2\kappa}\int\dd t\dd^3x\,N\sqrt\gamma[{}^{(3)}R+K_{ij}K^{ij}-K^2-2\Lambda],\\
+\pi^{ij}&=\frac{\sqrt\gamma}{2\kappa}(K^{ij}-K\gamma^{ij}),\\
+\mathcal H_\perp&=\frac{2\kappa}{\sqrt\gamma}(\pi_{ij}\pi^{ij}-\pi^2/2)
+-\frac{\sqrt\gamma}{2\kappa}({}^{(3)}R-2\Lambda)+\mathcal H_\perp^m,\\
+\mathcal H_i&=-2D_j\pi^j{}_i+\mathcal H_i^m,\quad \mathcal H_\perp=\mathcal H_i=0.",1743
+P0313,Phase XIV: Particle physics and renormalization,eq:effmaster,,"\label{eq:effmaster}
+\boxed{\begin{aligned}
+\mathcal L_{\rm eff}={}&\underbrace{\frac{R-2\Lambda}{16\pi G}}_{\text{Einstein--Hilbert}}
+-\underbrace{\frac14\sum_{k,a}F^{(k)a}_{\mu\nu}F^{(k)a\mu\nu}}_{\text{Yang--Mills}}\\
+&-\underbrace{[(D_\mu H)^\dagger D^\mu H+V(H)]}_{\text{Higgs sector}}\\
+&+\underbrace{\sum_f\bar\Psi_f i\gamma^\mu D_\mu\Psi_f+\mathcal L_Y}_{\text{Chiral matter}}
++\mathcal L_N+\mathcal L_{\rm higher}.
+\end{aligned}}",1753
+P0314,Phase XIV: Particle physics and renormalization,,,"m_W&=g_2v/2,\quad m_Z=v\sqrt{g_2^2+g_Y^2}/2,\quad m_\gamma=0,\\
+\tan\theta_W&=g_Y/g_2,\quad e=g_2\sin\theta_W=g_Y\cos\theta_W,\\
+v&=(\sqrt2G_F)^{-1/2}\quad\text{(tree level)}.",1763
+P0315,Phase XIV: Particle physics and renormalization,eq:seesaw,,"\label{eq:seesaw}
+\mathcal M_\nu=\begin{pmatrix}0&m_D\\m_D^T&M_R\end{pmatrix},
+\qquad m_\nu\simeq-m_D M_R^{-1}m_D^T.",1769
+P0316,Phase XIV: Particle physics and renormalization,eq:rg,,"\frac{\dd g_i}{\dd t}&=\frac{b_i g_i^3}{16\pi^2}
++\frac{g_i^3}{(16\pi^2)^2}\left[\sum_j B_{ij}g_j^2-
+\sum_{f=u,d,e}C_{if}\tr(Y_f^\dagger Y_f)\right],\label{eq:rg}\\
+B&=\begin{pmatrix}199/50&27/10&44/5\\9/10&35/6&12\\11/10&9/2&-26\end{pmatrix},\quad
+C=\begin{pmatrix}17/10&1/2&3/2\\3/2&3/2&1/2\\2&2&0\end{pmatrix}.",1776
+P0317,Phase XIV: Particle physics and renormalization,,,"16\pi^2\beta_{y_t}&=y_t(\tfrac92 y_t^2-\tfrac{17}{12}g_Y^2-\tfrac94g_2^2-8g_3^2),\\
+16\pi^2\beta_\lambda&=24\lambda^2-6y_t^4+\tfrac38[2g_2^4+(g_2^2+g_Y^2)^2]\\
+&\quad+\lambda(12y_t^2-9g_2^2-3g_Y^2).",1784
+P0318,Phase XV: Cosmological dynamics,eq:flrwaction,,"\label{eq:flrwaction}
+S_g=\frac{3V_c}{\kappa}\int\dd t\left[-\frac{a\dot a^2}{N}+kNa-\frac{\Lambda}{3}Na^3\right].",1792
+P0319,Phase XV: Cosmological dynamics,eq:friedmann;eq:conservation,,"H_{\rm cosm}^2&=\frac{\kappa\rho}{3}+\frac\Lambda3-\frac{k}{a^2},\label{eq:friedmann}\\
+\dot\rho+3H_{\rm cosm}(\rho+p)&=0,\label{eq:conservation}\\
+\ddot a/a&=-\kappa(\rho+3p)/6+\Lambda/3,\\
+\dot H_{\rm cosm}&=-\kappa(\rho+p)/2+k/a^2.",1796
+P0320,Phase XV: Cosmological dynamics,pub:eq:13,,"\label{pub:eq:13}
+\mathcal H=-\frac{\kappa p_a^2}{12V_ca}-\frac{3V_c k a}{\kappa}
++\frac{V_c\Lambda a^3}{\kappa}+\mathcal H_m=0.",1803
+P0321,Phase XV: Cosmological dynamics,,,"S^{(2)}_v&=\tfrac12\int\dd\tau\dd^3x\,[v'^2-(\nabla v)^2+(z''/z)v^2],\\
+v_k''+(k^2-z''/z)v_k&=0,\quad z=a\dot\phi/H_{\rm cosm}.",1808
+P0322,Phase XVI: Physical correspondence,eq:correspond,,"\label{eq:correspond}
+\underbrace{\mathcal C_h\xrightarrow{\mathcal R_h}\mathcal F}_{\text{Mathematical reconstruction}}
+\xrightarrow{\mathcal O}\underbrace{\mathcal Y}_{\text{Observable space}}.",1817
+P0323,Phase XVII: Bidirectional inverse mathematical reconstruction,pub:eq:14,,"\label{pub:eq:14}
+\boxed{\underbrace{\mathfrak M_{\rm micro}\to\mathcal E_{\rm eff}}_{\text{Forward constraints}}
+\qquad
+\underbrace{\mathcal E_{\rm observed}\to\mathfrak M_{\rm admissible}}_{\text{Inverse constraints}}}",1832
+P0324,Phase XVIII: Structural elimination and synthesis,eq:residual,,"\mathfrak M_* &=\bigcap_i\{M:\mathcal C_i(M)=0\},\\
+\mathcal J(M)&=\tfrac12\sum_i w_i\|\mathcal C_i(M)\|^2,\quad w_i>0,\label{eq:residual}\\
+D\mathcal J&=\sum_i w_i D\mathcal C_i^*\mathcal C_i,\\
+D^2\mathcal J[u,v]&=\sum_iw_i[\langle D\mathcal C_i u,D\mathcal C_i v\rangle
++\langle\mathcal C_i,D^2\mathcal C_i[u,v]\rangle].",1840
