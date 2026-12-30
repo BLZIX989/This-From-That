@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations and COSMO-024; COSMO-023 uniform local residue proved; momentum scaling, BRIDGE-014 scaling and metric dynamics open
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations and COSMO-025; local residue proved; momentum scaling, constrained metric dynamics and continuum reconstruction open
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -28,7 +28,7 @@
 | [Bridge 003 — gauge-dressed current](manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | External-link phase response and controlled finite-model limit |
 | [C36 finite microscopic model](manuscripts/finite-microscopic/This_From_That_C36.pdf) | Explicit finite gauge benchmark, Gauss constraints and interacting plaquette |
 | [Lean 4 formalization](formal/README.md) | Browsable source versions, archived kernel-check logs and instructions |
-| [COSMO-019–024 — discrete–continuum voxel program](docs/cosmo/README.md) | Exact fourth-order SU(2) cube and bulk operator, metric tangent obstruction, fixed-regulator gap, uniform local residue, shear-sensitive metric sources, Lean certificates and next-stage plan |
+| [COSMO-019–025 — discrete–continuum voxel program](docs/cosmo/README.md) | Exact fourth-order SU(2) cube and bulk operator, metric tangent obstruction, fixed-regulator gap, uniform local residue, shear-sensitive metric sources, Lean certificates and next-stage plan |
 | [Computational reproducibility](computational/README.md) | Exact certificates, numerical diagnostics, recorded JSON outputs and commands |
 
 ## Mathematical architecture
@@ -72,7 +72,7 @@ A **mathematical theorem** concerns precise hypotheses. A **microscopic derivati
 
 ## Current frontier — spectral reconstruction and continuum admissibility
 
-The checkpoint extends the finite-model program through BRIDGE-013 and the distinct COSMO-019–024 voxel investigation. See the [reconciled derivation](docs/gr-sm/bridge-009-013-spectral-decoupling.md), [LaTeX source](sources/latex/bridges/TFT_BRIDGE_009_013_Continuation.tex), [reproducibility archive](reproducibility/bridges/TFT_BRIDGE_009_013_Reproducibility.zip) and [Lean candidate](formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean). The numerical correction supersedes the affected BRIDGE-008–011 estimates without replacing their historical sources.
+The checkpoint extends the finite-model program through BRIDGE-013 and the distinct COSMO-019–025 voxel investigation. See the [reconciled derivation](docs/gr-sm/bridge-009-013-spectral-decoupling.md), [LaTeX source](sources/latex/bridges/TFT_BRIDGE_009_013_Continuation.tex), [reproducibility archive](reproducibility/bridges/TFT_BRIDGE_009_013_Reproducibility.zip) and [Lean candidate](formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean). The numerical correction supersedes the affected BRIDGE-008–011 estimates without replacing their historical sources.
 
 | Investigation | Current result | Evidence status |
 | --- | --- | --- |
@@ -126,6 +126,15 @@ A centered SU(2) electric/magnetic metric-source extension preserves the rigid H
 - [BRIDGE-014 many-body core](formal/lean-4.19/bridge-014/ManyBodyCore.lean) (8 fresh declarations), preserving the original certified-scaling target.
 
 The research tracks now proceed in parallel: COSMO-023 (many-source frame and momentum scaling); COSMO-024A (nonzero-coupling stress response), COSMO-024B (microscopic geometric stiffness/constraints); BRIDGE-014 (certified scaling and algebraic foundations). The original action bridge and continuum gravitational targets remain open.
+
+### COSMO-025 — induced metric inertia and restoring response
+
+From the existing centered SU(2) external-metric Hamiltonian, the physical vacuum susceptibility derives the quadratic metric kernel K_E(nu)=contact−2 sum Δ|Q|²/(Δ²+nu²), with inertia 2 sum |Q|²/Δ³. The leading exact finite-periodic-volume source channels lie at electric energies 3, 9/2, 13/2 and 6, and give a spatial Fourier-resolved kernel. For homogeneous trace-free diagonal unit-norm sources, I=gamma²/6 to leading order; for h_ij=h_ji=1, I=(97853/91113984)gamma². The norm-adjusted ratio is ~0.00322, and the uniform conformal mode has exactly zero induced inertia. The nonzero homogeneous restoring term and anisotropy obstruct a gravitational tensor identification. The identity term in the source-dependent Wilson potential is retained. No uniform remainder, metric phase space, autonomous geometric dynamics or gravitational pole is claimed.
+
+- [Analytic manuscript](manuscripts/gravity-cosmology/TFT_COSMO_025_Induced_Metric_Dynamics.pdf) and [reproducibility package](reproducibility/gravity-cosmology/TFT_COSMO_025_Induced_Metric_Dynamics_Reproducibility.zip)
+- [24 fresh Lean statements](formal/lean-4.19/cosmo-025/InducedMetric.lean) and [exact checks](computational/cosmo-025/)
+
+**Next:** derive the constrained metric phase space and admissible shared-cell variations from the microscopic model, and test whether a gauge-invariant gapless tensor response can be recovered after controlling the anisotropy and static term. COSMO-023's smeared residue, BRIDGE-014 scaling and original-action equivalence remain independent open obligations. The separate Polyakov benchmark is not equated with this regulator.
 
 ### BRIDGE-012 — geometric softness is not quantum gap closure
 
@@ -193,7 +202,7 @@ lake exe cache get
 bash verify.sh
 ```
 
-The default verification target includes 19 source versions with archived or fresh checks and one new BRIDGE-009–013 pending-check candidate; successful fresh kernel and axiom reports are required before describing the candidate as verified. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
+The default verification target includes 21 source versions with archived or fresh checks and one new BRIDGE-009–013 pending-check candidate; successful fresh kernel and axiom reports are required before describing the candidate as verified. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
 
 Python certificates are organized by their original experiment; see [computational instructions](computational/README.md). Exact and floating-point calculations are distinguished.
 

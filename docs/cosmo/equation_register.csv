@@ -29,3 +29,10 @@ CV.27,m1=4-q; m0=q-mu^2,analytic rotor Casimir commutator and spectral measure,e
 CV.28,Z_p>=5363/16384 under additional window,analytic spectral split and rational certificate; fresh Lean conditional inequalities,uniform local band overlap; not momentum-resolved,CV.18;CV.26;CV.27
 CV.29,C_p(t)>=Z_* exp(-99t/32); chi_p>=5363/25344,analytic spectral integration; fresh Lean scalar arithmetic,dimensionless local response; no continuum normalization,CV.19;CV.28
 CV.30,Z(c)>=eta g_*||c||^2/(b-a) given covariance floor and moment margin,conditional theorem; fresh Lean scalar implication,all smearing hypotheses remain open,CV.28
+CV.31,K_E(nu)=contact-2 sum Delta |Q|^2/(Delta^2+nu^2); C=K_E(0); I=2 sum |Q|^2/Delta^3,analytic connected spectral expansion; Lean scalar increment/remainder,finite full gauge Hamiltonian; external metric source,CV.20;CV.25
+CV.32,s_p=-3/2 A_p(hkk-trh/3)-1/8 D_p(hij); b_pq=1/8 sum common corners hij,analytic first-order force expansion,fixed periodic regulator; leading gamma,CV.21;CV.24;CV.31
+CV.33,Pair Haar weights 9/64 and 3/64 at edges; 3/16 vertex; energies 9/2 13/2 6,analytic SU2 projection and exact quadrature; Lean scalar weights,electric limit; all channel supports retained,CV.32
+CV.34,Four-channel spatial Fourier kernel with contact (2gamma-gamma^2/3) tr(m^2),analytic Taylor coefficient; exact inhomogeneous test,finite periodic box; order gamma^2 only,CV.31-CV.33
+CV.35,I_D=gamma^2/6; I_S=(97853/91113984)gamma^2; normalized ratio 97853/30371328,exact rational coefficients; Lean arithmetic,uniform tracefree metric; different normalizations specified,CV.34
+CV.36,C_D=2gamma-11gamma^2/6; C_S=4gamma-3463gamma^2/4992; uniform conformal I=0 exactly,analytic and exact rational; Lean scalar consequences,fixed regulator; static contact retained,CV.34;CV.35
+CV.37,I hddot+C h=-t as low-frequency induced equation if metric promoted; no demonstrated dynamical phase space,conditional physical variational interpretation,weak slow external source on tracefree chart; not gravity,CV.25;CV.31;CV.36

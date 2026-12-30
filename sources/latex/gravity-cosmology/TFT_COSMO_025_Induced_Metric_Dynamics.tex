@@ -1,0 +1,353 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Ocal}{\mathcal O}
+\title{\textbf{This From That}\\TFT-COSMO-025\\Gauge-Induced Metric Inertia and Restoring Response}
+\author{Keith Blaze}
+\date{December 30, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We derive the first nonzero metric-source inertia and stiffness of the
+COSMO-024 centered SU(2) gauge regulator, without inserting an elastic
+constant or a metric kinetic term. The time-dependent vacuum response
+is expressed in terms of physical spectral measures, and its leading
+strong-coupling coefficient is evaluated exactly for arbitrary spatial
+metric perturbations. Single plaquettes and perpendicular plaquette
+pairs resolve the source into electric energies $3,9/2,13/2,6$.
+Both homogeneous trace-free diagonal and off-diagonal metric
+directions acquire positive inertia, but their normalized coefficients
+differ substantially. Uniform conformal scaling has exactly zero
+induced inertia; the unmodified gauge vacuum produces a nonzero
+homogeneous trace-free restoring coefficient rather than a gapless
+tensor mode. These results identify a calculable candidate
+backreaction kernel, not yet an autonomous dynamical metric or
+gravitational continuum theory. Exact Haar moment checks, support
+enumeration, and 24 fresh Lean declarations accompany the derivation.
+\end{abstract}
+
+\section{Baseline and the source-dependent Hamiltonian}
+COSMO-022 established an existential uniform fixed-regulator physical
+gap on open boxes. COSMO-023 subsequently established a uniform local
+first-band plaquette residue; its smeared momentum Gram bound remains
+open. COSMO-024 defined a distinct centered electric and clover magnetic
+external-metric extension of the SU(2) voxel Hamiltonian. We use that
+extension unchanged:
+\[
+ H(g,\gamma)=T(g)+\gamma V(g),\quad
+ M_x=\frac{g_x}{\sqrt{\det g_x}},\quad
+ \gamma=4/g_{\rm YM}^4 .
+\]
+The underlying canonical lattice gauge framework is due to Kogut and
+Susskind \cite{ks}. The physical Hilbert space is the vertex-gauge-invariant
+subspace of the full link rotor product. At $M=I$,
+$H=T+\gamma\sum_p(2-\Tr U_p)$, with the Wilson identity term
+retained because it depends on the metric away from $I$.
+
+For the bulk coefficients take a periodic $n^3$ vertex box $n\geq5$,
+$N=n^3$. This avoids open-boundary response terms and winding
+identifications of the local supports below. We use finite-volume
+perturbation theory at $\gamma=0$ and obtain exact Taylor coefficients
+per volume. We do \emph{not} assert the earlier open-box stability theorem
+for periodic boxes here, a uniform radius of convergence, or a uniform
+$O(\gamma^3)$ remainder. A finite periodic box has compact resolvent
+and simple physical constant vacuum at $\gamma=0$.
+The electric form and its metric derivatives preserve all edge-spin
+labels. Near identity their block norms are bounded relative to the
+flat Casimir sum, yielding a common operator domain and analytic
+finite-volume source variations. The bounded plaquette potential
+allows ordinary isolated-eigenvalue perturbation near zero coupling.
+
+Use $g_x(s)=\exp(s h_x)$ with $h_x$ a real symmetric matrix.
+Then $M_x(s)=\exp(s m_x)$ where
+$m_x=h_x-\tfrac12\tr(h_x)I$. Hence $M'_x=m_x$ and $M''_x=m_x^2$.
+This logarithmic metric chart is important for the contact term;
+fixing $\tr h_x=0$ fixes each local determinant.
+
+\section{Exact time-dependent response (CV.31)}
+For a source path $s(\tau)$ let $Q=\partial_s H|_0$, $R=\partial_s^2H|_0$,
+$|0\rangle$ denote the physical vacuum and let $\Delta_r>0$ be the
+physical excitation energies. The quadratic Euclidean vacuum
+influence functional comes from the contact expectation and the
+second connected time-ordered insertion:
+\[
+ \mathcal K_E(\nu;h)=
+ \langle R\rangle_0-2\sum_{r>0}
+ \frac{\Delta_r|\langle r|Q|0\rangle|^2}{\Delta_r^2+\nu^2}.
+\]
+Indeed the connected time correlator at $s=0$ is
+$\sum_{r>0}|\langle r|Q|0\rangle|^2e^{-\Delta_r|\tau|}$ and its
+Fourier transform yields the displayed inverse. It follows that
+\begin{align}
+ C[h]&=\mathcal K_E(0;h)=\partial_s^2E_0,\
+ \boxed{I[h]=2\sum_{r>0}\frac{|\langle r|Q|0\rangle|^2}{\Delta_r^3}
+ \ \geq0,} \qquad
+ \mathcal K_E(\nu;h)&=C[h]+\nu^2 I[h]+O(\nu^4).
+\end{align}
+The remainder for each spectral term is precisely
+$-2w\nu^4/[\Delta^3(\Delta^2+\nu^2)]$, $w=|\langle r|Q|0\rangle|^2$.
+The source-induced inertial term is the familiar inverse-cubic
+spectral response of slow coordinates coupled to a fast quantum system
+\cite{geometry}. Our calculation determines it for this particular
+regulator; it does not presume those coordinates already form an
+independent gravitational phase space. At zero magnetic coupling
+$T(g)$ annihilates the constant vacuum for every positive metric, so
+both terms vanish. No geometric inertia is inserted by hand.
+
+\section{First-order force vector in the full gauge Hilbert space (CV.32)}
+Write $|\Omega\rangle$ for the electric vacuum and
+$|p\rangle=\Tr U_p|\Omega\rangle$. Normalized fundamental plaquette
+states are orthogonal and have Casimir energy 3. In the flat metric
+\[
+ |0\rangle=|\Omega\rangle+\frac\gamma3\sum_p|p\rangle
+ +O_N(\gamma^2),\qquad E_0/N=6\gamma-\gamma^2+O_N(\gamma^3).
+\]
+Here $O_N$ denotes a finite-volume estimate, not a uniform bound.
+Centering the source removes its vacuum expectation. To first order
+its physical excitation vector is $\gamma w(h)$, with
+\[
+ w(h)= (V'(h)-\langle V'(h)\rangle_\Omega)|\Omega\rangle+
+ \frac13 T'(h)\sum_p|p\rangle .
+\]
+No projection to the first band may be made in evaluating this vector.
+
+For $p$ in plane $ij$ with normal $k$ define
+$A_p(f)=\frac14\sum_{x\in p}f(x)$ and
+$D_p(f)=\sum_{x\in p}\sigma_{p,x}f(x)$, with the four corner signs
+$+,-,-,+$. For a diagonal insertion, the magnetic coefficient on the
+plaquette is its corner average; the electric coefficient on each
+edge is its endpoint average. The mixed electric insertion at a
+corner is the exact one from COSMO-024:
+$-(3/8)\sigma_{p,x} h_{ij}(x)$. Consequently the single-plaquette
+component of $w$ is
+\[
+ \boxed{s_p=-\frac32 A_p(h_{kk}-\tr h/3)-\frac18 D_p(h_{ij}).}
+\]
+This follows also by combining the diagonal magnetic variation
+$-A_p(m_{kk})$ and the diagonal electric contribution
+$[A_p(m_{ii})+A_p(m_{jj})]/2$. The conformal component cancels
+identically in this leading force vector even for spatially varying
+conformal sources.
+
+The off-diagonal magnetic derivative in the clover extension is
+$2\sum_x h_{ij}(x)B_{xi}\cdot B_{xj}$. Thus for each pair of
+perpendicular plaquettes $p,q$ (normals $i,j$) meeting at a vertex,
+\[
+ w_{pq}=b_{pq}\,\mathbf u_p\cdot\mathbf u_q,\qquad
+ b_{pq}=\tfrac18\sum_{x\in p\cap q} h_{ij}(x).
+\]
+Holonomies are oriented consistently with the positive normal and
+based in the common color frame. If they share an edge, rebasing
+both at the other endpoint parallel-transports both vectors by the
+same transporter, hence their contraction is unchanged. This accounts
+for both endpoints in the coefficient $b_{pq}$.
+
+\section{Haar reduction and support counting (CV.33)}
+Write an SU(2) matrix as $(u_0,\mathbf u)$ on the unit three-sphere.
+The Haar second moment is $\mathbb E[u_a u_b]=\delta_{ab}/4$.
+Two distinct plaquette holonomies meeting at a vertex or edge have
+independent Haar marginal coordinates (integrate independent
+nonshared links). Therefore
+$\|\mathbf u_p\cdot\mathbf u_q\|^2=3/16$.
+
+For edge-sharing plaquettes take both loops along the shared edge,
+inverting one if necessary (an overall sign has no effect on
+squared weights). Write $U_p=UX,U_q=UY$ with independent Haar
+nonshared products $X,Y$. Let $c_0$ be the scalar of $XY^{-1}$.
+The color dot product is $c_0-(UX)_0(UY)_0$ and integrating out
+the shared link $U$ gives $3c_0/4$. This is exactly the shared-link
+spin-zero projection. Its norm squared is $9/64$; the remaining
+spin-one norm squared is $3/16-9/64=3/64$. The six nonshared links
+are fundamental, and the shared link carries spin zero or one.
+Vertex-only pairs have eight fundamental edges. Thus
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+Channel & Electric energy & Haar norm squared \\
+\midrule
+Single plaquette & $3$ & $1$ \\
+Edge shared, $j=0$ & $9/2$ & $9/64$ \\
+Edge shared, $j=1$ & $13/2$ & $3/64$ \\
+Vertex-only pair & $6$ & $3/16$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+These channels are mutually orthogonal by edge-representation
+support. A vertex-only union is two four-cycles with a common
+vertex. The edge-shared spin-one support has a unique spin-one
+edge; in the spin-zero support the length-six bent boundary has
+a unique shared-edge chord in the cubical lattice and hence a
+unique two-face filling. Distinct pair channels therefore cannot
+interfere with each other. This also separates them from the
+single-face sector. The exact support enumeration for open boxes
+$n=1,2,3,4$ and tori $n=5,6,8$ independently checks these distinctions.
+
+For each pair of normals $i,j$, the clover at a vertex has sixteen
+quadrant face pairs. Eight share only the vertex; eight share an
+edge in the remaining axis $k$ and are counted twice across its two
+endpoints. In a torus the resulting numbers are $8N$ and $4N$,
+respectively. The 24-cell unit-quaternion design (degree-four
+Haar moments checked explicitly) independently gives the exact
+rational norms above, including the shared-edge projection.
+
+\section{Full leading spatial and temporal source kernel (CV.34)}
+Use a unitary lattice Fourier transform with dimensionless
+$q_i=ak_i$ and $z_i=e^{iq_i}$. For each triple $i,j,k$ with $i<j$
+and $k$ the complementary axis define
+\[
+ f_{ij}(q)=\tfrac14(1+z_i)(1+z_j),\qquad
+ d_{ij}(q)=(1-z_i)(1-z_j).
+\]
+At each momentum set
+\begin{align*}
+ W_3&=\sum_{i<j}\left|\tfrac32 f_{ij}
+ (h_{kk}-\tr h/3)+\tfrac18 d_{ij}h_{ij}\right|^2,\\
+ W_{9/2}&=\tfrac9{1024}\sum_{i<j}|1+z_k|^2|h_{ij}|^2,\\
+ W_{13/2}&=\tfrac3{1024}\sum_{i<j}|1+z_k|^2|h_{ij}|^2,\\
+ W_6&=\tfrac3{128}\sum_{i<j}|h_{ij}|^2 .
+\end{align*}
+The edge pair coefficient contains $(1+z_k)/8$ and four
+pairs per positive edge, giving the factor $1/16$ before the Haar
+norm. Vertex-only pairs give eight terms of coefficient $1/8$.
+The single-face coefficient follows from $s_p$; a common phase
+from a plaquette's anchor has no effect on its norm.
+
+Cubic symmetry and linearity in $M$ imply
+$\langle R\rangle=(E_0/3N)\sum_x\tr(m_x^2)$ at the flat
+periodic background. Thus, summing over momenta, the complete
+leading kernel for the six external spatial metric components is
+\[
+ \boxed{\mathcal K_E(\nu;h)=
+ \sum_q\left[
+ (2\gamma-\gamma^2/3)\tr(m(q)^\dagger m(q))
+ -2\gamma^2\sum_{E=3,9/2,13/2,6}\frac{E W_E(q)}{E^2+\nu^2}
+ \right]+O_N(\gamma^3).}
+\]
+The static Hessian is obtained by setting $\nu=0$. The induced
+inertia is $2\gamma^2\sum_{q,E}W_E(q)/E^3+O_N(\gamma^3)$.
+An independent real inhomogeneous source with $q=(\pi/2,\pi/2,0)$
+on an $8^3$ torus checks the four momentum weights by direct face
+and pair sums, yielding $1840,45,15,36$ in the four channels with
+the specified source amplitude in the reproducibility code.
+The frequency expansion about zero uses a positive finite-volume
+gap. The leading Fourier kernel is exact in the spatial momentum
+at order $\gamma^2$, not merely a gradient approximation.
+The pure trace direction has vanishing inertia to this order;
+the edge/vertex channels ensure a strictly positive leading
+off-diagonal contribution at every momentum ($\gamma^2/4608$
+times $\sum |h_{ij}|^2$ from the vertex channel alone).
+
+For traceless diagonal sources $h$, $W_3=\tfrac94
+\sum |f_{ij}|^2|h_{kk}|^2$ and other weights vanish. Near zero
+momentum $|f_{ij}|^2=1-(q_i^2+q_j^2)/4+O(|q|^4)$.
+The static diagonal kernel therefore contains a positive gradient
+coefficient $3\gamma^2/8$ multiplying
+$\sum(q_i^2+q_j^2)|h_{kk}|^2$. This is a finite-regulator
+spatial restoring response, not a covariant Einstein term.
+
+\section{What the homogeneous modes actually do (CV.35--36)}
+For a uniform $h$ of Frobenius norm one, trace-free diagonal variation
+gives per vertex
+\[
+ C_D=2\gamma-\tfrac{11}{6}\gamma^2+O_N(\gamma^3),\qquad
+ I_D=\gamma^2/6+O_N(\gamma^3).
+\]
+For the uniform off-diagonal direction $h_{ij}=h_{ji}=1$ of
+Frobenius norm squared two, the three pair weights per vertex are
+$9/256,3/256,3/128$. Hence
+\[
+ \begin{split}
+ C_S &=4\gamma-\tfrac{3463}{4992}\gamma^2+O_N(\gamma^3),\\
+ I_S&=\tfrac{97853}{91113984}\gamma^2+O_N(\gamma^3).
+ \end{split}
+\]
+The norm-adjusted inertia ratio is
+$\frac{I_S}{2I_D}=97853/30371328+O_N(\gamma)$,
+approximately $0.00322$, not unity. This is a quantitative
+rotational-anisotropy obstruction; neither the two diagonal nor the
+three off-diagonal trace-free directions constitute gravitational
+transverse-traceless modes merely because inertia is positive.
+
+For a uniform conformal path $g=e^s I$, the entire Hamiltonian scales
+as $H=e^{-s/2}H(I)$; hence its vacuum eigenvectors do not change, its
+connected force vanishes, and induced inertia is exactly zero at
+any coupling with simple vacuum. Its energy derivative is
+$-E_0/2$, so the unrestricted isotropic background is not stationary
+unless the volume is constrained or another term supplies equilibrium.
+The trace-free chart is stationary by cubic symmetry. The Wilson
+identity contribution supplies the positive order-$\gamma$ contact
+stiffness; removing the metric-dependent identity would be a
+\emph{different action} and leave the negative order-$\gamma^2$
+static terms in the homogeneous trace-free channels. We do not
+silently choose such a subtraction.
+
+\section{Conditional metric dynamics and next proof obligation (CV.37)}
+If the metric is admitted as a slow variational coordinate, the
+derived vacuum kernel supplies the quadratic equation
+\[
+ I\ddot h+C h=-t
+\]
+in the low-frequency expansion, where $t$ is an applied connected
+matter-source force. In frequency space the unexpanded kernel gives
+the linear response, and for a weak static imposed $t$ the fixed
+volume source chart yields $h_*=-C^{-1}t$. At finite volume and
+sufficiently small positive $\gamma$ its trace-free stiffness is
+positive by its leading contact term. As $C=O(\gamma)$, an order-one
+single excitation force is not automatically a small perturbation:
+a weak or diluted source must be used, or a nonlinear analysis
+performed.
+
+This is not a derived autonomous metric Hamiltonian. The metric
+was an external source in the microscopic regulator, and promoting
+it to an integrated variable requires its phase space, admissible
+shared-cell geometry, measure and constraint dynamics. Moreover
+$C/I$ scales like $1/\gamma$ in the homogeneous trace-free sectors.
+Interpreting that ratio as an oscillator frequency squared would
+leave the low-frequency expansion far below the electric thresholds:
+no pole location or self-propagating tensor mode is established.
+The fixed-volume candidate has a nonzero static homogeneous
+restoring term, not the $k^2$ stiffness required for a gapless
+gravitational response.
+
+Next: determine whether the original microscopic relational model
+supplies a dynamical metric measure/constraints or compensating
+geometric terms; calculate the full constrained response, its
+momentum and refinement scaling and its Ward identities. A
+long-wavelength gravitational mode must demonstrate transverse-traceless
+projection, gapless dispersion, universal coupling and the correct
+static constraint response. The separate repository Polyakov
+benchmark is a fixed-weight two-dimensional Dirichlet action, not
+a worldsheet metric variation or an identification with this voxel
+source kernel. Neither original-action equality nor continuum
+gravity is obtained here.
+
+\section{Reproducibility and evidence boundary}
+\texttt{check\_induced.py} executes exact rational quaternion quadrature,
+edge-support enumeration and inverse moments. The accompanying
+\texttt{InducedMetric.lean} has 24 freshly checked declarations in
+Lean 4.19.0 / the pinned Mathlib revision
+\texttt{c44e0c8ee63ca166450922a373c7409c5d26b00b}; it checks the
+pair-weight arithmetic, exact temporal moments, conformal and
+contact identities, Fourier factorizations and scalar spectral-kernel
+increment and remainder. It does not formalize the Haar representation
+theory, operator analytic perturbation, or full quantum effective
+action. All three levels of evidence remain distinguished.
+
+\begin{thebibliography}{9}
+\bibitem{ks} J. Kogut and L. Susskind, Hamiltonian formulation of
+Wilson's lattice gauge theories, Phys. Rev. D 11, 395 (1975),
+\href{https://doi.org/10.1103/PhysRevD.11.395}{doi:10.1103/PhysRevD.11.395}.
+\bibitem{geometry} M. Kolodrubetz, D. Sels, P. Mehta and A. Polkovnikov,
+Geometry and non-adiabatic response in quantum and classical systems,
+Phys. Rep. 697, 1--87 (2017),
+\href{https://arxiv.org/abs/1602.01062}{arXiv:1602.01062}.
+\bibitem{tft} K. Blaze, TFT-COSMO-022--024, This From That,
+December 30, 2026.
+\end{thebibliography}
+\end{document}
