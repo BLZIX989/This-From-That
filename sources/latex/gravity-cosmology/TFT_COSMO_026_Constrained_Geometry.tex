@@ -1,0 +1,192 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\TT}{\mathrm{TT}}
+\begin{document}
+\begin{center}
+{\large\textsc{This From That --- Discrete--Continuum Research}}\\[9pt]
+{\LARGE\bfseries TFT-COSMO-026}\\[5pt]
+{\Large Constrained Geometry and the Gravitational Obstruction}\\[8pt]
+Keith Blaze $\mid$ December 30, 2026\\
+\small Research checkpoint: COSMO-022--025; BRIDGE-014; S8--S9
+\end{center}
+\hrule
+\paragraph{Abstract.} We distinguish the response to an external metric from an autonomous physical metric. The uniform strong-coupling gap implies a no-go for a gapless geometric excitation constructed solely from the same physical vacuum sector at fixed regulator. The leading induced metric kernel has five inertial directions at generic momenta; its trace constraint is second class, and its spatial Ward identity fails. Constant-metric cubical face matching excludes axial tensor deformations. A shared-edge tetrahedral alternative supports intrinsic curvature, with an exact equal-polarization axial Regge Hessian. This is a geometric benchmark, not a derivation of the gravitational action.
+\section{CV.38: When geometry cannot emerge as a gapless composite}
+Let $H_n$ be the physical fixed-regulator SU(2) Hamiltonian of COSMO-022, on its open-box strong-coupling window, with normalized simple vacuum $\Omega_n$, ground energy $E_{0,n}$ and uniform spectral gap $\delta=93/32$. For every admissible operator $A_n$ with finite vacuum variance, define
+\[
+v_n=(A_n-\langle A_n\rangle)\Omega_n,\qquad
+\mu_n(B)=\langle v_n,P_{H_n-E_{0,n}}(B)v_n\rangle.
+\]
+The vector $v_n$ is orthogonal to the vacuum. Therefore
+\[
+\boxed{\operatorname{supp}\mu_n\subset[\delta,\infty),\qquad
+0\le C_n(t)=\int e^{-tE}\,d\mu_n(E)\le\|v_n\|^2 e^{-\delta t}.}
+\]
+If $\|v_n\|=1$, any finite positive weak or vague limit of these measures remains supported on $[\delta,\infty)$: integrate against every nonnegative continuous compactly supported test function below $\delta$. Thus neither local nor smeared geometric composites in this same gapped physical sector can have a gapless vacuum pole of nonzero weight in the fixed-regulator thermodynamic limit.
+
+This deduction does not establish a continuum no-go: changes in the physical energy scale, coupling trajectory, Hilbert space, sector or phase may escape the hypotheses. The cited gap applies to open boxes, not automatically to periodic boxes. The independent periodic perturbative tests below do not use it as a periodic theorem.
+
+\paragraph{Consequence.} Source tomography (COSMO-024) and a nonzero vacuum susceptibility (COSMO-025) are not a derivation of a new canonical degree of freedom. A metric phase space or a critical reconstruction must be obtained from the archived microscopic dynamics or explicitly identified as an extension, not inferred from source differentiation.
+\newpage
+\section{CV.39: The induced metric constraint count}
+Take the COSMO-025 periodic finite-box leading coefficients for $h=h^T$, $m=h-\frac12\tr(h)\mathbf1$, and Fourier phases $z_i=e^{iq_i}$. Here $a=1$; $\gamma>0$ is dimensionless. The coordinate order is $(h_{11},h_{22},h_{33},h_{12},h_{13},h_{23})$, with Frobenius norm weights $W=\operatorname{diag}(1,1,1,2,2,2)$.
+\[
+K_E(\nu,q)=C(q)+\nu^2 I(q)+O(\nu^4),\quad
+C=2\gamma M^*M-\gamma^2(\tfrac13 M^*M+\chi_2),\quad
+I=\gamma^2 I_2,
+\]
+where $Mh=m$ and adjoints use the metric inner product. Displayed coefficients are truncated, not all-order identities. The spectral weights in $I_2=\sum_E 2W_E/E^3$ are positive semidefinite. The vertex pair weight is $W_6=\frac3{128}\sum_{i<j}|h_{ij}|^2$, so vanishing inertia forces zero shears. For the remaining diagonal components,
+\[
+d_k=h_{kk}-\tfrac13\tr h,\qquad
+W_3=\tfrac94\sum_{\{i,j,k\}=\{1,2,3\},\,i<j}|f_{ij}d_k|^2,
+\quad f_{ij}=\tfrac14(1+z_i)(1+z_j).
+\]
+The trace is always a null vector at this order. If $s$ is the number of Nyquist phases $z_i=-1$, the exact rank is
+\begin{center}
+\begin{tabular}{ccccc}\toprule
+$s$ & 0 & 1 & 2 & 3\\\midrule
+$\rank I_2$ & 5 & 4 & 3 & 3\\
+Null dimension & 1 & 2 & 3 & 3\\\bottomrule
+\end{tabular}
+\end{center}
+For $s=0$ all three $d_k=0$; for $s=1$ only one $d_k=0$ is required, and $\sum d_k=0$; for $s\ge2$ none is required. The map $M$ has eigenvalue $-1/2$ on trace and $1$ on traceless tensors; hence $C$ is positive definite for sufficiently small positive $\gamma$ in this finite truncated system. This is not a volume-uniform control of the exact kernel.
+
+Promote $h$ only for a conditional diagnostic of the low-frequency action
+\[
+L=\tfrac12\dot h^T I\dot h-\tfrac12 h^T C h.
+\]
+For a null inertia coordinate $u$ the primary constraint $p_u=0$ requires the secondary $\partial_u V=0$. The bracket matrix includes $-C|_{\ker I}$, invertible by positivity. All such constraint pairs are second class. In particular for the normalized trace at nonzero $q$, $C_{\tr}=\gamma/2-\gamma^2/12$ and $\{p_u,C_{\tr}u\}=-C_{\tr}\ne0$. At zero momentum the original vacuum has a trace tadpole; a stationary unrestricted trace background has not been derived.
+For real independent Fourier amplitudes the phase dimension after reduction is $12-2(6-r)=2r$, $r=\rank I_2$. Generically this gives ten phase dimensions, or five inertial configuration directions, not two. This count concerns the truncated quadratic diagnostic; higher-order inertia may lift accidental nulls and the low-frequency expansion does not certify on-shell poles.
+\newpage
+\section{CV.40--41: Ward and tensor tests}
+For linearized spatial diffeomorphisms the continuum metric gauge vector is
+\[
+(D_q\xi)_{ij}=i(q_i\xi_j+q_j\xi_i).
+\]
+An invariant quadratic metric kernel on a stationary flat background must annihilate these directions (with corresponding constraints and appropriate lattice derivative in a discrete gauge theory). At $q=(0,0,q_z)\ne0$, a shear $h_{xz}=h_{zx}=1$ belongs to the image of this spatial gauge map. Direct substitution in the COSMO-025 Fourier weights gives
+\[
+\boxed{I_g=\tfrac{97853}{91113984}\gamma^2,\qquad
+C_g=4\gamma-\tfrac{3463}{4992}\gamma^2.}
+\]
+Both are nonzero for sufficiently small positive $\gamma$. Thus the leading candidate metric kernel cannot possess this spatial Ward identity. Restricting the action to TT by hand would delete physical source channels without deriving the required constraints.
+
+For comparison, in linearized ADM gravity at nonzero $q$, with canonical $(h_{ij},\pi_{ij})$, there are four independent first-class constraints:
+\[
+A:h=0,\quad q_j\pi_{ij}=0,\qquad A=q\otimes q-|q|^2\mathbf1 .
+\]
+Their Poisson brackets vanish at linear order because $Aq=0$; the other like-coordinate or like-momentum brackets vanish canonically. The constraints and their gauge orbits remove eight phase dimensions, leaving $12-8=4$, i.e. two configural degrees. For axial $q$ choose spatial gauge $h_{zi}=0$; the scalar constraint sets $h_{xx}+h_{yy}=0$ and its gauge fixes the conjugate trace. This gives the two TT amplitudes. This ADM comparison is not a derived TFT constraint algebra.
+
+Set $r=\cos^2(q_z/2)$ and use unit-Frobenius plus and cross polarizations. The exact axial leading coefficients are
+\begin{align*}
+I_+&=\gamma^2 r/6,& C_+&=2\gamma-\gamma^2(1/3+3r/2),\\
+I_\times&=\gamma^2(1/9216+305r/711828),&
+C_\times&=2\gamma-\gamma^2(1/3+1/256+r/104).
+\end{align*}
+The homogeneous ratio $I_\times/I_+=97853/30371328$ is far from unity. The positive constant stiffness $2\gamma+O(\gamma^2)$ in both channels is not a spatial gradient. At the Nyquist point the plus inertia vanishes only at the displayed order. Neither manually projected channel has the required leading gapless response $K_\TT(0,q)\propto |q|^2$. No graviton can be inferred from the inverse-cubic spectral coefficient alone.
+
+\section*{Acceptance criterion}
+The actual constrained metric theory must demonstrate a physical symplectic reduction, a Ward identity (or controlled continuum restoration), two TT poles with positive residues, a common propagation cone and a universal matter-source coupling. A full constraint algebra or its anomaly-controlled continuum limit remains essential.
+\newpage
+\section{CV.42: Shared-face compatibility is restrictive}
+A different candidate assigns a constant symmetric metric to each cube and glues planar faces using fixed coordinate identifications. Shared-face geometry requires
+\[
+h_{ij}(x+e_a)=h_{ij}(x)\quad (i,j\ne a),
+\qquad (z_a-1)h_{ij}(q)=0.
+\]
+For $k$ nonunit Fourier phases the admissible dimension is
+\begin{center}
+\begin{tabular}{ccccc}\toprule
+$k$ & 0 & 1 & 2 & 3\\\midrule
+dim & 6 & 3 & 1 & 0\\\bottomrule
+\end{tabular}
+\end{center}
+A single nonunit $z_z$ removes $h_{xx},h_{xy},h_{yy}$, hence both axial TT strains; two nonunit phases leave just their shared off-diagonal component; three kill every component. This is a kinematic no-go for this particular constant-metric gluing, not for all cubical finite elements, and not a restriction in the original external vertex-source chart.
+
+\section{CV.43: A shared-edge intrinsic geometry}
+Triangulate each cube by the six Freudenthal tetrahedra
+\[
+(x,x+e_{\sigma(1)},x+e_{\sigma(1)}+e_{\sigma(2)},x+\mathbf1),
+\quad \sigma\in S_3.
+\]
+For periodic $n\ge3$, $N=n^3$, the complex has $(N,7N,12N,6N)$ vertices, edges, triangles, tetrahedra and Euler characteristic zero. Use squared edge lengths $s_e$ shared globally. For each tetrahedron with reference vertex 0,
+\[
+G_{ab}=\tfrac12(s_{0a}+s_{0b}-s_{ab}),\quad a,b\in\{1,2,3\}.
+\]
+Near the Euclidean reference, positivity of the local Gram matrices is open, and every shared triangle has the same intrinsic metric because its three lengths agree. There are seven independent length coordinates per vertex at the flat reference.
+
+For embedded vertex displacements $\xi$, the linearized squared edge map for direction $d\in\{e_i,e_i+e_j,\mathbf1\}$ is
+\[
+(D_q\xi)_d=2(z^d-1)d\cdot\xi.
+\]
+If some $z_a\ne1$, the axial edge sets $\xi_a=0$ in the kernel. Each other axis $b$ either has $z_b\ne1$ (axial edge) or $z_b=1$ (edge $e_a+e_b$), forcing $\xi_b=0$. Thus $\rank D_q=3$ at all nonzero momenta and the linearized quotient of seven length coordinates by these displacements has dimension four (not a physical phase-space count). At $q=0$ the displacement map vanishes.
+
+The embedding image alone has zero linearized intrinsic curvature, since it comes from a periodically displaced flat triangulation. Independent edge data are more general. For axial TT strains choose $h_{xx}=f_z$, $h_{yy}=-f_z$, $h_{xy}=h_{yx}=g_z$ and
+\[
+\delta s_d(x)=d^T\tfrac12[h(x)+h(x+d)]d.
+\]
+Transverse edges have $z^d=1$, so displacement images vanish there. Plus and cross independently change transverse lengths and face diagonals, and survive this kinematic quotient.
+\newpage
+\section{CV.44: Exact intrinsic curvature Hessian}
+For the tetrahedral Gram matrix $G$, let $U$ have first row $(-1,-1,-1)$ and last three rows the identity. Set $A=UG^{-1}U^T$ and $\delta A=-UG^{-1}\delta G G^{-1}U^T$. For opposite vertices $a,b$ of an edge, the interior dihedral derivative is
+\[
+\delta\theta=\frac{\delta A_{ab}-\tfrac12 A_{ab}
+(\delta A_{aa}/A_{aa}+\delta A_{bb}/A_{bb})}
+{\sqrt{A_{aa}A_{bb}-A_{ab}^2}},\qquad
+\delta\epsilon_e=-\sum_{T\supset e}\delta\theta_{T,e}.
+\]
+The 3D spatial Regge functional $S_R=\sum_e\ell_e\epsilon_e$ has, by the Euclidean Schlaefli identity and zero reference deficit,
+\[
+\delta^2S_R=\sum_e\delta\ell_e\,\delta\epsilon_e,
+\qquad \delta\ell_e=\delta s_e/(2\ell_e).
+\]
+Substitute the axial edge assignment of CV.43. Summing six tetrahedra and their six hinges per cube gives the exact polynomial in adjacent layers $f_z=a_0,f_{z+1}=b_0,g_z=c_0,g_{z+1}=d_0$:
+\[
+-\tfrac12 a_0^2+a_0 b_0-\tfrac12 b_0^2
+-\tfrac12 c_0^2+c_0 d_0-\tfrac12 d_0^2.
+\]
+Consequently, at unit lattice spacing,
+\[
+\boxed{\delta^2 S_R=-\tfrac12\sum_x
+[(f_{z+1}-f_z)^2+(g_{z+1}-g_z)^2].}
+\]
+This is equal for the two polarizations and has a lattice-gradient symbol $-2\sin^2(q_z/2)$, with vanishing homogeneous value. In the $4^3$ periodic test with profile $(1,0,-1,0)$:
+\begin{center}\begin{tabular}{lrrr}\toprule
+Perturbation & Nonzero hinges & $\delta^2S_R$ & Per vertex\\\midrule
+Plus & 64 & $-32$ & $-1/2$\\
+Cross & 96 & $-32$ & $-1/2$\\
+Vertex displacement ($\xi_x$ cosine) & 0 & 0 & 0\\\bottomrule
+\end{tabular}\end{center}
+Both tensor examples give $\delta\epsilon=1$ on the edge from origin in the $y$ direction. These are genuine intrinsic linearized curvatures, not just a coordinate displacement.
+
+A static term proportional to $-S_R$ would give a positive axial gradient stiffness, but no coefficient or such term has been derived from FM.18. It cannot cancel the homogeneous restoring constant by itself. Nor do the kinematic displacement quotient or this spatial Hessian establish first-class Hamiltonian constraints or Lorentz symmetry. We record a benchmark for a future microscopic calculation, not an added term in the original action.
+\newpage
+\section{Next proof obligation: COSMO-027}
+\begin{tabular}{p{0.22\linewidth}p{0.72\linewidth}}\toprule
+Stage & Required result\\\midrule
+S7 (open) & Derive an intertwiner from the archived microscopic action to the candidate geometry and physical many-body Hilbert space; otherwise document obstruction.\\
+S8a (partial) & Establish the complete source map for independent shared edges, including the extra local coordinate, and control uniform nonzero-coupling response.\\
+S8 (partial) & Derive the symplectic metric variables, Hamiltonian and constraint generators from the common microscopic action. Establish first-class closure or controlled restoration, and explain removal of excess modes.\\
+S9 (open) & Prove a two-polarization positive-residue gapless sector; recover common cone, static universal response, scalar constraint and curvature/stress matching. Demonstrate regulator independence.\\
+\bottomrule\end{tabular}
+
+The next calculation should pull the original microscopic action back to independent compatible edge variations, derive the full constraint Hessian and test Ward nulls before any spectral fit. In particular $\delta H/\delta s_e$ gives a generalized force only after the source map is specified; it is not yet a canonical momentum. Any independently introduced geometric action must be clearly marked as an extension.
+
+\section*{Reproducibility and proof scope}
+The Python exact certificate enumerates 64 Fourier phase triples for the inertia, cubical face compatibility and edge displacement ranks; exact rational checks for axial polarizations; 384 tetrahedra in the periodic $4^3$ example; and a symbolic two-layer Regge Hessian calculation. The finite rank enumeration supplements the all-phase rank proof, not vice versa.
+
+The included \texttt{ConstrainedGeometry.lean} was checked with Lean 4.19.0 (Std only), with 26 axiom reports and no admissions. The formal scope is discrete rank/count tables, conditional spectral support statements, scalar/constraint consequences, displacement algebra, and the cleared Hessian polynomial identity. The continuous spectral theorem, external stability input, Dirac/ADM bracket proof and tetrahedral angle derivation are analytic/computational, not completely kernel-formalized.
+
+\section*{References and dependency record}
+\begin{enumerate}
+\item TFT-COSMO-022, \emph{Uniform Stability}; TFT-COSMO-023, \emph{Spectral Residue}; TFT-COSMO-024, \emph{Metric Source}; TFT-COSMO-025, \emph{Induced Metric Dynamics}. Repository predecessor commit \texttt{828164227f73bf2d}.
+\item T. Regge, General relativity without coordinates, \emph{Nuovo Cimento} 19 (1961), 558--571.
+\item P. A. H\"ohn, Canonical linearized Regge calculus: counting lattice gravitons with Pachner moves, \emph{Phys. Rev. D} 91 (2015), 124034, \url{https://doi.org/10.1103/PhysRevD.91.124034}.
+\end{enumerate}
+\end{document}

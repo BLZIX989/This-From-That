@@ -1,4 +1,4 @@
-# COSMO-019–025 — Discrete–continuum voxel checkpoint
+# COSMO-019–026 — Discrete–continuum voxel checkpoint
 
 **Research checkpoint:** December 30, 2026. Reconciled research snapshot: `2f61ce572a08e004fd93a4da81d368c712693534`. This checkpoint preserves the existing BRIDGE and GRSM obligations; it does not identify the continuous SU(2) voxel regulator with the original residual-V4/electronic action.
 
@@ -7,7 +7,7 @@
 - [Compiled manuscript](../../manuscripts/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.pdf)
 - [Editable LaTeX source](../../sources/latex/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.tex) and [figure](../../sources/latex/gravity-cosmology/figures/bulk_and_scaling.pdf)
 - [Complete reproducibility package](../../reproducibility/gravity-cosmology/TFT_COSMO_019_021_Reproducibility.zip): calculations, exact rational results, numerical diagnostics, CSV inventories and provenance, original supplied COSMO notes, and verification logs.
-- [Claim crosswalk](claim_crosswalk.csv), [CV.01–37 claim/equation register](equation_register.csv), and [dependency/acceptance plan](target_program.csv).
+- [Claim crosswalk](claim_crosswalk.csv), [CV.01–44 claim/equation register](equation_register.csv), and [dependency/acceptance plan](target_program.csv).
 
 Extract the ZIP into a disposable directory, verify its `SHA256SUMS`, install the pinned Python requirements and run `bash run_all.sh`. For the manuscript, run `latexmk -pdf TFT_COSMO_019_021_Discrete_Continuum.tex` in the extracted directory or in the gravity-cosmology LaTeX source directory. The figure is included at its expected relative path. The original artifact bytes are retained.
 
@@ -58,3 +58,9 @@ S4 is still partial: local diagonal residue is not a lower many-source Gram eige
 The connected vacuum source kernel at finite periodic volume yields a positive inverse-cubic spectral inertia. Four exact electric-energy channels (3, 9/2, 13/2, 6) give leading spatial/momentum coefficients without projecting away the complement. The homogeneous diagonal trace-free unit-norm inertia is gamma²/6; off-diagonal h_ij=h_ji=1 gives (97853/91113984)gamma²; normalized ratio 97853/30371328. The homogeneous conformal source has zero inertia at all coupling when the vacuum is simple. Static contact, nonzero restoring coefficient and anisotropy do not yield a gapless tensor. Leading coefficients only: no uniform perturbation remainder or continuum limit.
 
 S8a is partially advanced: source completeness and leading interacting stress kernel established in the candidate; uniform control and physical identification remain open. S8 is partial: the gauge-induced response is derived, not the independently dynamical metric, constraints, kinetic phase space or original-action map. The next obligation is the constrained geometric variational theory and continuum Ward/TT tests. Do not identify the fixed-weight Polyakov benchmark with this gauge-source model.
+
+## COSMO-026 — physical degree count, compatibility and curvature
+
+[Manuscript](../../manuscripts/gravity-cosmology/TFT_COSMO_026_Constrained_Geometry.pdf), [LaTeX](../../sources/latex/gravity-cosmology/TFT_COSMO_026_Constrained_Geometry.tex), [ZIP](../../reproducibility/gravity-cosmology/TFT_COSMO_026_Constrained_Geometry_Reproducibility.zip), [Lean](../../formal/lean-4.19/cosmo-026/ConstrainedGeometry.lean), [26 axiom reports](../../formal/logs/cosmo-026.log), [exact checks](../../computational/cosmo-026/).
+
+The COSMO-022 gap excludes gapless connected composites of that fixed Hamiltonian in its open-box regime. The distinct periodic leading COSMO-025 source kernel has generic rank-five inertia, second-class null constraints and failed spatial Ward identity. Constant-cell cubical face gluing obstructs axial TT. An independent shared-edge Freudenthal regulator realizes both axial intrinsic tensor deformations, and its exact spatial Regge Hessian is −1/2 times their squared layer differences. This benchmark does not add a gravity term to FM.18. S8 remains partial; COSMO-027 targets the shared-edge source pullback, common microscopic action, physical symplectic and gauge constraint structure. S7 and S9 remain open.

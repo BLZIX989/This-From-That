@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations and COSMO-025; local residue proved; momentum scaling, constrained metric dynamics and continuum reconstruction open
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations and COSMO-026; local residue proved; momentum scaling, constrained metric dynamics and continuum reconstruction open
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -135,6 +135,17 @@ From the existing centered SU(2) external-metric Hamiltonian, the physical vacuu
 - [24 fresh Lean statements](formal/lean-4.19/cosmo-025/InducedMetric.lean) and [exact checks](computational/cosmo-025/)
 
 **Next:** derive the constrained metric phase space and admissible shared-cell variations from the microscopic model, and test whether a gauge-invariant gapless tensor response can be recovered after controlling the anisotropy and static term. COSMO-023's smeared residue, BRIDGE-014 scaling and original-action equivalence remain independent open obligations. The separate Polyakov benchmark is not equated with this regulator.
+
+### COSMO-026 — constrained geometry and the gravitational obstruction
+
+The COSMO-022 fixed-regulator uniform physical gap excludes zero-energy vacuum poles of all normalized connected physical composites in the same open-box strong-coupling sector. This is not a continuum no-go. At the leading COSMO-025 periodic-source order the generic inertia rank is five, the auxiliary trace constraint is second class and a pure spatial gauge shear has nonzero response. Neither TT polarization has a gapless static kernel. Constant-metric cubical face gluing also excludes both axial TT strains.
+
+An independent shared-edge Freudenthal simplicial regulator instead admits intrinsic curvature: seven edge variables per vertex, a rank-three vertex displacement map at every nonzero momentum, and four kinematic quotient directions (not four physical modes). Its unit-spacing axial spatial Regge Hessian is exactly minus one half the sum of squared adjacent-layer differences of both tensor amplitudes. Both tensor profiles on a 4³ periodic lattice have nonzero deficits and Hessian −32; a flat vertex displacement gives zero. This is a benchmark, not an inserted FM.18 term or autonomous gravitational dynamics.
+
+- [Manuscript](manuscripts/gravity-cosmology/TFT_COSMO_026_Constrained_Geometry.pdf) and [reproducibility archive](reproducibility/gravity-cosmology/TFT_COSMO_026_Constrained_Geometry_Reproducibility.zip)
+- [26 fresh Lean 4.19 Std statements](formal/lean-4.19/cosmo-026/ConstrainedGeometry.lean), [axiom log](formal/logs/cosmo-026.log), [exact certificate](computational/cosmo-026/)
+
+**Next: COSMO-027.** Derive shared-edge source pullback and physical constraint generators from the common microscopic action; first-class closure or its controlled continuum restoration, and universal matter coupling remain open. S7, S8, S9 are not complete.
 
 ### BRIDGE-012 — geometric softness is not quantum gap closure
 
