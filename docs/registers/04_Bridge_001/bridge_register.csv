@@ -1,0 +1,44 @@
+relation,phase,bridge,claim,dependencies,verification_status,assumptions_or_limitations
+B.1,I,B01,Specification,"FM.01–22,36; §8",Definition,Add U and A; normalized state.
+B.2,I,B01,Boundary nilpotency,FM.02,Analytical; defining condition,Ordinary chain map; not twisted nonflat coboundary.
+B.3,I,B01,"Image lies in kernel, homology",FM.02,Kernel subtheorem,boundary_image_in_kernel; quotient definition.
+B.4,I,B02,Finite group averaging,FM.11; §8,Analytical,Unitary representation of finite nonempty group.
+B.5,I,B03,Affine Gauss fiber,FM.09–13,Analytical + exact model tests,Solvable charge iff in image; rank over F2.
+B.6,I,B03,Exact electric dimension,FM.13,Exact model rerun,"r=2N, L=2N for five graphs only."
+B.7,I,B04,Evolution commutes with projector,FM.19–20,Analytical,H gauge-invariant; normalized projected state.
+B.8,I,B04,Observable algebra closed,"FM.19,36",Analytical conditional,Unital *-algebra containing H; gauge invariant.
+B.9,II,B05,Atomic exchange Feshbach,FM.34,Analytical + exact local rerun,P H0=0; PTP=0; positive Q gap.
+B.10,II,B05,Exchange coefficient,EX.03; proposed FM.37; §9.39,Analytical + kernel positivity + exact,"Identity spin transport, half-filled atomic band, U,k>0."
+B.11,II,B06,Schur remainder,FM.33–35; EX.13–14,Analytical conditional,d<g; norm B; not uniform gap.
+B.12,III,B07,Positive probe measure,"FM.21,23; §9.35",Analytical,Remove full zero eigenspace; nonzero probe.
+B.13,III,B07,Inverse moment edge,FM.24; §9.37,Analytical finite,"n→∞ is moment index, not geometry size."
+B.14,III,B08,Moment dispersion,FM.26,Analytical; historic kernel algebra,"m1,m3,m5 finite positive."
+B.15,III,B08,Strict midpoint defect,Historic core finite_irreducible_distinction,Historic kernel record + analytical,t>0; normalized positive measure.
+B.16,III,B08,Three-point minimax,Historic core midpoint_minimax,Historic kernel record + analytical,Only three equally spaced samples.
+B.17,IV,B09,SK generating functional,"§9.9–23; FM.20,36",Analytical,Bounded integrable real sources; common endpoints.
+B.18,IV,B09,Normalization and modulus,§9.23,Analytical,"Normalized density, unitary sources."
+B.19,IV,B10,Retarded susceptibility,§9.10–13,Analytical,Source sign -JO; stationarity only in Gibbs.
+B.20,IV,B10,Symmetric noise,§9.14–16,Analytical,Center in chosen state; time-dependent mean if nonstationary.
+B.21,IV,B10,Noise positive,§9.17,Analytical,"Real test function, Hermitian smeared operator."
+B.22,IV,B11,FDT nonzero frequencies,§9.18–21,Analytical,"β>0, distributional finite spectra; static component separate."
+B.23,V,B12,Gaussian transform of correlation,§10 subject; B.23,Kernel + analytical,b=1/(2σ²)>0; finite sum; σ=0 separately.
+B.24,V,B12,Uniform suppression,B.24,Kernel + exact witness,Nonempty nonzero-frequency support; bound independent of t.
+B.25,V,B13,Tolerance threshold,B.25,Kernel + exact witness,"0<eps<A, omega*>0."
+B.26,V,B14,Long-time mean square,§9.44; B.26,Analytical limit; kernel positivity; exact finite-T witness,Combine duplicate frequencies.
+B.27,V,B14,No permanent exact decay,§9.45; B.27,Analytical + kernel injectivity,Nonzero oscillatory sum; finite s.
+B.28,VI,B15,Gaussian unitary mixture,B.28,Analytical + kernel Gaussian Fourier identity,Finite H; normalized Gaussian; s=0 identity.
+B.29,VI,B15,Entrywise channel / CPTP unital,B.29,Kernel universal CP/TP/unital + exact,ℏ>0; s≥0; arbitrary finite ancilla; diagonal basis.
+B.30,VI,B15,Gauge preservation,B.30,Kernel + exact positive/negative control,"[H,Pi]=0; no extra projector normalization claim."
+B.31,VI,B16,Gaussian convolution parameter,B.31,Analytical + kernel channel equality,σ≥0; zero defined as Dirac/identity.
+B.32,VI,B16,Semigroup composition,B.32,Kernel + exact,s≥0 as squared resolution.
+B.33,VI,B16,Double commutator/GKSL,B.33,Kernel derivative and matrix identity + exact symbolic,Frequency units E/ℏ; s not physical time.
+B.34,VI,B17,von Neumann entropy monotonic,B.34,Kernel spectral entropy + exact majorization,Finite PSD trace-one; unital positive channel.
+B.35,VI,B17,Entropy monotone in s,B.35,Kernel + exact,"s2=s1+t, t≥0."
+B.36,VI,B17,Energy expectation constant,B.36,Kernel + exact,"Diagonal populations fixed, no Gibbs relaxation."
+B.37,VI,B18,HS convergence,B.37,Kernel squared-norm bound + exact,Minimum distinct Bohr difference; all-degenerate trivial.
+B.38,VII,B19,Observational equivalence,B.38,Kernel equivalence,Common source domain and label identification.
+B.39,VII,B19,Quotient,B.39,Analytical set quotient,Use set of admissible models or fixed universe.
+B.40,VII,B20,Spectator construction,B.40,Analytical factorization + exact witnesses,"Tensor extension admissible, product prep, no spectator sources."
+B.41,VII,B20,Nonselection / SK equality,B.41,Kernel tensor product trace + exact,"Common spectator unitary, trace one; unbounded dimension."
+B.42,VIII,B21,Finite reconstruction error,B.42; FM.36,Acceptance criterion; open physical match,"Regime, metric of errors, calibration specified."
+B.43,VIII,B21,Experiment comparison,B.43,Acceptance criterion; open,"Independent measured data, uncertainties and model error."

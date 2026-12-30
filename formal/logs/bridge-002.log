@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+'TFT.Bridge002.inverse_moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge002.static_lower_from_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge002.local_first_moment_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge002.exchange_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge002.spectral_term_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge002.pair_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge002.pair_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge002.pair_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge002.pair_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge002.pair_spectral_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge002.pair_static_response' depends on axioms: [propext, Classical.choice, Quot.sound]

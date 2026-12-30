@@ -1,0 +1,37 @@
+local_id,sector,claim,status,provenance
+FM.01,Geometry,Finite tetrahedral complex and dual adjacency,definition,CAL geometry reconstruction
+FM.02,Geometry,Boundary-square identity,structural theorem,Proof series C05
+FM.03,Geometry,Tetrahedral projectivity and path holonomy,definition,CAL odd modes
+FM.04,Geometry,Connected-sum size and pentagon count,exact tested sizes,new twisted certificate
+FM.05,State space,Residual Klein-four group,definition,CAL odd modes
+FM.06,State space,Flag-spin Fock carrier,definition,CAL flag embedding
+FM.07,State space,Kinematical dimension,exact,finite tensor and exterior algebra
+FM.08,State space,CAR and particle sectors,definition,CAL microscopic matter carrier
+FM.09,Gauss,Projectivity action on V4,definition,CAL geometry selection
+FM.10,Gauss,Twisted coboundary,definition,CAL geometry selection
+FM.11,Gauss,Unitary gauge action and projector,exact,finite group averaging
+FM.12,Gauss,Fourier Gauss constraint,exact,CAL odd modes
+FM.13,Gauss,Rank and physical dimensions,exact tested sizes,twisted certificate; rank-nullity
+FM.14,Hamiltonian,Electric link energy,definition,CAL atomic electric
+FM.15,Hamiltonian,Centered Hubbard energy,definition,CAL atomic matter
+FM.16,Hamiltonian,Gauge-covariant flag-spin transport,specified benchmark,archived hopping form; S=I benchmark
+FM.17,Hamiltonian,Finite dressed hopping,definition,archived hopping form
+FM.18,Hamiltonian,Full benchmark Hamiltonian,definition,electric + Hubbard + chosen hopping
+FM.19,Hamiltonian,Gauge and particle invariance,exact,interaction certificate
+FM.20,Dynamics,Finite quantum evolution,definition,finite Hermitian dynamics
+FM.21,Dynamics,Positive shifted generator,exact,Proof series
+FM.22,Dynamics,Stationary quantum action,exact,finite variation
+FM.23,Spectrum,Probe measure and Euclidean correlation,definition,Proof series C00 C04
+FM.24,Spectrum,Inverse moments and spectral edge,exact finite,Proof series C00 C04
+FM.25,Spectrum,Neutral electric gap and multiplicity,exact tested sizes,twisted certificate
+FM.26,Spectrum,Two-cycle probe dispersion,exact selected probe,spectral distinction
+FM.27,Thermal,Physical Gibbs trace,definition,Proof series C22
+FM.28,Thermal,Signed exterior trace weights,exact atomic,CAL.465–486
+FM.29,Thermal,Twisted matter-electric partition sum,exact atomic,CAL.465–486
+FM.30,Thermal,Dual Fourier spin sum,exact atomic,new twisted certificate
+FM.31,Bridge,Atomic ground multiplicity and actual gap,exact atomic,new proof; CAL local counts
+FM.32,Bridge,Dressed singleton addition costs,exact selected sector,new 5/6 support certificate
+FM.33,Bridge,Finite interacting band isolation,conditional bound,archived Schur norm estimate and Weyl
+FM.34,Bridge,Second-order virtual hopping,exact second-order operator,new local denominator derivation
+FM.35,Bridge,Feshbach operator and controlled remainder,conditional on d<g,archived Schur expansion
+FM.36,Bridge,Finite observables and distance calibration,definition; calibration open,physical identification obligation

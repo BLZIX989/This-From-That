@@ -1,0 +1,365 @@
+{
+  "exact_checks": 46,
+  "numerical_checks": 14,
+  "checks": {
+    "aligned_hessian_orbit_zero": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_orbit_rank": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_scalar_hessian_rank": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_scalar_hessian_spectrum": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_trace": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_delta": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_gauge_determinant": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_scalar_ghost_identity_2_1/3": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_full_nonthree_cancel_2_1/3": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_scalar_ghost_identity_7/5_11/7": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_full_nonthree_cancel_7/5_11/7": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_scalar_ghost_identity_5_2": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_full_nonthree_cancel_5_2": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_fermion_q": {
+      "pass": true,
+      "exact": true
+    },
+    "aligned_fermion_l": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_hessian_orbit_zero": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_orbit_rank": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_scalar_hessian_rank": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_scalar_hessian_spectrum": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_trace": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_delta": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_gauge_determinant": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_scalar_ghost_identity_2_1/3": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_full_nonthree_cancel_2_1/3": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_scalar_ghost_identity_7/5_11/7": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_full_nonthree_cancel_7/5_11/7": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_scalar_ghost_identity_5_2": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_full_nonthree_cancel_5_2": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_fermion_q": {
+      "pass": true,
+      "exact": true
+    },
+    "misaligned_fermion_l": {
+      "pass": true,
+      "exact": true
+    },
+    "dephasing_population_invariance": {
+      "pass": true,
+      "exact": true
+    },
+    "dephasing_energy_invariance": {
+      "pass": true,
+      "exact": true
+    },
+    "dephasing_matrix_element": {
+      "pass": true,
+      "exact": true
+    },
+    "stationary_rate_balance": {
+      "pass": true,
+      "exact": true
+    },
+    "grid_multiplicities": {
+      "pass": true,
+      "exact": true
+    },
+    "small_x_1": {
+      "pass": true,
+      "exact": true
+    },
+    "small_x_2": {
+      "pass": true,
+      "exact": true
+    },
+    "small_x_3": {
+      "pass": true,
+      "exact": true
+    },
+    "small_x_4": {
+      "pass": true,
+      "exact": true
+    },
+    "small_x_5": {
+      "pass": true,
+      "exact": true
+    },
+    "small_x_6": {
+      "pass": true,
+      "exact": true
+    },
+    "small_x_7": {
+      "pass": true,
+      "exact": true
+    },
+    "small_x_8": {
+      "pass": true,
+      "exact": true
+    },
+    "finite_threshold_bracket": {
+      "pass": true,
+      "exact": true
+    },
+    "finite_c4e-6_fails": {
+      "pass": true,
+      "exact": true
+    },
+    "finite_c5e-6_passes": {
+      "pass": true,
+      "exact": true
+    },
+    "continuum_radial_integral_matches_closed": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_0.01": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_0.025": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_0.05": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_0.06380320842": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_0.075": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_0.1": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_0.15": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_0.2": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_0.3": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_0.5": {
+      "pass": true,
+      "exact": false
+    },
+    "thermal_positive_1": {
+      "pass": true,
+      "exact": false
+    },
+    "independent_thermal_crossing": {
+      "pass": true,
+      "exact": false
+    },
+    "haar_zero_weight_measure": {
+      "pass": true,
+      "exact": false
+    }
+  },
+  "mass_matrices": {
+    "aligned": {
+      "matrix": "Matrix([[169/1600, 0, 0, 0], [0, 169/1600, 0, 0], [0, 0, 169/1600, -117/2000], [0, 0, -117/2000, 81/2500]])",
+      "rank": 3,
+      "delta": "0"
+    },
+    "misaligned": {
+      "matrix": "Matrix([[169/1600, 0, 0, 0], [0, 169/1600, 0, 0], [0, 0, 169/1600, -117/4000], [0, 0, -117/4000, 81/2500]])",
+      "rank": 4,
+      "delta": "41067/16000000"
+    }
+  },
+  "finite_bracket": {
+    "lower_exact": "4820977433592317714646900163859335412735543781851523511641153645891411703664300522579658483703583698012787269333660732998764760027/1060881505292222398479382066597994343381179269394086366774552801701234377269312478663781243956995414749180960250043795425139193020416000",
+    "upper_exact": "619489734603914121462276840860925874254264221726728337351655824844971126591229697438348864808102713478663633381702395539206160442402065366629627819189269460923249842703340264649/136321964588116931214823775088808210868911563373406078913361656370736032039191130210171551130181100295766117721837630111535748861004365187765528426007528621730218333634966847488000000",
+    "lower_display": 4.544312828098901e-06,
+    "upper_display": 4.54431343089604e-06
+  },
+  "continuum": {
+    "subtracted_remainder": "-0.00000322831094520691998706163023354021041617032292",
+    "critical_cR_0": "0.00125777327594688484167302417358568599261512082",
+    "thermal_crossing_cR0": "0.0638032084201078492093735133971758869092591801",
+    "thermal_rows": [
+      {
+        "T_over_v": 0,
+        "thermal": 0.0,
+        "relative_cR0": -3.228310945206918e-06,
+        "critical_cR": 0.001257773275946884
+      },
+      {
+        "T_over_v": 0.01,
+        "thermal": 3.2898256545322804e-09,
+        "relative_cR0": -3.225021119552386e-06,
+        "critical_cR": 0.001256491536095604
+      },
+      {
+        "T_over_v": 0.025,
+        "thermal": 1.247525640134475e-07,
+        "relative_cR0": -3.1035583811934707e-06,
+        "critical_cR": 0.0012091687753937597
+      },
+      {
+        "T_over_v": 0.05,
+        "thermal": 1.506333401867115e-06,
+        "relative_cR0": -1.721977543339803e-06,
+        "critical_cR": 0.0006708948959855078
+      },
+      {
+        "T_over_v": 0.06380320842,
+        "thermal": 3.2283109451912646e-06,
+        "relative_cR0": -1.5653592381733097e-17,
+        "critical_cR": 6.098752723786241e-15
+      },
+      {
+        "T_over_v": 0.075,
+        "thermal": 5.153864724747519e-06,
+        "relative_cR0": 1.9255537795406005e-06,
+        "critical_cR": -0.0007502096688983761
+      },
+      {
+        "T_over_v": 0.1,
+        "thermal": 1.0996975641020909e-05,
+        "relative_cR0": 7.76866469581399e-06,
+        "critical_cR": -0.003026727911291885
+      },
+      {
+        "T_over_v": 0.15,
+        "thermal": 2.7570235623444992e-05,
+        "relative_cR0": 2.4341924678238075e-05,
+        "critical_cR": -0.009483789778941954
+      },
+      {
+        "T_over_v": 0.2,
+        "thermal": 4.842200045051147e-05,
+        "relative_cR0": 4.5193689505304556e-05,
+        "critical_cR": -0.01760778805573509
+      },
+      {
+        "T_over_v": 0.3,
+        "thermal": 9.727110471329458e-05,
+        "relative_cR0": 9.404279376808765e-05,
+        "critical_cR": -0.03663975211944877
+      },
+      {
+        "T_over_v": 0.5,
+        "thermal": 0.00020860488231858382,
+        "relative_cR0": 0.0002053765713733769,
+        "critical_cR": -0.08001619650751285
+      },
+      {
+        "T_over_v": 1,
+        "thermal": 0.0005146725658399559,
+        "relative_cR0": 0.000511444254894749,
+        "critical_cR": -0.19926237802410654
+      }
+    ],
+    "haar_tolerance": [
+      {
+        "Omega_v4": 0,
+        "P_tolerance_0.01": 0.01
+      },
+      {
+        "Omega_v4": 100000.0,
+        "P_tolerance_0.01": 0.01601931020979616
+      },
+      {
+        "Omega_v4": 1000000.0,
+        "P_tolerance_0.01": 0.14478053073304137
+      },
+      {
+        "Omega_v4": 10000000.0,
+        "P_tolerance_0.01": 0.8584458021271557
+      },
+      {
+        "Omega_v4": 100000000.0,
+        "P_tolerance_0.01": 0.9999999984323277
+      }
+    ]
+  }
+}
