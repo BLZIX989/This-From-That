@@ -12,3 +12,9 @@ CV.10,physical mass J*d and c^2=2J^2*a^2*d*b/hbar^2,conditional scaling,quadrati
 CV.11,sector inverse moment dispersion strict positivity,exact rational,second-insertion source states,CV.04
 CV.12,rank of edge face and volume metric map at I is 3; augmented squared-length map det 8,exact symbolic,kinematic geometry chart,COSMO-008
 CV.13,chi=-Hess E0 sector response through gamma^2,exact analytic,external face couplings; not physical stress,COSMO-018
+CV.14,H=T-gamma sum Wp; gamma=4/g^4; site-normalized perturbation norm <=8|gamma|,analytic setup,full SU2 open boxes,CV.01
+CV.15,Physical electric threshold 3; Np plaquette states,analytic spin-network argument; Lean integer Casimir floor,full Gauss projection at gamma=0,CV.14
+CV.16,Spectrum enclosed by quarter-grid relative intervals; delta=8 c2 |gamma|,analytic application of Yarotsky Theorem 1,fixed regulator; sufficiently strong coupling,CV.14
+CV.17,Forbidden cutoffs 23/8 and 25/8; physical band rank Np,analytic rank transport; Lean cutoff arithmetic,open boxes; all spins,CV.15;CV.16
+CV.18,3(1-delta)<=gap<=3(1+delta); inf_n gap>=93/32,analytic theorem plus Lean conditional gap,existential coupling window; fixed regulator,CV.17
+CV.19,C_Wp(t)<=4 exp(-93t/32); chi_Wp<=256/93,analytic spectral theorem; Lean scalar bound,bounded plaquette sources; dimensionless time,CV.18

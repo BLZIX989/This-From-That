@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-013 and COSMO-019–021; next BRIDGE-014 and COSMO-022
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-013 and COSMO-022; next BRIDGE-014 and COSMO-023
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -28,7 +28,7 @@
 | [Bridge 003 — gauge-dressed current](manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | External-link phase response and controlled finite-model limit |
 | [C36 finite microscopic model](manuscripts/finite-microscopic/This_From_That_C36.pdf) | Explicit finite gauge benchmark, Gauss constraints and interacting plaquette |
 | [Lean 4 formalization](formal/README.md) | Browsable source versions, archived kernel-check logs and instructions |
-| [COSMO-019–021 — discrete–continuum voxel program](docs/cosmo/README.md) | Exact fourth-order SU(2) cube and bulk operator, metric tangent obstruction, reproducibility and next-stage plan |
+| [COSMO-019–022 — discrete–continuum voxel program](docs/cosmo/README.md) | Exact fourth-order SU(2) cube and bulk operator, metric tangent obstruction, fixed-regulator gap, Lean certificates and next-stage plan |
 | [Computational reproducibility](computational/README.md) | Exact certificates, numerical diagnostics, recorded JSON outputs and commands |
 
 ## Mathematical architecture
@@ -72,7 +72,7 @@ A **mathematical theorem** concerns precise hypotheses. A **microscopic derivati
 
 ## Current frontier — spectral reconstruction and continuum admissibility
 
-The checkpoint extends the finite-model program through BRIDGE-013 and the distinct COSMO-019–021 voxel investigation. See the [reconciled derivation](docs/gr-sm/bridge-009-013-spectral-decoupling.md), [LaTeX source](sources/latex/bridges/TFT_BRIDGE_009_013_Continuation.tex), [reproducibility archive](reproducibility/bridges/TFT_BRIDGE_009_013_Reproducibility.zip) and [Lean candidate](formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean). The numerical correction supersedes the affected BRIDGE-008–011 estimates without replacing their historical sources.
+The checkpoint extends the finite-model program through BRIDGE-013 and the distinct COSMO-019–022 voxel investigation. See the [reconciled derivation](docs/gr-sm/bridge-009-013-spectral-decoupling.md), [LaTeX source](sources/latex/bridges/TFT_BRIDGE_009_013_Continuation.tex), [reproducibility archive](reproducibility/bridges/TFT_BRIDGE_009_013_Reproducibility.zip) and [Lean candidate](formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean). The numerical correction supersedes the affected BRIDGE-008–011 estimates without replacing their historical sources.
 
 | Investigation | Current result | Evidence status |
 | --- | --- | --- |
@@ -101,7 +101,21 @@ Here q = ak. Open-box scaling through 512 voxels is a numerical diagnostic of th
 - [Reproducibility ZIP](reproducibility/gravity-cosmology/TFT_COSMO_019_021_Reproducibility.zip)
 - [Claim register](docs/cosmo/equation_register.csv) and [target program](docs/cosmo/target_program.csv)
 
-**Next: TFT-COSMO-022** — obtain a volume-uniform remainder or nonperturbative stability estimate for the full physical excitation spectrum, rather than extrapolating the positive fourth-order band to a continuum Yang–Mills mass gap. Continue BRIDGE-014 and original-action source identification as distinct dependencies.
+### COSMO-022 — nonperturbative fixed-regulator stability
+
+Using Yarotsky's finite-volume weak perturbation theorem, block outgoing link rotors and transport physical Gauss-invariant spectral ranks across two uniform forbidden cutoffs. For sufficiently small absolute gamma, at fixed regulator and all open boxes, the full untruncated physical gap obeys
+
+```math
+3(1-\delta)\leq\Delta_{\rm phys}(\gamma,n)\leq3(1+\delta),\qquad \inf_{n\geq1}\Delta_{\rm phys}\geq93/32,
+```
+
+where delta = 8 c2 |gamma| ≤ 1/32 and the coupling threshold is existential. There are exactly Np physical first-band eigenvalues. This is an analytic application of a published theorem, not a continuum Yang–Mills result. The exact coefficients and scalar stability implications have 34 newly checked Lean declarations.
+
+- [Analytic manuscript](manuscripts/gravity-cosmology/TFT_COSMO_022_Uniform_Stability.pdf)
+- [Lean sources](formal/lean-4.19/cosmo-019-022/) and [verification register](formal/README.md)
+- [Complete package](reproducibility/gravity-cosmology/TFT_COSMO_022_Uniform_Stability_Reproducibility.zip)
+
+**Next: TFT-COSMO-023** — establish a uniform nonzero projected plaquette-source residue beyond the already proved upper Euclidean correlation/susceptibility bounds. The explicit strong-coupling threshold, uniform perturbative error, RG/refinement, BRIDGE-014 and original-action source identification remain separate obligations.
 
 ### BRIDGE-012 — geometric softness is not quantum gap closure
 
@@ -169,7 +183,7 @@ lake exe cache get
 bash verify.sh
 ```
 
-The default verification target includes 15 source versions with archived checks and one new BRIDGE-009–013 pending-check candidate; successful fresh kernel and axiom reports are required before describing the candidate as verified. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
+The default verification target includes 17 source versions with archived or fresh checks and one new BRIDGE-009–013 pending-check candidate; successful fresh kernel and axiom reports are required before describing the candidate as verified. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
 
 Python certificates are organized by their original experiment; see [computational instructions](computational/README.md). Exact and floating-point calculations are distinguished.
 

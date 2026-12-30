@@ -1,4 +1,4 @@
-# COSMO-019–021 — Discrete–continuum voxel checkpoint
+# COSMO-019–022 — Discrete–continuum voxel checkpoint
 
 **Research checkpoint:** December 30, 2026. Reconciled research snapshot: `2f61ce572a08e004fd93a4da81d368c712693534`. This checkpoint preserves the existing BRIDGE and GRSM obligations; it does not identify the continuous SU(2) voxel regulator with the original residual-V4/electronic action.
 
@@ -7,7 +7,7 @@
 - [Compiled manuscript](../../manuscripts/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.pdf)
 - [Editable LaTeX source](../../sources/latex/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.tex) and [figure](../../sources/latex/gravity-cosmology/figures/bulk_and_scaling.pdf)
 - [Complete reproducibility package](../../reproducibility/gravity-cosmology/TFT_COSMO_019_021_Reproducibility.zip): calculations, exact rational results, numerical diagnostics, CSV inventories and provenance, original supplied COSMO notes, and verification logs.
-- [Claim crosswalk](claim_crosswalk.csv), [CV.01–13 claim/equation register](equation_register.csv), and [dependency/acceptance plan](target_program.csv).
+- [Claim crosswalk](claim_crosswalk.csv), [CV.01–19 claim/equation register](equation_register.csv), and [dependency/acceptance plan](target_program.csv).
 
 Extract the ZIP into a disposable directory, verify its `SHA256SUMS`, install the pinned Python requirements and run `bash run_all.sh`. For the manuscript, run `latexmk -pdf TFT_COSMO_019_021_Discrete_Continuum.tex` in the extracted directory or in the gravity-cosmology LaTeX source directory. The figure is included at its expected relative path. The original artifact bytes are retained.
 
@@ -22,4 +22,11 @@ Extract the ZIP into a disposable directory, verify its `SHA256SUMS`, install th
 | COSMO-020 | Open boxes through 8³ voxels (1,728 plaquette states) | Floating-point eigenvalues of the fourth-order effective operator, not nonperturbative gap certificates |
 | COSMO-021 | Coordinate length/area/volume metric tangent map rank 3; augmented squared-diagonal probe Jacobian determinant 8 | Exact kinematic calculation, not dynamical geometry |
 
-The next target is **COSMO-022 — Volume-uniform quantum spectral stability**: control connected all-order contributions and the full physical excited complement, followed by joint volume/refinement normalization, continuum state reconstruction, and physical source identification. An all-order Yang–Mills mass gap, gravitational tensor dynamics, and the original-action-to-voxel matching remain open. No fresh Lean kernel verification is claimed. All original BRIDGE/GRSM identifiers remain intact.
+## COSMO-022 — full-Hamiltonian stability and Lean verification
+
+- [Analytic theorem and next obligation](../../manuscripts/gravity-cosmology/TFT_COSMO_022_Uniform_Stability.pdf), [LaTeX](../../sources/latex/gravity-cosmology/TFT_COSMO_022_Uniform_Stability.tex), [reproducibility ZIP](../../reproducibility/gravity-cosmology/TFT_COSMO_022_Uniform_Stability_Reproducibility.zip).
+- [Exact algebra (22 declarations)](../../formal/lean-4.19/cosmo-019-022/VoxelExact.lean), [conditional stability (12 declarations)](../../formal/lean-4.19/cosmo-019-022/VoxelUniform.lean). Fresh Lean 4.19.0 checks, [exact log](../../formal/logs/cosmo-019-021.log), [stability log](../../formal/logs/cosmo-022.log).
+
+For the full untruncated SU(2) rotor Hamiltonian, the cited Yarotsky stability theorem gives a quarter-grid spectral enclosure after site blocking. Gauss-invariant projector rank transport counts exactly Np first-band eigenvalues at sufficiently strong coupling and proves Δ_phys ≥ 93/32 uniformly in open-box volume. The coupling threshold is existential; there is no claimed explicit numerical threshold or uniform fourth-order truncation error. Lean verifies the algebra and conditional scalar statements, not the external theorem or the operator-theoretic proof steps.
+
+The bounded plaquette probe also satisfies C(t) ≤ 4 exp(−93t/32) and χ ≤ 256/93 in dimensionless units. S3's existential fixed-regulator gap obligation is satisfied by an alternate nonperturbative estimate. **Next: COSMO-023** (S4): prove a uniform nonzero projected plaquette-source residue and determine its spectral and volume dependence. Scale setting, continuum Yang–Mills gap, gravitational tensor dynamics, and the original-action-to-voxel matching remain open. All original BRIDGE/GRSM identifiers remain intact.

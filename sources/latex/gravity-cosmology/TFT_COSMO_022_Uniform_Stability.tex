@@ -1,0 +1,233 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\phys}{\mathrm{phys}}
+\newcommand{\R}{\mathbb{R}}
+\title{\textbf{This From That}\\[3pt] TFT-COSMO-022\\Volume-Uniform Physical Spectral Stability}
+\author{Keith Blaze}
+\date{December 30, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We continue the exact fourth-order discrete--continuum voxel checkpoint
+(COSMO-019--021) with a nonperturbative fixed-regulator result. A bounded
+finite-range plaquette perturbation of the link Casimir product Hamiltonian
+is placed into the setting of Yarotsky's spectral stability theorem.
+Gauss-invariant spectral ranks are transported through two volume-independent
+forbidden energies. This proves a positive, volume-independent physical
+excitation gap at sufficiently strong bare coupling, without a link-spin
+cutoff. We separately record 34 freshly checked Lean 4 theorem declarations
+covering exact coefficient algebra and conditional scalar consequences of the
+stability estimate. Neither the external analytic theorem nor the continuum
+Yang--Mills conjecture is formalized or solved here.
+\end{abstract}
+
+\section{Model and normalization (CV.14)}
+On a finite open cubic box of $n^3$ cells, $n\geq1$, let
+$\mathcal H_n=\bigotimes_e L^2(\SU)$, with Haar probability measure and
+$P_n$ the orthogonal projector obtained by averaging independent vertex gauge
+transformations. Write
+\[
+ H_n(\gamma)=T_n-\gamma\sum_p W_p,\qquad
+ T_n=\sum_e C_e,\quad C_e|_j=j(j+1),\quad
+ W_p=\operatorname{Tr}U_p,\quad \gamma=4/g^4.
+\]
+The trace is real for $\SU$ and $\|W_p\|\leq2$.
+$H_n$ commutes with $P_n$, has compact resolvent, and is self-adjoint on the
+Casimir domain: the potential is bounded for each finite box. We impose
+Gauss law at \emph{all} vertices including the boundary. With these
+conventions $H_{\mathrm{KS}}=(g^2/2a)H_n$ in natural units up to a constant.
+The following proof concerns dimensionless eigenvalues of $H_n$.
+The variable $n$ is independent of the fixed bare coupling.
+
+\begin{lemma}[Electric physical threshold, CV.15]
+At $\gamma=0$, the physical vacuum is simple, the smallest nonzero physical
+energy is $3$, and its eigenspace has dimension $N_p$, the number of
+elementary square faces.
+\end{lemma}
+\begin{proof}
+Peter--Weyl decomposition and vertex averaging yield spin networks with
+intertwiner constraints. Nontrivial support cannot meet a vertex in exactly
+one nontrivial incident edge, since a nontrivial irreducible representation
+has no invariant vector. A finite nonempty support with minimum degree
+two has a cycle; the simple cubic graph is bipartite and its shortest cycle
+has length four. Each nonzero edge carries Casimir at least $3/4$.
+Equality requires four spin-$1/2$ edges forming an elementary square with
+the unique bivalent intertwiner at each vertex. The resulting normalized
+fundamental plaquette characters are mutually orthogonal by Haar
+integration; they span the energy-three subspace. The all-trivial network
+is the sole vacuum.
+\end{proof}
+
+\section{Uniform full-spectrum enclosure (CV.16)}
+We apply Theorem 1 of Yarotsky \cite{yarotsky} in its finite-volume
+empty-boundary form. In the theorem's normalization the onsite operators
+are nonnegative self-adjoint, their product vacuum is simple and their
+onsite gap is at least one. For bounded local self-adjoint perturbations
+$\phi_x$ supported on translates of a fixed finite set, there are positive
+constants $c_1,c_2$ independent of the finite volume such that, when
+$\epsilon=\sup_x\|\phi_x\|<c_1$, the full ground is simple and the
+vacuum-subtracted spectrum satisfies
+\[
+ \spec(\widetilde H-\widetilde E_0)
+ \subset\bigcup_{b\in\spec(\widetilde T)}
+ [b(1-c_2\epsilon),b(1+c_2\epsilon)].
+\]
+This is a spectral enclosure, not a claim that individual eigenvalues
+have a uniform power-series remainder.
+
+\paragraph{Blocking and boundary.}
+Place the three positively oriented outgoing link Hilbert spaces at site
+$x$, one for each direction. Complete absent outgoing links with dummy
+Casimir rotors; pad the vertex box by one positive layer along each axis
+to include every translate of $\Lambda_0=\{0,e_1,e_2,e_3\}$ needed for
+a physical plaquette anchor. Missing plaquettes have coefficient zero.
+Use local Hamiltonian $(4/3)\sum_{i=1}^3 C_{x,i}$ with gap one and
+simple constant vacuum. Every real plaquette is supported on the stated
+stencil. The normalized perturbation is
+\[
+ \phi_x=-\frac43\gamma\sum_{i<j:\,p(x,i,j)\ {m real}} W_{x,ij},
+ \qquad \epsilon\leq 8|\gamma|.
+\]
+Dummy factors are decoupled, have nonnegative spectrum and simple vacuum;
+the original full ground energy is unchanged and the original spectrum
+embeds using their vacuum. Undoing the $4/3$ normalization gives, with
+$K_n=H_n-E_0$ and $\delta=8c_2|\gamma|$,
+\[
+ \boxed{\spec K_n\subset
+ \bigcup_{k\in\mathbb N_0}
+ [(1-\delta)k/4,(1+\delta)k/4].}
+\]
+Here the replacement of the padded electric spectrum by the full quarter
+grid enlarges the enclosure, since $4j(j+1)=m(m+2)$ for $m=2j$ integer.
+The argument retains all SU(2) representations.
+
+\section{Transport of the Gauss-invariant band (CV.17--18)}
+\begin{theorem}[Volume-uniform physical gap]
+There is a $\gamma_*>0$, independent of $n$, such that if
+$|\gamma|\leq\gamma_*$, the full physical Hamiltonian has simple ground
+and exactly $N_p$ physical excitation eigenvalues (with multiplicity)
+in the isolated interval $(23/8,25/8)$. Moreover,
+\[
+ \boxed{3(1-\delta)\leq\Delta_{\phys}(\gamma,n)
+ \leq3(1+\delta),\qquad
+ \inf_{n\geq1}\Delta_{\phys}(\gamma,n)\geq93/32.}
+\]
+One admissible existential window is
+$\gamma_* = \min(c_1/16,1/(256c_2))$.
+Above the isolated band the physical spectrum lies at or above
+$(13/4)(1-\delta)$.
+\end{theorem}
+\begin{proof}
+Throughout the segment from $0$ to $\gamma$, $8|\gamma|<c_1$ and
+$0\leq\delta\leq1/32$. For quarter-grid indices $k\leq11$ the upper
+endpoint is at most $363/128<23/8$; for $k\geq12$ the lower endpoint
+is at least $93/32>23/8$. Likewise for $k\leq12$ the upper endpoint
+is at most $99/32<25/8$; for $k\geq13$ the lower endpoint is at least
+$403/128>25/8$. Neither cutoff can belong to the full spectrum.
+In particular the only allowed quarter-grid interval intersecting the
+middle window corresponds to $k=12$.
+
+For fixed finite $n$ the bounded perturbation and ground-energy
+continuity imply norm-resolvent continuity of $K_n$ on the segment.
+The finite-rank spectral projectors below the two cutoffs are
+norm-continuous (use a contour in the resolvent set enclosing the
+nonnegative spectrum below each cutoff). They commute with the fixed
+Gauss projector. Multiplying by $P_n$ gives norm-continuous finite-rank
+orthogonal projectors; their integer ranks are locally constant, hence
+constant along the connected segment. By Lemma 1 their physical ranks
+at zero coupling are $1$ and $1+N_p$. The unique full ground stays
+physical, as its rank-one spectral projection is continuous along the
+segment and commutes with $P_n$; its physical rank is one at zero.
+Thus there are no positive physical energies below the lower cutoff
+and there are exactly $N_p$ energies between the cutoffs.
+The $k=12$ enclosure proves the gap interval. The bound on
+the complementary spectrum follows from $k\geq13$.
+\end{proof}
+The constants $c_1,c_2$ are existential constants of the cited theorem.
+We have not computed a numerical value of $\gamma_*$, a sharp upper
+band estimate, or a uniform sixth-order error for the previous polynomial.
+The proof does not require a uniform estimate of the extensive vacuum
+energy itself: it uses the vacuum-subtracted spectral enclosure.
+
+\section{Next obligation: physical source response (CV.19)}
+Let $\Omega_n$ be the normalized vacuum, and $A$ a bounded self-adjoint
+gauge-invariant probe. Center it as $A_c=A-\langle A\rangle$ and
+$v=A_c\Omega_n$. Then $P_nv=v$ and $v\perp\Omega_n$.
+In dimensionless Euclidean time $t\geq0$, the spectral theorem yields
+\begin{align*}
+ C_A(t)&=\langle v,e^{-tK_n}v\rangle
+ =\int_{[\Delta_{\phys},\infty)} e^{-tE}\,d\mu_v(E),\\
+ 0\leq C_A(t)&\leq \operatorname{Var}_{\Omega_n}(A)e^{-93t/32},\\
+ 0\leq\chi_A&=2\int_0^\infty C_A(t)\,dt
+ \leq \frac{64}{93}\operatorname{Var}_{\Omega_n}(A).
+\end{align*}
+For the elementary plaquette trace $W_p$, variance is at most four;
+hence $C_{W_p}(t)\leq4e^{-93t/32}$ and
+$\chi_{W_p}\leq256/93$, uniformly in volume and probe location.
+These are full-Hamiltonian bounds, not truncated eigenvalue fits.
+
+A uniform upper response bound is not a lower spectral residue bound.
+COSMO-023 should derive a nonvanishing local physical overlap with the
+isolated band, uniformly in volume, then quantify its momentum/volume
+scaling. A useful target is a local plaquette source $W_p$ with
+\[
+ \inf_{n,p}\|\Pi_{\rm band}(\gamma,n)
+ (W_p-\langle W_p\rangle)\Omega_n\|^2>0
+\]
+on a possibly smaller coupling interval, with the boundary convention
+stated. At zero coupling the squared overlap is exactly one.
+Finite-volume continuity alone does not prove the displayed infimum.
+Afterward S5 requires a scale-setting observable and refinement path.
+In particular $g\to0$ corresponds to $\gamma\to\infty$, outside the
+strong-coupling theorem. No continuum mass, Lorentz invariance, gravitational
+TT branch, or equivalence to the original FM.18 action is established here.
+
+\section{Lean 4 certificates and evidence boundaries}
+The two accompanying source files were freshly checked using Lean 4.19.0
+and Mathlib revision
+\texttt{c44e0c8ee63ca166450922a373c7409c5d26b00b}.
+Every declaration has an explicit axiom-dependency report; only
+\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} occur.
+
+\begin{center}
+\begin{tabular}{p{.30\linewidth}p{.57\linewidth}}
+\toprule
+Module & Scope of check \\
+\midrule
+\texttt{VoxelExact.lean} (22) & Given exact spectral weights and stencil
+entries, inverse moments, E-g correction, fourth-order coefficients,
+bulk sum/stiffness, surface algebra, form-bound arithmetic and
+metric-probe kernel/injectivity. \\
+\texttt{VoxelUniform.lean} (12) & Quarter-grid cutoff separation,
+isolated band and complement floors, coupling window, integer Casimir
+floor, conditional gap and susceptibility arithmetic. \\
+\bottomrule
+\end{tabular}
+\end{center}
+Lean checks exact formal statements, not the provenance of input
+spectral weights, the Haar contractions, the nontrivial-support cycle
+argument, the compact-resolvent and projector-continuity arguments, or
+Yarotsky's theorem. Those steps remain analytic mathematics or archived
+computational work. The repository registers distinguish these evidence
+levels. S3's existential fixed-regulator gap criterion is satisfied;
+the optional explicit threshold and perturbative remainder are still
+open. S4 is partial, with the upper correlator and susceptibility bounds
+proved but lower residue and refinement control not established.
+
+\begin{thebibliography}{9}
+\bibitem{yarotsky}
+D. A. Yarotsky, \emph{Quasi-particles in weak perturbations of
+non-interacting quantum lattice systems}, Theorem 1, equations (4)--(5),
+\href{https://arxiv.org/abs/math-ph/0411042}{arXiv:math-ph/0411042} (2004).
+\bibitem{tft}
+K. Blaze, \emph{TFT-COSMO-019--021: Discrete--continuum voxel checkpoint},
+This From That repository, December 30, 2026.
+\end{thebibliography}
+\end{document}

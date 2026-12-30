@@ -21,3 +21,5 @@ formal/lean-4.19/proof-series/TFT_Calibration.lean,f8534a0ac0e30d297f249d32ee139
 formal/lean-4.19/proof-series/TFT_Core_Proofs.lean,5dc3170a33f40f3c66064c196014dcb3cac062d6d57a6a2c42760a1f1f93d817,archived-check,formal/logs/proof-series.log
 formal/lean-4.19/proof-series/TFT_Renormalized_Selection.lean,0a77bdb4b19500db1164268eb033fcba6904ef7fbe094c77de24a7d7a643669b,archived-check,formal/logs/proof-series.log
 formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean,cc9cade60b4f9bf698f7f7ae0eb58c532d98707e4a5e6fed7c361317a8f4214f,pending-check,
+formal/lean-4.19/cosmo-019-022/VoxelExact.lean,e78814360d2b8feb2afef68ab60f67f8220d586239b56c7544a0ebcbe504a7be,archived-check,formal/logs/cosmo-019-021.log
+formal/lean-4.19/cosmo-019-022/VoxelUniform.lean,14cb8b4a4197915c08b8721bf006ee525af44390e175f9c3c1ac3b46c77ee52f,archived-check,formal/logs/cosmo-022.log
