@@ -78,3 +78,7 @@ The independent disjoint orbit probes now have an exact distance exclusion, a cl
 ## Bridge 007 disposition
 
 The prior singlet and exchange theorem now implies a strictly sign-staggered, full-rank-on-quotient susceptibility and an isolated preferred spatial ray under the specified local norm. The weak-hopping limit carries it into the entire finite projected identity-spin Hamiltonian. An independently varied normalization can choose any nonzero quotient ray, so a physical source kinetic metric is still required. The original full spin transporter yields covariant exchange; a certified regular lifted decagon has nontrivial SO(3) holonomy and no flat-frame reduction exists, so identity-spin response is not a theorem about that nonflat model. Next compute the response on finite nonflat patches including the exact witnessed cycle, derive its constrained eigenmode and physical metric, and test whether these persist in a common refinement. No new physical constant or continuum limit is claimed.
+
+### Bridge 008 refinement
+
+The regular full lift has an exact global parallel-axis obstruction (GRSM.T31–T32), even though the isolated ten-edge ring exhibits a dominant numerical axial staggered response (GRSM.T30). This rules out extending the loop ray by covariantly parallel transport. B02/B03/B04/B15/B22/B24 remain open; derive the full quantum susceptibility eigenspace and physical source metric, then control refinement. Distinguish the finite vector connection Laplacian from a quantum mass gap or a gravitational constraint operator.

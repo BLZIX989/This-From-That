@@ -1,0 +1,92 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}\definecolor{proofred}{HTML}{912E35}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small THIS FROM THAT}\fancyhead[R]{\small TFT-BRIDGE-008}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{3em}
+\renewcommand{\theequation}{GF.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\begin{document}
+\begin{center}
+{\color{proofred}\sffamily TFT-BRIDGE-008 / GEOMETRIC FRUSTRATION}\par
+{\huge\bfseries\color{navy}This From That}\par
+{\Large Geometrically frustrated electronic response\\and covariant vacuum selection}\par
+Keith Blaze\quad December 30, 2026
+\end{center}
+\textbf{Abstract.} Starting from the original CAL.524 transporter and MS.09 exchange, two exact based holonomies of the regular 600-cell flag lift are proved to be half-turns about orthogonal axes. Consequently no nonzero parallel adjoint vector exists on the connected 3,600-node lift. A quantitative classical frustration bound follows. An actual ten-site spin-2 holonomy loop has a numerically dominant axial staggered susceptibility under the local trace norm; it cannot define a globally parallel axis. The calculation is neither an interval-certified ground-state proof nor a solution of the full quantum lift. Covariant matching is formulated without identifying electronic spin with electroweak isospin. Physical normalization and continuum selection remain open.
+
+\section{Exact loop Hamiltonian and response}
+The MS.09 second-order exchange in the sector of local spins $s=2$ is $H^V_2=J_{\rm ex}\sum_{ij}(\mathbf S_j\cdot R_{ji}\mathbf S_i-4I)$, with $J_{\rm ex}>0$. On the actual ten-edge MS.10 loop, choose a tree frame along nine consecutive edges and rotate the remaining holonomy axis to $z$. The unitary spin frame change gives, in dimensionless exchange units,
+\begin{equation}
+\boxed{K=\sum_{i=0}^{8}\mathbf S_{i+1}\cdot\mathbf S_i
+ + S_0^z S_9^z-S_0^x S_9^x-S_0^y S_9^y,
+ \qquad H_2^V=J_{\rm ex}(K-40I).}\label{gf:loop}
+\end{equation}
+This is the isolated cycle subgraph, not an effective integration of its other incident bonds. The maximum-spin assumption is inherited as a sector choice here, not a theorem for the nonflat full atomic Hamiltonian. The local spin Casimirs commute with the exchange. Total axial magnetization $M$ is conserved; a global half-turn about $x$ exchanges $M$ and $-M$. Each transformed bond is a sum of squares,
+$\mathbf S_j\cdot R_{ji}\mathbf S_i=\frac12(\mathbf S_j+R_{ji}\mathbf S_i)^2-6I$.
+Retaining only the axial squares and applying Cauchy--Schwarz gives
+\begin{equation}
+\boxed{K|_M\geq -60+\frac{M^2}{5}.}\label{gf:sector}
+\end{equation}
+The staggered product of $m_i=\pm2$ has expectation $-40$; hence $|M|\geq11$ cannot contain the ground state. The remaining sectors were calculated numerically (not certified by interval lower bounds).
+
+Suppose the selected finite vacuum is simple. Global axial rotations and the half-turn imply $M=0$ and $\langle \mathbf S_i\rangle=0$. Define $Q=I-|0\rangle\langle0|$ and the reduced inverse on its range. For real vector sources $h$, ordinary nondegenerate perturbation gives
+\begin{equation}
+\boxed{\chi_{ij}^{ab}=2\operatorname{Re}\langle0|S_i^a Q
+ (K-E_0)^{-1}_{Q}Q S_j^b|0\rangle,\quad
+ E(h)=E_0-\tfrac12 h^T\chi h+O(\|h\|^3).}\label{gf:response}
+\end{equation}
+The physical energy susceptibility is $\chi/J_{\rm ex}$ for sources with energy units. It is positive semidefinite as an inverse-energy Gram matrix. The onsite trace metric is proportional to the identity ($\operatorname{Tr}(S^a S^b)/5=2\delta_{ab}$), so fixing Euclidean source norm or trace norm selects the same rays, with different eigenvalue normalization.
+
+The loop Hamiltonian is real in the magnetic basis. Global axial rotations suppress axial--transverse blocks; complex conjugation suppresses $xy$ blocks because one spin matrix is imaginary. Axial rotations equate the two transverse blocks. Let $T$ be the signed cyclic shift with $T e_i=e_{i+1}$ for $i<9$ and $T e_9=-e_0$. Ordinary shift $P$ acts axially. Translation followed by the compensating seam rotation is a symmetry, and a simple vacuum is invariant up to phase. Therefore
+\begin{equation}
+\boxed{\chi=X\oplus X\oplus Z,\quad [X,T]=[Z,P]=0,
+ \quad T^{10}=-I,\quad Z\mathbf 1=0.}\label{gf:sym}
+\end{equation}
+No eigenvalue of $T$ is real. Its complex modes pair under conjugation; thus every real symmetric $X$ eigenvalue has multiplicity at least two, and each transverse response eigenvalue has multiplicity at least four in the full real source space. The axial sector may have a simple staggered maximum. These are conditional symmetry theorems, not a proof of a unique vacuum.
+
+\section{Computed isolated-loop response}
+The full spin product space has $5^{10}=9,765,625$ states. The $M=0$ block contains 856,945 states; the $M=1$ block contains 837,100. Sparse Lanczos Ritz values and projected conjugate-gradient solves yield the following dimensionless results:
+\begin{equation}
+\boxed{\begin{gathered}
+ E_0^{\rm Ritz}=-47.4113590481071,\
+ E_1^{(M=0)}-E_0\simeq0.0756845333411,\
+ E_0^{(M=1)}-E_0\simeq1.2402727300054,\\
+ \lambda_{z,\max}\simeq590.623722609237,\
+ \lambda_{\perp,\max}\simeq8.11406445791218.
+\end{gathered}}\label{gf:numeric}
+\end{equation}
+The axial maximizer is the staggered vector $(-1)^i/\sqrt{10}$ and leads by about 72.79 times. The transverse maximum occurs in a two-dimensional twisted spatial eigenspace for each transverse polarization. The lowest Ritz residual is about $10^{-13}$; both reduced inverse residuals are below $2.5\times10^{-10}$. All scanned $M=1,\ldots,10$ Ritz minima exceed the $M=0$ value. A small residual certifies proximity to some eigenvalue, not global ordering or a uniform gap; no interval certification was performed. The archived Python calculation and JSON preserve both columns, all sector scans, eigenvalues and residuals. These are numerical evidence for an isolated-loop source, not a theorem about the physical vacuum on the full lift.
+
+\section{Two exact independent holonomies on the full lift}
+The gauge lift in Bridge 003 and Bridge 007 has 3,600 vertices and 7,200 edges, connected and bipartite. At the same lifted root $0$, the walks $0,6,18,12,25,1,45,213,121,900,0$ and $0,6,870,843,902,2,26,62,50,44,0$ are verified closed paths of length 10. Use the original quaternion transporter $V_{yx}=\bar p_y(p_x-p_y)/|p_x-p_y|$ of CAL.524. With $\phi=(1+\sqrt5)/2$, exact arithmetic in $\mathbb Z[\phi]$ gives imaginary quaternion parts proportional to
+$u=(-4181-6765\phi,-6765-10946\phi,-2584-4181\phi)$ and
+$v=(6765+10946\phi,-2584-4181\phi,-4181-6765\phi)$.
+Both scalar parts are zero. Direct ring multiplication using $\phi^2=\phi+1$ gives $u\cdot v=0$ and $u,v\ne0$. Their $SO(3)$ rotations are half-turns about orthogonal axes. In particular,
+\begin{equation}
+\boxed{\operatorname{Fix} R_{\gamma_1}\cap\operatorname{Fix} R_{\gamma_2}
+ =\{0\}.}\label{gf:axes}
+\end{equation}
+All quaternion factors are calculated from the archived exact regular geometry, not rounded coordinates; the artifact certifies adjacency, connectivity, bipartition, both zero scalar parts, and zero dot product. The loops do not commute in the spinor representation in general; the claimed obstruction concerns the adjoint rotation representation only.
+
+Define the connection Laplacian by its quadratic form on real vectors $x_i\in\mathbb R^3$. Its null vectors must be parallel on every edge. Transport around both loops fixes $x_0$, so $x_0=0$, and connectedness implies all $x_i=0$. Hence
+\begin{equation}
+\boxed{\langle x,L_R x\rangle=\sum_{ij}\|x_j-R_{ji}x_i\|^2,
+ \qquad L_R\succ0.}\label{gf:lap}
+\end{equation}
+This is an exact finite obstruction, stronger than nonflatness alone. Write $D(x)$ for this quadratic form. Each walk is a simple edge cycle of length 10. Orthogonal transport and Cauchy--Schwarz imply $\|(I-R_{\gamma_k})x_0\|^2\le10D(x)$. For two perpendicular half-turn axes the sum of the squared displacements is at least $4\|x_0\|^2$. Thus $D(x)\ge\|x_0\|^2/5$. For spin-coherent product states let $\eta_i$ be the bipartition sign and $x_i=\eta_i n_i$, with unit $n_i$. Using $\langle\mathbf S_i\rangle=s n_i$ and factoring the intersite expectation yields
+\begin{equation}
+\boxed{\frac{E_{\rm coh}}{J_{\rm ex}}=-(s^2+4)|E|
+ +\frac{s^2}{2}D(x)\ge -(s^2+4)|E|+\frac{s^2}{10}.}\label{gf:frustration}
+\end{equation}
+At $s=2$ this is a strict excess of at least $0.4$ in exchange units over the impossible fully saturated classical bond energy. It is not a lower bound on the entangled quantum ground state relative to this classical reference. On the isolated loop the analogous null space is exactly one-dimensional; transverse modes have smallest connection-Laplacian eigenvalue $2-2\cos(\pi/10)$ by antiperiodic Fourier modes. Thus the loop classical alignment is selected, while full-lift parallel alignment is ruled out.
+
+\section{Covariant scalar matching and next obligation}
+Under a local frame rotation $r_i$, the response transforms as $\chi_{ij}\mapsto r_i\chi_{ij}r_j^T$ and each source as $h_i\mapsto r_i h_i$. The physical source norm must transform likewise. Let $G$ be a positive physical normalization metric and $B$ a separately derived map from scalar variations $\xi$ to electronic sources. The response optimization and pullback are
+\begin{equation}
+\boxed{\chi h=\lambda G h,\qquad
+ \delta E_{\rm scalar}^{(2)}=-\frac{1}{2J_{\rm ex}}\xi^TB^T\chi B\xi.}\label{gf:matching}
+\end{equation}
+Only a linear source dictionary is used here; a nonlinear dictionary can also give contact and background terms. With energy and volume calibration, the corresponding curvature contribution along a physical parameter is the pullback divided by physical volume, using the chain rule of MS.08. No scalar alignment coefficient $c_R^{\rm micro}$ follows without $B$, its physical metric and the matching definition. The full rotated graph has no geometrically preferred common parallel spin axis. The next task is to compute or enclose the dominant covariant susceptibility eigenspace of the full graph, including competing local spin sectors, its physical norm and its refinement stability. A positive connection Laplacian is not a many-body spectral gap, a graviton pole, or a continuum Yang--Mills construction.
+
+\textbf{Lineage.} FM.34--35; EX.03--14; CAL.524--529; OR.01--10; MS.01--11, particularly MS.06, MS.08--10. The Bridge 007 reconciliation of previous Einstein variation, Friedmann reduction, chiral charges, anomalies, Yukawa terms, tensor criticality and renormalized scalar selection remains in force. B02/B03/B04/B15/B22/B24 remain open for physical matching; no continuum general relativity or Standard Model obligation is declared solved. Reproduce the exact geometry with \texttt{holonomy\_axes.py}, and the floating-point loop with \texttt{loop\_response.py}.
+\end{document}

@@ -96,3 +96,19 @@ GRSM.T27,Exact dimer and balanced four-node response spectra,PROVED_FINITE_IDENT
  -50&-50&52&48\\-50&-50&48&52\end{pmatrix},
  &\operatorname{spec}&=(40/3,4/15,4/15,0).
 \end{aligned}}",8fda6728e024d4b15fd713c0c05901462f61bf8e9a56d69f67bc2cc343c0e249,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Exact rational inverse and Gram metric; analytic angular-momentum ground state; Identity spin small exact systems; not full many-body graph spectra
+GRSM.T28,Exact rotated spin-2 loop and magnetization bound,PROVED_CONDITIONAL_FINITE,GRSM.B03;GRSM.B04;GRSM.B15;GRSM.B22,MS.09;MS.10;CAL.524,TFT_BRIDGE_008_Geometric_Frustration.tex,28,1,\boxed{K|_M\geq -60+\frac{M^2}{5}.},964c5f6a258d7a32d9154490ce0f6ea838523904e68216b470c624ed7c4b0f10,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Tree frame rotation; sum of squares; Isolated ten-edge cycle in maximal local spin sector
+GRSM.T29,Covariant static response and magnetic translation symmetry,PROVED_CONDITIONAL_FINITE,GRSM.B02;GRSM.B15;GRSM.B22,MS.02;MS.09;GF.01,TFT_BRIDGE_008_Geometric_Frustration.tex,42,2,"\boxed{\chi=X\oplus X\oplus Z,\quad [X,T]=[Z,P]=0,
+ \quad T^{10}=-I,\quad Z\mathbf 1=0.}",77d5d8105284824943b81ac4b6e80952d9436ca3d0cf7363e3bf3a5a16e254a5,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Reduced resolvent; magnetic translation; complex conjugation; Assumes simple loop vacuum; trace metric not physical normalization
+GRSM.T30,Numerical isolated-loop axial response selection,NUMERICAL_EVIDENCE,GRSM.B02;GRSM.B15;GRSM.B22,GF.01;GF.03;GF.04,TFT_BRIDGE_008_Geometric_Frustration.tex,50,2,"\boxed{\begin{gathered}
+ E_0^{\rm Ritz}=-47.4113590481071,\
+ E_1^{(M=0)}-E_0\simeq0.0756845333411,\
+ E_0^{(M=1)}-E_0\simeq1.2402727300054,\\
+ \lambda_{z,\max}\simeq590.623722609237,\
+ \lambda_{\perp,\max}\simeq8.11406445791218.
+\end{gathered}}",87ca0a0b5db99d445eeabf4c4960301b2a88b03e8c028c62c2f573a36f570061,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Sparse Ritz and projected CG with residuals; Not interval-certified; isolated cycle; dimensionless exchange units
+GRSM.T31,Exact orthogonal based half-turn holonomies,PROVED_OBSTRUCTION,GRSM.B03;GRSM.B04;GRSM.B06;GRSM.B15,MS.09;MS.10;CAL.524,TFT_BRIDGE_008_Geometric_Frustration.tex,66,2,"\boxed{\operatorname{Fix} R_{\gamma_1}\cap\operatorname{Fix} R_{\gamma_2}
+ =\{0\}.}",0074e5388cc30ef4569f62919ddf0e645543e4aa77945a0b9028c6e99929b90b,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Exact Z[phi] quaternion arithmetic on full regular lift; No common parallel adjoint vector; regular 600-cell only
+GRSM.T32,Positive connection Laplacian and strict coherent-product frustration,PROVED_FINITE,GRSM.B03;GRSM.B06;GRSM.B15;GRSM.B22,GF.06;MS.09,TFT_BRIDGE_008_Geometric_Frustration.tex,78,3,"\boxed{\frac{E_{\rm coh}}{J_{\rm ex}}=-(s^2+4)|E|
+ +\frac{s^2}{2}D(x)\ge -(s^2+4)|E|+\frac{s^2}{10}.}",6f441da779866fbdb5184ddf8d9d6eec95cb852b3586b199d900cfa5317e1703,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Null-space argument; two-loop displacement and Cauchy-Schwarz; Classical coherent products; no quantum or continuum spectral gap
+GRSM.T33,Covariant generalized source selection and scalar pullback,PROVED_CONDITIONAL_FINITE,GRSM.B02;GRSM.B15;GRSM.B24,MS.06;MS.08;GF.03,TFT_BRIDGE_008_Geometric_Frustration.tex,86,3,"\boxed{\chi h=\lambda G h,\qquad
+ \delta E_{\rm scalar}^{(2)}=-\frac{1}{2J_{\rm ex}}\xi^TB^T\chi B\xi.}",27820597038b365a8f1ccd86f8fe13a9ae30e800385dde771d52802a8dc645fd,52728e592cf550b6d45d2689ec71d9857e788210b59508af7bc132bad47668ca,Frame covariance; quadratic perturbative energy pullback; Physical metric and scalar source dictionary remain open
