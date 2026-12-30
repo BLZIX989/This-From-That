@@ -1,0 +1,348 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.9in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,mathtools,amsthm,xcolor,fancyhdr}
+\usepackage[hypertexnames=false]{hyperref}
+\definecolor{navy}{RGB}{25,48,80}
+\definecolor{muted}{RGB}{80,94,107}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy,pdftitle={This From That -- The C36 Finite Microscopic Model},pdfauthor={Keith Blaze}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\color{muted}THIS FROM THAT}
+\rhead{\small\color{muted}C36: Finite microscopic model}
+\cfoot{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{4em}
+\raggedbottom
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tagc}[1]{\tag{C36.#1}}
+\title{\vspace{-.5cm}\textcolor{navy}{\Huge This From That}\\[5pt]
+\Large The C36 Finite Microscopic Model\\[6pt]
+\normalsize Canonical equations, interacting dynamics and exact verification}
+\author{Keith Blaze\\\small Constructive research companion}
+\date{December 2026}
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\begin{abstract}
+The proposed 36-equation architecture is made into a closed, finite quantum gauge model with a specified mathematical state space, Hamiltonian, dynamics and derived response functions. The discrete gauge group is $\Z/4\Z$, a deliberate model choice motivated by the supplied electric-state count; it is not derived as a physically necessary gauge group. A size-matched connected periodic graph has 9,570 sites and 19,140 oriented links. The neutral electric space has exactly $4^{9571}$ basis states, proven for an arbitrary connected graph by a Lean-checked argument and instantiated in Lean on the explicit benchmark. Local cycle shifts supply noncommuting interacting dynamics and preserve Gauss's law. The one-plaquette Hamiltonian is solved symbolically and checked in Lean, including its spectrum and positive gap. A rational coupling choice also yields an analytic positive gap bound for the entire size-matched finite graph. The 36 canonical slots mix definitions, admissibility conditions, derived identities and conditional physical identification criteria rather than 36 independent axioms. The graph is a new explicit benchmark, not an asserted recovery of the original archive's edge list. The continuum, physical gauge group and values of the couplings remain open.
+\end{abstract}
+\section{Model commitments}
+The universe of discourse is finite. Start with a connected oriented graph, a prescribed set of oriented faces and nonnegative electric and magnetic couplings. The microscopic Hilbert space, constraint subspace and matrix Hamiltonian then follow by construction. All dimensions and operators in the first seven sectors are determined once these inputs are supplied. This is a complete parameterized microscopic quantum model; it is not yet an experimentally identified complete physical theory.
+
+A finite algebraic model should not conflate the size of its state space with the number of its independent assumptions. The present graph has exponentially many neutral states but only one covariant local Gauss equation. Likewise, one operator formula specifies all the matrix elements of the interacting Hamiltonian without enumerating them.
+
+The manuscript reserves identifiers C36.01--C36.36 for the canonical architecture. These identifiers are new and do not replace the research archive's historical equation identifiers. Supporting derivations are unnumbered so that the defining register remains exactly 36 entries.
+\newpage
+\section{Geometry and topology}
+\textit{Four canonical equations.} A graph is data, rather than an emergent theorem in this model. Specify a finite connected oriented graph $\Gamma$ with source and target maps $s$ and $d$. A cellular extension uses a finite family $P$ of oriented faces with integer edge-boundary coefficients $c_{ep}$. All edges have one chosen reference orientation.
+\begin{equation}
+\boxed{\Gamma=(V,E,s,d),\qquad s,d:E\longrightarrow V,\quad \Gamma\ \text{connected}.}
+\tagc{01}
+\end{equation}
+\begin{equation}
+D_{ve}=\delta_{v,d(e)}-\delta_{v,s(e)},\qquad
+\partial_1=D:\Z^E\to\Z^V .
+\tagc{02}
+\end{equation}
+\begin{equation}
+C_{ep}=c_{ep},\qquad \partial_2=C:\Z^P\to\Z^E .
+\tagc{03}
+\end{equation}
+\begin{equation}
+\boxed{\underbrace{DC}_{\text{boundary of a boundary}}=0.}
+\tagc{04}
+\end{equation}
+Equation C36.04 is a compatibility condition on faces. For an actual oriented closed edge cycle it follows by telescoping the successive endpoints. It is not sufficient to select a particular geometry or determine the dynamics.
+
+\subsection*{Explicit size-matched benchmark}
+Take $V=\Z/9570\Z$ and $E=V\times\{1,87\}$, with $s(v,j)=v$ and $d(v,j)=v+j$ modulo 9,570. The step-one edges connect every site. The graph is four-regular, with 19,140 oriented edges. At each site $v$, choose the square boundary
+\[
+c_v=e_{(v,1)}+e_{(v+1,87)}-e_{(v+87,1)}-e_{(v,87)}.
+\]
+There are 9,570 such listed square faces. Each contains four distinct edges, with exact integer cancellation under $D$. The code verifies connectivity, degree and every square boundary. Lean independently verifies connectivity and the square-flux neutrality after reduction modulo four.
+
+The reference graph is a periodic circulant graph with two commuting directions. It is selected here for an explicit proof at the supplied size. It is not evidence that the original graph was a circulant graph, nor that spacetime is two-dimensional or four-dimensional.
+\newpage
+\section{Microscopic configuration and state space}
+\textit{Four canonical equations.} Put $R=\Z/4\Z$ and $\zeta=\exp(2\pi i/4)=i$. The link variables $A_e\in R$ label the configuration basis. The electric variables $\lambda_e\in R$ label its discrete Fourier dual. The Hilbert space is a complex space with counting measure and orthonormal configuration basis.
+\begin{equation}
+\mathcal A=R^E,\qquad |\mathcal A|=4^{|E|}.
+\tagc{05}
+\end{equation}
+\begin{equation}
+\mathcal H=\ell^2(\mathcal A;\C),\qquad
+\langle A'|A\rangle=\delta_{A',A}.
+\tagc{06}
+\end{equation}
+\begin{equation}
+|\lambda\rangle=4^{-|E|/2}
+\sum_{A\in\mathcal A}\zeta^{-\sum_e\lambda_eA_e}|A\rangle .
+\tagc{07}
+\end{equation}
+\begin{equation}
+X_e|A\rangle=|A+\mathbf e_e\rangle,\qquad
+Z_e|A\rangle=\zeta^{A_e}|A\rangle,\qquad Z_eX_e=\zeta X_eZ_e .
+\tagc{08}
+\end{equation}
+The dot products in phases are computed in the residue group; integer representatives do not affect the character. Orthonormality of the electric basis follows from the finite character sum $\sum_{k=0}^3 i^{rk}=4\delta_{r,0\pmod4}$. Operators on distinct links commute. Both $X_e$ and $Z_e$ are unitary, with fourth power the identity.
+
+The choice of residue group is crucial. A continuous $\mathrm{SU}(2)$ gauge model, a non-Abelian finite group or unbounded integer electric labels would require different state counts and representation theory. This construction does not identify $\Z/4\Z$ with the Standard Model gauge group.
+
+For the reference graph, the unconstrained link space has dimension $4^{19140}$. Imposing the gauge constraints in the next sector reduces this to $4^{9571}$, without enumerating the configurations or creating an infeasible dense matrix.
+\newpage
+\section{Gauge symmetry and constraints}
+\textit{Five canonical equations.} Reduce the signed incidence matrix modulo four. The full local gauge group acts by configuration shifts; constant vertex shifts act trivially on a connected graph. Let $\mathbf e_v$ be the unit vertex label. Projection onto the invariant subspace makes the Gauss equation an operator identity.
+\begin{equation}
+\mathcal G=R^V/R\id,\qquad |\mathcal G|=4^{|V|-1}.
+\tagc{09}
+\end{equation}
+\begin{equation}
+U(g)|A\rangle=|A+D^Tg\rangle,\qquad g\in R^V .
+\tagc{10}
+\end{equation}
+\begin{equation}
+P_{\rm phys}=4^{-|V|}\sum_{g\in R^V}U(g),\qquad
+\mathcal H_{\rm phys}=\operatorname{ran}P_{\rm phys}.
+\tagc{11}
+\end{equation}
+\begin{equation}
+\boxed{(\forall v,\ G_v|\psi\rangle=0)
+\quad\Longleftrightarrow\quad D\lambda=0\pmod4,\qquad G_v=U(\mathbf e_v)-I}
+\tagc{12}
+\end{equation}
+Here the equivalence on the right is for the electric basis labels present with nonzero coefficients in $|\psi\rangle$. The constraint is signed incoming minus outgoing electric flux. An unsigned sum over incident edges is not the same equation.
+\begin{equation}
+\boxed{\dim\mathcal H_{\rm phys}=|\ker_R D|=4^{|E|-|V|+1}.}
+\tagc{13}
+\end{equation}
+\subsection*{Proof of the neutral count}
+Charge conservation $\sum_v(D\lambda)_v=0$ is exact because every column contains a plus and minus incidence. Delete one root row. For each other vertex, a path from the root to that vertex gives a unit path-flow whose divergence is the unit vector at the vertex minus the unit vector at the root. Thus the reduced divergence map is surjective onto $R^{|V|-1}$. Every fiber is a translate of its kernel. Because source and target are finite additive groups, $4^{|E|}=|\ker D|4^{|V|-1}$. This proof works over $R$, which is not a field; no field-rank assumption has been made.
+
+For the explicit benchmark the chain of step-one links, excluding the wrap link, is a spanning tree. Its reduced integer incidence minor is triangular with unit diagonal, hence determinant one. The independent constraints number 9,569 and the free labels number 9,571. Lean verifies the general argument, the graph's connectivity and the exact exponent:
+\[
+4^{9571}=2.0709852221597524092616247213401333644\ldots\times10^{5762}.
+\]
+This number has 5,763 decimal digits. The constraints are independent as surjective residue-group coordinates, not as real-valued equations on a continuous field.
+\newpage
+\section{Hamiltonian and interactions}
+\textit{Six canonical equations.} Let $a_e\ge0$ and $J_p\ge0$ be specified electric and magnetic energy coefficients. The vacuum and gaps depend on these inputs; no numerical values are assigned to nature. Work on the physical electric basis $D\lambda=0$.
+\begin{equation}
+H_E|\lambda\rangle=
+\left[\sum_{e\in E}a_e(1-\cos(\pi\lambda_e/2))\right]|\lambda\rangle .
+\tagc{14}
+\end{equation}
+\begin{equation}
+T_p|\lambda\rangle=|\lambda+c_p\rangle,\qquad c_p=C\mathbf e_p\pmod4 .
+\tagc{15}
+\end{equation}
+\begin{equation}
+H_B=\sum_{p\in P}\frac{J_p}{2}(2I-T_p-T_p^\dagger).
+\tagc{16}
+\end{equation}
+\begin{equation}
+\boxed{H=\underbrace{H_E}_{\text{electric}}+\underbrace{H_B}_{\text{magnetic cycle shifts}}.}
+\tagc{17}
+\end{equation}
+Writing $V_E(\lambda)=\sum_e a_e[1-\cos(\pi\lambda_e/2)]$ yields the exact quadratic form
+\begin{equation}
+\langle\psi,H\psi\rangle=
+\sum_\lambda V_E(\lambda)|\psi_\lambda|^2+
+\sum_{p,\lambda}\frac{J_p}{2}
+|\psi_\lambda-\psi_{\lambda+c_p}|^2\ge0 .
+\tagc{18}
+\end{equation}
+\begin{equation}
+E_0=\min\sigma(H),\qquad K=H-E_0 I\succeq0 .
+\tagc{19}
+\end{equation}
+\subsection*{Why the interacting Hamiltonian is well defined}
+By C36.04, $D(\lambda+c_p)=D\lambda$. Shifts and inverse shifts biject the neutral configuration basis, so $T_p^\dagger=T_p^{-1}$ and each magnetic term is Hermitian positive semidefinite. The electric term is diagonal, real and nonnegative. Hence the finite physical Hamiltonian is self-adjoint, nonnegative and gauge invariant when extended by the same formula to the full link space.
+
+Lean checks the neutral-shift closure and the Dirichlet-form identity for an arbitrary finite permutation. For complex amplitudes, apply the real quadratic identity to real and imaginary parts and add. Noncommutativity on the single-plaquette witness is checked by exact integer/rational arithmetic. These are actual dynamical operators, not merely constraints.
+
+No independent continuum gap follows from $K\succeq0$. For finite volume a gap above the ground subspace exists whenever there is at least one excited eigenvalue; a lower bound independent of volume and lattice scale requires a new proof.
+\newpage
+\section{Dynamical evolution}
+\textit{Three canonical equations.} Given $H$, $\hbar>0$ and an initial physical unit state, the microscopic dynamics are fully specified by a finite linear differential equation. They are unitary and reversible.
+\begin{equation}
+\boxed{i\hbar\,\partial_t|\psi(t)\rangle=H|\psi(t)\rangle,\qquad
+|\psi(0)\rangle\in\mathcal H_{\rm phys}.}
+\tagc{20}
+\end{equation}
+\begin{equation}
+|\psi(t)\rangle=e^{-itH/\hbar}|\psi(0)\rangle,qquad
+\|\psi(t)\|=\|\psi(0)\| .
+\tagc{21}
+\end{equation}
+Equivalently, with independent complex variations and fixed endpoint data,
+\begin{equation}
+\boxed{\delta S=0,\quad
+S=\int\left[\frac{i\hbar}{2}
+(\langle\psi,\dot\psi\rangle-\langle\dot\psi,\psi\rangle)
+-\langle\psi,H\psi\rangle\right]\dd t.}
+\tagc{22}
+\end{equation}
+Variation with respect to $\psi^*$ and integration by parts yields C36.20; variation with respect to $\psi$ gives its adjoint. For fixed Hermitian $H$, $H$ commutes with its exponential, so energy is conserved. If $P_{\rm phys}$ commutes with $H$, physical evolution remains in its range. Both electric diagonal terms and the closed-cycle shifts preserve that subspace, as established in the previous sector.
+
+This model does not select the action or the coupling constants from locality alone. It has chosen an explicit positive nearest-cycle Hamiltonian rather than fitting an unprovided physical measurement. It is a conservative finite quantum model; introducing irreversible time evolution, a stochastic measure or environmental coupling would require additional definitions and is not silently assumed here.
+\newpage
+\section{Spectral geometry}
+\textit{Four canonical equations.} The shifted Hamiltonian $K$ is finite Hermitian, so its distinct eigenvalues $E\ge0$ admit orthogonal projectors $P_E$. The ground projector $P_0$ includes the entire zero eigenspace. Choose a nonzero probe $f\perp\operatorname{ran}P_0$. If no excited eigenvalue exists, there is no such probe.
+\begin{equation}
+K=\sum_{E\in\sigma(K)} E P_E,\qquad
+P_EP_{E'}=\delta_{EE'}P_E,\qquad \sum_E P_E=I .
+\tagc{23}
+\end{equation}
+\begin{equation}
+\mu_f=\sum_{E>0}\frac{\|P_Ef\|^2}{\|f\|^2}\,\delta_E,\qquad
+\mu_f((0,\infty))=1 .
+\tagc{24}
+\end{equation}
+\begin{equation}
+m_n(f)=\int_{(0,\infty)} E^{-n}\dd\mu_f(E),\qquad m_0=1 .
+\tagc{25}
+\end{equation}
+\begin{equation}
+\boxed{\Delta_f=\min\operatorname{supp}\mu_f
+=\lim_{n\to\infty}m_n^{-1/n}
+=\lim_{n\to\infty}\frac{m_n}{m_{n+1}}.}
+\tagc{26}
+\end{equation}
+All moments are finite and strictly positive for a nonzero finite excited probe, so the ratio and root hypotheses hold automatically. For an unbounded or continuum operator, those conditions must be checked; only the extended root theorem is unconditional for a supplied positive probability measure. The earlier Lean spectral-reconstruction library proves those measure-theoretic results. Finite Hermitian diagonalization supplies the spectral measure here by standard linear algebra; the present new Lean files do not formalize the general spectral theorem.
+
+\subsection*{All-orders and visibility}
+The global gap $\Delta$ above the ground eigenspace equals the least excited eigenvalue, not necessarily every probe's visible gap. A probe orthogonal to the lowest excited eigenspace cannot detect that edge. A spanning family of excited probes detects all excited eigenspaces, yielding $\Delta=\min_f\Delta_f$ across the family. The exact previously verified equivalence for all positive integer orders is
+\[
+\left(\forall n\ge1,\ m_n(f)\le d^{-n}\right)
+\iff \mu_f([d,\infty))=1 .
+\]
+For a claimed uniform gap it must hold for a spanning probe family and all orders. A finite set of moment values does not establish a continuum gap.
+\newpage
+\section{Thermodynamics and statistical mechanics}
+\textit{Four canonical equations.} Use physical temperature $T>0$, Boltzmann constant $k_B>0$ and inverse temperature $\beta_T=(k_BT)^{-1}$. These constants set physical units; they are not obtained from the finite graph.
+\begin{equation}
+\boxed{Z(\beta_T)=\Tr_{\mathcal H_{\rm phys}}e^{-\beta_TH}.}
+\tagc{27}
+\end{equation}
+\begin{equation}
+\rho_{\beta_T}=\frac{e^{-\beta_TH}}{Z(\beta_T)},\qquad
+\langle O\rangle_{\beta_T}=\Tr(\rho_{\beta_T}O).
+\tagc{28}
+\end{equation}
+\begin{equation}
+\mathcal F=-\beta_T^{-1}\ln Z,\qquad
+U=-\partial_{\beta_T}\ln Z,\qquad
+S=k_B(\ln Z+\beta_T U).
+\tagc{29}
+\end{equation}
+\begin{equation}
+C_V=k_B\beta_T^2\bigl(\langle H^2\rangle_{\beta_T}
+-\langle H\rangle_{\beta_T}^2\bigr)\ge0 .
+\tagc{30}
+\end{equation}
+The finite trace always converges. In an eigenbasis $Z=\sum_j e^{-\beta_T E_j}$ with multiplicities. Termwise differentiation gives $Z'=-ZU$ and $\partial_{\beta_T}U=-\operatorname{Var}(H)$, yielding C36.30 by the chain rule. Entropy follows from $-k_B\Tr(\rho\ln\rho)$ and normalization of $\rho$.
+
+For the exactly solved local witness in the final section and couplings $a=1$, $J=3$, the four eigenvalues are $2,7,7,12$ in the chosen energy units. Thus
+\[
+Z_{\square}=e^{-2\beta_T}+2e^{-7\beta_T}+e^{-12\beta_T}
+=e^{-2\beta_T}(1+e^{-5\beta_T})^2.
+\]
+It is legitimate to calculate this example exactly. Computing the full 9,570-site partition sum by explicit enumeration is not feasible, and neither the local spectrum nor this partition sum substitutes for the many-body spectrum.
+\newpage
+\section{Effective fields and physical identification}
+\textit{Six canonical equations.} These are the interfaces from the finite model to smaller observable sectors and potential physical interpretations. The first four are mathematical consequences of the specified model; the final two are calibration and validation conditions, not asserted physical predictions.
+\begin{equation}
+C_f(\tau)=\int e^{-\tau E}\dd\mu_f(E),\quad
+m_{n+1}=\frac{1}{n!}\int_0^\infty\tau^n C_f(\tau)\dd\tau.
+\tagc{31}
+\end{equation}
+For a supplied reference energy $E_*>0$, define dimensionless $X=E_*/E$, with $t\ge0$ dimensionless.
+\begin{equation}
+F_f(t)=\int\frac{\dd\mu_f(E)}{1+tX},\qquad Q_f(t)=F_f(t)^{-1}.
+\tagc{32}
+\end{equation}
+\begin{equation}
+D_f(t)=Q_f(t)-\frac{Q_f(0)+Q_f(2t)}2,\quad
+\inf_{A,B\in\mathbb R}\max_{j=0,1,2}|Q_f(jt)-A-Bjt|=\frac{D_f(t)}2 .
+\tagc{33}
+\end{equation}
+Irreducible distinction is strict for nonconstant $X$ and $t>0$, by the earlier Lean measure theorem. C36.31 is the Gamma-integral and Tonelli identity, also kernel-verified earlier. Both are independent of a claim that the graph reproduces a measured response.
+
+For an orthogonal decomposition $P+Q=I$ and a real energy parameter $\eps$ outside the spectrum of the compressed $QHQ$ on $\operatorname{ran}Q$,
+\begin{equation}
+H_{\rm eff}(\eps)=PHP-PHQ\,(QHQ-\eps Q)^{-1}_{Q\mathcal H}\,QHP .
+\tagc{34}
+\end{equation}
+Eliminating the $Q$ component from $(H-\eps)\psi=0$ gives $(H_{\rm eff}(\eps)-\eps P)P\psi=0$. This finite Schur reduction is an exact effective-operator identity, not a derivation of Standard Model fields or Einstein gravity.
+
+\begin{equation}
+H_{\rm phys}=E_{\rm unit}\widehat H,\qquad
+x_{\rm phys}=\ell_{\rm unit}\widehat x,\qquad
+t_{\rm unit}=\hbar/E_{\rm unit}.
+\tagc{35}
+\end{equation}
+A dimensionless operator $\widehat H$ and coordinates $\widehat x$ require positive dimensional calibration and a specified embedding. Neither is determined uniquely by the finite graph. A proposed observation must obey an explicit comparison rule, for example
+\begin{equation}
+\boxed{O_{\rm target}=\lim_{h\to0,\,L\to\infty}\mathcal R_{h,L}O_{h,L},
+\qquad |O_{\rm target}-O_{\rm obs}|\le \epsilon_{\rm obs}.}
+\tagc{36}
+\end{equation}
+This is an acceptance criterion. A convergent model family, renormalization maps, observable dictionary, units, uncertainty budget and comparison measurements are required. None is inferred from the count of configurations.
+\newpage
+\section{Exact interacting plaquette}
+Consider an isolated four-edge oriented cycle, with a single face and uniform electric energy coefficient $a>0$, magnetic energy coefficient $J>0$. The neutral Gauss constraints force equal flux $k\in\Z/4\Z$ around the cycle, yielding a four-dimensional physical Hilbert space. In the ordered basis $(0,1,2,3)$ the Hamiltonian from C36.14--17 is
+\[
+H_\square=\begin{pmatrix}
+J &-J/2&0&-J/2\\
+-J/2&4a+J&-J/2&0\\
+0&-J/2&8a+J&-J/2\\
+-J/2&0&-J/2&4a+J
+\end{pmatrix}.
+\]
+The electric and magnetic matrices do not commute for $aJ>0$; their $(0,1)$ commutator entry has magnitude $2aJ$. Thus the exact result involves interacting dynamics, not a diagonal counting Hamiltonian.
+
+Let $c=4a+J$ and $\Omega=\sqrt{16a^2+J^2}$. Direct Laplace expansion of this actual matrix yields
+\[
+\det(H_\square-xI)=(c-x)^2[(c-x)^2-\Omega^2].
+\]
+Because the matrix is self-adjoint, the four eigenvalues including multiplicity are $c-\Omega,c,c,c+\Omega$. The ground energy is nonnegative, since $c^2-\Omega^2=8aJ\ge0$ and $c\ge0$. The spectral gap above the vacuum is exactly
+\[
+\boxed{\Delta_\square=\sqrt{16a^2+J^2}>0.}
+\]
+For the rational benchmark $(a,J)=(1,3)$, chosen for exact arithmetic and not fitted to data,
+\[
+\underbrace{\sigma(H_\square)}_{\text{exact spectrum}}
+=\{2,7,7,12\},\qquad
+\boxed{E_0=2,\quad\Delta_\square=5.}
+\]
+Lean verifies the explicit matrix shift, symmetry, determinant, factorization, roots, positivity and this rational gap. Python/SymPy independently reproduces the determinant and all eigenvalues. All numbers are in model units.
+
+\subsection*{An analytic many-body sufficient criterion}
+Let $a_{\min}=\min_e a_e>0$. The diagonal electric Hamiltonian has a unique zero flux basis vacuum and every other electric state has energy at least $a_{\min}$. Since $H_B\succeq0$, finite-dimensional min--max gives $E_1(H)\ge a_{\min}$ for the second eigenvalue counted with multiplicity. In the zero-flux state $\langle H_B\rangle\le\sum_p J_p$, so $E_0(H)\le\sum_pJ_p$. Therefore $E_1-E_0\ge a_{\min}-\sum_p J_p$, strictly positive when the latter is positive. The scalar transfer inequality is kernel-verified; min--max and the trial-state bound are given here as analytical arguments. This is a sufficient strong-electric finite-volume condition, not a volume-uniform or weak-coupling mass-gap proof.
+
+\textbf{Explicit full-graph certificate.} Choose all $a_e=1$ and all $J_p=1/19140$ on the 9,570-face benchmark. The total magnetic budget is exactly $9570/19140=1/2$, so the above analytical estimate proves $E_0\le1/2$, $E_1\ge1$ and hence $\boxed{\Delta_{\rm benchmark}\ge1/2}$ in the chosen model units. The ground is unique under this estimate. Lean checks the exact rational budget and the scalar gap implication; the finite-dimensional variational arguments are analytical. This is a new interacting finite test instance, with deliberately chosen couplings; it is not a calculated physical constant, and the small coupling chosen here is not a continuum trajectory.
+\newpage
+\section{Verification record and boundary}
+The three new Lean source files prove general connected-graph neutral counting over $\Z/4\Z$, exact connectivity and neutral count for the explicit benchmark, square-flux neutrality, shift preservation, the actual one-plaquette characteristic polynomial and positive gap, and nonnegativity of the finite permutation Hamiltonian quadratic form. The new declaration log reports all theorem and equivalence dependencies. The previous 80 verified declarations remain a separate library supporting the spectral and distinction sectors. The full model is not claimed to be formalized in a single Lean term, nor are all 36 canonical equations proved as consequences of one axiom.
+
+The pinned verification environment is Lean 4.19.0 and Mathlib commit\par
+{\small\texttt{c44e0c8ee63ca166450922a373c7409c5d26b00b}}.
+The accompanying verification script checks successful Lean exit codes, the declaration count and the usual standard dependency set. It rejects unfinished proof terms and unexpected axioms. The Python certificate verifies exact integer graph and cycle data, one nontrivial free-label reconstruction and the independent exact symbolic plaquette calculation. Its state count is a mathematical exponent; it does not enumerate the physical Hilbert space.
+
+\subsection*{What is complete}
+For any supplied admissible finite graph, group $\Z/4\Z$, face matrix, nonnegative energy coefficients and initial state, the microscopic state space and interacting Hamiltonian are fully specified. Gauge preservation, finite unitary evolution, spectra, finite traces and response functions are calculable in principle. The size-matched benchmark is explicit, and the rational one-plaquette example is exactly solved.
+
+\subsection*{What remains}
+The archived 9,570-site geometry has not been identified by its exact incidence matrix. The newly chosen circulant geometry is not a substitute for that identification. The gauge group, face structure, coupling strengths and energy and length units are inputs rather than derived necessities. In particular, a finite-dimensional \(\Z/4\Z\) model does not establish the non-Abelian Yang--Mills continuum problem, emergent four-dimensional Lorentzian spacetime, observed particle generations or physical constants. The broad research target remains conditional on a continuum family with independently proved convergence, physical observables and empirical acceptance.
+
+The next theorem-driven task is to derive coupled-cycle and scale-uniform bounds from the explicit interaction, then construct or reject a continuum family rather than append desired physical equations as definitions. The 36-slot register makes these dependencies visible without confusing a complete finite model with a complete description of nature.
+
+\vfill
+\textbf{Provenance.} C36 develops the user's proposed eight-sector architecture in \emph{This From That}. The spectral-edge, Euclidean moment and irreducible-distinction results are taken from the previous kernel-verified foundation, December 2026. The group-counting theorem and finite interaction certificates are newly formalized in this package.
+\end{document}

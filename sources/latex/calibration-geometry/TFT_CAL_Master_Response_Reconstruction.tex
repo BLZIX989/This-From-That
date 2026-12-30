@@ -1,0 +1,197 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,xcolor,hyperref}
+\hypersetup{hidelinks}
+\definecolor{proofred}{RGB}{155,26,30}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\norm}[1]{\left\|#1\right\|_F}
+\newcommand{\bx}[1]{\color{proofred}\boxed{\color{black}#1}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{\textsc{This From That}\\[3pt]\Large Reconstruction of the Microscopic Shared Response\\[3pt]\large Scalar transport, contact interactions and the orientation matching criterion}
+\author{Keith Blaze --- research investigation}
+\date{December 29, 2026}
+\ifdefined\pdfmapfile\IfFileExists{../texbuild/pdftex.map}{\pdfmapfile{=../texbuild/pdftex.map}}{}\fi
+\begin{document}
+\maketitle
+\begin{abstract}
+The archived microscopic master action is examined without adding an independent orientation quartic. The scalar transport term contains a common-vertex discrepancy mechanism, and its local Hermitian scalar reduction favors parallel transported matter projectors even after integrating the archived invariant quartic potential. The executed geometric model, however, contains only a fundamental complex doublet at each vertex. Its scalar Hessian is independently reconstructed on the accepted 148-simplex geometry with relative Frobenius discrepancy $1.14\times10^{-15}$. The assembled scalar stiffness is positive semidefinite with signed edge coefficients, including 112 negative coefficients among 256 edges. Thus its positivity cannot justify a positive adjoint response postulate. A separate mechanism is derived directly from the archived on-site fermion interaction: the repulsive contact tensor on two projected doublets is positive, and its singlet-triplet spectral difference determines its orientation coefficient. Exact rational counterexamples show that the sign is not fixed absent a physical embedding. This gives a concrete microscopic matching test rather than a prediction of the full renormalized coefficient.
+\end{abstract}
+
+\section{Recovering the actual microscopic action}
+The source is \texttt{Unified\_Variational\_Physics\_Master.tex}, recovered at the version recorded by the UVM synchronization manifest. Its schematic scalar and fermion terms are
+\begin{align}
+ S_\Phi&=\frac12\sum_e w_e(q)
+ \norm{\Phi_{s(e)}-U_e\Phi_{t(e)}U_e^{-1}}^2,
+ &w_e&=\frac{V_e^*(q)}{q_e},\\
+ S_{\rm pot}&=\sum_v\frac{V_v^*\lambda_\Phi}{4}
+ \tr[(\Phi_v^2-v_\Phi^2I)^2],\\
+ S_\psi&=\sum_{v,w}\bar\psi_v V_v^*
+ \left[D_W+(m_0 I+Y(\Phi))(I-\ell D_W/2)\right]_{vw}\psi_w.
+\end{align}
+The representation and Yukawa map in this expression are explicitly schematic. The auxiliary curvature tensor is different: its stationary value follows from a term linear in curvature and quadratic in $P_f$. At fixed geometry and links its equation is
+\begin{equation}
+ P_f=-\frac{V_f^*}{g_h^2 A_f^2}F_f(U).
+\end{equation}
+It has no independent source from the two Dirac projectors in the written action. It must not be relabeled as the proposed matter response.
+
+The master also contains the gauge-projected Hamiltonian with the explicit interaction
+\begin{equation}
+ H_{\rm int}=U\sum_{p=(x,f)}
+ (n_{p\uparrow}-\tfrac12)(n_{p\downarrow}-\tfrac12).
+\label{eq:hubbard}
+\end{equation}
+This term gives a second route that does not require hypothesizing an adjoint field. The sign of $U$ must be specified; the alignment calculation below treats a repulsive interaction $U>0$.
+
+\section{A response already present in the scalar term}
+Take a vertex $m$ joined to two fixed endpoints $q,\ell$. Hold the gauge transporters and geometry fixed. Transport the endpoints into the frame of $m$, so that $X_s=U_{ms}\Phi_s U_{ms}^{-1}$. With positive weights $w_q,w_\ell$, the part of the original action involving these two edges is exactly
+\begin{equation}
+ S_\star(M)=\frac{w_q}{2}\norm{M-X_q}^2+
+ \frac{w_\ell}{2}\norm{M-X_\ell}^2,
+ \qquad M=\Phi_m.
+\tag{CAL.407}
+\end{equation}
+For the kinetic term alone, completing the square gives
+\begin{equation}
+ S_\star=\frac{w_q+w_\ell}{2}\norm{M-M_*}^2+
+ \frac{w_qw_\ell}{2(w_q+w_\ell)}\norm{X_q-X_\ell}^2,
+ \quad M_* =\frac{w_qX_q+w_\ell X_\ell}{w_q+w_\ell}.
+\tag{CAL.408}
+\end{equation}
+Stationary elimination and Gaussian integration give the same orientation term. The determinant of the Gaussian is independent of the endpoints. For $X_i=s_i P_i$ with unit rank projectors in a common transported frame, $s_q,s_\ell>0$ and $P_i=b_i b_i^\dagger/r_i$, $r_i=b_i^\dagger b_i$, one has $\tr P_qP_\ell=1-\I/(r_qr_\ell)$, where $\I=|b_q^{\mathsf T}i\sigma_2 b_\ell|^2$. Consequently
+\begin{equation}
+ \bx{c_\star=\frac{s_qs_\ell}{G V_4 r_qr_\ell}
+ \frac{w_qw_\ell}{w_q+w_\ell}.}
+\tag{CAL.409}
+\end{equation}
+Here $G=g_2^2g_Y^2$. The coefficient multiplies $G V_4\I$ in the action. This construction identifies $M$ as an interior scalar variable, not a new auxiliary field. Identification of the endpoints with the two independent Dirac projectors is nevertheless an additional hypothesis.
+
+\begin{theorem}[Nonlinear local reduction]
+Assume $M$ ranges over Hermitian $2\times2$ matrices with Lebesgue measure, the two source embeddings have the same positive sign, and the local potential $W(M)$ is conjugation invariant and makes the source integral finite with finite moments. This includes the nonnegative archived quartic at positive $w_q+w_\ell$. The constrained free energy increases strictly with $\I$.
+\end{theorem}
+\begin{proof}
+Let $a=w_qs_q$, $b=w_\ell s_\ell$, $j=a+b$ and $h^2=j^2-4ab\I/(r_qr_\ell)$. The linear source matrix is $J=aP_q+bP_\ell$ with eigenvalues $(j\pm h)/2$. By conjugation invariance rotate it to $J=(jI+h\sigma_3)/2$. Up to endpoint constants the integrated weight is
+\[
+ Z(h)=\int dM\,\exp[-(w_q+w_\ell)\tr M^2/2-W(M)
+                   +j\tr M/2+hB(M)],\quad B=\tr(M\sigma_3)/2.
+\]
+Conjugation by $\sigma_1$ flips $B$ and preserves the other terms. Hence $Z$ is even and $\partial_h\log Z=\langle B\rangle_h>0$ for $h>0$ by $B\sinh(hB)>0$ off the hyperplane $B=0$. Since $dh/d\I=-2ab/(r_qr_\ell h)$,
+\begin{equation}
+ \bx{\frac{1}{GV_4}\frac{\partial\Gamma}{\partial\I}
+       =\frac{2ab}{GV_4r_qr_\ell h}\langle B\rangle_h>0.}
+\tag{CAL.410}
+\end{equation}
+At $h=0$, replace $\langle B\rangle_h/h$ by the variance at zero. The Gaussian case has $\langle B\rangle_h=h/[2(w_q+w_\ell)]$ and recovers (CAL.409).
+\end{proof}
+This is a theorem for the conditional local matrix-scalar problem, including its nonlinear potential, not the full gauge and geometry integral. In particular independent Haar transporters on a tree can remove a fixed-frame relative orientation by an independent rotation at each endpoint. A comparison requires a common frame or specified parallel transport. Opposite-sign embeddings reverse the sign in the formula.
+
+\section{Reconstruction on the actual geometry}
+The accepted DG-UFT-010 archive gives 52 vertices, 256 edges, 148 four-simplices, seven interior vertices and one complex Higgs doublet at every vertex. Only 28 real scalar coordinates fluctuate with the boundary fixed. The executed action is not the schematic matrix scalar term. On each simplex $s$ it uses the consistent finite-element stiffness
+\begin{equation}
+ K_s=V_s B G_s^{-1}B^{\mathsf T},
+ \qquad S_H=\alpha\sum_s Z_s^\dagger K_s Z_s+
+ \alpha\sum_s\frac{V_s}{5}\sum_{i\in s}(.4\rho_i+.1\rho_i^2).
+\tag{CAL.411}
+\end{equation}
+Here $G_s$ is the Euclidean Gram matrix, the rows of $B$ are the five reference barycentric gradients, $Z_i=U_{ri}^{(1)}U_{ri}^{(2)}H_i$ in the simplex anchor frame, and $\rho_i=H_i^\dagger H_i$. The diagnostic normalization is $\alpha=.001$, not a physical matched constant.
+
+For real coordinates $h_i=(\Re H_i,\Im H_i)$ and $\omega_i=\sum_{s\ni i}V_s/5$, the local contribution of the potential to the Hessian is
+\begin{equation}
+ H_{\rm pot,i}=\alpha\omega_i[(.8+.4\rho_i)I_4+.8h_i h_i^{\mathsf T}].
+\end{equation}
+The independent reconstruction uses $C_{ij}=\sum_{s\ni i,j}(K_s)_{ij}U_{ri}^\dagger U_{rj}$, and the kinetic Hessian is $2\alpha$ times its realification. Restricting this and the potential to the interior coordinates reconstructs the actual $28\times28$ scalar Hessian.
+\begin{align}
+ \frac{\|H_{HH}^{\rm rec}-H_{HH}^{\rm archive}\|_F}{\|H_{HH}^{\rm archive}\|_F}
+ &=1.1424868347330415\times10^{-15},\\
+ \max_{ij}|H_{HH,ij}^{\rm rec}-H_{HH,ij}^{\rm archive}|
+ &=3.2959746043559335\times10^{-17},\\
+ [\lambda_{\min},\lambda_{\max}]
+ &\simeq[0.00126738695603719,0.0252468701043108].
+\end{align}
+These are binary64 numerical checks of a fixed geometry and link scalar block, not bounds on the coupled physical Hessian. No constraint or fermion determinant is added.
+
+At the same lengths with identity links, assemble $L=\sum_s R_s^T K_sR_s$. Its exact row sums vanish because $B^T\mathbf 1=0$; it is positive semidefinite by the simplex Gram construction. Yet expressing $\alpha H^\dagger LH$ as a sum over unoriented edges in the convention $\frac12 w_{ij}\|H_i-H_j\|^2$ gives
+\begin{equation}
+ \bx{w_{ij}=-2\alpha L_{ij}.}
+\tag{CAL.412}
+\end{equation}
+The archive reconstruction finds 144 positive and 112 negative assembled edge weights, ranging from $-0.00108188644371464$ to $0.00768323606329152$. The smallest weight joins vertices 5 and 16. The identity-link interior block is strictly positive numerically; eliminating the interior in the kinetic problem by Schur complement gives 347 positive, 189 negative and 454 numerically zero equivalent boundary-pair weights (threshold $10^{-12}$). Positive total stiffness is not the positive-conductance hypothesis of (CAL.409). Identity links here are a diagnostic, not the archived stationary links.
+
+\begin{proposition}[Representation obstruction]
+A gauge-equivariant real-linear map from a fundamental weak doublet $H$ to a Hermitian weak adjoint matrix $M$ is zero.
+\end{proposition}
+\begin{proof}
+The central element $-I$ of $SU(2)$ sends $H$ to $-H$ and acts trivially on $M$ by conjugation. Equivariance and real linearity thus give $L(H)=L(-H)=-L(H)$. This holds also for the adjoint plus singlet representation.
+\end{proof}
+A quadratic map $H\mapsto HH^\dagger$ is possible, but is not an independent Gaussian adjoint mode. In the canonical one-doublet model the two up-type arrows use the same conjugate doublet, so their relative projector invariant is identically zero. The coefficient of an extension by $c\I$ cannot be extracted by intrinsic variations on that restricted space. The full admissible Dirac space and its matter coupling must be recovered separately.
+
+\section{A shared response from the original fermion interaction}
+For a repulsive $U$ and an imaginary-time step $t>0$, let $m_p=n_{p\uparrow}-n_{p\downarrow}$. Using $m_p^2=n_{p\uparrow}+n_{p\downarrow}-2n_{p\uparrow}n_{p\downarrow}$, the exact operator identity on the local Fock space is
+\begin{equation}
+ e^{-tU(n_{p\uparrow}-1/2)(n_{p\downarrow}-1/2)}
+ =e^{-tU/4}\int\frac{d\phi}{\sqrt{2\pi tU}}
+       e^{-\phi^2/(2tU)+\phi m_p}.
+\tag{CAL.413}
+\end{equation}
+The Gaussian variable is common to the contributions to the same microscopic spin density. Its variance is $tU$. No relative sign is freely chosen at the site. This identity pertains to the interaction factor, not the complete noncommuting time evolution; a product formula or full interacting measure is needed for the latter. Nor is the original spin necessarily weak isospin.
+
+Let $W_q,W_\ell$ be orthogonal embedded one-particle doublets, parameterized by normalized spinors $u,v\in\mathbb C^2$. Write the local microscopic two-component amplitudes as $T_{p,q}u,T_{p,\ell}v$, where the global embeddings are isometries with mutually orthogonal ranges. For the Slater state containing one particle in each doublet, the expectation of $n_{p\uparrow}n_{p\downarrow}$ is
+\begin{equation}
+ \left|u^{\mathsf T}T_{p,q}^{\mathsf T}\epsilon T_{p,\ell}v\right|^2,
+ \qquad \epsilon=i\sigma_2.
+\tag{CAL.414}
+\end{equation}
+Indeed annihilating both local fermions gives the determinant of their two local amplitudes. The terms linear in occupation in (\ref{eq:hubbard}) are constant for fixed particle number. Define the row $A_p$ by $A_p(u\otimes v)=u^T T_{p,q}^T\epsilon T_{p,\ell}v$. The full contact tensor is therefore
+\begin{equation}
+ \bx{C=U\sum_p A_p^\dagger A_p\succeq0.}
+\tag{CAL.415}
+\end{equation}
+This is a microscopic four-amplitude interaction on a specified projected two-particle sector. It is not yet an effective potential for bosonic Dirac backgrounds.
+
+\begin{theorem}[Singlet-triplet orientation criterion]
+If the projected contact tensor is invariant under the diagonal weak $SU(2)$ action on the two doublets, write $P_s$ for the rank-one antisymmetric projector and $P_t=I-P_s$. There exist nonnegative $\lambda_s,\lambda_t$ such that $C=\lambda_sP_s+\lambda_tP_t$, and for normalized $u,v$,
+\begin{equation}
+ E_{\rm int}(u,v)=\text{constant}+\lambda_t+
+ \frac{\lambda_s-\lambda_t}{2}|u^T\epsilon v|^2.
+\tag{CAL.416}
+\end{equation}
+The desired orientation sign is strictly positive exactly when $\lambda_s>\lambda_t$.
+\end{theorem}
+\begin{proof}
+The two-doublet tensor product decomposes into inequivalent multiplicity-one singlet and triplet. Schur's lemma gives the asserted form; positivity gives nonnegative eigenvalues. Since $\langle u\otimes v,P_s u\otimes v\rangle=|u^T\epsilon v|^2/2$, substitution proves the energy formula.
+\end{proof}
+If the microscopic embeddings locally share a spinor frame,
+\[
+ T_{p,q}=a_{p,q}W_p,\qquad T_{p,\ell}=a_{p,\ell}W_p,
+ \qquad W_p\in U(2),
+\]
+then $W_p^T\epsilon W_p=(\det W_p)\epsilon$, and (CAL.415) implies
+\begin{equation}
+ \lambda_s=2U\sum_p|a_{p,q}|^2|a_{p,\ell}|^2,\qquad \lambda_t=0.
+\tag{CAL.417}
+\end{equation}
+The weights are positive orbital overlaps. They determine the sign without an independently inserted orientation coupling, provided the shared frame and nonzero overlap follow from physical microscopic mode reconstruction. If additionally the normalized spinors equal the normalized Dirac arrows $b_q/\sqrt{r_q},b_\ell/\sqrt{r_\ell}$ and a static action equals time extent $T$ times this energy, its contribution is
+\begin{equation}
+ \bx{c_{\rm contact}=\frac{T(\lambda_s-\lambda_t)}
+ {2G V_4r_qr_\ell}.}
+\tag{CAL.418}
+\end{equation}
+The last identification and normalization are not established by the archive.
+
+The common-intertwiner hypothesis would follow if the two embeddings were nonzero equivariant maps into the same irreducible local fundamental representation: after fixing one unitary equivalence, Schur's lemma makes both maps scalar multiples. The archived weak algebra instead arises on the spin-independent flag sector of the spin-permutation construction. Whether these are the actual local intertwiners is unknown. In particular a microscopic spin alignment is not by itself electromagnetic alignment.
+
+\section{Exact counterexamples and proof obligation}
+The positivity of (CAL.415) does not force $\lambda_s>\lambda_t$. For $U=1$, two orthogonal spatial orbitals $a=(3/5,4/5)$ and $b=(4/5,-3/5)$ with common spinor frames give $C=(576/625)P_s$, hence the orientation coefficient in energy is $288/625$. Disjoint supports give $C=0$. For a counterexample with a negative coefficient, take six sites indexed by $i=1,2,3$ and $\pm$, put $T_{p,q}=I/\sqrt6$, $T_{p,\ell}=\pm\sigma_i/\sqrt6$. The global embeddings satisfy the orthogonality and normalization conditions. The three matrices $\epsilon\sigma_i$ are symmetric and orthogonal in the Frobenius inner product, each with squared norm two. Hence summing their six contact rows gives $C=P_t/9$. This tensor is also diagonal-$SU(2)$ invariant, despite its different embedding. Its energy coefficient is $-1/18$. All three cases are checked by exact rational/symbolic matrix arithmetic. They are examples of projected contact tensors, not claimed implementations of the archive's physical projection.
+
+The next calculation is no longer to choose a response coupling. It is to reconstruct the physical embeddings $T_{p,q},T_{p,\ell}$ from the original spin-permutation Hamiltonian with the physical gauge projector, grading and real structure. With the projected contact tensor (CAL.415), evaluate
+\begin{equation}
+ \bx{\lambda_s-\lambda_t
+ =\tr(P_s C)-\frac13\tr(P_t C).}
+\tag{CAL.419}
+\end{equation}
+If diagonal gauge invariance holds, this is the exact difference. If not, its group-averaged value tests only the invariant component and the full tensor must be analyzed. A proof of strict positivity, plus a controlled bosonic-background map, the competing fermionic and geometric terms, measure and continuum matching, is necessary for an independently determined physical $c_R$.
+
+\section{Reproducibility and scope}
+The original source and numerical archive match SHA-256 digests recorded in the synchronization manifest. The accompanying script reconstructs the scalar stiffness, signed edge weights, identity-link Schur complement and actual-link scalar Hessian from the archived refined solution, and compares with the independently saved Hessian. The contact certificate verifies the singlet, triplet and disjoint-support cases exactly. The scalar numerical calculation is at machine precision, not a proof of positive physical charged curvature. The master action provides both a conditional scalar transport mechanism and an explicit contact interaction with calculable projected coefficients. It does not yet supply the missing physical mode embeddings, their continuum scale or the full physical measure. Consequently no observed value or positive total electromagnetic stability margin is asserted.
+\end{document}

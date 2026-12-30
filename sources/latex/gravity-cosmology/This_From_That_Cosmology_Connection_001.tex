@@ -1,0 +1,210 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype,xcolor,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{142C42}
+\definecolor{teal}{HTML}{087E82}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={Microscopic Cosmology Connection},pdfauthor={Keith Blaze}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{navy} THIS FROM THAT}
+\fancyhead[R]{\small\color{navy} COSMOLOGY CONNECTION 001}
+\fancyfoot[L]{\small Keith Blaze | December 2026}
+\fancyfoot[R]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.35em}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\tr}{\operatorname{Tr}}
+\allowdisplaybreaks
+\begin{document}
+\thispagestyle{empty}
+\vspace*{0.45in}
+{\large\sffamily\color{teal} THIS FROM THAT}\par
+\noindent\textcolor{navy}{\rule{\linewidth}{1.2pt}}\par
+\vspace{0.2in}
+{\huge\bfseries\color{navy} From Canonical Quantum\\Transformations to Cosmology}\par
+\vspace{0.2in}
+{\Large The seven-resource microscopic closure and spectral-volume test}\par
+\vspace{0.25in}
+{\large Keith Blaze}\par
+December 29, 2026
+\vspace{0.3in}
+
+\noindent\textbf{Abstract.} We connect equations (2256)--(2258), OCWS.41--49, the archived seven-resource invariant sector and the spectral-response framework without changing the canonical transformation. Exact enumeration of all 465 labeled four-regular graphs reproduces the two-dimensional invariant Hamiltonian and its gap. Applying the archived inverse-gap diagnostic as a candidate length and its cube as a candidate volume yields an exact periodic expected-volume evolution, spectral-response identity and closed modified Friedmann-like pair. The dimensionless ratio of maximum to minimum candidate scale is bounded by a certified numerical constant. We show that the averaged combinatorial Laplacian is exactly stationary, while the nonlinear volume diagnostic changes. Neither a physical Lorentzian metric nor a clock calibration follows from that diagnostic. The effective homogeneous metric is therefore conditional. The seven-resource sector, if interpreted as the entire physical universe under that metric, fails a cosmological redshift test. The calculation identifies the exact microscopic closure and the remaining spacetime-reconstruction obligation while preserving distinct physical sectors.
+
+\vspace{0.3in}
+\noindent\textcolor{teal}{\rule{\linewidth}{0.8pt}}\par
+\noindent For every $\eta\ge0$, in the specified minimum-volume-conditioned invariant sector and inverse-gap volume prescription,
+\[
+\boxed{\frac{a_{\max}}{a_b}\le
+1.022930302589547.}
+\]
+The maximum is attained at $\eta=0$. The curvature diagnostic for the conditional flat FLRW metric is
+\[
+\frac{R_b}{\omega^2}
+=\frac{2688}{(34+13\eta)^2+2688}
+\left[\left(\frac{5-2\cos(\pi/7)}3\right)^{3/2}-1\right].
+\]
+This is a precise dimensionless prediction of the specified finite model, not a universal cosmological prediction.
+
+\newpage
+\section{Existing microscopic theory}
+
+Retain the original equations (2256)--(2258). The canonical switch on four distinct vertices is $(ab,bc,cd)\leftrightarrow(ac,bc,bd)$ with $bc$ retained and the insertion edges initially absent. It preserves degrees, connected components and cycle rank. For a finite labeled configuration sector, the Hilbert space is $\ell^2(\Omega)$ and the dimensionful Hamiltonian is
+\begin{equation}
+H_7=J_*[(1+\eta)M-B],\qquad
+i\hbar\partial_t\Psi=H_7\Psi .
+\end{equation}
+Here $J_*>0$ is an energy unit and $\eta\ge0$ is the existing activity coupling. $B$ counts reversal-paired elementary channels including multiplicity; $M_{GG}=\sum_F B_{FG}$. The configuration operator $M-B$ is distinct from the spatial graph Laplacian $L_G=D_G-A_G$. No new interaction is inserted.
+
+The archived B07 and F008 investigations use all labeled simple four-regular graphs on seven vertices. Their complements are two-regular; the only possibilities are $C_7$ and $C_3\sqcup C_4$. Denote the corresponding graph orbits by $A$ and $B_0$ (the latter symbol is used here for an orbit, not the transition operator). The orbit sizes are $7!/14=360$ and $\binom73\,3=105$. The total is 465, and every graph is connected since each connected four-regular component would contain at least five vertices.
+
+The supplied certificate exhaustively enumerates these complements and every canonical ordered path modulo reversal. It verifies the switch counts
+\begin{equation}
+\begin{array}{c|cc|c}
+\text{source}&A&B_0&\text{activity}\\ \hline
+A&21&14&35\\
+B_0&48&0&48
+\end{array}
+\end{equation}
+on every member of each orbit, as well as symmetry of all channel multiplicities and connectedness of the full configuration graph. The equality $360\cdot14=105\cdot48$ checks the cross-orbit balance.
+
+For normalized uniform orbit states $|A\rangle,|B_0\rangle$, relabeling invariance makes their span reducing. Direct normalization of the off-diagonal block gives $\sqrt{14\cdot48}=4\sqrt{42}$. Therefore
+\begin{equation}
+\frac{H_{\rm inv}}{J_*}=
+\begin{pmatrix}
+14+35\eta&-4\sqrt{42}\\
+-4\sqrt{42}&48+48\eta
+\end{pmatrix}.
+\label{eq:H}
+\end{equation}
+The discriminant is
+\begin{equation}
+\Delta_7^2=(34+13\eta)^2+2688.
+\label{eq:delta}
+\end{equation}
+The invariant gap $\epsilon=J_*\Delta_7$ is exactly the archived gap parameter. It need not be the first excitation in the entire labeled configuration space, but it is the gap seen by a permutation-invariant volume probe from the unique ground state. Connectedness, stoquasticity and relabeling invariance imply that the ground state belongs to the invariant span. The two-dimensional restriction is exact for uniform-orbit initial states. At $\eta=0$, its eigenvalues in units $J_*$ are zero and 62.
+
+\section{Independent geometric diagnostic}
+
+For a graph $G$ in either orbit, the complete graph Laplacian identity is $L_G+L_{\bar G}=7I-\mathbf1\mathbf1^T$. On the orthogonal complement of the constants, the least eigenvalue of $L_G$ equals $7-\lambda_{\max}(L_{\bar G})$. The cycle eigenvalues are $2-2\cos(2\pi j/m)$ for $C_m$, by direct Fourier diagonalization. Consequently
+\begin{equation}
+\lambda_A=5-2\cos(\pi/7),\qquad \lambda_{B_0}=3 .
+\end{equation}
+The root $\lambda_A$ is the unique root of $x^3-14x^2+63x-91$ in $(3,7/2)$. The polynomial follows from the trigonometric cubic for $2\cos(\pi/7)$; its derivative is positive there. Rational bisection gives the outward certificate
+\begin{equation*}
+\begin{split}
+3.198062264195161747527795360985109897
+&\le\lambda_A\\
+&\le3.198062264195161747527795360985109898.
+\end{split}
+\end{equation*}
+
+Use the inverse-gap length candidate from TNDS4.103, $C(G)=\lambda_1(L_G)^{-1/2}$, and the three-dimensional volume prescription $V_G=V_*C(G)^3$ with common positive normalization $V_*$. This is an explicit receiving-layer assumption, not a proof of three spatial dimensions or physical volume reconstruction. The dimensionless ratio is independent of $V_*$:
+\begin{equation}
+r=\frac{V_{B_0}}{V_A}=\left(\frac{5-2\cos(\pi/7)}3\right)^{3/2}.
+\end{equation}
+Its exact integer-arithmetic enclosure is
+\begin{equation*}
+\begin{split}
+1.100648105285850700818815943981339350
+&\le r\\
+&\le1.100648105285850700818815943981339351 .
+\end{split}
+\end{equation*}
+Set $v_b=V_A$, $d=V_{B_0}-V_A>0$. The volume observable of OCWS.41 is diagonal with eigenvalues $v_b,v_b+d$ on the invariant subspace. Conditioning the positive ground vector on its minimum-volume eigenspace gives $|A\rangle$. This is a specified state preparation, not a spontaneous dynamical departure from a stationary vacuum.
+
+\section{Exact microscopic cosmological evolution}
+
+Set $\omega=J_*\Delta_7/\hbar$ and $p_*=2688/\Delta_7^2$. Subtracting half the trace from \eqref{eq:H} gives a traceless matrix whose square is $\Delta_7^2 I/4$. Matrix exponentiation then gives
+\begin{equation}
+P_{A\to B_0}(t)=p_*\sin^2(\omega t/2).
+\end{equation}
+Thus the exact expected volume and its turning value are
+\begin{equation}
+v(t)=v_b[1+q\sin^2(\omega t/2)],\qquad
+q=p_*(r-1),\qquad v_t=v_b(1+q).
+\label{eq:v}
+\end{equation}
+Here $v_t$ denotes the maximum expected volume, not the larger eigenvalue of the volume observable. The exact volume period is $2\pi/\omega$ in the Hamiltonian time parameter. Introduce the candidate $a=(v/v_b)^{1/3}$ and $\HH=\dot a/a$. This matches OCWS.46--47, since $\dot v=(i/\hbar)\langle[H_7,V]\rangle$ and $\ddot v=-\langle[H_7,[H_7,V]]\rangle/\hbar^2$.
+
+Eliminating the time parameter from \eqref{eq:v} gives
+\begin{align}
+\dot v^2&=\omega^2(v-v_b)(v_t-v),&
+\ddot v&=\frac{\omega^2}2(v_b+v_t-2v).
+\end{align}
+Set $S_v=v_b+v_t$ and $P_v=v_bv_t$. The closed pair is
+\begin{align}
+\HH^2&=\frac{\omega^2}{9}\left[-1+\frac{S_v}{v_ba^3}
+-\frac{P_v}{v_b^2a^6}\right],\
+\frac{\ddot a}{a}&=\frac{\omega^2}{18}\left[-2-\frac{S_v}{v_ba^3}
++\frac{4P_v}{v_b^2a^6}\right].
+\end{align}
+These are derived from the canonical microscopic dynamics, without assuming an Einstein equation. This realizes the earlier two-state Friedmann-like functional form on the exact 465-configuration invariant sector, including its unequal diagonal energies.
+
+The same spectral data govern the volume response. The connected vacuum spectral weight is
+\begin{equation}
+w=|\langle 1|V|0\rangle|^2=\frac{672d^2}{\Delta_7^2}.
+\end{equation}
+This follows by diagonalizing the traceless two-by-two Hamiltonian, or by noting that the off-diagonal matrix element of the orbit projector in its energy basis has squared magnitude $672/\Delta_7^2$. Consequently $R_V(z)=w/(\epsilon+z)$, and the connected moments obey $m_j=w\epsilon^j$. This is precisely the positive spectral representation of the quantum-cosmology manuscript. The exact compatibility equations are
+\begin{equation}
+v_t-v_b=\frac{4w}{d},\qquad
+\ddot v(0)=\frac{2\epsilon^2w}{\hbar^2d}.
+\end{equation}
+The new dynamic result connects the spectral residue and pole to the actual expected-volume trajectory. It is not inferred by calibrating $a(t)$ against cosmological data.
+
+At the minimum, the normalized acceleration is independent of $\eta$ in the microscopic clock:
+\begin{equation}
+\frac{\hbar^2}{J_*^2}\dot\HH_b=448(r-1)
+=45.090351168061113\ldots .
+\end{equation}
+Because $\eta\ge0$, $\Delta_7\ge62$ and
+\begin{equation}
+0<q\le\frac{672}{961}(r-1).
+\end{equation}
+At $\eta=0$, the volume swing has the 36-place arithmetic enclosure
+\begin{equation*}
+\begin{split}
+0.070380360824236910458110628881852282
+&\le q\\
+&\le0.070380360824236910458110628881852283.
+\end{split}
+\end{equation*}
+The maximum scale-factor ratio is enclosed at 15-place benchmark precision:
+\begin{equation}
+\boxed{1.022930302589546\le (1+q)^{1/3}\le1.022930302589547.}
+\end{equation}
+
+\section{Metric compatibility and the cosmological test}
+
+If a homogeneous isotropic flat spatial reference geometry and a physical clock $t$ can be independently established, then $g_{\mu\nu}=\operatorname{diag}(-1,a^2,a^2,a^2)$ in comoving Cartesian coordinates and units $c=1$. This is a conditional reconstruction prescription. In that metric, $R=6(\dot\HH+2\HH^2)$, so the dimensionless bounce curvature is
+\begin{equation}
+\boxed{R_b/\omega^2=q.}
+\end{equation}
+The associated positive $\dot\HH_b$ cannot be reproduced in spatially flat classical general relativity with positive $G$ and only sources obeying $\rho+p\ge0$, since its acceleration and Friedmann equations imply $\dot\HH=-4\pi G(\rho+p)$. This is a separation from a specified comparator, not all possible models.
+
+An explicitly distinct matter sector may be compared through $\rho=M_d/v$ for a fixed positive dust energy $M_d$. Then $\dot\rho=-3\HH\rho$ and coefficient matching yields
+\begin{align}
+\HH^2&=\frac{8\pi G_{\rm eff}}3\rho(1-\rho/\rho_c)+\Lambda_{\rm eff}/3,\\
+G_{\rm eff}&=\frac{\omega^2 S_v}{24\pi M_d},
+&\rho_c&=\frac{M_dS_v}{P_v},
+&\Lambda_{\rm eff}&=-\omega^2/3.
+\end{align}
+The corresponding acceleration follows by differentiating and continuously extending through the turning points. These are matching parameters; $M_d$, absolute volumes and clock calibration have not been independently derived. In particular an effective negative stiff contribution and negative cosmological term can reproduce the same background evolution, so reproduction by other models is possible.
+
+There is a rigorous obstruction to interpreting the above diagnostic as a full derived metric. On each orbit, uniform relabeling gives every off-diagonal adjacency entry expectation $4/6$ by fixed degree and permutation invariance. Since $L_G$ is diagonal in the configuration basis, the exact expected spatial operator under the invariant quantum evolution is
+\begin{equation}
+\boxed{\langle L_G\rangle_t=\frac{14}{3}I-\frac23\mathbf1\mathbf1^T.}
+\end{equation}
+This is constant while $\langle\lambda_1(L_G)^{-3/2}\rangle$ varies. The reconstruction based on the averaged Laplacian is therefore static. Also, a nontrivial pure rescaling of the entire unweighted spatial spectrum is impossible since $\tr L_G=28$ on both orbits whereas their first positive eigenvalues differ. A changing nonlinear spectral observable cannot alone supply the missing tensorial metric, and a choice of nonlinear coarse-graining must be justified by physical probe propagation.
+
+There is also a decisive observational consequence of interpreting the sector as a complete flat FLRW universe: for ordinary comoving redshift $1+z=a(t_o)/a(t_e)$, its maximum possible $z$ is at most $0.022930302589547$. The observed spectroscopic redshift of JADES-GS-z14-0 is approximately 14.32, as reported by NASA on May 30, 2024. Thus the specified finite sector with this global metric identification cannot be the observed universe. This does not rule out its role as a microscopic local building block; extending it to a macroscopic universe requires a new, controlled coarse-graining and causal metric construction.
+
+\section{Reproduction and next dependency}
+
+Execute \texttt{python certify\_cosmology.py}. The certificate uses exhaustive integer enumeration, checks switch connectivity and symmetry, and encloses the algebraic volume and scale ratios by rational root bisection and directed decimal rounding. The canonical Hamiltonian, orbit gap and inverse-gap diagnostic are recovered inputs from equations (2256)--(2258), B07.1938--49, F008.21--24, TNDS4.103 and OCWS.41--49, together with \emph{This From That: Quantum Vacuum, Spectral Geometry and the Emergence of Cosmological Dynamics} (December 29, 2026). The numerical redshift comparison uses NASA, \href{https://science.nasa.gov/blogs/webb/2024/05/30/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy/}{Webb galaxy observation, May 30, 2024}.
+
+The exact finite evolution and spectral diagnostic share the same microscopic origin. The next independent obligation is to reconstruct the kinetic principal symbols of propagating scalar, spinor and gravitational modes in a refinement family and show a common Lorentzian cone, with a physical clock and calibrated spatial volume. Distinct matter, gauge and gravitational interactions need not be identified as one interaction. They must couple consistently to the reconstructed geometry. None of these continuum obligations is silently replaced by a homogeneous metric ansatz.
+\end{document}

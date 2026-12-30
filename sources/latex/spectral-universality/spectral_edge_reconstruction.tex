@@ -1,0 +1,700 @@
+\documentclass[11pt,oneside]{article}
+
+% ---------- Page and typography ----------
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{setspace}
+\setstretch{1.12}
+\usepackage{parskip}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+
+% ---------- Mathematics ----------
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage{bm}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\Ran}{Ran}
+\DeclareMathOperator{\Ker}{Ker}
+\DeclareMathOperator{\esssup}{ess\ sup}
+\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\Hzero}{\mathcal H_0}
+\newcommand{\Dinf}{\mathcal D_\infty}
+\newcommand{\E}{\mathsf E_K}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\mN}{m_n}
+\newcommand{\DeltaK}{\Delta(K)}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+
+% ---------- Tables, graphics, links ----------
+\usepackage{booktabs,tabularx,array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\definecolor{navy}{RGB}{25,48,80}
+\definecolor{teal}{RGB}{28,112,112}
+\definecolor{muted}{RGB}{85,96,110}
+\hypersetup{colorlinks=true,linkcolor=navy,citecolor=teal,urlcolor=teal,
+  pdftitle={Spectral-Edge Reconstruction from Inverse Moments and Euclidean Correlations},
+  pdfauthor={Mathematical research note},
+  pdfsubject={Spectral theorem, inverse moments, spectral gaps, Euclidean correlations}}
+
+% ---------- Theorem environments ----------
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\crefname{definition}{definition}{definitions}
+\Crefname{definition}{Definition}{Definitions}
+\crefname{assumption}{assumption}{assumptions}
+\Crefname{assumption}{Assumption}{Assumptions}
+
+% ---------- Header/footer ----------
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\color{muted}Spectral-edge reconstruction}
+\rhead{\small\color{muted}Inverse moments and correlations}
+\cfoot{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{\vspace{-1.1cm}\textcolor{navy}{\Huge Spectral-Edge Reconstruction}\\[5pt]
+  \Large From Inverse Spectral Moments to Euclidean Vacuum Correlations\\[8pt]
+  \normalsize A self-contained derivation of statewise thresholds, dense-probe reconstruction, and uniform gap criteria}
+\author{Mathematical research note}
+\date{30 December 2026}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+
+\begin{abstract}
+Let $K$ be a nonnegative self-adjoint operator with a nontrivial kernel, interpreted as a Hamiltonian after subtraction of its ground-state energy. For a state orthogonal to the kernel, its spectral measure defines inverse moments
+\[
+  m_n(f)=\int_{(0,\infty)} E^{-n}\,\dd\nu_f(E).
+\]
+This note derives three related statements. First, the $n$th roots of the normalized inverse moments recover the reciprocal of the lowest spectral energy seen by the state. Second, log-convexity of the moment sequence implies that consecutive moment ratios converge monotonically to the same reciprocal threshold. Third, a dense family of probes reconstructs the global spectral gap. The result is then rewritten in terms of Euclidean correlation functions, yielding an exact correlation-moment characterization and an all-probes/all-orders criterion equivalent to a positive operator gap.
+
+The proofs use the spectral theorem, the $L^p$-to-$L^\infty$ norm limit, Cauchy--Schwarz, and Tonelli's theorem. The theorem is therefore a rigorous reformulation and synthesis of standard functional-analytic facts, not a claim that these underlying facts are new. A finite-moment obstruction and an exactly solvable two-level example clarify both the power and the limitations of the construction.
+\end{abstract}
+
+\textbf{Keywords:} spectral gap; positive self-adjoint operator; inverse moments; spectral measure; Euclidean correlation; log-convexity; moment ratios; Yang--Mills.
+
+\tableofcontents
+\newpage
+
+\section{Purpose and status of the result}
+
+A common way to identify an energy threshold is to inspect the large-Euclidean-time decay of a correlation function. The construction developed here gives a complementary route: integrate the Euclidean correlation against increasing powers of time, convert those integrals into inverse moments of the spectral measure, and recover the lower edge of the spectrum from the large-order behavior of the moments.
+
+The central statement is elementary once the correct spectral measure is identified. If $x=E^{-1}$, then inverse spectral moments are ordinary positive moments of $x$. The $L^p$ norm of a positive random variable converges to its essential supremum as $p\to\infty$. The reciprocal variable therefore converts the bottom of the energy support into the top of the support of $x$.
+
+A second route uses the log-convexity of positive moment sequences. Consecutive ratios are monotone and converge to the same support endpoint. This yields finite-order upper estimates of the statewise threshold. A dense family of states is then required to ensure that no low-energy spectral sector is invisible to every probe.
+
+\begin{remark}[Naming and novelty]
+The term \emph{Spectral-Edge Reconstruction Theorem} is used as a convenient label in this note. It is not a priority claim. The statewise root limit is a direct application of the standard $L^p$ norm limit; the ratio limit follows from log-convexity; and the global statement follows from density and the spectral theorem. Any claim of publication-level novelty would require a separate comparison with the literature. The purpose here is to state the implications precisely, expose all hypotheses, and provide a form that can be tested in concrete Hamiltonian models.
+\end{remark}
+
+\section{Standing assumptions and spectral measures}
+
+\begin{assumption}[Hamiltonian and vacuum sector]\label{ass:standing}
+Let $\HH$ be a complex Hilbert space and let $K$ be a nonnegative self-adjoint operator on $\HH$. Assume
+\[
+  K\geq 0,\qquad \Ker K\neq\{0\},\qquad
+  \Hzero:=(\Ker K)^\perp\neq\{0\}.
+\]
+Let $P=\mathbf 1_{\{0\}}(K)$ be the orthogonal projection onto $\Ker K$. The subspace $\Hzero=(I-P)\HH$ reduces $K$. Denote by $K_0$ the self-adjoint restriction of $K$ to $\Hzero$.
+\end{assumption}
+
+The global spectral edge above the zero-energy sector is
+\begin{equation}\label{eq:global-gap}
+  \DeltaK:=\inf\sigma(K_0)\in[0,\infty).
+\end{equation}
+We use the word \emph{gap} for this lower spectral edge. A strictly positive gap means $\DeltaK>0$. The value $\DeltaK=0$ is allowed and corresponds to the absence of a positive spectral lower bound on the vacuum-orthogonal subspace.
+
+Let $\E(B)=\mathbf 1_B(K_0)$ be the spectral projection-valued measure of $K_0$ on $\Hzero$, understood through the standard Borel functional calculus for self-adjoint operators; see, for example, Reed--Simon and Kato \cite{ReedSimon,Kato}. For $f\in\Hzero$, define its positive spectral measure
+\begin{equation}\label{eq:spectral-measure}
+  \nu_f(B):=\ip{f}{\E(B)f},\qquad B\subset(0,\infty)\text{ Borel}.
+\end{equation}
+It is a finite positive measure with total mass
+\[
+  \nu_f((0,\infty))=\|f\|^2.
+\]
+For nonzero $f$, define the lowest energy visible to that state by
+\begin{equation}\label{eq:state-edge}
+  \Delta_f:=\inf\supp\nu_f.
+\end{equation}
+By construction,
+\begin{equation}\label{eq:edge-order}
+  \DeltaK\leq\Delta_f.
+\end{equation}
+The inequality can be strict: a particular state may fail to couple to the lowest-energy spectral sector.
+
+\begin{definition}[Inverse spectral moments]\label{def:inverse-moments}
+For $f\in\Hzero\setminus\{0\}$ and integers $n\geq0$, define the extended inverse moments
+\begin{equation}\label{eq:inverse-moments}
+  m_n(f):=\int_{(0,\infty)} E^{-n}\,\dd\nu_f(E),
+  \qquad m_0(f)=\|f\|^2.
+\end{equation}
+The value $+\infty$ is permitted when the integral diverges.
+\end{definition}
+
+\begin{remark}[Operator meaning]
+Whenever the integral is finite, the spectral theorem gives
+\[
+  m_n(f)=\|K_0^{-n/2}f\|^2,
+\]
+where the inverse fractional power is understood through the spectral functional calculus and its natural domain. In particular, inverse moments measure how strongly a state samples low energies: spectral weight near $E=0$ is amplified by the factor $E^{-n}$.
+\end{remark}
+
+\section{A dense domain on which every inverse moment is finite}
+
+For ratio limits it is convenient to work on a dense set where no inverse moment diverges.
+
+\begin{definition}[Spectrally truncated dense domain]\label{def:dense-domain}
+Set
+\begin{equation}\label{eq:dense-domain}
+  \Dinf:=\bigcup_{N=1}^{\infty}\Ran\mathbf 1_{[1/N,\infty)}(K_0).
+\end{equation}
+\end{definition}
+
+\begin{lemma}[Density and finiteness]\label{lem:dense}
+The set $\Dinf$ is norm-dense in $\Hzero$. Every $f\in\Dinf$ has finite inverse moments of every nonnegative integer order.
+\end{lemma}
+
+\begin{proof}
+Write $E_N=\mathbf 1_{[1/N,\infty)}(K_0)$. The projections $E_N$ increase strongly to $\mathbf 1_{(0,\infty)}(K_0)=I_{\Hzero}$ as $N\to\infty$, because $K_0$ has no kernel on $\Hzero$. Thus, for every $g\in\Hzero$, $E_Ng\to g$ in norm. This proves density.
+
+If $f\in\Ran E_N$, its spectral measure is supported in $[1/N,\infty)$. Hence, for each $n\geq0$,
+\[
+  m_n(f)\leq N^n\|f\|^2<\infty.
+\]
+\end{proof}
+
+\section{Statewise reconstruction from inverse-moment growth}
+
+The first theorem identifies the lower edge of the spectral measure of a single state.
+
+\begin{theorem}[Statewise inverse-moment root limit]\label{thm:root}
+Let $f\in\Hzero\setminus\{0\}$ and let $\Delta_f$ be given by \cref{eq:state-edge}. Then, in the extended sense,
+\begin{equation}\label{eq:root-limit}
+  \boxed{\lim_{n\to\infty}
+  \left(\frac{m_n(f)}{\|f\|^2}\right)^{1/n}
+  =\frac{1}{\Delta_f}.}
+\end{equation}
+The convention is $1/0=+\infty$. If $\Delta_f>0$, all inverse moments are finite and the limit is finite.
+\end{theorem}
+
+\begin{proof}
+Normalize the spectral measure by its total mass:
+\[
+  \widehat\nu_f(B)=\frac{\nu_f(B)}{\|f\|^2}.
+\]
+It is a probability measure. Let $T:(0,\infty)\to(0,\infty)$ be $T(E)=E^{-1}$, and let $\rho_f=T_\#\widehat\nu_f$ be the push-forward measure. If $X(x)=x$ denotes the coordinate function on this probability space, then
+\begin{equation}\label{eq:pushforward-moments}
+  \int_0^\infty x^n\,\dd\rho_f(x)
+  =\frac{m_n(f)}{\|f\|^2}.
+\end{equation}
+
+The support transformation $E\mapsto E^{-1}$ reverses the order of the positive half-line. Consequently,
+\begin{equation}\label{eq:essential-sup}
+  \esssup_{\rho_f}X
+  =\sup\supp\rho_f
+  =\frac{1}{\inf\supp\nu_f}
+  =\frac{1}{\Delta_f},
+\end{equation}
+with the value $+\infty$ allowed.
+
+For completeness, the required $L^p$ limit can be seen directly. If $M=\esssup X<\infty$, then $\|X\|_{L^p}\leq M$. For every $a<M$, the set $A_a=\{X>a\}$ has positive measure, and therefore
+\[
+  \|X\|_{L^p}\geq a\,\rho_f(A_a)^{1/p}\longrightarrow a.
+\]
+Letting $a\uparrow M$ gives $\lim_{p\to\infty}\|X\|_{L^p}=M$. If $M=\infty$, the same lower bound holds for every finite $a$, so the limit is infinite. Applying this result at integer $p=n$ and using \cref{eq:pushforward-moments} proves \cref{eq:root-limit}.
+\end{proof}
+
+\begin{remark}[No isolated eigenvalue is required]
+The proof uses the support of the spectral measure, not an eigenvector at its lower edge. Thus $\Delta_f$ may be a continuous spectral threshold with no atom at $E=\Delta_f$. The result also covers a state with $\Delta_f=0$, in which case the inverse-moment roots diverge in the extended sense.
+\end{remark}
+
+\section{Consecutive moment ratios and monotone bounds}
+
+The same statewise edge can be obtained from consecutive inverse moments. This formulation gives a monotone sequence at finite order.
+
+\begin{lemma}[Log-convexity of inverse moments]\label{lem:logconvex}
+For every $f\in\Dinf\setminus\{0\}$ and every integer $n\geq1$,
+\begin{equation}\label{eq:logconvex}
+  m_n(f)^2\leq m_{n-1}(f)m_{n+1}(f).
+\end{equation}
+Equivalently, the ratios
+\begin{equation}\label{eq:ratio-r}
+  r_n(f):=\frac{m_{n+1}(f)}{m_n(f)},\qquad n\geq0,
+\end{equation}
+form a nondecreasing sequence.
+\end{lemma}
+
+\begin{proof}
+Apply Cauchy--Schwarz in $L^2(\nu_f)$ to the functions $E^{-(n-1)/2}$ and $E^{-(n+1)/2}$:
+\[
+\begin{aligned}
+  m_n(f)^2
+  &=\left(\int E^{-(n-1)/2}E^{-(n+1)/2}\,\dd\nu_f(E)\right)^2\\
+  &\leq\left(\int E^{-(n-1)}\,\dd\nu_f(E)\right)
+       \left(\int E^{-(n+1)}\,\dd\nu_f(E)\right)\\
+  &=m_{n-1}(f)m_{n+1}(f).
+\end{aligned}
+\]
+All integrals are finite by \cref{lem:dense}. Dividing by the positive quantity $m_n(f)m_{n+1}(f)$ gives $r_{n-1}(f)\leq r_n(f)$.
+\end{proof}
+
+\begin{theorem}[Consecutive-ratio limit]\label{thm:ratio}
+For every $f\in\Dinf\setminus\{0\}$,
+\begin{equation}\label{eq:ratio-limit}
+  \boxed{\lim_{n\to\infty}\frac{m_{n+1}(f)}{m_n(f)}
+  =\frac{1}{\Delta_f}.}
+\end{equation}
+Equivalently, the sequence
+\begin{equation}\label{eq:upper-edge-sequence}
+  U_n(f):=\frac{m_n(f)}{m_{n+1}(f)},\qquad n\geq0,
+\end{equation}
+is nonincreasing and satisfies
+\begin{equation}\label{eq:upper-edge-limit}
+  U_n(f)\downarrow\Delta_f.
+\end{equation}
+In particular, every finite-order ratio is an upper bound on the statewise threshold: $U_n(f)\geq\Delta_f$.
+\end{theorem}
+
+\begin{proof}
+By \cref{thm:root},
+\[
+  a_n:=\left(\frac{m_n(f)}{m_0(f)}\right)^{1/n}
+  \longrightarrow \frac{1}{\Delta_f}.
+\]
+For $n\geq1$, telescoping gives
+\begin{equation}\label{eq:geometric-mean-ratios}
+  a_n=\left(\prod_{k=0}^{n-1}r_k(f)\right)^{1/n}.
+\end{equation}
+By \cref{lem:logconvex}, $r_k(f)$ is nondecreasing. A nondecreasing positive sequence and its geometric means have the same extended limit: if $r_k\to R<\infty$, the geometric means are eventually bounded above by $R$ and bounded below by $(R-\varepsilon)$ up to a factor tending to one; if $r_k\to\infty$, then for every $M>0$ all sufficiently late terms exceed $M$, forcing the geometric means to diverge. Thus $\lim r_n=\lim a_n=1/\Delta_f$. Taking reciprocals proves \cref{eq:upper-edge-limit}.
+\end{proof}
+
+\begin{remark}[Direction of the finite-order bound]
+The ratio $U_n(f)=m_n/m_{n+1}$ approaches $\Delta_f$ from above. Since $\Delta_f\geq\DeltaK$, every $U_n(f)$ is also an upper bound on the global gap. A finite-order ratio by itself is therefore not a lower-bound certificate for a positive gap.
+\end{remark}
+
+\section{Reconstruction of the global gap from a dense family}
+
+A single state can miss low-energy sectors because of symmetries, selection rules, or simply because its spectral measure has no support there. Density removes this blind spot.
+
+\begin{theorem}[Dense-probe spectral-edge reconstruction]\label{thm:dense-reconstruction}
+Under \cref{ass:standing},
+\begin{equation}\label{eq:inf-state-edge}
+  \boxed{\DeltaK=\inf_{f\in\Dinf\setminus\{0\}}\Delta_f.}
+\end{equation}
+Consequently,
+\begin{align}
+  \boxed{\DeltaK
+  =\inf_{f\in\Dinf\setminus\{0\}}
+    \lim_{n\to\infty}\frac{m_n(f)}{m_{n+1}(f)}}
+  \label{eq:global-limit-formula}\\[4pt]
+  \boxed{\DeltaK
+  =\inf_{f\in\Dinf\setminus\{0\}}\inf_{n\geq1}
+    \frac{m_n(f)}{m_{n+1}(f)}.}
+  \label{eq:global-finite-ratio}
+\end{align}
+Equivalently,
+\begin{equation}\label{eq:global-root-formula}
+  \boxed{\DeltaK=
+  \left[
+  \sup_{f\in\Dinf\setminus\{0\}}
+  \lim_{n\to\infty}
+  \left(\frac{m_n(f)}{\|f\|^2}\right)^{1/n}
+  \right]^{-1},}
+\end{equation}
+where $1/(+\infty)=0$.
+\end{theorem}
+
+\begin{proof}
+For every nonzero $f\in\Dinf$, its spectral measure is supported in $\sigma(K_0)$, so $\Delta_f\geq\DeltaK$. This proves
+\[
+  \inf_{f\in\Dinf\setminus\{0\}}\Delta_f\geq\DeltaK.
+\]
+
+For the reverse inequality, fix $\varepsilon>0$. By the definition of $\DeltaK=\inf\sigma(K_0)$, the spectral projection
+\[
+  Q_\varepsilon:=\mathbf 1_{[\DeltaK,\DeltaK+\varepsilon]}(K_0)
+\]
+is nonzero. (When $\DeltaK=0$, this interval is understood as an interval in the spectrum of $K_0$; the zero-energy kernel has already been removed.) Since $\Dinf$ is dense, it cannot be contained in the proper closed subspace $\Ker Q_\varepsilon$. Hence there exists $f_\varepsilon\in\Dinf$ with $Q_\varepsilon f_\varepsilon\neq0$. Its spectral measure has positive mass in $[\DeltaK,\DeltaK+\varepsilon]$, so
+\[
+  \Delta_{f_\varepsilon}\leq\DeltaK+\varepsilon.
+\]
+Therefore
+\[
+  \inf_{f\in\Dinf\setminus\{0\}}\Delta_f
+  \leq\DeltaK+\varepsilon.
+\]
+Letting $\varepsilon\downarrow0$ proves \cref{eq:inf-state-edge}.
+
+The limit formula \cref{eq:global-limit-formula} follows from \cref{thm:ratio}. For each fixed $f$, the sequence $m_n(f)/m_{n+1}(f)$ decreases to $\Delta_f$, so taking the infimum over $n$ and then over $f$ gives \cref{eq:global-finite-ratio}. Finally, \cref{thm:root} and \cref{eq:inf-state-edge} yield the reciprocal-supremum formula \cref{eq:global-root-formula}.
+\end{proof}
+
+\begin{corollary}[An exact all-probes/all-orders gap criterion]\label{cor:gap-criterion}
+For any fixed $m>0$, the following statements are equivalent:
+\begin{enumerate}
+  \item $K\geq m(I-P)$ in the sense of quadratic forms, equivalently $\DeltaK\geq m$;
+  \item for every nonzero $f\in\Dinf$ and every integer $n\geq1$,
+  \begin{equation}\label{eq:moment-inequality}
+    \boxed{m_{n+1}(f)\leq\frac{1}{m}\,m_n(f).}
+  \end{equation}
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+If $\DeltaK\geq m$, then $\Delta_f\geq m$ for every $f\in\Dinf$. By \cref{thm:ratio},
+\[
+  r_n(f)\leq\lim_{k\to\infty}r_k(f)
+  =\frac{1}{\Delta_f}\leq\frac{1}{m},
+\]
+which is \cref{eq:moment-inequality}.
+
+Conversely, suppose \cref{eq:moment-inequality} holds for every $f$ and $n$. Taking $n\to\infty$ and using \cref{thm:ratio} gives $1/\Delta_f\leq1/m$, hence $\Delta_f\geq m$. Taking the infimum over the dense probe family and applying \cref{thm:dense-reconstruction} gives $\DeltaK\geq m$. The spectral theorem then yields the quadratic-form inequality $K\geq m(I-P)$.
+\end{proof}
+
+\begin{remark}[What makes the criterion difficult]
+The equivalence is exact, but it is an infinite uniform statement: it must hold for every vector in a dense domain and every moment order. Verifying finitely many vectors or finitely many moments cannot establish it without additional estimates that control the omitted probes and orders. The criterion reformulates the gap problem; it does not by itself prove a gap.
+\end{remark}
+
+\section{Euclidean correlations and time-moment formulae}
+
+The inverse moments can be written directly as integrals of Euclidean-time correlations.
+
+\begin{definition}[Euclidean correlation of a probe]\label{def:correlation}
+For $f\in\Dinf$, define
+\begin{equation}\label{eq:correlation}
+  C_f(t):=\ip{f}{e^{-tK_0/\hbar}f},\qquad t\geq0,
+\end{equation}
+and, for integer $n\geq1$, define its time moments
+\begin{equation}\label{eq:time-moment}
+  I_{n-1}(f):=\int_0^\infty t^{n-1}C_f(t)\,\dd t.
+\end{equation}
+\end{definition}
+
+\begin{lemma}[Correlation-moment identity]\label{lem:correlation-moments}
+For every $f\in\Dinf\setminus\{0\}$ and integer $n\geq1$,
+\begin{equation}\label{eq:correlation-moment-identity}
+  \boxed{I_{n-1}(f)=\Gamma(n)\hbar^n m_n(f).}
+\end{equation}
+In particular, all the integrals $I_{n-1}(f)$ are finite and strictly positive.
+\end{lemma}
+
+\begin{proof}
+The spectral theorem gives
+\[
+  C_f(t)=\int_{(0,\infty)}e^{-tE/\hbar}\,\dd\nu_f(E).
+\]
+The integrand is nonnegative, so Tonelli's theorem permits interchange of the $t$ and $E$ integrals:
+\begin{align*}
+  I_{n-1}(f)
+  &=\int_{(0,\infty)}
+    \left(\int_0^\infty t^{n-1}e^{-tE/\hbar}\,\dd t\right)
+    \dd\nu_f(E)\\
+  &=\int_{(0,\infty)}\Gamma(n)\left(\frac{\hbar}{E}\right)^n
+    \dd\nu_f(E)\\
+  &=\Gamma(n)\hbar^n m_n(f),
+\end{align*}
+where the inner integral is the Gamma integral. Finiteness follows from \cref{lem:dense}; strict positivity follows because $f\neq0$ and $e^{-tK_0/\hbar}$ is strictly positive on the spectral support.
+\end{proof}
+
+\begin{theorem}[Euclidean time-moment reconstruction]\label{thm:euclidean}
+For every $f\in\Dinf\setminus\{0\}$,
+\begin{equation}\label{eq:euclidean-state-edge}
+  \boxed{
+  \Delta_f=\lim_{n\to\infty}
+  \hbar n\,
+  \frac{I_{n-1}(f)}{I_n(f)}.}
+\end{equation}
+Consequently, the global gap has the exact representation
+\begin{equation}\label{eq:euclidean-global}
+  \boxed{
+  \DeltaK=
+  \inf_{f\in\Dinf\setminus\{0\}}\inf_{n\geq1}
+  \hbar n\,\frac{I_{n-1}(f)}{I_n(f)}.}
+\end{equation}
+For each fixed $f$, the sequence $\hbar n I_{n-1}(f)/I_n(f)$ is nonincreasing in $n$ and converges to $\Delta_f$.
+\end{theorem}
+
+\begin{proof}
+By \cref{lem:correlation-moments},
+\[
+  \frac{m_n(f)}{m_{n+1}(f)}
+  =\frac{I_{n-1}(f)/(\Gamma(n)\hbar^n)}
+         {I_n(f)/(\Gamma(n+1)\hbar^{n+1})}
+  =\hbar n\frac{I_{n-1}(f)}{I_n(f)}.
+\]
+Now apply \cref{thm:ratio,thm:dense-reconstruction}. The monotonicity follows from \cref{thm:ratio}.
+\end{proof}
+
+\begin{corollary}[Correlation inequality equivalent to a gap]\label{cor:correlation-gap}
+For $m>0$, the operator inequality $K\geq m(I-P)$ is equivalent to
+\begin{equation}\label{eq:correlation-gap-criterion}
+  \boxed{
+  I_n(f)\leq\frac{n\hbar}{m}I_{n-1}(f)
+  \quad\text{for every }f\in\Dinf\setminus\{0\},\ n\geq1.}
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Substitute the correlation-moment identity into the equivalent moment criterion in \cref{cor:gap-criterion}. Equivalently, divide both sides by the positive time moments and use \cref{eq:euclidean-state-edge}.
+\end{proof}
+
+\subsection{Connection with large-time exponential decay}
+
+The same statewise threshold is also the exponential decay rate of the normalized Euclidean correlation.
+
+\begin{proposition}[Large-time decay rate]\label{prop:long-time}
+For $f\in\Hzero\setminus\{0\}$, set $c_f(t)=C_f(t)/\|f\|^2$. Then
+\begin{equation}\label{eq:long-time-decay}
+  \boxed{
+  \Delta_f=-\hbar\lim_{t\to\infty}\frac{1}{t}\log c_f(t).}
+\end{equation}
+This holds whether or not the spectral edge is an eigenvalue.
+\end{proposition}
+
+\begin{proof}
+The spectral representation is
+\[
+  c_f(t)=\frac{1}{\|f\|^2}\int e^{-tE/\hbar}\,\dd\nu_f(E).
+\]
+Since the support lies in $[\Delta_f,\infty)$,
+\[
+  c_f(t)\leq e^{-t\Delta_f/\hbar}.
+\]
+For every $\varepsilon>0$, the definition of support implies
+\[
+  a_\varepsilon:=\frac{\nu_f([\Delta_f,\Delta_f+\varepsilon])}{\|f\|^2}>0.
+\]
+Thus
+\[
+  c_f(t)\geq a_\varepsilon e^{-t(\Delta_f+\varepsilon)/\hbar}.
+\]
+Taking $-\hbar t^{-1}\log$ of these inequalities and letting $t\to\infty$ bounds the lower and upper limits between $\Delta_f$ and $\Delta_f+\varepsilon$. Sending $\varepsilon\downarrow0$ proves the result.
+\end{proof}
+
+\begin{remark}[Two complementary spectral filters]
+Large-time decay emphasizes the smallest energy through the exponential factor $e^{-tE/\hbar}$. High-order time moments emphasize large $t$ through the polynomial weight $t^{n-1}$; their ratio has the same limiting threshold. In spectral space, the latter procedure is exactly the inverse-moment weighting $E^{-n}$.
+\end{remark}
+
+\section{Vacuum observables and the density requirement}
+
+Suppose a normalized vacuum vector $\Omega$ belongs to $\Ker K$. If the kernel is one-dimensional, then $P=|\Omega\rangle\langle\Omega|$. For an observable $O$ for which $O\Omega$ is defined, the vacuum-orthogonal probe is
+\begin{equation}\label{eq:observable-probe}
+  f_O=(I-P)O\Omega.
+\end{equation}
+For a unique vacuum this is the usual centered state,
+\[
+  f_O=(O-\langle\Omega,O\Omega\rangle I)\Omega.
+\]
+Its Euclidean correlation is
+\begin{equation}\label{eq:observable-correlation}
+  C_O(t)=\ip{f_O}{e^{-tK/\hbar}f_O}
+  =\ip{\Omega}{O^\dagger(I-P)e^{-tK/\hbar}(I-P)O\Omega}.
+\end{equation}
+
+If the vacuum sector is degenerate, subtracting only the expectation value of $O$ need not remove every zero-energy component. The projection $(I-P)$ in \cref{eq:observable-probe,eq:observable-correlation} is the correct general expression.
+
+There are two separate conditions for reconstructing the global gap from physical observables:
+\begin{enumerate}
+  \item the vacuum-orthogonal vectors generated by the allowed observables must be norm-dense in $\Hzero$;
+  \item the probes used in the inverse-moment ratio formula must have finite inverse moments of all orders, for example by belonging to $\Dinf$.
+\end{enumerate}
+If the allowed observable family is not dense, the construction recovers only the lowest energy visible to that family. If an observable-generated state does not have the required inverse-moment finiteness, its correlation moments may diverge and the ratio formula cannot be applied to it without a separate regularization or domain argument.
+
+\section{Why finitely many moments cannot generally certify a gap}
+
+The all-orders condition in \cref{cor:gap-criterion} is not a cosmetic strengthening. A finite list of inverse moments does not, in general, determine whether the spectral support stays a positive distance from zero. This is closely related to the classical moment problem, in which support information and uniqueness require care; see Akhiezer \cite{Akhiezer}.
+
+\begin{proposition}[Finite-moment obstruction]\label{prop:finite-obstruction}
+Fix an integer $r\geq0$. There exist distinct positive energies $E_1,\ldots,E_{r+1}$ and positive weights $w_1,\ldots,w_{r+1}$ such that, for every sufficiently small $\varepsilon>0$, one can construct a positive measure with spectral support reaching $\varepsilon$ while preserving exactly the moments of orders $0,1,\ldots,r$ of the original measure.
+\end{proposition}
+
+\begin{proof}
+Start with
+\[
+  \nu_0=\sum_{i=1}^{r+1}w_i\delta_{E_i},
+  \qquad w_i>0,
+\]
+where the $E_i$ are pairwise distinct and $\varepsilon<\min_i E_i$. Consider the $(r+1)\times(r+1)$ matrix
+\[
+  V_{ji}=E_i^{-j},\qquad 0\leq j\leq r,\quad 1\leq i\leq r+1.
+\]
+This is a Vandermonde matrix in the distinct numbers $E_i^{-1}$ and is therefore invertible. Hence there is a unique vector $a(\varepsilon)=(a_i(\varepsilon))$ satisfying
+\begin{equation}\label{eq:vandermonde-system}
+  \sum_{i=1}^{r+1}a_i(\varepsilon)E_i^{-j}
+  =-\varepsilon^{-j},\qquad j=0,1,\ldots,r.
+\end{equation}
+
+Choose $\alpha>0$ sufficiently small that
+$w_i+\alpha a_i(\varepsilon)>0$ for every $i$; this is always possible because the original weights are strictly positive and the vector $a(\varepsilon)$ is finite for each fixed $\varepsilon$. Define
+\begin{equation}\label{eq:perturbed-measure}
+  \nu_{\varepsilon,\alpha}
+  =\sum_{i=1}^{r+1}
+    (w_i+\alpha a_i(\varepsilon))\delta_{E_i}
+    +\alpha\delta_\varepsilon.
+\end{equation}
+For $j=0,\ldots,r$, its $j$th inverse moment is
+\begin{align*}
+  \int E^{-j}\,\dd\nu_{\varepsilon,\alpha}(E)
+  &=\sum_{i=1}^{r+1}w_iE_i^{-j}
+    +\alpha\left(\sum_{i=1}^{r+1}a_i(\varepsilon)E_i^{-j}
+    +\varepsilon^{-j}\right)\\
+  &=\sum_{i=1}^{r+1}w_iE_i^{-j},
+\end{align*}
+where the last equality is \cref{eq:vandermonde-system}. Thus all moments through order $r$, including total mass at $j=0$, are unchanged. But the new measure has positive mass at $E=\varepsilon$, so its lower support edge is $\varepsilon$. Since $\varepsilon$ can be arbitrarily small, the finite moment data do not impose a positive lower bound on the support edge in this general class.
+\end{proof}
+
+\begin{remark}[Scope of the obstruction]
+The proposition is a nonuniqueness construction for a broad class of positive measures. It does not say that every additional model constraint is useless. Structural information such as a known finite-dimensional support, exact recurrences, analyticity, locality, or a priori operator bounds may make finite data more informative. Such information must be stated and proved rather than silently assumed.
+\end{remark}
+
+\section{Exactly solvable two-level example}
+
+Consider the positive measure
+\begin{equation}\label{eq:two-level-measure}
+  \dd\nu(E)=\frac14\delta(E-2)+\frac34\delta(E-5).
+\end{equation}
+Its statewise lower edge is exactly $\Delta_f=2$. The inverse moments are
+\begin{equation}\label{eq:two-level-moments}
+  m_n=\frac14\,2^{-n}+\frac34\,5^{-n}.
+\end{equation}
+The first moments and finite-order estimates are:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}rcc@{}}
+\toprule
+$n$ & $m_n$ & $U_n=m_n/m_{n+1}$ \\
+\midrule
+1 & $11/40=0.275000$ & $110/37\approx2.972973$ \\
+2 & $37/400=0.092500$ & $370/149\approx2.483221$ \\
+3 & $149/4000=0.037250$ & $1490/673\approx2.213967$ \\
+4 & $673/40000=0.016825$ & $6730/3221\approx2.089413$ \\
+5 & $3221/400000=0.0080525$ & $32210/15817\approx2.036417$ \\
+6 & $15817/4000000=0.00395425$ & $158170/78509\approx2.014673$ \\
+7 & $78509/40000000=0.001962725$ & $785090/391393\approx2.005887$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The estimates decrease monotonically toward the exact threshold $2$. The convergence is controlled by the ratio of the subleading and leading inverse-energy contributions:
+\[
+  m_n=\frac14\,2^{-n}
+  \left[1+3\left(\frac25\right)^n\right],
+\]
+so
+\[
+  U_n
+  =2\,\frac{1+3(2/5)^n}{1+3(2/5)^{n+1}}
+  \downarrow 2.
+\]
+This example verifies the theorem exactly and illustrates why low-order estimates can be conservative when the spectral weight at the lower edge is small.
+
+\section{Application to interacting gauge Hamiltonians: what the theorem does and does not do}
+
+The result can be applied to a family of physical Hamiltonians, including finite-volume gauge-theory Hamiltonians, provided the Hilbert space, vacuum sector, and energy normalization are specified.
+
+Let $K_{g,L}$ denote a nonnegative, ground-state-subtracted Hamiltonian on the physical Hilbert space at coupling $g$ and spatial size $L$. Let $P_{g,L}$ project onto its vacuum sector, and let $\mathcal D_{\infty;g,L}$ be the corresponding spectrally truncated dense domain. Define
+\[
+  m_n^{(g,L)}(f)
+  =\int_{(0,\infty)}E^{-n}\,\dd\nu_f^{(g,L)}(E).
+\]
+
+A sufficient-and-necessary condition for a uniform positive gap $m_*>0$ in the chosen physical energy units is
+\begin{equation}\label{eq:uniform-gap-target}
+  \boxed{
+  m_{n+1}^{(g,L)}(f)
+  \leq\frac{1}{m_*}m_n^{(g,L)}(f)
+  \quad\text{for all }(g,L),\ f\in\mathcal D_{\infty;g,L}\setminus\{0\},\ n\geq1.}
+\end{equation}
+If this inequality is proved uniformly along the required thermodynamic and continuum trajectory, then
+\[
+  K_{g,L}\geq m_*(I-P_{g,L})
+\]
+throughout that family. In correlation language, the same condition is
+\[
+  I_n^{(g,L)}(f)\leq\frac{n\hbar}{m_*}I_{n-1}^{(g,L)}(f)
+\]
+for every admissible probe and every $n\geq1$.
+
+This gives a precise target for a Yang--Mills application, but it does not establish the Yang--Mills mass gap. A complete application must still provide:
+\begin{enumerate}
+  \item a rigorously defined physical Hilbert space and self-adjoint Hamiltonian at each regulator and volume;
+  \item a dense family of admissible gauge-invariant probes, with the required inverse-moment domain control;
+  \item estimates uniform in the volume and along the coupling/continuum trajectory, with energy units normalized consistently;
+  \item a valid construction of the continuum theory and proof that the uniform lower bound survives the limit.
+\end{enumerate}
+Finite-plaquette estimates or finite-dimensional diagonalizations do not supply these uniform bounds by themselves. The theorem recasts the desired result as an infinite family of correlation or inverse-moment inequalities; the difficult work is proving those inequalities from the interacting gauge dynamics.
+
+\section{Limitations, interpretation, and next mathematical tasks}
+
+The derivation establishes an exact identity, not an automatic computational shortcut. Several limitations should remain explicit.
+
+\begin{enumerate}
+  \item \textbf{Dense probes are essential.} A single correlation reconstructs only the bottom of the spectral support to which that probe couples. The global gap requires a dense family in the vacuum-orthogonal Hilbert space.
+  \item \textbf{All orders are essential without further structure.} The finite-moment obstruction shows why a finite truncation cannot generally certify a positive lower edge.
+  \item \textbf{Uniformity is the hard part.} In an interacting field theory, the number of degrees of freedom, volume, regulator, and coupling vary. The inequalities must be controlled uniformly in the relevant limits.
+  \item \textbf{The theorem is representation-independent.} It applies to any nonnegative self-adjoint operator with a nontrivial kernel and nontrivial orthogonal complement; no gauge-theory or field-theory structure is assumed in the proof.
+  \item \textbf{The correlation formula has domain hypotheses.} For the displayed time-moment identities, the probe must have finite inverse moments of all orders. The dense domain $\Dinf$ is a canonical abstract choice, but its realization by physically accessible observables is a separate issue.
+\end{enumerate}
+
+A productive next step for a concrete model is to identify a natural dense core of gauge-invariant states, derive estimates for $I_n/I_{n-1}$ or $m_{n+1}/m_n$ on that core, and determine whether the constants can be chosen uniformly as the regulator and volume are removed.
+
+\section{Summary of the proved statements}
+
+For convenience, the central results are collected here. Under Assumption~\ref{ass:standing}, with $\Dinf$ as in Definition~\ref{def:dense-domain}:
+\begin{align*}
+  &\textbf{Statewise root limit:}
+  &&\lim_{n\to\infty}\left(\frac{m_n(f)}{\|f\|^2}\right)^{1/n}
+    =\frac{1}{\Delta_f};\\[3pt]
+  &\textbf{Statewise ratio limit:}
+  &&\lim_{n\to\infty}\frac{m_{n+1}(f)}{m_n(f)}
+    =\frac{1}{\Delta_f};\\[3pt]
+  &\textbf{Global reconstruction:}
+  &&\DeltaK=\inf_{f\in\Dinf\setminus\{0\}}\inf_{n\geq1}
+    \frac{m_n(f)}{m_{n+1}(f)};\\[3pt]
+  &\textbf{Euclidean correlation form:}
+  &&\DeltaK=\inf_{f\in\Dinf\setminus\{0\}}\inf_{n\geq1}
+    \hbar n\frac{I_{n-1}(f)}{I_n(f)};\\[3pt]
+  &\textbf{Positive-gap criterion:}
+  &&K\geq m(I-P)\ \Longleftrightarrow\ 
+    m_{n+1}(f)\leq m^{-1}m_n(f)\quad(\forall f\in\Dinf\setminus\{0\},\ n\geq1).
+\end{align*}
+
+The hierarchy therefore contains the exact spectral edge, but only its full state-space and all-orders behavior identifies the global gap without additional model-specific input.
+
+\section*{Acknowledgment of mathematical dependencies}
+The derivation relies on the spectral theorem for self-adjoint operators, the standard convergence of $L^p$ norms to the essential supremum on a finite measure space, Cauchy--Schwarz log-convexity, Tonelli's theorem for nonnegative integrands, and the Gamma integral. The reader should regard the result as a transparent assembly of these established tools into a spectral-gap characterization.
+
+\begin{thebibliography}{9}
+\bibitem{ReedSimon}
+M. Reed and B. Simon,
+\emph{Methods of Modern Mathematical Physics, Vol. I: Functional Analysis},
+revised and enlarged edition, Academic Press, New York, 1980.
+
+\bibitem{Kato}
+T. Kato,
+\emph{Perturbation Theory for Linear Operators},
+2nd edition, Springer-Verlag, Berlin, 1976.
+
+\bibitem{Akhiezer}
+N. I. Akhiezer,
+\emph{The Classical Moment Problem and Some Related Questions in Analysis},
+Oliver and Boyd, Edinburgh, 1965.
+\end{thebibliography}
+
+\end{document}

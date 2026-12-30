@@ -1,0 +1,126 @@
+\documentclass[11pt,letterpaper]{article}
+\ifdefined\pdfmapfile\pdfmapfile{+cm.map}\pdfmapfile{+cmextra.map}\pdfmapfile{+symbols.map}\fi
+\usepackage[margin=0.82in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}\definecolor{teal}{HTML}{126A68}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal,hypertexnames=false}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily THIS FROM THAT}\fancyhead[R]{\small\sffamily TFT-BRIDGE-002}
+\fancyfoot[C]{\thepage}\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\J}{J_{\rm eff}}\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\ket}[1]{\lvert #1\rangle}\newcommand{\bra}[1]{\langle #1\rvert}
+\renewcommand{\theequation}{R.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\begin{document}
+\begin{center}
+{\color{teal}\sffamily TFT-BRIDGE-002 / FIRST RESPONSE CERTIFICATE}\par\vspace{6pt}
+{\huge\bfseries\color{navy}This From That}\par\vspace{6pt}
+{\Large Microscopic Generation of Physical Response}\par
+December 30, 2026
+\end{center}\hrule
+\textbf{Abstract.} The response coefficients of a specified finite model are computable from its transition energies and observable matrix elements. We apply the archived FM.34 / EX.03--06 exchange reduction to gauge-invariant collective spin probes in the identity-spin-transport benchmark. An exactly solvable two-cell cluster gives the staggered susceptibility $16/\J$ per matched orbit, its frequency expansion, noise spectrum, and a nonlinear static correction. An independent exact calculation uses eight spin-half carriers at fixed magnetization, not only the collective-spin representation. A first spectral moment sum rule, together with the established finite singlet energy enclosure, yields a rigorous nonzero lower bound on the averaged local static susceptibility at every one of the five benchmark sizes, including 57,420 orbit sites. The results refer to the second-order Hamiltonian, not to the exact full electronic vacuum without further transfer estimates. No continuum limit or fitted response coefficient is used.
+
+\section{Microscopic definition and spectral reduction}
+We retain FM.01--36, Section 9, EX.03--06 and BR.1--2 of the previous verification cycle. Let $O$ be Hermitian, gauge compatible, dimensionless, and couple a source $f$ of energy units by $H[f]=H-f(t)O$. For a stationary state, first-order unitary perturbation theory gives the causal susceptibility $\chi(t)=\frac{i}{\hbar}\Theta(t)\tr(\rho[O(t),O(0)])$.
+For a simple ground state $\ket0$ with $H\ket0=E_0\ket0$, define
+\[
+\Delta_n=E_n-E_0>0,\quad w_n=|\bra n O\ket0|^2,
+\quad \mu_p=\sum_{n>0}w_n\Delta_n^p.
+\]
+The centered symmetrized noise $N(t)$ and retarded response are determined by the same positive spectral measure:
+\begin{align}
+\chi(t)&=\frac{2}{\hbar}\Theta(t)\sum_{n>0}w_n\sin(\Delta_nt/\hbar),\label{time}\\
+N(t)&=\sum_{n>0}w_n\cos(\Delta_nt/\hbar),\\
+\chi(z)&=\sum_{n>0}\frac{2w_n\Delta_n}{\Delta_n^2-(\hbar z)^2},\qquad \operatorname{Im}z>0 .
+\end{align}
+Here $z$ is angular frequency in the positive-frequency Fourier convention of Section 9. A real boundary value is taken from the upper half plane. If $\Delta_*$ is the least strictly positive transition energy carrying nonzero weight, then, for $|\hbar\omega|<\Delta_*$,
+\begin{equation}
+\boxed{\chi(\omega)=C_0+C_2\omega^2+R_4,\quad C_0=2\mu_{-1},\quad C_2=2\hbar^2\mu_{-3}.}
+\end{equation}
+Set $q=|\hbar\omega|/\Delta_*<1$. The geometric-series identity gives $0\le R_4\le C_0q^4/(1-q^2)$. The coefficients are not free response parameters. If the probe is null on the excited sector, all these coefficients vanish and the expansion is trivial.
+
+\section{Evaluate the exchange model exactly}
+The previously derived conditional microscopic exchange at half filling, $U,\kappa>0$, nonzero hopping $a$, and identity spin transport is
+\begin{equation}
+\boxed{\J=\frac{a^2}{4}\left(\frac1U+\frac3{U+\kappa}\right)>0,\qquad
+H_2=\J\sum_{ij\in E}(\mathbf S_i\cdot\mathbf S_j-4).}
+\end{equation}
+The four flags at each lifted vertex form a collective spin $\mathbf S_i$; the maximal spin-two sector is invariant and physical under the local $V_4$ permutation symmetry. On a matched two-site orbit the total-spin-$F$ energies are $\J(F(F+1)/2-10)$, $F=0,1,2,3,4$. The unique ground is the $F=0$ vector. For the staggered probe $D=S_A^z-S_B^z$,
+\[
+\ket0=\frac1{\sqrt5}\sum_{m=-2}^2(-1)^{2-m}\ket{m,-m},
+\quad D\ket0=\frac1{\sqrt5}\sum_m 2m(-1)^{2-m}\ket{m,-m}.
+\]
+Direct matrix multiplication gives $H_2D\ket0=-9\J D\ket0$ and $\|D\ket0\|^2=8$. Thus this probe has exactly one transition energy, $\Delta=\J$, and weight eight. The actual response is
+\begin{align}
+\chi_D(t)&=\frac{16}{\hbar}\Theta(t)\sin(\J t/\hbar),\quad
+N_D(t)=8\cos(\J t/\hbar),\\
+\boxed{\chi_D(z)}&\boxed{=\frac{16\J}{\J^2-(\hbar z)^2}},\\
+\boxed{C_0}&\boxed{=\frac{16}{\J}=\frac{64U(U+\kappa)}{a^2(4U+\kappa)},\qquad
+C_2=\frac{16\hbar^2}{\J^3}.}
+\end{align}
+The probe $D$ commutes with permutations within each quartet and hence preserves the physical sector. In the archived two-cell benchmark, six matched orbit pairs are independent in $H_2$; their product singlet is physical even after the character projection. For the sum of the six staggered probes the mixed connected response vanishes, giving $C_0=96/\J$ and $C_2=96\hbar^2/\J^3$. No full cluster diagonalization is required.
+
+\textbf{Exact nonlinear check.} With static source $f$, the ground energy of the spin-two pair near $f=0$ is analytic by simplicity. Its even Taylor expansion from the characteristic polynomial is
+\begin{equation}
+E_0(f)=-10\J-\frac{8 f^2}{\J}+\frac{736 f^4}{15\J^3}+O(f^6/\J^5).
+\end{equation}
+The derivative $-\partial_fE_0(f)$ gives a first-order slope $16/\J$ independently of the resolvent calculation. Both this determinant check and the explicit 70-dimensional fixed-magnetization spin-half calculation use exact rational arithmetic. The illustrative point $U=\kappa=1$, $a=3/10$ in common energy units yields $\J=9/160$ and $C_0=2560/9$ in inverse energy units; it is not a claim of controlled perturbation at that hopping in the large model.
+
+\section{Large finite singlet: rigorous response without diagonalization}
+Let $N$ be the number of base sites and $M=6N$ the number of lifted spin-two sites. The archived exchange theorem supplies a unique singlet ground state at each benchmark size with every $\mathbf S_i^2=6$ and
+\[
+|E(\widetilde{\mathcal G})|=12N,\qquad -102N\J\le E_0\le -96N\J .
+\]
+This theorem is conditional on the derived second-order identity-spin-transport Hamiltonian and the certified connected balanced bipartite graph. Use the dimensionless local probe $O_i=S_i^z$. Singlet rotational symmetry implies $\langle O_i\rangle=0$ and $\mu_{0,i}=\langle (S_i^z)^2\rangle=2$. For the first energy moment,
+\begin{equation}
+\mu_{1,i}=\frac12\langle[O_i,[H_2,O_i]]\rangle
+=-\frac{\J}{3}\sum_{j\sim i}\langle\mathbf S_i\cdot\mathbf S_j\rangle .
+\end{equation}
+Indeed the double commutator of a bond is $-\J(S_i^xS_j^x+S_i^yS_j^y)$, and the rotational singlet equates the three Cartesian correlations. Summing over all sites counts each edge twice. Denote the average over sites by a bar. Then
+\begin{equation}
+\boxed{\overline{\mu_1}=-\frac{E_0+48N\J}{9N},\quad
+\frac{16}{3}\J\le\overline{\mu_1}\le6\J.}
+\end{equation}
+The equalities use only the Hamiltonian, the singlet theorem and the finite energy enclosure. Pool the local transition weights with factors $1/M$. The weighted Cauchy--Schwarz inequality yields $\overline{\mu_0}^{\,2}\le\overline{\mu_1}\,\overline{\mu_{-1}}$. Therefore the mean local static susceptibility satisfies
+\begin{equation}
+\boxed{\overline{\chi_{ii}(0)}=2\overline{\mu_{-1}}\ge\frac4{3\J}
+=\frac{16U(U+\kappa)}{3a^2(4U+\kappa)}.}
+\end{equation}
+This is a lower bound, not an exact large-system susceptibility. It holds for the stated second-order benchmark; the full many-body gap is not numerically determined.
+
+\begin{center}\small
+\begin{tabular}{rrrr}
+\toprule
+Base sites $N$ & Lift sites $M$ & $\sum_i\mu_{1,i}/\J$ (enclosure) & $\J\bar\chi(0)$ lower\\\midrule
+600&3600&[19200,21600]&$4/3$\\
+1198&7188&[38336,43128]&$4/3$\\
+2394&14364&[76608,86184]&$4/3$\\
+4786&28716&[153152,172296]&$4/3$\\
+9570&57420&[306240,344520]&$4/3$\\\bottomrule
+\end{tabular}
+\end{center}
+The same moment determines the leading high-frequency analytic coefficient $\chi(z)\sim-2\mu_1/(\hbar z)^2$ away from the poles. It is another directly constrained coefficient.
+
+\section{Response, noise, and the finite dissipation obstruction}
+The absorptive distribution of the ground-state response is
+\[
+\chi''(\omega)=\frac{\pi}{\hbar}\sum_n w_n[\delta(\omega-\Omega_n)-\delta(\omega+\Omega_n)],\quad
+\Omega_n=\Delta_n/\hbar.
+\]
+The noise spectrum is $\pi\sum_n w_n[\delta(\omega-\Omega_n)+\delta(\omega+\Omega_n)]$.
+For a finite gapped probe no absorptive support lies below its first transition. Consequently a nonzero intrinsic low-frequency Ohmic slope does not follow from this isolated Hamiltonian. The oscillatory response is not irreversible friction. At positive temperature the Section 9 detailed-balance weights require a Gibbs state; degenerate zero-energy noise must be handled separately.
+
+For an explicitly chosen frequency-resolution window, let $g_\delta(x)=e^{-x^2/(2\delta^2)}/(\sqrt{2\pi}\delta)$ with $\delta>0$ an angular-frequency width. Convolution of the absorptive measure defines an operational slope,
+\begin{equation}
+\left.\frac{d}{d\omega}(g_\delta*\chi'')(\omega)\right|_0
+=\frac{2\pi}{\hbar\delta^2}\sum_n w_n\Omega_n g_\delta(\Omega_n).
+\end{equation}
+This is calculable from the microscopic transitions and the declared window, not an intrinsic dissipative coupling. Frequency convolution is distinct from the BRIDGE-001 Gaussian time-translation averaging channel. Establishing an autonomous Markov friction coefficient would additionally require a controlled physical mechanism for the observation window or an explicit subsystem/environment reduction.
+
+\section{Verification and limits of identification}
+\textbf{Established:} finite spectral identities, exact two-cell spin-probe response, and rigorous large-model response bounds. The accompanying exact certificates independently verify the rational matrix identities, the spin-half representation, the gauge action, the nonlinear coefficient, and the size-dependent arithmetic. The accompanying Lean code formalizes the moment inequality, scalar enclosure, exchange positivity, spectral remainder identity, and rational pair identities. The actual verification log and its axiom reports govern the formal status.
+
+\textbf{Conditional:} all concrete model values use the FM.34 second-order exchange benchmark, with $U,\kappa,a$ supplied microscopic parameters, and the stated choice of observable and zero-temperature singlet. The original physical spin connection and controlled dressing of response operators in the full finite electronic Hamiltonian have not been derived. The earlier eigenvalue band estimate alone cannot transfer observable matrix elements: one needs projector/resolvent stability and a bound on the dressed probe. The large-system certificate is inherited from the previously executed geometry and ground-energy bounds rather than a new ground-state numerical solve.
+
+\textbf{Open:} identifying these spin probes with physical electromagnetic, gravitational or Standard Model currents; deriving the energy scale, source normalization and laboratory units; and establishing a finite physical-time dissipative law. The crosstalk between microscopic observables and experimental fields is a separate mathematical and empirical mapping problem. Nothing here independently selects the microscopic initial state.
+
+\textbf{References.} This From That, \emph{Finite Canonical Equations}, FM.34--36; \emph{Constructive Exchange and Singlet Selection}, EX.03--06; Section 9; TFT-BRIDGE-001, BR.1--2 (December 30, 2026). D. P. Arovas, \emph{Lecture Notes on Condensed Matter Physics}, ch. 10, \href{https://courses.physics.ucsd.edu/2020/Spring/physics239/LECTURES/CONDMAT.pdf}{UC San Diego} (retarded and Lehmann response). The application to the specific finite carrier and the numerical coefficients above are the work of this campaign.
+\end{document}

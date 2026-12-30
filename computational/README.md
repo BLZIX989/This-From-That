@@ -11,6 +11,8 @@ The scripts and output files in each experiment are unchanged from the public ZI
 | [FM.34 constructive exchange](fm34-exchange/) | `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 exchange_certificate.py` | NumPy, SciPy; exact discrete certificate |
 | [FM.34 one-flip diagnostic](fm34-exchange/) | `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 one_flip_numerics.py` | NumPy, SciPy; floating-point Ritz estimates, not the singlet gap |
 | [Renormalized selection](renormalized-selection/) | `python3 TFT_Renormalized_Certificate.py` | NumPy, SciPy, SymPy, mpmath; exact finite comparisons and numerical display results |
+| [Integrated proof series](archived-standalone/) | `python3 TFT_exact_certificates.py` | Python 3, SymPy; rational and symbolic assertions with archived log/results |
+| [Bridge 003](bridge-003/) | `python3 current_certificate.py`, `python3 cover_girth.py`, `OPENBLAS_NUM_THREADS=1 python3 current_numerics.py` | Exact signed-Fock and cover certificates; NumPy/SciPy numerical two-cell Ward diagnostic |
 
 Run experiments in a **copy** of their directory if you want to preserve the archived JSON bytes: some scripts regenerate outputs in place. The original archive remains authoritative for the full manuscript, compile instructions and any files not extracted here. Exact outputs and numerical diagnostics should be compared using their documented assumptions; numerical results can vary with software versions, platform and tolerances. The dependencies above reproduce the requirements stated in the archived readmes; the original Python environment was not fully locked.
 

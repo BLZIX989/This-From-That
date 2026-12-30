@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newcommand{\dd}{\mathrm d}
+\title{Exact Rational Certification of Spectral Chronometry in a Truncated $\mathrm{SU}(2)$ Plaquette}
+\author{Research supplement to Spectral Chronometry of Inertia}
+\date{December 29, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+An interacting single-plaquette Hamiltonian in two spatial dimensions is used to test the SCI moment hierarchy. Exact rational arithmetic yields a strictly positive spectral dispersion, an SCI upper bound and a two-sided rational enclosure of the lowest gauge-invariant excitation. The enclosure uses additional inverse moments and finite spectral rank; positivity and an upper energy cutoff alone do not imply a nonzero lower bound. No continuum or infinite-volume mass gap is claimed.
+\end{abstract}
+\section{Gauge-invariant model}
+On an open square, Gauss's law reduces the physical Hilbert space to class functions of the plaquette holonomy. The normalized characters $\chi_j$ obey $\chi_{1/2}\chi_j=\chi_{j+1/2}+\chi_{j-1/2}$, with the negative-index term absent. Project onto $j=0,1/2,1$. In chosen energy units the electric term is $4j(j+1)$ and the magnetic term is $-v\chi_{1/2}$, with $v^2=18/5$. This coupling is chosen to make the ground energy rational, not fitted to physical data. The observable is $O=\operatorname{Tr}(U_p+U_p^\dagger)=2\chi_{1/2}$. Both operators are projected onto the same representation subspace. In the orthonormal character basis the Hamiltonian has diagonal $(0,3,8)$ and adjacent off-diagonals $-v$. In the scaled basis $(\chi_0,v\chi_{1/2},v^2\chi_1)$, write $a=v^2$:
+\begin{equation}
+H=\begin{pmatrix}0&-a&0\\-1&3&-a\\0&-1&8\end{pmatrix},\quad
+G=\operatorname{diag}(1,a,a^2),\quad B=O/v=\begin{pmatrix}0&2&0\\2/a&0&2\\0&2/a&0\end{pmatrix}.
+\end{equation}
+Both matrices are $G$-self-adjoint. The ground energy is $-1$, with eigenvector $u=(162/5,9,1)^T$ and $u^TGu=33858/25$. Define $K=H+I$, $P=uu^TG/(u^TGu)$, $Q=I-P$, $A=(K+P)^{-1}Q$, and $w=QBu$. The characteristic polynomial is
+\begin{equation}
+\det(xI-K)=x(x^2-14x+209/5).
+\end{equation}
+Both nonzero roots are positive and below $10$, so $E_0$ is indeed the ground energy. This cutoff follows from the truncated spectrum, not the Brillouin zone.
+\section{Exact Euclidean moments}
+For the connected zero-temperature correlator $C(\tau)=\langle O(\tau)O(0)\rangle_c$, set $\hbar=1$. Its positive spectral measure has weights $|\langle n|O|0\rangle|^2$ at excitation energies $E_n-E_0$. Define
+\begin{equation}
+m_j=\frac{1}{(j-1)!}\int_0^\infty \tau^{j-1}C(\tau)\dd\tau
+=\frac{a w^TGA^jw}{u^TGu}.
+\end{equation}
+Exact matrix inversion gives
+\begin{align}
+m_1&=4675400/9129329,\\
+m_2&=224408200/1908029761,\\
+m_3&=10822781000/398778220049,\\
+m_4&=523088101000/83344647990241,\\
+m_5&=25306360925000/17419031429960369.
+\end{align}
+Thus $\chi_0=2m_1$, $g=m_2$, $M_Q=2m_3$, and
+\begin{equation}
+\boxed{\Omega_Q^2=\frac{1021130737}{54113905},\qquad
+\eta_{\rm SCI}=\frac{1258976005681}{1265020757185}<1.}
+\end{equation}
+With physical units restored, $M_Q=2\hbar^2m_3$ and the energy upper bound is $\hbar\Omega_Q$. Since $m_1/m_3$ is a weighted average of squared excitation energies, the lowest coupled excitation obeys $\Delta\leq\hbar\Omega_Q$. The ratio $\eta_{\rm SCI}$ measures inverse-energy dispersion rather than the fraction of excited-state weight.
+\section{Stieltjes positivity and exact reconstruction}
+Let $\dd p=E^{-1}\dd\nu/m_1$ and $X=E^{-1}$. Then $\chi(i\xi)/\chi_0=\mathbb E_p[(1+\xi^2X^2)^{-1}]$. Jensen's inequality gives the SCI Pad\'e bound
+\begin{equation}
+\chi(i\xi)\geq\frac{\chi_0^2}{\chi_0+\xi^2M_Q}.
+\end{equation}
+The inequality is strict for $\xi\ne0$ because $m_1m_3-m_2^2>0$. In particular, both excited states have nonzero plaquette overlap. To obtain a lower gap bound, use the known rank of the connected spectrum and additional moments. The inverse-energy measure has two support points. Its monic annihilating polynomial $q(X)=X^2+c_1X+c_0$ is obtained by solving
+\begin{equation}
+\begin{pmatrix}m_1&m_2\\m_2&m_3\end{pmatrix}
+\begin{pmatrix}c_0\\c_1\end{pmatrix}=-\begin{pmatrix}m_3\\m_4\end{pmatrix}.
+\end{equation}
+The determinant is strictly positive. Exact arithmetic yields $c_0=5/209$, $c_1=-70/209$, with the independent check $m_5+c_1m_4+c_0m_3=0$. This is the finite-rank Stieltjes moment reconstruction (equivalently the denominator of the two-pole rational transform). Its reciprocal roots give the excitation polynomial $p(E)=E^2-14E+209/5$. The largest inverse-energy pole corresponds to the smallest energy. In particular
+\begin{equation}
+\Delta=7-\sqrt{36/5}.
+\end{equation}
+Exact rational bisection on $[0,7]$, where $p$ is strictly decreasing, yields after 40 steps
+\begin{equation}
+\boxed{\frac{4746282104319}{1099511627776}<\Delta<\frac{2373141052163}{549755813888}.}
+\end{equation}
+The endpoints have opposite polynomial signs and the interval width is exactly $7/2^{40}$. The upper endpoint squared is strictly less than $\Omega_Q^2$. Decimal approximations are $4.316718426997795<\Delta<4.316718427004162$ (rounded for display only); the rational interval is the certificate.
+\section{Scope of the certificate}
+The first three moments, the response inequality and a finite upper energy cutoff do not alone imply a positive lower bound on the smallest support point: arbitrarily small energies can carry arbitrarily small positive weights. The present two-sided certificate instead uses the known two-state excited-sector dimension and additional moments. The exact finite-rank reconstruction is stronger than a generic Stieltjes--Markov bound in this example. The result is a gap of the truncated single-plaquette gauge-invariant scalar channel, not a determination of the infinite-volume $0^{++}$ glueball mass. A single open plaquette has no scattering thresholds or continuum rotational classification. Representation-cutoff removal, volume scaling and continuum extrapolation are not certified here. The supplied Python script reproduces the rational calculation and checks without using floating point for any assertion.
+\end{document}

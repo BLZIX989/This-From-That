@@ -1,0 +1,13 @@
+SU2-FINITE {'polynomial': 'x**2 - 14*x + 209/5', 'lower': '4746282104319/1099511627776', 'upper': '2373141052163/549755813888', 'm1': '4675400/9129329', 'm2': '224408200/1908029761', 'm3': '10822781000/398778220049', 'm4': '523088101000/83344647990241', 'm5': '25306360925000/17419031429960369', 'm6': '1224818199205000/3640577568861717121', 'm7': '59292126777725000/760880711892098878289'}
+SU2-TAIL {'tail': '46/5', 'correction': '9/23', 'pivots': '[-2, 14/5, 696/161]', 'gap_lower': '3'}
+SPECTRAL-DISTINCTION {'v': '1184771294784/117132588573961', 'beta': '2315093/10822781', 'q0': '1', 'q1': '141595947460202/71094166553797', 'q2': '165664382581515/55748025880409', 'defect': '197461882464/33836522228693', 'minimax': '98730941232/33836522228693'}
+THREE-ENERGY {'defect': '37/1222', 'lower': '1/36', 'excess': '55/21996'}
+THERMAL-COUNTEREXAMPLE {'actual': '9*z/(z + 1)', 'proposed_leading': '2*z/(1 - z)', 'leading_difference': '7', 'q_example': '1/10'}
+SCHUR-IDENTITY {'identity': 'symbolic zero', 'product_correction': 'log(1-q) >= -q/(1-q*)'}
+RG-AFFINE {'A': '420642322595922638335849/979031250000000000000', 'B_scaled': '-47340139836871/497812500000', 'C_scaled': '85819/4050', 't_scaled': '142020419510613/31645756250000', 'floor': '3222427286232997486494601/1120259771250000000000000', 'floor_decimal': '2.876500048410532876657201', 'energy_GeV': '160725009196363.773'}
+ANOMALIES {'cubic': '18*q*(2*q - u)*(4*q + u)', 'SM': 'all four sums zero; four weak doublets', 'alternative': 'q=0,u=1,d=-1,l=e=0'}
+GRAPH-4 {'invariants': '(128, 256, 129, 2304)'}
+GRAPH-6 {'invariants': '(432, 864, 433, 7776)'}
+LANDAU {'identity': '4*f+a^2=(m^2+a)^2'}
+FLRW {'effective_pressure': '-3*H*zeta + P + xi', 'viscous_acceleration': '12*pi*G*H*zeta'}
+ALL EXACT CERTIFICATES PASSED: 12

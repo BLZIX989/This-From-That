@@ -1,0 +1,17 @@
+\documentclass[11pt,letterpaper]{article}
+\ifdefined\pdfmapfile\pdfmapfile{+cm.map}\pdfmapfile{+cmextra.map}\pdfmapfile{+symbols.map}\pdfmapfile{+euler.map}\fi
+\usepackage[margin=0.82in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,array,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}
+\definecolor{teal}{HTML}{126A68}
+\hypersetup{hypertexnames=false,colorlinks=true,linkcolor=navy,urlcolor=teal}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily THIS FROM THAT}\fancyhead[R]{\small\sffamily TFT-BRIDGE-001}
+\fancyfoot[C]{\thepage}\setlength{\headheight}{15pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\abs}[1]{\left\lvert #1\right\rvert}
+\newcommand{\status}[1]{{\small\sffamily\color{teal}#1}}
+\newcommand{\campaign}[3]{\begin{center}{\sffamily\color{teal} TFT-BRIDGE-001 / #1}\par\vspace{6pt}{\huge\bfseries\color{navy} This From That}\par\vspace{6pt}{\Large #2}\par{\large #3}\par December 30, 2026\end{center}\hrule\vspace{5pt}}
+\allowdisplaybreaks

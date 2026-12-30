@@ -1,43 +1,141 @@
 # Research and reproducibility index
 
-Files below are present in the repository. Other archival names referenced in the [canonical equations](canonical-equations.md) are preserved as research provenance, not represented as new public uploads.
+This catalog is a curated proof checkpoint, not a dump of the full archive. It retains documents with a recorded analytical result, a reproducible certificate, formal statements, or a concrete dependency on the proof campaign. The PDFs, LaTeX sources and self-contained ZIPs retain original bytes. The filename or presence of a paper does not establish its claims; check its hypotheses, evidence and scope. See [canonical equations](canonical-equations.md), [formal verification](../formal/README.md), and [archive import and migration ledger](archive-import-manifest.csv).
 
-## Research manuscripts
+**Important:** The gauge-theory collection retains finite and conditional results, with continuum-gap obligations explicitly open. No proof of the continuum Yang–Mills mass gap is certified by this repository organization.
 
-| Manuscript | Accompanying material in this repository |
+## Manuscripts
+
+### Microscopic-to-physical bridge program
+
+| PDF | Editable source (where supplied) |
 | --- | --- |
-| [This From That — Invariant Generators and Spectral Response](../This_From_That_Invariant_Generators_and_Spectral_Response.pdf) | [Formal source index](../formal/README.md) |
-| [This From That — Compatibility Rigidity 001](../This_From_That_Compatibility_Rigidity_001.pdf) | [Bridge archives](../formal/README.md) |
-| [Kernel-Verified Foundation](../TFT_Kernel_Verified_Foundation.pdf) | [Kernel archive](../TFT_Kernel_Verified_Reproducibility.zip) |
-| [This From That C36](../This_From_That_C36.pdf) | [C36 complete archive](../TFT_C36_Complete_Reproducibility.zip) |
-| [TFT Calibration](../TFT_Calibration.pdf) | [Calibration archive](../TFT_Calibration_Reproducibility.zip) |
-| [TFT Renormalized Selection](../TFT_Renormalized_Selection.pdf) | [Renormalized archive](../TFT_Renormalized_Selection_Reproducibility.zip) |
-| [Universality Without Identity](../Universality_Without_Identity.pdf) | Research manuscript |
-| [Redefining the Theory of Everything](../Redefining_the_Theory_of_Everything.pdf) | Research manuscript |
-| [Universal Rosetta Stone](../Universal_Rosetta_Stone.pdf) | Research manuscript |
-| [4D Dynamical Aerogel — Master White Paper](../4D_Dynamical_Aerogel_Master_White_Paper.pdf) | Research manuscript |
+| [TFT BRIDGE 001 Phases I IV](../manuscripts/bridges/TFT_BRIDGE_001_Phases_I_IV.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_001_Phases_I_IV.tex) |
+| [TFT BRIDGE 001 Phases VII VIII](../manuscripts/bridges/TFT_BRIDGE_001_Phases_VII_VIII.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_001_Phases_VII_VIII.tex) |
+| [TFT BRIDGE 001 Phases V VI](../manuscripts/bridges/TFT_BRIDGE_001_Phases_V_VI.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_001_Phases_V_VI.tex) |
+| [TFT BRIDGE 002 Microscopic Response](../manuscripts/bridges/TFT_BRIDGE_002_Microscopic_Response.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_002_Microscopic_Response.tex) |
+| [TFT BRIDGE 003 Gauge Dressed Current](../manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.tex) |
 
-## Original reproducibility packages
+### Calibration, alignment and geometry
 
-- [Finite canonical model](../TFT_Finite_Canonical_Reproducibility.zip) — geometry, twisted gauge model, thermal and interaction certificates.
-- [FM.34 constructive exchange](../TFT_FM34_Exchange_Reproducibility.zip) — finite exchange and singlet benchmark.
-- [Kernel-verified foundation](../TFT_Kernel_Verified_Reproducibility.zip) — five independent Lean sources; archived checks.
-- [C36 complete reproducibility](../TFT_C36_Complete_Reproducibility.zip) — three Lean sources, computational certificate and register.
-- [Calibration](../TFT_Calibration_Reproducibility.zip) and [renormalized selection](../TFT_Renormalized_Selection_Reproducibility.zip).
-- [Lean collection](../TFT_Lean_Collection.zip) — proof series, drafts, bridge work and companion.
-- [Lean 4 companion](../This_From_That_Lean4_Companion.zip) — separate archived toolchain; verification not established here.
+| PDF | Editable source (where supplied) |
+| --- | --- |
+| [TFT CAL Flag Embedding Reconstruction](../manuscripts/calibration-geometry/TFT_CAL_Flag_Embedding_Reconstruction.pdf) | [TeX](../sources/latex/calibration-geometry/TFT_CAL_Flag_Embedding_Reconstruction.tex) |
+| [TFT CAL Master Response Reconstruction](../manuscripts/calibration-geometry/TFT_CAL_Master_Response_Reconstruction.pdf) | [TeX](../sources/latex/calibration-geometry/TFT_CAL_Master_Response_Reconstruction.tex) |
+| [TFT CAL Shared Transport Selection](../manuscripts/calibration-geometry/TFT_CAL_Shared_Transport_Selection.pdf) | [TeX](../sources/latex/calibration-geometry/TFT_CAL_Shared_Transport_Selection.tex) |
+| [TFT Calibration](../manuscripts/calibration-geometry/TFT_Calibration.pdf) | [TeX](../sources/latex/calibration-geometry/TFT_Calibration.tex) |
+| [TFT Reconciled Geometry and Fields](../manuscripts/calibration-geometry/TFT_Reconciled_Geometry_and_Fields.pdf) | [TeX](../sources/latex/calibration-geometry/TFT_Reconciled_Geometry_and_Fields.tex) |
+| [TFT Renormalized Selection](../manuscripts/calibration-geometry/TFT_Renormalized_Selection.pdf) | [TeX](../sources/latex/calibration-geometry/TFT_Renormalized_Selection.tex) |
 
-## Equation registers
+### Finite canonical and microscopic dynamics
 
-- [Canonical equations](canonical-equations.md) — complete original repository README, preserved byte for byte.
-- [C36 equation register](../computational/c36/TFT_C36_Equation_Register.csv)
+| PDF | Editable source (where supplied) |
+| --- | --- |
+| [TFT Constructive Exchange](../manuscripts/finite-microscopic/TFT_Constructive_Exchange.pdf) | [TeX](../sources/latex/finite-microscopic/TFT_Constructive_Exchange.tex) |
+| [TFT Finite Canonical Equations](../manuscripts/finite-microscopic/TFT_Finite_Canonical_Equations.pdf) | [TeX](../sources/latex/finite-microscopic/TFT_Finite_Canonical_Equations.tex) |
+| [This From That C36](../manuscripts/finite-microscopic/This_From_That_C36.pdf) | [TeX](../sources/latex/finite-microscopic/This_From_That_C36.tex) |
+
+### Formal foundations and proof volumes
+
+| PDF | Editable source (where supplied) |
+| --- | --- |
+| [TFT Integrated Proof Collection](../manuscripts/formal-foundations/TFT_Integrated_Proof_Collection.pdf) | [TeX](../sources/latex/formal-foundations/TFT_Integrated_Proof_Collection.tex) |
+| [TFT Kernel Verified Foundation](../manuscripts/formal-foundations/TFT_Kernel_Verified_Foundation.pdf) | [TeX](../sources/latex/formal-foundations/TFT_Kernel_Verified_Foundation.tex) |
+| [TFT Proof Volume I](../manuscripts/formal-foundations/TFT_Proof_Volume_I.pdf) | [TeX](../sources/latex/formal-foundations/TFT_Proof_Volume_I.tex) |
+| [TFT Proof Volume II](../manuscripts/formal-foundations/TFT_Proof_Volume_II.pdf) | [TeX](../sources/latex/formal-foundations/TFT_Proof_Volume_II.tex) |
+| [TFT Proof Volume III](../manuscripts/formal-foundations/TFT_Proof_Volume_III.pdf) | [TeX](../sources/latex/formal-foundations/TFT_Proof_Volume_III.tex) |
+| [This From That Compatibility Rigidity 001](../manuscripts/formal-foundations/This_From_That_Compatibility_Rigidity_001.pdf) | See source packages or PDF |
+
+### Gauge theory and Yang–Mills investigations
+
+| PDF | Editable source (where supplied) |
+| --- | --- |
+| [SU2 Constructive Investigation](../manuscripts/gauge-field-theory/SU2_Constructive_Investigation.pdf) | [TeX](../sources/latex/gauge-field-theory/SU2_Constructive_Investigation.tex) |
+| [SU2 SCI Exact Certificate](../manuscripts/gauge-field-theory/SU2_SCI_Exact_Certificate.pdf) | [TeX](../sources/latex/gauge-field-theory/SU2_SCI_Exact_Certificate.tex) |
+| [TFT AF Bottom Derivation](../manuscripts/gauge-field-theory/TFT_AF_Bottom_Derivation.pdf) | [TeX](../sources/latex/gauge-field-theory/TFT_AF_Bottom_Derivation.tex) |
+| [TFT AF Vacuum Selection](../manuscripts/gauge-field-theory/TFT_AF_Vacuum_Selection.pdf) | [TeX](../sources/latex/gauge-field-theory/TFT_AF_Vacuum_Selection.tex) |
+| [TFT SM Gauge Reverse Derivation](../manuscripts/gauge-field-theory/TFT_SM_Gauge_Reverse_Derivation.pdf) | [TeX](../sources/latex/gauge-field-theory/TFT_SM_Gauge_Reverse_Derivation.tex) |
+
+### Spectral response and unity without degeneracy
+
+| PDF | Editable source (where supplied) |
+| --- | --- |
+| [Irreducible Spectral Distinction Reformatted](../manuscripts/spectral-universality/Irreducible_Spectral_Distinction_Reformatted.pdf) | [TeX](../sources/latex/spectral-universality/Irreducible_Spectral_Distinction_Reformatted.tex) |
+| [This From That Conditional Necessity](../manuscripts/spectral-universality/This_From_That_Conditional_Necessity.pdf) | [TeX](../sources/latex/spectral-universality/This_From_That_Conditional_Necessity.tex) |
+| [This From That Dynamical Metric Universality 001](../manuscripts/spectral-universality/This_From_That_Dynamical_Metric_Universality_001.pdf) | [TeX](../sources/latex/spectral-universality/This_From_That_Dynamical_Metric_Universality_001.tex) |
+| [This From That Invariant Generators and Spectral Response](../manuscripts/spectral-universality/This_From_That_Invariant_Generators_and_Spectral_Response.pdf) | See source packages or PDF |
+| [This From That Spectral Gravitation 001](../manuscripts/spectral-universality/This_From_That_Spectral_Gravitation_001.pdf) | [TeX](../sources/latex/spectral-universality/This_From_That_Spectral_Gravitation_001.tex) |
+| [Universality Without Identity](../manuscripts/spectral-universality/Universality_Without_Identity.pdf) | [TeX](../sources/latex/spectral-universality/Universality_Without_Identity.tex) |
+| [spectral edge reconstruction](../manuscripts/spectral-universality/spectral_edge_reconstruction.pdf) | [TeX](../sources/latex/spectral-universality/spectral_edge_reconstruction.tex) |
+
+### Gravity, metric and cosmology
+
+| PDF | Editable source (where supplied) |
+| --- | --- |
+| [This From That Cosmology Connection 001](../manuscripts/gravity-cosmology/This_From_That_Cosmology_Connection_001.pdf) | [TeX](../sources/latex/gravity-cosmology/This_From_That_Cosmology_Connection_001.tex) |
+| [This From That Propagation Metric 001](../manuscripts/gravity-cosmology/This_From_That_Propagation_Metric_001.pdf) | [TeX](../sources/latex/gravity-cosmology/This_From_That_Propagation_Metric_001.tex) |
+
+## Reproducibility and source packages
+
+Original ZIPs are retained intact, including bundled copies necessary for a self-contained experiment. Some archive-only manuscripts, figures, and historical inputs are present only inside the original packages.
+
+### Microscopic-to-physical bridge program
+
+- [TFT BRIDGE 001 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_001_Reproducibility.zip)
+- [TFT BRIDGE 002 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_002_Reproducibility.zip)
+- [TFT BRIDGE 003 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_003_Reproducibility.zip)
+
+### Calibration, alignment and geometry
+
+- [TFT CAL016 Separated Spin Connection and Response Reproducibility](../reproducibility/calibration-geometry/TFT_CAL016_Separated_Spin_Connection_and_Response_Reproducibility.zip)
+- [TFT CAL Flag Embedding Reproducibility](../reproducibility/calibration-geometry/TFT_CAL_Flag_Embedding_Reproducibility.zip)
+- [TFT CAL Gauge Dressed Odd Modes Reproducibility](../reproducibility/calibration-geometry/TFT_CAL_Gauge_Dressed_Odd_Modes_Reproducibility.zip)
+- [TFT CAL Geometry Selection and Schur Reproducibility](../reproducibility/calibration-geometry/TFT_CAL_Geometry_Selection_and_Schur_Reproducibility.zip)
+- [TFT CAL Hopping and Curvature Competition Reproducibility](../reproducibility/calibration-geometry/TFT_CAL_Hopping_and_Curvature_Competition_Reproducibility.zip)
+- [TFT CAL Incidence Defect Free Energy Reproducibility](../reproducibility/calibration-geometry/TFT_CAL_Incidence_Defect_Free_Energy_Reproducibility.zip)
+- [TFT CAL Master Response Reproducibility](../reproducibility/calibration-geometry/TFT_CAL_Master_Response_Reproducibility.zip)
+- [TFT CAL Shared Transport Reproducibility](../reproducibility/calibration-geometry/TFT_CAL_Shared_Transport_Reproducibility.zip)
+- [TFT Calibration Reproducibility](../reproducibility/calibration-geometry/TFT_Calibration_Reproducibility.zip)
+- [TFT Renormalized Selection Reproducibility](../reproducibility/calibration-geometry/TFT_Renormalized_Selection_Reproducibility.zip)
+
+### Finite canonical and microscopic dynamics
+
+- [TFT C36 Complete Reproducibility](../reproducibility/finite-microscopic/TFT_C36_Complete_Reproducibility.zip)
+- [TFT FM34 Exchange Reproducibility](../reproducibility/finite-microscopic/TFT_FM34_Exchange_Reproducibility.zip)
+- [TFT Finite Canonical Reproducibility](../reproducibility/finite-microscopic/TFT_Finite_Canonical_Reproducibility.zip)
+- [TFT Finite Gauge Model Reproducibility](../reproducibility/finite-microscopic/TFT_Finite_Gauge_Model_Reproducibility.zip)
+
+### Formal foundations and proof volumes
+
+- [TFT Kernel Verified Reproducibility](../reproducibility/formal-foundations/TFT_Kernel_Verified_Reproducibility.zip)
+- [TFT Lean Collection](../reproducibility/formal-foundations/TFT_Lean_Collection.zip)
+- [TFT Proof Series Reproducibility](../reproducibility/formal-foundations/TFT_Proof_Series_Reproducibility.zip)
+- [This From That Lean4 Companion](../reproducibility/formal-foundations/This_From_That_Lean4_Companion.zip)
+
+### Gauge theory and Yang–Mills investigations
+
+- [TFT AF Bottom Reproducibility](../reproducibility/gauge-field-theory/TFT_AF_Bottom_Reproducibility.zip)
+- [TFT AF Vacuum Selection Reproducibility](../reproducibility/gauge-field-theory/TFT_AF_Vacuum_Selection_Reproducibility.zip)
+- [TFT SM Gauge Reverse Reproducibility](../reproducibility/gauge-field-theory/TFT_SM_Gauge_Reverse_Reproducibility.zip)
+
+### Spectral response and unity without degeneracy
+
+- [This From That Conditional Necessity Complete](../reproducibility/spectral-universality/This_From_That_Conditional_Necessity_Complete.zip)
+- [This From That Dynamical Metric Universality 001 Complete](../reproducibility/spectral-universality/This_From_That_Dynamical_Metric_Universality_001_Complete.zip)
+- [This From That Spectral Gravitation 001 Complete](../reproducibility/spectral-universality/This_From_That_Spectral_Gravitation_001_Complete.zip)
+- [Universality Source Package](../reproducibility/spectral-universality/Universality_Source_Package.zip)
+
+### Gravity, metric and cosmology
+
+- [This From That Cosmology Connection 001 Complete](../reproducibility/gravity-cosmology/This_From_That_Cosmology_Connection_001_Complete.zip)
+- [This From That Propagation Metric 001 Complete](../reproducibility/gravity-cosmology/This_From_That_Propagation_Metric_001_Complete.zip)
+
+## Equation registers and additional files
+
+- [Original canonical reference](canonical-equations.md)
+- [Register directories](registers/)
 - [Finite canonical equation register](../computational/finite-canonical/equation_register.csv)
-- [Proof series claim cards](registers/01_Proof_Series/TFT_claim_cards.csv)
-- [Bridge 001 register](registers/04_Bridge_001/bridge_register.csv)
-- [FM reconciliation](registers/04_Bridge_001/FM_reconciliation.csv)
+- [Standalone computational materials](../computational/archived-standalone/)
+- [LaTeX source directories](../sources/latex/)
 
-## Geometry and supporting material
-
-[600-cell PDF](../600-cell.pdf) · [600-cell animation](../600-cell.gif) · [Regular icosahedron](../Regular_icosahedron.pdf) · [Gravitational wave packet](../gw_packet.pdf)
-
-The files in this index are not all at the same stage of validation. See each manuscript and its associated evidence for scope.
+Exact duplicate loose files are represented once, except original experiment-local dependencies needed for independent runs. Distinct Lean source versions are preserved even when archived and unverified. Superseded theorem cards, general synthesis documents, third-party references, browser captures, and non-research media are excluded from the active collection. The corrected claim-card register and proof volumes retain the statements and limitations. Files formerly committed on the repository remain in Git history.

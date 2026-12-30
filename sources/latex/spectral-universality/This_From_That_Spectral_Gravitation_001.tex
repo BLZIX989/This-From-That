@@ -1,0 +1,485 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.88in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype,xcolor,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{142C42}
+\definecolor{teal}{HTML}{087E82}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={Spectral Gravitation},pdfauthor={Keith Blaze}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{navy} THIS FROM THAT}
+\fancyhead[R]{\small\color{navy} SPECTRAL GRAVITATION 001}
+\fancyfoot[L]{\small Keith Blaze | December 2026}
+\fancyfoot[R]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{.34em}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\allowdisplaybreaks
+\begin{document}
+\thispagestyle{empty}
+\vspace*{.48in}
+{\large\sffamily\color{teal} THIS FROM THAT}\par
+\vspace{.2in}
+{\huge\bfseries\color{navy} Spectral Gravitation}\par
+\vspace{.12in}
+{\Large Virtual excitations, geometric inertia and the quantum origin of cosmological dynamics}\par
+\vspace{.28in}
+{\large Keith Blaze}\par
+December 29, 2026
+\vspace{.27in}
+
+\noindent\textbf{Abstract.} The preceding investigations reconstruct propagation geometry and identify a conditional mechanism of metric universality. The present work derives the frequency-dependent quantum response of the original geometry Hamiltonian, the coupled graph-oscillator law and the finite-volume Yang--Mills Hamiltonian. The symmetric induced kinetic tensor is the third inverse spectral moment of generalized forces; the static Hessian for affine deformations is its negative first-moment counterpart. The exact seven-resource two-orbit vacuum has rank-one response under independent activity and transition-strength deformations. In the full 465-configuration graph space, coupling sources to the 21 potential edges produces an exact rank-14 response, with four spectral poles and seven constrained directions. Its rational kernel and nonzero induced-inertia eigenvalue are
+\[
+\boxed{\frac{J_*}{\hbar^2}\lambda_{\rm active}(\mathcal M)
+=\frac{10161500077}{58127590656000}.}
+\]
+The full coupled oscillator and finite-volume gauge sectors admit strictly positive inertia on independent source directions, but their affine vacuum deformations have strictly negative static stiffness. On the archived degree-four periodic comparator, four adjustable bond weights span only four of the six homogeneous propagation-tensor directions. In particular one of the two transverse-traceless polarizations for a specified wave-vector direction is inaccessible through these deformations at the isotropic background. The result is a precise necessary test of a proposed gravitational emergence mechanism rather than a derivation of the Einstein equations.
+
+\vspace{.2in}
+\[
+\boxed{0\preceq\mathcal M\preceq
+\frac{\hbar^2}{d^2}\chi(0),\qquad
+\nabla^2 E_0=\langle H_{ab}\rangle-\chi(0).}
+\]
+The induced kinetic response and the static restoring response must be derived together. Their different signs, ranks and geometric interpretation constrain every proposed microscopic-to-gravitational interface.
+\clearpage
+
+\section{Response from a gapped quantum vacuum}
+
+Retain the graph-switch generator and energy convention of Cosmology Connection 001 \cite{cosmo}, the propagation comparator of Propagation Metric 001 \cite{metric} and the geometric Hessian of Dynamical Metric Universality 001 \cite{universality}. In particular the graph generator $J_*[(1+\eta)M-B]$ is distinct from the spatial graph Laplacian. The additional deformation parameters in this manuscript are external response sources, specified below. Their time dependence is not already a dynamical equation of the switch system.
+
+Let $H(q)$ be a smooth family of self-adjoint Hamiltonians with a simple isolated ground state $|0\rangle$ at a reference $q_0$. Write $E_0$ for its energy, $K=H(q_0)-E_0$, $Q_0=I-|0\rangle\langle0|$ and $R=K^{-1}|_{\operatorname{ran}Q_0}$ extended by zero on the vacuum. Let $d>0$ be a lower bound on the energies of the relevant excited states. For the differentiations assume the derivatives have a common appropriate domain, that $H_a|0\rangle$ is Hilbert-space valued and that $\langle H_{ab}\rangle$ exists. All these conditions hold for the finite coordinate models below; the oscillator and gauge cases are addressed separately. Define
+\begin{equation}
+F_a=-H_a,\qquad f_a=Q_0F_a|0\rangle,\qquad
+H_a=\partial_aH(q_0),\quad H_{ab}=\partial_a\partial_bH(q_0).
+\end{equation}
+Differentiating the eigenvalue equation and fixing the phase at the reference gives $Q_0|\partial_a0\rangle=RQ_0F_a|0\rangle$ and $\partial_aE_0=\langle H_a\rangle$. A second derivative gives the static identity
+\begin{equation}
+\boxed{\partial_a\partial_bE_0
+=\langle H_{ab}\rangle-2\operatorname{Re}\langle f_a,Rf_b\rangle.}
+\end{equation}
+In particular for affine Hamiltonian sources the vacuum energy is concave. This fact also follows without differentiability from the variational infimum of affine functions.
+
+To calculate the frequency dependence rather than only the static curvature, consider an imaginary-time source variation $q=q_0+\delta q$. The quadratic connected term in the vacuum Euclidean effective action follows by expanding the time-ordered exponential of $\delta H$ to second order and then taking the logarithm. In the convention where the action enters as $\exp(-\Gamma_E/\hbar)$, the connected, time-reflection-symmetric force kernel is divided by $\hbar$. For discrete excited energies $\epsilon_n=E_n-E_0$, Fourier transformation of $e^{-\epsilon_n|\tau|/\hbar}$ gives the symmetric susceptibility
+\begin{equation}
+\chi_{ab}(i\omega)=2\sum_{n>0}
+\frac{\epsilon_n\operatorname{Re}
+[\langle0|F_a|n\rangle\langle n|F_b|0\rangle]}
+{\epsilon_n^2+\hbar^2\omega^2}.
+\end{equation}
+For general spectra the corresponding spectral integral replaces the sum. The symmetric Euclidean quadratic action kernel is consequently
+\begin{equation}
+\mathcal K_{E,ab}(\omega)=\langle H_{ab}\rangle-\chi_{ab}(i\omega).
+\end{equation}
+If the family is not real, a separate antisymmetric first-derivative Berry-curvature term may be present; the symmetric inertia does not capture it. The local Hamiltonian families in this manuscript are real and have a simple ground that can be chosen real on the parameter neighborhood. Their Berry connection then vanishes locally. There is no assumption of rotational or diffeomorphism symmetry in this derivation. Adiabatic induced mass tensors from virtual excitations are known in quantum response theory \cite{dp}; the calculations below apply the spectral mechanism to the existing relational model and establish its ranks and limitations.
+
+Expanding the exact kernel at low frequency, define
+\begin{align}
+\chi_0&=2\operatorname{Re}\langle f_a,Rf_b\rangle,\\
+\mathcal M_{ab}&=2\hbar^2\operatorname{Re}\langle f_a,R^3f_b\rangle,\\
+\chi(i\omega)&=\chi_0-\omega^2\mathcal M+\mathcal E_4(\omega).
+\end{align}
+For a real vector $v$, the spectral measure of $f_v=\sum v^af_a$ is nonnegative. Integrating the elementary identity $1/(1+x)=1-x+x^2/(1+x)$ with $x=\hbar^2\omega^2/\epsilon^2$ proves the following bounds in the order of real symmetric quadratic forms:
+\begin{align}
+0&\preceq\mathcal M\preceq\frac{\hbar^2}{d^2}\chi_0,\\
+0&\preceq\mathcal E_4(\omega)\preceq
+\frac{\hbar^2\omega^4}{d^2}\mathcal M
+\preceq\frac{\hbar^4\omega^4}{d^4}\chi_0.
+\end{align}
+For real-time response below the first coupled energy, replace $i\omega$ by $\omega+i0$ with denominator $\epsilon^2-\hbar^2(\omega+i0)^2$. A convergent low-frequency series follows for $|\hbar\omega|<d$, with remainder bounded by the same fourth-order coefficient times $(1-\hbar^2\omega^2/d^2)^{-1}$. Thus the positive kinetic term in the adiabatic Euclidean action becomes a positive Lorentzian inertia on these coordinates, whereas the zero-frequency kernel is the static energy Hessian. For arbitrary coupling to a gapless continuum, dissipative and nonlocal terms must be retained; the finite-gap bound is not uniform without independent control of the gap and matrix elements.
+
+Strict positivity has an exact structural condition:
+\begin{equation}
+\ker\chi_0=\ker\mathcal M=\{v:f_v=0\}.
+\end{equation}
+Indeed $R^j$ has strictly positive spectral weights away from the vacuum. A vanishing quadratic form is possible precisely if the projected vector is zero. The rank of an inertia matrix is therefore the number of independent force directions acting nontrivially on the vacuum, not the dimension of the Hamiltonian's entire carrier or the count of assigned geometric coordinates. If the first positive spectral moment is finite, another useful bound follows from Jensen's inequality for $x^{-3}$ on the normalized measure of $f_v$:
+\begin{equation}
+v^T\mathcal M v\ge
+2\hbar^2\frac{\|f_v\|^8}{\langle f_v,K f_v\rangle^3}
+\qquad(f_v\ne0).
+\end{equation}
+These inequalities are inverse-moment statements in the same positive spectral framework as the earlier spectral chronometry investigation.
+
+\section{Exact two-orbit geometry and its response rank}
+
+For seven labeled resources in the connected four-regular graph sector, permutation invariance reduces the vacuum problem to the two orbit sums $|A\rangle,|B\rangle$. The complement types are the seven-cycle and the disjoint three-cycle and four-cycle, with populations 360 and 105 respectively. The original integer row multiplicities produce $M=\operatorname{diag}(35,48)$ and $B_{\rm mat}=\begin{pmatrix}21&\sqrt{672}\\\sqrt{672}&0\end{pmatrix}$. The ground state lies in this invariant span by irreducibility and positivity. Preserve the existing generator but introduce two dimensionless affine sources, an activity multiplier $x$ and a transition-strength multiplier $y$:
+\begin{equation}
+H(x,y)=J_*\begin{pmatrix}
+35x-21y&-t_0y\\-t_0y&48x
+\end{pmatrix},\quad t_0=\sqrt{672},\quad (x,y)=(1+\eta,1)
+\ \text{at baseline}.
+\end{equation}
+Taking $x,y>0$, put $\delta=13x+21y$, $t=t_0y$ and $D=\sqrt{\delta^2+4t^2}$. The entire invariant spectrum and vacuum probability of orbit $B$ are
+\begin{equation}
+E_\pm=\frac{J_*}2(83x-21y\pm D),\qquad
+p=\frac{1-\delta/D}{2},\qquad \epsilon=J_*D.
+\end{equation}
+Here $D$ is the invariant spectral gap, not necessarily the global first excited energy of the labeled graph Hamiltonian. The invariant probes connect only to the other orbit-sum state.
+
+For each Hamiltonian derivative the excitation amplitude in energy units $J_*$ is the component of the Pauli-vector derivative perpendicular to its ground-state vector. Its sign can be fixed by a real common excited-state phase. With
+\begin{equation}
+w_a=\frac{\delta\,\partial_a t-t\,\partial_a\delta}{D},\qquad
+w=\frac{13t_0}{D}(-y,x)^T,
+\end{equation}
+the complete symmetric response is exactly
+\begin{align}
+\chi(i\omega)&=\frac{2J_*}{D}\,
+\frac{ww^T}{1+(\hbar\omega/(J_*D))^2},\\
+\mathcal M&=\frac{2\hbar^2}{J_*D^3}ww^T,
+\qquad \nabla^2 E_-=-\frac{2J_*}{D}ww^T .
+\end{align}
+The rank is one for positive $x,y$. The vector $(x,y)$ is null, as also follows directly because varying both parameters proportionately rescales the Hamiltonian and leaves every eigenvector unchanged. The orthogonal source changes the ground-state eigenvector and receives the entire induced inertia. This is an exact frequency-dependent statement, not a derivative expansion. It saturates the gap control with $d=J_*D$ on this response space. Since the Hamiltonian is real symmetric, there is no missing antisymmetric Berry force in these two coordinates.
+
+At the archived reference $\eta=0$, $x=y=1$, $D=62$ and $E_-=0$. Write $A=\begin{pmatrix}1&-1\\-1&1\end{pmatrix}$. Then
+\begin{align}
+\frac{\chi_0}{J_*}&=\frac{2\cdot169\cdot672}{62^3} A,\\
+\frac{J_*\mathcal M}{\hbar^2}&=\frac{2\cdot169\cdot672}{62^5} A.
+\end{align}
+The nonzero eigenvalue of the dimensionless inertia lies in
+\begin{align*}
+[0.000495858225065772994805189996727461,\\
+\phantom{[}0.000495858225065772994805189996727462].
+\end{align*}
+The zero eigenvalue is exact. The corresponding nonzero dimensionless susceptibility eigenvalue is $1.906079017152831$ to 15 decimal places. The rank is unchanged at any frequency where the exact kernel is finite.
+
+There is no equilibrium selection by the vacuum term alone at the reference. In fact $\partial_x E_-/J_*=35+13p=1176/31$, and $\partial_y E_-=-\partial_x E_-$ because the eigenvalue is zero and homogeneous of degree one. Even if a linear source were added to cancel these first derivatives, the remaining affine vacuum Hessian is negative in the active direction. A restoring geometric stiffness would have to come from the direct nonlinear geometric terms or an independently derived bare action.
+
+\section{Comparison with the earlier cosmological volume}
+
+The earlier volume proxy assigned $V_B=rV_A$, where
+\begin{equation}
+r=\left(\frac{5-2\cos(\pi/7)}3\right)^{3/2}
+\end{equation}
+using inverse spectral gaps in the two graph orbits. The assignment to a physical volume remains conditional. For the present adiabatic vacuum, rather than the previous nonstationary orbit-$A$ preparation, its mean is $V_{\rm vac}=V_A[1+(r-1)p]$. At the same baseline $p=7/31$ and $V_{\rm vac}/V_A$ lies within
+\begin{equation}
+[1.022726991516159,\ 1.022726991516160].
+\end{equation}
+The volume responds in precisely the one active geometric direction. Differentiating the exact probability gives
+\begin{equation}
+\partial_a p=\frac{2t}{D^2}w_a.
+\end{equation}
+The two-orbit ground state is real and can locally be written as $(\sqrt{1-p},\sqrt p)$; its normalized derivative has squared length $1/[4p(1-p)]$. As $f_a=J_*D Q_0\partial_a|0\rangle$, the induced inertia on the probability coordinate is
+\begin{equation}
+\dd s_{\mathcal M}^2=\frac{\hbar^2}{2J_*D p(1-p)}(\dd p)^2.
+\end{equation}
+At the reference the coefficient in units $\hbar^2/J_*$ is exactly $31/672$. For log volume $\rho=\log(V_{\rm vac}/V_A)$, use $\dd p/\dd\rho=1/(r-1)+p$ to obtain
+\begin{align}
+\mathcal M_{\rho\rho}&=\frac{\hbar^2}{2J_*D p(1-p)}
+\left(\frac1{r-1}+p\right)^2,\\
+\frac{J_*}{\hbar^2}\mathcal M_{\rho\rho}&\in
+[4.763220092032576,\ 4.763220092032577]
+\quad\text{at the reference}.
+\end{align}
+This connects the volume prescription directly to the spectral inertia without fitting an effective mass to the earlier periodic volume trajectory. But probability and volume determine the ratio $x/y$, not the radial energy scale $D$. Along simultaneous rescaling of $x,y$, the same mean volume has a different inertia coefficient at fixed $J_*$. Hence volume is not a complete coordinate for the quantum effective dynamics. Selecting a path in source space, fixing a physical clock and deriving a potential are distinct requirements. The positive inertia of this reduced coordinate is not the negative minisuperspace scale-factor kinetic coefficient of unreduced general relativity.
+
+\section{The full labeled graph instead of the two-orbit projection}
+
+To recover directions not accessible in the invariant reduction, consider the exact seven-resource carrier with all 465 labeled four-regular graphs $G$ and the original switch generator $H_0=J_*(M-B)$ at $\eta=0$. It is a connected weighted configuration Laplacian. Consequently $|0\rangle=465^{-1/2}\sum_G|G\rangle$ is its unique zero-energy ground state. Define $A_e(G)$ to be the occupation of potential undirected edge $e$ of the complete seven-vertex graph. There are 21 such edges. Introduce independent dimensionless local sources through
+\begin{equation}
+H(\mathbf q)=H_0-J_*\sum_e q_e\widehat A_e,
+\qquad \widehat A_e|G\rangle=A_e(G)|G\rangle.
+\end{equation}
+These are genuine observables of the original graph configurations, coupled as external sources. The source term is a new response experiment, not a change to the undeformed switch law. At zero sources the centered force vectors are $J_*f_e(G)$ with $f_e=A_e-2/3$ and scalar product the uniform graph average. The mean is $2/3$ by permutation invariance and degree four.
+
+Let $U$ be the unsigned vertex-edge incidence matrix of the complete graph. For any rowspace vector $q=U^Ta$, the corresponding force is a constant on every configuration because $\sum_{e\ni i}A_e(G)=4$. This gives seven null directions since $U$ has rank seven: $U^Ta=0$ requires $a_i+a_j=0$ for every distinct pair and therefore all $a_i=0$. The orthogonal projector onto its 14-dimensional complement is
+\begin{equation}
+P_L=I-U^T(5I+\one\one^T)^{-1}U,
+\qquad UU^T=5I+\one\one^T .
+\end{equation}
+This is a fixed-degree source constraint, not a gauge symmetry generated by spacetime diffeomorphisms.
+
+The covariance of the $f_e$ has three possible entries by simultaneous permutation of labels: the diagonal $a$, shared-vertex $b$ and disjoint $c$. Since $A_e$ is Bernoulli with mean $2/3$, $a=2/9$. Contraction against an incidence row at an endpoint of $e$ gives $a+5b=0$; at any other vertex it gives $2b+4c=0$. Therefore $b=-2/45$ and $c=1/45$. Equivalently
+\begin{equation}
+\langle f_e,f_h\rangle=\frac13(P_L)_{eh}.
+\end{equation}
+The rank and eigenvalues follow directly; the companion script independently enumerates all graphs and verifies every matrix entry. Thus no further source direction is a vacuum identity. Exactly the same three-entry structure and incidence contractions apply to any centered response matrix formed with a permutation-invariant function of $H_0$. Its only possible nonzero eigenvalue is a scalar times $P_L$.
+
+This allows the full matrix of susceptibilities to be reconstructed by computing one diagonal response, without replacing the 465-state Hamiltonian by a single mean graph or assuming that only the two uniform orbit states exist. We use the stabilizer of edge $\{0,1\}$, isomorphic to $S_2\times S_5$. Its orbits, obtained by the exact graph enumeration, have populations
+\begin{equation}
+m=(20,10,15,120,120,60,120),\qquad W_i=m_i/465 .
+\end{equation}
+On orbit-constant vectors the dimensionless generator $H_0/J_*$ is the following row Laplacian in the weighted scalar product $\sum_iW_i u_i v_i$:
+\begin{equation}
+L_{\rm stab}=\begin{pmatrix}
+48&0&0&-36&0&0&-12\\
+0&48&0&0&-48&0&0\\
+0&0&48&-32&-16&0&0\\
+-6&0&-4&20&-2&-4&-4\\
+0&-4&-2&-2&22&-8&-6\\
+0&0&0&-8&-16&48&-24\\
+-2&0&0&-4&-6&-12&24
+\end{pmatrix}.
+\end{equation}
+The centered representative edge function is $f=(-2,1,-2,-2,1,1,1)^T/3$. The matrix is self-adjoint in the weighted product, has row sum zero and corresponds to an invariant restriction of the full graph generator, not an approximation. The certificate enumerates the complements of simple two-regular graphs, reconstructs every allowed elementary switch including multiplicity, checks connectivity and all orbit row sums, and solves its inverse systems using exact rational arithmetic.
+
+Let $\pi_0=\one W^T$ and $R_L=(L_{\rm stab}+\pi_0)^{-1}(I-\pi_0)$. The first, third and higher inverse moments of $f$ are thus exactly
+\begin{align}
+m_0&=\frac29,\qquad m_1=\frac{66283}{4720680},\\
+m_2&=\frac{143856559}{159747811200},\qquad
+m_3=\frac{10161500077}{174382771968000},\\
+m_4&=\frac{693582359153191}{182934503105310720000},\\
+m_5&=\frac{1532423647002004363}{6190503585083714764800000}.
+\end{align}
+Here $m_j=\langle f,R_L^j f\rangle_W$. The rank-14 projective response and the single computed diagonal yield
+\begin{equation}
+\boxed{
+\chi_0=3J_*m_1 P_L,\qquad
+\mathcal M=\frac{3\hbar^2}{J_*}m_3 P_L.}
+\end{equation}
+The coefficient of $P_L$ in $J_*\mathcal M/\hbar^2$ has exact rational value $10161500077/58127590656000$, with certificate
+\begin{align*}
+[0.000174813715179352917303891082507419,\\
+\phantom{[}0.000174813715179352917303891082507420].
+\end{align*}
+The zero eigenspace has dimension seven and the nonzero eigenspace dimension 14. At affine sources the latter is exactly the negative-stiffness eigenspace as well. The seven zeros follow from conserved vertex degrees, not from the two-state reduction. These results prove that the earlier rank-one response did not describe the independent local graph shape responses.
+
+
+This source also gives a direct static backreaction of the relational expectation itself. Differentiate the ground-state expectation $\langle\widehat A_h\rangle$ with respect to $q_e$ at $\mathbf q=0$ using the projected eigenvector derivative in Section 1. Since $F_e=J_*\widehat A_e$,
+\begin{equation}
+\boxed{\left.\frac{\partial\langle A_h\rangle}{\partial q_e}\right|_0
+=\frac{(\chi_0)_{he}}{J_*}
+=\frac{66283}{1573560}(P_L)_{he}.}
+\end{equation}
+This proves an actual geometric expectation response rather than a formal assignment of a geometric mass. The row-sum constraints ensure that the expectations retain degree four to first order. The change of the mean spatial Laplacian is the negative of the corresponding adjacency change because degree is fixed. This is not yet the full propagation tensor, since the response of propagating matter is not determined by the mean Laplacian alone, as established in the propagation-metric investigation.
+
+The source decomposition also separates the volume direction from the previously hidden edge-shape directions. For any permutation-invariant force $F$ (in particular each of the activity and transition-strength sources in Section 2), its symmetric mixed response with $F_e$ is the same for every $e$, by simultaneous relabeling. Its sum over $e$ vanishes because $\sum_e f_e=0$. Thus all of these cross response entries are exactly zero, at every frequency and inverse-moment order. The ground-state volume proxy is likewise permutation-invariant and its first-order static response to these edge sources vanishes. If the two global and 21 local sources are considered as a joint set at $\eta=0$, their centered response is block diagonal with ranks one and 14, hence joint rank 15 and nullity eight in 23 source coordinates. This separates one active homogeneous volume-related direction from 14 nonuniform shape responses without introducing a spacetime identification of either block.
+
+\section{An exact four-pole geometric response}
+
+The representative source generates a four-dimensional invariant Krylov span. Rational matrix multiplication and solution of the weighted Gram systems give the smallest annihilating polynomial
+\begin{equation}
+P(\lambda)=\lambda^4-148\lambda^3+7592\lambda^2-155936\lambda+1082880.
+\end{equation}
+The certificate verifies independence of the four Krylov vectors and the exact polynomial recurrence. Self-adjointness implies the roots are real and the minimal cyclic polynomial has each distinct root once. Rational sign checks on four disjoint intervals isolate all four roots; bisection gives the dimensionless excitation-energy enclosures
+\begin{align*}
+[15.224994576038271,\ 15.224994576038272],\\
+[24.095180959411336,\ 24.095180959411337],\\
+[53.347523228385184,\ 53.347523228385185],\\
+[55.332301236165207,\ 55.332301236165208].
+\end{align*}
+All four have nonzero source weight by cyclicity. These are the excitation energies detected by the edge sources, not an assertion about every eigenvalue of the entire 465-dimensional Hamiltonian.
+
+With $z=(\hbar\omega/J_*)^2$, the exact scalar coefficient $X(z)$ of $\chi(i\omega)/J_*$ follows either by inverting the seven-dimensional operator $L_{\rm stab}^2+z$ on the centered span or by the recurrence:
+\begin{align}
+X(z)&=3\langle f,L_{\rm stab}(L_{\rm stab}^2+z)^{-1}f\rangle_W,\\
+X(z)&=\frac{48}{31}\frac{7z^3+44744z^2+81805824z+31900682240}
+{z^4+6720z^3+13647168z^2+7873586176z+1172629094400}.
+\end{align}
+At $z=0$ the inverse is interpreted on the centered space. The denominator is $P(i\sqrt z)P(-i\sqrt z)$; the numerator is obtained by expanding the resolvent at large $z$ and matching its first four positive power moments. All coefficients are certified exactly. The four retarded poles occur after continuation to $z=-(\hbar\omega/J_*)^2$, and no other poles enter this source response. At real Euclidean $z=1$,
+\begin{equation}
+X(1)=\frac{307032315024}{7319201273683}
+\in[0.041948882609359,\ 0.041948882609360].
+\end{equation}
+The finite-frequency response is thus computed from the full dynamical geometry source, with $chi(i\omega)/J_*=X(z)P_L$, and $-X'(0)=3m_3$. It is not a single pole associated with the $62J_*$ invariant gap and it has no pole at zero. The source excitations themselves are all gapped. To obtain a massless dynamical metric mode one must instead derive an effective geometric action, including the direct restoring and possible constraint terms, and find its inverse-kernel zeros and residues. The susceptibility poles are not automatically gravitons.
+
+\section{The coupled oscillator: complete response and comparison}
+
+The archived F004--F006 coupled fluctuation law uses positive $Z,\Delta$, a finite graph configuration population and the Hamiltonian in microscopic units $\hbar=1$,
+\begin{equation}
+\mathbb H=H_{\rm geo}+
+\sum_i\left(\frac{P_i^2}{2Z}+\frac{Z\Delta^2}{2}Q_i^2-\frac\Delta2\right)
++\frac{\kappa}2 Q^T\widehat L Q,
+\qquad [Q_i,P_j]=i\delta_{ij}.
+\end{equation}
+The geometric operator $\widehat L$ is diagonal by graph, and is not replaced by its expectation. The earlier local parameters are $Z=\Delta/1344$ and $\gamma_{\rm s}^2=\kappa/Z$. They are part of the proposed collective-replica law, rather than consequences of the switch matrix alone.
+
+At positive $\kappa$, deform the individual possible edge stiffnesses:
+\begin{equation}
+\mathbb H(\mathbf q)=\mathbb H+
+\frac\kappa2\sum_{e=ij}q_e\widehat A_e (Q_i-Q_j)^2.
+\end{equation}
+For small $q_e$ these remain positive quadratic forms in each graph block, and the geometry transitions are unchanged. This is an affine, explicitly defined coupling probe. For fixed graph population the diagonal block potentials are uniformly confining quadratic forms; bounded inter-graph transitions preserve self-adjointness and compact resolvent. The norm domains of the finite many oscillator blocks are equivalent to that of a fixed positive harmonic oscillator: diagonalization of each positive quadratic form gives the usual oscillator estimate controlling $\sum Q_i^2$ by its graph norm. Bounded inter-graph hopping preserves this domain. The force operators are quadratic multiplications and hence each $F_e|0\rangle$ lies in the Hilbert space. The irreducible configuration graph and positivity-improving oscillator heat kernels imply a strictly positive ground wavefunction in every graph block (expand the bounded negative off-diagonal hopping in the semigroup product, or use its positive Dyson paths between blocks). Compactness and uniqueness give a positive gap at fixed population.
+
+Consequently the full, dynamically coupled symmetric response is well-defined by the spectral formula in Section 1 with
+\begin{equation}
+F_v=-\frac\kappa2\sum_e v_e A_e(G)(Q_i-Q_j)^2 .
+\end{equation}
+If $Q_0F_v|0\rangle=0$, the strictly positive ground wavefunction would imply that this polynomial in $Q$ is constant, for every graph block almost everywhere. The polynomial has no constant term. In each graph containing edge $ij$, its $Q_iQ_j$ coefficient is proportional to $v_{ij}$ and no other edge has that coefficient. Every possible edge occurs in the seven-resource sector. Thus all $v_e$ must be zero. It follows exactly, without truncating the oscillator Hilbert space or freezing the geometry, that
+\begin{equation}
+\boxed{\operatorname{rank}\mathcal M_{\rm coupled}
+=\operatorname{rank}\chi_{0,\rm coupled}=21,
+\qquad \nabla^2 E_{0,\rm coupled}=-\chi_{0,\rm coupled}\prec0 .}
+\end{equation}
+This full-rank result differs from the rank-14 graph occupation source because the force now also depends on oscillator coordinates and fixed graph degree does not make an incident sum of squared oscillator differences a constant. It determines the exact signs and nullspace at fixed population, not the individual response eigenvalues or volume-uniform bounds. At the symmetric point permutation invariance gives a three-entry response matrix on the edge vector space with eigenvalues $a+10b+10c$, $a+3b-4c$, and $a-2b+c$ on subspaces of dimensions one, six and 14, respectively. The first is the constant vector, the second the mean-zero vertex incidence image, and the third the kernel of the incidence map. Each is strictly positive for inertia by the preceding argument. The numerical spectral weights of the truly coupled system would require a controlled many-mode calculation; they are not the frozen-graph coefficients computed next.
+
+For a frozen graph $G$, the oscillator response is exactly calculable at all frequencies. Let the independent deformation derivatives of the stiffness matrix be real symmetric matrices $D_a$, so $F_a=-Q^TD_aQ/2$. Diagonalize the undeformed $L$ and let
+\[
+\Omega_i=\sqrt{\Delta^2+\gamma_{\rm s}^2\lambda_i(L)} .
+\]
+In this real normal-mode basis $Q_i=(a_i+a_i^\dagger)/\sqrt{2Z\Omega_i}$. After subtraction of its vacuum component the force creates two quanta:
+\begin{equation}
+Q_0F_a|0\rangle=-\frac1{4Z}\sum_{ij}
+\frac{(D_a)_{ij}}{\sqrt{\Omega_i\Omega_j}}a_i^\dagger a_j^\dagger|0\rangle .
+\end{equation}
+The two contractions for these states give the exact finite response
+\begin{align}
+\chi_{ab}(i\omega)&=\frac1{4Z^2}\sum_{ij}
+\frac{(D_a)_{ij}(D_b)_{ij}(\Omega_i+\Omega_j)}
+{\Omega_i\Omega_j[(\Omega_i+\Omega_j)^2+\omega^2]},\\
+\mathcal M_{ab}&=\frac1{4Z^2}\sum_{ij}
+\frac{(D_a)_{ij}(D_b)_{ij}}
+{\Omega_i\Omega_j(\Omega_i+\Omega_j)^3}.
+\end{align}
+The force couples only to two-quanta states with energy at least $2\Delta$, giving the sharper inequality $\mathcal M\preceq\chi_0/(4\Delta^2)$ for this frozen response in the declared units. All independent nonzero stiffness variations have positive inertia. For independent weights on a simple graph the edge Laplacian matrices are linearly independent, so the rank is exactly the number of edges.
+
+As a numerical benchmark, deform all weights by one common factor $1+q$, i.e., $D_q=\kappa L$. Adopt the archived $\eta=0$ parameters $\Delta=62$ and $\gamma_{\rm s}^2=\Delta^2$. Then
+\begin{align}
+\chi_{qq}(0)&=\frac{\Delta}{8}\sum_i
+\frac{\lambda_i^2}{(1+\lambda_i)^{3/2}},\\
+\mathcal M_{qq}&=\frac1{32\Delta}\sum_i
+\frac{\lambda_i^2}{(1+\lambda_i)^{5/2}}.
+\end{align}
+On graph type $A$ the three positive eigenvalues each of multiplicity two are the roots of $x^3-14x^2+63x-91$; on graph type $B$ they are $3,4,4,5,5,7$. Rational bisection of these roots and square roots yields, in the oscillator's uncalibrated microscopic units,
+\begin{align*}
+\chi_{qq,A}&\in[73.998499221148832,\ 73.998499221148833],\\
+\mathcal M_{qq,A}&\in[0.000851350378075,\ 0.000851350378076],\\
+\chi_{qq,B}&\in[74.049317272313530,\ 74.049317272313531],\\
+\mathcal M_{qq,B}&\in[0.000852512213430,\ 0.000852512213431].
+\end{align*}
+Subtracting rest-energy constants does not change these connected responses. The coefficients cannot be added to the graph-source numbers without specifying a common physical source direction and unit conversion. The comparison demonstrates explicitly that even at equal microscopic couplings, different graph-conditioned vacua produce distinct geometric inertias.
+
+\section{The gauge-sector inertia without representation truncation}
+
+Follow the convention of the constructive Yang--Mills investigation and Dynamical Metric Universality 001 \cite{su2,universality}. At fixed finite even cubic period $L\ge6$, let $\mathsf P$ be its $P_*=3L^3$ plaquettes, $T$ the link Casimir sum and $O_p=\tr_{1/2}U_p$. Use fixed electric energy scale $\kappa_{\rm g}$ (the previous notation was $\kappa=g^2/(2b)$) and deform each dimensionless magnetic source independently:
+\begin{equation}
+H_{\rm g}(\mathbf q)=\kappa_{\rm g}
+\left[T-\sum_{p\in\mathsf P}(\gamma+q_p)O_p\right].
+\end{equation}
+The usual additive Wilson constant is irrelevant to the connected response. This additive magnetic-source parametrization holds $\kappa_{\rm g}$ fixed; it is not equivalent to varying the physical bare coupling $g$ in both electric and magnetic terms. For fractional weight deformations of a nonzero magnetic coupling the connected tensors below acquire a factor $\gamma^2$. Both parametrizations are response probes, not derived spatial metric variations.
+
+The bounded character multipliers and electric operator preserve the gauge-invariant subspace and compact resolvent. Positivity improvement of the elliptic heat kernel with a bounded potential gives a unique strictly positive vacuum on the product Haar space and hence a simple invariant ground state. For any finite $\gamma$ a finite-volume gap follows. The force $F_v=\kappa_{\rm g}\sum_p v_p O_p$ is invariant and bounded. If $Q_0F_v|0\rangle=0$, positivity of the wavefunction requires the sum of characters to equal a constant Haar-almost-everywhere. The distinct fundamental plaquette characters are orthogonal in product Haar measure with zero mean and unit norm. Their coefficients must all vanish. Therefore the affine susceptibility and induced inertia are strictly positive on all independent magnetic-source directions, with negative definite vacuum Hessian at fixed finite lattice. This all-coupling rank argument uses the entire representation space and gives no volume-independent numerical bound.
+
+At the electric reference $\gamma=0$, the vacuum is constant and every $O_p|0\rangle$ has electric energy three in units $\kappa_{\rm g}$. Thus the exact frequency response for each independent plaquette is
+\begin{align}
+\chi_{pq}(i\omega)&=\kappa_{\rm g}\frac{6}{9+(\hbar\omega/\kappa_{\rm g})^2}\delta_{pq},\\
+\chi_0&=\frac{2\kappa_{\rm g}}{3}I,\qquad
+\mathcal M=\frac{2\hbar^2}{27\kappa_{\rm g}}I.
+\end{align}
+This is a benchmark at zero magnetic coefficient in electric units. It is not a numerical physical prediction at infinite $g$ and finite $\kappa_{\rm g}$. At positive $\gamma$ the preceding interacting dispersion calculation established nontrivial virtual exchange, and we can quantify the change of the inertia in the full interacting Hamiltonian by a simple resolvent estimate.
+
+Use dimensionless $\epsilon=2P_*|\gamma|\le1$ and let $P$ and $P_0$ be the interacting and electric ground projections. The unperturbed first gap is three, so the contour of radius $3/2$ about zero and the resolvent identity give, for $\epsilon<3/2$,
+\begin{equation}
+\|P-P_0\|\le d_P=\frac{\epsilon}{3/2-\epsilon}.
+\end{equation}
+The normalized ground vectors in consistent phase differ by at most $2d_P$. The dimensionless interacting gap is at least $3-2\epsilon\ge1$ by min--max. Let $R=(H_{\rm g}/\kappa_{\rm g}-E_0/\kappa_{\rm g}+P)^{-1}-P$ and similarly $R_0$ at the electric endpoint. The shifted inverses have norm at most one. Since the shift in the operator plus its ground energy is at most $2\epsilon$, the resolvent identity yields
+\begin{equation}
+\|R-R_0\|\le2\epsilon+2d_P,qquad
+\|R^j-R_0^j\|\le j(2\epsilon+2d_P).
+\end{equation}
+The latter is the telescoping product bound. For real unit source $v$, $\|\sum_p v_p O_p\|\le2\sqrt{P_*}$. Applying these estimates to its two ground-state vectors and to $R^j$ gives the following uniform-in-direction, finite-volume errors:
+\begin{align}
+\left\|\frac{\chi_0(\gamma)}{\kappa_{\rm g}}-\frac23I\right\|
+&\le8P_*[4d_P+2\epsilon+2d_P],\\
+\left\|\frac{\kappa_{\rm g}}{\hbar^2}\mathcal M(\gamma)-\frac2{27}I\right\|
+&\le8P_*[4d_P+3(2\epsilon+2d_P)].
+\end{align}
+For the conservative test $L=6$, $P_*=648$, $\gamma=10^{-18}$, the full interacting inertia eigenvalues in units $\hbar^2/\kappa_{\rm g}$ are all in $[0.074074073988973,\ 0.074074074159175]$. At the same parameters the interacting susceptibility eigenvalues in units $\kappa_{\rm g}$ lie in $[0.666666666626355,\ 0.666666666706978]$. The bounds enclose the exact infinite-representation operators at fixed finite lattice, not just a magnetic truncation. The coupling is deliberately tiny because the sufficient norm estimate is extensive. The estimate is not useful uniformly as $L\to\infty$ or $b\to0$, and does not control the weak-coupling continuum path or actual gravitational stress response. It controls the independent gauge-invariant magnetic probes with their stated parametrization.
+
+\section{A tensor test of gravitational degrees of freedom}
+
+The previous three-dimensional periodic comparator has four bonds from each $A$ site to adjacent $B$ sites. For uniform weights it has positive acoustic propagation tensor $Q=(4I-\one\one^T)/8$ in primitive Fourier coordinates. Its four weights can be varied as independent microscopic stiffness sources without postulating a metric strain. In a fixed tetrahedral Cartesian embedding choose the four displacement vectors
+\begin{equation}
+d_a=\ell n_a,\quad n_a\in
+\frac1{\sqrt3}\{(1,1,1),(1,-1,-1),(-1,1,-1),(-1,-1,1)\}.
+\end{equation}
+This is the orthonormal-coordinate representation of the same specified comparator, not a new result of geometry selection. The vectors sum to zero and $\sum_a d_a d_a^T=(4\ell^2/3)I$. With weights $w_a>0$, $W=\sum_a w_a$, its acoustic dispersion eigenvalue has expansion
+\begin{align}
+W-\left|\sum_a w_a e^{ik\cdot d_a}\right|
+&=k^TQ(w)k+O(|k|^4),\\
+Q(w)&=\frac12\left[
+\sum_a w_a d_a d_a^T
+-\frac{(\sum_a w_a d_a)(\sum_a w_a d_a)^T}{W}\right] .
+\end{align}
+The expression is obtained from the quadratic expansion of the squared modulus, followed by division by the nonzero even denominator $W+|\sum_a w_a e^{ik\cdot d_a}|$. At $w_a=1$ the common propagation matrix is $C=\gamma_{\rm s}^2 Q=(2\ell^2\gamma_{\rm s}^2/3)I$. Because the first moment $\sum_a d_a$ vanishes, the linear tangent is
+\begin{equation}
+\delta Q=\frac12\sum_a \delta w_a\,d_a d_a^T.
+\end{equation}
+Its diagonal entries are identical, each $\ell^2\sum_a\delta w_a/6$. Its three independent off-diagonal entries are controlled by the three independent signed sums of the weights. The coefficient map from weights to the common diagonal trace and three off-diagonal components is, ignoring nonzero row normalizations, a four-by-four Hadamard matrix:
+\begin{equation}
+T=\begin{pmatrix}
+1&1&1&1\\
+1&-1&-1&1\\
+1&-1&1&-1\\
+1&1&-1&-1
+\end{pmatrix},\qquad TT^T=4I.
+\end{equation}
+Hence the tangent rank is exactly four. The two diagonal traceless directions of symmetric three-by-three tensors are missing. At fixed lapse, the derivative $\delta h=-N^2 C^{-1}\delta C C^{-1}$ is an invertible map on symmetric matrices; at this isotropic background it preserves the same missing directions. Allowing a common lapse variation adds only an isotropic component and cannot restore them.
+
+For a wave-vector along the first Cartesian axis, transverse-traceless metric polarizations include the plus deformation $\operatorname{diag}(0,1,-1)$ and the cross deformation with only $yz$ and $zy$ entries. The plus direction is absent from the propagation-tensor tangent generated by these four bond weights; the cross direction is accessible. If homogeneous strains are coupled via the explicit nearest-bond rule $\delta w_a=n_a^T e n_a$, then $e=\operatorname{diag}(0,1,-1)$ gives $\delta w_a=0$ for every $a$, so its linearized microscopic force and induced inertia also vanish in this channel. The cross deformation gives nonzero forces. Thus even positive full-rank inertia in the four independent bond coefficients cannot supply the two complete transverse-traceless polarization directions of a continuum tensor through this particular linearized metric map. This is a homogeneous-tangent obstruction for the specified weights, embedding and deformation rule. It does not rule out additional bond directions, dynamical graph rewiring, nonlinear embeddings, or other derived continuum degrees of freedom. Nothing in the finite graph rank-14 result identifies its source subspace with these spacetime helicities.
+
+\section{The induced effective action and its stability}
+
+In a real gapped family, away from singular eigenvalue crossings, the preceding derivative expansion supplies a local adiabatic contribution
+\begin{equation}
+\Gamma_{\rm eff}[q]=\int\dd t
+\left[\tfrac12 (\mathcal G^{\rm bare}_{ab}+\mathcal M_{ab})\dot q^a\dot q^b
+-U_{\rm bare}(q)-E_0(q)+\cdots\right].
+\end{equation}
+This is conditional on slowly varying coordinates, the stated finite gap controls and a separately specified bare term. The dots denote higher derivatives and terms not established by the symmetric quadratic monochromatic response. The bare dynamics does not follow from promoting external probes to dynamical variables. Let $\mathcal G=\mathcal G^{\rm bare}+\mathcal M$, $U=U_{\rm bare}+E_0$. Varying this action gives
+\begin{align}
+\mathcal G_{ab}\ddot q^b+\Gamma_{abc}\dot q^b\dot q^c+\partial_aU&=0,\\
+\Gamma_{abc}&=\tfrac12(\partial_b\mathcal G_{ac}
++\partial_c\mathcal G_{ab}-\partial_a\mathcal G_{bc}).
+\end{align}
+If $\mathcal G$ is singular, this equation includes constraints and cannot simply be inverted to solve for all accelerations.
+
+At a stationary reference the static stiffness is
+\begin{equation}
+K_{\rm stat}=U_{\rm bare,ab}+\langle H_{ab}\rangle-\chi_0.
+\end{equation}
+For affine sources and no direct geometric stiffness it is negative semidefinite, strictly negative on the response subspace. This excludes a stable unconstrained stationary configuration derived exclusively from its affine gapped vacuum response with positive inertia. It is a local stability statement, not an assertion that arbitrary curved configuration manifolds or nonlinear Hamiltonian couplings must be unstable. On the two-orbit active axis, for example, the exact single-pole response has Euclidean kernel $K_b-\chi_*/[1+(\hbar\omega/(J_*D))^2]$ if a direct constant stiffness $K_b$ is added and the linear force is balanced. Here $\chi_*$ is the positive susceptibility in a unit active source direction. With no added kinetic term, the real retarded quadratic equation has a subgap root at
+\begin{equation}
+\omega_*^2=\left(\frac{J_*D}{\hbar}\right)^2
+\left(1-\frac{\chi_*}{K_b}\right),
+\qquad K_b>\chi_* .
+\end{equation}
+This is a stable collective mode in the specified quadratic action; it becomes soft as $K_b\downarrow\chi_*$. At $K_b=\chi_*$ a zero quadratic stiffness is obtained by tuning an independently specified direct term. It is not a symmetry-protected graviton. For an adiabatically slow collective mode this root must be well below the microscopic gap. If a massless pole is to follow without adjustment, the microscopic geometry law must force the balance through its constraints or symmetry. The same conclusion applies to the full graph and matter source matrices after proper joint-coordinate pullback.
+
+Independent sector contributions add only for a product vacuum and common independently specified deformation pullbacks, since their connected cross correlations then vanish. In an interacting joint theory one must use its full force spectral measure, including cross terms. A consistent comparison of geometric inertia from multiple sectors thus requires more than dimensional matching of numbers in different source coordinates. Their common temporal and spatial geometry and actual microscopic stress couplings must be established, rather than inferred from the positivity of each independent matrix.
+
+\section{General relativity and the clock-volume constraint}
+
+At fixed positive lapse and zero shift, the spatial metric $h_{ij}$ in the Arnowitt--Deser--Misner decomposition of the Einstein action has kinetic form proportional to $K_{ij}K^{ij}-K^2$, where $K_{ij}=\dot h_{ij}/(2N)$ at zero shift \cite{adm}. In natural units expand about $h_{ij}=\delta_{ij}$. Writing $h_{ij}=\delta_{ij}+s_{ij}$, the unreduced kinetic form is proportional to
+\begin{equation}
+\dot s_{ij}\dot s_{ij}-(\tr\dot s)^2
+=\|\dot s_{\rm traceless}\|_F^2-\frac23(\tr\dot s)^2 .
+\end{equation}
+It is positive on five traceless homogeneous components and negative on the trace direction. Positive semidefinite matter-induced inertia alone cannot equal this unreduced metric kinetic tensor through an invertible real coordinate change (inertia of a quadratic form is preserved by congruence). This does not contradict positivity of the reduced two physical transverse-traceless gravitational polarizations. Lapse and shift enforce Hamiltonian and momentum constraints, which remove nonphysical degrees of freedom; after reduction the physical kinetic block is positive. Establishing the correct constraint structure, derivatives in spatial directions and conserved source coupling is necessary before comparing an induced microscopic tensor to that physical block. A finite-dimensional real source response with arbitrary rank does not establish those constraints.
+
+For comparison only, a verified tensor action of Einstein form near flat spacetime would have
+\begin{equation}
+\Gamma^{(2)}_{\rm TT}=\frac{1}{64\pi G_{\rm eff}}\int\dd t\dd^3x\,
+[(\dot s_{ij}^{\rm TT})^2-(\partial_k s_{ij}^{\rm TT})^2]
+\end{equation}
+in natural units and appropriate normalization of the metric deformation. Its inverse two-point kernel has massless poles and a shared wave speed. The earlier reconstructed common propagation geometry is a candidate speed constraint, not a derivation of this massless spin-two action. The present tetrahedral tangent calculation fails to supply both tensor directions through the four weight variables. It does not decide what an unrestricted dynamical geometry with a proper continuum limit might supply.
+
+The independently reconstructed homogeneous metric in the previous investigation obeys
+\begin{equation}
+h=N^2 C^{-1},\quad
+V=V_c N^3/\sqrt{\det C},\quad
+H_{\rm phys}=\frac1{3N}\frac{\dot V}{V}.
+\end{equation}
+If a physically calibrated log-volume coordinate $\rho=\log(V/V_A)$ did satisfy the adiabatic action above with inertia $G_\rho(\rho)$ and effective potential $U(\rho)$, its equation at constant unit lapse would be $G_\rho\ddot\rho+G_\rho'\dot\rho^2/2+U'=0$. Then $H_{\rm phys}=\dot\rho/3$ and $\dot H_{\rm phys}=-[9G_\rho'H_{\rm phys}^2/2+U']/(3G_\rho)$. These relations are conditional reduced-coordinate mechanics and do not derive a Friedmann constraint: the lapse variation, stress energy and spatial metric dynamics would have to give the same evolution. The inertia computed from the seven-resource ground-state volume proxy does not derive that physical calibration, does not fix $U$ and does not supply a lapse constraint. In particular the earlier periodic volume from an initial non-vacuum graph state cannot be interpreted as a solution of this new adiabatic vacuum dynamics without a controlled microscopic equation coupling them.
+
+\section{Consequence for the next investigation}
+
+An exact positive geometric inertia and an exact negative static susceptibility have now been derived for natural graph, oscillator and gauge source families. The original two-orbit response has a single active direction; the full graph source response is a rank-14 four-pole spectral operator, with exact rational first and third inverse moments. The full coupled oscillator has rank 21 on its independent edge stiffness probes, and the gauge field response has full plaquette-source rank at fixed volume, with rigorous interacting numerical bounds at sufficiently small magnetic coefficient. These are different probes with different coordinates. Neither their ranks nor positivity alone establish a joint physical spacetime variable.
+
+The next decisive step is to obtain a dynamical family of geometric variables from the original switch and coupled laws whose tangent map onto the physical metric supports both tensor polarizations, derive its direct stiffness and constraints, and calculate the spatial-momentum dependence of the full inverse geometric kernel. That calculation must test transversality, the massless dispersion and positive physical residue in a common metric normalization, rather than fit a massless root by choosing a direct stiffness. The need for volume-uniform spectral controls, common physical clock and nontrivial interacting continuum construction remains explicit. This is an extension of the conditional architecture, not a claim of a proved continuum mass gap, emergent Einstein equations or a unique physical cosmological prediction.
+
+\section*{Reproducibility}
+The companion Python certificate exhaustively enumerates the 465 graph configurations and the stabilizer quotient, computes its inverse moments and rational frequency kernel, isolates the four coupled poles, verifies the projector rank and evaluates the two-orbit, oscillator and finite-volume gauge intervals. Its arithmetic uses rational numbers, bisection and exact matrix elimination. Pure-mathematical enclosures use 36 decimal places and dimensionless observable benchmarks 15 decimal places; the paper does not claim physical unit calibration or a numerical diagonalization of the full coupled oscillator and gauge Hamiltonians. The full-space response ranks and gauge remainder are proved analytically in the text.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{cosmo} K. Blaze, \emph{This From That: Cosmology Connection 001}, Dec. 29, 2026.
+\bibitem{metric} K. Blaze, \emph{This From That: Propagation Metric 001}, Dec. 29, 2026; F004--F006 coupled microscopic-law investigations.
+\bibitem{universality} K. Blaze, \emph{This From That: Dynamical Metric Universality 001}, Dec. 29, 2026.
+\bibitem{su2} \emph{Constructive SU(2) Yang--Mills Mass-Gap Investigation}, research supplement to Spectral Chronometry of Inertia, Dec. 29, 2026.
+\bibitem{dp} L. D'Alessio and A. Polkovnikov, Emergent Newtonian dynamics and the geometric origin of mass, Ann. Phys. \textbf{345}, 141--165 (2014), \href{https://arxiv.org/abs/1309.6354}{arXiv:1309.6354}.
+\bibitem{adm} S. Mukohyama, \emph{Gravitational Theories}, lecture notes, \href{https://indico.math.cnrs.fr/event/5761/contributions/4536/attachments/2748/3505/Mukohyama_part1.pdf}{Part 1, ADM kinetic decomposition}. The standard Einstein-action comparison is used here to distinguish constrained gravitational kinetic terms from positive reduced matter response.
+\end{thebibliography}
+\end{document}

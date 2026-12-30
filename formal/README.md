@@ -1,6 +1,6 @@
 # Formal verification
 
-This collection exposes **19 distinct Lean source versions** recovered from the existing repository (29 direct source occurrences). Source bytes are preserved exactly; duplicate bytes have one organized location. Both versions of `TFT_Core_Proofs.lean` are kept separately.
+This collection exposes **20 distinct Lean source versions** recovered from the existing repository (34 active archive source occurrences). Source bytes are preserved exactly; duplicate bytes have one organized location. Both versions of `TFT_Core_Proofs.lean` are kept separately.
 
 | Source group | Files | Status | Evidence |
 | --- | ---: | --- | --- |
@@ -9,13 +9,14 @@ This collection exposes **19 distinct Lean source versions** recovered from the 
 | [C36](lean-4.19/c36/) | 3 | Archived check | [Log](logs/c36.log) |
 | [Bridge 001](lean-4.19/bridge-001/) | 1 | Archived check | [Log](logs/bridge-001.log) |
 | [Bridge 002](lean-4.19/bridge-002/) | 1 | Archived check | [Log](logs/bridge-002.log) |
+| [Bridge 003](lean-4.19/bridge-003/) | 1 | Archived check | [Log](logs/bridge-003.log) |
 | [Finite canonical and exchange drafts](lean-4.19/drafts/) | 2 | Not verified in their supplied archives | Not included in default verification |
 | [Separate Lean companion](companion/) | 4 | Archived, unverified here | Original toolchain/configuration preserved |
 
 The archived proof series and kernel foundation overlap. Counts of axiom-dependency reports must not be added and described as unique theorems or physical laws. A check applies to the version and exact formal statement in the source, not to every claim in the corresponding manuscript.
 
 - [Source manifest](source-manifest.csv) — SHA-256 hashes, version-specific status and corresponding reports.
-- [Source provenance](source-provenance.csv) — original archive/member names and root-file occurrences.
+- [Source provenance](source-provenance.csv) — original archive/member names; retired root aliases are in the migration ledger.
 - [Calibration log](logs/calibration.log) and [renormalized selection log](logs/renormalized-selection.log) — individual archived checks.
 
 ## Fresh verification (Lean 4.19.0)
@@ -29,7 +30,7 @@ lake exe cache get
 bash verify.sh
 ```
 
-The script checks each of the 13 previously checked source versions independently (so overlapping declaration names do not collide). It rejects failed compilation, admitted-proof diagnostics, unexpected axiom dependencies or missing dependency reports for explicit `#print axioms` commands. Standard reported dependencies allowed are `propext`, `Classical.choice` and `Quot.sound`. The script writes fresh logs under a temporary directory by default (or a path supplied in `TFT_LOG_DIR`); archived logs remain untouched.
+The script checks each of the 14 previously checked source versions independently (so overlapping declaration names do not collide). It rejects failed compilation, admitted-proof diagnostics, unexpected axiom dependencies or missing dependency reports for explicit `#print axioms` commands. Standard reported dependencies allowed are `propext`, `Classical.choice` and `Quot.sound`. The script writes fresh logs under a temporary directory by default (or a path supplied in `TFT_LOG_DIR`); archived logs remain untouched.
 
 The default target does not attempt the two drafts. To examine them independently, run `lake env lean drafts/TFT_Finite_Canonical_Draft.lean` or `lake env lean drafts/TFT_Constructive_Exchange_Draft.lean`. Do not interpret a successful compilation of a sublemma as a full proof of the corresponding physical claim.
 

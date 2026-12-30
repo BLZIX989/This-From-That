@@ -1,0 +1,495 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry,graphicx}
+\geometry{margin=.83in}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\HS}{\mathrm{HS}}
+\begin{document}
+\begin{center}
+{\small THIS FROM THAT \quad / \quad RESEARCH CHAPTER 03}\\[8pt]
+{\LARGE\bfseries The algebraic boundary of physical law}\\[5pt]
+{\large From $\mathcal A_F$ to the finite Dirac operator, Higgs and spectral action}\\[8pt]
+Keith Blaze \quad $\vert$ \quad December 2026
+\end{center}
+\begin{abstract}
+I examine what follows from the finite algebra in A16-0079 without
+treating the remaining spectral-triple data as consequences by assumption.
+For the chosen one-generation particle bimodules, I construct the
+32-dimensional real graded representation and solve the first-order
+constraints exactly. The solution space has 16 complex parameters, reduced
+to precisely five by imposing a color- and electromagnetism-preserving
+vacuum. Its internal scalar fluctuations have four real components.
+Gauge-anomaly cancellation selects the connected unimodular hypercharge
+direction. Exact trace identities give conditional Higgs and gauge
+normalizations. A family of color algebras and a neutral-pair orientability
+obstruction delimit the mathematical foundation. The accompanying
+certificate completes 40 checks.
+\end{abstract}
+
+\section{The algebra and its irreducible representations}
+The archived A16-0079, $\mathcal A_F=\mathbb C\oplus\mathbb H\oplus
+M_3(\mathbb C)$, is a real finite-dimensional involutive algebra.
+The source register has 2,720 rows; the certificate preserves the
+relevant original IDs and normalized hashes, including A16-0081,
+A16-0082, A16-0083, A18-0050, A18-0051 and H03-0388.
+I take $\mathcal A_F$ as an input here rather than assert its emergence.
+
+The three component dimensions are two, four and 18 over the reals:
+\begin{equation}
+\boxed{\dim_{\mathbb R}\mathcal A_F=24.}
+\end{equation}
+The complexification is
+\begin{equation}
+\mathcal A_F\otimes_{\mathbb R}\mathbb C
+\cong\mathbb C\oplus\mathbb C\oplus M_2(\mathbb C)
+\oplus M_3(\mathbb C)\oplus M_3(\mathbb C).
+\end{equation}
+Indeed, $z\otimes w\mapsto(zw,\bar z w)$ gives the two complex
+components of $\mathbb C\otimes_{\mathbb R}\mathbb C$.
+The quaternion representation
+\[
+a+bi+cj+dk\longmapsto
+\begin{pmatrix}a+ib&c+id\\-c+id&a-ib\end{pmatrix}
+\]
+extends complex-linearly to $M_2(\mathbb C)$, and entrywise
+complexification gives the two matrix components. Hence the five
+irreducible complex representation types are
+$C_+,C_-,H,M_+,M_-$, of dimensions $1,1,2,3,3$.
+The two signed labels for each complex summand use the defining and
+complex-conjugate actions. The 25 ordered types
+$V_i\otimes V_j^*$ are the elementary complex bimodules.
+
+Involution-preserving unitaries form
+\begin{equation}
+U(\mathcal A_F)=U(1)\times SU(2)\times U(3),
+\end{equation}
+as the quaternion matrix above has determinant $a^2+b^2+c^2+d^2$.
+The local dimension is 13. The inner automorphism group is
+$SO(3)\times PU(3)$: central elements act trivially on the algebra
+itself, but need not act trivially on matter bimodules. In particular
+hypercharge is not obtained from inner automorphisms of the bare
+finite algebra alone.
+
+\section{The chosen real graded bimodule space}
+I choose the six known one-generation matter bimodules, with
+physical particle labels and chirality,
+\begin{center}
+\begin{tabular}{llll}
+Particle multiplet & Left label & Right label & Dimension\\
+\hline
+$Q_L$ & $H$ & $M_-$ & 6\\
+$u_R$ & $C_+$ & $M_-$ & 3\\
+$d_R$ & $C_-$ & $M_-$ & 3\\
+$L_L$ & $H$ & $C_+$ & 2\\
+$e_R$ & $C_-$ & $C_+$ & 1\\
+$\nu_R$ & $C_+$ & $C_+$ & 1
+\end{tabular}
+\end{center}
+A bimodule is the rectangular matrix space
+$M_{d_i,d_j}(\mathbb C)$, with left multiplication and right
+multiplication by the corresponding representations. The gauge lift
+acts by $x\mapsto u_i x u_j^\dagger$. Including the
+charge-conjugate modules, with $J(x)=x^\dagger$ exchanging
+the two endpoints, gives $\dim_{\mathbb C}\mathcal H_F=32$ per
+generation. Choosing opposite grading for particle and antiparticle
+implements the finite KO-dimension-six reality signs
+\begin{equation}
+\Gamma_F=\begin{pmatrix}I_{16}&0\\0&-I_{16}\end{pmatrix},
+\qquad
+J_F=\begin{pmatrix}0&I_{16}\\I_{16}&0\end{pmatrix}K,
+\quad J_F^2=I,\quad J_F\Gamma_F=-\Gamma_FJ_F.
+\end{equation}
+The 24-dimensional real algebra representation is faithful.
+Because left and right multiplications commute, the order-zero
+condition is exact:
+\begin{equation}
+[\pi(a),J_F\pi(b)^*J_F^{-1}]=0 .
+\end{equation}
+Both the representation and grading commute. The certificate
+constructs all 24 real basis elements and checks these relations.
+No algebraic implication fixes the number of copies of this
+representation or requires exactly these six bimodules.
+
+\section{Anomaly cancellation determines relative hypercharge}
+For central generators parameterized by $\lambda=e^{i\alpha}$,
+$m=e^{i\beta}c$ with $c\in SU(3)$, take $\alpha,\beta$ as the
+coefficients of an infinitesimal Abelian direction.
+Left minus right action gives
+\begin{equation}
+(Y_Q,Y_u,Y_d,Y_L,Y_e,Y_\nu)
+=(\beta,\alpha+\beta,-\alpha+\beta,-\alpha,-2\alpha,0).
+\end{equation}
+The mixed $SU(3)^2U(1)$ and gravitational anomalies vanish
+identically. The other coefficients, using physical chiral particles
+with right contributions subtracted, are
+\begin{align}
+\mathcal A_{SU(2)^2U(1)}&=\tfrac12(3\beta-\alpha),\\
+\mathcal A_{U(1)^3}&=6\alpha^2(\alpha-3\beta).
+\end{align}
+Thus for this representation a nontrivial anomaly-free Abelian
+direction has $\alpha=3\beta$.
+It is also the connected unimodular direction:
+\begin{equation}
+\det_{\mathcal H_F}\pi(\lambda,q,m)=\lambda^4(\det m)^{-4}.
+\end{equation}
+To see this, the determinants of the six particle left actions
+multiply to one; their charge-conjugate left actions contribute
+$(\det m)^{-2-1-1}\lambda^{2+1+1}$.
+Consequently the connected determinant-one subgroup is
+$\det m=\lambda$. Normalizing the scalar charge to $1/2$
+gives all SM hypercharges:
+\begin{equation}
+\boxed{(Y_Q,Y_u,Y_d,Y_L,Y_e,Y_\nu)=
+(1/6,2/3,-1/3,-1/2,-1,0).}
+\end{equation}
+The conventional left-Weyl anomaly checks agree.
+There are four weak doublets per generation, so the usual $SU(2)$
+global anomaly is absent. The global kernel on these representations
+is the $\mathbb Z_6$ kernel already established in Chapter 02.
+Global topology may require additional specification.
+
+For comparison, if I do not assume these particular bimodule charges,
+let a general quark doublet have charge $q$, lepton doublet $l$ and
+scalar charge $h$. Yukawa invariance requires
+$Y_u=q+h$, $Y_d=q-h$, $Y_e=l-h$, $Y_\nu=l+h$.
+The mixed weak anomaly gives $l=-3q$; the gravitational anomaly
+vanishes and the cubic anomaly becomes $-6h^2(3q+l)$.
+With a right-handed neutrino there are two continuous charge
+directions before normalization, $Y$ and $B-L$.
+A gauge-invariant bare Majorana term additionally requires
+$l+h=0$, hence $h=3q$. Without a neutrino the mixed gravitational
+anomaly instead requires this condition. Thus the apparent
+hypercharge uniqueness has precise input requirements.
+
+\section{Exact solution of the finite first-order constraints}
+I impose the real-even algebraic conditions
+\begin{equation}
+D_F^\dagger=D_F,\qquad
+D_F\Gamma_F=-\Gamma_FD_F,\qquad
+D_FJ_F=J_FD_F.
+\end{equation}
+In a basis where $J_F$ exchanges the two grading sectors by
+complex conjugation, they are equivalent to
+\begin{equation}
+\boxed{D_F=\begin{pmatrix}0&X\\X^\dagger&0\end{pmatrix},
+\qquad X=X^{\mathsf T}.}
+\end{equation}
+The number of free complex entries of $X$ is 136.
+Let $L_\pm(a)$ and $R_\pm(b)$ be the left and opposite algebra
+actions on the two grading spaces. The first-order condition
+$[[D_F,\pi(a)],\pi^o(b)]=0$ becomes in its upper block
+\begin{align}
+0={}&(X L_-(a)-L_+(a)X)R_-(b)\\
+&-R_+(b)(X L_-(a)-L_+(a)X).
+\end{align}
+It is enough to test a real basis of 24 elements in both factors,
+because the relation is bilinear. The lower block follows from
+self-adjointness and closure under adjoint.
+
+The sparse Gaussian-integer constraint matrix has 490 distinct
+nonzero rows. Exact Gaussian rational nullspace calculation yields
+\begin{equation}
+\boxed{\operatorname{rank}_{\mathbb C}\mathcal C_{\rm FO}=120,
+\qquad\dim_{\mathbb C}\ker\mathcal C_{\rm FO}=16.}
+\end{equation}
+For independent interpretation, choose positive grading modules
+$\bar Q,u,d,\bar L,e,\nu$ and pair them with their $J_F$ images.
+The following upper-block supports remain:
+\begin{center}
+\begin{tabular}{l r}
+Block of symmetric $X$ & Complex parameters\\
+\hline
+$\bar Q,u$ and $\bar Q,d$ & $2+2$\\
+$\bar L,e$ and $\bar L,\nu$ & $2+2$\\
+$u,e$ and $u,\nu$ & $3+3$\\
+$e,\nu$ and $\nu,\nu$ & $1+1$\\
+\hline Total & 16
+\end{tabular}
+\end{center}
+All other blocks vanish. Shared-endpoint blocks are right- or
+left-module intertwiners; this is the finite first-order mechanism.
+The extra allowed blocks disprove uniqueness of the conventional
+mass operator under the tested algebraic conditions alone.
+
+\section{The five-parameter color- and charge-preserving vacuum}
+I now impose an additional physical requirement: the vacuum
+operator commutes with unbroken $SU(3)_C$ and electric charge $Q$.
+Let $\widehat Z=\pi(Z)-\pi^o(Z)$ be the gauge lift of an
+anti-Hermitian Lie generator. The vacuum equation is
+\begin{equation}
+\boxed{[D_F,\widehat Z]=0,\qquad
+Z\in\mathfrak{su}(3)_C\oplus\mathfrak u(1)_{\rm em}.}
+\end{equation}
+On the 16-dimensional solution space this yields 11 additional
+independent complex linear constraints. The exact kernel is
+five-dimensional. Color invariance eliminates the $u,e$ and $u,\nu$
+blocks, and electromagnetism eliminates the charged $e,\nu$ block.
+In each two-component weak vector only one electric-charge-preserving
+direction remains. The neutral $\nu,\nu$ block survives.
+Therefore
+\begin{equation}
+\boxed{
+136\xrightarrow{\text{first order}}16
+\xrightarrow{\text{unbroken color and charge}}5
+}
+\end{equation}
+in complex dimension. The computed kernel is precisely the span of
+the conventional four Yukawa arrows plus one neutral Majorana arrow:
+\[
+y_u,\quad y_d,\quad y_e,\quad y_\nu,\quad M_R.
+\]
+The calculation uses complex linear constraints without fixing
+their numerical values or removing unphysical field phases.
+For three copies the Yukawa parameters become complex
+generation matrices and $M_R$ is symmetric; observed flavor
+angles, masses, phases and the number of generations are not
+determined by these equations.
+
+\section{A precise orientability obstruction}
+The chosen right-handed neutral particle and its charge conjugate
+are both $C_+\mid C_+$ modules. All left and opposite algebra
+actions are identical on these two one-dimensional subspaces,
+whereas their gradings are opposite. Every zero-cycle represented
+by $\sum_i\pi(a_i)\pi^o(b_i)$ therefore has the same diagonal value
+on the two states. It cannot equal $\Gamma_F$ there.
+Thus, with these particular bimodules, the usual finite
+zero-dimensional orientability condition fails. This is an
+explicit obstruction, not a failure of the order-zero or
+order-one tests. The candidate obeys the tested real-even
+KO-six identities but is not claimed to meet every real
+spectral-triple axiom. One must specify a suitable alternative
+axiom, algebra or representation if orientability is required.
+
+\section{The Higgs as the finite inner fluctuation}
+For a finite Dirac operator the one-forms are
+\begin{equation}
+\Omega^1_{D_F}(\mathcal A_F)
+=\left\{\sum_i\pi(a_i)[D_F,\pi(b_i)]\right\}.
+\end{equation}
+For a real first-order triple the self-adjoint fluctuation is
+$\Phi=D_F+A_F+J_FA_FJ_F^{-1}$ in the chosen KO convention [1,2].
+On a weak-left/right Yukawa block $M$, the commutator is
+\begin{equation}
+[D_F,\pi(b)]_{LR}
+=M\begin{pmatrix}\lambda_b&0\\0&\bar\lambda_b\end{pmatrix}
+-q_bM
+=\left[
+\begin{pmatrix}\lambda_b&0\\0&\bar\lambda_b\end{pmatrix}-q_b
+\right]M.
+\end{equation}
+The middle matrix and $q_b$ are quaternionic. Multiplication by
+left algebra elements preserves that structure. All four real
+quaternion directions are generated by choosing $b$ to be the
+central projection onto the complex summand and varying the
+quaternionic component of $a$.
+The same left quaternion acts on the quark and lepton blocks;
+no extra independent quaternion is produced. The neutral
+Majorana arrow commutes with the finite algebra, hence contributes
+no first-order scalar fluctuation in this construction.
+
+Write the total weak scalar matrix as
+\begin{equation}
+\boxed{
+\mathcal Q(H)=(\widetilde H,H)=
+\begin{pmatrix}\bar H_2&H_1\\-\bar H_1&H_2\end{pmatrix},
+\qquad H=\begin{pmatrix}H_1\\H_2\end{pmatrix}.}
+\end{equation}
+Then $\mathcal Q(H)^\dagger\mathcal Q(H)=(H^\dagger H)I_2$.
+The four real components transform as one complex weak doublet.
+For the normalized Abelian direction $H$ has $Y=1/2$.
+The certificate constructs the real Hermitian one-form span
+for an illustrative set of nonzero integer Yukawa parameters
+and computes the real rank exactly: four.
+The analytic quaternion argument explains its generality
+for the nondegenerate canonical Yukawa pattern.
+The vacuum magnitude and the scalar coupling still require dynamics.
+
+\section{Finite spectral invariants}
+Let $r^2=H^\dagger H$. For one generation, take real Yukawa
+parameters for the explicit calculation and set
+\begin{align}
+a&=3(|y_u|^2+|y_d|^2)+|y_e|^2+|y_\nu|^2,\\
+b&=3(|y_u|^4+|y_d|^4)+|y_e|^4+|y_\nu|^4,\\
+c&=|M_R|^2,\quad d=|M_R|^4,\quad e=|y_\nu|^2|M_R|^2 .
+\end{align}
+Each ordinary Dirac mass contributes four finite eigenstates
+including its conjugates, with additional color multiplicity.
+The neutral sector is a four-state chain with adjacent masses
+$r|y_\nu|,|M_R|,r|y_\nu|$. Expanding closed walks of lengths two
+and four, or multiplying the matrices directly, gives
+\begin{align}
+\boxed{\Tr_F\Phi^2=4ar^2+2c},\\
+\boxed{\Tr_F\Phi^4=4br^4+8er^2+2d}.
+\end{align}
+For the neutral chain the fourth trace is twice the sum of
+fourth powers of adjacent weights plus four times the sum of
+products of neighboring squared weights. This proves the
+coefficient eight in the mixed neutrino-Majorana term.
+The certificate symbolically evaluates both traces.
+Phase conventions do not affect these one-generation invariants.
+
+\section{From the finite algebra to the spectral action}
+The next assumption is a smooth closed Riemannian spin manifold $M$
+of dimension four and a product real geometry with $\mathcal A_F$.
+It provides
+\begin{equation}
+\mathcal A=C^\infty(M)\otimes\mathcal A_F,\quad
+\mathcal H=L^2(M,S)\otimes\mathcal H_F,\quad
+D=D_M\otimes I+\gamma_5\otimes D_F.
+\end{equation}
+Neither dimension four nor the existence of $M$ follows from
+$\mathcal A_F$. On the product, algebraic inner fluctuations
+generate the ordinary gauge connections plus the finite scalar
+fluctuation. This gives the archived A16-0081 through A16-0083:
+\begin{equation}
+\mathcal D_A=i\gamma^\mu(\nabla_\mu+A_\mu)+\gamma_5\Phi,
+\qquad
+S_B=\Tr f(\mathcal D_A^2/\Lambda^2).
+\end{equation}
+The covariant derivative, edge holonomies, curvature and
+finite fourth-moment identity then connect the theory to the
+previous chapters. The spin Dirac limit of $D_H$ is not a
+consequence of the finite algebra.
+
+For a smooth rapidly decaying positive profile $f$ define
+$f_4=\int_0^\infty u f(u)\dd u$, $f_2=\int_0^\infty f(u)\dd u$,
+$f_0=f(0)$. The heat expansion is
+\begin{equation}
+S_B\sim f_4\Lambda^4 a_0+f_2\Lambda^2 a_2+f_0 a_4+\cdots.
+\end{equation}
+For $n=\dim\mathcal H_F$, after the spin trace,
+\begin{align}
+a_0&=\frac{1}{16\pi^2}\int 4n\,\dd V,\\
+a_2&=\frac{1}{16\pi^2}\int[-nR/3-4\Tr_F\Phi^2]\,\dd V,\\
+a_4&=\frac{1}{16\pi^2}\int\left[
+\frac{n}{360}(-18C^2+11\mathcal G)
++\frac{R}{3}\Tr_F\Phi^2\right.\nonumber\\
+&\hspace{22mm}\left.
++2\Tr_F\Phi^4+2\Tr_F(D_\mu\Phi D^\mu\Phi)
+-\frac23\Tr_F\Omega_{\mu\nu}\Omega^{\mu\nu}
+\right]\dd V .
+\end{align}
+Here $\Omega$ is anti-Hermitian internal curvature, $\mathcal G$
+is the Gauss--Bonnet density and integrated total divergences
+are omitted. These are the standard Laplace-type heat invariants
+for the chosen spin Dirac convention, rather than identities for
+every discrete Hodge--Dirac operator. For example, the $R\Phi^2$
+term can be checked for constant $\Phi$ by multiplying the
+spin heat trace by $\Tr_F e^{-t\Phi^2}$.
+
+For a flat, constant scalar, subtraction of field-independent terms
+and insertion of the finite traces yields
+\begin{equation}
+\boxed{V(r)=\frac{f_0 e-f_2\Lambda^2 a}{\pi^2}r^2+
+\frac{f_0 b}{2\pi^2}r^4.}
+\end{equation}
+For $f_0b>0$ and $f_2\Lambda^2 a>f_0e$, its stationary nonzero
+radial minimum is
+\begin{equation}
+r_*^2=\frac{f_2\Lambda^2 a-f_0 e}{f_0 b}.
+\end{equation}
+The canonical Higgs field is obtained from the scalar kinetic
+normalization; this formula is for the unnormalized $r$.
+It gives a conditional symmetry-breaking mechanism, not the
+observed vacuum expectation value. The Yukawa parameters,
+spectral profile and cutoff are not fixed.
+
+The gauge part reproduces the earlier trace ratio
+$I_Y:I_2:I_3=10/3:2:2$ per physical generation, with equal
+doublings in the full Hilbert trace.
+A single universal kinetic coefficient consequently yields
+$g_1^2=(5/3)g_Y^2=g_2^2=g_3^2$ and
+$\sin^2\theta_W=3/8$ at an assumed high-scale boundary.
+The usual Lorentzian gauge, Dirac and Higgs equations and their
+Feynman interactions follow from the corresponding action
+when the required continuation and field normalizations are given.
+The leading Euclidean Einstein--Hilbert coefficient is
+$-nf_2\Lambda^2 R/(48\pi^2)$, so ignoring the scalar-curvature
+correction gives $G=3\pi/(nf_2\Lambda^2)$ in natural units.
+That is conditional matching to Newton's constant, not an
+independent determination of gravity or its Lorentzian quantum limit.
+
+\section{Why the color dimension is not yet selected}
+The same construction can be tested against the alternative family
+\begin{equation}
+\mathcal A_N=\mathbb C\oplus\mathbb H\oplus M_N(\mathbb C),
+\quad N\ge 3.
+\end{equation}
+Replacing color triplets by $N$-plets in the same bimodule pattern
+gives $Y_Q=1/(2N)$, $Y_u=(N+1)/(2N)$,
+$Y_d=(1-N)/(2N)$, $Y_L=-1/2$, $Y_e=-1$, $Y_\nu=0$.
+The mixed weak anomaly sets $\alpha=N\beta$, the cubic anomaly
+is $6\alpha^2(\alpha-N\beta)$, the color anomalies cancel
+as $2-1-1=0$, and any odd $N$ also gives an even number $N+1$
+of weak doublets per generation. Thus local anomaly cancellation
+and the usual doublet parity criterion do not distinguish
+three colors from, for example, five or seven.
+
+The trace indices for the family are
+\begin{equation}
+I_Y=\frac{N+3}{2}+\frac1N,\quad
+I_2=\frac{N+1}{2},\quad I_N=2.
+\end{equation}
+At a common spectral normalization,
+$\sin^2\theta_W=I_2/(I_Y+I_2)=N/[2(N+1)]$.
+If in addition I impose equality of the conventionally normalized
+weak and color couplings at the boundary, then
+\begin{equation}
+\boxed{I_2=I_N\ \Longrightarrow\ N=3.}
+\end{equation}
+This is a conditional selection theorem within this family, not
+a derivation of the required coupling equality. The code checks
+these identities symbolically for arbitrary positive integer $N$.
+
+\section{The boundary of determination}
+The decomposition of the algebra into complex numbers, quaternions
+and a complex matrix algebra is not itself assumption-free.
+The matrix algebra is $\operatorname{End}_{\mathbb C}(\mathbb C^3)$;
+its matrix units satisfy $E_{ij}E_{kl}=\delta_{jk}E_{il}$.
+The quaternionic factor uses $i^2=j^2=k^2=ijk=-1$.
+These elementary multiplication laws and the choice of direct
+sum are specified, not forced by physical logic.
+
+There are three exact nonuniqueness mechanisms. First, direct sums
+of copies of any valid representation preserve the homogeneous
+real-even and first-order equations and change the number of
+generations. Second, for any nonzero admissible $D_F$,
+$tD_F$ remains admissible for all $t>0$; its mass spectrum scales
+by $t$. Third, changing the positive spectral profile and cutoff
+changes the dimensionful action coefficients. None of these
+freedoms is removed by the finite algebra. Even the dimensionless
+ratios of Yukawa parameters remain free in the five-dimensional
+color- and charge-preserving subspace. The orientation obstruction
+further indicates missing geometric input.
+
+The explicit reconstruction therefore ends at a sharply
+defined conditional boundary: the finite algebra and its chosen
+representations determine the allowed operations and interaction
+structure, while an independent dynamical principle must select
+the representation multiplicity, Dirac data, spectral scales,
+and spacetime geometry. I do not interpret the conditional
+reconstruction as a theory of everything. An independently
+computed dimensionless observable, with no fitted parameter or
+assumed boundary relation, is the next decisive physical target.
+
+\section*{Reproduction and references}
+The companion certificate executes 40 checks using NumPy, SciPy and
+SymPy. Gaussian-integer coefficients are collected exactly using
+small integer arithmetic and the first-order nullspace and
+residual-gauge rank are evaluated over the exact complex rational
+field. The JSON certificate reports the original equation IDs,
+constraint ranks, allowed blocks, anomaly polynomials and trace
+identities. Run the Python source with the equation-register CSV
+path as the optional argument.
+
+\noindent [1] A. H. Chamseddine and A. Connes,
+The Spectral Action Principle, arXiv:hep-th/9606001.\par
+\noindent [2] W. D. van Suijlekom, Localizing gauge theories
+from noncommutative geometry, arXiv:1411.6482.\par
+\noindent [3] A. H. Chamseddine, A. Connes and W. D. van Suijlekom,
+Beyond the Spectral Standard Model: Emergence of Pati--Salam
+Unification, arXiv:1304.8050.\par
+\noindent [4] K. Blaze, This From That Equation Register,
+A16-0079, A16-0081--0083, A18-0050--0051 and H03-0388;
+The Gauge-Field Inverse Derivation, Chapter 02 (2026).
+\end{document}

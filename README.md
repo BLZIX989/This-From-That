@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Research snapshot:** December 30, 2026 · **Status:** Active research
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -17,10 +17,13 @@
 | Resource | What it contains |
 | --- | --- |
 | [Canonical equations and research specification](docs/canonical-equations.md) | Complete original equation reference, FM.01–FM.36, B.1–B.43, dependencies and open problems |
-| [Research and manuscript index](docs/research-index.md) | Published files in this repository, including PDFs and original reproducibility archives |
-| [Kernel-verified spectral foundation](TFT_Kernel_Verified_Foundation.pdf) | Spectral-edge reconstruction, response distinction and Euclidean inverse moments |
-| [Invariant generators and spectral response](This_From_That_Invariant_Generators_and_Spectral_Response.pdf) | Research manuscript |
-| [C36 finite microscopic model](This_From_That_C36.pdf) | Explicit finite gauge benchmark, Gauss constraints and interacting plaquette |
+| [Proof manuscript index](docs/research-index.md) | Curated analytical proofs, formal statements, exact certificates, and their original archives |
+| [Proof lineage and open obligations](docs/proof-lineage.md) | Evidence hierarchy, corrections, conditional results, and the next research target |
+| [Integrated proof collection](manuscripts/formal-foundations/TFT_Integrated_Proof_Collection.pdf) | Corrected C00–C22 proof campaign with stated hypotheses |
+| [Kernel-verified spectral foundation](manuscripts/formal-foundations/TFT_Kernel_Verified_Foundation.pdf) | Spectral-edge reconstruction, response distinction and Euclidean inverse moments |
+| [Invariant generators and spectral response](manuscripts/spectral-universality/This_From_That_Invariant_Generators_and_Spectral_Response.pdf) | Research manuscript |
+| [Bridge 003 — gauge-dressed current](manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | External-link phase response and controlled finite-model limit |
+| [C36 finite microscopic model](manuscripts/finite-microscopic/This_From_That_C36.pdf) | Explicit finite gauge benchmark, Gauss constraints and interacting plaquette |
 | [Lean 4 formalization](formal/README.md) | Browsable source versions, archived kernel-check logs and instructions |
 | [Computational reproducibility](computational/README.md) | Exact certificates, numerical diagnostics, recorded JSON outputs and commands |
 
@@ -50,13 +53,15 @@ The [full equation registry](docs/canonical-equations.md) specifies each model a
 
 ## Research status
 
+**Selection rule:** retain a document if it supplies a recorded result, a derivation with explicit hypotheses, a reproducible certificate, a counterexample or obstruction, or a concrete proof dependency. Incomplete steps are marked conditional or open rather than presented as completed physical identifications.
+
 | Layer | Result or objective | Evidence and limits |
 | --- | --- | --- |
 | Mathematical foundation | Cellular and algebraic identities; moment reconstruction and response distinction | [Formal statements and archived checks](formal/README.md); exact hypotheses matter |
-| Finite canonical model | Twisted gauge constraints, neutral fluxes and charge-cost certificates | [Finite model archive](TFT_Finite_Canonical_Reproducibility.zip); model-specific finite results |
-| Microscopic exchange | Constructive exchange, singlet selection in a specified benchmark | [Exchange archive](TFT_FM34_Exchange_Reproducibility.zip); analytical proof and computational certificates; Lean draft |
-| C36 dynamics | Neutral-state counting and finite plaquette spectral certificates | [C36 archive](TFT_C36_Complete_Reproducibility.zip); full-size gap argument is analytical, not fully kernel-formalized |
-| Calibration and renormalization | Conditional selection inequalities and finite matching | [Calibration](TFT_Calibration.pdf), [renormalized selection](TFT_Renormalized_Selection.pdf); not predictions of measured constants |
+| Finite canonical model | Twisted gauge constraints, neutral fluxes and charge-cost certificates | [Finite model archive](reproducibility/finite-microscopic/TFT_Finite_Canonical_Reproducibility.zip); model-specific finite results |
+| Microscopic exchange | Constructive exchange, singlet selection in a specified benchmark | [Exchange archive](reproducibility/finite-microscopic/TFT_FM34_Exchange_Reproducibility.zip); analytical proof and computational certificates; Lean draft |
+| C36 dynamics | Neutral-state counting and finite plaquette spectral certificates | [C36 archive](reproducibility/finite-microscopic/TFT_C36_Complete_Reproducibility.zip); full-size gap argument is analytical, not fully kernel-formalized |
+| Calibration and renormalization | Conditional selection inequalities and finite matching | [Calibration](manuscripts/calibration-geometry/TFT_Calibration.pdf), [renormalized selection](manuscripts/calibration-geometry/TFT_Renormalized_Selection.pdf); not predictions of measured constants |
 | Microscopic-to-physical bridge | Controlled effective descriptions and independent physical identification | [Canonical reference](docs/canonical-equations.md#physical-validation-and-open-problems); open |
 
 A **mathematical theorem** concerns precise hypotheses. A **microscopic derivation** concerns a specified model. A **physical identification** requires independent evidence relating the model to observed quantities. One does not automatically imply the next.
@@ -80,13 +85,16 @@ lake exe cache get
 bash verify.sh
 ```
 
-The default verification target includes 13 source versions with archived checks. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
+The default verification target includes 14 source versions with archived checks. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
 
 Python certificates are organized by their original experiment; see [computational instructions](computational/README.md). Exact and floating-point calculations are distinguished.
 
 ## Repository layout
 
 ```text
+manuscripts/               Research PDFs organized by theme
+sources/latex/             Editable manuscript sources
+reproducibility/           Original self-contained source and verification archives
 docs/                      Canonical equations, paper index, archived registries
 formal/                    Lean sources, provenance, archived verification logs
   lean-4.19/               Pinned formal-check project
@@ -96,7 +104,7 @@ scripts/                   Repository integrity checks
 .github/workflows/         Reproducibility automation
 ```
 
-Original PDFs, ZIPs, root Lean files and media remain at their existing paths to preserve citations and links. The organized directories expose selected contents of the original archives without substituting new research claims.
+Research manuscripts, source packages and reproducibility archives are organized by topic. The [migration ledger](docs/archive-import-manifest.csv) records renamed paths and exact duplicate dispositions. Retained research bytes are unchanged; earlier paths remain available in Git history. Superseded notes, speculative syntheses, and unrelated media are excluded from this proof checkpoint.
 
 ## Open research questions
 

@@ -1,0 +1,111 @@
+\input{preamble}
+\begin{document}
+\campaign{VOLUME I}{Canonical reconciliation}{Phases I--IV: geometry, exchange, spectrum, real time}
+\textbf{Scope.} This is a finite-model verification campaign, not a claim of a complete physical theory. The archival canonical equations FM.01--36, Section 9.1--47, the exchange continuation EX.01--14 and the 21-bridge proposal B.1--43 are reconciled without silently renumbering them. Section 8 is available as a chat quotation. A standalone numbered Section 10 and an authoritative FM.37--39 extension were not recovered; their subject matter is represented in B.23--37 and the exchange continuation. The companion CSV crosswalk explicitly marks the provisional FM.37--39 correspondence. It does not override the author's numbering.
+
+\section*{Campaign architecture}
+\begin{center}
+\begin{tabular}{p{0.15\linewidth}p{0.47\linewidth}p{0.26\linewidth}}
+\toprule
+Phase & Obligation & Disposition \\ \midrule
+I & Finite complex, gauge projection, closure & Exact, model-specific \\
+II & Virtual hopping and exchange & Second order; conditional transfer \\
+III & Probe spectra and distinction & Exact finite; earlier core record \\
+IV & SK, response, noise, equilibrium FDT & Analytical finite identities \\
+V--VI & Resolution, dephasing, entropy & New kernel proofs; see Vol. II \\
+VII--VIII & Nonselection, physical reconstruction & Proof and open criteria; Vol. III \\ \bottomrule
+\end{tabular}
+\end{center}
+Every bridge is a mathematical obligation. In particular the geometric graph, microscopic Hamiltonian, chosen statistical state, probe algebra and physical interpretation are independent specifications until connected by proofs. The graph and exchange certificates have been rerun on all five benchmark sizes. The full many-body Hamiltonian has not been diagonalized. The historical finite-measure Lean evidence is preserved separately from the new Lean 4.19.0 verification.
+
+\section{Phase I: microscopic consistency (B01--B04)}
+Include symmetry and observable algebra explicitly:
+\begin{equation}\boxed{\mathfrak M=(\mathcal C,\mathcal H_{\rm kin},\mathcal U,\mathcal A,H,\rho_0).}\tag{B.1}\end{equation}
+Here $\mathcal C$ is a finite chain complex over a declared ring, $\mathcal A$ a unital $*$-subalgebra containing $H=H^*$, $\mathcal U$ a unitary representation of a finite gauge group, and $\rho_0\ge0$, $\tr\rho_0=1$. The ordinary incidence boundary obeys
+\begin{equation}\partial_{k-1}\partial_k=0.\tag{B.2}\end{equation}
+Then $\partial_k(\partial_{k+1}c)=0$ for every $c$:
+\begin{equation}\operatorname{im}\partial_{k+1}\subseteq\ker\partial_k,\qquad H_k=\ker\partial_k/\operatorname{im}\partial_{k+1}.\tag{B.3}\end{equation}
+Lean \texttt{boundary\_image\_in\_kernel} checks the inclusion over arbitrary modules. Nonflat projectivity transport need not make a twisted chain complex nilpotent.
+For $\mathcal G$ finite, nonempty and $\mathcal U$ multiplicative and unitary, left translation permutes the group and inversion equals adjoint. Hence
+\begin{equation}\Pi=|\mathcal G|^{-1}\sum_{g\in\mathcal G}\mathcal U(g),\quad \Pi^2=\Pi=\Pi^*,\quad \operatorname{im}\Pi=\mathcal H_{\rm kin}^{\mathcal G}.\tag{B.4}\end{equation}
+Indeed $\mathcal U(h)\Pi=\Pi$ and $\Pi\psi=\psi$ on invariants. This is the finite-group projector, not a required infinitesimal generator for $V_4$. A projected preparation requires
+\[
+\rho_{0,\rm phys}=\frac{\Pi\rho_0\Pi}{\tr(\Pi\rho_0)},\qquad \tr(\Pi\rho_0)>0.
+\]
+Commutation alone is insufficient to normalize or support the state. For the discrete electric sector $V_4\simeq\mathbb F_2^2$, the transport-defined Gauss map $D_\tau:\mathbb F_2^{2L}\to\mathbb F_2^{2N}$ gives fibers that are either empty or cosets of its kernel:
+\begin{equation}|D_\tau^{-1}(q)|=\begin{cases}2^{2L-r_\tau}&q\in\operatorname{im}D_\tau,\\0&\text{otherwise}.\end{cases}\tag{B.5}\end{equation}
+The exact GF(2) geometry rerun establishes $r_\tau=2N$, $L=2N$ for the five finite complexes, not arbitrary geometries.
+\begin{equation}\dim\mathcal H_{E,0}=4^N.\tag{B.6}\end{equation}
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule $N$ & $L$ & $r_\tau$ & lifted spin vertices\\\midrule
+600&1200&1200&3600\\1198&2396&2396&7188\\2394&4788&4788&14364\\4786&9572&9572&28716\\9570&19140&19140&57420\\\bottomrule
+\end{tabular}
+\end{center}
+The full grand-canonical gauge--fermion count is $2^{50N}$: 48 Fock modes per site and $2N$ independent neutral electric bits. Full rank gives the same neutral fiber cardinality for each charge. This is not the fixed-half-filled dimension or the atomic-band rank. Exact integer comparisons certify
+\[
+\begin{split}
+5.1774\cdot10^{5761}&\le4^{9570}<5.1775\cdot10^{5761},\\
+7.1273\cdot10^{144042}&\le2^{478500}<7.1274\cdot10^{144042}.
+\end{split}
+\]
+Both prior decimal approximations are corrected; exact powers are unchanged.
+
+If $[H,\mathcal U(g)]=0$, then $[H,\Pi]=0$ and
+\begin{equation}\Pi e^{-itH/\hbar}=e^{-itH/\hbar}\Pi.\tag{B.7}\end{equation}
+The restriction $H_{\rm phys}=H|_{\operatorname{im}\Pi}$ is self-adjoint; the Gibbs trace is taken there. Since $H\in\mathcal A$ and $\mathcal A$ is a finite-dimensional unital $*$-algebra, the exponential is in it (finite polynomial functional calculus). For $\mathcal A_{\rm phys}=(\mathcal A\cap\mathcal U(\mathcal G)')|_{\operatorname{im}\Pi}$,
+\begin{equation}e^{itH_{\rm phys}/\hbar}\mathcal A_{\rm phys}e^{-itH_{\rm phys}/\hbar}=\mathcal A_{\rm phys}.\tag{B.8}\end{equation}
+\section{Phase II: dynamical selection (B05--B06)}
+\status{Analytical, exact local matrix certificates and conditional perturbation estimates.}
+
+FM.14--19 define centered Hubbard $U>0$, electric $\kappa>0$, and the specified gauge-dressed hopping $aT$ with identity spin transport. Let $H_0=H_E+H_U$ have been shifted to atomic ground energy zero. $P$ is the full atomic half-filled ground projector, $Q=I-P$, $QH_0Q\ge gQ$, $g=\min(U,\kappa)>0$. Hopping changes occupations; $PTP=0$. The second-order Feshbach term is
+\begin{equation}H_2=-a^2 PTQ(QH_0Q)^{-1}QTP.\tag{B.9}\end{equation}
+The inverse acts only on $Q$. Fourier sectors of the free Klein-four flag action have equal hopping Grams, $D_\lambda^*D_\lambda=\sum_h B_h^*B_h/16$; intermediate denominators are $U$ for the trivial electric character and $U+\kappa$ for the other three. Each allowed flag-pair hopping Gram is $4P_{\rm singlet}$. Consequently
+\begin{equation}\boxed{J=\frac{a^2(4U+\kappa)}{4U(U+\kappa)}>0\quad(a\ne0).}\tag{B.10}\end{equation}
+The sign is kernel-checked by \texttt{exchange\_coefficient\_positive}. EX.06 gives $H_2=J\sum_{ij\in E(\widetilde G)}(\mathbf S_i\cdot\mathbf S_j-4)$ with four spin-$1/2$ flags per orbit and six orbits per base site. EX.09 uses the Marshall sign and Perron--Frobenius argument on the connected balanced bipartite expanded graph; it gives a unique physical singlet with every quartet spin two. This is stronger than the coefficient sign alone, and is restricted to this benchmark. For $N=9570$, rerun graph and local integer calculations give 57,420 collective spins, 114,840 links, and the enclosure
+\[
+-976140J\le E_0^{(2)}\le-918720J.
+\]
+No full many-body gap magnitude was computed. The exact small-cluster gaps and one-flip top-state responses are not this global gap.
+
+For $B\ge\norm{T}$ and $d=|E|+|a|B<g$, the complementary resolvent norm is at most $(g-d)^{-1}$. Subtracting the resolvents using $R-R_0=-R(QaTQ-EQ)R_0$ yields
+\begin{equation}\norm{F(E)-H_2}\le\frac{|a|^2B^2d}{g(g-d)}.\tag{B.11}\end{equation}
+This assumes the exact Feshbach operator $F(E)=PHP-PHQ(QHQ-EQ)^{-1}QHP$ and $PH_0=0$. At each fixed size, $2|a|B<g$ isolates the continued band; its eigenvalues have $|E_i|\le |a|B$. Schur inertia and Weyl give $\Delta_{\rm full}\ge J\gamma_{\widetilde G}-2\epsilon$, with $\gamma_{\widetilde G}>0$ the dimensionless second-order physical gap and $\epsilon=|a|^2B^2(2|a|B)/[g(g-2|a|B)]$. For sufficiently small nonzero $a$ this is positive at fixed size, not uniformly. Full particle-number sectors outside half filling are not covered.
+\section{Phase III: spectral reconstruction (B07--B08)}
+For $K=H_{\rm phys}-E_0I\ge0$, let $P_0$ project onto the entire ground eigenspace. With normalized ground vector $\Omega$, Hermitian $O$, and $f=(I-P_0)O\Omega\ne0$:
+\begin{equation}\nu_O(B)=\langle f,P_K(B)f\rangle.\tag{B.12}\end{equation}
+The finite positive spectral measure has support at energies $E_i>0$ with weights $w_i>0$ after repeated energies are combined. Set $m_n=\sum_i w_i E_i^{-n}$. For $\delta=\min E_i$, write $m_n=\delta^{-n}(w_*+R_n)$, $0\le R_n\le W(\delta/E_{\rm next})^n$ with $W$ the remaining mass (zero if one energy). Then
+\begin{equation}\boxed{\lim_{n\to\infty}m_n/m_{n+1}=\delta=\Delta_O.}\tag{B.13}\end{equation}
+The integer moment index tends to infinity, not the size of physical geometry. The accessible gap may exceed the true Hamiltonian gap; a spanning family of excited probes detects it.
+
+Cauchy--Schwarz for $E^{-1/2}$ and $E^{-5/2}$ gives
+\begin{equation}v_O=m_1m_5/m_3^2-1\ge0.\tag{B.14}\end{equation}
+Equality requires constant $E^{-2}$ on nonzero support. Let $\pi=E^{-1}\nu_O/m_1$, $X=E^{-2}/(m_3/m_1)$, $Q(t)=(\int(1+tX)^{-1}d\pi)^{-1}$. $Q(0)=1$; with $A=\int(1+tX)^{-1}d\pi$, the derivative is $Q''=(2A'^2-AA'')/A^3$. Cauchy--Schwarz gives $2A'^2\le AA''$, strict for nonconstant $X$. Thus $Q$ is strictly concave and
+\begin{equation}v_O>0\ \Rightarrow\ D(t)=Q(t)-[Q(0)+Q(2t)]/2>0\quad(t>0).\tag{B.15}\end{equation}
+For any affine $l$, the three errors satisfy $e_1-(e_0+e_2)/2=D$, so their maximum magnitude is at least $D/2$; shift the chord upward by $D/2$ to attain it:
+\begin{equation}\varepsilon_{\min}(t)=D(t)/2.\tag{B.16}\end{equation}
+The archived core Lean log records finite midpoint and inverse-response lemmas; we preserve it as prior evidence, not a newly checked general measure-theoretic theorem. The proof here covers finite positive support. Zero weights and the zero probe cannot be included in the ratio without qualification.
+
+\section{Phase IV: exact real-time reconstruction (B09--B11)}
+Choose finite source labels $O_\alpha=O_\alpha^*$ and real integrable bounded-time sources $J_\alpha$. Let $U_J$ denote the unitary propagator of $H_J=H_{\rm phys}-\sum J_\alpha O_\alpha$, with common initial and final times. Define
+\begin{equation}Z_{\rm SK}[J_+,J_-]=\tr(U_+\rho U_-^*).\tag{B.17}\end{equation}
+Cyclicity and positivity of $\rho$ with trace one yield
+\begin{equation}Z[J,J]=1,\qquad |Z[J_+,J_-]|\le1.\tag{B.18}\end{equation}
+The bound follows by expressing $\rho$ as a probability mixture of unit vectors and bounding expectation values of the unitary $U_-^*U_+$ by one.
+Expand the source-coupled propagator to first order (interaction picture). With the negative coupling $-JO$, differentiation gives
+\begin{equation}\chi_R(t,t')=\frac i\hbar\Theta(t-t')\tr(\rho[O(t),O(t')]).\tag{B.19}\end{equation}
+The second connected symmetric moment is
+\begin{equation}N(t,t')=\tfrac12\tr(\rho\{\delta O(t),\delta O(t')\}),\tag{B.20}\end{equation}
+with centering at each time if nonstationary. A real smearing $A_f=\int f(t)\delta O(t)dt$ is Hermitian, so
+\begin{equation}\iint f(t)N(t,t')f(t')dt\,dt'=\tr(\rho A_f^2)\ge0.\tag{B.21}\end{equation}
+Stationarity and the positive-temperature KMS relation require the additional Gibbs preparation $\rho_\beta=Z^{-1}e^{-\beta H}$, $\beta>0$. Write $\omega_{mn}=(E_m-E_n)/\hbar$. The weights obey $p_m=p_n e^{-\beta\hbar\omega_{mn}}$; hence $(p_n+p_m)/(p_n-p_m)=\coth(\beta\hbar\omega_{mn}/2)$ for $\omega_{mn}\ne0$. Under the Section 9 Fourier convention $\widetilde f(\omega)=\int e^{i\omega t} f(t)dt$,
+\begin{equation}\widetilde N(\omega)=\hbar\coth(\beta\hbar\omega/2)\chi_R''(\omega)\quad(\omega\ne0).\tag{B.22}\end{equation}
+Equality is between discrete spectral measures away from zero, not pointwise functions. A zero-frequency noise atom can survive even though its commutator weight vanishes. Passivity refers to $\chi_R''$ on positive frequencies. The vacuum spectral threshold does not bound arbitrary thermal Bohr frequencies.
+
+The connected functional $W_{\rm SK}=-i\hbar\log Z$ is locally defined near zero sources; its second-order Taylor coefficient is Section 9.23. Its quadratic term is causal and noise-positive, but identifying a retained variable $q$, $H_{\rm int}=-gqO$ and its bare action is an additional model choice. The finite-source remainder bound in Volume III makes this restriction explicit. Section 9.29--34 needs a justified local-memory and low-frequency approximation. Section 9.46--47 is an optional limit proposal and not a compulsory premise. In a fixed finite system the absorption spectrum is atomic, and its ratio to frequency is generally not an ordinary near-zero friction coefficient.
+
+\section*{Sources and exact crosswalk}
+The retained PDF and source text are included in the archive. The FM.01--36 register is unchanged. The provisional correspondences FM.37/38/39 to EX.03/EX.06/9.40 respectively are not certified archival labels. In particular Section 9.39--42 is a leading-order effective spectral statement with consistently projected probes, not the actual full spectrum. See the 43-row bridge register for each hypothesis and verification status. Historical CAL and UFT identifiers are not reassigned.
+
+\textbf{Academic context.} E. H. Lieb and D. C. Mattis, \emph{Ordering Energy Levels of Interacting Spin Systems}, J. Math. Phys. 3, 749 (1962); R. Kubo, \emph{Statistical-Mechanical Theory of Irreversible Processes I}, J. Phys. Soc. Jpn. 12, 570 (1957). These are established mathematical/physical methods, not evidence of TFT physical identification.
+\end{document}

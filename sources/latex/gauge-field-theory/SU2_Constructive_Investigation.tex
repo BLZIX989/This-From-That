@@ -1,0 +1,95 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\mathrm d}
+\title{Constructive SU(2) Yang--Mills Mass-Gap Investigation\\\large From exact spectral chronometry to cutoff-independent inequalities}
+\author{Research supplement to Spectral Chronometry of Inertia}
+\date{December 29, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend an exact rational three-state plaquette certificate to the full character Hilbert space. At the original coupling we prove a representation-cutoff-independent gap strictly exceeding three in the original energy units. We establish finite-graph Hamiltonian existence and positivity of the gap, a finite-volume interaction bound, a uniform gap for independent plaquettes, reflection positivity, and an all-orders inverse-moment criterion for a gap in a reconstructed Hilbert space. The infinite-volume interacting weak-coupling estimate and nontrivial four-dimensional continuum construction remain open. No Millennium Prize solution is asserted.
+\end{abstract}
+\section{Original certificate and conventions}
+The source manuscript \emph{SU2\_SCI\_Exact\_Certificate.tex} fixes $v^2=a=18/5$, $v>0$, and uses normalized characters $\chi_j$ on the conjugacy classes of $\SU$. Here $a$ denotes the rational coupling only; lattice spacing is denoted by $b$. Set $\hbar=1$. With $n=2j$, the electric energy is $n(n+2)$ and multiplication by $\chi_{1/2}$ shifts $n$ by one in either direction, omitting negative indices. The observable is $O=2\chi_{1/2}$.
+In the scaled three-state basis the matrices are
+\[
+ H=\begin{pmatrix}0&-a&0\\-1&3&-a\\0&-1&8\end{pmatrix},\quad G=\operatorname{diag}(1,a,a^2),\quad
+ B=O/v=\begin{pmatrix}0&2&0\\2/a&0&2\\0&2/a&0\end{pmatrix}.
+\]
+The ground vector is $u=(162/5,9,1)^T$, with $Hu=-u$. The shifted operator $K=H+I$ has characteristic polynomial $x(x^2-14x+209/5)$, hence gap $7-6/\sqrt5$. Write $P=uu^TG/(u^TGu)$, $Q=I-P$, $A=(K+P)^{-1}Q$, $w=QBu$. The connected inverse moments are
+\[m_j=\frac{a w^TGA^jw}{u^TGu}.\]
+Independent exact rational recomputation gives
+\begin{align*}
+ m_1&=4675400/9129329, &m_2&=224408200/1908029761,\\
+ m_3&=10822781000/398778220049, &m_4&=523088101000/83344647990241,\\
+ m_5&=25306360925000/17419031429960369.
+\end{align*}
+The positive determinant $m_1m_3-m_2^2$ proves that both excited poles occur. The inverse-energy polynomial is $X^2-(70/209)X+5/209$, obtained from the two-by-two Hankel system; the fifth moment independently satisfies its recurrence. Rational bisection yields
+\[\frac{4746282104319}{1099511627776}<\Delta_1<\frac{2373141052163}{549755813888}.\]
+The companion script recomputes these results from the matrices rather than relying on the quoted decimal values. The original Python file was not recovered; this is an independent replacement certificate.
+\section{Removal of the representation cutoff}
+Let $\mathcal H=\ell^2(\mathbb N_0)$, $D e_n=n(n+2)e_n$, and $S e_n=e_{n+1}$. Define
+\[H_\infty=D-v(S+S^*),\qquad \mathcal D(H_\infty)=\mathcal D(D).\]
+\begin{theorem}For every finite real $v$, the full plaquette Hamiltonian is self-adjoint, bounded below and has compact resolvent. For $v>0$ its ground state is simple and its gap is positive. The eigenvalues of the principal truncations converge monotonically from above to the corresponding full eigenvalues.\end{theorem}
+\begin{proof}The perturbation is bounded by $2|v|$. Bounded perturbation of a self-adjoint diagonal operator gives self-adjointness and preserves compact resolvent by the resolvent identity. For $v>0$, the eigenvector recurrence at $n=0$ fixes the entire eigenvector from its first coordinate; if that coordinate vanishes, all coordinates vanish. Thus each eigenvalue is simple. Compact resolvent implies a discrete spectrum tending to infinity, so the first two eigenvalues are separated. The min--max principle gives monotonicity of the Ritz eigenvalues; finite-support vectors are a form core because truncating a vector converges in the diagonal form norm and the perturbation is bounded. Approximating each finite-dimensional low-energy eigenspace in that norm proves convergence by min--max.\end{proof}
+\begin{theorem}[Exact uniform bound at the certified coupling] For every cutoff $n_{\max}\ge2$, and for the untruncated model, $E_0\le-1$ and $E_1>2$. Consequently $\Delta>3$.\end{theorem}
+\begin{proof}The three-state ground vector is a trial vector, proving the first inequality. Split the operator at $n=2$ and subtract $2I$. On the tail $n\ge3$, the diagonal is at least $15$, and $v<19/10$. Thus the tail block $T$ obeys $T\ge(46/5)I$. Its inverse contributes a rank-one Schur correction $v^2\langle e_3,T^{-1}e_3\rangle$ on the last coordinate of the leading block, bounded by $9/23$. The empty tail contributes zero. The worst-case leading Schur matrix is
+\[M=\begin{pmatrix}-2&-v&0\\-v&1&-v\\0&-v&6-9/23\end{pmatrix}.\]
+Its exact elimination pivots are $-2,14/5,696/161$. The actual Schur matrix differs only by a nonnegative last diagonal correction, so it has one negative and two positive pivots. Completing the square against the strictly positive tail proves that $H-2I$ has exactly one negative direction and no kernel; the bounded triangular block transformation is invertible and preserves the form domain. Compact resolvent then gives $E_1>2$.\end{proof}
+This removes the representation cutoff without any numerical extrapolation. It does not remove the spatial lattice or couple neighboring plaquettes.
+\section{Coupled plaquettes on a finite spatial graph}
+Let $\Gamma$ be a finite connected lattice graph with oriented edges $E$ and vertices $V$. The kinematic space is $L^2(\SU^E,\dd U)$ with normalized product Haar measure. The physical space consists of functions invariant under $U_{xy}\mapsto h_xU_{xy}h_y^{-1}$. The orthogonal projection onto it is Haar averaging over $\SU^V$. On a cubic spatial lattice a Hamiltonian convention is
+\[H_{b,g}=\frac{g^2}{2b}\sum_{e\in E}(-\Delta_e)+\frac{2}{g^2b}\sum_p(2-\operatorname{ReTr}U_p),\]
+where the Laplacian normalization is $j(j+1)$. Plaquettes sharing an edge are coupled through their common link and electric derivative. This is not a tensor product of independent character Hamiltonians.
+\begin{theorem}For fixed finite graph, $b,g>0$, the physical Hamiltonian is self-adjoint with compact resolvent, a unique ground state and a strictly positive first excitation gap whenever the physical space has dimension greater than one.\end{theorem}
+\begin{proof}The product group is a compact connected manifold. Its electric Laplacian is elliptic, self-adjoint and has compact resolvent. The real magnetic potential is bounded, and both terms commute with gauge transformations. Restriction to the invariant reducing subspace preserves these properties. The heat kernel on the connected product group is strictly positive for positive time. The Feynman--Kac formula with bounded potential bounds the interacting kernel below by the free kernel times $e^{-t\|V\|_\infty}$. Thus the semigroup is positivity improving; the compact positivity-improving operator has a simple strictly positive top eigenfunction by the Perron--Frobenius--Jentzsch theorem. Gauge invariance and uniqueness force this normalized positive ground state to be invariant. Discreteness and simplicity give the asserted gap.\end{proof}
+Peter--Weyl link cutoffs commute with gauge projection. Their increasing union is a form core, since the electric operator is diagonal in the representation labels and the magnetic potential is bounded. The same min--max argument proves convergence of each fixed eigenvalue. No volume-uniform rate follows.
+\begin{proposition}If $H_0$ has a simple vacuum and gap $d$, and $W$ is bounded self-adjoint, then the perturbed gap between its first two eigenvalues is at least $d-2\|W\|$.\end{proposition}
+\begin{proof}The form bounds $H_0-\|W\|I\le H_0+W\le H_0+\|W\|I$ give the result by min--max.\end{proof}
+For independent plaquettes the tensor-sum gap is exactly the individual gap, independent of their number, by the product eigenbasis. Thus the original coupling yields a uniform lower bound of three in that auxiliary model. A sum of bounded interactions has norm bounded by the sum of individual norms, which generally grows with volume. The preceding perturbation estimate is therefore a finite-volume result, not a proof of stability for the actual coupled lattice. A local stability or cluster estimate is needed instead.
+\section{Ground-state transformation and uniform inequality}
+Let $\psi_0>0$ be the normalized finite-graph ground state, and $\mu=\psi_0^2\dd U$. For smooth invariant $f$, integration by parts and the ground-state equation give
+\[\langle f\psi_0,(H-E_0)f\psi_0\rangle=\frac{g^2}{2b}\sum_e\int|\nabla_e f|^2\dd\mu.\]
+Indeed the terms containing $\nabla\psi_0$ combine with the potential into $\langle |f|^2\psi_0,(H-E_0)\psi_0\rangle=0$. The form core and variational characterization of the first excitation then imply the exact identity
+\[\Delta=\inf_{\operatorname{Var}_\mu f>0}\frac{g^2\sum_e\int|\nabla_e f|^2\dd\mu}{2b\operatorname{Var}_\mu f}.\]
+This is a weighted Poincar\'e problem on gauge-invariant functions. A uniform bound with physical units would suffice for a uniform Hamiltonian gap. Compactness alone provides no uniform constant. At fixed graph the free electric gap is at least $3g^2/(8b)$, since each nontrivial representation has Casimir at least $3/4$. The magnetic potential has oscillation at most $8|P|/(g^2b)$, where $|P|$ is the number of plaquettes. Min--max gives a lower bound by the free gap minus this oscillation, useful only in a restricted finite-volume strong-coupling regime.
+\section{Reflection positivity and reconstruction}
+For a nonnegative self-adjoint vacuum-subtracted Hamiltonian $K$ and vectors $f_i$, the Euclidean kernel satisfies
+\[\sum_{ij}\langle f_i,e^{-(t_i+t_j)K}f_j\rangle=\left\|\sum_i e^{-t_iK}f_i\right\|^2\ge0,\quad t_i\ge0.\]
+This proves time-reflection positivity of the Hamiltonian two-point kernel. For bounded operator insertions, the same factorization at the reflection plane proves positivity of time-ordered vacuum correlations with adjoint reversal on the reflected half. It does not prove full Euclidean invariance.
+For the isotropic Wilson lattice measure with weight $\exp[(\beta/2)\operatorname{ReTr}U_p]$, $\beta\ge0$, character coefficients are nonnegative: expand $\exp[(\beta/2)\chi_{1/2}]$ in powers and use the nonnegative integer tensor-product multiplicities. For a link-reflection plane on a reflection-symmetric finite lattice, each crossing plaquette splits into reflected half-paths; the character of their product expands into matrix-element pairings by unitarity. Each crossing factor is consequently a sum of $\theta F\,F$ with nonnegative coefficients. Products retain that form, while weights on either half pair with their reflections. Haar integration factorizes (or is conditioned on shared boundary variables), giving a sum of squared moduli. Absolute convergence follows from compactness and the exponential series. This is the standard Wilson reflection-positivity argument; boundary conditions must respect the reflection. It applies to the untruncated Wilson measure, not arbitrary representation-projected actions.
+\section{Infinite volume and the continuum limit}
+At fixed spacing and coupling, compactness of the countable product of compact link groups gives subsequential weak limits of finite-volume Wilson probability measures extended outside their boxes. Gauge invariance and reflection positivity pass to limits on continuous cylinder observables, for reflection-symmetric exhaustions. Translation invariance can be obtained by periodic-box limits; uniqueness and clustering are not implied. The resulting lattice measure is not yet a continuum quantum field theory.
+For continuum reconstruction, one must construct renormalized gauge-invariant Schwinger distributions, prove their convergence, Euclidean covariance, symmetry, reflection positivity and the requisite regularity/growth and clustering properties. Under the hypotheses of the Osterwalder--Schrader reconstruction theorem, these data define a relativistic Hilbert space and positive-energy dynamics. Positivity is preserved by distributional convergence on the relevant test functions; the remaining axioms require separate estimates. Nontriviality and identification with Yang--Mills theory must also be established.
+In the usual perturbative convention the pure SU(2) beta function begins with
+\[\mu\frac{\dd g}{\dd\mu}=-b_0g^3+O(g^5),\qquad b_0=\frac{22}{3(16\pi^2)}.\]
+Formally integrating gives $g^{-2}(\mu)\sim2b_0\log(\mu/\Lambda)$ at high scale. This is perturbative information, not a nonperturbative existence theorem. A physical mass $m$ corresponds to a dimensionless transfer gap $bm$; a constant lower bound on that dimensionless gap along $b\to0$ would instead force energies to diverge. The required lower estimate is of order $b$ along a renormalized trajectory, accompanied by finite nontrivial continuum correlations. The fixed-coupling single-plaquette result does not establish this scaling.
+\section{SCI moment hierarchy and its exact limitations}
+For a centered vector $f$ let $\nu_f$ be its spectral measure under $K\ge0$. Assume no vacuum atom and define $m_j=\int E^{-j}\dd\nu_f(E)$ whenever finite. The Euclidean correlator is $C_f(t)=\int e^{-tE}\dd\nu_f$. Tonelli gives the inverse-moment formula in the original certificate. With $\chi_0=2m_1$, $M_Q=2m_3$ and $\chi(i\xi)=2\int E/(E^2+\xi^2)\dd\nu_f$, Jensen applied to the probability $E^{-1}\dd\nu_f/m_1$ yields
+\[\chi(i\xi)\ge\frac{\chi_0^2}{\chi_0+\xi^2M_Q},\qquad m_2^2\le m_1m_3.\]
+The ratio $m_1/m_3$ is a weighted mean of $E^2$, hence gives an upper bound on the squared lowest coupled energy, not a lower bound. For any finite moment order $r$, adding a spectral atom at $\epsilon$ with weight $\epsilon^{r+1}$ changes every inverse moment through order $r$ by at most $\epsilon$ for $0<\epsilon<1$, while the support infimum tends to zero. Even exact finite moments do not generally fix the gap: for a measure with $r+1$ distinct positive support points and positive weights, add a sufficiently small atom at $\epsilon$ and solve the invertible Vandermonde system in inverse energies to adjust the original weights, preserving moments of orders zero through $r$. Positivity survives for sufficiently small added weight. The rank-two certificate is exceptional because its support rank is known.
+\begin{theorem}[All-orders SCI gap criterion] Let $K\ge0$ be self-adjoint with vacuum projection $P$. For $m>0$, $K\ge m(I-P)$ is equivalent to the existence of a dense subset of the vacuum-orthogonal space on which all inverse moments satisfy $m_j(f)\le\|f\|^2m^{-j}$ for every positive integer $j$, with inverse powers interpreted as infinite at zero.\end{theorem}
+\begin{proof}The forward implication follows by spectral calculus. Conversely, for any $0<r<m$, the spectral weight on $[0,r]$ is bounded by $r^jm_j(f)\le\|f\|^2(r/m)^j$, which tends to zero. Density and boundedness of spectral projections imply that the entire vacuum-orthogonal space has no spectral support below $m$.\end{proof}
+For a single nonzero vector with finite moments of all orders, $\lim_{j\to\infty}(m_j/\|f\|^2)^{1/j}$ equals the essential supremum of $E^{-1}$, possibly infinity, by the standard $L^p$ norm limit. Thus SCI can characterize the full gap only with a dense family and uniform control of the entire hierarchy. A plaquette observable alone need not see every sector.
+\section{Conditional transfer of the gap}
+Suppose renormalized Euclidean correlations converge to OS data, and a dense family of centered reconstructed vectors has lattice approximants with convergent norms and time correlations. Suppose also that the physical lattice Hamiltonians obey a common gap $m>0$ on the vacuum-orthogonal subspaces. Then
+\[0\le C_{b,f}(t)\le e^{-mt}C_{b,f}(0).\]
+Passing to the limit gives the same inequality. If the reconstructed spectral measure has weight on $[0,r]$ for any $r<m$, then $e^{-rt}\nu_f([0,r])\le e^{-mt}\|f\|^2$ for every $t>0$, forcing that weight to vanish. Density proves $K\ge m(I-P)$. The same proof works for an infinite-volume limit at fixed spacing if the stated correlation convergence holds. This theorem is conditional: neither the uniform interacting estimate nor the requisite continuum convergence is supplied by the finite certificate.
+\section{Disposition and reproducibility}
+The original finite rank result has been independently reproduced, and the full single-plaquette cutoff has been removed with an exact rational Schur inequality. Finite interacting graph existence and a positive gap follow from ellipticity and positivity improvement. The weighted Poincar\'e identity identifies the missing uniform estimate. The SCI hierarchy provides an equivalent spectral target, but not an independent mechanism proving that target. The independent-plaquette uniform result cannot be transferred to the shared-link lattice without a new estimate. No interacting infinite-volume gap at weak coupling or four-dimensional continuum construction is proved here.
+Run \texttt{python su2\_certificate.py} with Python 3 and SymPy. All certificate assertions use exact rational arithmetic. Compile this manuscript twice with \texttt{pdflatex SU2\_Constructive\_Investigation.tex}. The script is a new implementation from the source equations, not a recovered copy of the original code.
+\begin{thebibliography}{9}
+\bibitem{source} Exact Rational Certification of Spectral Chronometry in a Truncated SU(2) Plaquette, research supplement, Dec. 29, 2026 (supplied manuscript).
+\bibitem{wilson} K. G. Wilson, Confinement of quarks, Phys. Rev. D 10, 2445 (1974).
+\bibitem{ks} J. Kogut and L. Susskind, Hamiltonian formulation of Wilson's lattice gauge theories, Phys. Rev. D 11, 395 (1975).
+\bibitem{os1} K. Osterwalder and R. Schrader, Axioms for Euclidean Green's functions, Commun. Math. Phys. 31, 83--112 (1973).
+\bibitem{os2} K. Osterwalder and R. Schrader, Axioms for Euclidean Green's functions II, Commun. Math. Phys. 42, 281--305 (1975).
+\bibitem{osg} K. Osterwalder and E. Seiler, Gauge field theories on a lattice, Ann. Phys. 110, 440--471 (1978).
+\bibitem{jw} A. Jaffe and E. Witten, Quantum Yang--Mills theory, Clay Mathematics Institute Millennium Prize problem description.
+\end{thebibliography}
+\end{document}

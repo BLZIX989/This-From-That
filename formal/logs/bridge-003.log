@@ -1,0 +1,14 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+'TFT.Bridge003.gradient_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.odd_compression_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.phase_gram_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.channel_static_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.spectral_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.positive_dynamic_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.large_mean_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.one_orbit_dynamic_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.six_orbit_dynamic_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.one_orbit_static_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.large_normalized_lower_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge003.large_normalized_upper_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]

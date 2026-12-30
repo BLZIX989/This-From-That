@@ -1,0 +1,87 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,graphicx,hyperref}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\title{This From That\\[6pt] Universality Without Identity\\\large Bifurcation, renormalization and the mathematical architecture of emergent physical law}
+\author{Keith Blaze}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The logistic family provides a controlled test of the distinction between common mathematical structure and identical physical realization. We derive its first two period-doubling thresholds, establish invariance of limiting parameter ratios under regular reparametrization, formulate the conditional renormalization mechanism underlying Feigenbaum scaling, and prove independent bridges to spectral positivity, obstruction, collective response and parameter nonselection. The bridges are implications with explicit hypotheses, not an identification of discrete iteration with physical time or of map renormalization with quantum field theory. The emergence of Einstein gravity and the numerical determination of physical constants remain open.
+\end{abstract}
+\tableofcontents
+\section{The microscopic rule and its admissible domain}
+Let $f_r(x)=rx(1-x)$, $0\le r\le4$, and $x\in[0,1]$. The identity $x(1-x)=1/4-(x-1/2)^2$ proves $0\le f_r(x)\le r/4\le1$. Thus the interval is invariant. This is a consistency result, not a selection of a parameter or orbit. Fixed points solve
+\begin{equation} x=f_r(x)\quad\Longleftrightarrow\quad x=0\quad\text{or}\quad x=1-r^{-1}\quad(r>0).\end{equation}
+The derivative $f'_r(x)=r(1-2x)$ yields multipliers $r$ and $2-r$. By the mean value theorem a fixed point with multiplier of modulus less than one is locally attracting; one with modulus greater than one is repelling. The nonzero branch is attracting for $1<r<3$. At $r=3$ its multiplier equals $-1$. The linear test is inconclusive exactly at the threshold.
+\section{Exact emergence of a distinct periodic structure}
+Direct polynomial multiplication gives
+\begin{equation}
+f_r^2(x)-x=-x(rx-r+1)\big[r^2x^2-r(r+1)x+r+1\big].
+\end{equation}
+Here $f_r^2$ denotes composition. The additional roots are
+\begin{equation} x_\pm=\frac{r+1\pm\sqrt{(r-3)(r+1)}}{2r}.\end{equation}
+For $3<r\le4$ they are distinct and not fixed points, hence are exchanged by $f_r$. Their sum and product are $(r+1)/r$ and $(r+1)/r^2$. Consequently
+\begin{align}
+(f_r^2)'(x_+)&=r^2(1-2x_+)(1-2x_-)\\
+&=4+2r-r^2.
+\end{align}
+This decreases from $1$ at $r=3$ to $-1$ at $r=1+\sqrt6$. The cycle is attracting on the intervening open interval. The second threshold is therefore $r_2=1+\sqrt6$. This proves a loss of linear stability, not by itself the existence of the entire subsequent cascade. The separation of the two states obeys
+\begin{equation} x_+-x_-=\frac{\sqrt{(r-3)(r+1)}}r=\frac23\sqrt{r-3}+O((r-3)^{3/2}).\end{equation}
+The same rule thus produces distinct states whose separation is calculable. The distinction is necessary for a genuine period-two orbit, but not for all admissible orbits.
+\section{Universality and regular coordinate changes}
+For successive doubling parameters $r_n$ approaching $r_\infty$, define $d_n=r_n-r_{n-1}>0$. Feigenbaum scaling in the quadratic unimodal universality class gives $d_n/d_{n+1}\to\delta\approx4.669201609$ under the relevant renormalization and transversality hypotheses \cite{feig,lanford,lyubich}. This is an established external result, not a new proof of renormalization hyperbolicity.
+\begin{theorem}If $d_n/d_{n+1}\to\delta>1$ and $h$ is continuously differentiable near $r_\infty$ with $h'(r_\infty)\ne0$, then the same limiting ratio holds for $h(r_n)$.\end{theorem}
+\begin{proof}The mean value theorem gives the transformed ratio as $[h'(\xi_n)/h'(\xi_{n+1})]d_n/d_{n+1}$, where both intermediate points converge to $r_\infty$. The derivative quotient tends to one.\end{proof}
+The nonzero derivative is essential. For $r_n=r_\infty-A\delta^{-n}$ and $h(r)=(r_\infty-r)^p$ with integer $p>1$, the transformed ratio is $\delta^p$. Universality is therefore relative to a regular class of descriptions.
+\section{Renormalization as a conditional mechanism}
+A normalized even unimodal map $g$ with $g(0)=1$ can be renormalized locally by
+\begin{equation} (\mathcal Rg)(x)=\frac{g(g(g(1)x))}{g(1)},\qquad g(1)\ne0.\end{equation}
+This is composition twice followed by rescaling; domains must be chosen so the compositions exist. A fixed point satisfies $\mathcal Rg_*=g_*$. With $\alpha=-1/g_*(1)$ this becomes $g_*(x)=-\alpha g_*(g_*(x/\alpha))$ by evenness. Linearization in a specified function space gives $\mathcal R(g_*+v)=g_*+D\mathcal R_{g_*}v+O(\|v\|^2)$ when the operator is twice differentiable. The unstable eigenvalue is the source of parameter scaling, subject to transversality and control of nonlinear corrections.
+\begin{proposition}Suppose a transverse parameter coordinate $u$ satisfies $u(r_\infty)=0$, $u'(r_\infty)\ne0$, and $u(r_n)=A\delta^{-n}(1+o(1))$ with $A\ne0$ and $\delta>1$. Then $d_n/d_{n+1}\to\delta$.\end{proposition}
+\begin{proof}Local inversion gives $r_n-r_\infty=(A/u'(r_\infty))\delta^{-n}(1+o(1))$. Subtract successive terms; the leading coefficient is nonzero because $\delta>1$. Taking the ratio proves the claim.\end{proof}
+This proposition isolates the scaling implication from the difficult existence, hyperbolicity and transversality theorems. An unstable eigenvalue alone does not prove the assumed asymptotics.
+\section{Spectral governance: an exact bridge}
+For a positive measure $\nu$ on positive energies define $m_j=\int E^{-j}d\nu(E)$ when finite. For $c\in\mathbb C^{n+1}$,
+\begin{equation} \sum_{i,j}\bar c_i m_{s+i+j}c_j=\int E^{-s}\left|\sum_j c_jE^{-j}\right|^2d\nu(E)\ge0.\end{equation}
+Writing $x=E^{-1}$ and $\mu$ for the pushforward measure, symmetrization proves
+\begin{equation} m_sm_{s+2}-m_{s+1}^2=\frac12\iint (xy)^s(x-y)^2d\mu(x)d\mu(y).\end{equation}
+For a nonzero measure on strictly positive $x$, equality holds precisely for single-point support. A concrete connection to the logistic cycle is the positive multiplication operator $X$ on its two-point probability space, with equal weights and values $x_\pm$. Its moments $a_j=(x_+^j+x_-^j)/2$ satisfy
+\begin{equation}\boxed{a_0a_2-a_1^2=\frac{(r-3)(r+1)}{4r^2}>0\quad(3<r\le4).}\end{equation}
+This is a genuine common moment structure, with a calculable onset of strict positivity at the bifurcation. It is not a quantum Hamiltonian identification. In particular the derivative of the logistic map can be negative, so its multiplier cannot automatically be treated as a positive energy.
+\section{Obstructions and selection}
+Under a bijective conjugacy $h\circ f=g\circ h$, induction gives $g^n(h(x))=h(f^n(x))$. Hence least periods are invariant: if $g^k(h(x))=h(x)$, injectivity implies $f^k(x)=x$. A period-two orbit cannot become a fixed point by such a transformation. A noninjective coarse graining can collapse it, demonstrating the relative nature of the obstruction.
+\begin{equation}\boxed{\underbrace{f_r([0,1])\subset[0,1]}_{\text{Consistency}}\quad\underbrace{\text{least period invariant}}_{\text{Restriction}}\quad\underbrace{|(f_r^p)'|<1}_{\text{local attraction}}}\end{equation}
+Local attraction selects a basin-dependent asymptotic orbit, not a unique global state. For instance $x=0$ remains fixed even when unstable. This separates dynamical selection from admissibility.
+\section{Collective response and the gravity boundary}
+Consider a different microscopic system with quadratic potential $V(q,u)=\tfrac12q^TAq+q^TBu+\tfrac12u^TCu$, where $C>0$. Completing the square proves
+\begin{equation} V=\tfrac12(u+C^{-1}B^Tq)^TC(u+C^{-1}B^Tq)+\tfrac12q^T(A-BC^{-1}B^T)q.\end{equation}
+Thus the relaxed stiffness is $K=A-BC^{-1}B^T$. If $K>0$ and a collective map $T$ has full row rank, minimizing $q^TKq/2$ at fixed $Tq=h$ yields $q=K^{-1}T^T(TK^{-1}T^T)^{-1}h$ and the inverse response $(TK^{-1}T^T)^{-1}$. This follows by Lagrange multipliers and strict convexity. It is an exact example of coarse graining, but does not follow from the logistic map.
+For a physical tensor sector suppose the independently derived inverse kernel is $-Z_t\omega^2 I_2+Z_s|\mathbf k|^2 I_2+O((\omega^2+|\mathbf k|^2)^2)$, analytic and symmetric in $\omega^2$, with $Z_t,Z_s>0$. Its two eigenvalues are strictly decreasing in $\omega^2$ near zero by the derivative bound and the min--max principle. Evaluating at $\omega^2=(Z_s/Z_t)|\mathbf k|^2\pm C_0|\mathbf k|^4$ for sufficiently large $C_0$ brackets both roots. Hence both satisfy
+\begin{equation}\omega^2=(Z_s/Z_t)|\mathbf k|^2+O(|\mathbf k|^4).\end{equation}
+The tensor constraint, zero mass term, positivity and continuum limit must be derived independently. Even this dispersion is insufficient for nonlinear Einstein gravity, which requires the appropriate gauge identities and universal coupling \cite{weinberg}. Bifurcation is not a proof of any of these premises.
+\section{Running constants and nonselection}
+For $t=\log\mu$, the equation $dg/dt=\beta(g)$ has a locally unique flow for locally Lipschitz $\beta$. If two trajectories meet at finite regular time, backward uniqueness makes them identical on their common interval. Yet $\dot g=-\lambda g$, $\lambda>0$, gives $g(t)=g_0e^{-\lambda t}$: every trajectory approaches the same fixed point while retaining distinct finite-time values. This is an exact example of universality without identity. It is not the same renormalization operator as $\mathcal R$.
+For $\beta(g)=-b_0g^3$, $b_0>0$, differentiation gives $d(g^{-2})/dt=2b_0$. Integration yields
+\begin{equation}\Lambda=\mu\exp[-1/(2b_0g^2(\mu))].\end{equation}
+The scale is invariant at this order but its value depends on a boundary condition. The Feigenbaum constant is a dimensionless universality-class invariant, not a derivation of $\Lambda$, the fine-structure constant or Newton's constant.
+\section{Limits of inverse determination}
+For any $k>0$, $c>0$ and real $b$, the positive quadratic form with coefficients $a=k+b^2/c$, $b$, $c$ has the same relaxed stiffness $k$. Thus infinitely many microscopic systems share an exact effective observable. Likewise conjugate maps share least periods, while their coordinate values differ. If two models satisfy the same axioms and data but disagree on an observable, that observable is not logically determined by those axioms and data. This is a conditional counterexample to uniqueness, not a theorem that no complete physical theory can exist.
+\section{Reproducible numerical illustration}
+The accompanying Python script computes superstable parameters by solving $f_r^{2^n}(1/2)=1/2$ on specified brackets excluding earlier roots. These are not the bifurcation thresholds themselves. The ratio sequence is a numerical illustration of the same universality class, not a rigorous interval certificate or proof of the limiting value. The plot discards 1500 iterates and displays the next 100 at each of 4000 parameter values; finite sampling can miss narrow periodic windows.
+\begin{center}\includegraphics[width=.95\linewidth]{universality_bifurcation.pdf}\end{center}
+\input{universality_values.tex}
+\section{Synthesis and scientific status}
+The proved results in this paper are interval invariance, fixed-point and period-two algebra, local stability away from thresholds, regular reparametrization invariance, the conditional scaling implication, the positive moment identity and its logistic specialization, conjugacy obstruction, quadratic relaxation, conditional tensor dispersion and flow nonselection. Feigenbaum universality itself is imported from established literature. The physical hypothesis is that appropriate microscopic theories may possess universality classes whose effective laws are insensitive to microscopic detail. No proof is supplied that the universe belongs to any particular such class. The decisive future task is to construct the physical coarse-graining operator, prove its continuum convergence and identify its observables independently of calibration.
+\begin{thebibliography}{9}
+\bibitem{feig} M. J. Feigenbaum, Quantitative universality for a class of nonlinear transformations, J. Stat. Phys. 19, 25--52 (1978).
+\bibitem{lanford} O. E. Lanford III, A computer-assisted proof of the Feigenbaum conjectures, Bull. Amer. Math. Soc. 6, 427--434 (1982).
+\bibitem{lyubich} M. Lyubich, Feigenbaum--Coullet--Tresser universality and Milnor's hairiness conjecture, Ann. Math. 149, 319--420 (1999).
+\bibitem{wilson} K. G. Wilson and J. Kogut, The renormalization group and the epsilon expansion, Phys. Rep. 12, 75--199 (1974).
+\bibitem{weinberg} S. Weinberg, Photons and gravitons in S-matrix theory, Phys. Rev. 135, B1049 (1964).
+\bibitem{blaze} K. Blaze, This From That: The Mathematical Architecture of Physical Reality, Collected Investigations, Vol. I (2026), research manuscript.
+\end{thebibliography}
+\end{document}
