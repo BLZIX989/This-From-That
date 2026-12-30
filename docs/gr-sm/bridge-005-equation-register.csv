@@ -1,0 +1,23 @@
+equation_id,proof_id,title,source_file,start_line,end_line,pdf_page,raw_tex,raw_sha256,source_sha256,scope,status
+ES.01,GRSM.T06,Invariant normalized electronic probe doublets,TFT_BRIDGE_005_Electronic_Source_Map.tex,25,26,1,"H(a,\boldsymbol\theta)=H_E+H_U+
+ a\sum_{e}\bigl(e^{i\theta_e}A_e+e^{-i\theta_e}A_e^\dagger\bigr).",31e007f551d5ba6a0b649534a567ca9035d141fa10e84fabe09c955ba9a1810f,6d2b638d43fbea67a0e65ca0ea5105a204cedb4925f85df0ec873fd46ae9b27e,Spinor probes not weak-isospin identification,PROVED_FINITE_IDENTITY
+ES.02,GRSM.T06,Invariant normalized electronic probe doublets,TFT_BRIDGE_005_Electronic_Source_Map.tex,33,36,1,"\boxed{b_{x\alpha s}=\frac12\sum_{f\in\alpha}c_{xfs},
+\quad \{b_{x\alpha s},b_{y\gamma t}^\dagger\}
+=\delta_{xy}\delta_{\alpha\gamma}\delta_{st}I.}",87e801598402f210448c9318b287e067f482480653c847a202e81f8f17e60603,6d2b638d43fbea67a0e65ca0ea5105a204cedb4925f85df0ec873fd46ae9b27e,Spinor probes not weak-isospin identification,PROVED_FINITE_IDENTITY
+ES.03,GRSM.T06,Invariant normalized electronic probe doublets,TFT_BRIDGE_005_Electronic_Source_Map.tex,47,48,2,"h^2=\tau^2-4k_qk_\ell s,\qquad
+V(J)=-\sum_{x,f}c_{xf}^\dagger(J-\tfrac{\tau}{2}I)c_{xf}.",478bccae3ea1a720b4c1b73d6849ac983a272cbd5b8961d3352459a60d05ee76,6d2b638d43fbea67a0e65ca0ea5105a204cedb4925f85df0ec873fd46ae9b27e,Spinor probes not weak-isospin identification,PROVED_FINITE_IDENTITY
+ES.04,GRSM.T07,Strict common electronic spin-source alignment,TFT_BRIDGE_005_Electronic_Source_Map.tex,66,68,2,"\boxed{\Gamma_s=\frac{2\beta k_q k_\ell}{h}\langle M\rangle>0,\qquad
+\Gamma_s\big|_{h=0}=2\beta^2 k_qk_\ell\langle M^2\rangle_{h=0}>0.}",c625d7e85887e478e95720431d3d0253ee96bcf57d851b61c7a2d7b20fc21bbf,6d2b638d43fbea67a0e65ca0ea5105a204cedb4925f85df0ec873fd46ae9b27e,"Identity spin, external homogeneous source, positive beta, full fixed-number physical sector",PROVED_CONDITIONAL_FINITE
+ES.05,GRSM.T08,Polarized and fixed-number atomic character trace,TFT_BRIDGE_005_Electronic_Source_Map.tex,80,82,3,"\boxed{Z_{n=F}(0,h)=[t^F]\sum_{\lambda\in(V_4^*)^E}
+z^{|\mathrm{supp}\lambda|}\prod_x D_{(\delta_{\rm twist}^{\mathsf T}\lambda)_x}(t,x).}",1bc0a7f9cdd4231ffea5b64bb7ec88c82d57806a372fe31080e15f54fbfbb252,6d2b638d43fbea67a0e65ca0ea5105a204cedb4925f85df0ec873fd46ae9b27e,Zero hopping; large-volume sum not evaluated,PROVED_FINITE_IDENTITY
+ES.06,GRSM.T09,Scalar source nonselection and exact functional mismatch,TFT_BRIDGE_005_Electronic_Source_Map.tex,109,111,3,"\boxed{\Gamma_s^{\rm shared}>0,\qquad
+\Gamma_s^{\rm disjoint}(a=0)=0.}",83b28ccd4bf8ebc289d791f5943747e11a23d7e2f9740f6d42aeca7daf0662aa,6d2b638d43fbea67a0e65ca0ea5105a204cedb4925f85df0ec873fd46ae9b27e,Atomic split probes; exact affine matching only excluded for homogeneous dictionary,PROVED_OBSTRUCTION
+ES.07,GRSM.T10,Contact-preserving mixed response and Gibbs cycle bound,TFT_BRIDGE_005_Electronic_Source_Map.tex,124,126,4,"\boxed{\Gamma_{s\theta\theta}\big|_0
+=-\frac{2\beta k_q k_\ell}{h}\Cov_{p}(M,K_m).}",da365922427fdf46c1a5bb66465cbc7f1b628c94421ad357b79cd791604ede09,6d2b638d43fbea67a0e65ca0ea5105a204cedb4925f85df0ec873fd46ae9b27e,"Fixed finite N, homogeneous spin source, no uniform thermodynamic limit",PROVED_CONDITIONAL_FINITE
+ES.08,GRSM.T10,Contact-preserving mixed response and Gibbs cycle bound,TFT_BRIDGE_005_Electronic_Source_Map.tex,141,143,5,"\boxed{|\Gamma_{s\theta\theta}|
+\le12 k_qk_\ell(\beta M_*)^2e^bS_r(b).}",bbbd4c5530dadf31f4dbb0b543a1f668e1287384c77e173f7e5963d29de464f4,6d2b638d43fbea67a0e65ca0ea5105a204cedb4925f85df0ec873fd46ae9b27e,"Fixed finite N, homogeneous spin source, no uniform thermodynamic limit",PROVED_CONDITIONAL_FINITE
+ES.09,GRSM.T11,Full projected high-temperature leading phase coefficient,TFT_BRIDGE_005_Electronic_Source_Map.tex,169,172,5,"\boxed{\lim_{\beta\downarrow0}
+\frac{\Gamma_{s\theta\theta}|_0}{k_qk_\ell a^r\beta^{r+2}}
+=-\frac{2\mathcal W_v}{r!}Q_r''(0).}",d184b485e39d7c3c28fae2a68ecf4009df74861d1f3bbdb1ab3361798ab7bdfa,6d2b638d43fbea67a0e65ca0ea5105a204cedb4925f85df0ec873fd46ae9b27e,"Fixed finite graph, full-rank twist, even lift girth, beta tends to zero",PROVED_CONDITIONAL_FINITE
+ES.10,GRSM.T12,Opposite certified mixed signs on five geometries,TFT_BRIDGE_005_Electronic_Source_Map.tex,209,211,6,"\boxed{\Gamma_{s\theta\theta}^{600}>0,
+\qquad \Gamma_{s\theta\theta}^{\rm connected\ sum}<0}",84845f8b624bff380674ab598cf27734ba7959b0e7aba8e34ca4db89dcb9e2ed,6d2b638d43fbea67a0e65ca0ea5105a204cedb4925f85df0ec873fd46ae9b27e,Selected phase direction per graph; sufficiently high temperatures only; not c_R or G,PROVED_CONDITIONAL_FINITE

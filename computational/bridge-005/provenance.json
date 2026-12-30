@@ -1,0 +1,31 @@
+{
+  "baseline_commit": "cd07b70fe9b2e497d9a6f68236f9da747b314c11",
+  "baseline_files": {
+    "computational/bridge-003/cover_girth.py": "fd0c5fb6e9a40254dde9261523c17fe020567ab653f1b49e2c23e706e72aea28",
+    "computational/bridge-003/cover_girth_results.json": "91a939d28dd0f74b694a7dcaeb34fb8cb4336ca6efb52e9e102827b2a290b891",
+    "computational/bridge-003/exchange_certificate.py": "f024d2bca8e827ae25c51dc9174ea6992fea470c24155df3fd708001c433038b",
+    "computational/bridge-003/geometry_base.py": "cae74d662de9c435106fdc64950cbde93157471da07b4edc9b934575fe974234",
+    "computational/bridge-003/twisted_certificate.py": "191c58cc9928585485958efa29bf19a7192ca7c92b8ce65636a33d664978cef4",
+    "docs/canonical-equations.md": "f7cb1fb0d799c6cfe6a12bd14874230c8a315cb5a2bebd685f799b7c90199b7c",
+    "docs/gr-sm/README.md": "6698c6f283e36bba9412933369e4072334e2e2a29d178a36fb6adcec8f054573",
+    "docs/gr-sm/bridge-register.csv": "e7242e298128f08a03d8d7168d6ff29e2888ea653946118635ea229696f1a7b1",
+    "docs/gr-sm/conditional-reconstruction.md": "40701fd6b955f2822241f95195ba7116c30187b1bc2df7fa0f8bf2fdaf441dc3",
+    "docs/gr-sm/obstruction-campaign.md": "d52ff7d390bd2bf163dcda5f8313aac9f4c715055bb1c712cf7e988b2d206902",
+    "docs/proof-lineage.md": "882966d235ef963e78a58df977100f256cc493e9d8fab72c46e42cc5eba718f6",
+    "sources/latex/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.tex": "481db34f0d056d2590497723b6e17089492ee9a82d7888ea0b43f2a7cc81bc3c",
+    "sources/latex/bridges/TFT_BRIDGE_004_Scalar_Alignment.tex": "1d80c9352de0cea1f5f4f957282b9b522cdfd5f64e08bea52fd9b5c1975e6c9a"
+  },
+  "new_files": {
+    "computational/bridge-005/README.md": "e51a417206e9be747a4cd9e644c1faf6a4765cbc4f08e88d68ca768d0a8556c4",
+    "computational/bridge-005/cover_girth_rerun.log": "01b4eaa49f53e27981e991c0d95418d49a5a714a12e1d9299b9a93958fde1edb",
+    "computational/bridge-005/electronic_certificate.py": "bd41469983a4bd7de77985f226e6c1e585c3a767cc874368f324b8b044bee766",
+    "computational/bridge-005/electronic_results.json": "d2f2188a6c32e623053e04e533c7a1b67559166a6fa59df6d43c8fe3d115b31b",
+    "computational/bridge-005/electronic_verification.log": "2d31c09564d17bd3d9695b0e0d367014c35f0aa6e231f07cd7a42dd139fb46d8",
+    "computational/bridge-005/flux_certificate.py": "d977a586affea3ea3add20401a9b510002cbc22db5496c4569a8c48fd6ab071b",
+    "computational/bridge-005/flux_results.json": "9a39fc53badd0d38509484294d2ea1a0b01b4981ce98a550ed9f43a0a4dd8a60",
+    "computational/bridge-005/flux_verification.log": "a96907022f751d44d601fbad877feb9f3f89da973ffcbadd54c7d24bfbfd3f5e"
+  },
+  "fresh_cover_girth_sha256": "91a939d28dd0f74b694a7dcaeb34fb8cb4336ca6efb52e9e102827b2a290b891",
+  "fresh_cover_girth_matches_baseline": true,
+  "scope": "Analytical theorems and exact finite certificates; no new Lean run."
+}
