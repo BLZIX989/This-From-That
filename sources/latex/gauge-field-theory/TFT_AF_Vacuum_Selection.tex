@@ -1,0 +1,426 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry,graphicx}
+\geometry{margin=.85in}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\HS}{\mathrm{HS}}
+\begin{document}
+\begin{center}
+{\small THIS FROM THAT \quad / \quad RESEARCH CHAPTER 04}\\[8pt]
+{\LARGE\bfseries The dynamical selection of finite geometry}\\[4pt]
+{\large Vacuum degeneracy, the electromagnetic obstruction and spectral positivity}\\[8pt]
+Keith Blaze \quad $\vert$ \quad December 2026
+\end{center}
+\begin{abstract}
+I continue the finite-algebra reconstruction in Chapter 03 by treating
+the admissible Dirac operator as a dynamical variable. The leading
+polynomial spectral potential selects an exactly classifiable minimum
+manifold, $U(2)_q\times U(2)_\ell$, with degenerate fermion singular
+values and vanishing Majorana and quark-lepton blocks. Color is
+preserved, but electromagnetism is not forced: two exact isospectral
+minima have different electroweak stabilizers. A finite-cutoff,
+transverse gauge Gaussian determinant strictly favors relative weak
+alignment. Its derivative is a positive Stieltjes response, providing
+a concrete instance of spectral positivity governance. The response
+has a logarithmic ultraviolet dependence, and an allowed local
+counterterm can reverse vacuum ordering. The accompanying certificate
+completes 45 new checks and separately reconstructs 11 prior basis
+checks. No observed mass hierarchy or renormalized coupling is fitted
+or predicted.
+\end{abstract}
+
+\section{Starting data and the new assumption}
+The supplied Chapter 03, \emph{The algebraic boundary of physical law},
+starts with the archived A16-0079 and chosen matter bimodules.
+Its real graded finite Hilbert space has complex dimension 32 for one
+generation. The first-order constraint system on a symmetric chiral
+block has rank 120 out of 136 complex coefficients, leaving 16.
+In Chapter 03, imposing preservation of $SU(3)_C\times U(1)_{\rm em}$
+reduces the allowed space to five complex coefficients. I now remove
+that last imposed condition.
+
+The chosen finite algebra and bimodule representation are retained;
+the neutral-pair orientability obstruction found in Chapter 03 also
+remains. The new dynamical hypothesis is to vary $D_F$, rather than
+treat it solely as fixed finite geometry in the usual spectral-action
+construction. This is not an implication of the algebraic axioms.
+
+For the finite operator I use the leading flat, constant-background
+spectral potential from our previous heat expansion,
+\begin{equation}
+S_F(D_F)=-\frac{f_2\Lambda^2}{4\pi^2}\Tr_F D_F^2+
+\frac{f_0}{8\pi^2}\Tr_F D_F^4 .
+\end{equation}
+Assume $f_0,f_2>0$ and let $\mu^2=f_2\Lambda^2/f_0$.
+After a positive rescaling, the finite polynomial potential is
+\begin{equation}
+\mathcal V(D_F)=\Tr_F D_F^4-2\mu^2\Tr_F D_F^2.
+\end{equation}
+This is a truncation of the action and is a model for the proposed
+operator dynamics, not the exact positive cutoff trace at large
+$D_F$. I examine that exact trace separately.
+
+\section{The universal spectral minimum theorem}
+The admissible operators are self-adjoint and odd:
+\begin{equation}
+D_F=\begin{pmatrix}0&X\\X^\dagger&0\end{pmatrix},\qquad X=X^{\mathsf T},
+\qquad X\in\ker \mathcal C_{\rm FO}.
+\end{equation}
+Completing the square,
+\begin{equation}
+\boxed{
+\mathcal V(D_F)+32\mu^4
+=\underbrace{\Tr_F(D_F^2-\mu^2 I)^2}_{\geq0}
+=2\|XX^\dagger-\mu^2 I_{16}\|_{\HS}^2 .
+}
+\end{equation}
+The admissible space contains an operator with
+$XX^\dagger=\mu^2 I_{16}$ (take all four canonical Dirac
+coefficients equal to $\mu$ and the Majorana coefficient zero).
+Therefore every global minimum has this equality, and vice versa.
+All 16 positive singular values of $X$ equal $\mu$; the full finite
+Dirac spectrum is $\{-\mu,+\mu\}$, each with multiplicity 16.
+
+The result extends to any single-eigenvalue function
+$\mathcal S(D_F)=\Tr F(D_F^2)$ with a unique global minimum of
+$F$ at $x_*\ge0$, provided the admissible space contains
+$D_F^2=x_* I$. Applying $F(x)\ge F(x_*)$ to every eigenvalue
+proves that equality is necessary and sufficient at every minimum.
+The equality obstruction is not restricted to quartic potentials.
+
+For example, a universal fermion determinant with the same positive
+weights over each eigenvalue, added to the quartic model, has
+single-eigenvalue function
+\begin{equation}
+F(x)=a x^2-bx-k\sum_p w_p\log(p^2+x),\qquad a,k,w_p>0.
+\end{equation}
+For positive arguments $F''(x)=2a+k\sum_p w_p/(p^2+x)^2>0$.
+If a minimum exists in the admitted interval it is unique, so
+this universal correction cannot split the degenerate fermion
+singular values. Representation-dependent interactions are required.
+
+The exact finite positive heat trace is different:
+along $D_F=tD_{F,0}$ with $D_{F,0}^2=I$,
+$\Tr e^{-D_F^2/\Lambda^2}=32 e^{-t^2/\Lambda^2}$.
+It tends to zero strictly from above on this ray and has no finite
+global minimizer over the unbounded admissible vector space.
+It is invalid to extrapolate the polynomial minimum to an
+unconstrained exact heat action.
+
+If instead $\Tr X X^\dagger$ is fixed, Jensen's inequality shows
+a strictly convex single-eigenvalue objective still favors the
+equal singular values. For a strictly concave objective the
+extreme rank-one spectrum minimizes over the probability simplex;
+the neutral Majorana-only rank-one $X$ is admissible and realizes
+that extreme. Neither generic case yields the measured hierarchy.
+
+\section{Classification of all polynomial minima}
+Using the exact first-order support from Chapter 03, order the
+positive grading modules as
+$(\bar Q,\bar L;\allowbreak u,d,\nu,e)$, with dimensions
+$(6,2;3,3,1,1)$. The general symmetric block is
+\begin{equation}
+X=\begin{pmatrix}0&B\\B^{\mathsf T}&C\end{pmatrix},\qquad
+B=\operatorname{diag}(I_3\otimes B_q,B_\ell)
+\end{equation}
+after appropriate permutation of the input color coordinates.
+The two $2\times2$ complex matrices $B_q$ and $B_\ell$ contain
+eight complex coefficients total. $C$ contains the other eight:
+three $u,e$, three $u,\nu$, one $e,\nu$ and one $\nu,\nu$ entry
+with their symmetric partners.
+The previous rank calculation proves no other block is available.
+
+The upper blocks of $XX^\dagger=\mu^2I$ give
+\begin{equation}
+BB^\dagger=\mu^2 I,\qquad BC^\dagger=0.
+\end{equation}
+Since $\mu>0$ and $B$ is square, $B$ is invertible, so $C=0$.
+Conversely, $B_q/\mu$ and $B_\ell/\mu$ unitary with $C=0$
+give the equality on both blocks. Hence
+\begin{equation}
+\boxed{\mathcal M_{\rm min}\cong U(2)_q\times U(2)_\ell.}
+\end{equation}
+This classifies the entire minimum set, not merely a stationary
+solution in the five-parameter subspace. All unwanted quark-lepton
+and neutral Majorana entries vanish at the absolute minimum.
+Color remains unbroken because the quark block is the identity
+on color indices. The weak orientations of the quark and lepton
+blocks, however, are independent.
+
+In real tangent coordinates $H=\delta X$ at a minimum with $\mu=1$,
+the shifted functional has Hessian
+\begin{equation}
+\mathcal H(H,K)=4\Re\Tr[(HX^\dagger+XH^\dagger)
+(KX^\dagger+XK^\dagger)] .
+\end{equation}
+This is a nonnegative Gram form on the 32-real-dimensional
+first-order allowed space. Exact rational arithmetic gives
+rank 24 and nullity eight at both tested minima. The nullity
+matches the dimension of the complete $U(2)\times U(2)$
+minimum manifold. The numerical coefficient eigenvalues are
+coordinate-dependent; the rank and nullity are invariant
+under invertible changes of tangent basis.
+
+Eight independent seeded numerical minimizations over all 32 real
+coordinates agree with the theorem, with largest final shifted
+action $1.0690\times10^{-19}$ and all singular values within
+$7\times10^{-11}$ of one. This is a verification of the proof,
+not the basis for the global classification.
+
+\section{An exact counterexample to electromagnetic selection}
+For concrete rational matrices choose
+\begin{equation}
+(B_q,B_\ell)_{\rm aligned}=(I_2,I_2),\qquad
+(B_q,B_\ell)_{\rm misaligned}=
+\left(I_2,\begin{pmatrix}3/5&-4/5\\4/5&3/5\end{pmatrix}\right).
+\end{equation}
+Both obey all first-order conditions in the chosen representation
+and $D_F^2=I$. The color generators commute with both.
+Let the Lie lift be $\widehat Z=\pi(Z)-\pi^o(Z)$.
+The electroweak orbit tangent map is
+$Z\mapsto[\widehat Z,D_F]$.
+The exact real ranks are respectively three and four, so the
+continuous electroweak stabilizer dimensions are one and zero.
+The aligned vacuum preserves electromagnetism; the misaligned
+vacuum does not. The two finite Dirac operators are exactly
+isospectral but have different residual symmetries.
+This establishes that spectral eigenvalues alone cannot choose
+the observed electromagnetic group in this admissible family.
+
+\section{A dynamical repair: the transverse gauge response}
+I now test an additional coupling to gauge fluctuations,
+rather than changing the first-order constraints to force alignment.
+For the unitary minimum manifold, fix the irrelevant determinant
+phases for the purpose of this benchmark. Each block may be written
+as a quaternion matrix with one normalized weak-doublet column.
+Both doublets have hypercharge $1/2$ and transform under the same
+electroweak gauge group. Their relative orientation is physical.
+After a common positive kinetic normalization, write the vacuum
+norms as $H_q^\dagger H_q=v_q^2/2$,
+$H_\ell^\dagger H_\ell=v_\ell^2/2$,
+and define the unit Bloch vectors
+\begin{equation}
+\mathbf n_s=
+\frac{H_s^\dagger\boldsymbol\sigma H_s}{H_s^\dagger H_s},
+\quad s=q,\ell,\qquad
+\cos\theta=\mathbf n_q\cdot\mathbf n_\ell .
+\end{equation}
+The common trace and color multiplicity give the illustrative
+ratio $v_q^2:v_\ell^2=3:1$ for equal internal singular values;
+the overall kinetic scale is not fixed. Write
+$V^2=v_q^2+v_\ell^2$.
+The two-doublet kinetic term yields the real gauge mass matrix
+in the $(W^1,W^2,W^3,B_Y)$ basis:
+\begin{equation}
+\boxed{
+M_g^2(\theta)=
+\begin{pmatrix}
+A I_3&\mathbf C\\
+\mathbf C^{\mathsf T}&B
+\end{pmatrix},
+\quad
+A=\frac{g_2^2V^2}{4},\quad B=\frac{g_Y^2V^2}{4},\quad
+\mathbf C=\frac{g_2g_Y}{4}(v_q^2\mathbf n_q+v_\ell^2\mathbf n_\ell).
+}
+\end{equation}
+The equivalent orbit-Gram calculation using the finite Lie lift
+is verified exactly for both rational example vacua. It matches the
+mass-matrix diagonal entries and the squared mixing norm with
+the common normalization $V^2=1$. This is not an independent
+derivation of that physical scale or the kinetic coefficient.
+For arbitrary direction this matrix has two eigenvalues $A$
+and two eigenvalues
+\begin{equation}
+m_\pm^2=\frac12\left(A+B\pm
+\sqrt{(A+B)^2-4\delta}\right),
+\end{equation}
+where
+\begin{equation}
+\boxed{
+\delta=
+\underbrace{AB-\|\mathbf C\|^2}_{\text{determinant of mixed block}}
+=\frac{g_2^2g_Y^2v_q^2v_\ell^2}{8}(1-\cos\theta)\ge0 .
+}
+\end{equation}
+For nonzero couplings and both nonzero doublets, $\delta=0$
+if and only if the Bloch directions align. This is precisely
+the condition for one massless neutral gauge field. For $\delta>0$
+all four electroweak gauge fields are massive.
+
+The two-doublet response is a benchmark on the enlarged
+operator-vacuum manifold; it does not claim that two independent
+elementary Higgs fields occur in ordinary Standard Model inner
+fluctuations about a fixed finite Dirac operator.
+
+\section{Positive Stieltjes response and a finite alignment theorem}
+For a common positive-regulated Euclidean momentum measure,
+retain the transverse gauge Gaussian contribution. At nonzero
+momentum it has three Euclidean transverse components per
+gauge generator. Subtract the aligned vacuum determinant.
+For $p^2>0$,
+\begin{align}
+\det(p^2I_4+M_g^2)&=(p^2+A)^2
+[p^4+(A+B)p^2+\delta],\\
+E_p&=p^2(p^2+A+B)>0.
+\end{align}
+Thus, with periodic lattice side $N$, a unit lattice spacing
+and the zero mode omitted consistently for the two backgrounds,
+\begin{equation}
+\boxed{
+\Delta\Gamma_{\rm T}(\delta)=
+\frac{3}{2N^4}\sum_{p\ne0}
+\log\left(1+\frac{\delta}{E_p}\right).
+}
+\end{equation}
+Here $p^2$ in the lattice expression means
+$\widehat p^2=4\sum_\mu\sin^2(p_\mu/2)$.
+Each term is nonnegative and strictly increasing in $\delta$.
+The finite-cutoff transverse determinant therefore strictly
+selects alignment and a massless photon within this model,
+without imposing that residual electromagnetic condition on $D_F$.
+
+The derivative is a Stieltjes transform:
+\begin{align}
+\chi(\delta)&=\partial_\delta\Delta\Gamma_{\rm T}
+=\frac{3}{2N^4}\sum_{p\ne0}\frac{1}{E_p+\delta}\\
+&=\int_0^\infty\frac{\dd\nu(E)}{E+\delta},\qquad
+\dd\nu(E)=\frac{3}{2N^4}\sum_{p\ne0}\delta_{E_p}(\dd E).
+\end{align}
+All weights are positive, and differentiation gives the exact
+spectral positivity governance relations
+\begin{equation}
+\boxed{
+(-1)^k\chi^{(k)}(\delta)=
+k!\int_0^\infty\frac{\dd\nu(E)}{(E+\delta)^{k+1}}>0 .
+}
+\end{equation}
+Integrating this monotone response yields the two-sided bound
+\begin{equation}
+\boxed{
+\delta\chi(\delta)\le\Delta\Gamma_{\rm T}(\delta)
+=\int_0^\delta\chi(s)\dd s\le\delta\chi(0).
+}
+\end{equation}
+This is a direct dynamical example of the inverse-energy-moment
+law rather than a generic claim about all physical responses.
+The energies $E_p$ here are eigenvalues of the reduced positive
+kernel (dimension mass to the fourth power), not one-particle
+Hamiltonian excitation energies.
+At aligned orientation the angular stiffness is
+\begin{equation}
+\partial_\theta^2\Delta\Gamma_{\rm T}(0)=
+\frac{g_2^2g_Y^2v_q^2v_\ell^2}{8}\chi(0)>0
+\end{equation}
+in finite volume with the zero mode removed.
+The result is for the transverse Gaussian term alone. A full
+gauge-fixed interacting quantum effective action also involves
+scalar, longitudinal, ghost and fermionic contributions, as well
+as renormalization and other allowed couplings.
+
+\section{Numerical alignment benchmark and ultraviolet obstruction}
+For a normalized illustrative choice $V^2=1$, $v_q^2=3/4$,
+$v_\ell^2=1/4$, $g_2=0.65$, $g_Y=0.36$, the lattice calculation
+uses $16^4-1=65,535$ nonzero momenta.
+At $\theta=0$ the lightest gauge mass squared and determinant
+difference vanish. At $\theta=\pi/2$ they are approximately
+$0.0100262184911$ and $0.0000751048267021$ in the benchmark
+units; at $\theta=\pi$ they are $0.0221506001639$ and
+$0.000149976783644$. The finite angular stiffness is
+$7.52244483379\times10^{-5}$. These are given input parameters,
+not quantities independently derived from nature.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{TFT_AF_Vacuum_Alignment.pdf}
+\caption{The computed lightest gauge mass, fixed-cutoff transverse
+alignment cost, and radial continuum cutoff dependence.}
+\end{figure}
+
+The selection must now be tested against the continuum ultraviolet
+limit. For radial cutoff $L$, the continuum analogue is
+\begin{equation}
+\Delta\Gamma_{\rm T}(\delta;L)=
+\frac3{16\pi^2}\int_0^L p^3
+\log\left(1+\frac{\delta}{p^2(p^2+A+B)}\right)\dd p .
+\end{equation}
+At large momentum the logarithm is $\delta/p^4+O(p^{-6})$.
+It follows that
+\begin{equation}
+\boxed{
+\Delta\Gamma_{\rm T}(\delta;L)
+=\frac{3\delta}{16\pi^2}\log(L/L_0)+O(1).
+}
+\end{equation}
+For the maximal misalignment benchmark the asymptotic
+coefficient is $4.87612154137\times10^{-5}$; the numerical slope
+from cutoffs 64 to 128 is $4.87603264796\times10^{-5}$.
+The divergence is local. Indeed
+\begin{equation}
+\delta= g_2^2g_Y^2\bigl[
+(H_q^\dagger H_q)(H_\ell^\dagger H_\ell)
+-|H_q^\dagger H_\ell|^2\bigr].
+\end{equation}
+The bracket is a gauge-invariant quartic operator, and its coefficient
+can be renormalized. The finite part is not fixed by the Gaussian
+determinant. At a fixed cutoff consider the allowed addition
+$\lambda\delta$. Since the log terms are strictly concave in
+$\delta$, the corrected potential on $[0,\delta_{\max}]$ has its
+global minimum at an endpoint. The exact phase boundary is
+\begin{equation}
+\boxed{\lambda_{\rm crit}=
+-\frac{\Delta\Gamma_{\rm T}(\delta_{\max})}{\delta_{\max}}.}
+\end{equation}
+Alignment wins for $\lambda>\lambda_{\rm crit}$, maximal
+misalignment for $\lambda<\lambda_{\rm crit}$, and both endpoints
+tie at equality. The benchmark value is
+$\lambda_{\rm crit}=-0.05843203882195$.
+A negative coefficient twice that magnitude reverses the ordering.
+Thus a regulator-dependent positive determinant does not by itself
+prove a renormalized prediction of electromagnetism.
+The missing matching condition is explicitly identified.
+
+\section{Consequence for the fundamental theory}
+This chapter has established an exact negative result and a scoped
+positive result. The universal spectral trace supplies an exact
+minimum set and dynamically eliminates unwanted mixing blocks,
+but cannot determine fermion mass hierarchies or select the
+electromagnetic vacuum. The transverse Gaussian response supplies
+a positive alignment cost with a mathematically identified
+spectral measure and a strictly positive finite angular stiffness.
+Its ultraviolet matching coefficient remains undetermined.
+
+The next physically meaningful calculation must derive a
+renormalized alignment coefficient and representation-sensitive
+Yukawa interactions from independently specified microscopic
+dynamics. A generation-symmetric correction with a unique
+minimum cannot distinguish three identical generations: if a
+functional is invariant under all generation rotations, acting
+on a unique minimum leaves that minimum invariant. A flavor
+hierarchy then requires symmetry-breaking data, nonunique
+symmetry-breaking minima or additional dynamics.
+Neither the absolute interaction scale, the Pati--Salam
+thresholds nor the chiral continuum regulator are established here.
+The orientability obstruction in Chapter 03 remains unclosed.
+
+\paragraph{Reproduction.}
+Run the commands in order:
+\begin{quote}\ttfamily
+python TFT\_AF\_Vacuum\_Selection.py\\
+python TFT\_AF\_Vacuum\_Figures.py
+\end{quote}
+NumPy, SciPy, SymPy
+and Matplotlib are required. The previous chapter's companion
+source is included to reconstruct the exact first-order basis.
+The JSON includes 45 new passed checks, the 11 separately
+reconstructed basis checks, the minimization runs, exact ranks,
+mass curves, Stieltjes derivatives and cutoff tests.
+
+\section*{References}
+[1] K. Blaze, \emph{The algebraic boundary of physical law},
+This From That, Research Chapter 03 (2026); supplied attachment.
+Archived A16-0079, A16-0081--0083.\par
+[2] A. H. Chamseddine and A. Connes, The Spectral Action Principle,
+arXiv:hep-th/9606001.\par
+[3] A. Barroso, P. M. Ferreira and R. Santos, Charge and CP symmetry
+breaking in two Higgs doublet models, arXiv:hep-ph/0507224.
+\end{document}

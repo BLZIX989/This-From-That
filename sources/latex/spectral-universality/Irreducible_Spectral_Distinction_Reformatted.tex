@@ -1,0 +1,630 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.9in,headsep=18pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools,booktabs,xcolor,fancyhdr,hyperref,microtype}
+\definecolor{navy}{HTML}{17324D}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy,pdftitle={The Irreducible Spectral Distinction Theorem},pdfauthor={Keith Blaze}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small This From That}\fancyhead[R]{\small Spectral Distinction}\fancyfoot[C]{\thepage}\setlength{\headheight}{14pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\raggedbottom
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{5pt plus 2pt}
+\setlength{\belowdisplayshortskip}{5pt plus 2pt}
+\AtBeginDocument{\predisplaypenalty=10000\relax}
+\postdisplaypenalty=200
+\clubpenalty=10000
+\widowpenalty=10000
+\setlength{\fboxsep}{4pt}
+\begin{document}
+\begin{titlepage}\thispagestyle{empty}
+\vspace*{1.2in}
+{\large\color{navy} THIS FROM THAT\par}\vspace{.25in}
+{\color{navy}\rule{\textwidth}{1.2pt}}\vspace{.35in}
+{\Huge\bfseries The Irreducible Spectral\\ Distinction Theorem\par}\vspace{.25in}
+{\Large Unity without degeneracy, derived from spectral positivity\par}\vspace{.5in}
+{\large Keith Blaze\par December 2026\par}
+\vfill
+\textbf{Abstract.} A positive spectral representation with four finite inverse-energy moments yields a sharp lower bound on the three-point error of every single-pole inverse-response model. The bound is invariant under common energy and amplitude rescaling, and equality characterizes two-point spectral support. Exact rational examples illustrate the result. The theorem is conditional on the stated spectral representation and does not establish a continuum Yang--Mills mass gap or a universal prohibition on physical unification.
+\vspace{.25in}
+\[\boxed{\varepsilon_{\min}(t)\geq\frac{t^2v}{2(1+t\beta)(1+2t\beta)}}\]
+\end{titlepage}
+\tableofcontents\clearpage
+
+Instead of attempting to establish that different physical structures must eventually become identical, we can establish circumstances under which they \textbf{mathematically cannot become identical, even when they share the same governing law and their parameters are freely adjusted.}
+
+Previous investigations established spectral positivity and the existence of nonnegative response remainders. We can now go further by deriving a strictly positive, sharp and scale-invariant lower bound on the error of collapsing a multienergy quantum response into a single excitation energy.
+
+It requires no assumed continuum mass gap and no particular gauge group. It follows from a positive spectral representation and four finite inverse-energy moments.
+
+\section{The mathematical objective}
+
+Suppose a quantum system has several distinct excitation energies. An effective description attempts to replace those energies with one characteristic energy by adjusting its parameters.
+
+Can this replacement ever become exact? If it cannot, can mathematics determine the minimum discrepancy that must survive?
+
+The result we will establish is
+\[
+\boxed{ \inf_{\text{single-pole models}} \max_{j=0,1,2} |\mathcal{Q}(jt)-\mathcal{Q}_{\rm model}(jt)| \geq \frac{t^2v} {2(1+t\beta)(1+2t\beta)} }
+\]
+
+where \(v\) and \(\beta\) are dimensionless spectral invariants calculated from the original system.
+
+Whenever \(v>0\), the right-hand side is strictly positive for every \(t>0\).
+
+Moreover, the bound is sharp, and the existing two-excitation Yang-Mills plaquette model attains it exactly.
+
+\section{The microscopic foundation}
+
+Consider a nonnegative self-adjoint Hamiltonian \(K\), obtained by subtracting the vacuum energy from the original Hamiltonian.
+
+For a nonzero probe orthogonal to the entire kernel of the Hamiltonian \(f\), the spectral theorem supplies a positive measure
+\begin{equation*}
+\boxed{ d\nu_f(E)= \langle f,dP_K(E)f\rangle \geq0. } \tag{1}
+\end{equation*}
+
+Define its inverse-energy moments by
+\begin{equation*}
+m_n= \int_{(0,\infty)} E^{-n}\,d\nu_f(E). \tag{2}
+\end{equation*}
+
+Assume that \(m_1,m_3,m_5,m_7\) are finite. The imaginary-frequency susceptibility is
+\begin{equation*}
+\chi(i\xi)= 2\int_{(0,\infty)} \frac{E}{E^2+\hbar^2\xi^2} \,d\nu_f(E). \tag{3}
+\end{equation*}
+
+At zero frequency,
+\begin{equation*}
+\chi_0=2m_1. \tag{4}
+\end{equation*}
+
+Introduce the normalized positive measure
+\begin{equation*}
+d\pi(E)= \frac{E^{-1}d\nu_f(E)}{m_1}, \qquad \int d\pi=1. \tag{5}
+\end{equation*}
+
+The characteristic inverse-energy scale is
+\begin{equation*}
+a=\frac{m_3}{m_1}. \tag{6}
+\end{equation*}
+
+We can now define a dimensionless spectral variable and a dimensionless frequency variable:
+\begin{equation*}
+X=\frac{E^{-2}}{a}, \qquad t=a\hbar^2\xi^2. \tag{7}
+\end{equation*}
+
+By construction,
+\begin{equation*}
+\boxed{\mathbb{E}_\pi[X]=1.} \tag{8}
+\end{equation*}
+
+The normalized susceptibility becomes
+\begin{equation*}
+\boxed{ F(t)= \frac{\chi(i\xi)}{\chi_0} = \mathbb{E}_\pi \left[\frac{1}{1+tX}\right]. } \tag{9}
+\end{equation*}
+
+Everything that follows is derived from this positive spectral representation.
+
+\section{The first invariant}
+
+Define the dimensionless spectral variance
+\begin{equation*}
+v=\mathbb{E}_\pi[(X-1)^2]. \tag{10}
+\end{equation*}
+
+Expanding it gives
+\[
+v=\mathbb{E}_\pi[X^2]-1.
+\]
+
+Since
+\[
+\mathbb{E}_\pi[X^2] = \frac{m_1m_5}{m_3^2},
+\]
+
+we obtain
+\begin{equation*}
+\boxed{ v= \frac{m_1m_5-m_3^2}{m_3^2} \geq0. } \tag{11}
+\end{equation*}
+
+This quantity measures the dispersion of the inverse squared excitation energies.
+
+Its equality condition is exact:
+\begin{equation*}
+\boxed{ v=0 \iff \nu_f\text{ is concentrated at one energy}. } \tag{12}
+\end{equation*}
+
+Thus, two or more distinct excitation energies with nonzero probe weight necessarily produce a positive invariant.
+
+Importantly, this invariant does not depend on the absolute energy scale.
+
+\section{The second invariant}
+
+For \(v>0\), define the spectral dispersion-weighted mean
+\begin{equation*}
+\beta= \frac{\mathbb{E}_\pi[X(X-1)^2]}{v}. \tag{13}
+\end{equation*}
+
+Expanding the numerator,
+\[
+\beta= \frac{ \mathbb{E}_\pi[X^3] -2\mathbb{E}_\pi[X^2]+1 }{v}.
+\]
+
+In terms of the original inverse-energy moments,
+\begin{equation*}
+\boxed{ \beta= \frac{ \dfrac{m_1^2m_7}{m_3^3} -2\dfrac{m_1m_5}{m_3^2} +1 }{ \dfrac{m_1m_5}{m_3^2}-1 }. } \tag{14}
+\end{equation*}
+
+Here \(v\) measures how much spectral distinction exists, while \(\beta\) determines how that distinction is distributed across the normalized inverse-energy spectrum.
+
+Both quantities are determined by four inverse moments.
+
+\section{The inverse response}
+
+The important mathematical step is to investigate the reciprocal of the normalized susceptibility:
+\begin{equation*}
+\boxed{ \mathcal{Q}(t)=\frac{1}{F(t)}. } \tag{15}
+\end{equation*}
+
+For a single excitation energy, \(X=1\), and consequently
+\[
+F_{\rm single}(t)=\frac{1}{1+t}.
+\]
+
+Its reciprocal is simply
+\begin{equation*}
+\mathcal{Q}_{\rm single}(t)=1+t. \tag{16}
+\end{equation*}
+
+Even if we freely adjust the amplitude and characteristic energy of a single-pole model, its reciprocal response must remain affine:
+\begin{equation*}
+\boxed{ \mathcal{Q}_{\rm model}(t)=A+Bt, \qquad A,B>0. } \tag{17}
+\end{equation*}
+
+A single-energy response therefore possesses a structural property that cannot be changed by parameter fitting: its inverse response is a straight line.
+
+The question becomes whether a multiple-energy spectral response can possess that same structure.
+
+\section{The exact Schur reconstruction}
+
+Work in the Hilbert space \(L^2(\pi)\), and let \(M_X\) denote multiplication by \(X\).
+
+Define the normalized constant vector \(e=1\), together with the projections
+\[
+P=|e\rangle\langle e|, \qquad Q=I-P.
+\]
+
+The fluctuation vector is
+\begin{equation*}
+h=QM_Xe=X-1. \tag{18}
+\end{equation*}
+
+Its squared norm is precisely the spectral variance:
+\begin{equation*}
+\langle h,h\rangle=v. \tag{19}
+\end{equation*}
+
+Let \(\mathcal{B}\) denote the compression of \(M_X\) to the orthogonal complement of the constant vector.
+
+The multiplication operator has the block representation
+\begin{equation*}
+M_X= \begin{pmatrix} 1&h^\dagger\\ h&\mathcal{B} \end{pmatrix}. \tag{20}
+\end{equation*}
+
+Since \(X\) is positive,
+\[
+\mathcal{B}\succeq0.
+\]
+
+For unbounded \(X\), this decomposition remains well-defined because the finite second moment places \(e\) in the multiplication operator's domain, the off-diagonal terms are bounded finite-rank operators and the finite third moment controls the required quadratic form.
+
+Now observe that
+\begin{equation*}
+F(t)= \langle e,(I+tM_X)^{-1}e\rangle. \tag{21}
+\end{equation*}
+
+Applying the Schur complement gives
+\[
+F(t)= \left[ 1+t-t^2 \langle h,(I+t\mathcal{B})^{-1}h\rangle \right]^{-1}.
+\]
+
+Taking the reciprocal produces the exact identity
+\begin{equation*}
+\boxed{ \mathcal{Q}(t)= \underbrace{1+t}_{\text{Single-energy response}} - \underbrace{ t^2\langle h,(I+t\mathcal{B})^{-1}h\rangle }_{\text{Spectral distinction}} } \tag{22}
+\end{equation*}
+
+This is the central equation of the derivation.
+
+The difference between the inverse response and its single-energy counterpart is itself governed by another positive spectral operator.
+
+The spectral structure has effectively generated a second spectral representation.
+
+\section{The surviving distinction}
+
+Let \(d\mu_h(x)\) be the positive spectral measure of \(\mathcal{B}\) associated with \(h\).
+
+Then
+\begin{equation*}
+\langle h,(I+t\mathcal{B})^{-1}h\rangle = \int_0^\infty \frac{d\mu_h(x)}{1+tx}. \tag{23}
+\end{equation*}
+
+Its first two moments satisfy
+\[
+\int_0^\infty d\mu_h=v,
+\]
+\begin{equation*}
+\int_0^\infty x\,d\mu_h=v\beta. \tag{24}
+\end{equation*}
+
+Consider the following three-frequency spectral distinction:
+\begin{equation*}
+\boxed{ \mathcal{D}(t)= \mathcal{Q}(t) - \frac{\mathcal{Q}(0)+\mathcal{Q}(2t)}{2}. } \tag{25}
+\end{equation*}
+
+For every affine function, this expression vanishes identically. Therefore, every single-pole model necessarily satisfies
+\[
+\mathcal{D}_{\rm single}(t)=0.
+\]
+
+Substituting Equation (22) into Equation (25), all affine contributions cancel. What survives is
+\[
+\begin{aligned} \mathcal{D}(t) &= 2t^2\int_0^\infty \frac{d\mu_h(x)}{1+2tx}\\ &\quad- t^2\int_0^\infty \frac{d\mu_h(x)}{1+tx}. \end{aligned}
+\]
+
+Combining the fractions gives
+\begin{equation*}
+\boxed{ \mathcal{D}(t)= t^2\int_0^\infty \frac{d\mu_h(x)} {(1+tx)(1+2tx)}. } \tag{26}
+\end{equation*}
+
+This is an exact cancellation-and-survival identity. The single-energy contribution disappears completely, while a positive spectral distinction remains.
+
+Because the measure is positive,
+\begin{equation*}
+\boxed{ v>0 \Longrightarrow \mathcal{D}(t)>0 \quad\text{for every }t>0. } \tag{27}
+\end{equation*}
+
+No choice of amplitude or characteristic energy can remove this distinction within the single-pole model class.
+
+\section{Deriving the sharp bound}
+
+Normalize the compressed spectral measure:
+\[
+d\widehat\mu_h(x)=\frac{d\mu_h(x)}{v}.
+\]
+
+Its mean is
+\[
+\mathbb{E}_{\widehat\mu_h}[x]=\beta.
+\]
+
+For \(t>0\), the function
+\[
+\phi_t(x)= \frac{1}{(1+tx)(1+2tx)}
+\]
+
+is strictly convex on the nonnegative real axis.
+
+Jensen's inequality therefore implies
+\[
+\mathbb{E}_{\widehat\mu_h}[\phi_t(x)] \geq \phi_t(\beta).
+\]
+
+Substituting into Equation (26) produces
+\begin{equation*}
+\boxed{ \mathcal{D}(t) \geq \frac{t^2v} {(1+t\beta)(1+2t\beta)} >0. } \tag{28}
+\end{equation*}
+
+This is the proposed \textbf{Irreducible Spectral Distinction inequality.}
+
+Unlike the original nonnegative response remainder, this bound concerns a difference that survives even after the constant and linear contributions have been eliminated.
+
+The distinction cannot be absorbed into a new susceptibility normalization or a new effective excitation energy.
+
+\section{Proving that parameter fitting cannot eliminate it}
+
+Suppose an arbitrary single-pole model attempts to reproduce the original response at the three dimensionless frequencies \(0,t,2t\).
+
+Its inverse response is
+\[
+L(s)=A+Bs.
+\]
+
+Define the errors
+\begin{equation*}
+\varepsilon_j= \mathcal{Q}(jt)-L(jt), \qquad j=0,1,2. \tag{29}
+\end{equation*}
+
+The affine model cancels under the midpoint difference, giving
+\[
+\mathcal{D}(t) = \varepsilon_1- \frac{\varepsilon_0+\varepsilon_2}{2}.
+\]
+
+Consequently,
+\[
+\mathcal{D}(t) \leq |\varepsilon_1| +\frac{|\varepsilon_0|+|\varepsilon_2|}{2}.
+\]
+
+If the largest absolute error is \(\varepsilon_{\max}\), then
+\[
+\mathcal{D}(t)\leq2\varepsilon_{\max}.
+\]
+
+Hence,
+\begin{equation*}
+\boxed{ \varepsilon_{\max} \geq\frac{\mathcal{D}(t)}2. } \tag{30}
+\end{equation*}
+
+Combining this with the spectral bound gives
+\begin{equation*}
+\boxed{ \inf_{A,B>0} \max_{j=0,1,2} \left| \mathcal{Q}(jt)-(A+Bjt) \right| \geq \frac{t^2v} {2(1+t\beta)(1+2t\beta)} } \tag{31}
+\end{equation*}
+
+This establishes a necessary minimum prediction error for every single-pole description.
+
+In fact, the best affine approximation at those three points can be found exactly. The line joining the endpoint responses, shifted upward by \(\mathcal{D}(t)/2\), produces equal-magnitude errors at all three points.
+
+Therefore,
+\begin{equation*}
+\boxed{ \varepsilon_{\min}(t) = \frac{\mathcal{D}(t)}2. } \tag{32}
+\end{equation*}
+
+The minimum discrepancy is not merely estimated. It is mathematically characterized.
+
+\section{Proving scale invariance}
+
+Suppose every excitation energy is rescaled by a positive constant \(c\), while the spectral measure's normalization is rescaled by a positive constant \(d\).
+
+Then
+\[
+E\longmapsto cE,
+\]
+\[
+m_n\longmapsto dc^{-n}m_n.
+\]
+
+The first invariant transforms as
+\[
+v\longmapsto \frac{ (dc^{-1}m_1)(dc^{-5}m_5) }{ (dc^{-3}m_3)^2 }-1.
+\]
+
+Every scaling factor cancels, leaving
+\begin{equation*}
+\boxed{v'=v.} \tag{33}
+\end{equation*}
+
+The same cancellation occurs in the second invariant:
+\begin{equation*}
+\boxed{\beta'=\beta.} \tag{34}
+\end{equation*}
+
+The normalized energy variable also remains unchanged:
+\[
+X'= \frac{(cE)^{-2}}{a/c^2} =X.
+\]
+
+Thus, at the same normalized frequency,
+\begin{equation*}
+\boxed{ \mathcal{D}'(t)=\mathcal{D}(t). } \tag{35}
+\end{equation*}
+
+We have proved that this distinction survives a common rescaling of the excitation energies and a rescaling of the response amplitude.
+
+It is a dimensionless invariant of the normalized spectral response.
+
+\section{Proving sharpness}
+
+An inequality is considerably more valuable when its optimality can be established.
+
+Equality in Equation (28) requires the compressed spectral measure \(d\mu_h\) to be concentrated at one point, because \(\phi_t\) is strictly convex.
+
+This occurs precisely when
+\[
+\mathcal{B} h=\beta h.
+\]
+
+Using the block decomposition of \(M_X\),
+\[
+M_Xh=ve+\beta h.
+\]
+
+Since \(h=X-1\),
+\[
+X(X-1)=v+\beta(X-1).
+\]
+
+Rearranging,
+\begin{equation*}
+\boxed{ X^2-(1+\beta)X+\beta-v=0. } \tag{36}
+\end{equation*}
+
+The spectral variable can consequently take only two values:
+\begin{equation*}
+\boxed{ X_\pm= \frac{ 1+\beta \pm\sqrt{(1-\beta)^2+4v} }{2}. } \tag{37}
+\end{equation*}
+
+Conversely, a spectral measure concentrated at two distinct energies makes the compressed fluctuation space one-dimensional and therefore attains the lower bound exactly.
+
+The associated two-dimensional Jacobi matrix is
+\begin{equation*}
+J= \begin{pmatrix} 1&\sqrt{v}\\ \sqrt{v}&\beta \end{pmatrix}. \tag{38}
+\end{equation*}
+
+For moments arising from a strictly positive spectral variable with \(v>0\), this matrix is positive definite, so its two eigenvalues are positive.
+
+It follows that the bound is optimal among positive spectral responses having the given four inverse moments. No universally larger lower bound can be obtained from those moments alone.
+\begin{equation*}
+\boxed{ \begin{aligned} \text{One coupled energy} &\Longrightarrow \mathcal{D}=0,\\ \text{Two distinct coupled energies} &\Longrightarrow \mathcal{D}=\mathcal{D}_{\min},\\ \text{At least three coupled energies} &\Longrightarrow \mathcal{D}>\mathcal{D}_{\min}. \end{aligned} } \tag{39}
+\end{equation*}
+
+The surviving distinction therefore contains information about the complexity of the spectrum itself.
+
+\section{Verification using the Yang--Mills plaquette}
+
+The theorem can be tested immediately against the archived exact single-plaquette Hamiltonian.
+
+The archived rational calculation was extended to the seventh inverse-energy moment, producing
+\[
+m_1=\frac{4675400}{9129329},
+\]
+\[
+m_3=\frac{10822781000}{398778220049},
+\]
+\[
+m_5= \frac{25306360925000} {17419031429960369},
+\]
+\[
+\boxed{ m_7= \frac{59292126777725000} {760880711892098878289}. }
+\]
+
+The resulting spectral invariants are
+\[
+\boxed{ v= \frac{1184771294784}{117132588573961} }
+\]
+
+and
+\[
+\boxed{ \beta= \frac{2315093}{10822781}. }
+\]
+
+Numerically,
+\[
+v=0.0101147879442269831581245,
+\]
+\[
+\beta=0.213909253083842313726943.
+\]
+
+At the normalized frequency \(t=1\), the three exact reciprocal response values are
+\[
+\mathcal{Q}(0)=1,
+\]
+\[
+\mathcal{Q}(1)= \frac{141595947460202}{71094166553797},
+\]
+\[
+\mathcal{Q}(2)= \frac{165664382581515}{55748025880409}.
+\]
+
+Substituting these values into the spectral distinction identity gives
+\[
+\boxed{ \mathcal{D}(1)= \frac{197461882464}{33836522228693}. }
+\]
+
+The independently calculated lower bound is
+\[
+\frac{v}{(1+\beta)(1+2\beta)} = \frac{197461882464}{33836522228693}.
+\]
+
+They are exactly equal.
+
+Therefore,
+\[
+\boxed{ \mathcal{D}(1)= 0.00583576175853422926137419\ldots }
+\]
+
+and the minimum error of every single-pole approximation at these three normalized frequencies is
+\[
+\boxed{ \begin{aligned} \varepsilon_{\min}(1) &=\frac{98730941232}{33836522228693}\\ &=0.00291788087926711463068709\ldots \end{aligned} }
+\]
+
+The archived calculation reports exact rational agreement with the original Hamiltonian resolvent.
+
+The result is a dimensionless absolute error in normalized inverse susceptibility, not a percentage error in the original susceptibility.
+
+\section{Verification beyond two excitation energies}
+
+To test whether the strict inequality survives additional spectral complexity, consider a normalized spectral measure with equal weights at
+\[
+X\in\left\{ \frac12,1,\frac32 \right\}.
+\]
+
+For this system,
+\[
+v=\frac16, \qquad \beta=1.
+\]
+
+At \(t=1\), the predicted lower bound is
+\[
+\mathcal{D}_{\min}(1)=\frac1{36}.
+\]
+
+Direct exact calculation produces
+\[
+\mathcal{D}(1)=\frac{37}{1222}.
+\]
+
+The difference is
+\[
+\boxed{ \mathcal{D}(1)-\mathcal{D}_{\min}(1) = \frac{55}{21996}>0. }
+\]
+
+The additional excitation energy produces a strictly positive residual beyond the optimal two-energy response.
+
+This confirms the predicted distinction between spectral collapse, minimal spectral diversity and higher spectral diversity.
+
+\section{Physical falsifiability}
+
+Perhaps the most interesting aspect of the derivation is that it provides a finite experimental discrimination condition.
+
+The normalized frequencies \(0,t,2t\) correspond to physical imaginary-frequency arguments
+\[
+0,\qquad \xi,\qquad \sqrt{2}\,\xi.
+\]
+
+A physical system admitting the required spectral representation must satisfy
+\begin{equation*}
+\boxed{ \frac{\chi_0}{\chi(i\xi)} - \frac12 \left[ 1+ \frac{\chi_0}{\chi(i\sqrt{2}\,\xi)} \right] \geq \frac{t^2v} {(1+t\beta)(1+2t\beta)}. } \tag{40}
+\end{equation*}
+
+This could be tested using independently obtained Euclidean correlation functions or appropriately reconstructed susceptibility data.
+
+Suppose the measurement uncertainty in each of the three normalized inverse responses is bounded by \(\eta\). The combined uncertainty in their midpoint difference is no greater than \(2\eta\).
+
+Consequently, a measured distinction satisfying
+\begin{equation*}
+\boxed{ \mathcal{D}_{\rm measured}(t)>2\eta } \tag{41}
+\end{equation*}
+
+excludes every exact single-pole explanation within that uncertainty model.
+
+This is fundamentally different from merely fitting an additional effective parameter. The structure of the single-pole model itself can be falsified.
+
+\section{The significance of the theorem}
+
+The original Spectral Positivity Governance inequality established that positive spectral measures restrict admissible physical responses.
+
+The new derivation establishes that those restrictions can force a nonzero separation which cannot be removed by adjusting a characteristic energy or response amplitude.
+
+The mathematical progression is
+\[
+\boxed{ \begin{gathered} \underbrace{d\nu(E)\geq0} _{\text{Shared spectral law}}\\[4pt] \Downarrow\\[4pt] \underbrace{m_1m_5-m_3^2>0} _{\text{Spectral diversity}}\\[4pt] \Downarrow\\[4pt] \underbrace{v,\beta} _{\text{Scale-invariant information}}\\[4pt] \Downarrow\\[4pt] \underbrace{ \mathcal{D}(t)\geq \frac{t^2v}{(1+t\beta)(1+2t\beta)} }_{\text{Necessary distinction}}\\[6pt] \Downarrow\\[4pt] \underbrace{ \varepsilon_{\min}(t)>0 }_{\text{Impossibility of spectral collapse}} \end{gathered} }
+\]
+
+This is a precise realization of unity without degeneracy.
+
+\section{What has been established}
+
+Within the specified positive spectral framework, we have proved that a multienergy quantum response possesses a measurable distinction that cannot be eliminated by retuning any single-pole model. We have derived an optimal lower bound, established its equality conditions, proved its invariance under common energy and amplitude rescaling and verified it against the existing exact gauge Hamiltonian.
+
+The result does not require us to assume a positive global mass gap. Nor does it prove that gauge interactions can never unify or that all physical distinctions in nature are necessary.
+
+The mathematical techniques underlying the proof, including Schur complements, positive spectral measures and Jacobi-matrix moment reconstruction, have established precedents in numerical analysis and spectral theory. In particular, the relationship between Lanczos compression, spectral moments and quadrature bounds is well developed in the work of Gene Golub and Gérard Meurant \cite{golub}. 
+
+
+
+
+
+What we have developed here is a particular sharp, scale-invariant response-discrimination theorem expressed in the language of the This From That framework. Its publication-level originality would require further literature comparison.
+
+This standalone result converts the underlying philosophical interpretation into a precisely stated, independently verifiable mathematical proposition:
+\[
+\boxed{ \text{Common spectral governance} \nRightarrow \text{Identical physical response}. }
+\]
+
+More importantly, under the stated conditions, mathematics does not merely permit the distinction.
+
+\textbf{It determines the minimum amount of distinction that must survive.}
+\begin{thebibliography}{9}
+\bibitem{golub} G. H. Golub and G. Meurant, \emph{Matrices, Moments and Quadrature with Applications} (Princeton University Press, 2010).
+\end{thebibliography}
+\end{document}

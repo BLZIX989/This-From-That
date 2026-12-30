@@ -1,0 +1,160 @@
+\input{preamble}
+\begin{document}
+\campaign{VOLUME II}{Finite-resolution quantum dynamics}{Phases V--VI: Gaussian channel, entropy and convergence}
+\textbf{Main theorem.} Let $H=H^*$ act on a nonzero finite-dimensional complex physical Hilbert space and let $\hbar>0$. For every $s\ge0$, define
+\[
+\boxed{(\mathcal E_s X)_{nm}=e^{-s(E_n-E_m)^2/(2\hbar^2)}X_{nm}.}
+\]
+The maps form a completely positive, trace-preserving, unital semigroup in the squared temporal resolution $s$, preserve any commuting gauge projector and all energy populations, monotonically increase von Neumann entropy, and converge exponentially to energy-block pinching. All these central claims have kernel-checked Lean 4.19.0 proofs in a finite energy eigenbasis, plus independent exact computational witnesses. They hold for every finite dimension and arbitrary finite ancillary dimension. They do not assert physical-time relaxation, local friction, or uniqueness of physical laws.
+
+\begin{center}
+\begin{tabular}{p{0.35\linewidth}p{0.52\linewidth}}
+\toprule Relation & Lean theorem(s), namespace TFT.Bridge001 \\\midrule
+B.23--25 & \texttt{gaussian\_finite\_sum}, \texttt{suppression}, \texttt{tolerance\_sqrt}\\
+B.29 & \texttt{gaussian\_gram\_psd}, \texttt{channel\_completely\_positive}, \texttt{channel\_trace}, \texttt{channel\_unital}\\
+B.30 & \texttt{gauge\_preservation}\\
+B.32--33 & \texttt{channel\_add}, \texttt{damp\_deriv}, \texttt{double\_commutator}, \texttt{gksl\_identity}\\
+B.34--36 & \texttt{entropy\_increase}, \texttt{entropy\_resolution\_monotone}, \texttt{channel\_energy}\\
+B.37 & \texttt{hs\_squared\_bound}\\\bottomrule
+\end{tabular}
+\end{center}
+The formal energy coordinates are $E_n/\hbar$; physical units are restored below. B.26's time-average evaluation is analytical, while positivity of its surviving sum and finite-$s$ injectivity are kernel-checked. The proof of the normalized Fourier integral uses Mathlib's established Gaussian Fourier theorem, not a postulated kernel identity. No custom axioms or proof holes are introduced.
+
+\section{Phase V: suppression and resolution tolerance}
+Given a finite sum $C(t)=\sum_j c_j e^{-i\omega_jt}$, combine repeated frequencies. For $\sigma>0$,
+\[
+W_\sigma(u)=\frac{e^{-u^2/(2\sigma^2)}}{\sqrt{2\pi}\sigma},\quad
+\int W_\sigma=1,\quad s=\sigma^2.
+\]
+The transform is obtained by completing the complex Gaussian square, or by the normalized Mathlib Fourier theorem for $b=1/(2\sigma^2)>0$:
+\[
+\frac{\int_{\mathbb R}e^{i\omega u}e^{-bu^2}du}
+{(\pi/b)^{1/2}}=e^{-\omega^2/(4b)}.
+\]
+The square root on positive real $b$ is the ordinary positive root. Apply the identity to each term:
+\begin{equation}C_\sigma(t)=(W_\sigma*C)(t)=\sum_j c_j e^{-s\omega_j^2/2}e^{-i\omega_jt}.\tag{B.23}\end{equation}
+At $s=0$ use identity convolution (Dirac measure), not the singular density formula.
+Let $C_0^{\rm stat}=\sum_{\omega_j=0}c_j$ and $A=\sum_{\omega_j\ne0}|c_j|$. If $A=0$ there is no oscillatory component; otherwise let $\omega_*>0$ be the minimum nonzero represented frequency magnitude with $c_j\ne0$. The triangle inequality and monotonicity of the exponential give
+\begin{equation}\boxed{\sup_{t\in\mathbb R}|C_\sigma(t)-C_0^{\rm stat}|\le A e^{-s\omega_*^2/2}.}\tag{B.24}\end{equation}
+Thus, for $0<\varepsilon<A$, a sufficient (not generally necessary) condition is
+\begin{equation}\boxed{\sigma\ge\omega_*^{-1}\sqrt{2\log(A/\varepsilon)}.}\tag{B.25}\end{equation}
+The Lean proof covers arbitrary complex coefficients, unit-norm phases and the square-root tolerance, rather than finite numerical grids. $\sigma$ has units of time and $\omega_*$ inverse time. Examples of the dimensionless threshold $\sigma\omega_*$: 10\% survival requires $2.146$, 1\% $3.035$, 0.1\% $3.717$, and $10^{-6}$ survival $5.257$ (rounded).
+\[
+\begin{array}{c|c}
+\text{Frequency scale} & \text{Sufficient 1\% resolution}\\\hline
+\omega_* & 3.035/\omega_*\\
+J\delta_b/\hbar & 3.035\hbar/(J\delta_b)
+\end{array}
+\]
+In the second line $\delta_b>0$ is the minimum represented dimensionless Bohr difference of the exchange Hamiltonian, not its vacuum gap. Many-body excited-state spacings can be much smaller.
+
+\subsection*{B14: obstruction to exact irreversibility}
+For $d_j=c_j e^{-s\omega_j^2/2}$ on distinct nonzero frequencies, expand the time-average squared oscillation:
+\[
+\frac1T\int_0^T\Big|\sum_jd_je^{-i\omega_jt}\Big|^2dt
+=\sum_j|d_j|^2+\sum_{j\ne k}d_j\overline{d_k}
+\frac{1-e^{-i(\omega_j-\omega_k)T}}{i(\omega_j-\omega_k)T}.
+\]
+The absolute difference from the diagonal sum is at most
+\[
+\frac2T\sum_{j\ne k}\frac{|d_jd_k|}{|\omega_j-\omega_k|}.
+\]
+In particular
+\begin{equation}\lim_{T\to\infty}\frac1T\int_0^T|C_\sigma(t)-C_0^{\rm stat}|^2dt
+=\sum_{\omega_j\ne0}|c_j|^2e^{-s\omega_j^2}.\tag{B.26}\end{equation}
+For finite $s$ this is strictly positive if any nonzero mode survives. Were a bounded correlation to converge to zero, its mean squared magnitude would converge to zero as well; contradiction. This proves
+\begin{equation}\text{finite temporal resolution}\ \not\Rightarrow\ \text{exact permanent irreversible decay}.\tag{B.27}\end{equation}
+The $T\to\infty$ averaging limit is a statement about time in a fixed finite model, not an infinite geometry. The extra finite-$T$ estimate makes the obstruction testable without taking this limit numerically.
+\section{Phase VI: the Gaussian quantum channel (B15)}
+Define, for arbitrary operator $X$,
+\begin{equation}\Phi_\sigma(X)=\int W_\sigma(t)U_t XU_t^*dt,\qquad U_t=e^{-itH/\hbar}.\tag{B.28}\end{equation}
+Finite-dimensional Bochner integration is legitimate since $\norm{U_t XU_t^*}=\norm{X}$ and the Gaussian is integrable. At $\sigma=0$ define $\Phi_0=\mathrm{id}$. Set $e_n=E_n/\hbar$. In an orthonormal energy basis,
+\begin{equation}\boxed{[\Phi_\sigma(X)]_{nm}=K_s(n,m)X_{nm},\quad K_s(n,m)=e^{-s(e_n-e_m)^2/2}.}\tag{B.29}\end{equation}
+Complete positivity follows directly by applying the integral to $X\ge0$ on the system tensored with any finite ancilla: $U_t\otimes I$ conjugates positive matrices into positive matrices. Trace preservation and unitality follow from unitary conjugation and $\int W_\sigma=1$. The entrywise proof below is also entirely kernel-checked and does not require formalizing an operator-valued integral.
+
+\textbf{Constructive PSD proof.} Factor $K_s$:
+\[
+K_s(n,m)=e^{-se_n^2/2}e^{-se_m^2/2}e^{se_ne_m}.
+\]
+For arbitrary complex $z_n$, let $y_n=e^{-se_n^2/2}z_n$. Absolute convergence of the exponential series and finiteness of sums give
+\[
+\sum_{n,m}\overline z_n K_s(n,m)z_m
+=\sum_{r=0}^\infty\frac{s^r}{r!}
+ \left|\sum_n y_ne_n^r\right|^2\ge0.
+\]
+The series uses an auxiliary analytic index only; the quantum carrier stays finite. Hence $K_s\succeq0$. If $A=C^*C$ and $B=D^*D$, define $R_{(k,l),n}=C_{kn}D_{ln}$. Then $A\circ B=R^*R$ (Schur product). For every ancilla index set $\mathcal I$ the extended multiplier uses the frequencies $e_n$ repeated over $(n,\alpha)$; its Gram matrix is again positive semidefinite by the same theorem. This establishes universal finite ancillary positivity, not just positivity of unentangled states. Unit diagonal gives trace preservation and unitality. The noncomputable exponential and matrix spectral theory are Mathlib definitions; no extra axioms are assumed.
+
+\textbf{Gauge preservation.} If $[H,\Pi]=0$, then $U_t\Pi=\Pi U_t$ and
+\begin{equation}\boxed{\Phi_\sigma(\Pi X\Pi)=\Pi\Phi_\sigma(X)\Pi.}\tag{B.30}\end{equation}
+The formal proof does not assume $\Pi$ is diagonal inside degenerate energy blocks. In the energy basis $(e_n-e_m)\Pi_{nm}=0$, so $\Pi_{nm}=0$ for unequal energies. Left and right multiplication by any such block matrix commute with the Schur multiplier. Thus all physical states stay normalized and supported after dephasing. The exact computational negative control uses a projector not commuting with $H$ and shows the identity can fail.
+\section{Semigroup and generator (B16)}
+Gaussian convolution adds variances. Equivalently the pointwise scalar identity $K_{s_1}(n,m)K_{s_2}(n,m)=K_{s_1+s_2}(n,m)$ yields
+\begin{equation}\Phi_{\sigma_1}\Phi_{\sigma_2}=\Phi_{\sqrt{\sigma_1^2+\sigma_2^2}}.\tag{B.31}\end{equation}
+For $\mathcal E_s=\Phi_{\sqrt s}$,
+\begin{equation}\mathcal E_0=\mathrm{id},\qquad\boxed{\mathcal E_{s_1}\mathcal E_{s_2}=\mathcal E_{s_1+s_2}.}\tag{B.32}\end{equation}
+Entrywise differentiation with $\rho_s=\mathcal E_s(\rho)$ gives
+\[
+\frac{d(\rho_s)_{nm}}{ds}=-\tfrac12(e_n-e_m)^2(\rho_s)_{nm}.
+\]
+Because $[H,X]_{nm}=(E_n-E_m)X_{nm}$, the exact generator is
+\begin{equation}\boxed{\frac{d\rho_s}{ds}=-\frac{1}{2\hbar^2}[H,[H,\rho_s]].}\tag{B.33}\end{equation}
+Equivalently $\mathcal L(X)=LXL^*-\tfrac12\{L^*L,X\}$, $L=H/\hbar$. The formal kernel has the real scalar derivative, double commutator matrix identity over complex entries, and noncommutative ring expansion (GKSL form). Together these give the displayed operator derivative since finite matrix entries differentiate componentwise. The units are $\mathcal L\sim\mathrm{time}^{-2}$, consistent with $s$ having time squared units.
+
+\textbf{Not physical-time dissipation.} If a clock uncertainty or other justified mechanism gives a deterministic differentiable $s=s(t)$ with $s'(t)\ge0$, a candidate physical-time state $\rho(t)=U_t\mathcal E_{s(t)}(\rho_0)U_t^*$ satisfies
+\[
+\dot\rho=-\frac{i}{\hbar}[H,\rho]
+-\frac{s'(t)}{2\hbar^2}[H,[H,\rho]].
+\]
+Here $s'$ has units of time. This is a conditional clock/noise model, not a law inferred from $H$ alone. A negative $s'$ would describe reversal of resolution and need not be CPTP divisible.
+
+Every finite-$s$ multiplier is positive and nonzero. Therefore $\mathcal E_s$ is injective as a linear operator-space map; the explicit linear inverse multiplies by $e^{+s(e_n-e_m)^2/2}$. This inverse is generally not positive: a two-level coherent pure state under the inverse acquires an off-diagonal entry of magnitude greater than $1/2$, forcing a negative eigenvalue. If $H$ is scalar, the map is identity and this caveat is vacuous. Resolution is thus operational information suppression, not exact deletion of finite spectral information.
+
+\subsection*{Exact computational checks}
+At integer dimensionless energies and $s=2k\log2$ the multiplier is exactly $2^{-k(e_n-e_m)^2}$. In 15 channel cases (five energy lists, three $k$), rational LDL factors certify the Gram on distinct energies; repeated energies repeat its rows and columns. The Choi matrix is $VK_sV^*$ with $V|i\rangle=|ii\rangle$. Both partial traces equal identity exactly. The same certificate checks semigroup composition, trace, energy, unitality, finite-resolution inverse and Hilbert--Schmidt contraction. Separate symbolic algebra tests the generator for arbitrary entries of a three-by-three matrix, not only density operators.
+\section{Entropy and energy (B17)}
+Let $\rho\ge0$, $\tr\rho=1$. Define $S(\rho)=-\tr(\rho\log\rho)$ with $0\log0=0$ (dimensionless, multiply by $k_B$ for physical units). The random-unitary representation gives Jensen's inequality by entropy concavity:
+\begin{equation}S(\mathcal E_s\rho)\ge \int W_{\sqrt{s}}(t)S(U_t\rho U_t^*)dt=S(\rho).\tag{B.34}\end{equation}
+The kernel verification uses an independent finite spectral proof rather than assumes entropy concavity on matrices. Diagonalize $\rho=U\operatorname{diag}(p)U^*$ and $\mathcal E_s\rho=V\operatorname{diag}(q)V^*$ using Mathlib's Hermitian spectral theorem. Define $R_j=V^*\mathcal E_s(U|j\rangle\langle j|U^*)V$. By positivity, trace preservation and unitality, $R_j\succeq0$, $\tr R_j=1$, $\sum_jR_j=I$. Hence $W_{ij}=(R_j)_{ii}\ge0$ is doubly stochastic, and $q_i=\sum_jW_{ij}p_j$. Scalar concavity of $f(x)=-x\log x$ on $[0,\infty)$ gives
+\[
+\sum_if(q_i)\ge\sum_{i,j}W_{ij}f(p_j)=\sum_j f(p_j).
+\]
+The Lean theorem \texttt{entropy\_increase} proves the full spectral entropy inequality for any finite PSD matrix, hence in particular every trace-one density matrix. \texttt{entropy\_resolution\_monotone} combines it with the semigroup:
+\begin{equation}S(\mathcal E_{s_2}\rho)\ge S(\mathcal E_{s_1}\rho),\qquad s_2\ge s_1\ge0.\tag{B.35}\end{equation}
+Diagonal populations do not change, including within degenerate subspaces:
+\begin{equation}\boxed{\tr(H\mathcal E_s\rho)=\tr(H\rho).}\tag{B.36}\end{equation}
+All moments of $H$ and Gibbs states are fixed. Entropy increases by destroying resolution of inter-energy coherence while preserving populations. For $s>0$ equality holds precisely when $[H,\rho]=0$: strict concavity of von Neumann entropy for distinct density matrices and full-support Gaussian mixture gives strictness unless $U_t\rho U_t^*$ is constant almost everywhere, hence everywhere by continuity. This equality characterization is analytical, not one of the kernel theorems. The map does not generically thermalize to the Gibbs state. For example, a non-Gibbs diagonal density matrix never changes.
+
+An exact computational entropy witness uses a family of two rational two-by-two blocks, whose rational eigenvalues give four spectra at $k=0,1,2,3$. Their descending partial sums decrease under the channel (majorization). This checks finite examples, while the kernel proof handles arbitrary finite dimension.
+
+\section{Quantitative convergence (B18)}
+Let $P_E$ project to the full energy eigenspace, and $\mathcal D_H(X)=\sum_E P_EXP_E$. Orthogonal energy blocks in the Hilbert--Schmidt norm give
+\[
+\norm{\mathcal E_s X-\mathcal D_H X}_2^2
+=\sum_{E\ne E'}e^{-s(E-E')^2/\hbar^2}\norm{P_EXP_{E'}}_2^2.
+\]
+For at least two distinct energies let $\omega_{\min}=\min_{E\ne E'}|E-E'|/\hbar>0$. Then
+\begin{equation}\boxed{\norm{\mathcal E_s X-\mathcal D_H X}_2\le
+e^{-s\omega_{\min}^2/2}\norm{X-\mathcal D_H X}_2.}\tag{B.37}\end{equation}
+Lean checks the squared norm bound for arbitrary matrices and any declared lower bound on squared unequal-frequency gaps. Taking nonnegative square roots is immediate. Equal-energy blocks are fixed, including their coherences. If there is just one energy the difference is zero.
+\section*{Finite observation tolerance, not thermodynamic universality}
+For a density matrix, trace norm offers an operational consequence. With $d=\dim\mathcal H$,
+\[
+\norm{\mathcal E_s\rho-\mathcal D_H\rho}_1
+\le\sqrt d\,e^{-s\omega_{\min}^2/2}
+\norm{\rho-\mathcal D_H\rho}_2.
+\]
+For an individual observable $O$ a sharper probe-specific estimate uses Hilbert--Schmidt Cauchy--Schwarz:
+\[
+|\tr[O(\mathcal E_s\rho-\mathcal D_H\rho)]|
+\le\norm{O}_2e^{-s\omega_{\min}^2/2}
+\norm{\rho-\mathcal D_H\rho}_2.
+\]
+Both are analytical consequences of the kernel-checked B.37 bound; the factors depend on dimension or chosen probe. One may replace $\omega_{\min}$ with the minimum gap of the supported off-diagonal blocks for that state, which need not be a vacuum gap. For the large TFT exchange graph, no lower bound on all positive Bohr differences is yet known. Thus no large-system numerical resolution, rate or physical friction coefficient is inferred.
+
+\section*{Exact certificate details and provenance}
+The independent Python/SymPy and rational tests are included with their outputs. The dyadic cases require no floating transcendental evaluations. The tolerance test uses directed rational enclosures: for $x\ge0$, $S_n=\sum_{r=0}^n x^r/r!$, the tail for $x<n+2$ satisfies $0\le e^x-S_n\le[x^{n+1}/(n+1)!]/[1-x/(n+2)]$. Reciprocal bounds enclose $e^{-x}$. This independently certifies, for example, $e^{-8}<1/100$. The exact mean-square witness uses distinct integer frequencies and rational dyadic dampers and proves a positive finite-window lower bound. The independent symbolic matrix derivation and noncommuting gauge negative control are retained. Numeric decimal thresholds above are illustrative rounded displays, not exact certificate inputs.
+
+\textbf{Verification distinction.} The final proof log checks the new theorem declarations and prints their axiom dependencies. Ordinary Mathlib foundations (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}) are permitted; no \texttt{sorryAx}, custom unproven axioms or native decision oracles are used. The continuous Gaussian integral in an observer's time coordinate does not imply an infinite spatial continuum or fundamental infinite Hilbert space.
+
+\textbf{Academic context.} The Schur-channel CP characterization is standard: see  \emph{A Fisher Information-Based Incompatibility Criterion for Quantum Channels}, Entropy 24, 805 (2022), \href{https://doi.org/10.3390/e24060805}{doi:10.3390/e24060805}; J. Watrous, \emph{The Theory of Quantum Information} (Cambridge, 2018). This campaign supplies a constructive proof for the specific Gaussian kernel, rather than claims novelty of standard quantum channel or entropy theorems.
+\end{document}

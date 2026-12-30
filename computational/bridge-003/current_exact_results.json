@@ -1,0 +1,13 @@
+{
+  "virtual_target_count": 2048,
+  "fourier_current_weights": {
+    "0": "5/2",
+    "1": "5/2",
+    "2": "5/2",
+    "3": "5/2"
+  },
+  "particle_hole_directed_cases": 823680,
+  "static_chi_over_a_squared_U1_k1": "25/2",
+  "dynamic_coeff_over_a_squared_U1_k1": "55/8",
+  "full_two_cell_six_orbits_dynamic_coeff_over_a_squared_U1_k1": "165/4"
+}

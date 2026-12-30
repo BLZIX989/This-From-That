@@ -1,0 +1,288 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.87in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype,xcolor,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{142C42}
+\definecolor{teal}{HTML}{087E82}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={Reconstructing the Effective Metric\\ from Propagation},pdfauthor={Keith Blaze}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{navy} THIS FROM THAT}
+\fancyhead[R]{\small\color{navy} PROPAGATION METRIC 001}
+\fancyfoot[L]{\small Keith Blaze | December 2026}
+\fancyfoot[R]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{.35em}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\allowdisplaybreaks
+\begin{document}
+\thispagestyle{empty}
+\vspace*{.5in}
+{\large\sffamily\color{teal} THIS FROM THAT}\par
+\vspace{.15in}
+{\huge\bfseries\color{navy} Reconstructing the Effective Metric\\ from Propagation}\par
+\vspace{.15in}
+{\Large Directional response, relational clocks and cosmological volume}\par
+\vspace{.25in}
+{\large Keith Blaze}\par
+December 29, 2026
+\vspace{.3in}
+
+\noindent\textbf{Abstract.} The preceding cosmological calculation assigned a candidate volume to the inverse spatial spectral gap. Here the metric is reconstructed instead from directional wave propagation in the previously specified coupled oscillator law and its optional incidence-based canonical anticommuting extension. On the archived three-dimensional periodic comparator, six independent momentum directions determine an exact positive spatial response tensor. A second-order two-step wave probe and a weighted incidence probe separate algebraic compatibility from dynamically enforced equality of propagation. The latter provides an exact counterexample to automatic universality: its relative squared-speed eigenvalues are $1,1,8/5$. The common clock and volume must obey a determinant identity. In the seven-resource sector, the exact propagation spectral moments exhibit a time-dependent scale-invariant shape despite a static first moment; an overall cosmological dilation cannot reproduce that finite response. The full coupled scalar ground-state response has a strictly positive squared-frequency variance, independently precluding its replacement by a single mean-graph pole. The resulting calculation identifies both the compatible metric on the specified comparator and the missing dynamical interface between that metric and cosmological evolution. It does not assume physical unification of the probe representations.
+
+\vspace{.2in}
+\[
+\boxed{\begin{aligned}
+C^{ij}_{\rm s}&=C^{ij}_{\rm f}=C^{ij}_{\rm two}
+=N^2h^{ij},\\
+N^3&=\frac{V}{V_c}\sqrt{\det C},\qquad
+h_{ij}=N^2(C^{-1})_{ij}.
+\end{aligned}}
+\]
+These equations characterize a common zero-shift homogeneous metric when the three normalized principal symbols agree, the volume is physical and the coordinate cell is fixed. They do not identify the candidate inverse-gap volume with physical volume by assumption.
+\clearpage
+
+\section{Microscopic inputs and the precise reconstruction problem}
+
+Retain the original configuration switches and the geometry Hamiltonian $H_N^{\rm geo}=(1+\eta)M_N-B_N$ from equations (2256)--(2258). The earlier coupled law F004 specifies a collective coordinate $Q_i$ and its momentum $P_i$, with $[Q_i,P_j]=i\delta_{ij}$ in microscopic units. F005 and F006 control the response of this coupled system rather than a substitution of its expected adjacency. The exact fixed-population fluctuation Hamiltonian is
+\begin{align}
+\mathbb H&=H_N^{\rm geo}+
+\sum_i\left(\frac{P_i^2}{2Z}+\frac{Z\Delta^2}{2}Q_i^2-\frac{\Delta}{2}\right)
++\frac{\kappa}{2}Q^T\widehat LQ,\\
+\Delta&=\sqrt{(34+13\eta)^2+2688},\quad
+w=\frac{672}{\Delta^2},\quad
+Z=\frac{\Delta}{1344},\quad
+\gamma^2=\frac{\kappa}{Z}.
+\end{align}
+The local gap $\Delta$ comes from the microscopic two-orbit sector; the full coupled geometry at arbitrary population has its own spectrum. The quantity $\widehat L$ is the graph Laplacian, diagonal in geometry configurations, and does not generally commute with $H_N^{\rm geo}$. Time here is the microscopic Hamiltonian time with $\hbar=1$, not calibrated proper time. The coefficients $\kappa$ and the replica architecture belong to F004's declared additional interaction class; they were not selected by the bare switch law.
+
+For one specified frozen geometry $G$, write $L=\partial\partial^T$ with signed vertex-edge incidence $\partial$. The oscillator poles follow directly from Hamilton's equations:
+\begin{equation}
+\ddot Q+\left(\Delta^2 I+\gamma^2 L\right)Q=0,
+\qquad \Omega_{\rm s}^2(\lambda)=\Delta^2+\gamma^2\lambda.
+\end{equation}
+The independent canonical anticommuting carrier proposed in F004 has the one-particle generator
+\begin{equation}
+D_{\rm f}=\begin{pmatrix}\Delta I&\nu\partial\\
+\nu\partial^T&-\Delta I\end{pmatrix},\qquad
+D_{\rm f}^2=\begin{pmatrix}\Delta^2 I+\nu^2L&0\\
+0&\Delta^2 I+\nu^2\partial^T\partial\end{pmatrix}.
+\end{equation}
+The parameter $\nu$ is left independent for the test. For a positive vertex eigenvalue $\lambda$, the matched vertex and edge vectors have the two eigenvalues $\pm\sqrt{\Delta^2+\nu^2\lambda}$. The positive addition pole in the filled negative-energy reference is therefore $\Omega_{\rm f}^2=\Delta^2+\nu^2\lambda$. The vertex constant mode has positive energy $\Delta$, and the incidence cycle space gives negative flat modes. The original F004 factorization sets $\nu=\gamma$ (taking positive hopping). This equality is exact within the stated factorization, not an independently derived equivalence principle; the probe is a graph incidence quantum field, not a four-dimensional chiral spinor. In particular the current $\dot Q$ is not a separate fermionic probe.
+
+The reconstruction target is the coefficient of the quadratic momentum term in a normalized pole dispersion or principal inverse response. A temporal gap alone contains no directional information. Distinguish an infrared principal tensor from the full finite lattice dispersion: the latter contains higher derivative terms and need not have an exactly sharp relativistic signal cone.
+
+\section{Directional reconstruction on the archived periodic comparator}
+
+The F004 comparator has two sites $A_x,B_x$ per primitive cell $x\in\mathbb Z^3$, with four edges from $A_x$ to $B_x$ and $B_{x+e_i}$ for $i=1,2,3$. Use the existing graph without a physical embedding. In primitive Fourier coordinates $k$,
+\begin{equation}
+s(k)=1+e^{ik_1}+e^{ik_2}+e^{ik_3},\qquad
+L(k)=\begin{pmatrix}4&-s(k)\\-\overline{s(k)}&4\end{pmatrix}.
+\end{equation}
+The two eigenvalues are $\lambda_{\pm}=4\pm|s|$. To derive the lower acoustic symbol, put $d_0=0$, $d_i=e_i$ and observe
+\begin{align}
+16-|s(k)|^2&=2\sum_{a<b}\big(1-\cos[k\cdot(d_a-d_b)]\big),\\
+\lambda_-(k)&=\frac{16-|s(k)|^2}{4+|s(k)|}
+=k^TQ k+O(|k|^4),\\
+Q&=\frac{4I-\one\one^T}{8}
+=\begin{pmatrix}3/8&-1/8&-1/8\\-1/8&3/8&-1/8\\-1/8&-1/8&3/8\end{pmatrix}.
+\end{align}
+The eigenvalues of $Q$ are $1/8,1/2,1/2$ and its determinant is $1/32$. The primitive coordinates are not orthonormal Cartesian coordinates. The unequal coordinate eigenvalues do not themselves mean physical anisotropy: a single positive tensor can be made Euclidean by a linear change of basis. Comparisons between different tensors must be simultaneous.
+
+For a probe with acoustic dispersion $\Omega^2(k)=m^2+k^TCk+O(|k|^4)$ define
+\begin{equation}
+d(v)=\lim_{h\to0}\frac{\Omega^2(hv)-\Omega^2(0)}{h^2}.
+\end{equation}
+The six measured directions $e_i,e_i+e_j$ with $i<j$ determine all six independent components through polarization:
+\begin{equation}
+C^{ii}=d(e_i),\qquad
+C^{ij}=\frac{d(e_i+e_j)-d(e_i)-d(e_j)}2\quad (i\ne j).
+\end{equation}
+For the scalar, dividing out $\gamma^2$ gives $d(e_i)/\gamma^2=3/8$ and $d(e_i+e_j)/\gamma^2=1/2$. For the incidence branch the same normalized measurements divide by $\nu^2$. Thus independently observed slopes would return
+\begin{equation}
+C_{\rm s}=\gamma^2 Q,\qquad C_{\rm f}=\nu^2Q.
+\end{equation}
+These are positive matrices. A common microscopic time rescaling multiplies both by the same factor and cannot enforce equality unless $\nu^2=\gamma^2$.
+
+The analytic coefficients are supported by direct rational interval evaluation, not a fitted small-momentum curve. At $h=1/65536$ the unweighted acoustic quotients $\lambda_-(he_i)/h^2$ and $\lambda_-(h(e_i+e_j))/h^2$ lie respectively in
+\begin{align*}
+&[0.374999999996816,\ 0.374999999996817],\\
+&[0.499999999997574,\ 0.499999999997575].
+\end{align*}
+For each of these binary-coordinate directions, let $a$ and $b$ be the total bond weights at phase $h$ and zero. The exact quotient generalizes to weights via
+\begin{equation}
+\frac{W-|s_w(hv)|}{h^2}=
+\frac{2ab(1-\cos h)}{h^2\left(W+\sqrt{W^2-2ab(1-\cos h)}\right)},\qquad W=a+b.
+\end{equation}
+Alternating rational Taylor bounds on $\cos h$ through orders 24 and 26 enclose this expression; 240 binary rational bisections enclose each square root. The exact limit is $ab/(2W)$. Thus the numerical directional checks and symbolic polarization are independently reproducible without floating-point eigenvalue or fitting assumptions.
+
+\section{A distinct path probe and an exact incompatibility test}
+
+A genuinely separate response carrier need not have the same dispersion at finite lattice spacing. As a controlled diagnostic extension, introduce an oscillator on the $A$ sites alone whose kinetic graph operator is the two-step walk Laplacian $16I-TT^T$, where $T$ is the $A$-to-$B$ adjacency. Its symbol is $16-|s(k)|^2$. It is positive: the two-step adjacency has row sum 16, including the diagonal return weight four. Removing diagonal loops leaves the equivalent positive graph Dirichlet form. Use an independent coupling $\zeta^2$ multiplying this operator divided by eight; the normalization simply defines the units of $\zeta$. The two-step probe has
+\begin{equation}
+\Omega_{\rm two}^2=m_{\rm two}^2+
+\zeta^2\frac{16-|s|^2}{8}
+=m_{\rm two}^2+\zeta^2\left(\lambda_--\frac{\lambda_-^2}{8}\right).
+\end{equation}
+This is not a derivative of the original oscillator coordinate. Its microscopic carrier, operator and dispersion beyond quadratic order differ. The leading tensor is $C_{\rm two}=\zeta^2Q$. Thus the three fields have the same principal geometry if $\gamma^2=\nu^2=\zeta^2$, while the measured quartic difference between the two-step and one-step pole squares at equal couplings is exactly $-\gamma^2\lambda_-^2/8$ after subtracting the rest gaps. Their different statistics, masses and local operators may remain distinct. The two-step probe and its coupling are additional diagnostic data in this investigation, not a field selected by the original Hamiltonian.
+
+To determine whether independent microscopic couplings force that shared geometry, allow the incidence sector to weight the four bond types by $w_0,w_1,w_2,w_3>0$. Use signed incidence columns multiplied by $\sqrt{w_a}$; the square of the incidence operator then gives the weighted Laplacian. Positivity, finite bond range, periodicity and unitary Hamiltonian evolution persist. Write
+\begin{align}
+W&=\sum_{a=0}^3 w_a,\\ s_w(k)&=w_0+\sum_{i=1}^3 w_i e^{ik_i},\\
+\lambda_{w,-}(k)&=W-|s_w(k)|
+=k^T Q_w k+O(|k|^4),\\
+(Q_w)_{ij}&=\frac12\left(w_i\delta_{ij}-\frac{w_iw_j}{W}\right).
+\end{align}
+Strict positive definiteness follows from the weighted variance of the four offsets, which affinely span three dimensions. Suppose the weighted tensor is proportional to the unweighted one: $Q_w=rQ$. Its three off-diagonal entries require $w_1w_2=w_1w_3=w_2w_3$, so $w_1=w_2=w_3=u$. The ratio of a diagonal entry to the magnitude of an off-diagonal entry must equal three. But that ratio is $(W-u)/u=w_0/u+2$. Therefore $w_0=u$. Conversely equal weights give $Q_w=uQ$. This establishes the exact condition under which the weighted incidence sector admits the same cone as the scalar after its overall coefficient is chosen:
+\begin{equation}
+\boxed{w_0=w_1=w_2=w_3=u,\qquad \nu^2u=\gamma^2.}
+\end{equation}
+No choice of a single time normalization can rectify unequal generalized eigenvalues. For an explicit admissible comparison take $w=(2,1,1,1)$. Then
+\begin{equation}
+Q_w=\frac{5I-\one\one^T}{10},\qquad
+Q_wQ^{-1}=I+\frac15\one\one^T.
+\end{equation}
+The spectrum of the relative form is exactly $\{1,1,8/5\}$. At equal overall hopping the squared-speed ratio in one principal direction is $1.600000$, with the other two ratios equal to one. Even allowing an arbitrary positive overall hopping ratio cannot change the ratio of largest to smallest generalized eigenvalue, which remains $8/5$. This comparison is invariant under simultaneous coordinate changes and clock scaling. It exposes an additional dynamical restriction required for compatible propagation, without postulating identical interactions. The weights in this counterexample are deliberately introduced to test the robustness of universality, not values predicted by the unweighted model. An anisotropic probe is not a counterexample to an axiom that already imposes full Lorentz invariance.
+
+\section{Metric, determinant and physical clock}
+
+Assume a homogeneous local infrared region, a shared time coordinate $t$ and spatial coordinates $x^i$ with zero shift. Its candidate Lorentzian metric is
+\begin{equation}
+\dd s^2=-N(t)^2\dd t^2+h_{ij}(t)\dd x^i\dd x^j,
+\qquad N>0,\quad h>0.
+\end{equation}
+At quadratic order its normalized characteristic polynomial is $-\omega^2+N^2 h^{ij}k_i k_j$. A positive kinetic normalization can multiply this whole polynomial but does not change its null set. In the zero-shift frame the equality of the null sets of two positive spatial response forms implies equality of those forms: for any nonzero $k$ the positive null frequency squared is determined uniquely by $k^TCk$. Polarization then gives equality for all tensor entries. Conversely a common $C$ gives a common null cone. Comparing massive dispersion branches here means comparing their principal derivative coefficients, not identifying the low-momentum group velocity of a massive particle with the speed of light. Exact microscopic causality or a relativistic continuum limit has not been established merely by this expansion.
+
+The cone fixes $h=N^2C^{-1}$ but leaves one scalar degree of freedom. Let $V_c=\int_{\mathcal R}\dd^3x$ be a fixed coordinate volume of a homogeneous reference region. If an independently determined physical volume $V$ corresponds to the same region, then
+\begin{align}
+V&=V_c\sqrt{\det h}=V_c\frac{N^3}{\sqrt{\det C}},\\
+N&=\left(\frac V{V_c}\sqrt{\det C}\right)^{1/3},\qquad h=N^2C^{-1}.
+\end{align}
+This is necessary and sufficient algebraically for a common positive spatial metric (given the frame and homogeneous ansatz). If an independent clock supplies $N_{\rm clock}$ instead, compare
+\begin{equation}
+\mathcal E(t)=\frac{V(t)\sqrt{\det C(t)}}{V_c N_{\rm clock}(t)^3}.
+\end{equation}
+Compatibility requires $\mathcal E(t)=1$. It is not enough to choose the lapse by this equation and then call the agreement an independent clock test.
+
+The homogeneous local-clock sector of the full even Hamiltonian is particularly useful. Let $Q_0=N_{\rm sites}^{-1/2}\sum_i Q_i$ and $P_0=N_{\rm sites}^{-1/2}\sum_iP_i$. Since $\widehat L\one=0$ identically in every geometry block, the coupling acts only transversely. The orthogonal oscillator transformation separates exactly
+\begin{equation}
+\mathbb H=\frac{P_0^2}{2Z}+\frac{Z\Delta^2Q_0^2}{2}-\frac\Delta2+\mathbb H_\perp.
+\end{equation}
+The uniform phase advances at constant microscopic angular frequency $\Delta$ for fixed $\eta$, even in the dynamical geometry model. This yields a mathematically protected clock candidate. To identify it as physical proper time still requires the operational postulate of fixed physical reference frequency $\omega_{\rm ref}$ across epochs; then $\dd\tau/\dd t=\Delta/\omega_{\rm ref}$ is constant. The absolute value of $\omega_{\rm ref}$ is not derived. One can set the constant to one in dimensionless benchmark units but cannot infer seconds or meters from this step.
+
+For the archived benchmark $\eta=0$, $\kappa=\Delta/(2w)$, so $\Delta=62$ and $\gamma^2=3844$. Take matched couplings and the clock-defined unit lapse. Direct reconstruction in the primitive coordinates gives
+\begin{align}
+C&=\frac{961}{2}(4I-\one\one^T),\\
+h&=\frac{1}{1922}(I+\one\one^T),\\
+\operatorname{spec}(C)&=\{961/2,1922,1922\}.
+\end{align}
+The actual volume density of the reconstructed metric in this convention is
+\begin{align}
+\sqrt{\det h}&=\frac{4\sqrt2}{62^3},\\
+0.000023735583941007268114559577124126&\le\sqrt{\det h}\nonumber\\
+&\le0.000023735583941007268114559577124127.
+\end{align}
+The bracket has 36 decimal places and follows from rational square-root bisection. This is a coordinate volume in uncalibrated units, not a cosmological physical-volume prediction. This reconstruction uses the full tensor instead of the lowest Laplacian eigenvalue; it does not select the periodic geometry from the switch dynamics or identify its volume with the seven-resource state's inverse-gap volume.
+
+\section{Does the preceding cosmological volume pass the test?}
+
+The Cosmology Connection 001 calculation gives a seven-resource invariant sector with $360$ graphs of type $A=\overline{C_7}$ and $105$ of type $B=\overline{C_3\sqcup C_4}$. Its exact quotient in energy units $J_*$ is
+\begin{equation}
+H_7/J_*=\begin{pmatrix}14+35\eta&-\sqrt{672}\\-\sqrt{672}&48+48\eta\end{pmatrix}.
+\end{equation}
+For the normalized orbit-$A$ preparation, the probability of orbit $B$ at geometric Hamiltonian time $t$ is
+\begin{equation}
+p(t)=\frac{2688}{\Delta^2}\sin^2\left(\frac{J_*\Delta t}{2\hbar}\right).
+\end{equation}
+This formula uses the isolated geometry generator rather than the interacting oscillator-geometry or incidence-geometry Hamiltonian. Its previous volume prescription was $V_G\propto\lambda_1(L_G)^{-3/2}$. With $\lambda_{1,A}=5-2\cos(\pi/7)$ and $\lambda_{1,B}=3$, it yields
+\begin{equation}
+\frac{V(t)}{V_b}=1+(r-1)p(t),\qquad
+r=\left(\frac{5-2\cos(\pi/7)}3\right)^{3/2},\qquad
+\frac{a(t)}{a_b}=\left(\frac{V(t)}{V_b}\right)^{1/3}.
+\end{equation}
+Suppose that a spatially homothetic reconstruction $h(t)=a(t)^2h_0$ were supported by an actual continuum principal tensor and one common clock. Algebra would then require
+\begin{equation}
+C(t)=\frac{N(t)^2}{a(t)^2}h_0^{-1}.
+\end{equation}
+For stationary $C$ this forces $N(t)/N_b=a(t)/a_b$. At $\eta=0$, $p_{\max}=672/961$, so the required lapse excursion is enclosed by
+\begin{equation}
+1.022930302589546\le\frac{N_{\max}}{N_b}\le1.022930302589547.
+\end{equation}
+Alternatively, the protected clock with epoch-independent reference frequency implies fixed lapse. If the volume prescription is physical, the principal squared-speed form at maximum volume must change by the universal homothetic ratio
+\begin{equation}
+0.955669909528093\le\frac{C_{\max V}}{C_b}\le0.955669909528094.
+\end{equation}
+Here the quotient denotes the common scalar multiplier of the matrix. The required decrease is approximately $4.4330090471906\%$. This is a conditional numerical discriminator for any reconstruction of the previous candidate expansion with fixed lapse; it is not a measurement of that decrease in the full coupled dynamics. The periodic comparator and the seven-resource system are not the same spatial refinement and may not be identified without a derived map.
+
+There is an exact finite response test that does not make that identification. By permutation covariance and fixed degree, the expected Laplacian in either invariant orbit and all their superpositions equals
+\begin{equation}
+\langle \widehat L\rangle=\frac{14}{3}I-\frac23\one\one^T.
+\end{equation}
+However, the full graph-resolved spectral data are not static. Define the moments of the conditional frozen propagation operator by $M_j(t)=\langle\tr L_G^j\rangle_{p(t)}$. On $A$ the nonzero eigenvalues are $5+2\cos(2\pi j/7)$, $j=1,2,3$, each twice; on $B$ they are $3,4,4,5,5,7$. Independent integer matrix multiplication on a representative of each orbit gives
+\begin{equation}
+(M_1,M_2,M_3)=(28,140,742+6p(t)).
+\end{equation}
+They can be read as moments of the frozen scalar squared-pole spectrum after subtracting $\Delta^2$ and dividing by $\gamma^2$, or from the dispersive incidence vertex branch before combining with flat edge modes. A conditional mixture of static graph probes does not represent the joint dynamical response obtained by evolving the geometry and matter together.
+
+Consider the dimensionless shape statistic
+\begin{equation}
+\mathcal I(t)=\frac{M_3(t)M_1(t)}{M_2(t)^2}
+=\frac{53}{50}+\frac{3p(t)}{350}.
+\end{equation}
+It is invariant under any uniform multiplication $L_G\mapsto s(t)L_G$, including any common overall shift of spatial or time units after subtraction of the rest term. At maximum excursion and $\eta=0$,
+\begin{align}
+\mathcal I_{\max}-\mathcal I_b&=\frac{144}{24025},\\
+0.005993756503642039542143600416233090
+&\ \le\mathcal I_{\max}-\mathcal I_b,\nonumber\\
+\mathcal I_{\max}-\mathcal I_b&\ \le
+0.005993756503642039542143600416233091 .
+\end{align}
+In particular, the entire graph-conditioned propagation spectrum cannot be reproduced by any homothetic dilation with an arbitrary common lapse. The static first moment does not exclude an effective changing long-wavelength speed, because the finite seven-site graph has no continuum momentum window. What has been ruled out is the stronger exact finite spectral rescaling. This independent scale-invariant obstruction is more informative than comparing only the smallest eigenvalue or the expectation of the adjacency.
+
+\section{The full coupled-response obstruction}
+
+F005 provides a test not restricted to frozen graphs. In the even confining oscillator theory at fixed population, let $g$ be its real nodeless permutation-invariant ground state and $K=\mathbb H-E_g$. For a real unit transverse direction $f\perp\one$, set $v_f=f^TQ|g\rangle$, $D=\Delta^2I+\gamma^2\widehat L$ and $F=f^TDQ$. Define $m_{2j+1}=2\langle v_f,K^{2j+1}v_f\rangle$. The oscillator commutators give $Kv_f=-if^TP|g\rangle/Z$ and $K^2v_f=F|g\rangle$. Taking the corresponding double commutators yields the exact identities
+\begin{align}
+Zm_1&=1,\quad Zm_3=f^T\langle D\rangle f,\\
+Zm_5&=f^T\langle D^2\rangle f+Z\langle[F,[H_N^{\rm geo},F]]\rangle .
+\end{align}
+For the last term, the negative off-diagonal entries of the geometry generator and nonnegative ground-state amplitudes imply
+\begin{equation}
+\langle[F,[H_N^{\rm geo},F]]\rangle=
+\sum_{G,G'} B_{GG'}\int\psi_G(Q)\psi_{G'}(Q)
+[F_G(Q)-F_{G'}(Q)]^2\dd Q\ge0 .
+\end{equation}
+This sign need not hold in the preceding nonstationary preparation. The normalized positive first-moment spectral measure on squared frequencies has weights $2Z\epsilon_n|\langle n|f^TQ|g\rangle|^2$ with $\epsilon_n=E_n-E_g$. For degree-four graphs at population $N_{\rm sites}$, permutation invariance and the trace identities $\tr L=4N_{\rm sites}$, $\tr L^2=20N_{\rm sites}$ imply on transverse directions
+\begin{equation}
+\operatorname{Var}(\epsilon^2)\ge\gamma^4
+\frac{4N_{\rm sites}(N_{\rm sites}-5)}{(N_{\rm sites}-1)^2}.
+\end{equation}
+For the seven-site benchmark $\gamma^2=\Delta^2$, the mean $Zm_3=(17/3)\Delta^2$ and the variance is at least $(14/9)\Delta^4$. In particular, the normalized variance and coefficient of variation of the squared-energy distribution obey
+\begin{equation}
+\boxed{\frac{\operatorname{Var}(\epsilon^2)}{\mathbb E[\epsilon^2]^2}
+\ge\frac{14}{289},\qquad
+\frac{\sqrt{\operatorname{Var}(\epsilon^2)}}{\mathbb E[\epsilon^2]}
+\ge\frac{\sqrt{14}}{17}
+>0.220097493339643.}
+\end{equation}
+The exact lower-bound constant is enclosed by $[0.220097493339643,0.220097493339644]$. No exact single pole can describe those transverse responses. This applies to the full coupled even ground state and does not assume a common incidence-sector vacuum. Its significance for metric reconstruction is that a single quadratic pole on the mean graph is not the exact finite inverse response. Moment variance may persist in high-energy weight even if a common low-energy pole emerges, so it is not itself a continuum no-go result.
+
+The Schur representation from F005 writes the actual scalar inverse response, with $z$ a squared-frequency parameter, as $\chi^{-1}(z)=Z[D_1-zI-\Sigma(z)]$. Here $D_1=\Delta^2I+\gamma^2\langle\widehat L\rangle$, and $\Sigma$ is the positive complementary resolvent at $z<0$. The nonzero variance detects nonzero coupling to the complementary response space. Extracting a principal symbol from this full kernel requires an infrared estimate on its frequency and momentum dependence, rather than simply setting $\Sigma$ to zero. An independent fermionic or gauge-sector kernel must be derived in the same geometry state before equality with the scalar kernel can be a dynamical conclusion.
+
+\section{Closing the microscopic-to-cosmological interface}
+
+The exact algebraic criterion for metric compatibility in an infrared region with quadratic principal responses is now explicit. For normalized, zero-shift principal forms extracted from all actual sectors, require equality of their matrices $C_\alpha^{ij}(t)$, positive definiteness, controlled higher-order derivative and mixing corrections and a common physical clock. The corresponding physical volume must satisfy $V=V_c N_{\rm clock}^3/\sqrt{\det C}$. For homogeneous isotropic geometry this recovers $a(t)$ from the actual spatial metric, and
+\begin{equation}
+H_{\rm phys}=\frac1{N_{\rm clock}}\frac{\dot a}{a}
+=\frac{1}{3N_{\rm clock}}\frac{\dot V}{V}.
+\end{equation}
+The common-clock and cone equations constrain the kinematic compatibility of the quantities, but do not derive their dynamical evolution from the microphysics. A physical redshift test would additionally need propagating photons coupled to the derived metric. Einstein or Friedmann dynamics would require a derived gravitational equation, not just homogeneity and a dispersion tensor.
+
+The comparator supplies a positive explicit metric and several distinct model propagation laws whose principal tensors coincide exactly under specified coefficients. The weighted example proves that other admissible local unitary propagation laws on this same graph need not agree. The seven-resource calculation supplies a separate exact shape obstruction and a protected clock candidate. Together these show what a successful relational unification must accomplish: select a spatial scaling regime and demonstrate convergence of independent, dynamical response kernels to one metric that also satisfies the independent volume and clock relation. Neither the three-dimensional comparator nor its weighting choice is a dynamical selection theorem; no unique empirical prediction relative to all alternative cosmologies is asserted. The rational certificate makes the conditional benchmark falsifiable within the defined model.
+
+\section*{Source continuity}
+This calculation uses \emph{TFT F004: Coupled Relational Microscopic Law}, equations F004.4--F004.8; \emph{TFT F005: Full Coupled Law and Quantum Response}, equations F005.10--F005.13; \emph{TFT F006: Relational Spectral Bands and Dimensional Selection}; and \emph{This From That: Cosmology Connection 001}, all from December 2026. The earlier graph-switch law and the isolated seven-resource calculation are unchanged. The weighted incidence and two-step sectors are explicitly introduced diagnostic extensions. The accompanying Python certificate reproduces tensor entries, relative eigenvalues, directional rational intervals, integer Laplacian moments, the volume-clock consistency ratio and the normalized variance bound. All arithmetic enclosures use rational numbers, with 36 decimal places for pure-mathematical nonrational constants and 15 decimal places for the response benchmarks.
+\end{document}

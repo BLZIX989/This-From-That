@@ -1,0 +1,77 @@
+{
+  "full_Mz0_dimension": 4900,
+  "physical_dimension": 1252,
+  "odd_dimension": 591,
+  "U": 1,
+  "kappa": 1,
+  "hbar": 1,
+  "exact_small_hopping_coefficient": "55/8",
+  "rows": [
+    {
+      "a": 0.3,
+      "ground_energy": -0.6406440261115571,
+      "ground_residual": 3.622961267602517e-14,
+      "parity_error": 1.5890148352620586e-16,
+      "diamagnetic": 1.4220973251684663,
+      "paramagnetic": 1.4220973251684677,
+      "ward_error": 1.3322676295501878e-15,
+      "dynamic_coefficient_over_a_squared": 7.47232457475707,
+      "resolvent_residual": 6.223485618749288e-16
+    },
+    {
+      "a": 0.1,
+      "ground_energy": -0.06299640060328195,
+      "ground_residual": 7.506334595052919e-15,
+      "parity_error": 1.3949291566161815e-16,
+      "diamagnetic": 0.12720764421419928,
+      "paramagnetic": 0.1272076442141992,
+      "ward_error": 8.326672684688674e-17,
+      "dynamic_coefficient_over_a_squared": 6.749889912218052,
+      "resolvent_residual": 1.7081950007598944e-16
+    },
+    {
+      "a": 0.05,
+      "ground_energy": -0.015650816571181916,
+      "ground_residual": 6.169015760480542e-16,
+      "parity_error": 1.296595316016811e-16,
+      "diamagnetic": 0.031356729876382765,
+      "paramagnetic": 0.03135672987638278,
+      "ward_error": 1.3877787807814457e-17,
+      "dynamic_coefficient_over_a_squared": 6.831105058460032,
+      "resolvent_residual": 6.532129207806708e-17
+    },
+    {
+      "a": 0.02,
+      "ground_energy": -0.0025006237302340555,
+      "ground_residual": 8.735745705313376e-16,
+      "parity_error": 1.33272594780972e-16,
+      "diamagnetic": 0.0050025090541198315,
+      "paramagnetic": 0.00500250905411983,
+      "ward_error": 1.734723475976807e-18,
+      "dynamic_coefficient_over_a_squared": 6.867405312303351,
+      "resolvent_residual": 2.4584496844313124e-17
+    },
+    {
+      "a": 0.01,
+      "ground_energy": -0.0006250386519984078,
+      "ground_residual": 1.0353136013074192e-15,
+      "parity_error": 1.5055690295373168e-16,
+      "diamagnetic": 0.0012501548286848977,
+      "paramagnetic": 0.00125015482868489,
+      "ward_error": 7.589415207398531e-18,
+      "dynamic_coefficient_over_a_squared": 6.873080888553718,
+      "resolvent_residual": 1.0465451071735297e-17
+    },
+    {
+      "a": 0.005,
+      "ground_energy": -0.00015625241057783438,
+      "ground_residual": 5.034322463823643e-16,
+      "parity_error": 1.0201904121523341e-16,
+      "diamagnetic": 0.00031250964575956094,
+      "paramagnetic": 0.0003125096457595641,
+      "ward_error": 3.144186300207963e-18,
+      "dynamic_coefficient_over_a_squared": 6.874518944438311,
+      "resolvent_residual": 7.079284141102988e-18
+    }
+  ]
+}

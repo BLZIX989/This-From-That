@@ -1,0 +1,161 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.88in,headsep=16pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools,microtype,xcolor,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{183347}
+\definecolor{accent}{HTML}{9F3432}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy,pdfauthor={Keith Blaze}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textsc{This From That}}
+\fancyhead[R]{\small Proof series}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\fboxsep}{4pt}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{0.85in}
+{\large\color{navy}\textsc{This From That}\par}\vspace{.22in}
+{\color{accent}\rule{\textwidth}{1.6pt}}\vspace{.32in}
+{\large\color{navy}Volume III\par}\vspace{.18in}
+{\Huge\bfseries\raggedright Geometry, Irreversible Dynamics and Thermal Response\par}\vspace{.3in}
+{\Large Corrected thermal theorem, dynamical interfaces and physical correspondence\par}\vspace{.4in}
+{\large Keith Blaze\par December 2026\par}\vfill
+\textbf{Abstract.} We disprove the newly submitted universal vacuum-weight thermal bound, establish the corrected trace-class Gibbs theorem and recover the stronger harmonic formula under its explicit assumptions. We derive the attainable variational, gravitational, fluid, gauge and analyticity interfaces.
+\vspace{.2in}
+
+\textit{Constructive proof series: analytic proofs, exact finite certificates and independently executed Lean checks; unclosed physical hypotheses remain explicit.}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\tableofcontents\clearpage
+\section{Thermal quenching: counterexample to the new card}
+The newly supplied card C22 proposes an arbitrary bounded-observable estimate in terms of the vacuum spectral weight alone and an $O(e^{-2\beta\Delta})$ error. This is false. Let
+\begin{equation}
+K=\begin{pmatrix}0&0\\0&\Delta\end{pmatrix},\qquad
+V=\begin{pmatrix}0&1\\1&3\end{pmatrix},\qquad
+q=e^{-\beta\Delta}.
+\end{equation}
+The ground state is simple, $\langle0|V|0\rangle=0$, $\|V|0\rangle\|^2=1$, and $\nu_V=\delta_\Delta$. At time zero the symmetrized thermal correlation is $G_\beta(0)=\operatorname{Tr}(\rho_\beta V^2)$. Since $V^2$ has diagonal $(1,10)$ and $\rho_\beta=(1+q)^{-1}\operatorname{diag}(1,q)$, we obtain
+\begin{equation}\boxed{G_\beta(0)-G_0(0)=\frac{9q}{1+q}.}\end{equation}
+The proposed first-order term is $2q/(1-q)$. The difference obeys
+\begin{equation}\lim_{q\downarrow0}\frac1q\left(\frac{9q}{1+q}-\frac{2q}{1-q}\right)=7>0.\end{equation}
+Therefore no $O(q^2)$ term can repair the claimed upper bound. At $q=1/10$, the exact actual excess $9/11$ already exceeds the leading proposed term $2/9$. The general counterexample is checked in Lean for $0<q<7/11$. Even an observable supported only in the excited block has zero vacuum spectral weight and a nonzero thermal excess of first order.
+
+\section{Corrected universal Gibbs estimate}
+\begin{theorem}[Spectral-gap suppression of bounded-observable thermal excess]
+Let $K\ge0$ be self-adjoint, with unique normalized ground state $\Omega$, $K\Omega=0$, and $K\ge\Delta(I-P_0)$ for $\Delta>0$. Assume $e^{-\beta_0K}$ is trace class for some $\beta_0>0$. Let $V$ be bounded self-adjoint, $A_t=\frac12\{V(t),V\}$, $V(t)=e^{iKt/\hbar}Ve^{-iKt/\hbar}$, and $r(\beta)=\operatorname{Tr}((I-P_0)e^{-\beta K})$. For every $\beta\ge\beta_0$ and all real $t$,
+\begin{equation}\boxed{\left|G_\beta(t)-G_0(t)\right|
+\le2\|V\|^2\frac{r(\beta)}{1+r(\beta)},\qquad
+r(\beta)\le r(\beta_0)e^{-(\beta-\beta_0)\Delta}.}\end{equation}
+Here $G_\beta=\operatorname{Tr}(\rho_\beta A_t)$ and $G_0=\langle\Omega,A_t\Omega\rangle$.
+\end{theorem}
+\begin{proof}
+Write $\rho_\beta=(P_0+r\rho_e)/(1+r)$ with $\rho_e$ the normalized excited Gibbs operator when $r>0$. The exact subtraction is
+\begin{equation}G_\beta(t)-G_0(t)=\frac{r}{1+r}
+[\operatorname{Tr}(\rho_e A_t)-\langle\Omega,A_t\Omega\rangle].\end{equation}
+The unitary time evolution preserves $\|V(t)\|=\|V\|$, so $\|A_t\|\le\|V\|^2$. Each expectation has magnitude at most this norm. This proves the first estimate, including the trivial $r=0$ case. On the excitation space the spectral theorem gives $e^{-(\beta-\beta_0)K}\le e^{-(\beta-\beta_0)\Delta}I$. Multiply by the commuting positive trace-class $e^{-\beta_0K}$ and take its trace. This proves the second estimate.
+\end{proof}
+The temperature dependence is exponential for fixed trace-class system, with $\beta=1/(k_BT)$. The coefficient contains the excited density of states through $r(\beta_0)$ and cannot in general depend on the vacuum probe weight alone. The constant can grow with volume. Without a volume-uniform local estimate this is not a theorem about infinite-volume transport.
+
+\section{The thermal spectral measure and the harmonic exception}
+For a discrete trace-class Gibbs system, expand in energy eigenstates with $p_n=e^{-\beta E_n}/Z$. For Hermitian $V$, the symmetrized correlation is exactly
+\begin{equation}
+G_\beta(t)=\sum_{n,m}p_n|V_{nm}|^2\cos[(E_m-E_n)t/\hbar].
+\end{equation}
+The vacuum is only the $n=0$ contribution. Terms with excited initial state have weight $p_n=O(e^{-\beta\Delta})$; their transition energies are differences of excited energies, which may be arbitrarily small. A Hamiltonian with energies $(0,\Delta,\Delta+\epsilon)$ and observable connecting the last two states is a concrete subgap transition example. Thus a vacuum gap does not imply a gap for the thermal Liouvillian or exponential suppression of every transport coefficient.
+
+Define the positive two-sided thermal transition measure
+\begin{equation}
+S_\beta(d\omega)=\sum_{n,m}p_n|V_{nm}|^2\delta_{(E_m-E_n)/\hbar}(d\omega).
+\end{equation}
+Swapping $n,m$ gives detailed balance $S_\beta(-d\omega)=e^{-\beta\hbar\omega}S_\beta(d\omega)$ for positive $\omega$. Its symmetric part and antisymmetric part obey the $\coth(\beta\hbar\omega/2)$ relation at nonzero frequency. Crucially the antisymmetric measure is the \emph{thermal} commutator, not the vacuum measure; detailed balance alone gives no universal expression in terms of $\nu_V$.
+
+For a finite collection of independent harmonic modes with positive energies $E_j=\hbar\omega_j\ge\Delta$, $K=\sum_j E_j a_j^*a_j$, and linear Hermitian observable $V=\sum_j(g_j a_j+\bar g_j a_j^*)$, the finite-temperature occupations are $n_j=(e^{\beta E_j}-1)^{-1}$, by summing the geometric series. The vacuum and thermal expectations of $a_j^*a_j$ are zero and $n_j$ respectively; $a_ja_j^*$ gives $1+n_j$. Cross terms vanish in the product Gibbs state. Hence
+\begin{align}
+G_\beta(t)&=\sum_j|g_j|^2(2n_j+1)\cos(\omega_jt),\\
+G_0(t)&=\sum_j|g_j|^2\cos(\omega_jt),\\
+|G_\beta(t)-G_0(t)|&\le\frac{2\sum_j|g_j|^2}{e^{\beta\Delta}-1}
+=\frac{2\|V\Omega\|^2}{e^{\beta\Delta}-1}.
+\end{align}
+The original formula holds exactly for this linear harmonic model, with no remainder. The observable is typically unbounded, so this is a separate statement established by the explicit oscillator calculation, extendable when all indicated sums and thermal quadratic forms converge. In particular the oscillator retarded commutator itself is temperature independent, illustrating why a thermal excess bound cannot automatically imply a dissipative transport bound.
+
+\section{Network--bath Schur reduction}
+Consider a specified positive-mass oscillator bath, with geometric displacement $x=q-q_0$, bare quadratic stiffness $A$, bath stiffness $D=\operatorname{diag}(m_j\omega_j^2)>0$, coupling $-y^TCx$. Completing squares exactly,
+\begin{equation}
+\frac12x^TAx-y^TCx+\frac12y^TDy
+=\frac12x^T(A-C^TD^{-1}C)x+\frac12\|D^{1/2}(y-D^{-1}Cx)\|^2.
+\end{equation}
+The quadratic potential is nonnegative if and only if its Schur complement is nonnegative. Strict positivity yields local quadratic coercivity; it need not guarantee global nonlinear stability if other fields interact or if unexamined directions are present. The complete joint Hessian must include those fields. Solving $m_j\ddot y_j+m_j\omega_j^2y_j=c_j^Tx$ by Duhamel gives $y_j(t)=y_j^{\rm hom}(t)+(m_j\omega_j)^{-1}\int_0^t\sin[\omega_j(t-s)]c_j^Tx(s)ds$. Substitution gives a retarded kernel and the fluctuating force $\sum_j c_j y_j^{\rm hom}$. Its equilibrium noise follows from the harmonic result above. The matrix spectral density $J(\omega)=\frac\pi2\sum_j c_jc_j^T/(m_j\omega_j)\,\delta(\omega-\omega_j)$ is positive in the sense of matrix-valued measures, by positive sums of outer products. This proves the specified reduction underlying C03, not unique physical bath selection.
+
+\section{Stationary action, tensor propagation and gravity}
+For a Lorentzian metric already supplied and an Einstein--Hilbert action
+\begin{equation}S_g=\frac{c^3}{16\pi G}\int\sqrt{-g}(R-2\Lambda)\,d^4x,\end{equation}
+the derivative with respect to the inverse metric, with suitable boundary conditions, is proportional to $G_{\mu\nu}+\Lambda g_{\mu\nu}$. The definition of matter stress as the metric variation of the matter action fixes the source term. On a doubled real-time contour, expand an influence action through quadratic order in the difference field $h_a$ as $\int h_a\mathcal F[h_r]+i\langle h_a,N h_a\rangle/2$ in action units with $\hbar=1$. If $N$ is a positive noise covariance, Gaussian linearization of the quadratic imaginary term supplies a centered field $\xi$ of covariance $N$. Variation at $h_a=0$ then produces an Einstein--Langevin equation with deterministic stress and $\xi$. Covariant Ward identities are needed for conservation; Gaussianity follows from this truncation, not from nilpotency or positivity alone. This is the conditional variation in C01.
+
+For a stable tensor effective equation $\ddot h+\gamma\dot h-c_*^2\nabla^2h+\alpha a^2\nabla^4h=\xi$ with $c_*^2>0$, $\gamma\ge0$, $\alpha\ge0$, the exact poles are
+\begin{equation}
+\boxed{\omega_\pm=-i\gamma/2\pm\sqrt{c_*^2 k^2+\alpha a^2k^4-\gamma^2/4}.}
+\end{equation}
+The real propagating branch exists when the radicand is positive; expand in $|\alpha a^2 k^2/c_*^2|\ll1$ and $\gamma/(c_*k)\ll1$. Differentiating its real part gives
+\begin{equation}
+v_g=c_*+\frac{3\alpha a^2k^2}{2c_*}+\frac{\gamma^2}{8c_*k^2}+\text{higher joint orders}.
+\end{equation}
+The amplitude envelope is $e^{-\gamma t/2}$ in the underdamped regime. The deterministic energy $\frac12\int (\dot h^2+c_*^2|\nabla h|^2+\alpha a^2|\nabla^2 h|^2)$ satisfies $\dot E=-\gamma\int\dot h^2\le0$. This is C02 once the constitutive input fixes $\gamma=16\pi G\eta$ in its stated units, with the appropriate tensor and noise normalization.
+
+A rank-six directional metric tangent map is kinematic and does not force a massless spin-two excitation. In a canonical metric phase space with six configuration and six momentum components per point, four independent first-class constraints remove eight phase-space components, leaving four phase-space or two configuration modes, assuming no further modes or constraints. The Dirac--Teitelboim bracket algebra, absence of anomalies, universal matter metric coupling and an appropriate locality/two-derivative continuum action must be derived independently. Under these inputs the Einstein effective description can be identified; a positive stiffness or common speed does not establish them (C13).
+
+\section{Entropy, cosmological evolution and horizon periodicity}
+In a first-gradient constitutive fluid with shear stress $\pi^{\mu\nu}=-2\eta\sigma^{\mu\nu}$, bulk pressure $\Pi=-\zeta\theta$, $\theta=\nabla_\mu u^\mu$, temperature $T>0$ and diffusion current $j^\mu=\sigma_c\mathcal E^\mu$ for the thermodynamic driving field $\mathcal E^\mu$, the local equilibrium first law and stress/current conservation imply for the corresponding entropy current
+\begin{equation}
+T\nabla_\mu s^\mu=-\pi^{\mu\nu}\sigma_{\mu\nu}-\Pi\theta+j^\mu\mathcal E_\mu
+=2\eta\sigma^{\mu\nu}\sigma_{\mu\nu}+\zeta\theta^2+\sigma_c\mathcal E^2\ge0.
+\end{equation}
+The projection is onto the positive spatial metric in the local rest frame. This assumes nonnegative transport coefficients and consistent constitutive and entropy-current conventions. KMS relates fluctuation and dissipative kernels under time-reversal hypotheses, but Hamiltonian spectral positivity alone is not a proof of all such assumptions (C07).
+
+For spatially flat FLRW, $c=1$, $H=\dot a/a$, isotropy fixes $\theta=3H$ and shear zero. Effective pressure is $p_{\rm eff}=p-3\zeta H+\xi_P$ when $\zeta$ is the physical viscosity. Stress conservation gives $\dot\rho+3H(\rho+p_{\rm eff})=0$. The Einstein equations with this stress give
+\begin{align}
+H^2&=8\pi G\rho/3+\Lambda/3,\\
+\ddot a/a&=-4\pi G(\rho+3p+3\xi_P)/3+12\pi G\zeta H+\Lambda/3.
+\end{align}
+The sign of viscous acceleration is positive for expansion and negative for contraction. If written as a shift of $\Lambda/3$, then $\Delta\Lambda=36\pi G\zeta H$, not $12\pi G\zeta H$. A convention in which $\zeta$ multiplies a thermal expansion $\nabla\cdot\beta$ must explicitly transform the coefficient. Spatial averaging of local white noise over comoving volume $V_c$ produces a covariance proportional to $2T\zeta/(a^3V_c)$; no spatially homogeneous fluctuating pressure can be assigned independently of such normalization. These results assume a valid hydrodynamic and stochastic Einstein limit (C18).
+
+For a regular nonextremal Killing horizon with surface gravity $\kappa_s$ in acceleration units the Euclidean near-horizon metric has radial/time part $d\rho^2+(\kappa_s\rho/c)^2dt_E^2$. Smooth polar coordinates require Euclidean time period $2\pi c/\kappa_s$. KMS then implies $T_H=\hbar\kappa_s/(2\pi c k_B)$ with the chosen Killing-time normalization. The area entropy formula needs independent gravitational dynamics. For example in Einstein gravity use the first law $d(Mc^2)=\kappa_s c^2 dA/(8\pi G)$ and divide by $T_H$ to obtain $dS=k_Bc^3 dA/(4G\hbar)$. It is not a consequence of horizon regularity or homological nilpotency alone (C19).
+
+\section{Chiral anomaly constraints and nonselection}
+Use left-handed Weyl fields $(Q,u^c,d^c,L,e^c)$ in the specified color and weak representations. With charges $(q,u,d,\ell,e)$, mixed gauge and gravitational anomaly conditions are
+\begin{equation}2q+u+d=0,\quad3q+\ell=0,\quad6q+3u+3d+2\ell+e=0.\end{equation}
+They imply $d=-2q-u$, $\ell=-3q$, $e=6q$. Substitution into the cubic abelian sum yields exactly
+\begin{equation}
+6q^3+3u^3+3d^3+2\ell^3+e^3=-18q(u-2q)(u+4q).
+\end{equation}
+For $q\ne0$ the roots are $u=2q$ or $u=-4q$; swapping $u,d$ and fixing $q=1/6$ gives the standard charge assignment. For $q=0$, $u=-d$ is arbitrary, $\ell=e=0$. This shows even the fixed multiplet assumptions do not prove unique charges without nontriviality assumptions. More general particle content has additional solutions. The purely color cubic anomaly cancels for two triplets and two antitriplets, and the number of weak doublets is four (including color), even for the $SU(2)$ global anomaly. This is the explicit finite anomaly check in C20. Gauge-group global structure, anomaly cancellation in the full quantum theory, chiral measure, vacuum selection and renormalized coefficients are independent obligations.
+
+\section{Thermal analyticity and the chaos-bound interface}
+A sufficient analytic formulation uses a normalized analytic $f(z)$ on the full strip $|\operatorname{Im}z|<\hbar\beta/4$, bounded by one in modulus, real on the real axis in the relevant interval. Map the strip to the unit disk with $w=\tanh(\pi z/(\hbar\beta))$. Schwarz--Pick then gives along the real axis $|f'(t)|\le\pi(1-|f(t)|^2)/(\hbar\beta)\le2\pi(1-f(t))/(\hbar\beta)$ for $0\le f\le1$. In an interval where $1-f\sim\epsilon e^{\lambda t}$ and the derivative has the same controlled exponential asymptotic, one obtains $\lambda\le2\pi/(\hbar\beta)$. The physical out-of-time-order correlator must independently satisfy the strip bound, factorization estimates and controlled scrambling-window approximation. Half-strip formulations need boundary corrections. Neither $K\ge0$ nor KMS periodicity alone supplies the normalized bound, and no equivalence with the Feigenbaum exponent follows (C21).
+
+\section{Microscopic calibration remains a research obligation}
+The finite-algebra, flag-representation, shared transport and 600-cell manuscripts supply explicit finite calculations; the archived calibration and renormalized-selection Lean programs were rerun with no errors. Twelve selected archived Python programs also returned successfully, covering the affine gauge flow, vacuum selection, calibration, renormalized selection, shared transport, cosmology, metric, universality, gravitation, contact and flag-embedding calculations. Their source hashes, outputs and exit statuses are provided; successful execution does not establish their full physical interpretation. Their arithmetic hypotheses do not derive the physical electromagnetic alignment coefficient, the fermion mass hierarchy, a continuum universally coupled metric or the complete interacting geometric Hessian. In particular a positive Schur response from an auxiliary Hermitian field is not automatically generated by the actual microscopic scalar doublet. The reported kinetic tenth-order stiffness and curvature sign comparison remain model-specific until their complete certificates and tangent constraints are independently rerun. These unresolved bridges cannot be replaced with a symbolic statement that all sectors share a spectral law.
+
+\section*{References and provenance}
+\addcontentsline{toc}{section}{References and provenance}
+Keith Blaze, \emph{This From That}, Final Drafts 2 archive, December 2026. See the companion SHA-256 manifest and claim register for exact source paths. The supplemental theorem card C22 is the supplied \emph{Spectral-Gap Quenching of Thermal Noise and Dissipation}. The source package records the independent computation and proof environment.
+
+M. Reed and B. Simon, \emph{Methods of Modern Mathematical Physics I: Functional Analysis} (Academic Press, 1980). Spectral theorem and operator framework.
+
+G. H. Golub and G. Meurant, \emph{Matrices, Moments and Quadrature with Applications} (Princeton University Press, 2010). Moment/Jacobi compression methods.
+
+A. Jaffe and E. Witten, \emph{Quantum Yang--Mills Theory}, Clay Mathematics Institute Millennium Problem statement. \url{https://www.claymath.org/millennium/yang-mills-the-maths-gap/}.
+
+J. Maldacena, S. H. Shenker and D. Stanford, \emph{A bound on chaos}, \emph{JHEP} 08 (2016) 106, arXiv:1503.01409. The physical chaos bound uses additional analytic and factorization hypotheses.
+
+\end{document}

@@ -1,0 +1,92 @@
+\input{preamble}
+\begin{document}
+\campaign{VOLUME III}{Observation and physical acceptance}{Phases VII--VIII: nonselection and controlled effective laws}
+\textbf{Scope.} The observer's exact generating functional does not in general specify a unique microscopic model. This volume establishes the constructive ambiguity, defines what could distinguish models, and gives an explicit finite-source remainder estimate for the quadratic Schwinger--Keldysh reconstruction. No continuum limit is required; no physical gravity or Standard Model identification is asserted.
+
+\section{Phase VII: observational classes (B19)}
+Fix a set of admissible models and a common domain of source pairs $\mathcal J\times\mathcal J$ with common time endpoints, identified accessible observables, their calibrations, and prescribed preparations. Define
+\begin{equation}\mathfrak M_1\sim_{\rm obs}\mathfrak M_2\iff
+Z_1[J_+,J_-]=Z_2[J_+,J_-]\ \text{for every admissible pair}.\tag{B.38}\end{equation}
+Equality of functions is reflexive, symmetric and transitive. Lean \texttt{obs\_equivalence} proves this for arbitrary model and source types. The set quotient
+\begin{equation}\mathfrak P=\mathfrak M_{\rm admissible}/\!\sim_{\rm obs}\tag{B.39}\end{equation}
+is well-defined. Changing source labels, allowed preparations, experimental resolution, or the operator algebra changes the relation and can change the quotient. Approximate indistinguishability at a fixed tolerance is not generally transitive and therefore is not automatically an equivalence relation.
+
+\section{B20: constructive nonselection}
+Let $(\mathcal H,H,\rho,\{O_\alpha\})$ be one physical model of positive finite dimension $d$. Let $\mathcal K$ have arbitrary positive finite dimension $k$ and take an arbitrary self-adjoint operator $B$ and normalized density $\sigma$ on it. Define
+\begin{equation}\begin{aligned}
+\mathcal H'&=\mathcal H\otimes\mathcal K, & H'&=H\otimes I+I\otimes B,\\
+\rho'&=\rho\otimes\sigma, &O'_\alpha&=O_\alpha\otimes I .
+\end{aligned}\tag{B.40}\end{equation}
+Take trivial gauge action on the spectator (or a specified invariant spectator sector); the product physical state is then admissible in a class closed under this extension. No coupling or source on the spectator is permitted. Since the two Hamiltonian terms commute at all times, the product propagator solves the source-dependent Schr\"odinger initial-value problem:
+\[
+U'_J(t,t_0)=U_J(t,t_0)\otimes U_B(t,t_0).
+\]
+This is true for time-dependent sources on the observed sector; it need not hold for interacting spectators. Consequently the tensor trace factorizes:
+\[
+Z'=\tr[(U_+\rho U_-^*)\otimes(U_B\sigma U_B^*)]
+=Z\,\tr(U_B\sigma U_B^*)=Z.
+\]
+\begin{equation}\boxed{\mathfrak M'\sim_{\rm obs}\mathfrak M,\qquad \dim\mathcal H'=dk.}\tag{B.41}\end{equation}
+Lean \texttt{spectator\_SK} proves the actual finite Kronecker matrix identity for arbitrary complex matrices and unitary spectator factor with trace-one preparation. \texttt{spectator\_arbitrary\_size} gives an extension beyond any proposed finite dimension bound. The exact independent certificate constructs four spectator dimensions and tests 36 source-pair/spectator combinations in rational complex arithmetic.
+\textbf{Interpretation.} Complete knowledge of the restricted observable generating functional cannot, in general, uniquely reconstruct the full Hilbert-space dimension or the unobserved Hamiltonian. The counterexample is constructive and requires no numerical approximation. It does not show that every preassigned TFT geometry class admits arbitrary spectator additions; class closure must be justified if that conclusion is desired. Nor does it imply the nonuniqueness of a minimal observable realization under a proven minimality theorem. An appropriate additional criterion would demand that the accessible time-evolved algebra and preparation have no invisible redundant factor; whether this determines a unique canonical microscopic realization remains open.
+
+\section{Phase VIII: quantitative effective closure}
+The bridge proposal B.42--43 states acceptance criteria, not identities. Before physical matching we can establish a finite-time error at the exact microscopic SK level, without a thermodynamic limit.
+
+For a finite time interval $[t_0,t_1]$, use the Hermitian interaction-picture source perturbations
+\[V_\pm(t)=-\sum_\alpha J_{\pm,\alpha}(t)O_{\alpha,I}(t).\]
+Define the dimensionless strengths
+\[
+a_\pm=\hbar^{-1}\int_{t_0}^{t_1}\norm{V_\pm(t)}dt,\qquad r=a_++a_-.
+\]
+Integrability of these scalar norms suffices for the Dyson expansion. The time-ordered integral for order $n$ has norm at most $a_\pm^n/n!$ by symmetry of the scalar product norm bound over the ordered simplex. Both propagators' expansions are absolutely convergent. After cancelling the common source-free propagation in the trace, the total-degree $n$ SK coefficient $z_n$ satisfies
+\[
+|z_n|\le\sum_{k=0}^n\frac{a_+^ka_-^{n-k}}{k!(n-k)!}=\frac{r^n}{n!}.
+\]
+The trace bound uses $\norm{\rho}_1=1$. In particular $Z=1+z_1+z_2+R$, with
+\begin{equation}
+\boxed{|R|\le e^r-1-r-r^2/2\le e^r r^3/6.}\tag{BR.1}
+\end{equation}
+This is a controlled finite-source expansion for all finite carrier dimensions, subject to the actual operator norm $r$. The coefficient can be large for extensive unnormalized observables; no uniform large-size estimate is assumed.
+
+\subsection*{Connected functional}
+For $r<\log 2$, $u=e^r-1<1$ and $w=Z-1$ obeys $|w|\le u$, so the branch $\log(1+w)$ analytic at $w=0$ is unambiguous. Let $v=e^r-1-r$; then $|w-z_1|\le v$, $|z_1|\le r$. By the convergent log series,
+\[
+|\log(1+w)-w+w^2/2|\le \sum_{n\ge3}|w|^n/n
+\le \frac{u^3}{3(1-u)}.
+\]
+Using $|w^2-z_1^2|\le(u+r)v$ gives the controlled connected remainder
+\begin{equation}
+\boxed{\left|W_{\rm SK}+i\hbar\left(z_1+z_2-\tfrac12 z_1^2\right)\right|
+\le\hbar\left[\frac{e^rr^3}6+\frac{(u+r)v}2+\frac{u^3}{3(1-u)}\right].}\tag{BR.2}
+\end{equation}
+Here $W_{\rm SK}=-i\hbar\log Z$. The sign convention agrees with Section 9.23. BR.1--2 are new analytical acceptance bounds, not included among the kernel-checked declarations. Since the right-hand side is $O(r^3)$ for small $r$, the quadratic influence expansion now has a precise regime of control. A Gaussian noise representation of its covariance does not imply that higher-order connected noise is Gaussian or that a physical-time Markov law follows.
+
+\section{Physical acceptance (B21)}
+A finite reconstruction map $\mathcal R_\alpha$ needs a specified regime $\mathcal D_\alpha$, observables and units, calibration, and a justified estimate:
+\begin{equation}\boxed{\sup_{x\in\mathcal D_\alpha}
+|\mathcal O_\alpha^{\rm micro}(x)-\mathcal O_\alpha^{\rm eff}(x)|
+\le\varepsilon_\alpha.}\tag{B.42}\end{equation}
+Compare independently measured values and uncertainty:
+\begin{equation}|\mathcal O_\alpha^{\rm eff}-\mathcal O_\alpha^{\rm experiment}|
+\le\varepsilon_{\rm model}+\varepsilon_{\rm measurement}.\tag{B.43}\end{equation}
+These proposed acceptance inequalities must be supported by actual observations and a specified error model; an identified observable and an arbitrarily generous bound are not evidence.
+
+\begin{center}
+\begin{tabular}{p{0.33\linewidth}p{0.55\linewidth}}
+\toprule Obligation & Required evidence \\\midrule
+Low-energy excitations & Actual projected spectral/Bohr gap bounds at fixed tested size, not polarized one-flip top-state spacing.\\
+Source reconstruction & Projected operators, norms, state and finite-time error BR.1--2.\\
+Local friction & Finite-window memory replacement error or justified clock/environment mechanism; nonnegative rates calculated from response.\\
+Gauge/particle identity & Correct microscopic transporter and representation, measured charges and couplings with independent calibration.\\
+Gravitational dynamics & Identified operational metric, causal propagation, tensor response and comparison to GR in a declared regime.\\
+Microscopic uniqueness & Minimality and admissibility conditions, distinguishability tests robust to hidden sectors.\\\bottomrule
+\end{tabular}
+\end{center}
+TFT does not yet identify a gravitational or Standard Model particle, derive measured couplings, or establish Markovian thermalization. It does establish exact finite gauge-projected structure, an exchange response under its benchmark assumptions, finite causal/statistical response and a mathematically controlled observation channel.
+
+\section*{Campaign closure record}
+All 43 numbered relations have been assigned dependencies and status in the supplied register. The new formal file contains 52 proved theorem declarations in Lean 4.19.0 with Mathlib v4.19.0 (commit \texttt{c44e0c8ee63ca166450922a373c7409c5d26b00b}). The audit prints dependencies of each. These declarations cover the central B12--20 channel and finite-observation theory and several upstream lemmas, not full formalizations of all 43 relations. In particular the time-average limit, group-averaging and Feshbach derivations, real-time SK response identities, BR.1--2, and physical matching are distinguished as analytical/conditional/open. The exact independent rational and symbolic witnesses and geometry reruns supplement proofs and never replace universal statements.
+
+\textbf{Next necessary investigation.} Compute response spectra and certified lower bounds on represented Bohr frequencies for actual low-energy, gauge-invariant probes of FM.34/EX.06, then apply B.24/B.37 and BR.2 at explicit observation windows. This tests whether the finite model can produce the observed effective regimes before introducing any infinite spatial approximation.
+\end{document}

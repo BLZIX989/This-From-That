@@ -1,0 +1,178 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,mathtools,amsthm}
+\usepackage{xcolor,fancyhdr,hyperref}
+\definecolor{navy}{RGB}{25,48,80}
+\definecolor{muted}{RGB}{80,94,107}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy,
+  pdftitle={This From That: Kernel-Verified Spectral Foundation},pdfauthor={Keith Blaze}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\color{muted}THIS FROM THAT}
+\rhead{\small\color{muted}Kernel-verified spectral foundation}
+\cfoot{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{5em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}[section]
+\newcommand{\E}{\mathbb E}
+\newcommand{\esssup}{\operatorname*{ess\,sup}}
+\newcommand{\essinf}{\operatorname*{ess\,inf}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\lean}[1]{{\small\texttt{\detokenize{#1}}}}
+\title{\vspace{-0.6cm}\textcolor{navy}{\Huge This From That}\\[4pt]
+\Large Kernel-Verified Spectral Foundation\\[6pt]
+\normalsize Spectral-edge reconstruction, Euclidean moments and irreducible distinction}
+\author{Keith Blaze\\\small Formal verification companion to the research archive}
+\date{December 2026}
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\begin{abstract}
+This verification companion derives statewise spectral-edge reconstruction over arbitrary positive probability measures, proves the logarithmic convexity and convergence of consecutive inverse-moment ratios, establishes an all-orders gap criterion, and identifies the Euclidean correlation-moment transform. Independently, it proves a strict and exact three-sample obstruction to representing a nonconstant Stieltjes response by an affine reciprocal response. The equality case is characterized without a finite-rank hypothesis. A sharp moment-dependent estimate is proved for positive reduced measures, and a two-atom spectrum supplies the exact equality certificate. All the cited Lean declarations are checked against Lean 4.19.0 and a pinned Mathlib revision. The analytic construction of the unbounded operator spectral measure and the general compressed representation of the original response are distinguished from the formalized consequences. No continuum quantum field theory or physical gap is inferred.
+\end{abstract}
+\section{Verified foundation}
+Let $(\Omega,\mathcal F,\mu)$ be a probability space. The primary variables are nonnegative measurable extended-real inverse energy $X$, or energy $E$ with $X=E^{-1}$. The proof develops in the extended nonnegative real numbers, so the root theorem does not require a finite gap or finite moments. For the response theorem, $X$ is instead a nonnegative real-valued measurable variable; the necessary resolvent integrands are bounded.
+
+The logical distinction matters: a theorem about a supplied spectral measure is already a mathematical implication. Identifying that measure with a specified Hamiltonian is a further construction, not a consequence of the moment inequality. Similarly, a nonzero response defect establishes mathematical separation from single-pole affine models under the stated response model; it does not by itself establish a universal separation between physical interactions.
+
+\textbf{Verification environment.} Lean 4.19.0. The pinned Mathlib commit is\par
+\lean{c44e0c8ee63ca166450922a373c7409c5d26b00b}. The accompanying executable verification script requires a successful Lean process for each source file and compares every reported dependency with the standard foundational axiom set. There are no user-declared axioms or unfinished proof terms. The complete raw output, including each declaration's dependency report, accompanies the source package.
+\newpage
+\section{Spectral-edge reconstruction}
+Define the normalized moments and their roots by
+\begin{align}
+m_n&=\int_{\Omega}X^n\dd\mu, & r_n&=m_n^{1/n},\
+R&=\esssup X, & \Delta&=\essinf E.
+\end{align}
+The limit uses positive integer orders; the possible extended values $0$ and $+\infty$ are included.
+\begin{theorem}[Statewise reconstruction]
+For arbitrary nonnegative measurable $X$,
+\begin{equation}\boxed{\lim_{n\to\infty}r_n=R.}\end{equation}
+For measurable $E$ with $X=E^{-1}$,
+\begin{equation}\boxed{\lim_{n\to\infty}m_n^{-1/n}=\Delta.}\end{equation}
+\end{theorem}
+\begin{proof}
+If $X\le R$ almost everywhere, $m_n\le R^n$. Conversely, for any $a<R$, the set $\{X\ge a\}$ has strictly positive measure $c$. The integral satisfies $m_n\ge a^n c$, hence
+\[
+a\underbrace{c^{1/n}}_{\longrightarrow 1}\le r_n\le R.
+\]
+For finite $R$, take $a\uparrow R$; if $R=+\infty$, choose arbitrarily large finite $a$. The degenerate value $R=0$ follows from the upper inequality. Order reversal under reciprocal sends the essential supremum of $X$ to the essential infimum of energy, including the extended endpoints.
+\end{proof}
+The declarations are \lean{spectral_root_limit}, \lean{reciprocal_essSup_eq_essInf} and \lean{energy_edge_root} in the spectral reconstruction source.
+\begin{theorem}[All-orders equivalence]
+For any $d\in[0,+\infty]$,
+\begin{equation}\boxed{\left(\forall n\ge1,\quad m_n\le d^{-n}\right)
+\iff E\ge d\quad\mu\text{-almost everywhere}.}\end{equation}
+\end{theorem}
+\begin{proof}
+A pointwise lower bound for energy gives the moment bound directly. For the converse, the upper bound for every root passes to its limit, giving $R\le d^{-1}$, hence $E\ge d$ almost everywhere.
+\end{proof}
+This is \lean{energy_gap_criterion}. The universal quantifier over orders is essential; a finite numerical table cannot generally establish the supporting inequality at every order.
+\newpage
+\section{Ratios, families and correlation moments}
+\begin{theorem}[Monotone reconstruction]
+If every $m_n$ is finite and strictly positive, then
+\begin{equation}
+\boxed{m_{n+1}^2\le m_n m_{n+2},\qquad
+\frac{m_{n+1}}{m_n}\nearrow R.}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Cauchy--Schwarz applied to $X^{n/2}$ and $X^{(n+2)/2}$ proves log-convexity. Dividing by the positive moments makes the ratios nondecreasing. Every ratio is at most $R$ because $X^{n+1}\le RX^n$ almost everywhere. If $S$ is the supremum of the ratios then, starting with $m_0=1$, induction gives $m_n\le S^n$. The all-orders criterion implies $R\le S$. Thus $S=R$, and monotone convergence gives the ratio limit. Taking reciprocals yields the decreasing estimates of the lower energy edge.
+\end{proof}
+The formal declarations are \lean{moment_logconvex}, \lean{ratio_monotone}, \lean{ratio_limit} and \lean{energy_edge_ratio}.
+
+For a family of probability measures $\mu_i$, with normalized moments $m_n^{(i)}$, the single-measure equivalence yields
+\begin{equation}
+\boxed{\forall i,\ \forall n\ge1,\ m_n^{(i)}\le d^{-n}
+\quad\Longleftrightarrow\quad d\le\inf_i\essinf_{\mu_i} E.}
+\end{equation}
+This is \lean{uniform_energy_gap}. In the dense-probe theorem, a continuous map $P$ vanishes on a dense family if and only if it vanishes everywhere. Lean verifies the implication to the operator projection provided the spectral-measure/projection relation is supplied explicitly, in \lean{dense_probe_projection_criterion}.
+\begin{theorem}[Euclidean transform]
+Let $E>0$ almost everywhere under an $s$-finite measure $\mu$. Define
+$C(t)=\int e^{-tE}\dd\mu$ for $t>0$. For every integer $k\ge0$,
+\begin{equation}\boxed{\int_0^\infty t^k C(t)\dd t
+=k!\int E^{-(k+1)}\dd\mu.}\end{equation}
+\end{theorem}
+\begin{proof}
+The integrand is nonnegative. Tonelli exchanges the two integrations, and the Gamma integral gives $\int_0^\infty t^k e^{-tE}\dd t=k!/E^{k+1}$. The identity holds even if both sides are infinite. Lean checks the scalar Gamma calculation and Tonelli exchange in \lean{laplace_monomial} and \lean{euclidean_inverse_moment}.
+\end{proof}
+\newpage
+\section{Direct irreducible spectral distinction}
+For a nonnegative measurable real variable $X$, define the original response, its reciprocal and the three-sample midpoint defect:
+\begin{align}
+F(t)&=\E[(1+tX)^{-1}], & Q(t)&=F(t)^{-1},\
+D(t)&=Q(t)-\frac{Q(0)+Q(2t)}2, & t&>0.
+\end{align}
+\begin{theorem}[Nonconstant-spectrum obstruction]
+For every probability measure, $D(t)=0$ if and only if $X$ is almost surely constant. Otherwise, $D(t)>0$ and the minimum maximum error over affine functions on the three samples is exactly $D(t)/2$.
+\end{theorem}
+\begin{proof}
+Set $u=(1+tX)^{-1}\in(0,1]$ and $a=\E u>0$. Then $F(2t)=\E[u/(2-u)]$. The exact tangent remainder is
+\begin{equation}
+\frac{u}{2-u}-\frac{a}{2-a}-\frac{2(u-a)}{(2-a)^2}
+=\frac{2(u-a)^2}{(2-u)(2-a)^2}.
+\end{equation}
+Integrating eliminates the linear term, so $F(2t)>a/(2-a)$ unless $u=a$ almost everywhere. Since $x\mapsto(1+tx)^{-1}$ is injective for $t>0$, this exceptional case is precisely constant $X$. Writing $c=F(2t)$ and using $Q(0)=1$ gives
+\begin{equation}
+\boxed{D(t)=\frac{(2-a)c-a}{2ac}>0}
+\end{equation}
+in the nonconstant case. For a constant $X=k$, $Q(t)=1+tk$ and $D=0$.
+
+Let $e_j=Q(jt)-A-Bjt$ for $j=0,1,2$. Then $D=e_1-(e_0+e_2)/2\le2\max_j|e_j|$. The affine function
+\[
+A=Q(0)+D/2,\qquad B=\frac{Q(2t)-Q(0)}{2t}
+\]
+has errors $(-D/2,D/2,-D/2)$ and attains the bound. For a nonconstant nonnegative spectrum $Q(2t)>Q(0)=1$, so the minimizing coefficients are both positive.
+\end{proof}
+The direct proof bypasses the spectral decomposition of a compressed operator. It applies to continuous or discrete distributions, not only finite-dimensional models. The checked declarations are \lean{general_raw_distinction}, \lean{raw_zero_defect_iff}, \lean{general_raw_minimax} and \lean{positive_affine_minimax}.
+\newpage
+\section{Sharp moment bound and exact certificates}
+Let $\rho$ be a probability measure on $Y\ge0$ with finite mean $b$, and let $v\ge0$. The positive reduced response is
+\[
+Q_{\rm red}(t)=1+t-t^2v\int(1+tY)^{-1}\dd\rho.
+\]
+The exact midpoint kernel identity gives
+\begin{equation}
+D_{\rm red}(t)=t^2v\int\phi_t(Y)\dd\rho,\qquad
+\phi_t(y)=\frac{1}{(1+ty)(1+2ty)}.
+\end{equation}
+The tangent remainder for $b,y\ge0$ is
+\begin{align}
+\phi_t(y)-\phi_t(b)-\phi_t'(b)(y-b)
+&=\frac{t^2(y-b)^2(4b^2t^2+8bt^2y+12bt+6ty+7)}
+{(1+tb)^2(1+2tb)^2(1+ty)(1+2ty)}\
+&\ge 0.
+\end{align}
+The expectation cancels the linear term. Consequently, any affine approximation to the three reduced samples satisfies
+\begin{equation}\boxed{M\ge\frac{D_{\rm red}(t)}2\ge
+\frac{t^2v}{2(1+tb)(1+2tb)}.}\end{equation}
+Lean verifies the tangent identity, integrability, expectation inequality, exact defect and affine bound in \lean{measure_phi_bound}, \lean{reduced_measure_defect} and \lean{reduced_measure_irreducible}.
+
+For a normalized original spectrum with $\E X=1$, the proposed compressed representation uses $v=\E(X-1)^2$ and $b=\E[X(X-1)^2]/v$. The theorem \lean{sharp_raw_from_reduced} checks the sharp transfer at the three nodes once the positive reduced representation and first moment have been established. Constructing that representation for an arbitrary unbounded original spectrum is not yet formalized; the direct strict distinction above is independent of it.
+
+\textbf{Exact attainment.} For a two-atom probability distribution with weights $p,1-p$, atoms $x=1+(1-p)d$, $y=1-pd$, assumed nonnegative, direct arithmetic gives
+\[
+v=p(1-p)d^2,\qquad b=1+(1-2p)d.
+\]
+The original reciprocal response satisfies $Q(t)=1+t-t^2v/(1+tb)$; hence the original defect is exactly $t^2v\phi_t(b)$. These are checked by \lean{two_atom_moments}, \lean{two_atom_exact} and \lean{two_atom_sharp_defect}. The archived rational certificate further proves
+\[
+D(1)=\frac{197461882464}{33836522228693}>0,qquad
+M_{\min}=\frac{98730941232}{33836522228693}.
+\]
+The rational identities are exact, not floating-point estimates.
+\newpage
+\section{Verification scope and reproducibility}
+The source package contains the statewise spectral reconstruction, ratio, uniform criterion and dense-probe interface; the Euclidean transform; the finite raw-response separation and two-atom equality; the general raw and reduced measure response theorems; and the previous core certificates for related algebraic, finite-measure and exact rational results.
+
+Run \lean{verify.sh /path/to/mathlib4} with Lean 4.19.0 on the pinned built Mathlib checkout. The script rejects unfinished proof constructs and checks that the number of theorem declarations equals the number of printed axiom reports. It also rejects unexpected dependencies and diagnostics, and records the Lean version and the Mathlib commit. The raw verification log is the definitive machine output. The proof relies on Mathlib and Lean's usual standard foundation: propositional extensionality, classical choice and quotient soundness only; it does not insert new research-specific axioms.
+
+\textbf{Remaining mathematical bridges.} The construction of the spectral projection-valued measure for a general unbounded self-adjoint Hamiltonian and the spectral truncation density argument have not been formalized here. The dense-probe implication is checked conditional on the measure/projection relation. The general compression of the original multiplication operator, the full equality characterization of the moment-dependent sharp bound through that compression, and the identification of the mathematical response with a physical observable require further work. The physical Yang--Mills continuum mass gap, gravitational reconstruction and physical universality are not shown by these measure-level results.
+
+\textbf{Consequence.} The checked theorems establish a robust mathematical direction for the research: once positive spectral data are supplied, all-order inverse moments identify the lowest visible energy and nonconstant positive spectral responses are provably separated from every affine reciprocal model. That statement has a precise domain, independently reproducible proofs and exact certificates; it neither assumes a positive gap nor manufactures physical selection from mathematical consistency.
+
+\vfill
+\textbf{Source provenance.} This document is a formal-verification companion to the research archive's \emph{Spectral-Edge Reconstruction from Inverse Moments and Euclidean Correlations} (December 2026), \emph{Irreducible Spectral Distinction}, and the integrated proof collection. The current source files contain the Lean statements, which are authoritative for their quantifiers and assumptions. No priority or novelty claim is made for the standard functional-analytic ingredients.
+\end{document}

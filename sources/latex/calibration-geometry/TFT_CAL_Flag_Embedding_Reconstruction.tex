@@ -1,0 +1,138 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.8in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,xcolor,hyperref}
+\hypersetup{hidelinks,hypertexnames=false}
+\definecolor{proofred}{RGB}{155,26,30}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\bx}[1]{\color{proofred}\boxed{\color{black}#1}}
+\newcommand{\norm}[1]{\left\|#1\right\|_F}
+\newtheorem{theorem}{Theorem}
+\title{\textsc{This From That}\\[3pt]\Large Microscopic Flag-Embedding Reconstruction\\[3pt]\large Contact symmetry and the singlet--triplet test}
+\author{Keith Blaze --- research investigation}
+\date{December 29, 2026}
+\ifdefined\pdfmapfile\IfFileExists{../texbuild/pdftex.map}{\pdfmapfile{=../texbuild/pdftex.map}}{}\fi
+\begin{document}
+\maketitle
+\begin{abstract}
+The original spin-permutation hopping and on-site Hubbard interaction are tested in the reconstructed flag representation. The exact flag Fourier basis determines the local contact tensor for arbitrary weak-doublet multiplicity embeddings. Both signs of the singlet-triplet spectral difference occur, and the unaveraged tensor need not be weak-gauge invariant. A stabilizer theorem proves that the on-site interaction does not inherit the continuous right-flag symmetry of hopping. The archived parity-twisted antiunitary fixes the real algebra but cannot implement its commuting opposite action on the unchanged representation. A many-body contact compression is derived for the future physical projected excitation states. Neither a physical matching coefficient nor a continuum stability margin is inferred.
+\end{abstract}
+\section*{Original microscopic input}
+The recovered master action specifies the hopping blocks
+\[
+ K_{yx}=a_{yx}V_{yx}\otimes L_{q_{yx}},\qquad
+ \mathcal K_x=\mathbb C^2_{\rm spin}\otimes\ell^2(S_4),
+\]
+the electric term, the on-site interaction
+\[
+ H_U=U\sum_{x,f}(n_{xf\uparrow}-1/2)(n_{xf\downarrow}-1/2)
+\]
+and compact-group projection $P_G$. The source specifies the projection abstractly and does not identify its group with Standard Model gauge transformations. The 600-cell one-particle carrier of dimension 28,800 and the separate abstract flag-pair carrier must not be interchanged. See Refs.~\cite{master,original,sync,pair}. The calculation tests the original local representation and interaction, independently of an assigned hopping amplitude or choice of ground state.
+\section*{Exact weak Fourier sector}
+Let $L_g|f\rangle=|gf\rangle$, $R_g|f\rangle=|fg^{-1}\rangle$. The real orthogonal two-dimensional irreducible representation $D$ of $S_4$ is obtained from its permutation of the three pair partitions of four vertices, restricted to the plane perpendicular to $(1,1,1)$. Its character defines
+\begin{equation}
+ \bx{P_w=\frac1{12}\sum_{g\in S_4}\tr(D(g))R_g.}
+ \tag{CAL.420}
+\end{equation}
+Schur orthogonality gives $P_w^2=P_w$ and $\tr P_w=4$. The two three-dimensional irreps have combined color central projection $P_c$ of rank 18 with $P_cP_w=0$. The weak block of the unchanged right representation carries no color action from its distinct direct-sum block. A different commuting color action on a reconstructed carrier is not excluded. The local spin-flag weak carrier has rank eight, or four copies of the weak fundamental, yielding 2,400 copies over 600 covering cells. These are representation multiplicities rather than physical generations.
+ 
+The orthonormal Fourier functions are
+\[
+ F_{f,(j,k)}=D(f^{-1})_{jk}/\sqrt{12}.
+\]
+They satisfy $F^\dagger F=I_4$, $FF^\dagger=P_w$, $R_gF=F(D(g)\otimes I_2)$ and $L_gF=F(I_2\otimes D(g))$. Hopping acts on spin and the left multiplicity, trivially on the right weak index. Thus all bare weak-copy intertwiners take the form
+\begin{equation}
+ \bx{T_{xf,i}u=\frac1{\sqrt{12}}Q_{x,i}D(f)u,\qquad i=q,\ell.}
+ \tag{CAL.421}
+\end{equation}
+Here $Q_{x,i}$ is a complex spin-by-left-multiplicity $2\times2$ matrix. The isometry and orthogonality conditions are
+\[
+ \sum_x\tr(Q_{x,i}^\dagger Q_{x,j})=\delta_{ij}.
+\]
+The labels $q,\ell$ denote prospective copies, not identified physical quarks or leptons.
+\section*{Contact in the recovered basis}
+Put $\epsilon=i\sigma_2$, $B_x=Q_{x,q}^{\mathsf T}\epsilon Q_{x,\ell}$, $B_{x,s}=(B_x+B_x^{\mathsf T})/2$ and $B_{x,a}=(B_x-B_x^{\mathsf T})/2$. The contact contraction row is the vectorization of
+\[
+ T_{xf,q}^{\mathsf T}\epsilon T_{xf,\ell}=D(f)^{\mathsf T}B_xD(f)/12.
+\]
+Orthogonal congruence preserves the symmetric and antisymmetric Frobenius norms. Let $P_s$ be the rank-one singlet projector and $P_t=I-P_s$. Summing over the 24 flags gives
+\[
+ \tr(P_s\mathcal C)=\frac U6\sum_x\norm{B_{x,a}}^2,\qquad
+ \tr(P_t\mathcal C)=\frac U6\sum_x\norm{B_{x,s}}^2.
+\]
+Thus CAL.419 reduces exactly to
+\begin{equation}
+ \bx{\Delta_{\rm ST}=\frac U6\sum_x
+ \left(\norm{B_{x,a}}^2-\frac13\norm{B_{x,s}}^2\right).}
+ \tag{CAL.422}
+\end{equation}
+No common spin frame has been assumed. If the tensor is diagonal-$SU(2)$ invariant, this determines the orientation coefficient; otherwise it gives only the coefficient of the $SU(2)$-averaged tensor.
+
+The certificate uses normalized orthogonal matrices $Q=E_{11}$ and three possible second copies at one cell. For $Q_\ell=E_{22}$ the contraction $B=E_{12}$ gives $\Delta_{\rm ST}=U/18$. For $Q_\ell=E_{21}$, $B=E_{11}$ gives $\Delta_{\rm ST}=-U/18$. For $Q_\ell=E_{12}$, $B=0$. These are recovered-basis embeddings, not interacting eigenstates. The first two raw contact matrices are not diagonal-$SU(2)$ invariant. The positive-trace example gives energies $U/48$ and $U/24$ for equally aligned $u=v=(1,0)^{\mathsf T}$ and $u=v=(1,i)^{\mathsf T}/\sqrt2$. The invariant alone cannot parameterize the raw contact energy. Thus an imposed twirl cannot substitute for physical symmetry.
+
+For $U>0$, Cauchy--Schwarz gives $\norm{B_x}^2\leq\norm{Q_{x,q}}^2\norm{Q_{x,\ell}}^2$ and $\norm{B_{x,a}}^2\leq\norm{Q_{x,q}}^2\norm{Q_{x,\ell}}^2/2$. Normalization therefore yields the conservative bound $-U/18\leq\Delta_{\rm ST}\leq U/12$. This is a bare-contact bound, not a renormalized stability margin.
+\section*{Interaction symmetry obstruction}
+\begin{theorem}
+For $U\ne0$, a spin-independent flag unitary $W$ acting identically on both spins preserves the on-site contact term if and only if it is monomial in the flag basis. If it also commutes with every left translation, it is $zR_g$, $|z|=1$. In the parity-twisted real fixed algebra the stabilizer is finite.
+\end{theorem}
+\begin{proof}
+On the fixed-number one-up, one-down cell sector the contact Hamiltonian is $UD_0$ plus a constant, with $D_0=\sum_f|f,f\rangle\langle f,f|$. Invariance demands that $W\otimes W$ preserve this diagonal span. The off-diagonal amplitudes of each transformed $|f,f\rangle$ are $W_{hf}W_{kf}$ for $h\ne k$. Their vanishing forces precisely one nonzero entry per column; by unitarity $W$ is monomial. Conversely a monomial matrix preserves the diagonal span. Left translation covariance fixes all columns from the identity column, so $W=zR_g$. Parity reality imposes $z=\operatorname{sgn}(g)\bar z$.
+\end{proof}
+In particular,
+\begin{equation}
+ \bx{\operatorname{Stab}_{U(\mathcal A_F)}(H_U)
+       =\{zR_g:|z|=1,\ z=\operatorname{sgn}(g)\bar z\}.}
+ \tag{CAL.423}
+\end{equation}
+There are 48 choices, not a continuous weak or color subgroup. This is the stabilizer within the specified unprojected spin-independent right action, not the full gauge group. If the electric term commutes with this matter right action, it and hopping cannot cancel the contact commutator before projection.
+
+For an exact constrained diagnostic let $t=(12)$ and $X=iP_wR_t$. This parity-real generator obeys $X^\dagger=-X$, $X^{\mathsf T}=X$, $X^2=-P_w$. Put $d=24^{-1/2}\sum_f|f,f\rangle$ and $\widehat X=X\otimes I+I\otimes X$. The vector $d$ is diagonal-left invariant and, as a same-orbital pair, a spin singlet. Since $\widehat Xd=2\operatorname{vec}(X)/\sqrt{24}$ has zero diagonal and $\norm{X}^2=4$,
+\begin{equation}
+ \bx{\|[H_U,\widehat X]d\|^2=\frac23U^2.}
+ \tag{CAL.424}
+\end{equation}
+Both vectors are invariant under diagonal left permutations and spin rotations. Projection onto just these invariants cannot restore the symmetry. This is not the full physical Gauss projector, which may include links and charge restrictions. When $[P_G,\widehat X]=0$, the full test is $P_G[H_U,\widehat X]P_G$.
+\section*{Real bimodule and grading obstruction}
+The archived parity-twisted antiunitary satisfies $J_\epsilon R_gJ_\epsilon^{-1}=\operatorname{sgn}(g)R_g$ and fixes every element of $\mathcal A_F$. It determines the real form, not a commuting opposite representation. For $a,b$ in the real algebra,
+\[
+ [\pi(a),J_\epsilon\pi(b)^\dagger J_\epsilon^{-1}]
+       =[\pi(a),\pi(b)^\dagger].
+\]
+Take $r=(123)$ and $Y=P_w(R_r-R_{r^{-1}})/\sqrt3$. Both $X,Y$ lie in the fixed algebra, square to $-P_w$ and anticommute. Hence
+\begin{equation}
+ \bx{\|[X,J_\epsilon Y^\dagger J_\epsilon^{-1}]\|_{\rm op}=2.}
+ \tag{CAL.425}
+\end{equation}
+The flag-carrier squared Frobenius norm is 16. The microscopic orientation grading $S$ likewise obeys $SXS^{-1}=-X$ and $ \|[S,X]\|_{\rm op}=2$. Anticommutation with hopping is not the finite grading condition $[\Gamma_F,\pi(a)]=0$.
+
+Even using the commuting left regular action as an opposite action gives no mixed central sectors in the regular bimodule. The archive's independent $\operatorname{End}(\ell^2(S_4))$ flag-pair carrier does contain them: in the complex block decomposition the $(2,3)$ sector has multiplicity six and $(2,1)$ has multiplicity two. This proves capacity, not physical selection. A flag-pair endomorphism realized as a microscopic bilinear $d\Gamma(A)$ is fermion-parity even, and cannot create an odd excitation. A different odd realization is needed. For the candidate $SU(2)\times SU(3)$ representation, a weak mode, color mode and singlet mode in orthogonal summands can be wedged into an isometric odd exterior-cube sector, showing that the one-particle obstruction is not an all-Fock-space impossibility theorem. This kinematic channel establishes neither hypercharge nor chirality, gauge dressing or excitation energy.
+\section*{The physical many-body extraction}
+The archived excitation method uses $G_{ab}=\langle0|F_a^\dagger F_b|0\rangle$ and $M_{ab}=\langle0|F_a^\dagger[H,F_b]|0\rangle$. Its physical ground state and charged excitation modes have not been established by the bare weak Fourier calculation.
+
+For a candidate four-dimensional pair let $W$ map $u\otimes v$ into a gauge-dressed two-excitation trial state with physical projection included. Put $G_2=W^\dagger W$ and $V_2=WG_2^{-1/2}$ if its rank is four. Assume the pair sector has fixed microscopic particle number. The compressed on-site term, modulo a number-dependent constant, follows directly from the local double occupancy:
+\begin{equation}
+ \bx{\begin{gathered}
+ B_p^{\rm phys}=c_{p\downarrow}c_{p\uparrow}V_2,\\
+ \mathcal C_{\rm phys}=U\sum_p(B_p^{\rm phys})^\dagger B_p^{\rm phys}.
+ \end{gathered}}
+ \tag{CAL.426}
+\end{equation}
+These annihilators can leave nontrivial spectator Fock states. Unlike the earlier two-particle vacuum calculation, $B_p^{\rm phys}$ can have many rows. The proof is $n_{p\uparrow}n_{p\downarrow}=(c_{p\downarrow}c_{p\uparrow})^\dagger(c_{p\downarrow}c_{p\uparrow})$. The decisive symmetry and sign tests are
+\begin{equation}
+ \bx{\begin{gathered}
+ [\mathcal C_{\rm phys},t_a\otimes I+I\otimes t_a]=0,\\
+ \Delta_{\rm ST}^{\rm phys}=\tr[(P_s-P_t/3)\mathcal C_{\rm phys}]>0.
+ \end{gathered}}
+ \tag{CAL.427}
+\end{equation}
+Only after the physical representation, positive Gram and symmetry are established can CAL.419 be assigned to the corresponding contact contribution. One-particle self energies, virtual transitions, bosonic backgrounds, full fermionic measure and continuum matching remain separate operations.
+
+\section*{Conclusion}
+The archived transformations determine an exact bare contact contraction and disprove direct inheritance of the continuous right-flag hopping symmetry by the on-site interaction. They do not yet determine the physical quark and lepton embeddings. The next calculation is the odd-excitation and gauge-dressed pair Gram reconstruction, not a sign choice. The accompanying symbolic certificate independently verifies all quoted finite-matrix identities and the three contact examples. No physical value of $c_R$ or positive total electromagnetic stability margin follows.
+\begin{thebibliography}{9}
+\bibitem{master} K. Blaze, \emph{Unified Variational Physics Master}, archived sections on microscopic transport and physical particle selection.
+\bibitem{original} K. Blaze, \emph{TFT-R01C: Autonomous reconstruction of the finite internal algebra}, archived Pasted markdown(5).md, Eqs. 544--581.
+\bibitem{sync} K. Blaze, archived Pasted text (2)(20261219-144251).txt, Eqs. B11.24--B11.31, B11.94--B11.109.
+\bibitem{pair} K. Blaze, archived Pasted text(20261219-144828).txt, D-W2.9--D-W2.15, flag-pair order-zero compatibility.
+\bibitem{contact} K. Blaze, \emph{TFT-CAL Master Response Reconstruction}, CAL.413--419.
+\end{thebibliography}
+\end{document}

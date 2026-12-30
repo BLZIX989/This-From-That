@@ -77,6 +77,17 @@ def main():
         found = reports((ROOT / log).read_text())
         require(len(found) == count, f"{log}: expected {count}, got {len(found)}")
         print(f"{log}: {count} archived dependency reports")
+    imported = rows("docs/archive-import-manifest.csv")
+    checked = 0
+    for row in imported:
+        path = row["repository_path"]
+        if not path:
+            continue
+        data = (ROOT / path).read_bytes()
+        git_sha = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+        require(git_sha == row["git_blob_sha"], f"Import ledger hash mismatch: {path}")
+        checked += 1
+    print(f"OK: {checked} active archive-migration occurrences")
     print(f"OK: {len(paths)} distinct Lean sources, {len(source_records)} direct origins, "
           f"{len(comp_paths)} computational files ({len(comp_records)} origins).")
 

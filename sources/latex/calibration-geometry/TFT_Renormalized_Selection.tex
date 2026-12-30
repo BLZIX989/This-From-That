@@ -1,0 +1,482 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry,booktabs}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+\geometry{margin=.85in}
+\newtheorem{theorem}{Theorem}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Tr}{\operatorname{Tr}}
+\begin{document}
+\begin{center}
+{\small THIS FROM THAT \quad / \quad RESEARCH CHAPTER 06}\\[7pt]
+{\LARGE\bfseries Renormalized vacuum selection}\\[4pt]
+{\large TFT-CAL-002: Full Gaussian gauge fixing, thermal selection,\\
+matching and the limits of dissipative dynamics}\\[7pt]
+Keith Blaze \quad $\vert$ \quad December 2026
+\end{center}
+\begin{abstract}
+I extend TFT-CAL-001 to a specified two-doublet gauge--scalar
+completion. At tree-level stationary fixed-amplitude backgrounds,
+the scalar, longitudinal and ghost determinants cancel all
+orientation-dependent unphysical factors; independent fermion
+Yukawa determinants are isospectral. The remaining one-loop
+relative effective potential admits an exact, ultraviolet-finite
+subtraction at the aligned slope. Its subtracted shape is strictly
+concave and negative away from alignment at zero temperature.
+I derive a sharp matching-coefficient threshold and compute
+a finite-temperature ordering reversal in the unresummed model.
+The earlier thermodynamic double-commutator dissipator preserves
+energy populations exactly and therefore cannot select a Gibbs
+state. A harmonic bath and detailed balance provide a conditional
+way to obtain equilibrium weights. An invariant fixed-norm
+spinor measure induces a uniform relative-orientation variable.
+Lean checks the finite arithmetic matching bracket, dephasing
+and two-state balance identities; the separate certificate
+executes 46 exact and 14 numerical checks. The actual microscopic
+matching coefficient, bath couplings, and cosmological measure
+remain undetermined.
+\end{abstract}
+
+\section{Microscopic input and the calculable completion}
+I retain the finite-algebra vacua of Chapters 04 and 05
+\cite{ch4,ch5}, which are isospectral but have different
+electromagnetic stabilizers. The equation register and
+\emph{Thermodynamic Synthesis} \cite{thermo} motivate a dissipative
+sector. They do not yet specify the full continuum gauge-fixed
+functional integral, its regulator matching, or bath spectral
+density. Rather than substitute an unspecified microscopic theory,
+I calculate the complete one-loop Gaussian determinant of an
+explicit minimal effective completion. All conclusions are
+conditional on that completion and power counting.
+
+Use $\hbar=c=k_B=1$, total amplitude $v^2=v_q^2+v_\ell^2$,
+and $SU(2)_L\times U(1)_Y$ gauge fields coupled to two complex
+doublets $H_q,H_\ell$ of hypercharge $1/2$:
+\begin{align}
+\mathcal L_E&=\tfrac14 W^a_{\mu\nu}W^a_{\mu\nu}
++\tfrac14 B_{\mu\nu}B_{\mu\nu}+\sum_{i=q,\ell}|D_\mu H_i|^2
++V_0+\mathcal L_{\rm ferm,E},\\
+V_0&=\sum_{i=q,\ell}\lambda_i
+\left(H_i^\dagger H_i-v_i^2/2\right)^2,\qquad\lambda_i>0 .
+\end{align}
+The classical orientation potential is flat. The allowed
+quartic orientation term is treated at one-loop order, hence
+its Hessian is not inserted into the leading Gaussian kernel.
+At fixed amplitudes set $H_i=v_i u_i/\sqrt2$, $u_i^\dagger u_i=1$.
+Write $A=g_2^2v^2/4$, $B=g_Y^2v^2/4$, $S=A+B$,
+and the invariant
+\begin{equation}
+\boxed{
+\delta=AB-\|\mathbf C\|^2
+=g_2^2g_Y^2 |H_q^{\mathsf T}i\sigma_2H_\ell|^2
+=d\sin^2(\theta/2),\quad
+d=\frac{g_2^2g_Y^2v_q^2v_\ell^2}{4}.
+}
+\end{equation}
+The squared gauge masses are $A,A,x_+,x_-$, where
+$x_\pm=(S\pm\sqrt{S^2-4\delta})/2$. Their product in the mixed
+plane is $\delta$ and their sum is $S$.
+No physical measurement fixes the input here. I retain the
+previous dimensionless benchmark $v=1$,
+$g_2=13/20$, $g_Y=9/25$, $v_q^2=3/4$, $v_\ell^2=1/4$.
+
+\section{The complete Gaussian orientation determinant}
+Let $r\in\mathbb R^8$ be the canonically normalized scalar
+coordinate and $K$ the $8\times4$ matrix of gauge-orbit
+tangents (including couplings). Let $H_0$ be its tree-level
+potential Hessian. At every stationary background, differentiating
+gauge invariance gives
+\begin{equation}
+H_0K=0,\qquad M^2=K^{\mathsf T}K.
+\end{equation}
+In this completion $H_0$ has radial eigenvalues
+$2\lambda_qv_q^2,2\lambda_\ell v_\ell^2$ and six zero eigenvalues,
+regardless of relative orientation.
+
+For nonzero Euclidean momentum, write $P=p_E^2>0$ and choose
+$R_\xi$ gauge with $\xi>0$. The three transverse components,
+longitudinal component, scalar and complex Faddeev--Popov ghost
+kernels are respectively
+\begin{align}
+Q_T&=PI_4+M^2,&Q_L&=P I_4/\xi+M^2,\\
+Q_s&=PI_8+H_0+\xi KK^{\mathsf T},&
+Q_c&=PI_4+\xi M^2.
+\end{align}
+Ghosts have periodic thermal frequencies as required for gauge
+fixing; background-independent normalization cancels from ratios.
+The matrix determinant lemma and $H_0K=0$ give
+\begin{align}
+\det Q_s
+&=\det(PI_8+H_0)
+\det\left[I_4+\xi K^{\mathsf T}(PI_8+H_0)^{-1}K\right]\\
+&=\det(PI_8+H_0)P^{-4}\det Q_c .
+\end{align}
+Also $\det Q_L=\xi^{-4}\det Q_c$. Thus the full orientation
+dependent bosonic and ghost factor is
+\begin{align}
+\Gamma_1(p)
+&=\tfrac32\ln\det Q_T+\tfrac12\ln\det Q_L
++\tfrac12\ln\det Q_s-\ln\det Q_c\\
+&=\underbrace{\tfrac32\ln\det Q_T}_{\text{orientation-dependent}}
++\tfrac12\ln\det(PI_8+H_0)-2\ln P-2\ln\xi.
+\end{align}
+This is an identity at the stated Gaussian order. It handles
+both the rank-three aligned and rank-four misaligned gauge
+orbits without treating a massless gauge boson as having three
+physical polarizations: the complementary scalar/ghost factors
+account for the degree-of-freedom count. Gauge/collective zero
+modes require separate treatment, not the displayed $P>0$ identity.
+
+For Yukawa pairs coupled only to their respective doublet, the
+mass matrices are $Y_i=(y_{i,u}\widetilde H_i,y_{i,d}H_i)$.
+Since $\widetilde H_i^\dagger H_i=0$,
+$Y_i^\dagger Y_i=\operatorname{diag}(|y_{i,u}|^2,|y_{i,d}|^2)v_i^2/2$.
+Their one-loop Dirac determinants are independent of orientation.
+Unbroken color is also independent of orientation. Consequently
+the full relative Gaussian determinant of this particular
+completion reduces to the factor already studied in Chapter 05:
+\begin{equation}
+\boxed{
+\Delta\Gamma_1
+=\tfrac32\sum_{p\ne0}
+\ln\left(1+\frac{\delta}{E_p}\right),
+\qquad E_p=P(P+S).
+}
+\end{equation}
+This does not establish cancellation for all possible scalar
+potentials, flavor couplings, additional finite geometry modes,
+gravitational fluctuations or higher-loop diagrams.
+
+\section{Remove the cutoff and match one physical coefficient}
+In the infinite-volume zero-temperature limit, the formal
+relative free-energy density is
+\[
+f_g(\delta)=\frac{3}{16\pi^2}\int_0^\infty
+p^3\ln(1+\delta/[p^2(p^2+S)])\,\dd p .
+\]
+Its divergence is linear in $\delta$ and logarithmic in the
+cutoff. Write the local counterterm coefficient as $\lambda$.
+The physical matching variable is the zero-temperature aligned
+slope $c_R=\partial_\delta\Delta f_{\rm ren}(0,0)$.
+Then the regulator-independent subtracted shape is
+\begin{equation}
+\boxed{
+R_0(\delta)=\frac{3}{16\pi^2}\int_0^\infty p^3
+\left[\ln(1+\delta/E_p)-\frac{\delta}{E_p}\right]\dd p .
+}
+\tag{CAL.5}
+\end{equation}
+The integrand decays as $p^{-5}$ after including $p^3$ and
+is integrable at $p=0$. It is strictly negative for $\delta>0$,
+by $\ln(1+x)<x$ for $x>0$. The interval includes $\delta=0$ by
+continuity. In the usual one-loop dimensional subtraction
+convention the gauge contribution is
+\[
+\frac{3}{64\pi^2}\sum_{a=\pm}
+x_a^2\left[\ln(x_a/\mu^2)-5/6\right]
+-\frac{3S^2}{64\pi^2}\left[\ln(S/\mu^2)-5/6\right].
+\]
+Subtract its slope at zero, or evaluate (CAL.5) directly,
+to obtain the identical finite expression
+\begin{equation}
+\boxed{
+R_0(\delta)=\frac3{64\pi^2}
+\left[x_+^2\ln\frac{x_+}{S}+x_-^2\ln\frac{x_-}{S}+\delta\right].
+}
+\tag{CAL.6}
+\end{equation}
+The $x^2\ln x$ value at zero is its continuous limit. The scheme
+constant and subtraction scale cancel because
+$x_+^2+x_-^2=S^2-2\delta$.
+For the coefficient $\lambda(\mu)$ of $\delta$ in that convention,
+\begin{equation}
+c_R=\lambda(\mu)-\frac{3}{32\pi^2}
+\left[\ln(S/\mu^2)-\frac13\right].
+\end{equation}
+At fixed leading input couplings this gives
+$\mu\dd\lambda/\dd\mu=-3/(16\pi^2)$. Additional running is
+higher order for the displayed leading relative potential.
+This is the running needed to cancel its explicit scale
+dependence, not a determination of the finite coefficient.
+
+The matching parameter has a concrete interpretation.
+At alignment, the canonically normalized orthogonal charged scalar $C^+=(-v_\ell H_q^+ + v_q H_\ell^+)/v$ obeys
+$\delta=(g_2^2g_Y^2v^2/2)|C^+|^2+O(|C^+|^3)$.
+Its static curvature mass in the effective potential is
+\begin{equation}
+\boxed{m_{C,\mathrm{curv}}^2=\frac{g_2^2g_Y^2v^2}{2}c_R.}
+\end{equation}
+This represents a matching datum rather than an independent
+prediction of a pole mass. Wavefunction and momentum-dependent
+corrections are needed to relate it to a measured pole.
+
+\section{Thermal response and the phase boundary}
+With bosonic frequencies $\omega_n=2\pi nT$, the relative
+Gaussian free energy can be evaluated by the thermal sum
+\cite{dolanjackiw}. Let
+$J_B(y)=\int_0^\infty q^2\ln(1-e^{-\sqrt{q^2+y}})\dd q$.
+Then the temperature-dependent part is finite:
+\begin{align}
+\Delta f_T(\delta,T)=\frac{3T^4}{2\pi^2}\big[
+&J_B(x_+/T^2)+J_B(x_-/T^2)\
+&-J_B(S/T^2)-J_B(0)\big].
+\end{align}
+For $T>0$, differentiation of the integrand gives $J_B'>0$
+and $J_B''<0$ in the positive-mass domain. As $\delta$ grows,
+$x_-$ increases and $x_+$ decreases with equal magnitudes of
+their derivatives. Hence the derivative of the sum is positive
+for $x_-<x_+$, with the continuous limit at degeneracy. This
+shows $\Delta f_T(\delta,T)>0$ for $\delta>0$.
+
+The equilibrium result for a static homogeneous background is
+\begin{equation}
+\boxed{
+\Delta f_{\mathrm{ren}}(\delta,T)
+=\underbrace{c_R\delta}_{\text{microscopic matching}}
++\underbrace{R_0(\delta)}_{\text{quantum shape}}
++\underbrace{\Delta f_T(\delta,T)}_{\text{thermal response}}.
+}
+\tag{CAL.7}
+\end{equation}
+The dimensionless action difference is $\beta V_3\Delta f_{\rm ren}$
+for spatial volume $V_3$ and $\beta=1/T$.
+No dissipative term has been added to an equilibrium static
+weight merely by analogy.
+
+\begin{theorem}[Gaussian endpoint selection]
+For $0\le\delta\le d$, at fixed radial amplitudes and in the
+stated one-loop unresummed completion, the globally preferred
+orientation is aligned if $c_R>c_{\rm crit}(T)$ and maximally
+misaligned if $c_R<c_{\rm crit}(T)$, where
+\begin{equation}
+\boxed{
+c_{\rm crit}(T)=-\frac{R_0(d)+\Delta f_T(d,T)}{d}.
+}
+\tag{CAL.8}
+\end{equation}
+At equality both endpoints minimize.
+\end{theorem}
+\begin{proof}
+For $\delta>0$ differentiate the renormalized Matsubara
+log determinant twice. The linear matching term drops out
+and the ultraviolet-finite result is
+\[
+-\frac32 T\sum_n\int\frac{\dd^3p}{(2\pi)^3}
+\frac1{[(p^2+\omega_n^2)(p^2+\omega_n^2+S)+\delta]^2}<0,
+\]
+with the zero-temperature frequency integral in place of the
+sum at $T=0$. The endpoints are then the only possible
+minima by strict concavity and continuity. Their difference is
+$d(c_R-c_{\rm crit})$. This proves the endpoint comparison.
+\end{proof}
+The curvature can diverge as $\delta\to0$ from above; this
+does not invalidate concavity on the closed interval.
+Numerically for the normalized input, $d=41067/16000000$,
+$S=5521/40000$ and
+\begin{align}
+R_0(d)/v^4 &=-0.00000322831094520691998706163\ldots,\\
+c_{\rm crit}(0)&=0.00125777327594688484167302\ldots.
+\end{align}
+A positive local aligned curvature alone can fail to ensure
+global aligned selection. In particular, $c_R=0$ yields
+misalignment at zero temperature. For the illustrative choice
+$c_R=0$, independent numerical quadratures give endpoint
+equality near
+\begin{equation}
+\boxed{T_*/v\simeq0.0638032084201078.}
+\end{equation}
+This is a numerical crossing of the fixed-amplitude,
+unresummed model, not a prediction for a cosmological phase
+transition. Ring resummation, thermal mass shifts, evolving
+radial amplitudes, other interactions, and matching may change
+it. I have not established uniqueness of the thermal crossing
+for an arbitrary model. The full zero-mode analysis is not
+closed by this Gaussian computation.
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+$T/v$ & $(R_0(d)+\Delta f_T(d,T))/v^4$ & $c_{\rm crit}(T)$\\
+\midrule
+0 & $-3.2283109452\,10^{-6}$ & $0.001257773276$\\
+0.05 & $-1.7219775433\,10^{-6}$ & $0.000670894896$\\
+0.075 & $1.9255537795\,10^{-6}$ & $-0.000750209669$\\
+0.1 & $7.7686646958\,10^{-6}$ & $-0.003026727911$\\
+0.2 & $4.5193689505\,10^{-5}$ & $-0.017607788056$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Exact finite matching certificate}
+On the original periodic $4^4$ lattice, the subtracted action
+is $R_{\rm lat}(d)=s(d)-ds'(0)$. The matched action difference is
+$256c_R d+R_{\rm lat}(d)$, where units are those of the fixed
+lattice spacing. The threshold is
+$C_{\rm lat}=-R_{\rm lat}(d)/(256d)$. Let
+$x_j=d/[2j(2j+S)]$, $w_j=3\binom8j/2$.
+Since $0<x_j<1$, the alternating series gives
+\[
+\frac{x_j^2}{2}-\frac{x_j^3}{3}
+\leq x_j-\ln(1+x_j)
+\leq\frac{x_j^2}{2}-\frac{x_j^3}{3}+\frac{x_j^4}{4}.
+\]
+Summing the rational bounds with weights $w_j$ and dividing
+by $256d$ yields the exact bracket
+\begin{equation}
+\boxed{4.544312\,10^{-6}<C_{\rm lat}<4.544314\,10^{-6}.}
+\end{equation}
+The Lean checker proves the rational lower/upper comparisons
+and the strict failure for $c_R=4\,10^{-6}$ and success for
+$c_R=5\,10^{-6}$, given the analytical logarithm bounds.
+The finite threshold and continuum threshold need not agree:
+the grid is a separate finite cutoff model, not a converged
+continuum integral. The previously established 431-block
+number used an unsubtracted determinant and chosen prior.
+It cannot be carried unchanged into this matched theory.
+
+\section{Dissipation is not thermalization}
+The thermodynamic archive proposes
+$\mathcal D_{\rm grav}[\rho]=-t_P[H,[H,\rho]]/(2\hbar^2)$
+\cite{thermo}. For a time-independent finite Hamiltonian,
+in the energy basis,
+\begin{equation}
+\rho_{ij}(t)=\rho_{ij}(0)e^{-i(E_i-E_j)t/\hbar}
+e^{-t_P(E_i-E_j)^2t/(2\hbar^2)}.
+\end{equation}
+Thus $\rho_{ii}(t)=\rho_{ii}(0)$ and $\Tr(H\rho)$ is conserved;
+any density matrix commuting with $H$ is stationary. Even with
+entropy production, this dephasing equation cannot populate a
+lower vacuum preferentially, nor select a unique Gibbs state.
+For a strictly positive $\rho$, the dissipative entropy
+production at fixed $H$ is
+\[
+\dot S=-\gamma\Tr([H,\rho][H,\ln\rho])
+=\gamma\sum_{ij}|H_{ij}|^2(r_i-r_j)(\ln r_i-\ln r_j)\ge0,
+\]
+where $r_i$ are the eigenvalues of $\rho$ and $\gamma=t_P/(2\hbar^2)$.
+This corrects the sign/structure of a squared-commutator
+entropy expression in the earlier synthesis; the trace of
+the square of an anti-Hermitian commutator is nonpositive.
+The result uses $k_B=1$. Time-dependent $H$, other jumps and
+bath driving are separate cases.
+
+The registered damped oscillator (A03-0073--0084) may be
+extended consistently by coupling an alignment coordinate $q$
+to a thermal oscillator bath. For inertia $I$ and physical
+free energy $F(q)$, take the conditional classical Hamiltonian
+\[
+H_{\rm tot}=\frac{p^2}{2I}+F(q)+\sum_j
+\left[\frac{p_j^2}{2m_j}+\frac{m_j\omega_j^2}{2}
+\left(x_j-\frac{c_jq}{m_j\omega_j^2}\right)^2\right].
+\]
+Shift each bath coordinate in the canonical integral. The
+static bath factor is independent of $q$, so the marginal
+is precisely $P(q)\propto e^{-\beta F(q)}$ in this model.
+Solving each oscillator equation and integrating by parts,
+with conditional equilibrated initial bath data, gives
+\begin{align}
+I\ddot q+F'(q)+\int_0^t\gamma(t-s)\dot q(s)\dd s&=\eta(t),\\
+\gamma(t)&=\sum_j\frac{c_j^2}{m_j\omega_j^2}\cos(\omega_jt),\\
+\langle\eta(t)\eta(s)\rangle&=T\gamma(t-s).
+\end{align}
+The last equality follows from independent thermal oscillator
+coordinates and momenta. The Markov limit with friction
+$\zeta>0$ has noise $\langle\eta(t)\eta(s)\rangle=2\zeta T\delta(t-s)$.
+This is the classical fluctuation--dissipation relation, not a
+microscopic value for $\zeta$. In a linear Gaussian quantum bath,
+the corresponding subtracted Euclidean kernel is
+\[
+K_E(\omega_n)=\sum_j\frac{c_j^2}{m_j\omega_j^2}
+\frac{\omega_n^2}{\omega_n^2+\omega_j^2},
+\]
+which follows by completing the square for each Fourier mode.
+It vanishes at zero frequency but can change quantum
+fluctuations; a real-time Schwinger--Keldysh influence functional
+separately contains retarded dissipation and imaginary noise
+terms constrained by equilibrium fluctuation--dissipation
+\cite{cgl}. The bath Hamiltonian and its local subtraction
+are additional assumptions, not derived from the simplicial
+substrate. Nonequilibrium driving need not admit Gibbs weights.
+
+For two coarse classes, a genuine population exchange with
+rates $a$ (good to bad) and $b$ (bad to good) obeys
+$\dot P_g=-aP_g+b(1-P_g)$. Its stationary value is
+$b/(a+b)$ if $a+b>0$. Detailed balance at a positive
+temperature requires $b/a=\exp(\beta(F_b-F_g))$ for
+nondegenerate classes or the corresponding total class-weight
+ratio. Unlike the double commutator, positive transition rates
+select a unique stationary class distribution. Lean verifies the
+cross-multiplied balance and its uniqueness for rational weights.
+
+\section{A conditional invariant configuration measure}
+Independent normalized spinors distributed with the uniform
+$S^3$ measure have uniformly distributed Bloch directions on
+$S^2$. Rotational invariance lets one fix the first direction;
+the cosine of the relative angle of the other is uniform on
+$[-1,1]$ because the spherical area element is
+$\sin\theta\dd\theta\dd\phi$. Thus their invariant pushforward
+measure is
+\[
+x=\sin^2(\theta/2)=\delta/d,\qquad \dd\mu(x)=\dd x,\quad 0\le x\le1.
+\]
+This is a derived measure for the chosen independent,
+fixed-norm kinetic prior, not a claim about the complete
+gauge-quotient volume or universe ensemble. It gives zero
+probability to exact alignment at finite continuous weighting.
+For a specified tolerance $0<\epsilon<1$,
+\begin{equation}
+\boxed{
+P(x\le\epsilon)=
+\frac{\int_0^\epsilon e^{-\Omega\Delta f_{\rm ren}(d\,x,T)}\dd x}
+{\int_0^1 e^{-\Omega\Delta f_{\rm ren}(d\,x,T)}\dd x},
+\quad\Omega=\beta V_3 .
+}
+\end{equation}
+For $T/v=0.1$, $c_R=0$,
+and one percent tolerance, numerical quadrature yields
+$P=0.14478$ at $\Omega v^4=10^6$,
+$P=0.85845$ at $10^7$ and about $0.9999999984$ at $10^8$.
+These use the stated finite-volume homogeneous approximation
+and are not actual vacuum frequencies in nature.
+The independence, norm fixing, bath equilibration and
+effective action must themselves have microscopic justification
+before a cosmological interpretation is available.
+
+\section{Verification and the remaining physical target}
+The formal source contains 13 checked theorem declarations.
+The Python certificate checks exact orbit matrices, radial
+Hessians, determinant identities at rational test values,
+fermionic singular-value squares, dephasing and the finite
+rational matching interval. It checks 46 exact conditions and
+14 numerical conditions. Independent radial integration tests
+(CAL.6); two thermal quadratures check the crossing. The
+double-commutator and detailed-balance arithmetic, midpoint
+kernel inequality and finite matching fractions are proved
+in core Lean 4.19.0 by kernel-checked declarations without
+unproved placeholders or new axioms; the exact fractions
+use \texttt{decide}. This is not a formalization of the entire
+field-theory or stochastic derivations.
+
+The main result is sharper than a positive fluctuation
+determinant: a specified physical matching datum separates
+two opposite selection outcomes. The full theory must derive
+$c_R$ from its microscopic measure and fluctuations,
+not set it to zero or select a desired sign by hand.
+It must also derive the thermal transition rates or the
+bath kernels needed to realize equilibrium. Until then,
+the above is a complete relative one-loop result for the
+explicit effective completion, not a full renormalized
+microscopic theory of physical reality.
+
+\begin{thebibliography}{9}
+\bibitem{ch4} K. Blaze, \emph{The dynamical selection of finite geometry},
+This From That, Chapter 04 (2026).
+\bibitem{ch5} K. Blaze, \emph{The mathematical origin of calibration},
+This From That, Chapter 05 (2026).
+\bibitem{thermo} K. Blaze, \emph{Thermodynamic Synthesis}, pp. 47--49 (2026);
+This From That equation register, A03-0073--A03-0084.
+\bibitem{dolanjackiw} L. Dolan and R. Jackiw,
+\emph{Symmetry behavior at finite temperature}, Phys. Rev. D 9, 3320 (1974).
+\bibitem{cgl} M. Crossley, P. Glorioso and H. Liu,
+\emph{Effective field theory of dissipative fluids},
+JHEP 09, 095 (2017), arXiv:1511.03646.
+\end{thebibliography}
+\end{document}

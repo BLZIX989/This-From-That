@@ -1,0 +1,185 @@
+\documentclass[11pt,letterpaper]{article}
+\ifdefined\pdfmapfile\pdfmapfile{+cm.map}\pdfmapfile{+cmextra.map}\pdfmapfile{+symbols.map}\fi
+\usepackage[margin=0.84in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}
+\definecolor{teal}{HTML}{16746F}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily THIS FROM THAT}\fancyhead[R]{\small\sffamily Constructive exchange}
+\fancyfoot[C]{\thepage}\setlength{\headheight}{15pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\J}{J_{\mathrm{eff}}}
+\newcommand{\G}{\widetilde{\mathcal G}}
+\newcommand{\ket}[1]{\lvert#1\rangle}
+\newcommand{\status}[1]{\textcolor{teal}{\textsf{\small #1}}}
+\renewcommand{\theequation}{EX.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\begin{document}
+\begin{center}
+{\color{teal}\sffamily\large FINITE MATHEMATICAL FOUNDATIONS}\par\vspace{8pt}
+{\color{navy}\bfseries\huge This From That}\par\vspace{6pt}
+{\Large Constructive exchange and singlet selection}\par
+{\large A finite proof from FM.34}\par
+December 30, 2026
+\end{center}
+\hrule
+\textbf{Abstract.}
+We evaluate the gauge-dressed second-order hopping operator of the finite canonical specification. For the identity-spin transport benchmark, the four Klein-four link Fourier channels give an exact positive exchange coefficient. Four flags in each of six local orbits combine into conserved collective spins. Tetrahedral projectivities induce a connected balanced bipartite six-sheet cover in all five tested geometries. The second-order Hamiltonian has a unique physical spin-singlet ground state, with every collective spin maximal ($j=2$), on systems as large as 9,570 dual sites. This is proved via the finite bipartite antiferromagnetic sign argument, not inferred from numerical spectra. Explicit local spectra, a global ground-energy enclosure, finite one-flip response diagnostics, and a conditional error estimate transferring the isolated ground state to sufficiently small nonzero hopping are supplied. No continuum limit is taken. The large-system singlet gap is not numerically quantified, and neither the spin-two objects nor their exchange are identified with experimental particles or fundamental couplings.
+
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Largest finite benchmark & Value\\\midrule
+Dual sites & 9570\\
+Fermion modes of parent model & 459360\\
+Singly occupied spin-$1/2$ carriers & 229680\\
+Collective-spin cover vertices & 57420\\
+Cover links & 114840\\
+Physical second-order ground multiplicity & 1\\
+Second-order total spin & 0\\\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Provenance.} FM.01--36 in the previous finite canonical equations and the CAL residual-$V_4$ projectivity and centered Hubbard baseline. EX labels are local extensions, not replacements for historical CAL/UFT/FM identifiers. We retain $U,\kappa>0$, half filling with one fermion per flag in the atomic ground band, and the chosen identity spin transporter. The original physical spin connection remains to be recovered.
+\newpage
+\section{Evaluate FM.34}
+\status{Exact coefficient of second-order perturbation theory.}
+Fix a dual edge $xy$. Transport flag $f$ at $x$ to $g=hp_{xy}f$ at $y$, with $h\in V_4$ in the target frame. On the uniform electric state the link wavefunction is $\frac12\sum_h\ket h$. Let $B_h$ denote the two-way hopping operator from singly occupied flags into the one-hole/one-doublon virtual sector, without the hopping coefficient. The Fourier amplitude is
+\begin{equation}
+D_\lambda=\frac14\sum_{h\in V_4}(-1)^{\lambda\cdot h}B_h .
+\end{equation}
+Each hole--doublon pattern identifies its two endpoint flags. The left $V_4$ action is free, so for a specified allowed pair $(f,g)$ exactly one $h$ transports $f$ to $g$. Thus distinct link values have orthogonal virtual ranges, also when all six orbits are included. Different dual edges cannot restore the original singly occupied band in two hops.
+\begin{equation}
+B_h^*B_{h'}=0\ (h\ne h'),\qquad
+D_\lambda^*D_\lambda=\tfrac1{16}\sum_h B_h^*B_h .
+\end{equation}
+For a fixed transported pair the two-spin hopping Gram is $4P_{s,fg}$ where $P_{s,fg}=\frac14-\mathbf s_f\cdot\mathbf s_g$. It vanishes on triplets and has eigenvalue four on the singlet; both possible doublon locations contribute. Signed creation/annihilation arithmetic in a 16-mode Fock system checks the four Fourier Grams and all distinct-$h$ cross terms. Inserting the denominators $U$ and $U+\kappa$ of FM.34 gives
+\begin{equation}
+\boxed{\J=\frac{a^2}{4}\left(\frac1U+\frac3{U+\kappa}\right)
+=\frac{a^2(4U+\kappa)}{4U(U+\kappa)}>0\quad(a\ne0).}
+\end{equation}
+The coefficient has units of energy. Its positive sign agrees with standard antiferromagnetic Hubbard superexchange, distributed across four possible gauge-related flag partners. The $1/4$ comes from the normalized link Fourier transform, not an adjustable parameter.
+\begin{equation}
+\frac{\J}{a^2/U}=\frac14+\frac3{4(1+\kappa/U)}.
+\end{equation}
+At illustrative $U=\kappa=1,\ a=3/10$, $\J=9/160$. This is not a controlled large-system perturbation claim at that hopping.
+
+\section{Collective-spin reduction}
+For each of the six left flag orbits $\alpha\in V_4\backslash S_4$, of size four, define
+\begin{equation}
+\mathbf S_{x,\alpha}=\sum_{f\in\alpha}\mathbf s_{x,f},
+\qquad V(\G)=\{(x,\alpha)\},\quad
+(x,\alpha)\sim(y,p_{xy}\alpha).
+\end{equation}
+Normality of $V_4$ makes this action on orbits well-defined. Every cover edge represents all sixteen flag pairs across matched orbits. Summing their singlet projectors reduces FM.34 exactly to
+\begin{equation}
+\boxed{H_2=\J\sum_{ij\in E(\G)}
+(\mathbf S_i\cdot\mathbf S_j-4)}
+\end{equation}
+restricted to the local $V_4$-invariant singly occupied spin space. Each $\mathbf S_i^2$ commutes with $H_2$. Four spins $1/2$ decompose into spins $0,1,2$ with multiplicities $2,3,1$. Spin zero has two trivial characters, spin one has each of the three nontrivial characters once, and spin two has one trivial character. Exact fixed-string traces in each magnetization and successive weight-space differences verify these statements. The per-quartet translations are double transpositions, which have positive fermionic sign on singly occupied flags.
+\newpage
+\section{Exact projected cluster spectra}
+For orbit spins $j,k$ coupled to total spin $F$ on a cover edge,
+\begin{equation}
+E_{jkF}/\J=\tfrac12[F(F+1)-j(j+1)-k(k+1)]-4 .
+\end{equation}
+The two-endpoint one-orbit matrix has dimension 256. Its spectral multiplicities are certified by integer polynomial annihilation and unnormalized spectral-projector traces, rather than numerical diagonalization.
+\begin{center}
+\begin{tabular}{rrrrrrrrrr}
+\toprule
+$E/\J$&$-10$&$-9$&$-7$&$-6$&$-5$&$-4$&$-3$&$-2$&$0$\\
+Multiplicity&1&3&23&9&57&67&45&42&9\\\bottomrule
+\end{tabular}
+\end{center}
+For a two-link path with end spins $j,l$ and center $k$, combine the ends into $L$ and the center into total $F$:
+\begin{equation}
+E_{jklLF}/\J=\tfrac12[F(F+1)-L(L+1)-k(k+1)]-8 .
+\end{equation}
+On a tree, projectivities are removed by a change of local frames. Exact character-resolved six-fold spectral convolution retains the XOR-zero character at each base site. The multiplicities sum to $4197376^n$ for $n=2,3$. The first levels of the full physical cluster spectra are
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Cluster & $E_0/\J$ & Ground multiplicity & $\Delta/\J$ & First multiplicity\\\midrule
+Two cells & $-60$ & 1 & 1 & 18\\
+Three-cell path & $-108$ & 15625 & 2 & 56250\\\bottomrule
+\end{tabular}
+\end{center}
+Each two-site orbit is lowest at two spin-two objects combined to a singlet. In a three-site path the end spins combine to $L=4$ and the center spin two couples to total $F=2$ (five ground vectors per orbit). These are spectra of the second-order operator only, not full electronic Hamiltonian spectra.
+
+\section{The projectivity twist produces a balanced bipartite cover}
+Reconstruct each of the five finite complexes over the exact golden-ratio ring. Every base pentagon's projectivity acts on the six orbits as three transpositions with no fixed orbit: each pentagon lifts to three length-ten closed circuits. Breadth-first tests certify every link, global connectivity, and bipartiteness.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+Base sites & Lift sites & Lift links & Each bipartition & Lifted pentagons\\\midrule
+600&3600&7200&1800&2160\\
+1198&7188&14376&3594&4284\\
+2394&14364&28728&7182&8532\\
+4786&28716&57432&14358&17028\\
+9570&57420&114840&28710&34020\\\bottomrule
+\end{tabular}
+\end{center}
+There may be other even cycles; no claim is made that the cover girth is ten. All the lifted graphs are connected, degree four, and balanced. The bipartite property is derived from the given projectivities, not imposed upon the base graph or asserted for arbitrary geometries.
+\newpage
+\section{Unique physical singlet ground state}
+\status{Exact theorem for all five finite models.}
+Expand each lifted vertex into its four spin-$1/2$ twins, and each lifted edge into the complete bipartite graph $K_{4,4}$. The full carrier graph is connected, bipartite and balanced, with $24N$ spin-$1/2$ carriers. Before gauge projection it has uniform antiferromagnetic Heisenberg exchange (plus the constants).
+
+\textbf{Proof.} In total magnetization zero, apply the Marshall diagonal sign $(-1)^{n_{\downarrow,A}}$ where $A$ is one bipartition. Every off-diagonal spin flip-flop now has negative sign. The graph of configurations in this fixed magnetization is connected: adjacent swaps along edges of a connected graph generate all permutations, and swaps of identical spin labels do not change a configuration. Shift the negative transformed Hamiltonian by a sufficiently large constant to obtain an irreducible nonnegative matrix. Perron--Frobenius yields a unique lowest vector with strictly positive transformed coefficients.
+
+Pair every spin in $A$ with one in the other bipartition, and form a product of pair singlets. Its transformed coefficients have one sign, up to global phase. Its overlap with the positive ground vector is nonzero. Because the Hamiltonian commutes with total spin squared and the lowest magnetization-zero vector is unique, it must be a spin singlet. Every total-spin multiplet has integer spin (the carrier count is even), so any other ground state would have a magnetization-zero representative; uniqueness there excludes this.
+
+Permuting two twins in a quartet preserves the Hamiltonian and the Marshall sign and permutes basis configurations. By uniqueness, the positive vector is invariant under such permutations. Hence it is completely symmetric within every quartet and has spin two at each lifted vertex. The local $V_4$ translations act only within quartets, with even fermionic parity, so the unprojected ground is physical. Projection therefore neither removes nor duplicates it.
+\begin{equation}
+\boxed{\dim\ker(H_2-E_0^{(2)})=1,\quad
+S_{\rm tot}=0,\quad \mathbf S_i^2=6\quad
+\text{on the ground vector}.}
+\end{equation}
+For $\J>0$ the physical second-order gap is strictly positive by finite dimension and simplicity. No size-uniform or numerical positive lower bound is supplied. The argument is the standard Marshall--Lieb--Mattis sign reasoning applied to the derived flag graph. The model-specific work is the derivation of the exchange, cover and physical symmetry.
+
+\section{Global ground-energy enclosure}
+A degree-four star has central spin at most two and combined-neighbor spin at most eight. The lowest star dot product is at least $-18$ (central 2, neighbor total 8, combined 6). Subtract sixteen for the four edge constants, obtaining $-34\J$. Summing stars counts each bond twice. A staggered product state of spin-two highest/lowest weights in the two bipartitions is physical and has energy expectation $-8\J$ per lifted edge. Thus the full physical second-order ground energy obeys
+\begin{equation}
+\boxed{-102N\J\le E_0^{(2)}\le -96N\J.}
+\end{equation}
+At 9570 base sites this gives $[-976140\J,-918720\J]$. It is an actual ground-energy enclosure, not the energy of a selected probe.
+\newpage
+\section{Finite one-flip propagation}
+In the maximal-spin sector, the fully polarized state has zero energy in this shifted exchange convention. A single normalized spin lowering at orbit $i$ defines $\ket i$. Direct spin algebra gives
+\begin{equation}
+H_{\rm one\ flip}=-2\J L_{\G},\qquad L_{\G}=4I-A_{\G}.
+\end{equation}
+The constant and alternating vectors give the exact Laplacian extremes zero and eight; the one-flip energies lie in $[-16\J,0]$. This is propagation around the polarized \emph{top} state, not a particle excitation above the singlet vacuum.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Blocks & Lift sites & Estimated first nonzero $\lambda(L)$ & $2\lambda$\\\midrule
+1&3600&0.1458980338&0.2917960675\\
+2&7188&0.0055307016&0.0110614031\\
+4&14364&0.0017392434&0.0034784867\\
+8&28716&0.0004620461&0.0009240922\\
+16&57420&0.0001173278&0.0002346557\\\bottomrule
+\end{tabular}
+\end{center}
+The sparse Ritz estimates have residuals below $4.0\times10^{-10}$, which do not certify eigenvalue ordering or exclude missed levels. For $k>1$, exactly 24 lifted links cross each consecutive-block seam, and no nonconsecutive blocks are adjacent. Use a mean-zero block-constant test vector $r_i=i-(k-1)/2$ ($i=0,\ldots,k-1$); end blocks have 599 base sites each, interiors 598. The exact Rayleigh bound is
+\begin{equation}
+\lambda_1(L_{\G})\le\frac{24(k-1)}{6\sum_i N_i r_i^2}.
+\end{equation}
+At $k=16$ this is $24/81373$. The geometry therefore supports a soft one-flip scale; this is not a bound on the true singlet excitation gap.
+
+\section{Transfer to sufficiently small nonzero hopping}
+Return to $H(a)=H_E+H_U+aT$, with $P$ the complete half-filled atomic ground projector and $g=\min(U,\kappa)$. Let $B=96N$ bound $\|T\|$ in this sector. Weyl bounds the continued band by $\lvert E_i\rvert\le |a|B$, separated from the rest for $2|a|B<g$. FM.35 gives, for every band eigenvalue,
+\begin{equation}
+\epsilon(a)=\frac{|a|^2B^2(2|a|B)}{g(g-2|a|B)}
+\quad\text{as an upper bound on }\|F(E_i)-H_2\|.
+\end{equation}
+The complementary block $QHQ-E_i$ is positive. Schur inertia matches ordered eigenvalue counts: $E_i$ is the corresponding ordered eigenvalue of $F(E_i)$. Hence each band eigenvalue is within $\epsilon(a)$ of its corresponding second-order eigenvalue by Weyl. Denote the positive dimensionless physical gap of $H_2/\J$ by $\gamma_{\G}$. For the first excitation,
+\begin{equation}
+\boxed{\Delta_{\rm full}(a)\ge \J\gamma_{\G}-2\epsilon(a)
+\quad (2|a|B<g).}
+\end{equation}
+Whenever positive, this bounds the actual fixed-half-filled-sector gap, not merely the separation above the degenerate atomic band. At any fixed tested size and positive $U,\kappa$, $\J$ is proportional to $a^2$, whereas $\epsilon=O(|a|^3)$, so there exists a sufficiently small nonzero hopping interval with simple interacting ground state. The exact benchmark is spin-rotation invariant, so this state must be a singlet. No numerical $\gamma_{\G}$ is claimed for the large models; this conclusion is not uniform in system size.
+
+\textbf{Next objective.} Certify the true singlet excitation gap or sharpen its local stability estimate. Recover the original spin transporter separately. The spin-two quartet is not a graviton, and $\J$ is not yet an experimentally identified coupling.
+
+\section*{Reproducibility and academic context}
+Exact signed-Fock sparse integer tests, spectral projectors and character convolution, cover and cut witnesses, and numerical one-flip scripts accompany this proof. The global uniqueness theorem is analytical, not a large matrix eigensolve. The accompanying Lean draft is algebraic only and remains uncompiled here. See A. Auerbach, \emph{Interacting Electrons and Quantum Magnetism}, Springer (1994), ch. 5, and E. H. Lieb and D. C. Mattis, \emph{Ordering Energy Levels of Interacting Spin Systems}, J. Math. Phys. 3, 749 (1962), DOI \href{https://doi.org/10.1063/1.1724276}{10.1063/1.1724276}; the general spin theorem is not claimed as novel.
+\end{document}

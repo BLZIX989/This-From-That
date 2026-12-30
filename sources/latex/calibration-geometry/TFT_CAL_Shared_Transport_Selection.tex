@@ -1,0 +1,503 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.87in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,microtype,xcolor}
+\usepackage[hypertexnames=false]{hyperref}
+\usepackage[T1]{fontenc}
+\definecolor{proofred}{RGB}{155,26,30}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\G}{\mathcal G}
+\newcommand{\norm}[1]{\left\|#1\right\|_F}
+\newcommand{\bx}[1]{\color{proofred}\boxed{\color{black}#1}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\hypersetup{colorlinks=true,linkcolor=proofred,urlcolor=proofred}
+\title{\textsc{This From That}\\[5pt]
+\Large Microscopic Generation of the Electromagnetic Alignment Coefficient\\[3pt]
+\large Shared response, compact singlet transport and a global selection theorem}
+\author{Keith Blaze --- research investigation}
+\date{December 29, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A specified relational completion of the admissible finite Dirac space has an exactly computable, positive alignment coefficient. Integrating a common Hermitian response field generates an orientation interaction without adding an independent orientation quartic. For arbitrary interacting compact gauge links on a finite lattice, the resulting coefficient is a positive inverse-operator expectation, with an explicit lower bound. Right-singlet transport strictly suppresses seven charged first-order arrows while retaining the neutral Majorana arrow. For a gauge-invariant module Gram potential with nonzero reference norms, the complete homogeneous minimizers of the local-response model lie in the conventional five-complex-parameter Dirac subspace up to gauge. With positive propagating auxiliary stiffness, a sufficient radial inequality extends the same selection conclusion to the constrained effective action. An exact certificate reruns the archived finite algebra and verifies the new identities and bounds. This establishes a constructive mechanism conditional on the stated completion, not its uniqueness or a physical continuum value of the full renormalized coefficient.
+\end{abstract}
+
+\section{Admissible space and relational data}
+The archived one-generation representation of
+$\mathcal A_F=\mathbb C\oplus\mathbb H\oplus M_3(\mathbb C)$ has a
+$32$-dimensional real-even finite Hilbert-space representation; its Dirac matrix
+has the form $D=\left(\begin{smallmatrix}0&X\\X^\dagger&0\end{smallmatrix}\right)$
+with $X=X^{\mathsf T}$ of size $16$. The tested self-adjointness, grading,
+reality and first-order conditions give complex dimensions
+$136\to16$. No charge or color preservation constraint is subsequently imposed.
+Reordering the positive grading modules into $W=(\bar Q,\bar L)$ and
+$R=(u,d,e,\nu)$ gives
+\begin{equation}
+ X=\begin{pmatrix}0&B\\B^{\mathsf T}&C\end{pmatrix},\qquad
+ B=\operatorname{diag}(I_3\otimes B_q,B_\ell),\qquad
+ B_q=(b_u,b_d),\quad B_\ell=(b_\nu,b_e).
+\label{eq:space}
+\end{equation}
+The order of the color coordinates in $B$ is understood up to a fixed
+permutation. In the common weak basis, $b_u,b_d,b_\nu,b_e\in\mathbb C^2$.
+The right-singlet block $C=C^{\mathsf T}$ has support $u-e$ (three),
+$u-\nu$ (three), $e-\nu$ (one) and $\nu-\nu$ (one) complex coordinates.
+All eight independent weak-arrow coordinates are allowed; independent
+quark and lepton rotations are not initially identified.
+
+Under the gauge lift $X\mapsto \mathsf U X\mathsf U^{\mathsf T}$.
+The weak columns transform by a common weak unitary (in the conjugate
+weak representation in the archived grading convention), times the
+corresponding right phase. Color factors cancel in $B_q$; hence
+$b_i b_i^\dagger$ in either sector transforms by common weak conjugation.
+Write $r_i>0$ for fixed reference squared norms of the four weak arrows,
+and define
+\[
+ P_q=b_ub_u^\dagger/r_u,\qquad P_\ell=b_\nu b_\nu^\dagger/r_\nu,
+ \qquad \I=|b_u^{\mathsf T}i\sigma_2 b_\nu|^2.
+\]
+The use of the up-type and neutral-type arrows is a choice of a common
+right-charge channel distinguished by the representation. It is not a
+choice of the weak direction in which those arrows point. The ratios
+$P_j$ remain well defined even when an arrow vanishes. They are true
+rank-one projectors only at nonzero reference norm.
+
+\section{The shared local response}
+Let $M$ be a Hermitian two-by-two field transforming by that same weak
+conjugation. This is a response variable, not an independent Higgs
+doublet. Specify positive response weights $\kappa_q,\kappa_\ell$ and
+$\tau=\kappa_q+\kappa_\ell$. The proposed local microscopic interaction
+is the quadratic discrepancy action
+\begin{equation}
+ V_M=\frac{\kappa_q}{2}\norm{M-P_q}^2+
+      \frac{\kappa_\ell}{2}\norm{M-P_\ell}^2.
+\tag{CAL.390}
+\end{equation}
+It is gauge invariant, since conjugation by a unitary preserves the
+Frobenius norm. This is one possible extension of the relational transport
+principle UFT.183 to the composite Dirac data. The extension and the
+weights are independent physical input unless derived from the master
+action. Both couplings have the same comparison convention: $M$ is compared
+to $P_q$ and to $P_\ell$, not to $-P_\ell$.
+
+Completion of the square in the real vector space of Hermitian matrices gives
+\begin{align}
+ V_M={}&\frac{\tau}{2}\left\|M-\frac{\kappa_qP_q+\kappa_\ell P_\ell}{\tau}
+ \right\|_F^2+\frac{\kappa_q\kappa_\ell}{2\tau}\norm{P_q-P_\ell}^2 .\notag
+\end{align}
+Integrate $M$ against translation-invariant Lebesgue measure, with units
+$\hbar=1$. The translated Gaussian has a finite normalization independent
+of the two composite matrices. Thus the induced potential, normalized at
+$P_q=P_\ell=0$, is exactly
+\begin{equation}
+ \bx{V_{\rm ind}=\frac{\kappa_q\kappa_\ell}{2\tau}\norm{P_q-P_\ell}^2.}
+\tag{CAL.391}
+\end{equation}
+This calculation is nonperturbative. It also applies pointwise at every
+site of the lattice, without a homogeneous restriction, when $M$ has no
+propagation term.
+
+Let $p=\|b_u\|^2/r_u$, $l=\|b_\nu\|^2/r_\nu$. By the complex
+two-dimensional Lagrange identity,
+$\|b_u\|^2\|b_\nu\|^2-|b_u^\dagger b_\nu|^2=\I$. Therefore
+\begin{equation}
+ \norm{P_q-P_\ell}^2=(p-l)^2+\frac{2\I}{r_ur_\nu}.
+\tag{CAL.392}
+\end{equation}
+Equations (CAL.391)--(CAL.392) yield
+\begin{equation}
+ V_{\rm ind}=\frac{\kappa_q\kappa_\ell}{2\tau}(p-l)^2
+    +\frac{\kappa_q\kappa_\ell}{\tau r_ur_\nu}\I .
+\tag{CAL.393}
+\end{equation}
+For $G=g_2^2 g_Y^2>0$, the matching convention $\delta=G\I$ gives
+\begin{equation}
+ \bx{c_{\rm aux}=\frac{\kappa_q\kappa_\ell}
+       {G r_ur_\nu(\kappa_q+\kappa_\ell)}>0.}
+\tag{CAL.394}
+\end{equation}
+In four-dimensional mass units, $b_i$ has dimension one, $r_i$
+dimension two, $M$ and $P_j$ dimension zero and $\kappa_j$ dimension four;
+$c_{\rm aux}$ is dimensionless. This is the exact auxiliary contribution
+at the specified microscopic parameters, not an independent measurement
+of those parameters.
+
+\section{A finite interacting gauge-transport theorem}
+Let $\mathcal K$ be a nonempty finite weighted graph with vertex volumes
+$v_x>0$ and total $V_4=\sum_xv_x$. The field inner product is
+$\langle M,N\rangle=\sum_xv_x\tr(M_xN_x)$ on Hermitian matrices.
+A single gauge link $U_e$ carries both weak adjoint transport $V_e$ and
+right-singlet transport $R_e$ in their respective finite representations.
+Use undirected edges with one orientation chosen for each. Define a
+positive self-adjoint transport operator by
+\begin{equation}
+ \frac12\langle M,L_U M\rangle
+ =\frac12\sum_{e=(x,y)}\omega_e
+ \norm{M_x-V_eM_yV_e^\dagger}^2,\quad\omega_e\geq0.
+\tag{CAL.395}
+\end{equation}
+The scalar identity component and traceless component are invariant
+subspaces. Constant identity fields are in the kernel. Let $S_g[U]$ be
+any finite real simultaneous-gauge-conjugation-invariant link action
+whose positive Boltzmann density is integrable and has full support on
+the compact link group; Wilson plaquette interactions are included.
+All integrals use normalized compact Haar measure for $U$.
+
+At fixed $U$, let $K_U=\tau I+L_U$. Integrating the response field gives
+the exact background-dependent action
+\begin{equation}
+ S_{M,\rm eff}
+ =\tfrac12\sum_xv_x(\kappa_q\norm{P_q}^2+\kappa_\ell\norm{P_\ell}^2)
+ -\tfrac12\langle J,K_U^{-1}J\rangle
+ +\tfrac12\log\det K_U+\text{constant},
+ \qquad J=\kappa_qP_q+\kappa_\ell P_\ell .
+\tag{CAL.396}
+\end{equation}
+The determinant refers to the real Hermitian field space in an
+orthonormal basis of the volume inner product. No gauge-dependent sign
+or Grassmann Pfaffian is included in this bosonic theorem.
+
+For homogeneous weak columns at fixed norms, $J$ is a constant
+positive semidefinite matrix with
+\[
+ j=\tr J=\kappa_qp+\kappa_\ell l,\qquad
+ h^2=j^2-\frac{4\kappa_q\kappa_\ell}{r_ur_\nu}\I .
+\]
+A simultaneous weak conjugation allows $J=jI_2/2+h\sigma_3/2$ when
+evaluating the gauge integral. Define the constant field
+$N_x=\sigma_3/2$ and $A_U=\langle N,K_U^{-1}N\rangle$.
+The trace part contributes the constant $V_4 j^2/(2\tau)$ to
+$\langle J,K_U^{-1}J\rangle$ and the cross term vanishes.
+Thus, suppressing orientation-independent factors, the constrained
+partition function is
+\begin{equation}
+ Z(\I)=\int
+ \exp\left[\frac12\left(j^2-
+ \frac{4\kappa_q\kappa_\ell}{r_ur_\nu}\I\right) A_U\right]
+ \frac{e^{-S_g[U]}}{\sqrt{\det K_U}}\prod_e\dd U_e .
+\tag{CAL.397}
+\end{equation}
+Use $\langle\cdot\rangle_{\I}$ for its normalized positive ensemble and
+$\Gamma=-\log Z$ including the omitted orientation-independent factors.
+This expression is used after eliminating the charged part of $C$ in
+the next section; equivalently it is the $C$-neutral constrained
+ensemble.
+
+\begin{theorem}[Interacting positive matching]\label{thm:bounds}
+For every finite graph as specified, all positive weights $\kappa_j$,
+all homogeneous weak backgrounds at fixed norms and the neutral
+singlet sector, the orientation derivative obeys
+\begin{equation}
+ \bx{c_{\rm aux}(\I)=
+ \frac{1}{GV_4}\partial_\I\Gamma
+ =\frac{2\kappa_q\kappa_\ell}{G V_4 r_ur_\nu}
+      \langle A_U\rangle_{\I}.}
+\tag{CAL.398}
+\end{equation}
+If $0\preceq L_U\preceq \Lambda I$ uniformly almost everywhere, then
+\begin{equation}
+ \bx{\frac{\kappa_q\kappa_\ell}{G r_ur_\nu(\tau+\Lambda)}
+ \leq c_{\rm aux}(\I)\leq
+ \frac{\kappa_q\kappa_\ell}{G r_ur_\nu\tau}.}
+\tag{CAL.399}
+\end{equation}
+The physical orientation interval at these norms is
+$0\leq\I\leq\|b_u\|^2\|b_\nu\|^2$. At nonzero norms its unique
+invariant minimum is $\I=0$.
+\end{theorem}
+\begin{proof}
+Finite-dimensional positivity ensures $K_U\succeq\tau I$;
+compactness and the uniform upper bound justify differentiating (CAL.397).
+The logarithmic derivative gives (CAL.398). Inverse operator order
+gives $(\tau+\Lambda)^{-1}I\preceq K_U^{-1}\preceq\tau^{-1}I$.
+Since $\langle N,N\rangle=V_4/2$, the expectation satisfies the bounds
+(CAL.399). The lower bound is strictly positive. Integration over the
+orientation interval proves strict monotonicity in $\I$. The endpoint
+$\I=0$ is attainable by proportional nonzero columns.
+\end{proof}
+
+Differentiating again gives an exact connected-fluctuation identity,
+\begin{equation}
+ \partial_\I^2\Gamma
+ =-\left(\frac{2\kappa_q\kappa_\ell}{r_ur_\nu}\right)^2
+       \operatorname{Var}_{\I}(A_U)\leq0.
+\tag{CAL.400}
+\end{equation}
+Hence arbitrary correlations from a positive gauge-link action cannot
+reverse the sign of this response, although they can reduce it. The
+bound is not based on independent links or on linearizing a group element.
+The uniform choice $\Lambda=2\max_x v_x^{-1}\sum_{e\ni x}\omega_e$
+follows from $\|a-b\|^2\leq2\|a\|^2+2\|b\|^2$.
+
+\section{Singlet transport and the full admissible space}
+The right-singlet hypercharge generator is
+\[
+ Y_R=\operatorname{diag}((2/3)I_3,(-1/3)I_3,-1,0).
+\]
+Consequently, the action of its one-parameter compact group on $C$
+is by congruence, $C\mapsto e^{i\theta Y_R}C e^{i\theta Y_R^{\mathsf T}}$.
+The four allowed singlet channels have charges equal to sums of their
+two right hypercharges:
+\[
+ q_{u e}=-1/3,\qquad q_{u\nu}=2/3,\qquad
+ q_{e\nu}=-1,\qquad q_{\nu\nu}=0.
+\]
+In the charged singlet sector the linear map
+$C\mapsto Y_RC+CY_R^{\mathsf T}$ has complex rank seven.
+This is a consequence of the representation, not an extra constraint
+on $D$. Include its finite transported discrepancy as an action,
+\begin{equation}
+ S_C[U,C]=\frac12\sum_{e=(x,y)}\zeta_e
+       \norm{C_x-R_e C_yR_e^{\mathsf T}}^2,\qquad
+       \zeta_e\geq0,\quad\sum_e\zeta_e>0.
+\tag{CAL.401}
+\end{equation}
+The singlet transport uses the same link as (CAL.395).
+It is gauge invariant with the two-end transformation law. In the
+homogeneous restriction write $C=C_{\rm ch}+mE_{\nu\nu}$. The neutral
+Majorana arrow is invariant under the right-singlet gauge representation,
+so its contribution to (CAL.401) vanishes pointwise.
+
+Choose a local module Gram energy; it does not specify a weak orientation:
+\begin{align}
+ V_{\rm rad}={}&\lambda_q\norm{B_q^\dagger B_q-
+                  \operatorname{diag}(r_u,r_d)}^2
+  +\lambda_\ell\norm{B_\ell^\dagger B_\ell-
+                  \operatorname{diag}(r_\nu,r_e)}^2\notag\\
+ &+\lambda_m(|m|^2-r_M)^2,\qquad
+ \lambda_q,\lambda_\ell,\lambda_m>0,\ r_M\geq0 .
+\tag{CAL.402}
+\end{align}
+The target matrices belong to the commutant of the corresponding
+right actions. They set radial reference data and penalize column
+nonorthogonality, but do not align the quark and lepton weak frames.
+The chosen radial potential is not the isolated quartic
+$\tr(D^2-\rho I)^2$; in particular it permits unequal reference masses
+and an arbitrary reference Majorana modulus. This distinction is
+essential to the proof.
+
+The complete proposed finite action is
+\begin{equation}
+ \bx{S=S_g[U]+S_C[U,C]+\tfrac12\langle M,L_U M\rangle
+        +\sum_x v_x(V_M+V_{\rm rad}).}
+\tag{CAL.403}
+\end{equation}
+It is defined on the full first-order admissible Dirac space at every
+site, coupled to the links and one common response field. It contains
+no condition $[D,Q_{\rm EM}]=0$ and no independent orientation quartic.
+
+\begin{theorem}[Homogeneous global selection]\label{thm:global}
+In the action (CAL.403), minimize the effective action obtained by
+integrating $U,M$ over homogeneous admissible Dirac backgrounds, with
+the specified full-support positive gauge measure. Every minimizer has
+$C_{\rm ch}=0$ and $|m|^2=r_M$. If all four weak arrows are nonzero,
+each minimizing background is gauge equivalent to one in the conventional
+five-complex-dimensional color- and charge-preserving Dirac subspace.
+If $L_U=0$, the weak columns have their reference squared norms and
+are nonzero at every minimizer. For general $L_U$, a sufficient condition
+for all four columns to be nonzero is
+\begin{equation}
+ \min\{\lambda_q r_u^2,\lambda_q r_d^2,
+        \lambda_\ell r_\nu^2,\lambda_\ell r_e^2\}>\tau/2.
+\tag{CAL.404}
+\end{equation}
+\end{theorem}
+\begin{proof}
+First hold $B$ and $m$ fixed. Dropping $C_{\rm ch}$ leaves every term
+apart from $S_C$ unchanged. For the neutral $C$, $S_C=0$ for all
+links. For nonzero $C_{\rm ch}$, choose a pure hypercharge link on
+an edge with $\zeta_e>0$ that does not fix that block.
+Such a link exists by the nonzero charges above. By continuity there
+is an open subset of the links on which $S_C>0$. Positivity and full
+support of the measure imply the integral of $e^{-S_C}$, with the
+other terms as weight, is strictly less than the neutral integral.
+Thus $C_{\rm ch}=0$ at any global minimum. The remaining modulus
+$m$ is determined by its decoupled radial energy.
+
+Hold all four column norms fixed. In each weak sector its second
+column can be made orthogonal to the first without changing those
+norms or its first column. This decreases the module Gram energy
+strictly unless the two are already orthogonal. None of the other
+terms depends on the second column directions. Theorem~\ref{thm:bounds}
+then shows that the quark and lepton first columns must be proportional
+when both are nonzero. A single weak rotation carries their common
+direction to the first coordinate. The nonzero second columns are
+orthogonal to it and so lie along the second coordinate, with arbitrary
+allowed phases. With $C_{\rm ch}=0$ this is precisely the conventional
+weak-arrow support plus the surviving neutral Majorana arrow. The
+color identity factor in $B$ is automatic from first order. The
+archived real-even gauge-lift calculation confirms the resulting
+commutators with all eight color generators and the electromagnetic
+generator vanish in this frame.
+
+For $L_U=0$, the induced energy (CAL.391) and all radial squares
+are nonnegative. There exists a simultaneous zero of these terms:
+choose reference norms, common first-column direction and
+orthogonal second columns. With neutral $C$ and target $m$, this
+is a global minimum, and equality in the squares enforces these
+conditions for every minimizer.
+
+For general $L_U$, normalize the integrated auxiliary and gauge
+partition function at $B=0,C_{\rm ch}=0$ after dropping the independent
+radial energy. At fixed links,
+$0\leq\frac12\sum_xv_x(\kappa_q\|P_q\|_F^2+
+\kappa_\ell\|P_\ell\|_F^2)-\frac12\langle J,K_U^{-1}J\rangle$.
+This follows from $K_U^{-1}\preceq\tau^{-1}I$ and the square completion.
+Therefore the normalized integrated contribution is nonnegative.
+At the reference aligned background its value is at most
+$V_4\tau/2$, since the second term is nonpositive and
+$\|P_q\|_F^2=\|P_\ell\|_F^2=1$. A vanishing arrow costs at least
+$V_4\lambda_j r_i^2$ in radial energy. Under (CAL.404)
+it cannot be a global minimum. Existence follows by continuity
+and coercivity of the positive radial quartics after restricting to
+the neutral sector; phases lie on compact circles. More generally
+the charged sector has already been minimized pointwise by the
+strict comparison. This establishes the claimed global selection.
+\end{proof}
+
+The result selects a subset of the gauge orbit of the canonical
+five-parameter linear space; it is not an assertion that an arbitrary
+canonical Yukawa tuple is a minimizing configuration of this model.
+The Majorana value is not determined unless $r_M$ is independently
+matched. A zero Majorana reference is allowed, but not required.
+
+\section{Continuum matching and a physical stability margin}
+For a smooth continuum realization, include a positive kinetic term
+$(Z_M/2)\tr(\nabla_\mu M\nabla_\mu M)$ with $Z_M$ of mass dimension
+two in the Euclidean action and $\nabla_\mu M=\partial_\mu M-i[A_\mu,M]$.
+The response mass scale around a constant aligned vacuum is
+$m_M^2=\tau/Z_M$ for $Z_M>0$. On the trivial connection, the constant
+mode is annihilated by the transport operator, and the homogeneous
+matching formula (CAL.394) is exact for this Gaussian sector.
+For nontrivial links the constrained coefficient is (CAL.398).
+The lower bound may degenerate if the standard kinetic scaling
+$\omega_e\propto a^2Z_M$ is used at lattice spacing $a$ with
+$v_x\propto a^4$. This does not imply the coefficient vanishes.
+A sharper sufficient continuum criterion follows from Cauchy--Schwarz
+for the positive operator $K_U$:
+\begin{align}
+ \langle N,K_U^{-1}N\rangle
+ &\geq\frac{\langle N,N\rangle^2}{\langle N,K_UN\rangle},\
+ B_U&=\frac{2}{V_4}\langle N,L_UN\rangle,\
+ c_{\rm aux}(\I)&\geq
+ \frac{\kappa_q\kappa_\ell}{G r_ur_\nu}
+  \left\langle\frac{1}{\tau+B_U}\right\rangle_{\I}
+ \geq \frac{\kappa_q\kappa_\ell}
+ {G r_ur_\nu(\tau+\langle B_U\rangle_{\I})}.
+\tag{CAL.405}
+\end{align}
+The last step is Jensen's inequality for the convex function
+$1/(\tau+b)$ on $b\geq0$. Uniform upper control of this averaged
+transport cost along a specified trajectory, with physical response
+weights and norms staying finite and bounded away from zero, would
+establish a finite positive lower limit for this contribution.
+Such control for standard propagating gauge and geometry has not
+been proved. A local-response scaling with uniformly bounded weighted
+degree gives the simpler bound (CAL.399); it is a regulator prescription
+for an auxiliary sector, not the physical continuum trajectory.
+
+Write $c_R=c_{\rm aux}+c_{\rm rest}^R$ at a fixed matching prescription,
+including whatever normalization and contributions have not already
+been counted. If the other relative free energy obeys
+$\partial_\I\Gamma_{\rm rest}\geq-GV_4\eta$ throughout the allowed
+interval, the complete alignment derivative is bounded below by
+$GV_4(c_--\eta)$, with $c_-$ the left side of (CAL.399) or a uniform
+version of (CAL.405). Thus $c_->\eta$ is a sufficient global margin,
+not just a local curvature criterion. If a separately computed
+positive gauge response $\alpha_g$ is demonstrably not double counted,
+one may improve the margin to $c_-+\alpha_g-\eta$. No such bound on
+the complete fermion, scalar, or geometry response has yet been
+established.
+
+For an illustrative numerical comparison using the old doublet
+normalization only, take
+$g_2=13/20$, $g_Y=9/25$, $r_u=3/8$, $r_\nu=1/8$,
+$\kappa_q=\kappa_\ell=1/50000$, and $\Lambda=\tau$,
+in fixed reference units. Exact arithmetic gives
+\begin{align}
+ \bx{\frac{80}{41067}\leq c_{\rm aux}\leq\frac{160}{41067}},\notag\\
+ 0.001948036136070324\ldots&\leq c_{\rm aux}\leq
+ 0.003896072272140648\ldots .
+\tag{CAL.406}
+\end{align}
+The former Gaussian threshold was $0.0012577732759\ldots$.
+The lower rational endpoint exceeds its rounded upper bound of $0.001258$.
+It would clear that threshold if the same invariant, quadratic
+normalizations and omitted terms were matched. These illustrative
+weights were selected, not independently derived. The comparison
+does not predict the physical $c_R$ or establish the full vacuum
+margin.
+
+\section{Nonuniqueness, physical measure and proof boundary}
+There is a decisive nonuniqueness test. On the same admissible
+representation one may instead use
+$\kappa_q\|M-P_q\|^2/2+\kappa_\ell\|M+P_\ell\|^2/2$.
+This action is equally gauge invariant and nonnegative, but integrating
+$M$ leaves a positive multiple of $\|P_q+P_\ell\|^2$.
+At fixed norms it favors orthogonal columns rather than alignment.
+Two separate response fields would leave no relational energy at all.
+The shared same-sign discrepancy is therefore the physical premise
+that selects the positive coefficient; algebra and gauge invariance
+alone do not force that premise. This counterexample excludes a
+claim of uniqueness from the finite-algebra conditions alone.
+
+The archived source-free finite Pfaffian construction has exact
+zero modes on its restricted support. Its normalized partition ratio
+is undefined there. The theorem above uses a specified positive
+bosonic measure, integrates the auxiliary field and gauge variables
+exactly on a finite regulator, and minimizes a homogeneous constrained
+free energy without integrating all Dirac backgrounds. It neither
+removes those fermionic zero modes nor claims positivity of the full
+fermionic measure. Local gauge symmetry is not a gauge-invariant
+order parameter by itself. A canonical stabilizer of a minimizing
+background yields an electromagnetic null direction of the tree-level
+gauge-boson mass matrix under a positive kinetic normalization;
+a massless physical continuum pole requires additional dynamics.
+
+The new result locates a specific matching obligation in the
+microscopic master action: derive or reject its shared same-sign
+response (CAL.390), the singlet transport (CAL.401), the module Gram
+radial data (CAL.402), and the normalization of their weights.
+Conditional on that matching and a positive controlling measure,
+(CAL.398)--(CAL.405) turn the sign question into a positive resolvent
+bound. Neither an unexplained sign insertion nor an independently
+adjusted orientation quartic is needed within (CAL.403).
+
+\section{Reproducible computational certificate}
+The accompanying program reruns the archived finite-algebra certificate
+(39 checks) and passes 16 new checks. It reconstructs the $8+8$
+weak/singlet split, its rank-seven charged singlet map and the exact
+charge channels from the actual archived matrices. It verifies the
+Gaussian completion, complex Lagrange identity, projector discrepancy
+and anisotropy relation symbolically.
+
+The code builds 27 three-site transport operators using rational,
+including noncommuting, rotations and checks their inverse bounds with
+exact rational arithmetic. In the separate 2,048-sample interacting
+triangle diagnostic, with the shared adjoint response and a nonzero
+plaquette weight, the analytic derivative of the finite sampled log
+partition function is $0.3364843777847061$; a centered difference
+gives $0.33648437778310836$, with absolute difference
+$1.598\times10^{-12}$. These are numerical diagnostics of the
+sampled finite sum, not an estimate of continuum physics. The code
+also verifies the illustrative rational matching bounds (CAL.406).
+
+The archived algebra script is retained in the reproducibility
+package. Run the shared-transport certificate script in the extracted
+directory with Python, SymPy, NumPy and SciPy. Its filename and exact
+command are in the package README.
+The new analytic theorems above are proofs on their stated domains,
+independent of the finite enumeration. No proof-assistant check or
+interacting physical continuum simulation was performed.
+
+\paragraph{Internal source lineage.}
+The finite representation and first-order rank originate in
+\emph{TFT AF Bottom Derivation}; the original discrepancy convention
+is UFT.183; the finite independent-link and continuum subtraction
+calculations are TFT-CAL-003--005 and \emph{TFT Renormalized Selection}.
+The new equation identifiers continue CAL.389 from the prior
+reconciliation. The archived source calculations are not altered.
+\end{document}

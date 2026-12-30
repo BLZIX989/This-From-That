@@ -1,0 +1,402 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry,graphicx,booktabs}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+\geometry{margin=.9in}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\calL}{\mathcal L}
+\newcommand{\calP}{\mathcal P}
+\begin{document}
+\begin{center}
+{\small THIS FROM THAT \quad / \quad RESEARCH CHAPTER 05}\\[8pt]
+{\LARGE\bfseries The mathematical origin of calibration}\\[5pt]
+{\large TFT-CAL-001: Action--entropy competition and exact spectral selection}\\[8pt]
+Keith Blaze \quad $\vert$ \quad December 2026
+\end{center}
+\begin{abstract}
+Why can a universe support stable structures? I separate the
+geometric narrowness of a viable parameter region from the probability
+assigned to it by a physical model. I prove an elementary
+nonidentifiability theorem and a sharp conditional action--entropy
+selection bound. I then use the transverse electroweak Gaussian
+determinant of Chapter 04 to construct a finite, exactly computable
+selection problem. For one aligned candidate and 999 equally weighted
+maximally misaligned candidates, an independent-block ensemble reaches
+99 percent aligned probability if and only if it contains at least
+431 identical fluctuation blocks. The exact integer threshold, the
+lattice enumeration, the sharp finite-weight bound and the arbitrary
+positive odds theorem are verified by Lean 4.19.0. An independent
+Python program performs 31 exact checks, including the full powered
+integer comparisons. This is a conditional vacuum-alignment result,
+not a prediction of the probability of life, a cosmological ensemble
+or the observed coupling constants.
+\end{abstract}
+
+\section{The question that can be made precise}
+The apparent calibration of physical parameters is distinct from
+mathematical necessity. Let $\calP$ be a specified configuration space
+and $\calL\subset\calP$ a region selected by a specified physical
+criterion. For an actual universe, such criteria would need to include
+particle, nuclear, chemical and astrophysical stability on correlated,
+dimensionless parameter domains. The full viable region and its
+measure are unknown; viable astrophysical alternatives are discussed
+in the review \cite{adams}. I do not infer a probability by multiplying
+one-variable tuning intervals.
+
+The present research isolates a narrower, calculable criterion:
+unbroken electromagnetic gauge symmetry within the finite-algebra
+vacuum manifold of Chapter 04 \cite{ch4}. The finite model assumes a
+positive Gibbs-type weight assigned to configurations by a
+dimensionless Euclidean fluctuation action. Such a measure is not
+derived from cosmology. It is a concrete conditional model against
+which a precise claim can be tested.
+
+\section{Why small volume is not a probability}
+\begin{theorem}[Measure nonidentifiability]
+Let $m=|\calL|>0$ and $n=|\calP\setminus\calL|>0$. For any
+positive rational odds $u/v$, there exist strictly positive
+weights $a,c$ constant on the two classes, giving those odds.
+\end{theorem}
+\begin{proof}
+Take $a=un$ and $c=vm$. The total weights are $G=ma$ and
+$B=nc$. Thus $vG=uB$ and
+\begin{equation}
+\boxed{\frac{G}{G+B}=\frac{u}{u+v}.}
+\end{equation}
+The weights are positive. Any strictly interior rational
+probability has this form.
+\end{proof}
+In particular, cardinality alone cannot determine probability.
+The Lean theorem gives the exact cross-multiplied equality over
+positive integers. Its name is \texttt{arbitrary\_positive\_odds}.
+It avoids division, preserving an exact statement for rational
+probabilities after denominators are cleared.
+
+\begin{theorem}[Sharp finite-weight bound]
+Suppose every good state has weight at least $a>0$ and every bad
+state has weight at most $c\ge0$. If there are $m$ good states and
+$n$ bad states, then
+\begin{equation}
+\boxed{
+P(\calL)\ge
+\frac{\overbrace{ma}^{\text{good lower weight}}}
+{\underbrace{ma+nc}_{\text{worst-case total at endpoints}}}.
+}
+\end{equation}
+The bound is attained by constant weights $a$ on the good class
+and $c$ on the bad class.
+\end{theorem}
+\begin{proof}
+$G\ge ma$, $B\le nc$, so $ncG\ge ncma\ge maB$.
+Dividing the resulting cross-multiplied inequality by the
+positive denominators establishes the result. The constant-weight
+witnesses attain equality.
+\end{proof}
+The Lean proof \texttt{uniform\_bounds\_select} establishes the
+general integer threshold: given $u(nc)\le v(ma)$ one has $uB\le vG$.
+The corresponding rational-probability criterion
+$pB\le(q-p)G\iff p(G+B)\le qG$ for $p\le q$ is
+\texttt{odds\_probability\_equiv}. The theorem
+\texttt{bound\_sharp} constructs equality witnesses as constant lists.
+These formal claims do not assume a physical ensemble.
+
+\section{The action--entropy inequality}
+Assign the unnormalized weights $w(\theta)=e^{-\Gamma(\theta)}$.
+Suppose $\Gamma\le a_0$ on $\calL$ and $\Gamma\ge b_0$ on
+its complement. Then
+\begin{equation}
+\boxed{
+P(\calL)\ge
+\left[1+
+\underbrace{n/m}_{\text{multiplicity penalty}}
+\;\cdot\;\underbrace{e^{-(b_0-a_0)}}_{\text{action suppression}}
+\right]^{-1}.
+}
+\end{equation}
+For $0<\varepsilon<1$, algebra shows that a sufficient sharp
+uniform-bound condition for $P(\calL)\ge1-\varepsilon$ is
+\begin{equation}
+\boxed{
+\underbrace{b_0-a_0}_{\Delta\Gamma}
+\ge
+\underbrace{\ln(n/m)}_{\text{configuration entropy}}
++
+\underbrace{\ln((1-\varepsilon)/\varepsilon)}_{\text{target odds}}.
+}
+\tag{CAL.1}
+\end{equation}
+This follows from Theorem 2 with $a=e^{-a_0}$, $c=e^{-b_0}$.
+Equivalently, if positive prior class masses are specified instead
+of equal-count prior weights, $n/m$ is replaced by the ratio of
+prior masses. The real exponential and logarithmic derivation is
+analytical; the formalization verifies the corresponding integer
+and rational odds implications, not the entire real-analysis
+argument.
+
+Equation (CAL.1) explains what an action would have to accomplish
+to turn combinatorial rarity into preference. It does not explain
+why the action or measure is realized. Absent a justified action
+gap, no such preference follows. If the gap is negative, adding
+identical independent blocks can favor the nonviable class.
+
+\section{A physical kernel from the finite geometry}
+Chapter 04 finds aligned and misaligned weak orientations among
+isospectral minima of the one-generation finite Dirac potential.
+In units with the total squared effective doublet amplitude
+normalized to one, the reduced gauge mass matrix is
+\begin{equation}
+M^2=
+\begin{pmatrix}A I_3&\mathbf C\\
+\mathbf C^{\mathsf T}&B\end{pmatrix},\quad
+A=\frac{g_2^2}{4},\quad B=\frac{g_Y^2}{4},\quad
+\mathbf C=\frac{g_2g_Y}{4}(v_q^2\mathbf n_q+v_\ell^2\mathbf n_\ell).
+\end{equation}
+Here $v_q^2+v_\ell^2=1$ and the $\mathbf n$ are unit vectors.
+The two gauge eigenvalues in the plane containing $\mathbf C$
+have sum $A+B$ and product
+\begin{equation}
+\delta=AB-\|\mathbf C\|^2
+=\frac{g_2^2g_Y^2v_q^2v_\ell^2}{8}(1-\cos\theta).
+\end{equation}
+For positive couplings and amplitudes, $\delta=0$ precisely
+when the weak orientations align. The remaining two eigenvalues
+are $A$, and the smaller eigenvalue in the plane is
+$\lambda_-=(A+B-\sqrt{(A+B)^2-4\delta})/2$.
+Consequently $\delta=0$ corresponds to a massless gauge boson
+in this benchmark.
+
+For a nonzero lattice momentum $p$, an orthogonal rotation of
+the weak directions gives the exact determinant identity
+\begin{equation}
+\det(\widehat p^2 I_4+M^2)
+=(\widehat p^2+A)^2
+\underbrace{[\widehat p^2(\widehat p^2+A+B)+\delta]}_{E_p+\delta}.
+\end{equation}
+All quantities in the square brackets are positive. Integrating
+the specified three transverse Gaussian modes, using the same
+multiplicity convention as Chapter 04, gives a total action
+difference per finite four-dimensional block,
+\begin{equation}
+\boxed{
+s(\delta)=\frac32\sum_{p\ne0}
+\ln\left(1+\frac{\delta}{E_p}\right),\qquad
+E_p=\widehat p^2(\widehat p^2+A+B).
+}
+\tag{CAL.2}
+\end{equation}
+The sum is not divided by the number of lattice sites. It is the
+total action, whereas the preceding chapter presented an action
+density. This calculation retains only the specified transverse
+Gaussian term; scalar, longitudinal, ghost and fermionic terms
+and microscopic matching are not supplied by this model.
+
+\section{Spectral Positivity Governance}
+Define the positive measure
+$\dd\nu(E)=\frac32\sum_{p\ne0}\delta_{E_p}(\dd E)$.
+Then
+\begin{align}
+\underbrace{\chi(\delta)}_{\text{spectral response}}
+&=s'(\delta)=\int\frac{\dd\nu(E)}{E+\delta},\\
+(-1)^j\chi^{(j)}(\delta)&=
+j!\int\frac{\dd\nu(E)}{(E+\delta)^{j+1}}>0 .
+\end{align}
+For $\delta\ge0$ the response is decreasing and positive, hence
+\begin{equation}
+\boxed{\delta\chi(\delta)\le s(\delta)\le\delta\chi(0).}
+\tag{CAL.3}
+\end{equation}
+With $k$ independent copies of the same block, all sharing the
+same background orientation, the relative action is $ks(\delta)$.
+If the bad class satisfies $\delta\ge\delta_0>0$ and the good
+class has $\delta=0$, equations (CAL.1)--(CAL.3) give the
+sufficient spectral condition
+\begin{equation}
+\boxed{
+\underbrace{k\delta_0\chi(\delta_0)}_{\text{positive spectral lower bound}}
+\ge\ln\frac nm+\ln\frac{1-\varepsilon}{\varepsilon}.
+}
+\end{equation}
+The spectral variable here is a reduced fluctuation eigenvalue
+of dimension mass to the fourth power in continuum units, not a
+Hamiltonian excitation energy. I do not assume that independent
+blocks reproduce an interacting or infinite-volume continuum.
+A uniform positive gap in the bad class is also not true when
+bad configurations approach alignment continuously.
+
+\section{Exact lattice benchmark}
+For an independent periodic $4^4$ lattice, each momentum
+coordinate contributes one of $0,2,4,2$ to $\widehat p^2$.
+There is one zero mode, omitted. The generating polynomial is
+$(1+2z+z^2)^4=(1+z)^8$, so $\widehat p^2=2j$ has multiplicity
+$\binom8j$, $j=1,\ldots,8$. Lean independently enumerates the
+256 momentum values and checks the eight integer factors.
+With normalized inputs
+\begin{equation}
+g_2=13/20,\qquad g_Y=9/25,\qquad v_q^2=3/4,\qquad v_\ell^2=1/4,
+\end{equation}
+the maximal misalignment has
+\begin{equation}
+A+B=\frac{5521}{40000},\qquad
+\delta_{\max}=\frac{41067}{16000000}.
+\end{equation}
+These are chosen benchmark parameters from Chapter 04 and not
+independent predictions of physical couplings. Define
+\begin{align}
+R&=e^{2s(\delta_{\max})}
+=\prod_{j=1}^{8}
+\left(\frac{q_j+41067}{q_j}\right)^{3\binom8j},\\
+q_j&=400(2j)(80000j+5521).
+\end{align}
+All factors are positive integers. The square removes the
+half-integer powers of the three real Gaussian contributions.
+Lean proves the exact rational bracket
+\begin{equation}
+\boxed{
+\frac{1054944140}{10^9}\le R\le
+\frac{1054944141}{10^9}.
+}
+\end{equation}
+The independent decimal evaluation of the action and positive
+response bounds is
+\begin{align*}
+s &= 0.02674390908374627068289541748680830\ldots,\\
+\delta\chi(\delta)&=0.02674092407127438592032855138495894\ldots,\\
+\delta\chi(0)&=0.02674689502486074870739262399266214\ldots .
+\end{align*}
+These decimals illustrate the exact result; they are not used in
+the threshold proof.
+
+\begin{theorem}[The exact calibration threshold]
+In the stated finite ensemble with one aligned candidate,
+999 maximally misaligned candidates and equal priors, use $k$
+identical independent Gaussian blocks at the same background
+orientation. Then the aligned posterior probability is at least
+$99/100$ if and only if $k\ge431$.
+\end{theorem}
+\begin{proof}
+The good weight is one and the bad weight per candidate is
+$R^{-k/2}$. Therefore
+\begin{equation}
+P_k=\frac{1}{1+999R^{-k/2}}.
+\end{equation}
+Since the weights and $R$ are strictly positive,
+$P_k\ge99/100$ if and only if $R^{k/2}\ge99\cdot999$,
+equivalently
+\begin{equation}
+R^k\ge98901^2.
+\tag{CAL.4}
+\end{equation}
+Let $N,D$ denote the product numerator and denominator
+before cancellation. The formal threshold is
+$98901^2D^k\le N^k$. Lean checks
+\begin{align}
+1054944141^{430}&<98901^2(10^9)^{430},\\
+98901^2(10^9)^{431}&\le1054944140^{431}.
+\end{align}
+The upper bracket transfers the first strict inequality to
+$R^{430}<98901^2$; the lower bracket transfers the second to
+$R^{431}\ge98901^2$. As $R>1$, $R^k$ is increasing.
+This proves both sufficiency and minimality. The machine-checked
+formulation \texttt{calibration\_iff} proves the integer
+equivalence for every natural $k$, with
+\texttt{grid\_calibration\_iff} additionally certifying the
+momentum-grid construction.
+\end{proof}
+\begin{center}
+\begin{tabular}{rr}
+\toprule
+Copies $k$ & $P_k$ (display decimals)\\
+\midrule
+0 & 0.001000000000000\\
+1 & 0.001027076898238\\
+259 & 0.504979253899985\\
+341 & 0.901403587971527\\
+430 & 0.989980242849862\\
+431 & 0.990242078656064\\
+500 & 0.998445739226367\\
+\bottomrule
+\end{tabular}
+\end{center}
+The 999 configurations may be understood as labeled copies of
+a comparison class of equal action. This is a constructed
+finite prior, not a count of gauge-inequivalent physical vacua.
+The result does not assert that the universe contains 431
+independent blocks or that the prior probability of
+electromagnetism is $1/1000$.
+
+\section{What the theorem cannot select}
+A local alignment interaction permitted by the gauge symmetry
+can modify the block action by $256\lambda\delta$. At
+$\delta=\delta_{\max}$ the relative action is therefore
+\begin{equation}
+s_\lambda=s(\delta_{\max})+256\lambda\delta_{\max}.
+\end{equation}
+The sign can reverse exactly at
+$\lambda_{\rm crit}=-s(\delta_{\max})/(256\delta_{\max})
+\simeq-0.040701641652279$ in this normalization. For a sufficiently
+negative coefficient the misaligned comparison class instead
+wins as the number of blocks increases. The coefficient must
+be determined by microscopic matching and full renormalization,
+not selected to guarantee the desired answer. If a continuous
+parameter prior assigns zero mass to an exactly aligned set,
+a finite everywhere-positive reweighting cannot create a
+positive atom there. One must use an alignment tolerance, a
+prior supported on the set or a justified limiting concentration
+procedure.
+
+I have therefore obtained a selection mechanism and established
+its exact quantitative burden. I have not obtained an explanation
+of cosmic calibration, the actual quantum ensemble, the required
+matching coefficient, the observed fermion hierarchy or any
+physical constant independent of input. The next physical task
+is to derive the full renormalized relative action from the
+microscopic relational dynamics and compute a physically
+specified measure on correlated dimensionless parameters.
+
+\section{Formal and computational verification}
+The source contains 25 checked theorem declarations. The formal
+proof uses the core Lean 4.19.0 distribution and
+does not depend on Mathlib. Running the checker accepts the
+source without errors, unproved placeholders or additional
+axioms declared in the source. The printed axiom reports use
+only the standard Lean foundations (propositional extensionality,
+quotient soundness and classical choice where required).
+The grid equality has no axiom dependencies. All literal
+integer comparisons use kernel reduction via \texttt{decide},
+not the native compiler-based decision procedure. The supplied
+proof concerns explicitly stated finite arithmetic propositions;
+the physical Gaussian derivation and continuum limitations are
+analytical and have not been fully formalized.
+
+The independent Python script enumerates momentum tuples,
+reconstructs the factors from rational physical inputs, checks
+the bracket and directly compares the full powered
+integers for 430 and 431. It completes 31 exact checks;
+decimal calculations are for display. The archive includes
+the source, both execution logs, results and a pinned Lean
+toolchain. Reproduction requires Lean 4.19.0 and Python 3.11
+or newer. From the extracted directory run
+\begin{verbatim}
+lean TFT_Calibration.lean
+python3 TFT_Calibration_Certificate.py
+\end{verbatim}
+The Lean checker and Python output are independent forms of
+evidence. Neither constitutes empirical validation.
+
+\begin{thebibliography}{9}
+\bibitem{ch4} K. Blaze, \emph{The dynamical selection of finite
+geometry}, This From That, Research Chapter 04 (2026).
+\bibitem{adams} F. C. Adams, \emph{The degree of fine-tuning in
+our universe -- and others}, Phys. Rep. 807, 1--111 (2019),
+\href{https://arxiv.org/abs/1902.03928}{arXiv:1902.03928}.
+\bibitem{openai} OpenAI, \emph{Mathematical research repository},
+\href{https://github.com/openai/math}{github.com/openai/math}.
+The distinction between raw research and formalized results
+informs the verification workflow here.
+\bibitem{lean} \emph{Theorem Proving in Lean 4},
+\href{https://lean-lang.org/theorem_proving_in_lean4/}
+{lean-lang.org/theorem\_proving\_in\_lean4}.
+\end{thebibliography}
+\end{document}

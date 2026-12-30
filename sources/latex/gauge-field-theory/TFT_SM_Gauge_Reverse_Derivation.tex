@@ -1,0 +1,536 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,graphicx,geometry}
+\geometry{margin=.82in}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ad}{\operatorname{Ad}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\id}{\mathbf{1}}
+\begin{document}
+\begin{center}
+{\small THIS FROM THAT \quad / \quad RESEARCH CHAPTER 02}\\[8pt]
+{\LARGE\bfseries The gauge-field inverse derivation}\\[5pt]
+{\large From the Standard Model to finite curvature, spectral geometry and $SU(4)$}\\[10pt]
+Keith Blaze \quad $\vert$ \quad December 2026
+\end{center}
+\begin{abstract}
+I reconstruct the equations of This From That from conventional gauge theory.
+The exact steps are representation theory, unitary parallel transport,
+endpoint curvature, twisted cochain identities and the fourth spectral
+moment. I compute Standard Model charges and anomaly constraints, embed
+the physical chiral multiplets in Pati--Salam, construct a symmetry-breaking
+benchmark, and match the gauge normalization of the spectral action.
+The accompanying certificate executes 84 exact symbolic or finite
+numerical checks. This is a reverse correspondence, not a proof of
+dynamical gauge selection or a quantum continuum limit.
+\end{abstract}
+
+\section{Source equations and conventions}
+I use the 2,720-row \emph{This From That Equation Register} as the
+source register, including A16-0067 to A16-0083, A18-0050 to A18-0052
+and H03-0386, H03-0388, H03-0397, H03-0398. Their original identifiers,
+equation numbers, exact text and normalized hashes appear in the JSON
+certificate. The supplied finite-curvature and positivity diagrams
+give UFT.131, UFT.183 and UFT.184; their orientation is translated
+below into a consistent transport convention. I preserve the original
+register and distinguish the new reverse-matching equations from it.
+
+The Standard Model local gauge algebra is
+\begin{equation}
+\mathfrak g_{\rm SM}=
+\underbrace{\mathfrak u(1)_Y}_{1} \oplus
+\underbrace{\mathfrak{su}(2)_L}_{3} \oplus
+\underbrace{\mathfrak{su}(3)_C}_{8}.
+\end{equation}
+$SU(1)$ is trivial and is not hypercharge. I use $Q=T_L^3+Y$;
+the hypercharge coupling is $g_Y$ and the grand-unified normalization
+is $g_1=\sqrt{5/3}\,g_Y$. Hermitian non-Abelian generators satisfy
+$\Tr T^aT^b=\delta^{ab}/2$ in the defining representation.
+The global product can be quotiented by a subgroup of its central
+$\mathbb Z_6$ kernel on the familiar matter fields; local equations
+alone do not determine the global form.
+
+\section{The matter representations}
+Per generation the all-left Weyl content (with optional sterile neutrino)
+is
+\begin{equation}
+\begin{aligned}
+Q&:(3,2)_{1/6},& u^c&:(\bar3,1)_{-2/3},&
+d^c&:(\bar3,1)_{1/3},\\
+L&:(1,2)_{-1/2},&e^c&:(1,1)_1,&\nu^c&:(1,1)_0.
+\end{aligned}
+\end{equation}
+The Higgs is $(1,2)_{1/2}$. The dimensions total $6+3+3+2+1+1=16$
+per generation, of which 15 are minimal SM Weyl states. Physical
+right-handed particle representations use conjugate colors and opposite
+hypercharges relative to $u^c,d^c,e^c,\nu^c$.
+
+For an explicit global representation, set $z=e^{i\theta}$ with integer
+charge $6Y$, $q\in SU(2)$ and $c\in SU(3)$. On physical chiral particles,
+\begin{equation}
+\boxed{\rho_{\rm SM}(z,q,c)=
+\operatorname{diag}\left(
+zc\otimes q,\ z^4c,\ z^{-2}c,\ z^{-3}q,\ z^{-6},\ 1
+\right).}
+\end{equation}
+The central element $(e^{i\pi/3},-I_2,e^{2\pi i/3}I_3)$ acts trivially.
+Its powers exhaust the kernel: invariance on $e_R$ gives $z^6=1$,
+on $u_R,d_R$ gives $c=z^2 I_3$, and on $L$ gives $q=z^3 I_2$.
+Thus the image group on this content is the $\mathbb Z_6$ quotient.
+The gauge fields and Higgs transform consistently with that kernel.
+
+The perturbative gauge anomalies cancel per generation:
+\begin{align}
+[SU(3)]^3 &: 2-1-1=0,\\
+[SU(3)]^2U(1)&: \tfrac12[2(1/6)-2/3+1/3]=0,\\
+[SU(2)]^2U(1)&:\tfrac12[3(1/6)-1/2]=0,\\
+[\mathrm{grav}]^2U(1)&:1-2+1-1+1=0,\\
+[U(1)]^3&:6(1/6)^3+3(-2/3)^3+3(1/3)^3+2(-1/2)^3+1=0.
+\end{align}
+The perturbative $SU(2)^3$ anomaly vanishes by pseudoreality and the
+global $SU(2)$ anomaly cancels because there are four left doublets
+per generation. These identities constrain the chosen matter
+representation, but do not select the Standard Model from every
+anomaly-free gauge theory.
+
+\section{Continuum gauge equations: A16-0069 to A16-0076}
+The Standard Model derivative on each representation $r$ is
+\begin{equation}
+\mathcal D_\mu^{(r)}=\partial_\mu+
+\underbrace{-i(g_Y Y_r B_\mu+g_2T_r^iW_\mu^i+
+g_3t_r^aG_\mu^a)}_{A_\mu^{(r)}} .
+\end{equation}
+Including the frame and spin connection gives H03-0386,
+$\mathcal D_\mu^{(r)}=\partial_\mu+\frac14\omega_{\mu ab}\gamma^{ab}
++A_\mu^{(r)}$. On gauge transform $\psi'=V\psi$,
+$\mathcal D'_\mu\psi'=V\mathcal D_\mu\psi$ implies
+\begin{equation}
+A_\mu'=VA_\mu V^{-1}-(\partial_\mu V)V^{-1}.
+\end{equation}
+The commutator on any smooth section gives
+\begin{equation}
+F_{\mu\nu}=[D_\mu,D_\nu]=\partial_\mu A_\nu-\partial_\nu A_\mu+
+[A_\mu,A_\nu],\quad F'_{\mu\nu}=VF_{\mu\nu}V^{-1}.
+\end{equation}
+These are A16-0069 (48), A16-0071 (49) and A16-0072 (50).
+For any simple sector write $A=-igA^a T^a$,
+$F=-igF^aT^a$. Then
+\begin{equation}
+F_{\mu\nu}^a=\partial_\mu A_\nu^a-\partial_\nu A_\mu^a+
+g f^{abc} A_\mu^b A_\nu^c.
+\end{equation}
+For the non-Abelian fundamental representation the Euclidean action is
+\begin{equation}
+-\frac{1}{2g^2}\int\sqrt g\,\Tr(F_{\mu\nu}F^{\mu\nu})\,\dd^4x
+=\frac14\int\sqrt g\,F_{\mu\nu}^aF^{a\mu\nu}\,\dd^4x.
+\end{equation}
+This reproduces A16-0075 (51). An Abelian generator of trace index
+one requires the corresponding factor $1/(4g^2)$ instead of $1/(2g^2)$.
+For general trace index $I_r$ use $-1/(4g^2 I_r)$.
+Since $\delta F_{\mu\nu}=D_\mu\delta A_\nu-D_\nu\delta A_\mu$,
+integration by parts and cyclicity give $D_\mu F^{\mu\nu}=0$
+in vacuum, A16-0076 (52). Matter supplies the gauge current by variation.
+The Jacobi identity of covariant derivatives proves
+$D_{[\lambda}F_{\mu\nu]}=0$.
+
+\section{From the connection to discrete transport}
+For edge $y\to x$ let
+\begin{equation}
+U_{xy}^{(r)}=\mathcal P\exp\left(-\int_y^x A_\mu^{(r)}\dd x^\mu\right),
+\quad U_{yx}=U_{xy}^\dagger .
+\end{equation}
+The parallel transport differential equation proves
+$U_{xy}'=V_xU_{xy}V_y^\dagger$.
+Then $\Delta_{xy}\psi=\psi_x-U_{xy}\psi_y$ transforms at $x$.
+On a smooth regular lattice of spacing $a$ with $y=x+a\hat\mu$,
+$U_{xy}=I+aA_\mu(x)+O(a^2)$, hence
+$\Delta_{xy}\psi=-aD_\mu\psi(x)+O(a^2)$.
+With undirected positive weights $w_{xy}=a^2$ in four dimensions,
+\begin{equation}
+\boxed{\underbrace{\tfrac12\sum_{x,y}w_{xy}\|\Delta_{xy}\psi\|^2}_{\text{UFT.183}}
+=\langle\psi,L_A\psi\rangle
+\ \longrightarrow\ \int\|D_\mu\psi\|^2\dd^4x .}
+\end{equation}
+Here $(L_A\psi)_x=\sum_yw_{xy}(\psi_x-U_{xy}\psi_y)$.
+The finite equality follows by expanding the squared norm and using
+$U_{yx}=U_{xy}^\dagger$. The limit uses a fixed smooth background
+and consistent quadrature, not unknowable mesh weights.
+
+H03-0388 gives the first-order fermionic operator
+\begin{equation}
+(\not{D}_K^{(r)})_{vw}=c_{vw}\gamma_v^ae_{a,vw}
+(S_{vw}\otimes\rho_r(U_{vw})).
+\end{equation}
+A consistent discretization, spin geometry and choice of chirality
+are needed to converge to a physical Dirac operator; the scalar
+Laplacian alone does not determine these.
+
+For a triangle, use the convention
+$C_{abc}=U_{ab}U_{bc}-U_{ac}$ and $W_a=U_{ab}U_{bc}U_{ca}$.
+This corresponds to UFT.131 and UFT.184 after orientation conversion.
+\begin{equation}
+\boxed{C_{abc}=(W_a-I)U_{ac},\quad
+\|C_{abc}\|_{\HS}^2=2(r-\Re\Tr W_a).}
+\end{equation}
+The proof uses unitarity and $\Tr[(I-W)^\dagger(I-W)]=2r-2\Re\Tr W$.
+This is exact. On a positively oriented square,
+$W=I\pm a^2 F_{\mu\nu}+O(a^3)$, depending on direction,
+so $\|I-W\|_{\HS}^2=a^4g^2I_r F_{\mu\nu}^aF_{\mu\nu}^a+O(a^5)$.
+Thus for one plaquette per $\mu<\nu$,
+\begin{equation}
+\boxed{S_{\rm YM,K}=\frac{1}{2g^2 I_r}\sum_p\|I-W_p\|_{\HS}^2
+\ \longrightarrow\ \frac14\int F_{\mu\nu}^a F_{\mu\nu}^a\dd^4x.}
+\end{equation}
+For $I_r=1/2$, the coefficient is $1/g^2$ or $2/g^2$
+multiplying $\Re\Tr(I-W)$. Equivalently, use weight two in the
+supplied UFT.184 convention $w_p/(2g^2)$, with only one orientation
+counted. The weights must be adjusted for other meshes or trace
+representations. This is a classical consistency statement; no
+interacting quantum continuum limit is implied.
+
+\section{The cochain reconstruction and spectral moment}
+On an ordered complex define
+\begin{equation}
+(d_{A,k}\omega)_{v_0\ldots v_{k+1}}=
+U_{v_0v_1}\omega_{v_1\ldots v_{k+1}}
++\sum_{j=1}^{k+1}(-1)^j\omega_{v_0\ldots\widehat v_j\ldots v_{k+1}}.
+\end{equation}
+All terms in $d_{A,k+1}d_{A,k}$ cancel except the two paths
+from $v_2$ to $v_0$. Therefore
+\begin{equation}
+(d_{A,k+1}d_{A,k}\omega)_{v_0\ldots v_{k+2}}
+=C_{v_0v_1v_2}\omega_{v_2\ldots v_{k+2}} .
+\end{equation}
+The tetrahedral relation follows by direct expansion:
+\begin{equation}
+U_{ab}C_{bcd}-C_{acd}+C_{abd}-C_{abc}U_{cd}=0 .
+\end{equation}
+It is the exact finite analogue of the Bianchi consistency law.
+
+For unweighted cochains and $B_k=d_{A,k}$, set $D_H=d_A+d_A^\dagger$.
+The diagonal blocks of $D_H^2$ are
+$B_{k-1}B_{k-1}^\dagger+B_k^\dagger B_k$; the second off-diagonals are
+$B_{k+1}B_k$ and their adjoints. Hence
+\begin{equation}
+\Tr D_H^4=2\sum_k\Tr[(B_k^\dagger B_k)^2]+4\sum_k\|B_{k+1}B_k\|_{\HS}^2.
+\end{equation}
+Two distinct $(k+1)$-simplices share at most one $k$-face, so each
+off-diagonal block of $B_kB_k^\dagger$ is zero or a signed unitary,
+while diagonal blocks equal $(k+2)I$. The first sum is connection
+independent. Subtracting the flat operator proves
+\begin{equation}
+\boxed{\Tr D_H^4-\Tr D_{H,0}^4=4\sum_k\|B_{k+1}B_k\|_{\HS}^2.}
+\end{equation}
+Similarly $\Tr D_H^2$ is connection independent, so the leading
+difference of heat spectral actions is
+\[2t^2\sum_k\|B_{k+1}B_k\|_{\HS}^2+O(t^3)\] at fixed finite carrier.
+This provides a positive spectral curvature term simultaneously
+for each gauge representation. The certificate checks the identity
+on two glued 4-simplices in each of $U(1)$, $SU(2)$, $SU(3)$, $SU(4)$,
+and on the full 16-component SM representation.
+
+\section{Feynman vertices and lattice current}
+Writing $f_{\mu\nu}^a=\partial_\mu A_\nu^a-\partial_\nu A_\mu^a$,
+the Lorentzian gauge Lagrangian expands as
+\begin{align}
+\mathcal L_{\rm YM}
+={}&-\tfrac14 f_{\mu\nu}^af^{a\mu\nu}
+-\tfrac g2 f^{abc}f_{\mu\nu}^a A^{b\mu}A^{c\nu}\\
+&-\tfrac{g^2}{4}f^{abc}f^{ade}
+ A_\mu^b A_\nu^c A^{d\mu}A^{e\nu}.
+\end{align}
+The quadratic inverse propagator, cubic vertex and quartic vertex
+follow by two, three and four variations. In particular the
+color-stripped cubic momentum tensor (all momenta incoming) is
+\begin{equation}
+V_{\mu\nu\rho}(p,q,r)=
+\eta_{\mu\nu}(p-q)_\rho+\eta_{\nu\rho}(q-r)_\mu+
+\eta_{\rho\mu}(r-p)_\nu.
+\end{equation}
+Its contraction is
+$p^\mu V_{\mu\nu\rho}=K_{\nu\rho}(r)-K_{\nu\rho}(q)$
+with $K_{\mu\nu}(p)=p^2\eta_{\mu\nu}-p_\mu p_\nu$ and $p+q+r=0$.
+The fermion kinetic term supplies
+$g\bar\psi\gamma^\mu T_r^a\psi A_\mu^a$ in the chosen convention.
+Abelian gauge self-interactions vanish at this classical order because
+$f^{abc}=0$. Non-Abelian gauge fixing and ghosts are needed for loop
+calculations. The previous chapter verified the scalar one-loop Ward
+identity; this chapter tests algebra, tree-level structure and finite
+curvature, not the full chiral Standard Model quantum path integral.
+
+The gauge-link variation in H03-0398 is
+\begin{equation}
+J_{e,A}^F=\left.\frac{\dd}{\dd s}\Gamma_{F,E}[U_e e^{sT_A}]\right|_{s=0}.
+\end{equation}
+Here the tangent generators are anti-Hermitian.
+For each oriented edge $e=(a,b)$ write
+$\delta S=\sum_e\langle J_e,X_e\rangle$ with $\delta U_e=U_e X_e$,
+and the invariant pairing $-\Re\Tr(J_e X_e)$.
+Local infinitesimal covariance gives
+$X_e=U_e^{-1}\epsilon_a U_e-\epsilon_b$, so gauge invariance (with
+matter on shell or its variations included) implies
+\begin{equation}
+\boxed{\sum_{e=(a,b)}\ad_{U_e}J_e-\sum_{e=(b,a)}J_e=0
+\quad\text{at every vertex }a.}
+\end{equation}
+The sums are understood over edges with the displayed endpoint
+and include the gauge and matter contributions. This is a discrete
+Noether identity. Gauge stationarity in the full link space gives
+$J_e^{\rm YM}+J_e^{F}+J_e^{H}=0$, the finite analogue of the
+sourced Yang--Mills equation.
+
+\section{Recovering the finite noncommutative algebra}
+A16-0079 records
+$\mathcal A_F=\mathbb C\oplus\mathbb H\oplus M_3(\mathbb C)$.
+Its units are $U(1)\times SU(2)\times U(3)$: unit quaternions
+give $SU(2)$ and the complex matrix block gives color.
+A convenient representation-specific unimodular restriction is
+$\det m=\lambda$, with $\lambda\in U(1),q\in SU(2),m\in U(3)$.
+Set $\lambda=z^3,m=zc$; then the physical representation is
+\begin{equation}
+\operatorname{diag}(m\otimes q,\lambda m,\bar\lambda m,
+\bar\lambda q,\bar\lambda^2,1).
+\end{equation}
+It is exactly the 16-dimensional representation above. This is
+a constructive lift of the known gauge representation; a full
+real spectral triple also requires a representation of the opposite
+algebra, charge conjugation $J$, grading and a compatible finite
+Dirac operator $D_F$.
+
+A16-0081 (54) introduces the fluctuated Dirac operator. In a
+real first-order spectral triple its usual form is
+\begin{equation}
+\mathcal D_A=D_M\otimes I+\gamma_5\otimes D_F+
+\mathbb A+\epsilon'J\mathbb A J^{-1},
+\qquad \mathbb A=\sum_i a_i[D,b_i].
+\end{equation}
+For the assumed finite representation, the vector parts of
+$\mathbb A$ are the connection and the scalar parts couple
+left and right internal states. Without the first-order condition
+the Pati--Salam construction needs extra fluctuation terms [2].
+The full finite real structure and chiral dynamics are not yet
+derived from $D_H$.
+
+For a closed four-dimensional spin geometry with internal curvature
+$\Omega_{\mu\nu}=-i\sum_jg_j F_{\mu\nu,j}^a T_j^a$, the gauge part of
+the spin heat coefficient is
+\begin{equation}
+a_4\big|_{\rm gauge}=-\frac{1}{24\pi^2}\int
+\Tr_F(\Omega_{\mu\nu}\Omega^{\mu\nu})\,\dd V .
+\end{equation}
+The trace here is only over the finite internal space after the
+four-dimensional spin trace. For positive spectral moment $f(0)$,
+matching the coefficient of each $F_j^2/4$ gives
+$f(0)g_j^2 I_j/(24\pi^2)=1/4$.
+The normalization traces per physical generation are
+\begin{align}
+I_Y=&\ 6(1/6)^2+3(2/3)^2+3(1/3)^2+2(1/2)^2+1=10/3,\\
+I_2=&\ (3+1)/2=2,\qquad I_3=(2+1+1)/2=2.
+\end{align}
+Any common generation or particle-antiparticle multiplicity cancels from
+the ratios. Thus a single universal kinetic trace gives
+\begin{equation}
+\boxed{\frac53g_Y^2=g_2^2=g_3^2,\qquad \sin^2\theta_W=\frac38}
+\end{equation}
+at the assumed spectral matching scale. Neither this equality at low energy
+nor the absolute value of a measured coupling follows from the finite
+trace alone. The relation is conditional on the common action coefficient,
+the input representation and absence of threshold-dependent corrections.
+
+\section{The Pati--Salam extension: $SU(4)$}
+A18-0050 records $\mathcal A_{\rm PS}=M_2(\mathbb H)\oplus M_4(\mathbb C)$.
+The quaternionic unitary group of $M_2(\mathbb H)$ is $Sp(2)$, not
+$SU(2)\times SU(2)$ without further restrictions. A grading with
+opposite signs on the quaternionic blocks forces commuting elements
+to be block diagonal, giving
+\begin{equation}
+\mathbb H_L\oplus\mathbb H_R\oplus M_4(\mathbb C).
+\end{equation}
+The corresponding unimodular gauge structure is locally
+$SU(2)_L\times SU(2)_R\times SU(4)_C$, A18-0051, of dimension
+$3+3+15=21$, A18-0052. One generation groups as $(4,2,1)_L$ and
+$(4,1,2)_R$, with dimension eight each, in color, left, right order.
+
+Define the normalized fifteenth color generator
+\begin{equation}
+T^{15}=\frac{\operatorname{diag}(1,1,1,-3)}{2\sqrt6},
+\qquad B-L=2\sqrt{\frac23}\,T^{15}.
+\end{equation}
+Then
+\begin{equation}
+\boxed{Y=T_R^3+\frac12(B-L),\qquad
+Q=T_L^3+T_R^3+\frac12(B-L).}
+\end{equation}
+For quarks $(B-L)/2=1/6$; for leptons it equals $-1/2$.
+For left-handed particles $T_R^3=0$; for the right doublet it is
+$\pm1/2$. This reproduces all Standard Model hypercharges, including
+the neutral right-handed neutrino, without independent assignment
+within the assumed PS multiplets. The $SU(4)$ cubic anomaly cancels
+between two left $4$ and two charge-conjugate right $\bar4$ copies;
+each $SU(2)$ has four doublets, so its global anomaly cancels.
+
+\paragraph{Exact inverse group embedding.}
+In terms of $\lambda=z^3,m=zc$, define
+\begin{equation}
+\boxed{
+(q_L,q_R,c_4)=
+\left(q,\ \operatorname{diag}(\lambda,\bar\lambda),\
+\operatorname{diag}(m,\bar\lambda)\right).
+}
+\end{equation}
+Both determinant conditions hold. Acting on $(4,2,1)_L+(4,1,2)_R$
+and reordering the physical particle components gives exactly
+$\rho_{\rm SM}(z,q,c)$. This constructs SM transport operators as
+restrictions of PS transport operators, edge by edge, and therefore
+also their Wilson loops, endpoint curvature, cochain differential
+and spectral moments in the restricted representation. The program
+checks the matrix equality on all 14 oriented independent edges
+and their reverses. The kernel in the particle action is the same
+$\mathbb Z_6$; the PS covering product itself has a common central
+$\mathbb Z_2$ acting trivially on these multiplets.
+
+The $SU(4)$ adjoint branches under color and $B-L$ as
+\begin{equation}
+15\longrightarrow 8_0\oplus1_0\oplus3_{4/3}\oplus\bar3_{-4/3}.
+\end{equation}
+Indeed, for the off-diagonal $E_{i4}$,
+$[B-L,E_{i4}]=(1/3-(-1))E_{i4}=(4/3)E_{i4}$.
+Under hypercharge the off-diagonal vector bosons have $Y=\pm2/3$.
+They are new gauge fields, not Standard Model gluons.
+
+\section{An explicit symmetry-breaking benchmark}
+To show how 21 generators may reduce to 12, I choose an illustrative
+scalar $\chi_R\sim(4,1,2)$ with vacuum
+$\langle\chi_R\rangle=(v_R/\sqrt2)e_4\otimes e_+$.
+It obeys $Y\langle\chi_R\rangle=0$ and is an $SU(3)_C$ and
+$SU(2)_L$ singlet. With $n=e_4\otimes e_+$ the real gauge mass Gram
+matrix is
+\begin{equation}
+(M^2)_{ab}=v_R^2 g_a g_b\Re[(T_a n)^\dagger(T_b n)].
+\end{equation}
+The symbolic rank is exactly nine. The eigenvalues are
+\begin{align}
+0 &: \text{12 generators},\\
+g_R^2v_R^2/4 &: \text{two charged right gauge generators},\\
+g_4^2v_R^2/4 &: \text{six real leptoquark generators},\\
+(g_R^2/4+3g_4^2/8)v_R^2 &: \text{one heavy neutral generator}.
+\end{align}
+This choice of breaking scalar is an illustrative classical benchmark,
+not a derivation of the full scalar representations of a particular
+noncommutative PS model. It does not by itself obtain the neutrino
+Majorana operator or all physical scalar masses.
+
+Matching the massless hypercharge gauge field in canonical kinetic
+normalization yields
+\begin{equation}
+\boxed{
+\frac1{g_Y^2}=\frac1{g_R^2}+\frac{2}{3g_4^2},\qquad
+g_3=g_4,\quad g_2=g_L .
+}
+\end{equation}
+To see the first relation, the massless field is
+$B=(g_Y/g_R)W_R^3+(g_Y/g_4)\sqrt{2/3}\,C^{15}$.
+Unit norm gives the stated equality, and its covariant derivative
+couples to $g_YY$. In grand-unified normalization,
+\begin{equation}
+\alpha_1^{-1}=\tfrac35\alpha_R^{-1}+\tfrac25\alpha_4^{-1}.
+\end{equation}
+The trace of any PS generator squared over physical chiral matter is
+two per generation: four weak doublets for each $SU(2)$ and four
+fundamentals for $SU(4)$. The spectral-action boundary with common
+normalization therefore gives $g_L=g_R=g_4$ at a chosen PS unification
+scale, but not an independently predicted scale or coupling.
+
+\section{Electroweak breaking and Higgs interactions}
+For $H=(0,(v+h)/\sqrt2)^T$, the gauge term $(D_\mu H)^\dagger D^\mu H$
+produces
+\begin{equation}
+\frac{(v+h)^2}{8}\{g_2^2[(W^1)^2+(W^2)^2]+(g_2W^3-g_YB)^2\}.
+\end{equation}
+Thus $m_W=g_2v/2$, $m_Z=v\sqrt{g_2^2+g_Y^2}/2$,
+$m_\gamma=0$ and
+$A_\gamma=\sin\theta_W W^3+\cos\theta_W B$,
+$Z=\cos\theta_W W^3-\sin\theta_W B$.
+The first and second derivatives with respect to $h$ generate
+the $hVV$ and $hhVV$ coupling terms. The Higgs potential
+$-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ yields
+$\mu^2=\lambda v^2$, $m_h^2=2\lambda v^2$ and cubic/quartic
+derivatives $6\lambda v,6\lambda$.
+The Yukawa monomials $QHu^c,QH^\dagger d^c,LH^\dagger e^c,LH\nu^c$
+have zero total hypercharge, with the appropriate weak contractions.
+A sterile Majorana term is gauge invariant. This reconstructs
+the sector-specific terms in A16-0083 (56), given the conventional
+field content and couplings.
+
+\section{Numerical reverse matching}
+At one loop, the gauge beta coefficients follow from
+\[b=-11 C_A/3+(2/3)\sum_{\rm Weyl}I_r+(1/3)\sum_{\rm complex\ scalars}I_r.\]
+Three generations and one Higgs doublet give
+\begin{equation}
+(b_Y,b_1,b_2,b_3)=(41/6,41/10,-19/6,-7).
+\end{equation}
+With the archived phenomenological inputs
+$\alpha_{\rm em}^{-1}=127.951$, $\sin^2\theta_W=0.23122$,
+$\alpha_s=0.1180$ at $M_Z=91.1876\,\mathrm{GeV}$,
+$\alpha_i^{-1}(\mu)=\alpha_i^{-1}(M_Z)-b_i\log(\mu/M_Z)/(2\pi)$.
+If I additionally impose left-right parity at the PS matching scale,
+then
+\begin{equation}
+\alpha_1^{-1}(M_{\rm PS})=\tfrac35\alpha_2^{-1}(M_{\rm PS})
++\tfrac25\alpha_3^{-1}(M_{\rm PS}).
+\end{equation}
+The exact one-loop linear solution is
+\begin{equation}
+\log\frac{M_{\rm PS}}{M_Z}=
+\frac{2\pi[\alpha_1^{-1}(M_Z)-\frac35\alpha_2^{-1}(M_Z)-
+\frac25\alpha_3^{-1}(M_Z)]}{b_1-\frac35 b_2-\frac25 b_3}.
+\end{equation}
+The result is $M_{\rm PS}=5.0775880435\times10^{13}\,\mathrm{GeV}$,
+$g_L=g_R=0.5392436674$, $g_4=0.5705318634$. These values are
+a conditional one-loop calibration, not experimental evidence for
+that scale. I have not included threshold corrections or evolution
+above the PS matching scale.
+
+\section{Finite numerical certificate}
+The same carrier $(6,14,16,9,2)$ in cochain-degree counts gives the
+following seeded results (curvature columns use unweighted cochains):
+\begin{center}
+\begin{tabular}{lrr}
+Representation & $\sum_k\|d_{k+1}d_k\|_{\HS}^2$ & $\Delta\Tr D_H^4$\\
+\hline
+$U(1)$ & 43.3910903593 & 173.5643614371\\
+$SU(2)$ & 15.2133360537 & 60.8533442148\\
+$SU(3)$ & 75.8550955899 & 303.4203823595\\
+$SU(4)$ & 122.9202501285 & 491.6810005139\\
+SM 16 & 827.6865311380 & 3310.7461245520
+\end{tabular}
+\end{center}
+The numbers are sample-specific and are not the values of physical
+couplings. All 84 checks pass, including generator completeness,
+trace indices, anomaly constraints, $SU(4)$ branching, the
+21-dimensional gauge mass matrix, numerical transport covariance,
+the discrete Bianchi identity and the spectral fourth moment.
+The most important reverse connection is the exact PS-to-SM
+restriction of the link matrices. The full spectral geometry,
+chiral regulator, quantum continuum, dynamical selection of the
+matter representation and independently determined couplings
+remain necessary for a forward derivation.
+
+\paragraph{Reproduction.}
+The accompanying Python source requires NumPy, SciPy and SymPy.
+Run it with the equation-register CSV path as its optional argument.
+The program produces a JSON certificate including the equation IDs
+and the numerical residuals. The seed is 20261229.
+
+\section*{References}
+[1] Particle Data Group, Grand Unified Theories, Review of Particle
+Physics (2024), Review 93.\par
+[2] A. H. Chamseddine, A. Connes and W. D. van Suijlekom,
+Beyond the Spectral Standard Model: Emergence of Pati--Salam
+Unification, arXiv:1304.8050.\par
+[3] K. G. Wilson, Confinement of Quarks, Phys. Rev. D
+\textbf{10}, 2445 (1974).\par
+[4] K. Blaze, \emph{This From That Equation Register},
+A16, A18, H03; supplied endpoint-curvature and gauge-positivity diagrams;
+\emph{The Physical Action}, TFT-FV-001, Dec. 29, 2026.
+\end{document}

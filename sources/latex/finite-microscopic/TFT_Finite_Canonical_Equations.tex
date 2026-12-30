@@ -1,0 +1,321 @@
+\documentclass[11pt,letterpaper]{article}
+\ifdefined\pdfmapfile\pdfmapfile{+cm.map}\pdfmapfile{+cmextra.map}\pdfmapfile{+symbols.map}\fi
+\usepackage[margin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,array,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}
+\definecolor{teal}{HTML}{16746F}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal}
+\pagestyle{fancy}
+\fancyhf{}\fancyhead[L]{\small\sffamily THIS FROM THAT}\fancyhead[R]{\small\sffamily Finite mathematical foundations}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}
+\newcommand{\A}{{\mathbb F_2^2}}\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\id}{\mathrm{id}}\newcommand{\gap}{\operatorname{gap}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\status}[1]{\textcolor{teal}{\textsf{\small #1}}}
+\renewcommand{\theequation}{FM.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\renewcommand{\labelitemi}{$\bullet$}
+\begin{document}
+\begin{center}
+{\color{teal}\sffamily\large FINITE MATHEMATICAL FOUNDATIONS}\par\vspace{9pt}
+{\color{navy}\bfseries\huge This From That}\par\vspace{7pt}
+{\Large Thirty-six canonical finite-model equations}\par\vspace{6pt}
+{\large Research specification and constructive proof series}\par
+December 30, 2026
+\end{center}
+\vspace{8pt}
+\hrule
+\textbf{Scope.} A finite, fixed tetrahedral geometry admits a genuinely finite gauge--fermion Hamiltonian with exact constraints. This specification unifies the existing CAL residual Klein-four sector, centered Hubbard term, and gauge-dressed hopping structure with the spectral-response proofs. It retains the projectivity twist. The canonical labels FM.01--FM.36 are new local specification labels; no historical CAL or UFT identifier is renumbered.
+
+\textbf{Important correction.} The earlier large neutral-electric example used an untwisted connection. The archived CAL geometry has nontrivial tetrahedral projectivity holonomy, so its twisted Gauss map has full rank $2N$ in the tested geometries. The corrected dimension is $4^N$ (not $4^{N+1}$); each length-five loop contributes one, not three, neutral fluxes. The neutral gap remains $5\kappa$. Repeated seams introduce 14 exceptional site--character pairs at $6\kappa$ in the 9,570-site construction. The full half-filled atomic excitation gap above the degenerate ground band is instead $\min(U,\kappa)$.
+
+\textbf{Status.} Definitions are explicit; exact claims have mathematical proofs plus the included Python certificates. The interacting lift is a finite benchmark with selectable fixed spin transporter (identity in the reproduced tree comparison), not a claim to have reconstructed the original physical spin connection. Physical calibration, geometry selection and the full interacting vacuum gap remain open. New Lean statements are supplied as a draft for the existing Lean 4.19/Mathlib environment; they have not been compiler-verified in this workspace.
+
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Largest benchmark & Value\\\midrule
+Dual sites / links & $9570 / 19140$\\
+Microscopic fermionic modes & $459360$\\
+Neutral pure-electric dimension & $4^{9570}$\\
+Full gauge-projected grand-canonical dimension & $2^{478500}$\\
+Neutral electric gap & $5\kappa$\\
+Half-filled atomic gap above ground band & $\min(U,\kappa)$\\\bottomrule
+\end{tabular}
+\end{center}
+\newpage
+\section{Geometry and topology (FM.01--04)}
+\status{Definitions and exact finite construction.}
+Use a closed tetrahedral complex $X$, dual sites $v\in\mathcal T$ and dual links between tetrahedra sharing a face. The ordered vertices of each tetrahedron are its local labels $0,1,2,3$.
+\begin{equation}
+X=(X_0,X_1,X_2,X_3),\quad
+\mathcal G=(\mathcal T,\mathcal E),\quad
+xy\in\mathcal E\iff |x\cap y|=3 .
+\end{equation}
+\begin{equation}
+\partial_{j-1}\partial_j=0 .
+\end{equation}
+The cellular boundary identity is topological; it does not itself impose a gauge gap or select a geometry. For oriented edge $x\to y$, $p_{xy}$ fixes the shared vertices and sends the missing vertex of $x$ to the missing vertex of $y$, expressed in their local labels.
+\begin{equation}
+p_{xy}\in S_4,\qquad p_{yx}=p_{xy}^{-1},\qquad
+p_\gamma=p_{v_{m-1}v_0}\cdots p_{v_0v_1}.
+\end{equation}
+Construct the regular 600-cell from the radius-two points $(\pm2,0,0,0)$ and permutations;\allowbreak{} the points $(\pm1,\pm1,\pm1,\pm1)$; and the even permutations of $(\pm\varphi,\pm1,\pm\varphi^{-1},0)$ with $\varphi^2=\varphi+1$. An edge has dot product $2\varphi$. Four-cliques are tetrahedra. Form a chain of $k$ copies by removing one tetrahedron on each side of each seam and identifying the boundary vertices; the two deleted tetrahedra in an intermediate block are disjoint.
+\begin{equation}
+N_k=598k+2,\quad L_k=2N_k,\quad
+C_5=708k+12\quad(k=1,2,4,8,16).
+\end{equation}
+Here $N=|\mathcal T|$, $L=|\mathcal E|$, and $C_5$ counts unoriented simple pentagons. Every tested graph has girth five and degree four. The certificate reconstructs every incidence exactly in $\mathbb Z[\varphi]$. There are $6(k-1)$ primal edges of valence eight and all other primal edges have valence five. The chosen gluing is not a dynamically selected geometry.
+\section{Microscopic state space (FM.05--08)}
+\status{Definitions.}
+The residual subgroup of $S_4$ consists of the identity and three double transpositions:
+\begin{equation}
+V_4=\{e,(01)(23),(02)(13),(03)(12)\}\cong\A.
+\end{equation}
+A tetrahedron carries 24 ordered flags, each with two fermion spin modes. Its one-particle carrier and Fock space are
+\begin{equation}
+W_x=\C[S_4]\otimes\C^2,\qquad
+\mathcal F_x=\bigwedge W_x,\qquad \dim W_x=48.
+\end{equation}
+Each oriented link carries a four-dimensional group register. Fix a single orientation per unoriented edge. The total fermionic modes are $M=48N$.
+\begin{equation}
+\mathcal H_{\rm kin}=\C[V_4^{\mathcal E}]\otimes
+\bigwedge\!\left(\bigoplus_x W_x\right),\qquad
+\dim \mathcal H_{\rm kin}=4^L2^M.
+\end{equation}
+Let $c_{xf s}$ be annihilation operators for flag $f$ and spin $s$. The exterior algebra implements fermionic signs.
+\begin{equation}
+\{c_i,c_j^\dagger\}=\delta_{ij},\quad
+\{c_i,c_j\}=0,\qquad \widehat n=\sum_i c_i^\dagger c_i,
+\quad\mathcal H^{(n)}=\ker(\widehat n-nI).
+\end{equation}
+\section{Gauge constraints (FM.09--13)}
+\status{Exact twisted structure.}
+Conjugation of the normal Klein-four subgroup by the projectivity specifies the finite connection. Link coordinates $h_{xy}\in\A$ are expressed in the target frame.
+\begin{equation}
+A_{xy} g=p_{xy}g p_{xy}^{-1},\qquad A_{yx}=A_{xy}^{-1}.
+\end{equation}
+Here and below addition in $\A$ is XOR. The twisted coboundary and link gauge transformation are
+\begin{equation}
+(\delta g)_{xy}=g_y+A_{xy}g_x,\qquad
+h_{xy}\longmapsto h_{xy}+(\delta g)_{xy}.
+\end{equation}
+A local gauge element acts by left translation $L(g_x)$ on flags (trivially on spin); its exterior lift is $\Gamma(L(g_x))$. Let $\mathsf T_{\delta g}$ translate the link coordinates.
+\begin{equation}
+\mathcal U_g=\mathsf T_{\delta g}\otimes
+\Gamma\!\left(\bigoplus_x L(g_x)\otimes I_2\right),\qquad
+\Pi=4^{-N}\sum_{g\in\A^N}\mathcal U_g.
+\end{equation}
+Thus $\Pi=\Pi^*=\Pi^2$ is the physical projector. In the Fourier link basis $\lambda_{xy}\in\A^*$, let $\mu_x$ be the local matter character. In characteristic two a minus sign is immaterial.
+\begin{equation}
+\mathcal H_{\rm phys}=\operatorname{im}\Pi,\qquad
+\delta^T\lambda+\mu=0 .
+\end{equation}
+For every tested graph the only parallel section in $\ker\delta$ is zero: transport each of the four root values along a spanning tree, then check all links. Consequently
+\begin{equation}
+\begin{aligned}
+\rank_{\mathbb F_2}\delta&=2N,\\
+\dim\mathcal H_{E,0}&=4^{L-N},\\
+\dim\mathcal H_{\rm phys}^{(n)}&=4^{L-N}\binom{48N}{n}.
+\end{aligned}
+\end{equation}
+The first dimension formula follows by rank-nullity on $\ker\delta^T$. For the second, the full-rank gauge action on link configurations is free, giving $4^{L-N}$ orbits; a physical vector in each orbit is uniquely determined by a fermionic vector at one representative. Thus the grand-canonical dimension is $4^{L-N}2^{48N}$, and $L=2N$ gives $2^{50N}$.
+\newpage
+\section{Finite Hamiltonian and interactions (FM.14--19)}
+\status{Exact atomic terms; defined covariant interacting lift.}
+Use energies $U,\kappa>0$ and real hopping coefficient $a$. In the link Fourier basis the electric energy counts nonzero link characters:
+\begin{equation}
+H_E\ket{\lambda}=\kappa|\supp\lambda|\ket{\lambda}.
+\end{equation}
+Here $\ket{}$ denotes the usual basis vector. At chemical potential zero the centered Hubbard energy, shifted by its atomic minimum, is
+\begin{equation}
+H_U=\frac U2\sum_{x,f}
+(n_{xf\uparrow}+n_{xf\downarrow}-1)^2.
+\end{equation}
+For a given link configuration, define a unitary transport on the full flag--spin carrier by
+\begin{equation}
+W_{xy}(h)=L(h_{xy})P(p_{xy})\otimes S_{xy},
+\qquad S_{xy}\in U(2),\quad S_{yx}=S_{xy}^* .
+\end{equation}
+$P(p)$ maps flag $f$ to $pf$. The benchmark takes $S_{xy}=I_2$; another explicitly specified transporter can be substituted. Reverse link coordinates obey $h_{yx}=A_{yx}h_{xy}$. This gives $W_{yx}=W_{xy}^*$. The finite number-conserving hopping operator is
+\begin{equation}
+T=\sum_{xy\in\mathcal E}\left(
+c_y^\dagger W_{xy}(\widehat h)c_x+
+c_x^\dagger W_{xy}(\widehat h)^*c_y\right),
+\quad T=T^* .
+\end{equation}
+Here $\widehat h$ denotes multiplication in the link-coordinate register. The benchmark Hamiltonian is now fully specified:
+\begin{equation}
+\boxed{H(a)=H_E+H_U+aT,\qquad
+H_{\rm phys}=H(a)\big|_{\operatorname{im}\Pi}.}
+\end{equation}
+A magnetic plaquette or geometric penalty is deliberately not added; its coefficient and physical identification are separate research problems. Covariance follows from $W(h+\delta g)=L(g_y)W(h)L(g_x)^{-1}$, with spin identities understood. Summing over the flags preserves $H_U$, and $H_E$ is invariant under link translations.
+\begin{equation}
+[H(a),\mathcal U_g]=0,\qquad
+[H(a),\Pi]=0,\qquad [H(a),\widehat n]=0.
+\end{equation}
+The Python certificate checks 36,864 exact flag covariance cases and inverse transport. This is a specified finite lift of the archived gauge-dressed hopping form, not proof that the full archived spin transporter is identity.
+\section{Dynamics (FM.20--22)}
+\status{Exact finite quantum dynamics.}
+\begin{equation}
+i\hbar\dot\psi=H_{\rm phys}\psi,\qquad
+\psi(t)=e^{-itH_{\rm phys}/\hbar}\psi(0).
+\end{equation}
+\begin{equation}
+E_0=\min\operatorname{spec}H_{\rm phys},\qquad
+K=H_{\rm phys}-E_0I\succeq0,\quad P_0=\mathbf1_{\{0\}}(K).
+\end{equation}
+$P_0$ projects onto the full lowest eigenspace, not necessarily a unique vacuum. The real variational action with fixed endpoint variations gives FM.20:
+\begin{equation}
+\delta\int dt\left[
+\frac{i\hbar}{2}(\langle\psi,\dot\psi\rangle-
+\langle\dot\psi,\psi\rangle)-\langle\psi,H_{\rm phys}\psi\rangle
+\right]=0.
+\end{equation}
+All operators are finite; no infinite-volume or representation limit is taken.
+\section{Spectral invariants (FM.23--26)}
+\status{Exact finite spectral reconstruction and electric certificate.}
+For nonzero $f\perp\operatorname{im}P_0$, use the spectral projectors of $K$:
+\begin{equation}
+\nu_f=\sum_{E>0}\|P_E f\|^2\delta_E,\qquad
+C_f(s)=\langle f,e^{-sK}f\rangle.
+\end{equation}
+The finite spectrum gives exact moments and a statewise edge:
+\begin{equation}
+m_j=\int E^{-j}\,d\nu_f(E),\quad
+m_{j+1}^2\le m_jm_{j+2},\quad
+\Delta_f=\lim_{j\to\infty}\frac{m_j}{m_{j+1}} .
+\end{equation}
+This moment-order limit is not a spatial continuum limit. Log-convexity follows by Cauchy--Schwarz, and factoring the smallest sampled energy proves the ratio limit. The smallest edge over a spanning family equals the global positive spectral edge.
+\begin{equation}
+\boxed{\Delta_{E,0}=5\kappa,\qquad
+\operatorname{mult}(5\kappa)=C_5.}
+\end{equation}
+Any nonzero twisted neutral support has no degree-one vertex, hence contains a cycle and at least five edges. On a pentagon the nontrivial projectivity is a transposition. Its dual action fixes precisely one nonzero character, so parallel transport gives one neutral flux. A support with exactly five edges must be a single pentagon; this proves both assertions. The certificate checks the fixed character on every pentagon in all five constructions. Two vertex-disjoint pentagons supply neutral fluxes with energies $5\kappa$ and $10\kappa$. Select their one-loop and two-loop states with equal weights as a normalized probe.
+\begin{equation}
+m_j=\tfrac12[(5\kappa)^{-j}+(10\kappa)^{-j}],\quad
+v=\frac{m_1m_5}{m_3^2}-1=\frac29,\qquad
+\mathcal D(1)=\frac2{35}.
+\end{equation}
+Using the existing TFT definitions $X=E^{-2}/(m_3/m_1)$, inverse-energy normalized weights give $X=4/3,1/3$ with weights $2/3,1/3$. The reciprocal response at $0,1,2$ is $1,28/15,55/21$, yielding the displayed midpoint defect and minimum three-point affine error $1/35$. This is a chosen probe, not a physical universal coefficient.
+\newpage
+\section{Thermodynamics (FM.27--30)}
+\status{Exact finite Gibbs ensemble; atomic trace and controlled enclosure.}
+\begin{equation}
+Z(\beta,a)=\Tr_{\rm phys}e^{-\beta H(a)},\qquad
+\rho_\beta=Z^{-1}e^{-\beta H_{\rm phys}},\quad
+\beta=(k_BT)^{-1}.
+\end{equation}
+For $a=0$ and zero chemical potential, set $u=e^{-\beta U/2}$. The untwisted identity trace on one cell is $A_0$; the trace of any nonidentity $V_4$ translation in the signed Fock basis is $B_0$:
+\begin{equation}
+\begin{aligned}
+A_0&=(2+2u)^{24},& B_0&=[2(1-u^2)]^{12},\\
+d_0&=(A_0+3B_0)/4,& d_\chi&=(A_0-B_0)/4\quad(\chi\ne0).
+\end{aligned}
+\end{equation}
+Each translation consists of 12 flag pairs; the signed trace per pair is $-2(1-u^2)$. All 12 signs cancel. Set $b=B_0/A_0=2^{-12}\tanh^{12}(\beta U/4)$, $r=(1-b)/(1+3b)$ and $z=e^{-\beta\kappa}$. Projection in the twisted character basis gives
+\begin{equation}
+Z(\beta,0)=d_0^N\sum_{\lambda\in(\A^*)^\mathcal E}
+z^{|\supp\lambda|}r^{|\supp(\delta^T\lambda)|}.
+\end{equation}
+The sum includes charged electric configurations compensated by matter. Finite character orthogonality transforms it exactly:
+\begin{equation}
+\begin{aligned}
+Z(\beta,0)&=d_0^N\left(\frac{1+3r}{4}\right)^N(1+3z)^L S,\\
+S&=\sum_{\sigma\in\A^N} b^{|\supp\sigma|}
+q^{|\{xy:\sigma_y\ne A_{xy}\sigma_x\}|},&
+q&=\frac{1-z}{1+3z}.
+\end{aligned}
+\end{equation}
+The corrected comparison is twisted, not the ordinary Potts equality test. For this triangle-free degree-four graph, put $t=3bq^4$, $w_2=b^2(3q^6+6q^7)$, $w_3=3b^3q^8(1+2q)^2$. Then
+\[
+N(t-t^2/2)\le\log S\le Nt+Lw_2+6Nw_3+
+\frac{N16^3(3b)^4}{1-48b}.
+\]
+Proof: each $j$-site nonzero support touches at most $4j$ links; hence $S\ge(1+t)^N$. Decompose into connected nonzero components and drop compatibility to bound $\log S$ by the sum of their weights. For supports of at most three sites the induced graph is a tree, so the twist can be gauged away and the enumerated weights are exact. There are $6N$ connected triples. All size-$j$ polymer weights are at most $(3b)^j$, and a spanning-tree DFS walk encodes at most $N16^{j-1}$ connected supports; sum the geometric tail using $48b<1$. No geometry-dependent equality of large cyclic polymers is assumed. At $\tanh(\beta U/4)=9/10$, $z=1/10$, the rational bounds for the largest geometry give $0.45474681\le\log S\le0.45482939$. These parameters are illustrative.
+\newpage
+\section{Microscopic-to-effective bridge (FM.31--36)}
+\status{Atomic results exact; hopping estimates conditional on stated parameters.}
+Half filling means $n=24N$. The atomic ground space has one fermion per flag and zero electric flux. The local character representation has trivial multiplicity $D_0$ and each nontrivial multiplicity $D_\chi$.
+\begin{equation}
+\begin{aligned}
+D_0&=(2^{24}+3\cdot2^{12})/4=4197376,\\
+D_\chi&=(2^{24}-2^{12})/4=4193280,\\
+\dim P_{\rm at}&=D_0^N,\\
+\boxed{g_{\rm at}}&=\boxed{\min(U,\kappa)}.
+\end{aligned}
+\end{equation}
+Proof of the final identity: at half filling, holes and doublons occur in equal numbers, so every positive Hubbard excitation costs at least $U$. A nonzero electric configuration costs at least $\kappa$. A single occupied link can be Gauss-compensated by local singly occupied spin states in the required nontrivial characters at both endpoints, since $D_\chi>0$; it attains $\kappa$. A hole--doublon pair on a single vertex admits a nonzero invariant orbit average (the unique hole prevents any nontrivial flag translation from stabilizing the configuration). It attains $U$ with zero electric flux. This proves the full atomic excitation gap above its highly degenerate ground band, which must not be confused with the neutral pure-electric gap.
+
+For the fully spin-up half-filled atomic ground vector, addition of a down-spin fermion to a flagged Fourier orbital has a doublon cost $U/2$. Let $d_x(\chi)$ be the minimum twisted electric support for a singleton nonzero charge at $x$.
+\begin{equation}
+E_{\rm add}(x,\chi)=U/2+\kappa d_x(\chi),\qquad
+d_x(0)=0,\quad d_x(\chi\ne0)\in\{5,6\}.
+\end{equation}
+A singleton support containing only a tree component is impossible (two leaves give two nonzero boundary charges). Thus any singleton support has at least five edges. At five edges it must be a pentagon containing the root; backward transport computes its possible nonzero root charges. For missing charges the certificate finds a six-edge witness from a neighboring rooted pentagon with one additional link transporting its charge. Therefore the missing charges cost exactly six, not merely at most six. The result is for these five tested geometries and selected addition modes, not universal for all gluing choices.
+\begin{center}
+\small
+\begin{tabular}{rrrrr}
+\toprule
+Blocks & Sites & Neutral loops & Singletons $5\kappa$ & Singletons $6\kappa$\\\midrule
+1&600&720&1800&0\\
+2&1198&1428&3594&0\\
+4&2394&2844&7180&2\\
+8&4786&5676&14352&6\\
+16&9570&11340&28696&14\\\bottomrule
+\end{tabular}
+\end{center}
+Each character occurs in six one-particle flag orbitals. The largest benchmark thus admits 57,420 trivial selected addition modes at $U/2$, 172,176 charged modes at $U/2+5\kappa$, and 84 at $U/2+6\kappa$. These are mutually orthogonal when constructed on the chosen reference vector.
+
+For fixed link coordinates, the single-particle hopping norm on a degree-four graph is at most four by the triangle and Cauchy--Schwarz inequalities; trace is zero, so on an $n$-fermion sector the norm is at most $4\min(n,48N-n)$. The bound survives projection. Let $B=96N$ at half filling and $g=g_{\rm at}$. Weyl's eigenvalue inequality gives isolation of the entire continued atomic band:
+\begin{equation}
+\|T\|\le B,\qquad
+g_{\rm band}(a)\ge g-2|a|B>0
+\quad\text{if } |a|/g<1/(192N).
+\end{equation}
+This does not establish a gap between the lowest two interacting eigenvalues inside that band. For $N=9570$ a sufficient coefficient ratio is $1/1837440$. It is a conservative global bound, not an optimized physical regime.
+
+Let $P=P_{\rm at}$, $Q=I-P$, and $Q_j$ project onto the unperturbed virtual subspace with a hole--doublon pair and $j$ nonzero electric links. The restriction of $T P$ can reach only $j=0,1$; the energy cost there is $U+j\kappa$. Moreover $PTP=0$. Consequently the second-order effective Hamiltonian at the atomic energy is exactly
+\begin{equation}
+\boxed{H_{\rm eff}^{(2)}=-a^2\sum_{e\in\mathcal E}
+P T_e\left(\frac{Q_0}{U}+\frac{Q_1}{U+\kappa}\right)T_e P .}
+\end{equation}
+Here $T_e$ is the contribution of link $e$ to FM.17. The first hop creates defects at the two endpoints; to restore every flag's single occupancy the second hop must use the same link, so cross-link terms vanish. The Fourier dependence of one hop changes just its own link character. This is a finite microscopic virtual-response derivation; it is not a scalar phenomenological exchange inserted into the model.
+
+For real $E$ near the atomic band, the exact Feshbach operator and explicit error bound are
+\begin{equation}
+\begin{aligned}
+F(E)&=PHP-PHQ(QHQ-E)^{-1}QHP,\\
+\|F(E)-H_{\rm eff}^{(2)}\|
+&\le |a|^2 B^2\frac{d}{g(g-d)},\\
+d&=|E|+|a|B<g .
+\end{aligned}
+\end{equation}
+Here $H=H(a)$ and the atomic ground energy is zero. The proof uses $QH(0)Q\ge gI$ and the resolvent identity. The Schur eigenvalue equation is $F(E)P\psi=EP\psi$ when $QHQ-E$ is invertible. This is directly compatible with the archived constructive Schur proof.
+
+Finally, finite observables and their calibration must be specified before any physical identification. For a normalized chosen physical state or Gibbs density $\rho$, a gauge-invariant observable $O$ and graph distance $d_{\mathcal G}$, define
+\begin{equation}
+\begin{aligned}
+\langle O\rangle_\rho&=\Tr(\rho O),\\
+O(t)&=e^{itH/\hbar}Oe^{-itH/\hbar},\\
+\ell(x,y)&=a_{\rm geom}\,d_{\mathcal G}(x,y).
+\end{aligned}
+\end{equation}
+The distance conversion is a proposed finite operational calibration, not a derived physical metric. The dimensionful constants $U,\kappa,a,a_{\rm geom}$ and transporter $S$ remain independent inputs unless determined by further microscopic equations or data. No continuum limit is required for FM.01--36.
+\section*{Research provenance and next theorem}
+\textbf{Preserved baseline.} The geometry/odd-mode packages establish the projectivity twist, exact $5\kappa$ singleton dressing on the regular 600-cell and its two-block connected sum, the centered Hubbard spin-polarized atomic construction, and a projected two-cell interacting comparison. The proof series supplies finite spectral distinction, affine and thermal certificates, and Schur estimates. The CAL.465--486 atomic trace is used with the twisted coboundary.
+\begin{itemize}
+\item \texttt{TFT\_CAL\_Gauge\_Dressed\_Odd\_Modes\_Reproducibility.zip}: exact geometry, residual charges and projected two-cell Hamiltonian. Original references: master manuscript chapters 24, 27, 28 and section 40.10.
+\item \texttt{TFT\_CAL\_Geometry\_Selection\_and\_Schur\_Reproducibility.zip}: geometric nonselection and controlled atomic-band Schur expansion.
+\item \texttt{TFT\_Proof\_Series\_Reproducibility.zip}: Volume I spectral distinction, Volume II spectral bounds, Volume III thermal and physical bridge conditions. The historical canonical equation records remain unchanged.
+\end{itemize}
+We reran the archived four-flag two-cell calculation at $U=\kappa=1$, $a=0.3$. The low addition pole is approximately $0.50292441781358$. The lowest Ritz value is $0.50429979312982$. The contact split is $0.07383327458401$. These are numerical comparisons, not interval-certified eigenvalues and not a result for the large system.
+
+\textbf{Next necessary calculation.} Compress FM.34 to actual local physical orbit bases and compute exact two-link and pentagon exchange matrices. Then test low-energy band splitting against projected numerical eigenpairs and seek a locality-sensitive bound rather than the global norm bound FM.33. Separately recover the original spin-connection transporter and compare all finite responses before assigning electromagnetic, weak or gravitational meaning. No new geometric term has been placed into the original action.
+
+\textbf{Verification scope.} The supplied Python sources check graph connectivity, incidence, exact twisted holonomy, flux witnesses, rank, exact rational thermal and spectral identities, flag covariance and local denominator bookkeeping. The proofs rely on those finite certificates and elementary finite-dimensional arguments, not on full matrix diagonalization at 9,570 sites. The supplied Lean draft covers numerical and simple algebraic sublemmas only; it must be checked in the user's Lean 4.19.0 setup. No claim is made that this finite model solves continuum Yang--Mills or reproduces the Standard Model.
+
+\end{document}

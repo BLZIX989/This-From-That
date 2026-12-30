@@ -1,0 +1,397 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.88in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype,xcolor,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{142C42}
+\definecolor{teal}{HTML}{087E82}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={Dynamical Metric Universality},pdfauthor={Keith Blaze}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{navy} THIS FROM THAT}
+\fancyhead[R]{\small\color{navy} DYNAMICAL METRIC UNIVERSALITY 001}
+\fancyfoot[L]{\small Keith Blaze | December 2026}
+\fancyfoot[R]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{.34em}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\D}{\mathcal D}
+\allowdisplaybreaks
+\begin{document}
+\thispagestyle{empty}
+\vspace*{.5in}
+{\large\sffamily\color{teal} THIS FROM THAT}\par
+\vspace{.2in}
+{\huge\bfseries\color{navy} Dynamical Metric Universality}\par
+\vspace{.12in}
+{\Large Quantum propagation, emergent relativity and the variational interface to gravitation}\par
+\vspace{.3in}
+{\large Keith Blaze}\par
+December 29, 2026
+\vspace{.3in}
+
+\noindent\textbf{Abstract.} We extend the earlier propagation-metric investigation by deriving an interacting gauge-invariant excitation dispersion in the full finite-lattice Yang--Mills Hilbert space. The magnetic coupling generates neighboring plaquette hopping through two electric-flux channels with exact rational weights. At second order the vacuum-subtracted propagation matrix is
+\[
+\boxed{K_{\mathrm{plaq}}=3I+
+\gamma^2\left(-\frac{11}{105}I-\frac{1}{21}\mathcal A\right)
++O_L(\gamma^4).}
+\]
+Here $\mathcal A$ joins plaquettes sharing an edge. The error is a spectral enclosure at fixed even spatial period, not a uniform operator expansion on the original Hilbert space. The quadratic squared-energy coefficient of the leading infinite-lattice symbol is $8\gamma^2/21$. No representation cutoff is required for this derivation. We then evaluate the exact relative-metric incompatibility and derive a weighted contraction criterion for the linearized one-loop velocity flow of a specified scalar, fermion and non-Abelian gauge theory, extending published perturbative coefficients. The unweighted functional can increase even when the common-speed line is attractive. A fixed positive weight vector determined by the interaction coefficients corrects this defect. The strong-coupling gauge-invariant excitation and the perturbative gauge-field velocity are distinct quantities: no matching between them or convergence of the original graph dynamics to the perturbative model is assumed. We establish the exact cosmological compatibility and geometric response identities that remain applicable once dynamical metric universality is proved.
+
+\vspace{.25in}
+\[
+\boxed{\frac{\dd V_{\rm rel}}{\dd s}\le-2\lambda_-(s)V_{\rm rel},
+\qquad \lambda_-\ge\frac{49pq}{13p+4q}.}
+\]
+The displayed inequality is derived for the linearized, isotropic, interacting one-loop comparison theory. The integrated contraction requirement, not a postulated common speed, identifies its precise sufficient condition for infrared convergence.
+
+\clearpage
+\section{The microscopic and metric interfaces}
+
+The previous investigation \cite{metric} reconstructed the directional response tensor on the degree-four periodic bipartite comparator. Its primitive translation coordinates give
+\begin{equation}
+Q=\frac{4I-\one\one^T}{8},\qquad
+C_{\rm s}=\gamma_{\rm s}^2 Q,\quad C_{\rm f}=\nu^2 Q.
+\end{equation}
+The scalar coefficient $\gamma_{\rm s}$ belongs to the oscillator interaction, and $\nu$ to the separate canonical anticommuting incidence carrier. The equality of these coefficients in the earlier factorization was not derived dynamically. A path-based oscillator provided another comparison, not a Yang--Mills field. The present $\gamma$ in the gauge calculation below is the dimensionless magnetic coupling, not the scalar propagation coefficient. Distinguishing the two prevents an accidental identification of unrelated parameters.
+
+If a translation-invariant excitation has a sufficiently smooth isolated spectral branch with rest angular frequency $\omega_A(0)$, the quadratic response is
+\begin{equation}
+C_A^{ij}=\frac12\partial_{k_i}\partial_{k_j}
+\omega_A^2(0).
+\end{equation}
+For a positive spatial quadratic form in a zero-shift common coordinate system, equality of $C_A$ for all species is equivalent to equality of the corresponding normalized quadratic characteristic forms. This is a statement about effective low-momentum propagation, not a microscopic finite-lattice light cone and not by itself a proof of Lorentz invariance at all momenta. For interacting spectral branches the extraction requires control of poles, residues and derivative remainders. The rest gap alone determines none of these spatial derivatives.
+
+The proposed research therefore contains two distinct calculations: a gauge-invariant dispersive excitation in the original lattice Hamiltonian, and a controlled comparison of coupled scalar, fermion and gauge velocities in a perturbative local field theory. The latter introduces a specified Yukawa and gauge coupling structure. It does not follow from the original graph-switch law.
+
+\section{Exact gauge-invariant electric sector}
+
+Use the Hamiltonian convention of the existing constructive Yang--Mills investigation \cite{su2,ks}, spatial lattice spacing $b$, and normalized fundamental character $\chi(U)=\tr_{1/2} U$ with $\chi(I)=2$. On the periodic cubic lattice $(\mathbb Z/L\mathbb Z)^3$ with even $L\ge6$, let $\mathsf P$ be its set of unoriented elementary plaquettes and $P_*=|\mathsf P|=3L^3$. The physical Hilbert space is the gauge-invariant subspace of normalized product-Haar $L^2(\SU^E)$. Dropping an additive constant, write
+\begin{align}
+H_{b,g}&=\kappa H(\gamma)+2\kappa\gamma P_* I,\\
+H(\gamma)&=T+\gamma V,\quad
+T=\sum_e(-\Delta_e),\quad
+V=-\sum_{p\in\mathsf P}\chi(U_p),\\
+\kappa&=\frac{g^2}{2b},\qquad \gamma=\frac4{g^4}.
+\end{align}
+The units in this convention have light-speed units absorbed into the energy scale; conversion of energy to angular frequency uses $\hbar$. In terms of the earlier parameter $S=8\pi^2/g^2$, $\gamma=S^2/(16\pi^4)$. This calculation is at small $\gamma$, namely strong bare coupling, not the weak-coupling continuum trajectory $\gamma\to\infty$.
+
+The compact group Laplacian on a link has eigenvalues $j(j+1)=n(n+2)/4$ for $n=2j$. It has compact resolvent on the finite product; the invariant subspace reduces both terms. The bounded character potential obeys $\|V\|\le M=2P_*$. Consequently $H(\gamma)$ is self-adjoint on the electric domain, bounded below and has compact resolvent, with no restriction on the representation labels.
+
+The vacuum at $\gamma=0$ is the constant function $|0\rangle=1$. For an elementary plaquette define
+\begin{equation}
+|p\rangle=\chi(U_p)|0\rangle,\qquad T|p\rangle=3|p\rangle.
+\end{equation}
+The Haar character orthogonality identity gives $\|p\|=1$ because the product of independent Haar links around a simple loop is Haar. Distinct plaquettes have a nonshared link, and integration over that link gives $\langle p|q\rangle=0$. A physical spin network with nontrivial link representations cannot have a vertex incident to just one such link, since a single nontrivial irreducible representation admits no invariant singlet there. Its nonzero-edge support must contain a cycle. On the stated torus every cycle has at least four edges and every nonzero link Casimir is at least $3/4$. Thus the first nonzero electric eigenvalue is three, and equality requires exactly four fundamental links forming an elementary square. The invariant at each bivalent vertex is unique. This proves that the entire eigenspace at three is exactly the plaquette span, of dimension $P_*$, while the constant is the unique zero-energy state. Since every electric eigenvalue is a multiple of $1/4$, the separation of either eigenspace from its complement is at least $\delta=1/4$.
+
+A useful parity arises from the center of $\SU$. On an even torus multiply link $(x,i)$ by $(-1)^{\sum_{j<i}x_j}I$. This is a unitary change of variables on product Haar measure and commutes with gauge projection and $T$. Around every elementary plaquette the product of signs is $-1$, hence $V\mapsto-V$. The vacuum is even and all one-plaquette states are odd. If $P$ projects onto either of these electric eigenspaces, $PVP=0$. In particular every perturbative contribution with an odd total number of magnetic insertions between these states vanishes.
+
+\section{Virtual exchange with full representation control}
+
+For $P$ the projection onto the plaquette eigenspace put $Q_P=I-P$. The second-order matrix at electric energy three is
+\begin{equation}
+K_2=PVQ_P(3-Q_PTQ_P)^{-1}Q_PVP.
+\end{equation}
+Its off-diagonal matrix entries can be computed exactly. Each fundamental character multiplication changes the parity of all four link representation integers along its plaquette. If a two-step path from $|p\rangle$ to $|q\rangle$ with $p\ne q$ uses plaquettes $r,s$, the mod-two sum of the four plaquette boundaries must vanish. A nonempty collection of at most four distinct plaquettes cannot have zero mod-two boundary: pick one face and its four edges, each of which requires a different additional face because two distinct elementary squares share at most one edge. Hence the only two-step paths use $p$ and $q$, in either order.
+
+The first intermediate state is the vacuum, contributing $1/(3-0)=1/3$. The other is the product $\chi(U_p)\chi(U_q)$. If the two plaquettes share no link, all eight fundamental link labels are unchanged and the intermediate electric energy is six; its contribution $1/(3-6)$ cancels the vacuum path. This is cancellation of a disconnected virtual contribution, not insertion of a desired locality property.
+
+For edge-sharing plaquettes, choose orientations so the common group variable $U$ is traversed with opposite signs. If $A$ and $B$ denote the remaining paths, Haar orthogonality gives
+\begin{equation}
+\int_{\SU}\chi(AU)\chi(U^{-1}B)\dd U
+=\frac12\chi(AB).
+\end{equation}
+The right side is the common-link spin-zero projection. Its squared norm is $1/4$ because the six-edge loop $AB$ is a normalized character state. The product before projection has squared norm one: condition on the shared link and integrate the independent complementary paths. Hence the other projection, onto shared-link spin one, has squared norm $3/4$. There are no further shared-link representations because the product of two fundamental matrix functions decomposes in spin zero and spin one. On the six remaining links the fundamental Casimir sum is $9/2$. The two electric energies and weights are therefore
+\begin{equation}
+E_{j=0}=\frac92,\quad E_{j=1}=\frac{13}2,\qquad
+w_0=\frac14,\quad w_1=\frac34.
+\end{equation}
+Substituting the vacuum channel and both electric-flux channels yields
+\begin{align}
+(K_2)_{qp}
+&=\frac13+\frac{1/4}{3-9/2}+\frac{3/4}{3-13/2}\\
+&=-\frac1{21}.
+\end{align}
+Thus genuine gauge dynamics moves a fundamental plaquette excitation to an edge-sharing plaquette at second order. The coupling is produced by the magnetic interaction and the electric Casimir, not by assigning a velocity.
+
+To compute the diagonal, magnetic multiplication by the same plaquette gives $\chi^2=1+\chi_1$, with the latter an adjoint loop of four links and electric energy eight. Its second-order term is $1/3-1/5=2/15$. The vacuum second-order shift is $-P_*/3$, since each normalized plaquette contributes $-1/3$. After subtracting this shift, the same plaquette contributes $7/15$ to the excitation gap. Each of the 12 neighboring plaquettes contributes the connected term $-1/21$; all others cancel. A plaquette has exactly 12 distinct neighbors because it has four links, each incident to three other faces. Therefore the gap matrix coefficient is
+\begin{equation}
+\boxed{K_{2,\mathrm{gap}}=-\frac{11}{105}I-\frac{1}{21}\mathcal A,}
+\end{equation}
+where $\mathcal A$ is adjacency by a shared lattice link. In particular the correction to the bottom of the band at zero momentum is $-71/105$. These identities contain no truncation error in the representation space at this order: every intermediary belongs to the exact spin channels listed above. Higher representation states remain in the full resolvent, and are controlled below by its norm rather than omitted.
+
+\section{Finite-volume Schur remainder}
+
+Let $E_*$ denote either zero or three, let $P$ be its electric eigenspace, $Q_P=I-P$, and $\epsilon=|\gamma|M\le\delta/4$. Form ordering $T-\epsilon I\le H\le T+\epsilon I$ gives the full spectral clusters in $[E_*-\epsilon,E_*+\epsilon]$, with unchanged multiplicity. For any eigenvalue $z$ in such a cluster, the complement is invertible and the projected eigenproblem is exactly
+\begin{equation}
+\left[E_*P+\gamma^2PVQ_P(z-Q_PHQ_P)^{-1}Q_PVP\right]u=zu.
+\end{equation}
+This identity is on the finite-dimensional eigenspace, after eliminating the full infinite-dimensional complement. The distance of $z$ from the complementary spectrum is at least $\delta-2\epsilon\ge\delta/2$. It follows from the eigenproblem that $|z-E_*|\le 2\gamma^2M^2/\delta$.
+
+Write $R_0(z)=(z-Q_PTQ_P)^{-1}$. The exact Neumann series for the complementary interacting resolvent converges because $\|\gamma Q_PVQ_PR_0\|\le1/3$. Under the center parity the external space has a fixed sign, so the terms with an odd number of interior insertions vanish between the two external magnetic vertices. Thus at least two interior insertions are needed for the difference between the interacting and free resolvents at the same $z$. The corresponding self-energy difference is bounded by
+\begin{equation}
+\gamma^4 M^4\frac{(4/(3\delta))^3}{1-1/9}
+=\frac83\frac{\gamma^4M^4}{\delta^3}.
+\end{equation}
+The difference between $R_0(z)$ and $R_0(E_*)$ is bounded by $|z-E_*|/[\delta(\delta-\epsilon)]$, using the resolvent identity. After multiplying by the external $\gamma^2 M^2$, this gives another bound of $(8/3)\gamma^4M^4/\delta^3$. In particular the error of the effective Hermitian matrix relative to $E_*P+\gamma^2 K_2$ is at most
+\begin{equation}
+\mathcal R=6\gamma^4M^4/\delta^3.
+\end{equation}
+Each ordered eigenvalue in the cluster differs from the corresponding ordered eigenvalue of the second-order matrix by at most $\mathcal R$. To see ordering, for real $z$ in the isolated cluster interval the effective matrix minus $zP$ is strictly decreasing in the quadratic form order: its derivative is $-P-\gamma^2PVQ_P(z-Q_PHQ_P)^{-2}Q_PVP$. Its ordered eigenvalues each have a unique zero, counting multiplicities; min--max at each zero supplies the bound. This applies in every momentum fiber, since translations commute with all operators used. Subtracting the independently enclosed vacuum energy doubles the error, so each gap in the cluster lies within $2\mathcal R$ of its second-order expression.
+
+The condition $\epsilon\le\delta/4$ deteriorates with $L$, and the error grows with $M^4$. The rational certificate is exact at fixed volume for the full representation space but is not a uniform linked-cluster estimate. In particular it does not justify an all-volume dispersion derivative or the continuum mass gap. This explicitly preserves the distinction between the $J\to\infty$ representation problem and the $L\to\infty$, $b\to0$ limits.
+
+\section{Momentum-resolved gauge propagation}
+
+Label a face by the axis $a$ normal to it and use its geometric center to define Fourier phases. The dimensionless lattice momentum is $q=bk$ where $k$ is physical wave vector in the stated cubic coordinates. At finite $L$ it takes discrete values in $2\pi\mathbb Z^3/L$. Within the one-plaquette span the $3\times3$ adjacency symbol is
+\begin{align}
+\mathcal A_{aa}(q)&=2\sum_{j\ne a}\cos q_j,\\
+\mathcal A_{ab}(q)&=4\cos(q_a/2)\cos(q_b/2),\quad a\ne b .
+\end{align}
+For parallel faces sharing a link the center shifts by a unit vector within the plane; for different normal axes it shifts by one of four half-unit combinations along those axes. These counts derive the symbol without a continuum embedding beyond the specified cubic lattice.
+
+At zero momentum $\mathcal A(0)=4\one\one^T$ and its eigenvalues are $12,0,0$. The normalized eigenvector of 12 is $\one/\sqrt3$. There is no term linear in $q$, because the centered symbol is even under sign reversal of each coordinate. For an isolated top eigenvalue its quadratic change is the expectation of the quadratic matrix in this vector, with no contribution from eigenvector mixing until fourth order:
+\begin{equation}
+\lambda_{\max}(\mathcal A(q))=12-\frac43|q|^2+O(|q|^4).
+\end{equation}
+Indeed, the sum of the diagonal quadratic coefficients is $-2|q|^2$ and the sum of the off-diagonal coefficients is also $-2|q|^2$; dividing by three gives the displayed result.
+
+Since hopping has negative sign, the top adjacency branch gives the lowest one-plaquette excitation band. To second order its vacuum-subtracted dimensionless energy is
+\begin{equation}
+\mathcal E_{\mathrm{g},(2)}(q)=
+3-\frac{71}{105}\gamma^2+
+\frac4{63}\gamma^2|q|^2+O(\gamma^2|q|^4).
+\end{equation}
+Consequently its squared energy has leading quadratic coefficient
+\begin{equation}
+\boxed{\mathcal E_{\mathrm{g},(2)}^2(q)=
+\mathcal E_{\mathrm{g},(2)}^2(0)+
+\frac8{21}\gamma^2|q|^2+
+O(\gamma^4|q|^2+\gamma^2|q|^4).}
+\end{equation}
+The physical leading tensor inferred from this second-order symbol is
+\begin{equation}
+C_{\rm g,(2)}^{ij}=
+\frac8{21}\left(\frac{\kappa b}{\hbar}\right)^2\gamma^2\delta^{ij}
+\quad\text{to leading order in }\gamma .
+\end{equation}
+The energy scale $\kappa$ and spatial scale $b$ carry the units; an actual physical calibration is separate. The smooth symbol defines the exact curvature of the second-order coefficient as a function of continuous momentum. The fixed-volume spectral error does not control derivatives of the full band as $L\to\infty$; this is why no all-orders physical tensor is claimed from the formula.
+
+There is a direct gauge-invariant probe of this spectral cluster. Let $O_{a,q}$ be the normalized translation Fourier sum of fundamental Wilson plaquette characters of orientation $a$, centered in the vacuum when $q=0$. At $\gamma=0$, the three vectors $O_{a,q}|0\rangle$ span the entire one-plaquette momentum fiber. The separated spectral cluster projection and vacuum depend continuously on sufficiently small $\gamma$ by the resolvent contour formula. Hence the three projected probe vectors remain spanning at fixed $L$ for sufficiently small coupling. The positive spectral response of these operators detects the isolated cluster, including the bottom orientation branch. This ties the result to gauge-invariant response rather than to a gauge-fixed elementary field. The energy-gap proof and the spectral-measure positivity in the earlier constructive program are consistent with this calculation, but are not substitutes for its momentum dependence.
+
+A finite-volume benchmark independently verifies the nonzero dispersion. On $L=6$, at $q=(\pi/3,0,0)$ the adjacency matrix eigenvalues are $-1$ and $(11\pm\sqrt{105})/2$. The actual difference between the lowest energies in the $q$ and zero-momentum clusters therefore equals
+\begin{equation}
+\gamma^2\frac{13-\sqrt{105}}{42}+r,\qquad |r|\le2\mathcal R.
+\end{equation}
+The coefficient is enclosed by
+\begin{align*}
+0.065548791286676228970927650463784476,\\
+0.065548791286676228970927650463784477.
+\end{align*}
+For the deliberately very small test coupling $\gamma=10^{-18}$, $M=1296$, the normalized remainder $2\mathcal R/\gamma^2$ is at most $0.000000000000000000002166612408926208$. Hence the actual normalized energy increment $[\mathcal E(q)-\mathcal E(0)]/\gamma^2$ is in
+\begin{equation}
+[0.065548791286676,\ 0.065548791286677].
+\end{equation}
+This enclosure uses exact rational arithmetic and square-root bisection, not subtraction of two nearly equal floating-point eigenvalues. It certifies a genuine finite-lattice interacting excitation dispersion. The very small coupling is chosen solely to make the conservative finite-volume bound numerically discriminating, not as a physical calibration.
+
+\section{Exact relative-metric incompatibility}
+
+For symmetric positive definite response forms $A=C_A$ and $B=C_B$, define
+\begin{equation}
+S_{AB}=A^{-1}B,\qquad
+R_{AB}=A^{-1/2}BA^{-1/2},\qquad
+\D_{AB}=\tr[(\log R_{AB})^2].
+\end{equation}
+The relative matrix $S_{AB}$ is similar to $R_{AB}>0$, so its eigenvalues are real positive. Under any common invertible change of spatial coordinates the pair transforms by congruence and the relative matrix by similarity; a common clock rescaling multiplies both by the same positive scalar and cancels from the relative matrix. It follows that $\D_{AB}=\sum_i\log^2 r_i$ is invariant under both transformations. It vanishes precisely when all $r_i=1$, equivalently $R_{AB}=I$ and $A=B$. The sum over all three pairs is therefore zero if and only if all tensors coincide.
+
+For differentiable positive forms the trace derivative, including the noncommutative case, is
+\begin{equation}
+\frac{\dd\D_{AB}}{\dd s}
+=2\tr\left[\log S_{AB}\left(B^{-1}\dot B-A^{-1}\dot A\right)\right].
+\end{equation}
+Here the dot denotes the infrared flow parameter derivative only in this section. For proof, the trace derivative of an analytic matrix function $f$ is $\tr[f'(S)\dot S]$, as follows by differentiating its resolvent contour integral and using cyclicity of the trace. Apply $f(z)=(\log z)^2$ on a region containing the positive spectrum. Substituting $\dot S=A^{-1}\dot B-A^{-1}\dot A S$ and commuting $\log S$ with $S$ under the trace proves the formula. There is no automatic sign. It depends on the microscopic beta functions.
+
+The earlier weighted incidence example gives relative eigenvalues $1,1,8/5$ and hence $\D_{\rm sf}=\log^2(8/5)$, exactly. The present gauge tensor is instead cubic-isotropic in its own translation coordinates. If, as an additional comparison, the primitive translation labels of the earlier bipartite scalar comparator are identified with the cubic gauge axes, the relative eigenvalues of $C_{\rm s}^{-1} C_{\rm g,(2)}$ are proportional to $8,2,2$. No multiplicative choice of the gauge or scalar coefficient makes all three equal. Minimizing over a positive multiplier $r$ gives
+\begin{align}
+\min_{r>0}\{\log^2(8r)+2\log^2(2r)\}
+&=\frac83\log^2 2,\\
+1.281208037115203799112273403537773257
+&\le\frac83\log^2 2\nonumber\\
+&\le1.281208037115203799112273403537773258.
+\end{align}
+The minimum is at $r=2^{-5/3}$. This comparison assumes that particular common coordinate identification, not a dynamically established mapping between the two lattices. A different physical embedding would need its own joint coordinate reconstruction. In particular the result is not an observable anisotropy of an already selected universe.
+
+Intersector interaction itself is not a sufficient general hypothesis. As an exact microscopic counterexample, take two independently hopping massive particle species on a periodic graph, one with bosonic and one with fermionic creation operators; add the positive local interaction $\lambda\sum_x n_{\rm s}(x)n_{\rm f}(x)$, $\lambda>0$. Both number operators are conserved. In each sector with a single excitation of one species and zero particles of the other, the interaction vanishes identically. The interaction acts nontrivially on two-species states but each one-particle dispersion is exactly its independent bare dispersion. Distinct positive hopping coefficients thus give distinct quadratic squared-energy tensors for every $\lambda>0$. The example is a microscopic number-conserving lattice model, not a relativistic scalar or spinor field theory. It proves that neither bounded-range interactions and unitary evolution alone nor nonzero interactions between species enforce a common quadratic propagation form.
+
+\section{A derived interacting infrared comparison}
+
+To test a concrete mechanism, use a separate, specified perturbative local theory in three spatial dimensions with rotationally invariant but independently normalized limiting speeds $c_{\rm s},c_{\rm f},c_{\rm g}$. Let $\phi$ be one real gauge-singlet scalar, $\psi$ one Dirac fermion in the fundamental doublet of $\SU$, and $A_\mu$ its gauge field. With canonical temporal kinetic terms, take scalar kinetic form $(\partial_t\phi)^2-c_{\rm s}^2|\nabla\phi|^2$, fermionic kinetic form $i\bar\psi(\gamma^0D_0-c_{\rm f}\boldsymbol\gamma\cdot\mathbf D)\psi$, gauge electric and magnetic coefficients defining speed $c_{\rm g}$, and interaction $-y\phi\bar\psi\psi$. Here $y$ is a Yukawa coupling and $g_R$ the perturbative gauge coupling. A scalar quartic interaction may be included for renormalization; it makes no one-loop momentum-dependent scalar two-point correction. Use the massless perturbative running regime, not the strong-coupling lattice expansion just calculated.
+
+The one-loop speed beta functions for Yukawa and gauge interactions in this normalization have been evaluated by Anber and Donoghue \cite[eqs.~(18), (38)]{ad}. We use their one-loop diagrammatic results, with $d_R=2$ multiplying the scalar fermion-loop contribution, $T_F=1/2$, $C_F=3/4$ for the fundamental doublet. The group factors follow from $t^a=\sigma^a/2$, $\tr(t^a t^b)=\delta^{ab}/2$ and $\sum_a t^at^a=3I/4$. Since the scalar is gauge neutral, the Yukawa and gauge corrections add for the fermion at one loop; the scalar fermion self-energy loop has two internal doublet components. This is a linearization and stability calculation using the cited one-loop self-energies, not a new nonperturbative derivation of those diagrams. The full one-loop speed functions in this example are
+\begin{align}
+\beta(c_{\rm s})&=
+\frac{2y^2(c_{\rm s}^2-c_{\rm f}^2)}
+{8\pi^2c_{\rm s}c_{\rm f}^3},\\
+\beta(c_{\rm f})&=
+\frac{y^2(c_{\rm f}-c_{\rm s})}{6\pi^2c_{\rm s}(c_{\rm f}+c_{\rm s})^2}
++\frac{8 C_F g_R^2}{48\pi^2}
+\frac{(c_{\rm f}-c_{\rm g})(4c_{\rm f}^2+3c_{\rm f}c_{\rm g}+c_{\rm g}^2)}
+{c_{\rm g}(c_{\rm f}+c_{\rm g})^2},\\
+\beta(c_{\rm g})&=
+\frac{4T_Fg_R^2}{48\pi^2}
+\frac{c_{\rm g}^2-c_{\rm f}^2}{c_{\rm f}c_{\rm g}} .
+\end{align}
+They use $\beta=\mu\dd/\dd\mu$. In particular each velocity beta function vanishes at a common speed, as required by the Lorentz symmetry of the equal-speed continuum comparison Lagrangian in this regularization. The gauge coefficient is the perturbative gauge kinetic velocity, not the observable glueball dispersion of the strong-coupling calculation. No result here identifies the two without an additional controlled matching.
+
+Choose the common reference speed to be one and put $c_i=1+x_i$. With infrared parameter $s=\log(\mu_0/\mu)$, the sign of the beta functions reverses. Define nonnegative quantities
+\begin{equation}
+p(s)=\frac{y(s)^2}{24\pi^2},\qquad
+q(s)=\frac{g_R(s)^2}{12\pi^2}.
+\end{equation}
+Expanding each denominator about equal velocities gives
+\begin{equation}
+\frac{\dd}{\dd s}
+\begin{pmatrix}x_{\rm s}\\x_{\rm f}\\x_{\rm g}\end{pmatrix}
+=-J
+\begin{pmatrix}x_{\rm s}\\x_{\rm f}\\x_{\rm g}\end{pmatrix}
++O(|x|^2),\qquad
+J=\begin{pmatrix}
+12p&-12p&0\\
+-p&p+3q&-3q\\
+0&-q&q
+\end{pmatrix}.
+\end{equation}
+The expression is at leading one-loop order; higher-loop terms are not included in the $O(|x|^2)$ notation and may also modify the linear coefficients. In particular no estimate is obtained in the anisotropic tensor directions. Define differences $u=x_{\rm s}-x_{\rm f}$, $v=x_{\rm g}-x_{\rm f}$. The common shift is a zero direction; the linear differential system on independent differences is
+\begin{equation}
+\binom{u'}{v'}=-M_{\rm rel}\binom uv,\qquad
+M_{\rm rel}=\begin{pmatrix}13p&3q\\p&4q\end{pmatrix}.
+\end{equation}
+The trace and determinant are $13p+4q$ and $49pq$ respectively. Its two eigenvalues are
+\begin{equation}
+\lambda_{\pm}=
+\frac{13p+4q\pm\sqrt{(13p+4q)^2-196pq}}2 .
+\end{equation}
+The discriminant is $(13p-4q)^2+12pq\ge0$. Both eigenvalues are positive if $p,q>0$, and one vanishes if either link in the interaction network is absent. This proves that, within the linearized one-loop system at fixed positive couplings, the common-speed line is attractive in the two independent isotropic discrepancy directions. The unequal coefficients come from actual interaction strengths and multiplicities of the chosen perturbative theory.
+
+
+The full one-loop velocity equations above also have an elementary nonlinear sign property, independently of the linear approximation. In infrared time they can be written as
+\begin{equation}
+c_i'=\sum_{j\sim i}a_{ij}(c,y,g_R)(c_j-c_i),
+\qquad a_{ij}\ge0 ,
+\end{equation}
+on the scalar--fermion--gauge chain, where each coefficient is strictly positive on its link for positive speeds and nonzero corresponding coupling. This follows by factoring $c_{\rm s}^2-c_{\rm f}^2$ and $c_{\rm g}^2-c_{\rm f}^2$ and inspecting the remaining positive factors. At a maximum speed the derivative is nonpositive, at a minimum nonnegative. The positive interval between the initial minimum and maximum speeds is therefore forward invariant, as follows also by applying the upper right derivative to the maximum of the three differentiable functions.
+
+There is a quantitative comparison for the nonlinear one-loop equations under a uniform interaction hypothesis. Suppose throughout an infrared interval all four directed edge rates are at least $m>0$ and their total in each row is at most $B>0$. These bounds hold on a compact positive speed interval if both couplings stay bounded above and away from zero. Along any actual solution, form its time-dependent row generator $Q(s)$ with off-diagonals $a_{ij}$ and diagonal $-\sum_j a_{ij}$. The matrix $P(s)=I+Q(s)/B$ is nonnegative and row stochastic. On an interval of length $h$, the fundamental solution is the convergent time-ordered series
+\begin{equation}
+U(s+h,s)=e^{-Bh}\sum_{n=0}^{\infty} B^n
+\int_{s<t_1<\cdots<t_n<s+h}
+P(t_n)\cdots P(t_1)\,\dd t_1\cdots\dd t_n.
+\end{equation}
+The term $n=0$ is the identity. All terms are nonnegative and their row sums add to one. For each pair of distinct sites of the chain there is a directed path of length one or two; the corresponding product entry is bounded below by $(m/B)^n$ for that path. The simplex has volume $h^n/n!$. Thus every entry of $U$ is at least
+\begin{equation}
+\theta=e^{-Bh}\min\{1,mh,(mh)^2/2\}>0 .
+\end{equation}
+Write $U=\theta\one\one^T+(1-3\theta)\widetilde U$ with $\widetilde U$ row stochastic (the case $3\theta=1$ is already exact consensus). For $d(c)=\max_i c_i-\min_i c_i$ the common term cancels when taking differences, giving
+\begin{equation}
+d(c(s+h))\le(1-3\theta)d(c(s)).
+\end{equation}
+Iteration proves exponential diameter contraction on unbounded sequences of intervals with these uniform bounds. This argument uses the positive rates actually present in the one-loop functions, not a discrepancy penalty. It applies to the nonlinear isotropic one-loop model under the stated running-coupling condition; it is not a proof of running with those uniform bounds in the non-Abelian infrared or of nonperturbative Lorentz invariance.
+
+\section{The correct contraction functional}
+
+The originally proposed unweighted $\D_{\rm total}$ is exact as a distance diagnostic, but the interaction network need not dissipate that metric at each scale. With $C_A=c_A^2 I$ near the common speed one, its quadratic part is
+\begin{equation}
+\D_{\rm total}=12[u^2+v^2+(u-v)^2]+O(|x|^3).
+\end{equation}
+Let $G=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$, $d=(u,v)^T$. Along the linearized system,
+\begin{align}
+\frac{\dd}{\dd s}(12d^TGd)
+&=-12d^T(GM_{\rm rel}+M_{\rm rel}^TG)d,\\
+GM_{\rm rel}+M_{\rm rel}^TG
+&=\begin{pmatrix}50p&2q-11p\\2q-11p&10q\end{pmatrix}.
+\end{align}
+Its determinant is $500pq-(2q-11p)^2$. Take positive couplings with $q=p/100$ and direction $d=\varepsilon(1/5,1)^T$. Direct rational substitution gives
+\begin{equation}
+\boxed{d^T(GM_{\rm rel}+M_{\rm rel}^TG)d
+=-\frac{573}{250}p\varepsilon^2.}
+\end{equation}
+The derivative of the unweighted quadratic incompatibility is strictly positive. Moreover the exact one-loop unweighted incompatibility has that positive derivative to leading order in $\varepsilon$ and therefore increases for sufficiently small positive $\varepsilon$ in this direction. The common line is nevertheless attractive for fixed positive couplings. Thus a universal exponential inequality for the specific unweighted functional with no prefactor is not valid even in the linearized comparison theory.
+
+We now derive a dissipation metric instead of modifying the microscopic action. Let $\pi=(1/12,1,3)$ in scalar, fermion, gauge order. This vector is forced up to common scaling by the two detailed-balance ratios $\pi_{\rm s}12p=\pi_{\rm f}p$ and $\pi_{\rm f}3q=\pi_{\rm g}q$. It is not an inserted penalty potential. With $W=\operatorname{diag}\pi$, the matrix $WJ$ is symmetric and positive semidefinite. Its quadratic form is
+\begin{equation}
+x^TWJx=p(x_{\rm s}-x_{\rm f})^2+3q(x_{\rm f}-x_{\rm g})^2 .
+\end{equation}
+This remains true with time-dependent positive couplings. The weighted mean $\bar x=(\sum_i\pi_i x_i)/(\sum_i\pi_i)$ is constant along the linearized flow since $\pi^T J=0$. The weighted variance
+\begin{equation}
+V_{\rm rel}=\sum_i\pi_i(x_i-\bar x)^2
+\end{equation}
+vanishes exactly at common speed. Differentiating gives
+\begin{align}
+V_{\rm rel}'&=-2p(x_{\rm s}-x_{\rm f})^2-6q(x_{\rm f}-x_{\rm g})^2\\
+&\le -2\lambda_-(s)V_{\rm rel}.
+\end{align}
+For the inequality, $W^{1/2}JW^{-1/2}$ is symmetric positive semidefinite with the common direction as its kernel and exactly the two nonzero eigenvalues of $M_{\rm rel}$; its minimum positive eigenvalue controls the weighted mean-zero subspace. The weights are independent of the couplings, so no additional derivative terms from $W$ occur. Since $\lambda_-=49pq/\lambda_+$ and $\lambda_+\le13p+4q$,
+\begin{align}
+V_{\rm rel}(s)&\le V_{\rm rel}(0)
+\exp\left[-2\int_0^s\lambda_-(r)\dd r\right],\\
+\lambda_-&\ge\frac{49pq}{13p+4q}\ge\frac{49}{17}\min(p,q).
+\end{align}
+Consequently the common speed is selected asymptotically in the linearized system if the integrated lower contraction rate diverges. If it is bounded below by a positive constant, the decay is exponential. If the rates become small with scale, decay can be logarithmic or incomplete. Merely finding positive eigenvalues at one scale does not show infinite infrared convergence: running couplings, mass thresholds and departure from perturbation theory must be controlled. The unweighted squared differences are bounded above and below by fixed positive multiples of $V_{\rm rel}$ on the common-direction quotient. This proves a decay estimate for the unweighted quadratic incompatibility with a constant prefactor when the weighted flow contracts, without requiring pointwise monotonicity.
+
+As a numerical comparison, taking fixed $y=g_R=0.500000$ yields $q=2p$, $\lambda_-=7p$ and $\lambda_+=14p$. The six-decimal-place rate enclosures are $[0.007388,0.007389]$ and $[0.014776,0.014777]$. This is a local constant-coupling linearized benchmark, not a running-coupling prediction at a named physical scale. The companion certificate evaluates the rates through rational bounds on $\pi$ and checks every sign and eigenvalue identity. The calculation establishes a stable isotropic interaction mechanism in the specified comparison field theory, not the required full tensor flow or infrared matching of the original graph model.
+
+\section{The variational and cosmological interface}
+
+The preceding metric investigation gives the exact zero-shift homogeneous compatibility relation between a common normalized tensor $C$, lapse $N>0$, spatial metric $h$, physical region volume $V$ and fixed coordinate volume $V_c$:
+\begin{equation}
+h=N^2 C^{-1},\qquad V=V_c\frac{N^3}{\sqrt{\det C}} .
+\end{equation}
+This is an algebraic reconstruction. A separate clock calibration and volume measurement are required to test it. In coordinate time $t$, with $V\propto a^3$, logarithmic differentiation yields
+\begin{align}
+H_t\equiv\frac{\dot a}{a}
+&=\frac{\dot N}{N}-\frac16\tr(C^{-1}\dot C),\\
+\dot H_t&=\frac{\ddot N}{N}-\left(\frac{\dot N}{N}\right)^2
+-\frac16\tr(C^{-1}\ddot C-C^{-1}\dot C C^{-1}\dot C).
+\end{align}
+The dots here denote coordinate-time derivatives, not infrared renormalization derivatives. Proper time obeys $\dd\tau=N\dd t$, so $H_{\rm phys}=H_t/N$ and
+\begin{equation}
+\frac1a\frac{\dd^2a}{\dd\tau^2}
+=\frac{\dot H_t+H_t^2-H_t\dot N/N}{N^2}.
+\end{equation}
+The derivative of the infrared speed along the renormalization trajectory cannot be substituted for the time derivative of the cosmological propagation tensor. Such an identification would require a separate dynamical scale-to-clock map. These identities set the geometrical interface for comparing actual derived cosmological evolution with propagation data.
+
+The variational framework also supplies an exact finite-quantum geometric response identity without assuming a continuum gravitational action. Suppose $H(q)$ is a differentiable family parameterized by geometric data $q$, with a simple isolated ground eigenstate $|0\rangle$ at an expansion point and reduced positive inverse $R=(H-E_0)^{-1}_{\perp}$. Choose normalized differentiable eigenvectors in parallel-transport phase at that point. Differentiating the eigenvalue equation and projecting onto the complement gives
+\begin{equation}
+|\partial_i0\rangle=-RQ_0 H_i|0\rangle,
+\qquad \partial_i E_0=\langle0|H_i|0\rangle .
+\end{equation}
+A second derivative yields the microscopic geometric Hessian
+\begin{equation}
+\boxed{\partial_i\partial_j E_0=
+\langle0|H_{ij}|0\rangle
+-2\operatorname{Re}\langle0|H_i R H_j|0\rangle.}
+\end{equation}
+The identity applies when the derivatives and reduced inverse are defined on the relevant domain. For a geometric direction $w$, the second term is minus a nonnegative spectral moment $2\|R^{1/2}Q_0 H_w|0\rangle\|^2$. This is the exact finite-system matter backreaction Schur correction, connecting the spectral positivity framework to the curvature of an effective energy. It does not guarantee that the total Hessian is positive and does not by itself imply a massless spin-two mode. It describes static response, not a complete time-dependent effective action.
+
+A continuum effective action would require a covariant local derivative expansion after the common metric, its dynamical variations and all sector measures have been constructed. If a Lorentzian expansion has leading terms $\int\sqrt{-g}(A_0+A_1R)$, comparison with the Einstein--Hilbert normalization gives $G_{\rm eff}=1/(16\pi A_1)$ and $\Lambda_{\rm eff}=-A_0/(2A_1)$ in natural units. Neither coefficient has been calculated for the original graph dynamics by the static identity or the one-loop velocity flow. The actual gravitational sector must also produce the correct constraints and physical propagating helicities before interpreting that comparison as emergent gravity.
+
+\section{Consequence for the conditional architecture}
+
+There is now an exact interacting gauge-invariant dispersive coefficient independent of the representation cutoff at finite volume. The local virtual-exchange mechanism supplies the missing spatial information that a single mass gap did not contain. A verified finite-momentum spectral enclosure confirms that genuine propagation occurs. There is also an explicit, separately defined interacting perturbative theory in which a shared speed is an attractive linearized isotropic state, and a derived weighted Lyapunov function whose integrated decay criterion determines whether convergence occurs. The unweighted distance fails unconditional monotonicity. That obstruction (and the exact interacting microscopic counterexample) excludes an argument from generic interaction to universal propagation.
+
+The remaining mathematical interface is specific: construct gauge-invariant momentum responses for the actual coupled relational microscopic theory through controlled volume and continuum limits; derive rather than import its intersector couplings and their tensor beta functions; prove the corresponding normal-mode contraction, including anisotropies and thresholds; and test the clock-volume determinant relation in the same physical states. Matching a gluon kinetic coefficient to a nonperturbative gauge-invariant spectral branch and selecting the common translation geometry require independent work. The present proof supplies both a finite-volume gauge benchmark and a rigorously characterized conditional mechanism, not a derivation of the observed universe, the four-dimensional continuum Yang--Mills mass gap, an empirical unique cosmological prediction or a complete gravitational action.
+
+\section*{Sources and reproducibility}
+
+All exact coefficient, lattice-incidence, relative-metric and linearized stability checks are reproduced in the companion standard-library Python certificate. Irrational mathematical certificates are enclosed to 36 decimal places, spectral benchmarks to 15 decimal places and illustrative renormalization rates to six decimal places. The code checks second-order electric channels algebraically and verifies the finite-torus incidence counts exhaustively; it does not diagonalize the entire infinite-dimensional Hamiltonian. The spectral remainder is proved by the full-space resolvent argument in the text.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{metric} K. Blaze, \emph{This From That: Propagation Metric 001}, Dec. 29, 2026, and the F004--F006 coupled microscopic-law investigations.
+\bibitem{su2} \emph{Constructive SU(2) Yang--Mills Mass-Gap Investigation}, research supplement to Spectral Chronometry of Inertia, Dec. 29, 2026, especially the coupled-plaquette Hamiltonian and representation-cutoff analysis.
+\bibitem{ks} J. Kogut and L. Susskind, Hamiltonian formulation of Wilson's lattice gauge theories, Phys. Rev. D \textbf{11}, 395 (1975).
+\bibitem{ad} M. M. Anber and J. F. Donoghue, The emergence of a universal limiting speed, Phys. Rev. D \textbf{83}, 105027 (2011), \href{https://arxiv.org/abs/1102.0789}{arXiv:1102.0789}, especially eqs. (18), (38). The present mixed $\SU$ example uses the corresponding group factors and computes its own weighted stability and unweighted-distance counterexample.
+\end{thebibliography}
+\end{document}

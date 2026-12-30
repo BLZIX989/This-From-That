@@ -1,0 +1,140 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.88in,headsep=16pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools,microtype,xcolor,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{183347}
+\definecolor{accent}{HTML}{9F3432}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy,pdfauthor={Keith Blaze}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textsc{This From That}}
+\fancyhead[R]{\small Proof series}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\fboxsep}{4pt}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{0.85in}
+{\large\color{navy}\textsc{This From That}\par}\vspace{.22in}
+{\color{accent}\rule{\textwidth}{1.6pt}}\vspace{.32in}
+{\large\color{navy}Volume I\par}\vspace{.18in}
+{\Huge\bfseries\raggedright Spectral Governance and Mathematical Distinction\par}\vspace{.3in}
+{\Large Positive moments, spectral edges, exact response, topology and nonselection\par}\vspace{.4in}
+{\large Keith Blaze\par December 2026\par}\vfill
+\textbf{Abstract.} We derive positive spectral-edge reconstruction, the sharp scale-invariant three-frequency response discrimination theorem, finite-moment obstruction, Hodge decomposition and exact model-dependent separation results. Finite algebraic steps are separately formalized in Lean.
+\vspace{.2in}
+
+\textit{Constructive proof series: analytic proofs, exact finite certificates and independently executed Lean checks; unclosed physical hypotheses remain explicit.}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\tableofcontents\clearpage
+\section{Foundational dependency rule}
+Let $\mathfrak M$ be a nonempty class of mathematical models satisfying assumptions $\mathcal A$, and let $O:\mathfrak M\to\mathbb R$ be an observable. If there exist $M_1,M_2\in\mathfrak M$ with $O(M_1)\ne O(M_2)$, then $\mathcal A$ does not imply a unique value of $O$. The proof is contradiction: a common implied value would assign the same value to both models. This relative nonselection principle is the logical backbone of the series. It does not rule out a stronger theory. Consistency, existence, parameter selection and empirical identification are distinct propositions.
+
+\section{Positive spectral measures and exact spectral edges}
+Assume $K$ is nonnegative and self-adjoint on a Hilbert space, $P_0=\mathbf 1_{\{0\}}(K)$, and $\mathcal H_+=(I-P_0)\mathcal H\ne\{0\}$. The spectral theorem defines the probability $d\widehat\nu_f(E)=\langle f,dP_K(E)f\rangle/\|f\|^2$ for nonzero $f\in\mathcal H_+$. Put $\Delta_f=\inf\operatorname{supp}\nu_f$ and $m_n(f)=\int E^{-n}\,d\nu_f$, allowing infinity. Every energy integral is on $(0,\infty)$.
+\begin{theorem}[Spectral-edge reconstruction; card C00]
+For any norm-dense $\mathcal D\subset\mathcal H_+$,
+\begin{equation}\boxed{\Delta(K)=
+\left[\sup_{f\in\mathcal D\setminus\{0\}}
+\lim_{n\to\infty}\left(\frac{m_n(f)}{\|f\|^2}\right)^{1/n}\right]^{-1}.}\end{equation}
+The gap is the bottom of the spectrum on $\mathcal H_+$; the reciprocal of infinity is zero. If $\mathcal H_+=\{0\}$, define the empty excitation edge separately as infinity.
+\end{theorem}
+\begin{proof}
+The random variable $Y(E)=E^{-1}$ satisfies $\lim_n\|Y\|_{L^n}=\|Y\|_\infty$ in the extended sense. Indeed $\|Y\|_n\le\operatorname{ess\,sup}Y$ and for every $a$ below the essential supremum the lower bound $\|Y\|_n\ge a\widehat\nu_f(Y>a)^{1/n}$ tends to $a$. Therefore the limit equals $1/\Delta_f$. Every $\Delta_f\ge\Delta(K)$. For any $r>\Delta(K)$ the spectral projection $P_K((0,r))$ is nonzero; density supplies an $f$ with nonzero projection, hence $\Delta_f\le r$. Taking $r\downarrow\Delta(K)$ proves the formula.
+\end{proof}
+If all inverse moments of a probe are finite, Cauchy--Schwarz gives $m_n^2\le m_{n-1}m_{n+1}$; the positive ratios $r_n=m_{n+1}/m_n$ increase. Their geometric means are $(m_n/m_0)^{1/n}$, which converge to the same limit as $r_n$ by averaging logarithms (including infinity). Thus $\Delta_f=\lim_n m_n/m_{n+1}$; finite ratios bound the edge from above, not below.
+The Euclidean correlation $C_f(s)=\langle f,e^{-sK}f\rangle$ satisfies
+\begin{equation}m_n(f)=\frac1{\Gamma(n)}\int_0^\infty s^{n-1}C_f(s)\,ds,\qquad n>0.\end{equation}
+Tonelli applies to the positive kernel and the elementary integral $\int_0^\infty s^{n-1}e^{-sE}ds=\Gamma(n)E^{-n}$. Here $s$ has inverse-energy units; using physical time requires $s=\tau/\hbar$. Dense probes, not one plaquette observable, are essential.
+
+\section{Shifted Hankel positivity and susceptibility}
+For a positive measure $\nu$ and finite moments through $r+2d$, the shifted Hankel matrix $H_d^{(r)}=[m_{r+i+j}]_{i,j=0}^d$ obeys
+\begin{equation}z^*H_d^{(r)}z=\int E^{-r}\left|\sum_{j=0}^d z_jE^{-j}\right|^2d\nu(E)\ge0.\end{equation}
+In particular $m_1m_3-m_2^2\ge0$ with equality exactly when $E^{-1}$ is constant on nonzero probe support. Setting $\chi_0=2m_1$, $g=m_2$, $M_Q=2\hbar^2m_3$ gives $4\hbar^2g^2\le\chi_0 M_Q$. These quantities are not identified with mechanical mass.
+For $t=\hbar^2\xi^2$, $Y=E^{-2}$, $d\pi=E^{-1}d\nu/m_1$, $a=\mathbb E_\pi Y=m_3/m_1$, multiplication of denominators proves
+\begin{equation}\frac1{1+tY}-\frac1{1+ta}+\frac{t(Y-a)}{(1+ta)^2}
+=\frac{t^2(Y-a)^2}{(1+ta)^2(1+tY)}.\end{equation}
+Integrating the term linear in $Y-a$ to zero gives card C04 and source equation (204):
+\begin{equation}\boxed{\chi(i\xi)-\frac{\chi_0^2}{\chi_0+\xi^2M_Q}
+=\frac{2m_1t^2}{(1+ta)^2}\int\frac{(Y-a)^2}{1+tY}\,d\pi\ge0.}\end{equation}
+For nonzero frequency, strict positivity requires at least two coupled energies.
+
+\section{Irreducible spectral distinction}
+Use $X=Y/a$, $t=a\hbar^2\xi^2$ in this section. Assume $m_1,m_3,m_5,m_7$ finite and $m_1>0$. Then $\mathbb E X=1$ and with $v>0$ define
+\begin{align}
+v&=\operatorname{Var}(X)=\frac{m_1m_5}{m_3^2}-1,\
+\beta_s&=\frac{\mathbb E[X(X-1)^2]}v
+=\frac{m_1^2m_7/m_3^3-2m_1m_5/m_3^2+1}{v}.
+\end{align}
+The symbol $\beta_s$ is distinguished from inverse temperature. Define $F(t)=\mathbb E(1+tX)^{-1}$, $\mathcal Q(t)=1/F(t)$ and $\mathcal D(t)=\mathcal Q(t)-(\mathcal Q(0)+\mathcal Q(2t))/2$.
+\begin{theorem}[Sharp separation from every single-pole model]
+For $t>0$ and $v>0$,
+\begin{equation}\boxed{\inf_{A,B>0}\max_{j=0,1,2}|\mathcal Q(jt)-A-Bjt|
+=\frac{\mathcal D(t)}2\ \ge\ \frac{t^2v}{2(1+t\beta_s)(1+2t\beta_s)}>0.}\end{equation}
+Equality in the lower bound occurs exactly for two distinct coupled energies. With one coupled energy the defect vanishes. The normalized defect and both invariants are unchanged under common rescaling of energy and spectral weight.
+\end{theorem}
+\begin{proof}
+In $L^2(\pi)$ let $e=1$, $P=|e\rangle\langle e|$, $Q=I-P$, and $h=X-1$. Multiplication by $X$ is a nonnegative self-adjoint operator $M_X$; $e$ belongs to its domain by the finite second moment. Its off-diagonal block $|h\rangle\langle e|+|e\rangle\langle h|$ is bounded. Subtract it to obtain a self-adjoint block-diagonal operator whose restriction $\mathcal B$ to $Q L^2$ is nonnegative, since its quadratic forms agree there with $M_X$. The finite third moment places $h$ in the form domain, with $\langle h,\mathcal Bh\rangle_{\rm form}=v\beta_s$. Schur inversion of $I+tM_X$ gives
+\begin{equation}\mathcal Q(t)=1+t-t^2\langle h,(I+t\mathcal B)^{-1}h\rangle.\end{equation}
+Let $\mu_h$ be the spectral measure of $\mathcal B$ for $h$. Its mass is $v$ and first moment $v\beta_s$. The affine terms cancel exactly, leaving
+\begin{equation}\boxed{\mathcal D(t)=t^2\int_{[0,\infty)}\frac{d\mu_h(x)}{(1+tx)(1+2tx)}.}\end{equation}
+For $\phi_t(x)=1/[(1+tx)(1+2tx)]$, the tangent identity is
+\begin{align}
+\phi_t(x)-\phi_t(b)-\phi_t'(b)(x-b)
+={}&\frac{t^2(x-b)^2}{(1+tb)^2(1+2tb)^2}\
+&\times\frac{4b^2t^2+8bt^2x+12bt+6tx+7}{(1+tx)(1+2tx)}.
+\end{align}
+It is nonnegative for $b,x\ge0$, strict for $t>0$ and $x\ne b$. Integrate at $b=\beta_s$; the tangent term integrates to zero. Hence $\mathcal D(t)\ge t^2v\phi_t(\beta_s)$.
+For errors $e_j=\mathcal Q(jt)-A-Bjt$ we have $\mathcal D=e_1-(e_0+e_2)/2\le2\max|e_j|$. The endpoint chord shifted up by $\mathcal D/2$ attains the bound, with errors $(-\mathcal D/2,+\mathcal D/2,-\mathcal D/2)$. The chord is increasing because $F$ strictly decreases; the intercept is $1+\mathcal D/2>0$.
+Equality in the tangent bound means $\mathcal Bh=\beta_s h$. Consequently $X(X-1)=v+\beta_s(X-1)$ almost surely, so $X$ has precisely two values, roots of $X^2-(1+\beta_s)X+\beta_s-v=0$. The converse follows because the fluctuation space for two support points is one-dimensional. For any feasible fixed moments the compression $J=\left(\begin{smallmatrix}1&\sqrt v\\\sqrt v&\beta_s\end{smallmatrix}\right)$ to the span of $1,h/\sqrt v$ is positive definite since $X>0$ almost everywhere and the vectors are independent. Its first-vector spectral measure has mean $1$, variance $v$ and dispersion-weighted mean $\beta_s$; two positive atoms realize the same three moments of $X$. Recover energies $E_j=(aX_j)^{-1/2}$ and weights $m_1 E_j\pi_j$. The four inverse moments are preserved. Under rescaling $m_n\mapsto dc^{-n}m_n$, $a\mapsto c^{-2}a$, so $X,v,\beta_s$ and normalized response are unchanged.
+\end{proof}
+The distinction is a sharp discrimination theorem for one-pole responses. Three measurements at imaginary frequencies $0,\xi,\sqrt2\,\xi$ suffice: if each measured normalized inverse response has absolute error at most $\eta$, the defect error is at most $2\eta$. A defect above $2\eta$ excludes an exact single-pole model in that error model.
+
+\section{Finite moments do not ordinarily prove a gap}
+Fix moments $m_0,\ldots,m_r$ of a measure with $r+1$ distinct positive support points and strictly positive weights. Add a new atom at energy $\epsilon>0$ of weight $\delta>0$. Solve for changes to the original weights so all moments remain unchanged. The coefficient matrix is a Vandermonde matrix in the original inverse energies, hence invertible. Changes are linear in $\delta$ for fixed $\epsilon$, so sufficiently small $\delta$ leaves the old weights positive. The support infimum can be arbitrarily small at fixed moments. Thus no universal positive lower gap bound follows from the finite moments alone. Known finite rank is additional information.
+
+\section{Homological survivors and graph nonselection}
+Let $\partial_k:C_k\to C_{k-1}$ be a finite complex with inner products and $\partial_k\partial_{k+1}=0$. Then
+\begin{equation}\langle x,\Delta_kx\rangle=\|\partial_kx\|^2+\|\partial_{k+1}^*x\|^2,\quad
+\Delta_k=\partial_k^*\partial_k+\partial_{k+1}\partial_{k+1}^*.\end{equation}
+The images of $\partial_{k+1}$ and $\partial_k^*$ are orthogonal by nilpotency. The complement of their sum is their simultaneous adjoint kernel, namely $\ker\Delta_k$. Orthogonal projection identifies each cycle modulo boundaries with a unique harmonic representative. This proves Hodge decomposition and $\ker\Delta_k\cong H_k(C)$ (C05). Arbitrary changes of boundary maps need not preserve homology.
+
+For even $m\ge4$, $N=2m^3$, take the circulant graph on $\mathbb Z_N$ with moves $\pm1,\pm3$. Compare the bipartite graph with two vertices $A_x,B_x$ for each $x\in(\mathbb Z_m)^3$, and edges from $A_x$ to $B_x$ and $B_{x-e_i}$ for $1\le i\le3$. Both are connected, four-regular and have $2N$ edges, hence cycle rank $N+1$. For central edge $bc$ of a path switch, eligible outer neighbors number $3-|N(b)\cap N(c)|$ at each endpoint; in the bipartite case this is three. Counting each undirected central edge gives $M_N=18N$.
+The circulant eigenvalue is $4-2\cos k-2\cos3k=10k^2+O(k^4)$, with a unique zero modulo $2\pi$. After the thermodynamic limit, its heat trace per vertex is asymptotic to $(40\pi s)^{-1/2}$. The other graph has bands $4\pm|1+\sum_j e^{ik_j}|$. The lower band expands as $k^TQk+O(|k|^4)$ with $Q=(4I-\mathbf1\mathbf1^T)/8$ and eigenvalues $1/8,1/2,1/2$; the upper band has no zero. Gaussian integration yields heat trace asymptotic to $[2(4\pi s)^{3/2}\sqrt{\det Q}]^{-1}$. Thus matched microscopic invariants permit different diffusion dimensions, one and three. This does not determine a physical ground state.
+
+\section{Affine renormalization separation and Landau minima}
+Let $x_i(t)=a_i+s_it$, $w_i>0$, $\sum_iw_i=1$, and $A=\operatorname{Var}_w(a)$, $B=\operatorname{Cov}_w(a,s)$, $C=\operatorname{Var}_w(s)>0$. Expanding centered norms gives
+\begin{equation}\boxed{R(t)=C(t+B/C)^2+A-B^2/C.}\end{equation}
+Cauchy--Schwarz implies $AC-B^2\ge0$; equality holds exactly when centered intercepts are proportional to centered slopes. If $C=0$ then $B=0$ and $R=A$. On a bounded interval project the unrestricted minimizer onto the interval. A positive residual excludes crossing in this fixed affine model; thresholds can alter it. For the supplied Standard Model inputs, with $t=\log(\mu/\mu_0)/(2\pi)$ and slopes $(-41/10,19/6,7)$, exact arithmetic gives
+\begin{equation}R_{\min}=\frac{3222427286232997486494601}{1120259771250000000000000}
+=2.87650004841053\ldots.\end{equation}
+This is the one-loop benchmark, not a precision measurement or universal no-unification theorem (C06).
+
+The Landau potential $f_a(m)=am^2/2+m^4/4$ is minimized uniquely at zero for $a\ge0$. For $a<0$, $f_a(m)+a^2/4=(m^2+a)^2/4$ shows the two global minima $\pm\sqrt{-a}$, with curvature $-2a>0$. Local Hessian curvature is not an interacting quantum spectral gap or an infinite-volume symmetry-breaking vacuum (C08).
+
+For C09, a hyperbolic fixed point and appropriate bifurcation-transversality theorem, including $r_j=r_\infty+C\delta^{-j}+o(\delta^{-j})$ with $C\ne0$, yield $(r_j-r_{j-1})/(r_{j+1}-r_j)\to\delta$ by cancellation. A smooth reparametrization with nonzero derivative at $r_\infty$ preserves it. The specific renormalization fixed point, its criticality class and the asymptotic intersection law are separate hypotheses, not consequences of positivity.
+
+\section*{References and provenance}
+\addcontentsline{toc}{section}{References and provenance}
+Keith Blaze, \emph{This From That}, Final Drafts 2 archive, December 2026. See the companion SHA-256 manifest and claim register for exact source paths. The supplemental theorem card C22 is the supplied \emph{Spectral-Gap Quenching of Thermal Noise and Dissipation}. The source package records the independent computation and proof environment.
+
+M. Reed and B. Simon, \emph{Methods of Modern Mathematical Physics I: Functional Analysis} (Academic Press, 1980). Spectral theorem and operator framework.
+
+G. H. Golub and G. Meurant, \emph{Matrices, Moments and Quadrature with Applications} (Princeton University Press, 2010). Moment/Jacobi compression methods.
+
+A. Jaffe and E. Witten, \emph{Quantum Yang--Mills Theory}, Clay Mathematics Institute Millennium Problem statement. \url{https://www.claymath.org/millennium/yang-mills-the-maths-gap/}.
+
+J. Maldacena, S. H. Shenker and D. Stanford, \emph{A bound on chaos}, \emph{JHEP} 08 (2016) 106, arXiv:1503.01409. The physical chaos bound uses additional analytic and factorization hypotheses.
+
+\end{document}
