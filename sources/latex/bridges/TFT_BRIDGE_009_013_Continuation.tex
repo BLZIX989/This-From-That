@@ -1,0 +1,303 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}
+\definecolor{proofred}{HTML}{912E35}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy,citecolor=navy}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small THIS FROM THAT}\fancyhead[R]{\small TFT-BRIDGE-009--013}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ip}[2]{\left\langle #1,#2\right\rangle}
+\newcommand{\E}{\mathcal E}
+\newcommand{\R}{\mathbb R}
+\numberwithin{equation}{section}
+\begin{document}
+\begin{center}
+{\color{proofred}\sffamily CONTINUUM INVESTIGATION: TFT-BRIDGE-009--013}\par
+\vspace{1cm}
+{\huge\bfseries\color{navy} This From That}\par
+\vspace{.3cm}
+{\LARGE Quantum--Geometric Comparison,\\ Spectral Decoupling and the Continuum Limit}\par
+\vspace{.4cm}
+{\large Reconciled derivations, corrected spin-two benchmarks\\ and a conditional source-survival theorem}\par
+\vspace{.6cm}
+Keith Blaze\quad December 30, 2026
+\end{center}
+\vspace{.5cm}
+\begin{abstract}
+This continuation begins at TFT-BRIDGE-009 and preserves the finite transported exchange Hamiltonian, the spin-two representation and the half-turn boundary condition of the archived investigations. A numerical precision defect in BRIDGE-008--011 is reproduced and isolated: an integer-to-half-precision square root rounded off-diagonal matrix elements before the eigensolver was invoked. Explicit double-precision construction reconciles the four- through ten-site exchange gaps with published twisted-chain data. Independent source-resolved calculations distinguish the axial staggered pole from the antiperiodic long-wavelength transverse response. An exact double-commutator identity eliminates the transported torque term for bondwise collinear sources without postulating vanishing vacuum chirality. Together with spectral positivity, it establishes a conditional decay of unrenormalized variance and Euclidean susceptibility when a uniformly positive source threshold persists. This result imposes a necessary source-normalization scale for nonzero continuum response. It does not establish a positive infinite-chain quantum gap, the full electronic reduction, general-relativistic propagation or the continuum Yang--Mills mass gap.
+\end{abstract}
+\vspace{.5cm}
+\[
+\boxed{\begin{gathered}
+\text{Microscopic transport and exchange}\\
+\Downarrow\\
+\text{Covariant spectral moments}\\
+\Downarrow\\
+\text{Source-resolved gap or suppression}\\
+\Downarrow\\
+\text{Joint scaling and physical reconstruction}
+\end{gathered}}
+\]
+\vfill
+{\small Repository checkpoint: \texttt{2f61ce572a08e004fd93a4da81d368c712693534}. New equation numbers are local, not replacements for the canonical register. Original artifacts remain unchanged.\par}
+\newpage
+\tableofcontents
+\newpage
+\section{BRIDGE-009: Point of resumption}
+The \emph{This From That} program investigates which physical structures follow from a specified finite microscopic description and which require a dynamical selection principle or an independently calibrated physical interface. This lineage begins with the exchange and transporter already specified in BRIDGE-008, rather than introducing a new spin model. BRIDGE-009 provides an exact connection between quantum response and the adjoint connection Laplacian. BRIDGE-010 develops first spectral moments and transported chirality. BRIDGE-011 resolves the isolated-loop response numerically. BRIDGE-012 distinguishes exact geometric spectral closure from a numerical estimate of the quantum excitation gap. The repository proposes BRIDGE-013 as conditional spectral decoupling. This document verifies the relevant finite results, supplies a stronger restricted-source theorem and identifies the remaining continuum obligations.
+
+The repository snapshot contains 453 tree entries, of which 360 are blobs. Seventeen repository blobs were retrieved and checked against their recorded Git object hashes, including the BRIDGE-009 source and PDF, BRIDGE-010 and BRIDGE-011 archives, BRIDGE-008 computational script and selected lineage registers. The accompanying inventory gives every blob path, size and hash with an explicit retrieval flag. It is not a full source-content audit of all 360 blobs. The repository's GR and Standard Model register uses GRSM.B01--B26 as a separate indexing system; GRSM.B09 is not TFT-BRIDGE-009. Its coverage metadata routes 5,540 records but does not establish 5,540 independent proofs. The current repository README describes BRIDGE-012 but does not supply a separate BRIDGE-012 manuscript; its assertions are reconciled as documented rather than as a newly executed archived source.
+
+The more recent TFT-COSMO-006 and TFT-COSMO-013--018 documents use a different physical Hilbert space and a different Hamiltonian. Their pinned harmonic, pure gauge and plaquette-cluster calculations do not become spin-chain theorems by sharing a spectral vocabulary. The provisional fourth-order cube ledger still leaves three sector-resolvent calculations unresolved. These remain separate from the bridge program and cannot silently be used in the proof below.
+
+\section{BRIDGE-009: Microscopic source and exact comparison}
+Consider a finite oriented graph $G=(V,E)$ with local spin $s$, real proper rotations $R_{ji}$ on oriented edges and $J>0$. Dimensionless spin components satisfy $[S_i^a,S_j^b]=i\delta_{ij}\epsilon_{abc}S_i^c$. The archived model at $s=2$ is
+\begin{equation}
+ H=J\sum_{(i,j)\in E}\big(\mathbf S_j\cdot R_{ji}\mathbf S_i-4I\big).
+\end{equation}
+The constant is immaterial for gaps and connected responses. This is an effective exchange Hamiltonian, not a proof of its reduction from the underlying electronic theory. For a normalized vacuum $\Omega$ with energy $E_0$ write $K=H-E_0I\succeq0$ and let $P_0$ be the full ground-space projector. With a real source $x_i\in\R^3$, define
+\begin{align}
+ O_x&=\sum_i x_i\cdot\mathbf S_i, & q_x&=(I-P_0)O_x\Omega,\\
+ \E_R(x)&=\sum_{(i,j)\in E}\norm{x_j-R_{ji}x_i}^2=x^TL_Rx, &
+ g(x)&=\norm{q_x}^2.
+\end{align}
+For a simple vacuum $g$ is the connected variance; for a degenerate vacuum the full ground-space subtraction also removes transitions within that space. The positive spectral measure and moments are
+\begin{equation}
+ d\mu_x(E)=\ip{q_x}{dP_K(E)q_x},\qquad
+ M_p(x)=\int_{(0,\infty)}E^p\,d\mu_x(E),\qquad g=M_0.
+\end{equation}
+On a finite graph the positive-energy support is finite. In the continuum, inverse moments require explicit integrability. A zero source has no observable threshold and is not counted as evidence for a massless or massive mode.
+
+For one bond set $A=\mathbf S_j$, $B=R_{ji}\mathbf S_i$, $u=x_j$, $v=R_{ji}x_i$ and $d=u-v$. Operators in $A$ commute with those in $B$, and the two triples separately obey the spin algebra. The exact commutator from BRIDGE-009 is
+\begin{equation}
+ \boxed{[H,O_x]=iJ\sum_{(i,j)\in E}\underbrace{d}_{\text{covariant difference}}\cdot(A\times B).}
+\end{equation}
+For real $d$, rotating the common axes so $d$ is along the third axis and using $\norm{S^a}=s$ gives $\norm{d\cdot(A\times B)}\le 2s^2\norm d$. Thus, writing $m=|E|$,
+\begin{equation}
+ M_2=\norm{[H,O_x]\Omega}^2
+ \le \underbrace{4J^2s^4m}_{\text{exchange factor}}\E_R(x).
+\end{equation}
+This comparison places an upper bound on a quantum moment, not a lower bound on the Hamiltonian. Cauchy--Schwarz gives $M_1^2\le gM_2$ and $g^2\le M_1M_{-1}$. For $g>0$, the source threshold $\Delta_x=\inf\operatorname{supp}\mu_x$ and static susceptibility obey
+\begin{equation}
+ \Delta_x\le\frac{M_1}{g}\le\sqrt{\frac{M_2}{g}},\qquad
+ \chi_x(0)=2M_{-1}\ge\frac{2g^{3/2}}{\sqrt{M_2}}.
+\end{equation}
+The extensive factor $m$ makes this second-moment bound insufficient on its own for many refining geometries. The next step removes that factor for the first moment under a sharply defined source restriction.
+
+For comparison, finite geometric coercivity is obtained by telescoping transported differences around based edge-simple loops. If loops $\gamma$ based at $o$ have total length $\ell$ and $B_o=\sum_\gamma(I-R_\gamma)^T(I-R_\gamma)$ has smallest eigenvalue $b>0$, then $\norm{x_o}^2\le(\ell/b)\E_R(x)$. Transport along shortest paths yields
+\begin{equation}
+ L_R\succeq C^{-1}I,\qquad
+ C=\sum_{v\in V}(\sqrt{\ell/b}+\sqrt{d(o,v)})^2.
+\end{equation}
+On the archived 3,600-vertex lift, the two specified length-ten loops with orthogonal half-turn axes supply $b=4$ and $\ell/b=5$, conditional on the archived holonomy data. This does not transfer automatically to the many-body Hamiltonian. Even fixed geometry can have gaps tending to zero under $J\to0$.
+
+For a simple vacuum and $T:x\mapsto(I-P_0)O_x\Omega$ extended complex linearly, the proposed coercive comparison has the exact criterion
+\begin{equation}
+ K_Q\succeq cTL_RT^\dagger
+ \iff c\norm{L_R^{1/2}T^\dagger K_Q^{-1}TL_R^{1/2}}\le1,
+\end{equation}
+where $Q=I-P_0$ and $K_Q=K|_{Q\mathcal H}$. Congruence by $K_Q^{-1/2}$ proves the equivalence. Geometry alone supplies neither the response norm nor a uniform positive value of $c$.
+
+\section{BRIDGE-010: First moment and transported torque}
+\begin{theorem}[Local double-commutator identity]
+For the source and exchange Hamiltonian above, the exact first spectral moment is
+\begin{equation}
+\begin{split}
+2M_1/J=\sum_{(i,j)\in E}\big\langle
+ &-\norm d^2 A\cdot B+(d\cdot A)(d\cdot B)\\
+ &+(u\times v)\cdot(A\times B)\big\rangle_\Omega .
+\end{split}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Spectral positivity and $H\Omega=E_0\Omega$ give $2M_1=\langle[O_x,[H,O_x]]\rangle_\Omega$; projection away from the ground space does not alter an energy-weighted moment. For a given bond $[O_x,A]=-i(u\times A)$ and $[O_x,B]=-i(v\times B)$. Substitution into the single commutator and expansion of vector triple products yields
+\[
+\begin{aligned}
+ d\cdot\big((u\times A)\times B+A\times(v\times B)\big)
+  ={}&-\norm d^2 A\cdot B\\
+ &+(d\cdot A)(u\cdot B)-(d\cdot B)(v\cdot A).
+\end{aligned}
+\]
+Write $u=d+v$ in the last two terms and use
+$(d\cdot A)(v\cdot B)-(v\cdot A)(d\cdot B)=(d\times v)\cdot(A\times B)$.
+Since $d\times v=u\times v$, the asserted identity follows. The argument uses only the spin commutators, proper rotation and intersite commutativity.
+\end{proof}
+\begin{theorem}[Collinear source bound]
+Suppose $x_j\times R_{ji}x_i=0$ on every edge. Then
+\begin{equation}
+ \boxed{0\le M_1(x)\le Js^2\E_R(x).}
+\end{equation}
+\end{theorem}
+\begin{proof}
+The torque term in the previous identity vanishes as an operator coefficient, irrespective of the state's chirality. In axes with $d$ along the third axis, the remaining operator is $-\norm d^2(A_1B_1+A_2B_2)$. Its norm is bounded by $2s^2\norm d^2$. Sum over edges, multiply by $J/2$ and use $M_1\ge0$. This proves the bound without any extensive prefactor or assumption of zero transported vacuum chirality. For a general noncollinear source the torque term remains, and its contribution must be controlled rather than deleted.
+\end{proof}
+The accompanying exact symbolic program constructs the 25-dimensional two-spin Hilbert space using rational numbers and radicals. It checks the single commutator and the full quadratic double commutator on six coordinate inputs and the 15 pairwise sums. These 21 inputs determine every coefficient of the homogeneous quadratic identity for spin two. All tests passed. The analytic proof holds for arbitrary fixed spin; the symbolic test is an independent finite certificate, not a Lean kernel proof.
+
+\section{BRIDGE-011: Reconciliation of the archived calculation}
+The controlled isolated loop has even length $N$. In units of $J=1$, dropping the additive constant, its Hamiltonian is
+\begin{equation}
+ H_N=\sum_{j=1}^{N-1}\mathbf S_j\cdot\mathbf S_{j+1}
+       +\mathbf S_N\cdot R_\pi\mathbf S_1,\qquad
+ R_\pi=\operatorname{diag}(-1,-1,1),\quad s=2.
+\end{equation}
+The conserved total magnetization is $M=\sum_j S_j^z$. We use the occupation basis of each sector with no representation cutoff. For an allowed neighboring ladder transition $m_i\mapsto m_i+1$, $m_j\mapsto m_j-1$, the off-diagonal matrix entry is
+\begin{equation}
+ \frac{\eta_{ij}}{2}\sqrt{(6-m_i(m_i+1))(6-m_j(m_j-1))},\qquad
+ \eta_{ij}=\begin{cases}-1&\text{twisted seam},\\1&\text{otherwise}.\end{cases}
+\end{equation}
+The diagonal entries are $\sum_i m_i m_{i+1}$. The archived code stored occupations as eight-bit integers and applied the NumPy square root to the resulting integer radicand. In the executed environment the result is \texttt{float16}. Casting the radicand to \texttt{float64} before the square root corrects the error. The integer radicands themselves were representable; the defect was rounding of the square roots. Promoting the rounded result afterward cannot restore the original matrix elements.
+
+We independently reconstructed the sparse matrix and ran both precision conventions with deterministic Lanczos starting vectors. At $N=10$ the original numerical value is reproduced, including its discrepancy with Nakano and Sakai's Table I \cite{nakano}:
+\begin{align}
+ \Delta^{\mathrm{archive\ style}}_{10}/J&=0.07568453334114622,\\
+ \Delta^{\mathrm{float64}}_{10}/J&=0.07578414963018787,\\
+ \Delta^{\mathrm{reference}}_{10}/J&=0.0757841496301.
+\end{align}
+The absolute difference between the corrected estimate and the printed reference is about $8.8\times10^{-14}$. The maximum observed matrix-element error before the correction was $2.7099278\times10^{-4}J$. Eigenvectors of the rounded Hamiltonian had residuals of about $1.07\times10^{-3}J$ and $9.64\times10^{-4}J$ when evaluated against the corrected Hamiltonian, despite residuals below $6\times10^{-12}J$ in their original matrix. A small numerical eigenpair residual does not validate an incorrectly constructed operator.
+
+\begin{center}
+\small
+\begin{tabular}{r r r r}
+\toprule
+$N$ & $\dim\mathcal H_{M=0}$ & Corrected gap $\Delta_{M=0}/J$ & Reference (Table I)\\
+\midrule
+4 & 85 & 0.036054324381446 & 0.0360543243815\\
+6 & 1,751 & 0.058863657462968 & 0.0588636574630\\
+8 & 38,165 & 0.069809929213946 & 0.0698099292140\\
+10 & 856,945 & 0.075784149630081 & 0.0757841496301\\
+\bottomrule
+\end{tabular}
+\end{center}
+The corrected independent runs match the published values within $10^{-13}J$. These are Ritz estimates in $M=0$, not verified lower bounds on the full spectrum. The lowest $M=1$ estimates above the computed $M=0$ vacuum are $2.925581862449$, $2.040513756411$, $1.546018851361$ and $1.239842220794$, respectively. Neither these four values nor the much smaller $M=0$ gaps settle the full thermodynamic spectrum. In particular, the present calculation does not certify the ground energy across all magnetization sectors.
+
+The axial staggered source $O_\pi=\sum_j(-1)^j S_j^z/\sqrt N$ preserves $M$. A 60-step Lanczos approximation to its connected spectral measure gives, at $N=10$,
+\begin{align}
+ E_{\mathrm{pole}}/J&\simeq0.075784149630089,& w_{\mathrm{pole}}&\simeq22.322318267214,\\
+ \chi_\pi(0)J&\simeq589.694746484493,& f_{\mathrm{IR}}&\simeq0.998995774080.
+\end{align}
+Here $f_{\mathrm{IR}}$ is the fraction of the approximate inverse-energy moment carried by the dominant pole. The corresponding archived half-precision values were $0.075684533341157$, $22.328126622412$, $590.623722606120$ and $0.998997170091$. They should be superseded for numerical use, not treated as an independently verified second prediction. The Lanczos quadrature is numerically stable for the displayed pole but is not an interval enclosure or a proof of global spectral completeness.
+
+\section{BRIDGE-012: Geometric softness and distinct sources}
+For a source along the $x$ axis, away from the seam $R_{ji}=I$, and at the seam $R_\pi e_x=-e_x$. The covariant Dirichlet form therefore acts as the scalar antiperiodic Laplacian:
+\begin{equation}
+ \E_\perp(f)=\sum_{j=1}^{N-1}|f_{j+1}-f_j|^2+|f_1+f_N|^2.
+\end{equation}
+The complex wave $f_j=N^{-1/2}\exp(iqj)$ is an eigenvector when $e^{iqN}=-1$. Its eigenvalue equals $2-2\cos q$. Hence
+\begin{equation}
+ \boxed{\lambda^\perp_N=4\sin^2\left(\frac{\pi}{2N}\right)
+ =\frac{\pi^2}{N^2}-\frac{\pi^4}{12N^4}+O(N^{-6}).}
+\end{equation}
+The real cosine and sine components span the lowest eigenspace for these even cycles. The parallel axial Laplacian has a constant zero eigenvector; that source equals the conserved total $M$ and annihilates the connected $M=0$ vacuum. Its first nonzero wave eigenvalue is $4\sin^2(\pi/N)$. A geometric zero mode thus need not have nonzero quantum spectral weight.
+
+The exact symbolic certificate also verifies the signed-cycle characteristic polynomial $\det(zI-L_\perp)=2[T_N((2-z)/2)+1]$ for $N=4,6,8,10$, where $T_N$ is the Chebyshev polynomial. The Fourier argument is valid for every even $N$. The geometric gap collapses exactly in the large-cycle limit. The exchange-sector gap, by contrast, rises over the four sampled sizes. Independent numerical work extrapolates a spin-two Haldane gap near $0.0890J$ with uncertainty $0.0007J$, under its stated convergence assumptions \cite{nakano}. This is numerical context, not a rigorous thermodynamic lower bound.
+
+The new response calculation uses the normalized real transverse source $O_\perp=\sum_j f_j S_j^x$ with $f_j\propto\cos(\pi j/N)$ or its sine partner. Unlike the staggered source, this observable connects $M=0$ to $M=\pm1$. The real vacuum satisfies the spin-inversion check numerically, allowing equal contributions from both sectors to be combined. The susceptibility is computed by solving $(H_{M=1}-E_0)w=q$ using conjugate gradients, with source amplitude $q=(\sum_j f_j S_j^+)\Omega/\sqrt2$ to account for both $S^x$ sectors. The estimates use the numerical vacuum, not an independently certified exact ground state.
+
+\begin{center}
+\small
+\begin{tabular}{rrrrr}
+\toprule
+$N$ & $\lambda_N^\perp$ & $g_N$ & $M_{1,N}/J$ & $J\chi_N(0)$\\
+\midrule
+4 & 0.585786438 & 0.362799371 & 1.158386720 & 0.229514867\\
+6 & 0.267949192 & 0.211603540 & 0.511147594 & 0.179991616\\
+8 & 0.152240935 & 0.144031558 & 0.282544925 & 0.153928966\\
+10 & 0.097886967 & 0.106292304 & 0.177889750 & 0.135971110\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first-moment upper bound $M_{1,N}\le4J\lambda_N^\perp$ holds for every displayed point. The independent bond-correlation and matrix-vector moment calculations agree to better than $4\times10^{-10}$ across the sampled axial and transverse modes. Both transverse phases agree within numerical error, and the linear-solve residuals are below $6\times10^{-11}$. The susceptibility falls over the sampled sizes, but the ratios $g_N/\lambda_N^\perp$ and $J\chi_N(0)/\lambda_N^\perp$ rise from approximately $0.6193$ to $1.0859$ and $0.3918$ to $1.3891$, respectively. These observations do not establish $O(N^{-2})$ suppression. The source-accessible threshold must be studied at larger $N$, and a positive gap cannot be inferred from a finite-size Ritz value in one sector.
+
+\section{BRIDGE-013: Conditional infrared decoupling}
+\begin{theorem}[Spectral survival or suppression]
+Consider a family of exact ground states and normalized real bondwise collinear sources with connection energies $\lambda_N=\E_R(x_N)\to0$. Let $\mu_N$ denote the positive-energy source measure and $\delta_N=\inf\operatorname{supp}\mu_N$ for nonzero sources. At fixed $J,s$,
+\begin{equation}
+\boxed{\underbrace{\delta_Ng_N}_{\text{threshold times weight}}
+ \le\underbrace{M_{1,N}}_{\text{first moment}}
+ \le\underbrace{Js^2\lambda_N}_{\text{covariant softness}}.}
+\end{equation}
+If $g_N\ge g_*>0$ eventually, then $\delta_N\to0$. If instead $\delta_N\ge\delta_*>0$ eventually, then
+\begin{equation}
+ g_N\le\frac{Js^2\lambda_N}{\delta_*},\qquad
+ \sup_{\xi\in\R}\chi_N(i\xi)\le\frac{2Js^2\lambda_N}{\delta_*^2},
+\end{equation}
+with $\chi_N(i\xi)=2\int E(E^2+\hbar^2\xi^2)^{-1}\,d\mu_N(E)$.
+\end{theorem}
+\begin{proof}
+Positive support implies $\int E\,d\mu_N\ge\delta_N\int d\mu_N$. Apply the collinear-source bound. The susceptibility integrand is nonnegative and bounded by $2/E\le2/\delta_*$ on the support when the source threshold is uniformly positive. Taking the integral gives the asserted bound. No equality of geometric and physical gaps is assumed. If a source is identically zero its variance and response vanish, consistent with suppression.
+\end{proof}
+For the antiperiodic ring, the bound specializes to $g_N,\sup_\xi\chi_N(i\xi)=O(N^{-2})$ under the uniform source-threshold hypothesis. This gives a precise sense in which a long-wavelength geometric mode can become soft while a quantum sector remains massive: the unrenormalized probe can lose spectral weight. The converse inference is asymmetric. Vanishing variance does not prove a positive gap, and a finite pole fraction does not guarantee finite absolute pole weight.
+
+\begin{proposition}[Necessary normalization for response survival]
+Let the physical source be $\widetilde O_N=Z_NO_N$ with real $Z_N$, fixed $J,s$ and uniform positive source threshold. Then
+\begin{equation}
+ \widetilde g_N=Z_N^2g_N,\qquad
+ \widetilde\chi_N=Z_N^2\chi_N,\qquad
+ \widetilde\chi_N(0)\le\frac{2Js^2Z_N^2\lambda_N}{\delta_*^2}.
+\end{equation}
+If $\lambda_N\sim\pi^2/N^2$ and $Z_N=o(N)$, the physically rescaled response still vanishes uniformly in Euclidean frequency. If $\liminf_N\widetilde\chi_N(0)>0$, then $Z_N^2\lambda_N$ is bounded away from zero eventually; in particular $|Z_N|=\Omega(N)$ is necessary.
+\end{proposition}
+\begin{proof}
+The spectral measure of the rescaled source is $Z_N^2\mu_N$, so the preceding theorem scales by exactly this factor. Substitution of the geometric eigenvalue asymptotic gives both consequences.
+\end{proof}
+The condition is necessary rather than sufficient. Choosing a large arbitrary multiplier does not identify a measurable physical operator. An independently derived normalization must be compatible with correlation functions, locality, energy scale and observable algebra. If $J$ varies with the regulator, suppression estimates must retain $J_N$ and physical thresholds rather than treating them as constant. The restricted theorem removes the transported chirality hypothesis only for bondwise collinear sources; intersecting holonomies can obstruct such a globally defined source.
+
+\section{Spectral governance and the voxel program}
+The positive spectral measure yields an inverse-moment hierarchy $m_n=\int E^{-n}\,d\mu$ whenever the moments exist. Cauchy--Schwarz gives
+\begin{equation}
+ \boxed{m_n^2\le m_{n-1}m_{n+1}},\qquad
+ r_n=\frac{m_n}{m_{n+1}},\qquad r_{n+1}\le r_n.
+\end{equation}
+For a nonzero measure bounded away from zero, the endpoint of the support of $E^{-1}$ is $1/\delta$. Positivity of measure arbitrarily close to that endpoint and the elementary $L^p$ norm limit show $m_n^{1/n}\to1/\delta$. Monotone ratios and their geometric-mean limit give $r_n\to\delta$. When the threshold is zero but all moments exist, the same lower estimate for $m_n^{1/n}$ at arbitrarily large inverse energies implies $m_n^{1/n}\to\infty$ and $r_n\to0$. This is an exact criterion, not a mechanism that fixes the sign of $\delta$.
+
+The separate TFT-COSMO investigations concern pure $SU(2)$ lattice gauge theory and illustrative oscillator sectors. Their Hilbert spaces and couplings must be kept distinct. In that convention,
+\begin{equation}
+ F_A=dA+A\wedge A,\qquad
+ \delta^2V_{\bar A}[a,a]=\norm{D_{\bar A}a}^2+2\langle F_{\bar A},a\wedge a\rangle .
+\end{equation}
+The curvature contribution can have either sign. A positive geometric or classical Hessian eigenvalue, a finite-dimensional isolated-plaquette gap and the positive spectral measure of a source are not interchangeable proofs of the continuum mass gap. The COSMO fourth-order surface ledger gives, with signed coefficients, $K_{4,\mathrm{surface}}=-53A/216-10O/27$ on the six faces of a cube. Its symmetric, odd and even shifts are $-73/54$, $10/27$ and $13/108$. The three complete sector resolvent values and control of the remainder remain separate proof obligations. The spin-chain calculation neither supplies these coefficients nor extends their strong-coupling regime to weak-coupling continuum Yang--Mills.
+
+A pinned harmonic chain instead has normal-mode frequencies $\Omega(k)=\sqrt{\omega_0^2+4J\sin^2(k/2)}$. Its energy gap is $\hbar\omega_0$ and its frequency gap is $\omega_0$; varying $\hbar$ is not the same limit as refining a spatial lattice. If $\omega_0=0$, after removal or separate treatment of the free center-of-mass mode, the lowest nonzero frequency behaves as $2\pi\sqrt J/N$. The model distinguishes a positive pinning scale from an infrared soft mode. Similarly the tensor sum of two independent Hamiltonians with ground states has gap equal to the smaller sector gap, assuming both have nonempty positive spectra. Neither example identifies the spin source with a graviton, photon or glueball. Photons and perturbative gravitons admit massless propagation; electron and quark masses involve the matter and Higgs sectors, not simply pure gauge confinement. Full theories with massless fields may be globally gapless despite massive excitations.
+
+\section{From a finite ring to a continuum theory}
+Thermodynamic growth $N\to\infty$, microscopic refinement $h\to0$ and vacuum projection $\beta\to\infty$ are different operations. A candidate physical circumference is $\ell_N=Nh$. For a local branch with dimensionless rest gap $d_h$ and suitable relativistic dispersion $\varepsilon_h(q)^2=d_h^2+v_h^2|q|^2+o(|q|^2)$, the momentum is $q=hk$ and consistent physical units require
+\begin{equation}
+ \boxed{J(h)d_h\longrightarrow mc_*^2,\qquad
+ J(h)h v_h\longrightarrow\hbar c_* .}
+\end{equation}
+If $v_h\to v_*>0$, the second limit requires $J(h)\sim\hbar c_*/(hv_*)$. For a finite nonzero mass, $d_h$ must then scale as $h$. Keeping a positive dimensionless gap fixed while sending $h\to0$ would drive the rest energy to infinity under that velocity scaling. A relativistic dispersion is an explicit target, not an outcome of the ring calculations.
+
+A minimal continuum-response criterion uses the physical pushforwards $\widetilde\mu_h=Z_h^2(E\mapsto J(h)E)_*\mu_h$ of dimensionless source measures. Suppose these converge weakly as finite measures and satisfy, for a desired finite static response,
+\begin{equation}
+ \lim_{\epsilon\downarrow0}\sup_h
+ \int_{(0,\epsilon)}E^{-1}\,d\widetilde\mu_h(E)=0.
+\end{equation}
+For $E\ge\epsilon$ the integrand $2/E$ is bounded; smooth cutoff at the origin and then remove the cutoff using the uniform condition. The limiting susceptibility is the integral against the limiting positive measure, provided zero-energy weight is excluded. For nonzero Euclidean frequency the kernel is bounded and continuous on $[0,\infty)$, so weak convergence suffices. A surviving pole also requires nonzero limiting weight, control of its location and control of the other spectral weight. This criterion is conditional on convergence and uniform integrability; it does not construct the measures.
+
+A gap-independent thermal estimate offers another controlled limit. In a finite space of dimension $D_h$, $Z_h(\beta,J)=\operatorname{Tr}e^{-\beta H_h[J]}$ satisfies $1\le e^{\beta E_{0,h}(J)}Z_h(\beta,J)\le D_h$. The free-energy difference therefore differs from the ground-energy difference by at most $\beta^{-1}\log D_h$. A scaling $a_h\log D_h/\beta(h)\to0$ gives convergence of the scaled free-energy difference if the scaled ground-energy difference converges, but not convergence of its derivatives. Source response and higher correlation functions require separate controls, as emphasized by BRIDGE-009.
+
+\section{The next proof campaign}
+BRIDGE-014 should perform certified finite-size and sector analysis. It should preserve spin two, exchange and the twisted boundary condition, compare larger even cycles against the independent benchmark, separate axial and transverse sources and obtain spectral enclosures or explicitly quantified approximation errors. The current $M=0$ and $M=1$ Ritz calculations cannot be upgraded to certified full-space bounds without checking other magnetization sectors and possible missed eigenvalues. Increasing $N$ must also test whether the observed growth of $g_N/\lambda_N^\perp$ eventually saturates or instead accompanies a collapsing source threshold. Either result is admissible.
+
+BRIDGE-015 should specify the transported graph family with intersecting holonomies and derive local first-moment bounds for its source maps. The collinear condition must be checked on each edge; where it fails, the remaining chirality contribution must be estimated rather than assumed zero. The archived large lift is a test case, not a required universal microscopic geometry. The reduction from the original electronic Hamiltonian to the effective exchange sector must carry a controlled error in physically relevant sources and energy scales.
+
+BRIDGE-016 should jointly control volume, refinement, source normalization and physical exchange scale. An acceptance condition for a finite static response is convergence of the physical positive source measures together with ultraviolet tightness and the infrared control described above. Where a surviving massless response is sought, the appropriate distributional scaling may instead require singular static susceptibility; the admissible rescaling and observable meaning must be specified before the result is fitted. One must compute momentum-resolved dispersion and residue, not just one isolated-loop energy.
+
+BRIDGE-017 should construct compatible physical correlation functions with locality, positivity and the required reconstruction axioms, or provide an equivalent operator-algebraic construction. A finite positive spectral measure is one ingredient but does not establish reflection positivity, Poincar\'e invariance or a continuum field theory. BRIDGE-018 should identify gauge, matter and geometric source operators, verify polarization and Ward or constraint identities and derive their relative normalizations and physical constants from the microscopic action. BRIDGE-019 should test a quantitative prediction against independent data, including uncertainty and competing explanations. A successful finite calculation remains useful if a subsequent physical identification fails.
+
+\section{Conclusion and reproducibility}
+The reconstructed evidence supports three distinct levels of statement. The geometric dispersion closes exactly; the finite exchange spectrum and response have been reproduced numerically after repairing a precision error; and a rigorous conditional spectral-decoupling theorem follows from the localized double commutator for collinear sources. For the ring, positive source threshold and vanishing weight are consistent, while a nonvanishing unrenormalized source weight enforces threshold collapse. Neither outcome is imposed by the geometric Laplacian alone. This makes a concrete, falsifiable version of the long-wavelength resonance analogy, with source weight and energy threshold replacing the qualitative assertion that geometric ringing generates mass.
+
+The archive contains the new Python implementations, machine-readable outputs, exact symbolic checks, selected repository evidence, complete path inventory, local proof lineage and staged acceptance criteria. The new computations use double precision except for exact symbolic radical algebra in the certificate program. Reported residuals and printed digits are numerical evidence, not interval estimates. No Lean installation was available in the execution environment and no fresh kernel verification is claimed. No repository files or canonical equation identifiers were modified. The outstanding continuum construction, full-space mass gap and physical field identification are explicitly open.
+
+\begin{thebibliography}{9}
+\bibitem{repo} K. Blaze, \emph{This From That}, repository snapshot, Dec. 30, 2026. \url{https://github.com/BLZIX989/This-From-That}. BRIDGE-009 source, BRIDGE-010 and BRIDGE-011 archives and README frontier.
+\bibitem{cosmo} K. Blaze, \emph{TFT-COSMO-006} and \emph{TFT-COSMO-013--018 Reconciled}, supplied research documents, December 2026.
+\bibitem{nakano} H. Nakano and T. Sakai, \emph{Precise estimation of the S = 2 Haldane gap by numerical diagonalization}, J. Phys. Soc. Jpn. \textbf{87}, 105002 (2018), Table I and Eq. (5). \url{https://arxiv.org/abs/1809.01393}.
+\bibitem{kato} T. Kato, \emph{Perturbation Theory for Linear Operators}, Springer (1995).
+\bibitem{rs} M. Reed and B. Simon, \emph{Methods of Modern Mathematical Physics I: Functional Analysis}, Academic Press (1980).
+\end{thebibliography}
+\end{document}

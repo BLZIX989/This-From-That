@@ -1,0 +1,8 @@
+local_id,dependency,result,verification,remaining_obligation
+BRIDGE-009-QG,MS.09;SC.01-20,Single commutator and finite source comparison,Archived proof plus exact spin-2 operator test,Full electronic reduction and full graph transfer
+BRIDGE-010-SM,BRIDGE-009,Double commutator and first spectral moment,New derivation and exact polynomial coefficient check,Control transported correlations for general vector sources
+BRIDGE-011-PR,BRIDGE-010,Corrected staggered source pole and inverse moment,New float64 Lanczos computation N=4;6;8;10,Certified global ground and spectral support
+BRIDGE-012-FS,BRIDGE-011,Antiperiodic geometric spectrum and finite spin gap,Exact signed-cycle polynomial plus benchmark reconciliation,Uniform quantum gap and refinement
+BRIDGE-013-SD.01,BRIDGE-010;BRIDGE-012,Collinear torque vanishes operatorially; first moment bound,Analytical proof and exact spin-2 check,General noncollinear full graph sources
+BRIDGE-013-SD.02,BRIDGE-013-SD.01,Uniform source-threshold implies unrenormalized variance and susceptibility suppression,Conditional theorem,Prove uniform source gap or demonstrate gap closure
+BRIDGE-013-SD.03,BRIDGE-013-SD.02,Normalization necessary for finite nonzero response,Conditional theorem,Derive physical source normalizations and measure convergence

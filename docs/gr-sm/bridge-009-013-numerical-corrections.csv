@@ -1,0 +1,6 @@
+historic_reference,quantity,archived_value,corrected_value,status,scope
+GF.05;GRSM.T30;BRIDGE-011,M0 ten-site excitation gap,0.07568453334115684,0.07578414963018787,SUPERSEDED_NUMERICAL,Float64 reconstructed matrix; Ritz estimate
+GF.05;GRSM.T30;BRIDGE-011,axial staggered static susceptibility,590.623722609237,589.6947464844934,SUPERSEDED_NUMERICAL,60-step source Lanczos quadrature; not interval-certified
+BRIDGE-011,staggered dominant pole weight,22.328126622412,22.32231826721423,SUPERSEDED_NUMERICAL,Float64 source Lanczos quadrature
+GF.05;GRSM.T30,maximum transverse susceptibility,8.11406445791218,,RECOMPUTE_REQUIRED,Archived rounded matrix; new lowest-wave transverse response is a different observable
+GF.05;GRSM.T30,axial-to-maximum-transverse ratio,72.79,,RECOMPUTE_REQUIRED,Do not compare corrected axial value against old transverse maximum

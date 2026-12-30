@@ -21,6 +21,8 @@ This catalog is a curated proof checkpoint, not a dump of the full archive. It r
 | [TFT BRIDGE 001 Phases V VI](../manuscripts/bridges/TFT_BRIDGE_001_Phases_V_VI.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_001_Phases_V_VI.tex) |
 | [TFT BRIDGE 002 Microscopic Response](../manuscripts/bridges/TFT_BRIDGE_002_Microscopic_Response.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_002_Microscopic_Response.tex) |
 | [TFT BRIDGE 003 Gauge Dressed Current](../manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.tex) |
+| [TFT BRIDGE 009–013 Continuation](../manuscripts/bridges/TFT_BRIDGE_009_013_Continuation.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_009_013_Continuation.tex) |
+| [Historical TFT BRIDGE 009](../TFT_BRIDGE_009.pdf) | [TeX](../TFT_BRIDGE_009.tex) |
 | [TFT BRIDGE 004 Scalar Alignment](../manuscripts/bridges/TFT_BRIDGE_004_Scalar_Alignment.pdf) | [TeX](../sources/latex/bridges/TFT_BRIDGE_004_Scalar_Alignment.tex) |
 
 ### Calibration, alignment and geometry
@@ -92,6 +94,9 @@ Original ZIPs are retained intact, including bundled copies necessary for a self
 - [TFT BRIDGE 001 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_001_Reproducibility.zip)
 - [TFT BRIDGE 002 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_002_Reproducibility.zip)
 - [TFT BRIDGE 003 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_003_Reproducibility.zip)
+- [TFT BRIDGE 009–013 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_009_013_Reproducibility.zip)
+- [TFT BRIDGE 009–013 Lean 4 candidate](../reproducibility/bridges/TFT_BRIDGE_009_013_Lean4.zip)
+- [Historical BRIDGE 010](../TFT_BRIDGE_010.zip) and [BRIDGE 011](../TFT_BRIDGE_011.zip) — numerical precision supersession documented in the [continuation](gr-sm/bridge-009-013-spectral-decoupling.md).
 - [TFT BRIDGE 004 Reproducibility](../reproducibility/bridges/TFT_BRIDGE_004_Reproducibility.zip)
 
 ### Calibration, alignment and geometry

@@ -1,0 +1,5 @@
+PASS: exact spin-2 single and double commutators, 21 polynomial coefficient probes
+PASS: N=4 antiperiodic connection characteristic polynomial
+PASS: N=6 antiperiodic connection characteristic polynomial
+PASS: N=8 antiperiodic connection characteristic polynomial
+PASS: N=10 antiperiodic connection characteristic polynomial

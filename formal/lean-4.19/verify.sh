@@ -18,9 +18,9 @@ from check_repository import reports, expected_reports, ALLOWED
 
 logdir = pathlib.Path(sys.argv[1])
 with (root / "formal/source-manifest.csv").open(newline="") as handle:
-    targets = [r for r in csv.DictReader(handle) if r["status"] == "archived-check"]
+    targets = [r for r in csv.DictReader(handle) if r["status"] in {"archived-check", "pending-check"}]
 if not targets:
-    raise SystemExit("No archived-check targets")
+    raise SystemExit("No archived-check or pending-check targets")
 failures = []
 for row in targets:
     path = root / row["path"]

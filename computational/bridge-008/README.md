@@ -1,5 +1,7 @@
 # Reproduction
 
+**Historical numerical output:** The precision defect in this archived script is reproduced and corrected in [BRIDGE-009–013](../bridge-009-013/). The old numerical values do not constitute the current benchmark; consult the [correction ledger](../../docs/gr-sm/bridge-009-013-numerical-corrections.csv). The untouched script is retained for provenance.
+
 From repository root run:
 
 ```sh

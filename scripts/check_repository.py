@@ -74,8 +74,8 @@ def main():
             require(count > 0, f"No explicit axiom reports: {p}")
             expected[log] += count
         else:
-            require(row["status"] in {"unverified-draft", "unverified-companion"}, f"Unknown status: {row}")
-            require(not row["archived_log"], f"Unverified file marked with checked log: {p}")
+            require(row["status"] in {"unverified-draft", "unverified-companion", "pending-check"}, f"Unknown status: {row}")
+            require(not row["archived_log"], f"Unchecked or pending file marked with archived log: {p}")
     for log, count in sorted(expected.items()):
         found = reports((ROOT / log).read_text())
         require(len(found) == count, f"{log}: expected {count}, got {len(found)}")

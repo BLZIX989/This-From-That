@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-012 and COSMO-019–021; proposed BRIDGE-013 and COSMO-022
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-013 and COSMO-019–021; next BRIDGE-014 and COSMO-022
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -17,6 +17,7 @@
 | Resource | What it contains |
 | --- | --- |
 | [Canonical equations and research specification](docs/canonical-equations.md) | Complete original equation reference, FM.01–FM.36, B.1–B.43, dependencies and open problems |
+| [BRIDGE-009–013 continuation](manuscripts/bridges/TFT_BRIDGE_009_013_Continuation.pdf) | Reconciled twisted spin-two numerical benchmarks and conditional source-decoupling theorem |
 | [Proof manuscript index](docs/research-index.md) | Curated analytical proofs, formal statements, exact certificates, and their original archives |
 | [GR + SM constructive bridge map](docs/gr-sm/README.md) | 26 proof obligations, complete register routing, conditional field equations and exact identities |
 | [Proof lineage and open obligations](docs/proof-lineage.md) | Evidence hierarchy, corrections, conditional results, and the next research target |
@@ -71,7 +72,7 @@ A **mathematical theorem** concerns precise hypotheses. A **microscopic derivati
 
 ## Current frontier — spectral reconstruction and continuum admissibility
 
-The current research checkpoint extends the finite-model program through BRIDGE-012 and COSMO-019–021. The following status describes the research record and subsequent analytical work; it does not assert that every recent manuscript has been imported into this repository.
+The checkpoint extends the finite-model program through BRIDGE-013 and the distinct COSMO-019–021 voxel investigation. See the [reconciled derivation](docs/gr-sm/bridge-009-013-spectral-decoupling.md), [LaTeX source](sources/latex/bridges/TFT_BRIDGE_009_013_Continuation.tex), [reproducibility archive](reproducibility/bridges/TFT_BRIDGE_009_013_Reproducibility.zip) and [Lean candidate](formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean). The numerical correction supersedes the affected BRIDGE-008–011 estimates without replacing their historical sources.
 
 | Investigation | Current result | Evidence status |
 | --- | --- | --- |
@@ -79,9 +80,10 @@ The current research checkpoint extends the finite-model program through BRIDGE-
 | Geometry selection (CAL.465–CAL.486) | Atomic matter–electric trace produces a low-temperature seam penalty within the girth-five comparison | Model-specific; shorter triangular cycles remain favored by this contribution |
 | Transport and curvature | Hopping distinguishes regular geometries; a specified free-hopping curvature-matching direction has negative coefficient | Model-specific analytical and computational results; no universal positive curvature penalty established |
 | Soft-mode criteria (BRIDGE-009–010) | Geometric softness can constrain quantum excitation energies through vacuum variance and torque/chirality correlations | Conditional inequalities, not unconditional gap closure |
-| Isolated-loop response (BRIDGE-011) | Source-resolved infrared excitation in a twisted spin-2 exchange benchmark | Numerical; ten-site benchmark discrepancy unresolved |
+| Isolated-loop response (BRIDGE-011) | Source-resolved infrared excitation in a twisted spin-2 exchange benchmark | Numerical; ten-site discrepancy reproduced and resolved by float64 matrix construction |
 | Finite-size scaling (BRIDGE-012) | Exact geometric spectral closure; independent numerical evidence for a positive spin-2 quantum gap | Geometric theorem; quantum thermodynamic gap not proved |
-| Spectral decoupling (proposed BRIDGE-013) | Uniform suppression of unrenormalized Euclidean response under a positive quantum gap and the earlier soft-mode hypotheses | Analytical consequence; not yet kernel-verified or archived as a completed bridge |
+| Spectral decoupling (BRIDGE-013) | Collinear-source torque vanishes; uniform positive source gap forces unrenormalized response suppression | Conditional analytical proof, exact symbolic check; Lean candidate pending fresh verification |
+| Certified scaling (next BRIDGE-014) | Sector enclosures, source thresholds and normalized spectral response on larger cycles | Open |
 | Full flag lift | Intersecting holonomies on the 3,600-vertex model | Many-body spectrum and physical continuum limit open |
 
 ### COSMO-019–021 — connected voxel spectral dynamics
@@ -99,7 +101,7 @@ Here q = ak. Open-box scaling through 512 voxels is a numerical diagnostic of th
 - [Reproducibility ZIP](reproducibility/gravity-cosmology/TFT_COSMO_019_021_Reproducibility.zip)
 - [Claim register](docs/cosmo/equation_register.csv) and [target program](docs/cosmo/target_program.csv)
 
-**Next: TFT-COSMO-022** — obtain a volume-uniform remainder or nonperturbative stability estimate for the full physical excitation spectrum, rather than extrapolating the positive fourth-order band to a continuum Yang–Mills mass gap. Continue BRIDGE-013 and original-action source identification as distinct dependencies.
+**Next: TFT-COSMO-022** — obtain a volume-uniform remainder or nonperturbative stability estimate for the full physical excitation spectrum, rather than extrapolating the positive fourth-order band to a continuum Yang–Mills mass gap. Continue BRIDGE-014 and original-action source identification as distinct dependencies.
 
 ### BRIDGE-012 — geometric softness is not quantum gap closure
 
@@ -118,14 +120,14 @@ The transverse connection-Laplacian floor is exact (FS.08–09):
 
 Independent numerical work on the twisted spin-2 chain reports a thermodynamic gap estimate of $\Delta_\infty/J\approx0.0890\pm0.0007$ ([Nakano and Sakai, 2018](https://arxiv.org/abs/1809.01393)); a separate DMRG study reports $0.0891623(9)$ ([Ueda and Kusakabe, 2011](https://doi.org/10.1103/PhysRevB.84.054446)). These are reported numerical benchmarks, not a TFT proof of a positive thermodynamic gap.
 
-The ten-site TFT value $0.07568453334115684$ differs from the reported reference $0.0757841496301$ by approximately $9.96\times10^{-5}$ in exchange units (0.13145%). Operator construction, symmetry sectors and the distinction between the dominant source excitation and the lowest excitation must be reconciled before claiming numerical reproduction.
+The archived value $0.07568453334115684$ was reproduced by the float16 square-root rounding in the magnetic ladder matrix elements. Explicit float64 construction gives $0.07578414963018787$, agreeing with the reported $0.0757841496301$ within approximately $8.8\times10^{-14}$ exchange units. All four sampled even cycles (4, 6, 8, 10) agree with the published M=0 data within $10^{-13}J$. These are numerical Ritz estimates, not global ground-energy or continuum-gap certificates. The [precision check](computational/bridge-009-013/precision_check.json), [benchmark CSV](computational/bridge-009-013/benchmarks.csv) and [correction ledger](docs/gr-sm/bridge-009-013-numerical-corrections.csv) make the supersession explicit.
 
-### Proposed BRIDGE-013 — conditional spectral decoupling
+### BRIDGE-013 — conditional spectral decoupling
 
-Let $g_N$ be the connected vacuum variance of a normalized geometric source, and let $\Delta_N$ bound its positive excitation energies from below. Under the earlier soft-mode inequality (including its vanishing-chirality hypothesis),
+Let $g_N$ be the connected vacuum variance of a normalized geometric source, and let $\Delta_N$ bound its positive excitation energies from below. For bondwise collinear transported sources the new double-commutator derivation eliminates the torque coefficient identically without assuming zero vacuum chirality. With first spectral moment $M_{1,N}$,
 
 ```math
-\Delta_N g_N\le J_{\mathrm{ex}}s^2\lambda_N^\perp.
+\Delta_N g_N\le M_{1,N}\le J_{\mathrm{ex}}s^2\lambda_N^\perp.
 ```
 
 For a Hermitian source with connected positive spectral measure $\mu_N$ of total weight $g_N$ and no connected zero-energy weight, the Euclidean susceptibility satisfies
@@ -136,7 +138,7 @@ For a Hermitian source with connected positive spectral measure $\mu_N$ of total
 \le\frac{2J_{\mathrm{ex}}s^2\lambda_N^\perp}{\Delta_N^2}.
 ```
 
-At fixed exchange coupling and spin, a uniformly positive gap therefore implies $g_N=O(N^{-2})$ and $\sup_\xi\chi_N(i\xi)=O(N^{-2})$. This is conditional source decoupling, not a proof that the hypotheses hold for the chain. Pole dominance alone does not establish a surviving nonzero residue.
+At fixed exchange coupling and spin, a uniformly positive gap therefore implies $g_N=O(N^{-2})$ and $\sup_\xi\chi_N(i\xi)=O(N^{-2})$. This is conditional source decoupling, not a proof that the uniform source-threshold hypothesis holds for the chain. Persistent positive unrenormalized source variance instead implies source-threshold collapse. Under the uniform-gap hypothesis a source rescaling by $Z_N$ needs $Z_N^2\lambda_N^\perp$ bounded away from zero for persistent static response, a necessary but not sufficient normalization criterion. Pole dominance alone does not establish a surviving nonzero residue.
 
 ### Continuum scaling
 
@@ -167,7 +169,7 @@ lake exe cache get
 bash verify.sh
 ```
 
-The default verification target includes 15 source versions with archived checks. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
+The default verification target includes 15 source versions with archived checks and one new BRIDGE-009–013 pending-check candidate; successful fresh kernel and axiom reports are required before describing the candidate as verified. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
 
 Python certificates are organized by their original experiment; see [computational instructions](computational/README.md). Exact and floating-point calculations are distinguished.
 
@@ -190,9 +192,9 @@ Research manuscripts, source packages and reproducibility archives are organized
 
 ## Open research questions
 
-See the [GR + SM obstruction campaign](docs/gr-sm/obstruction-campaign.md) and [bridge register](docs/gr-sm/bridge-register.csv). The electronic scalar-source map and exact third mixed source identity remain open obligations from the Bridge 005 direction; the auxiliary SU(2) probe is not assumed to be electromagnetic. The immediate spectral frontier is BRIDGE-012 validation and the proposed BRIDGE-013 investigation.
+See the [GR + SM obstruction campaign](docs/gr-sm/obstruction-campaign.md) and [bridge register](docs/gr-sm/bridge-register.csv). The electronic scalar-source map and exact third mixed source identity remain open obligations from the Bridge 005 direction; the auxiliary SU(2) probe is not assumed to be electromagnetic. The immediate spectral frontier is BRIDGE-014 certified finite-size scaling and spectral survival, following BRIDGE-013 conditional decoupling.
 
-- Reconcile the ten-site twisted-chain benchmark against the canonical Hamiltonian and matching excitation sectors.
+- Extend the corrected twisted-chain benchmark beyond ten sites, certify ground and excitation ordering across magnetization sectors, and determine the asymptotic source threshold.
 - Compute source variance, transported chirality, excitation energies, spectral weights, pole residues and infrared fractions across increasing even cycles.
 - Test the hypotheses of conditional source decoupling and determine whether a physically normalized source retains a nonzero response.
 - Establish joint thermodynamic/refinement scaling and transfer to the full flag lift before claiming continuum field reconstruction.

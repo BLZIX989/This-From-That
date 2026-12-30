@@ -1,0 +1,7 @@
+phase,objective,acceptance
+BRIDGE-014,Finite-size and sector certification,Certified sector ground enclosures and source weights on extended even cycles; gap or suppression test with uncertainty
+BRIDGE-015,Transfer to intersecting holonomies,Specify actual graph refinement and transporters; derive local moment estimates and test noncollinear chirality
+BRIDGE-016,Joint thermodynamic/refinement scaling,Specify h N and physical J; prove convergence of normalized source measures with ultraviolet and infrared control
+BRIDGE-017,Reconstruction,Reflection-positive compatible Schwinger functions or equivalent unitary reconstruction; locality and physical Hilbert space
+BRIDGE-018,Physical identification,Independently normalized gauge matter and geometric sources; calculate poles residues dispersion and observable scale
+BRIDGE-019,Empirical and adversarial validation,One independent quantitative prediction with uncertainty and falsification; no post-hoc fit
