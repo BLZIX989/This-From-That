@@ -128,7 +128,7 @@ xy\in E\iff |x\cap y|=3.
 Consequently (B.3),
 
 ```math
-Z_j=\ker\partial_j,\quad B_j=\operatorname{im}\partial_{j+1},
+Z_j=\ker\partial_j,\quad B_j=\mathrm{im}\,\partial_{j+1},
 \qquad B_j\subseteq Z_j,\qquad H_j(\mathcal C)=Z_j/B_j.
 ```
 
@@ -215,13 +215,13 @@ U_g=T_{\delta g}\otimes
 
 ```math
 \Pi^2=\Pi=\Pi^\dagger,\qquad
-\operatorname{im}\Pi=\mathcal H_{\mathrm{kin}}^{V_4^N}.
+\mathrm{im}\,\Pi=\mathcal H_{\mathrm{kin}}^{V_4^N}.
 ```
 
 **FM.12 — Physical Hilbert space and Gauss constraint**
 
 ```math
-\mathcal H_{\mathrm{phys}}=\operatorname{im}\Pi,\qquad
+\mathcal H_{\mathrm{phys}}=\mathrm{im}\,\Pi,\qquad
 \delta^{\mathsf T}\lambda+\mu=0.
 ```
 
@@ -230,8 +230,8 @@ Here $\lambda$ labels electric characters and $\mu$ labels matter characters. In
 ```math
 |D_\tau^{-1}(q)|=
 \begin{cases}
-2^{2L-r_\tau},&q\in\operatorname{im}D_\tau,\\
-0,&q\notin\operatorname{im}D_\tau.
+2^{2L-r_\tau},&q\in\mathrm{im}\,D_\tau,\\
+0,&q\notin\mathrm{im}\,D_\tau.
 \end{cases}
 ```
 
@@ -239,7 +239,7 @@ Here $\lambda$ labels electric characters and $\mu$ labels matter characters. In
 
 ```math
 \begin{aligned}
-\operatorname{rank}_{\mathbb F_2}\delta&=2N,\\
+\mathrm{rank}_{\mathbb F_2}\,\delta&=2N,\\
 \dim\mathcal H_{E,0}&=4^{L-N},\\
 \dim\mathcal H_{\mathrm{phys}}^{(n)}
 &=4^{L-N}\binom{48N}{n},\\
@@ -255,7 +255,7 @@ For $L=2N$ the neutral electric dimension is $4^N$ and the grand-canonical physi
 
 ```math
 H_E|\lambda\rangle
-=\kappa|\operatorname{supp}\lambda|\,|\lambda\rangle.
+=\kappa|\mathrm{supp}\,\lambda|\,|\lambda\rangle.
 ```
 
 **FM.15 — Centered Hubbard energy**
@@ -286,7 +286,7 @@ c_x^\dagger W_{xy}(\widehat h)^\dagger c_y
 ```math
 \boxed{
 H(a)=H_E+H_U+aT,
-\qquad H_{\mathrm{phys}}=H(a)|_{\operatorname{im}\Pi}.
+\qquad H_{\mathrm{phys}}=H(a)|_{\mathrm{im}\,\Pi}.
 }
 ```
 
@@ -313,7 +313,7 @@ i\hbar\dot\psi=H_{\mathrm{phys}}\psi,
 **FM.21 — Shifted positive Hamiltonian**
 
 ```math
-E_0=\min\operatorname{spec}(H_{\mathrm{phys}}),\qquad
+E_0=\min\mathrm{spec}(H_{\mathrm{phys}}),\qquad
 K=H_{\mathrm{phys}}-E_0 I\succeq0,\qquad P_0=\mathbf 1_{\{0\}}(K).
 ```
 
@@ -358,13 +358,13 @@ m_{j+1}^2\leq m_jm_{j+2},\qquad
 \Delta_f=\lim_{j\to\infty}\frac{m_j}{m_{j+1}}.
 ```
 
-Here $f\neq0$ and $f\perp\operatorname{im}P_0$. The limit is in moment order, not spatial system size.
+Here $f\neq0$ and $f\perp\mathrm{im}\,P_0$. The limit is in moment order, not spatial system size.
 
 **FM.25 — Neutral pure-electric gap**
 
 ```math
 \boxed{\Delta_{E,0}=5\kappa,\qquad
-\operatorname{mult}(5\kappa)=C_5.}
+\mathrm{mult}(5\kappa)=C_5.}
 ```
 
 Nonzero twisted neutral support contains a cycle, so at least five links are needed in the tested graphs. Each pentagonal projectivity fixes exactly one nonzero character. This is not the full interacting gauge–matter gap.
@@ -385,7 +385,7 @@ The best affine three-point reciprocal-response approximation has error $1/35$ f
 **FM.27 — Gibbs ensemble**
 
 ```math
-Z(\beta,a)=\operatorname{Tr}_{\mathrm{phys}}e^{-\beta H(a)},\qquad
+Z(\beta,a)=\mathrm{Tr}_{\mathrm{phys}}\,e^{-\beta H(a)},\qquad
 \rho_\beta=Z^{-1}e^{-\beta H_{\mathrm{phys}}},\qquad
 \beta=(k_BT)^{-1}.
 ```
@@ -407,8 +407,8 @@ d_0&=(A_0+3B_0)/4,& d_\chi&=(A_0-B_0)/4\quad(\chi\neq0).
 b&=\frac{B_0}{A_0}=2^{-12}\tanh^{12}(\beta U/4),\\
 r&=\frac{1-b}{1+3b},\qquad z=e^{-\beta\kappa},\\
 Z(\beta,0)&=d_0^N\sum_{\lambda\in(V_4^*)^E}
-z^{|\operatorname{supp}\lambda|}
-r^{|\operatorname{supp}(\delta^{\mathsf T}\lambda)|}.
+z^{|\mathrm{supp}\,\lambda|}
+r^{|\mathrm{supp}(\delta^{\mathsf T}\lambda)|}.
 \end{aligned}
 ```
 
@@ -418,7 +418,7 @@ r^{|\operatorname{supp}(\delta^{\mathsf T}\lambda)|}.
 \begin{aligned}
 Z(\beta,0)&=d_0^N\left(\frac{1+3r}{4}\right)^N(1+3z)^L\,S,\\
 S&=\sum_{\sigma\in V_4^N}
-b^{|\operatorname{supp}\sigma|}
+b^{|\mathrm{supp}\,\sigma|}
 q^{|\{xy:\sigma_y\neq A_{xy}\sigma_x\}|},\\
 q&=\frac{1-z}{1+3z}.
 \end{aligned}
@@ -487,7 +487,7 @@ The inverse is taken on the range of $Q$. This is a finite-dimensional bound und
 **FM.36 — Operational observables**
 
 ```math
-\langle O\rangle_\rho=\operatorname{Tr}(\rho O),\qquad
+\langle O\rangle_\rho=\mathrm{Tr}(\rho O),\qquad
 O(t)=e^{itH/\hbar}Oe^{-itH/\hbar},\qquad
 \ell(x,y)=a_{\mathrm{geom}}d_{\mathcal G}(x,y).
 ```
@@ -601,7 +601,7 @@ t=\frac{m_3}{m_1}\hbar^2\xi^2,
 
 ```math
 \boxed{
-v_O=\operatorname{Var}_\pi(X)=\frac{m_1m_5}{m_3^2}-1\geq0.
+v_O=\mathrm{Var}_\pi(X)=\frac{m_1m_5}{m_3^2}-1\geq0.
 }
 ```
 
@@ -665,7 +665,7 @@ H_J(t)=H_{\mathrm{phys}}-\sum_\alpha J_\alpha(t)O_\alpha.
 ```math
 \boxed{
 Z_{\mathrm{SK}}[J_+,J_-]
-=\operatorname{Tr}(U_{J_+}\rho_{0,\mathrm{phys}}U_{J_-}^\dagger).
+=\mathrm{Tr}(U_{J_+}\rho_{0,\mathrm{phys}}U_{J_-}^\dagger).
 }
 ```
 
@@ -680,8 +680,8 @@ Z_{\mathrm{SK}}[J,J]=1,\qquad |Z_{\mathrm{SK}}[J_+,J_-]|\leq1.
 ```math
 \begin{aligned}
 \chi_R(t,t')&=\frac{i}{\hbar}\Theta(t-t')
-\operatorname{Tr}(\rho_0[O(t),O(t')]),\\
-N(t,t')&=\frac12\operatorname{Tr}(\rho_0\{\delta O(t),\delta O(t')\}).
+\mathrm{Tr}(\rho_0[O(t),O(t')]),\\
+N(t,t')&=\frac12\mathrm{Tr}(\rho_0\{\delta O(t),\delta O(t')\}).
 \end{aligned}
 ```
 
@@ -689,7 +689,7 @@ For a real test function $f$, positivity of the physical state gives
 
 ```math
 \iint f(t)N(t,t')f(t')\,dt\,dt'
-=\operatorname{Tr}(\rho_0 A_f^2)\geq0,\qquad
+=\mathrm{Tr}(\rho_0 A_f^2)\geq0,\qquad
 A_f=\int f(t)\delta O(t)\,dt.
 ```
 
@@ -767,7 +767,7 @@ The normalization, causality, and quadratic positivity conditions follow from mi
 
 ```math
 S_{\mathrm{TD}}^{\mathrm{SK},(2)}[q_r,0]=0,\qquad
-\operatorname{Im}S_{\mathrm{TD}}^{\mathrm{SK},(2)}\geq0,\qquad
+\mathrm{Im}\,S_{\mathrm{TD}}^{\mathrm{SK},(2)}\geq0,\qquad
 \chi_R(t)=0\quad(t<0).
 ```
 
@@ -899,7 +899,7 @@ Gaussian convolution adds variances:
 =\Phi_{\sqrt{\sigma_1^2+\sigma_2^2}}.
 ```
 
-With $s=\sigma^2$, define $\mathcal E_s=\Phi_{\sqrt{s}}$ for $s>0$ and $\mathcal E_0=\operatorname{id}$. Then
+With $s=\sigma^2$, define $\mathcal E_s=\Phi_{\sqrt{s}}$ for $s>0$ and $\mathcal E_0=\mathrm{id}$. Then
 
 ```math
 \boxed{
@@ -923,7 +923,7 @@ The evolution variable $s$ is squared temporal resolution, not microscopic physi
 Concavity and unitary invariance of von Neumann entropy imply
 
 ```math
-S_{\mathrm{vN}}(\rho)=-\operatorname{Tr}(\rho\log\rho),
+S_{\mathrm{vN}}(\rho)=-\mathrm{Tr}(\rho\log\rho),
 \qquad S_{\mathrm{vN}}(\mathcal E_s(\rho))\geq S_{\mathrm{vN}}(\rho).
 ```
 
@@ -938,7 +938,7 @@ S_{\mathrm{vN}}(\mathcal E_{s_2}(\rho))
 At the same time,
 
 ```math
-\boxed{\operatorname{Tr}(H\mathcal E_s(\rho))=\operatorname{Tr}(H\rho).}
+\boxed{\mathrm{Tr}(H\mathcal E_s(\rho))=\mathrm{Tr}(H\rho).}
 ```
 
 This is a mechanism for coarse-grained entropy increase without energy relaxation. It does not imply thermalization to a Gibbs state.
@@ -997,7 +997,7 @@ O_\alpha'&=O_\alpha\otimes I.
 For the specified restricted observables, the source-dependent evolution factorizes and the extra trace equals one:
 
 ```math
-Z'_{\mathrm{SK}}=Z_{\mathrm{SK}}\operatorname{Tr}(U_B\sigma U_B^\dagger)
+Z'_{\mathrm{SK}}=Z_{\mathrm{SK}}\mathrm{Tr}(U_B\sigma U_B^\dagger)
 =Z_{\mathrm{SK}},\qquad
 \dim\mathcal H'=\dim\mathcal H\dim\mathcal K.
 ```
@@ -1021,7 +1021,7 @@ The conditional geometric reconstruction in CAL.464 takes the form
 ```math
 \begin{gathered}
 \mathcal V_{\mathrm{inc}}=0,\qquad
-\operatorname{girth}(\mathcal G)\geq5,\\
+\mathrm{girth}(\mathcal G)\geq5,\\
 (6-r)V_v=12,\qquad r=5.
 \end{gathered}
 ```
@@ -1054,7 +1054,7 @@ For the enlarged two-doublet model, define
 
 ```math
 Q=H_qH_q^\dagger+H_\ell H_\ell^\dagger,\qquad
-\tau=\operatorname{Tr}Q,\quad G=g_2^2g_Y^2,\quad
+\tau=\mathrm{Tr}\,Q,\quad G=g_2^2g_Y^2,\quad
 \delta=G\det Q,\quad h=\sqrt{\tau^2-4\delta/G}.
 ```
 
