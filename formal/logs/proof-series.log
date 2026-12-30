@@ -1,0 +1,58 @@
+2026-12-30T08:08:47Z
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+=== NEW LEAN CERTIFICATES ===
+'TFT.Core.inverse_response_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.midpoint_kernel_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.tangent_remainder_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.tangent_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.tangent_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.finite_spectral_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.finite_hankel_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.midpoint_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.shifted_chord_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.schur_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.affine_dispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.landau_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.anomaly_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.anomaly_SM' depends on axioms: [propext, Quot.sound]
+'TFT.Core.thermal_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.thermal_mixture_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.exact_plaquette_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.exact_plaquette_gap_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.exact_distinction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.exact_three_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.exact_rg_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.thermal_rational_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.log_loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.wrong_exponential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.localizing_diagonal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.graph_cycle_rank' depends on axioms: [propext, Quot.sound]
+'TFT.Core.reducedResponse_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Core.finite_irreducible_distinction' depends on axioms: [propext, Classical.choice, Quot.sound]
+NEW LEAN EXIT=0
+=== ARCHIVED LEAN CALIBRATION ===
+'TFT.Calibration.arbitrary_positive_odds' depends on axioms: [propext, Quot.sound]
+'TFT.Calibration.uniform_bounds_select' depends on axioms: [propext, Quot.sound]
+'TFT.Calibration.bound_sharp' depends on axioms: [propext, Quot.sound]
+'TFT.Calibration.odds_probability_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Calibration.factors_match_grid' does not depend on any axioms
+'TFT.Calibration.calibration_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Calibration.grid_calibration_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CALIBRATION EXIT=0
+=== ARCHIVED LEAN RENORMALIZATION ===
+'TFT.Renorm.dephasing_diagonal_zero' depends on axioms: [propext]
+'TFT.Renorm.stationary_unique' depends on axioms: [propext]
+'TFT.Renorm.midpoint_kernel' depends on axioms: [propext, Quot.sound]
+'TFT.Renorm.finite_threshold_lower' does not depend on any axioms
+'TFT.Renorm.finite_threshold_upper' does not depend on any axioms
+'TFT.Renorm.below_match_fails' does not depend on any axioms
+'TFT.Renorm.above_match_passes' does not depend on any axioms
+RENORMALIZATION EXIT=0
+=== NEW THEOREM DECLARATIONS ===
+28
+=== SEARCH FOR UNPROVED PLACEHOLDERS ===
+No sorryAx or sorry warnings in Lean output.
+=== SOURCE CHECK ===
+=== SOURCE CHECK ===
+No standalone axiom/sorry/admit declaration found.

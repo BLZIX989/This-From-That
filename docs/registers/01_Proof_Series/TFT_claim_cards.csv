@@ -1,0 +1,24 @@
+card_id,source,claim,disposition,volume,hypotheses_or_correction
+C00,No Name.pdf,Spectral-edge reconstruction,proved analytic,I,Dense vacuum-orthogonal probes; extended inverse moments. Empty sector convention must be explicit.
+C01,No Name (1).pdf,Einstein–Langevin variation,conditional,III,Specified Einstein-Hilbert and covariant quadratic influence action; positive noise kernel and Ward identity are independent inputs.
+C02,No Name (2).pdf,Tensor propagation,conditional algebra proved,III,Exact roots and expansion; long-wavelength weak damping and nonnegative stiffness; noise normalization requires specified constitutive model.
+C03,No Name (3).pdf,Microscopic network bath,conditional algebra proved,III,Completing bath squares gives geometric Schur term; full joint Hessian and reference stationary configuration still necessary.
+C04,No Name (4).pdf,Spectral positivity and remainder,proved analytic,I,"Positive measure, finite appropriate moments; equality may occur; no universal strict remainder."
+C05,No Name (5).pdf,Homological survivors,proved finite-dimensional,I,"Homology preserved by chain equivalence, not arbitrary boundary changes."
+C06,No Name (6).pdf,RG dispersion floor,proved affine model,I,"Fixed slopes/content, normalization, weights and interval; threshold shifts may remove floor."
+C07,No Name (7).pdf,Dynamical KMS and entropy,conditional,III,"Constitutive gradient expansion, positivity of dissipative transport, KMS and correct time reversal."
+C08,No Name (8).pdf,Landau bifurcation,proved potential minima,I,Curvature mass is not alone quantum spectral gap; finite quantum ground state can remain symmetric.
+C09,No Name (9).pdf,Period doubling universality,conditional,I,Hyperbolicity plus appropriate bifurcation transversal/scaling asymptotics; not one consequence of arbitrary map.
+C10,No Name (10).pdf,Dimensional transmutation,proved ODE identity,II,Exact nonzero beta flow on interval; two-loop asymptotic scale is not physical mass.
+C11,No Name (11).pdf,Conditional continuum transfer,proved conditional,II,Uniform physical gap and norm/correlation convergence on dense probes required.
+C12,No Name (12).pdf,Multiscale cluster coercivity,corrected; physical estimate open,II,"Require seed with correct scaling, uniform q*<1 losses and sum; product >= exp(-sum/(1-q*)); no derivation from beta function."
+C13,No Name (13).pdf,Constraint closure and metric coupling,conditional,III,"Need independent constraint closure, universal metric, and locality/two-derivative assumptions; not derived from rank six."
+C14,No Name (14).pdf,Localizing Hankel UV–IR bridge,proved conditional,II,Uniform all-order localizing positivity on dense probes equivalent to gap; cannot infer from ordinary moments.
+C15,No Name (15).pdf,Nonperturbative resolvent bridge,corrected; conditional,II,Ordered liminf gives selected exhaustion only; convergence must hold along it. Use semigroup transfer.
+C16,No Name (16).pdf,Unified micro-to-macro synthesis,corrected dependency graph,0,"Conjunction of conditional premises, not unconditional proof."
+C17,No Name (17).pdf,Condensed proof summary,corrected dependency graph,0,No implication from nilpotency to coercivity; missing bridges remain independent.
+C18,No Name (18).pdf,Bulk-viscous Friedmann,corrected conditional,III,"Physical expansion 3H; effective pressure P-3 zeta H, or redefine thermal coefficient; stochastic spatial averaging; positive contribution only for expansion."
+C19,No Name (19).pdf,Horizon KMS,conditional,III,Euclidean regularity fixes period; area law requires Einstein gravity or separate entropy calculation.
+C20,No Name (20).pdf,Chiral anomaly cancellation,corrected conditional,III,"SM sums verified, mixed gauge terms and global anomalies; no unique spectrum; nontrivial alternative hypercharges."
+C21,No Name (21).pdf,Quantum chaos bound,conditional,III,"Analytic bounded normalized correlator and factorization/control in scrambling window, not K>=0 alone; no Feigenbaum equivalence."
+C22,No Name (22).pdf,Thermal gap quenching,original false; replacement proved,III,"Exact two-level counterexample, trace-class Gibbs estimate and separate linear harmonic theorem; no transport gap inference."

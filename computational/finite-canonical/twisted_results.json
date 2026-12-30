@@ -1,0 +1,476 @@
+[
+  {
+    "sites": 600,
+    "links": 1200,
+    "primal_vertices": 120,
+    "primal_incidence": {
+      "5": 720
+    },
+    "twisted_rank": 1200,
+    "gauss_nullity": 0,
+    "physical_neutral_bits": 1200,
+    "neutral_dimension": "4^600",
+    "neutral_log10": 361.23599479677745,
+    "pentagons": 720,
+    "neutral_first_excited_multiplicity": 720,
+    "singleton_charge_cost_hist": {
+      "5": 1800
+    },
+    "singleton_charge_cost_range": [
+      5,
+      5
+    ],
+    "exceptional_singletons": [],
+    "neutral_electric_gap_over_kappa": 5,
+    "rooted_cycle_charge_hist": {
+      "(2, 2, 2)": 600
+    },
+    "min_rooted_cycles_per_charge": 2,
+    "local_singly_occupied_trivial_dim": 4197376,
+    "local_singly_occupied_nontrivial_dim": 4193280,
+    "local_one_doublon_trivial_dim": 50331648,
+    "fermionic_modes": 28800,
+    "half_filled_particle_number": 14400,
+    "ground_band_dimension": "4197376^600",
+    "ground_band_log10": 3973.786724973788,
+    "full_grand_canonical_dim": "2^30000",
+    "half_filled_gap": "min(U,kappa)",
+    "selected_addition_modes_trivial": 3600,
+    "selected_addition_modes_charged": 10800,
+    "selected_addition_mode_counts_by_flux_cost": {
+      "5": 10800
+    },
+    "addition_band_dimension": "600*50331648*4197376^599",
+    "probe_pentagons": [
+      [
+        0,
+        1,
+        145,
+        140,
+        150
+      ],
+      [
+        2,
+        19,
+        135,
+        120,
+        245
+      ]
+    ],
+    "atomic_log_S_bounds": {
+      "lower_fraction": "3901896044142909080259042238074589413/136856905040527360000000000000000000000",
+      "upper_fraction": "34464452899182202382621050077037625933090474643186510602101734088227/1208602697015333227113281228713754624000000000000000000000000000000000",
+      "lower": 0.028510772203912127,
+      "upper": 0.028515949024681814,
+      "width": 5.176820769686583e-06,
+      "tail_upper": 4.514780660330551e-09
+    },
+    "blocks": 1
+  },
+  {
+    "sites": 1198,
+    "links": 2396,
+    "primal_vertices": 236,
+    "primal_incidence": {
+      "5": 1428,
+      "8": 6
+    },
+    "twisted_rank": 2396,
+    "gauss_nullity": 0,
+    "physical_neutral_bits": 2396,
+    "neutral_dimension": "4^1198",
+    "neutral_log10": 721.267869610899,
+    "pentagons": 1428,
+    "neutral_first_excited_multiplicity": 1428,
+    "singleton_charge_cost_hist": {
+      "5": 3594
+    },
+    "singleton_charge_cost_range": [
+      5,
+      5
+    ],
+    "exceptional_singletons": [],
+    "neutral_electric_gap_over_kappa": 5,
+    "rooted_cycle_charge_hist": {
+      "(1, 1, 1)": 8,
+      "(1, 2, 2)": 24,
+      "(2, 2, 2)": 1166
+    },
+    "min_rooted_cycles_per_charge": 1,
+    "local_singly_occupied_trivial_dim": 4197376,
+    "local_singly_occupied_nontrivial_dim": 4193280,
+    "local_one_doublon_trivial_dim": 50331648,
+    "fermionic_modes": 57504,
+    "half_filled_particle_number": 28752,
+    "ground_band_dimension": "4197376^1198",
+    "ground_band_log10": 7934.327494197663,
+    "full_grand_canonical_dim": "2^59900",
+    "half_filled_gap": "min(U,kappa)",
+    "selected_addition_modes_trivial": 7188,
+    "selected_addition_modes_charged": 21564,
+    "selected_addition_mode_counts_by_flux_cost": {
+      "5": 21564
+    },
+    "addition_band_dimension": "1198*50331648*4197376^1197",
+    "probe_pentagons": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        5,
+        18,
+        114,
+        99,
+        239
+      ]
+    ],
+    "atomic_log_S_bounds": {
+      "lower_fraction": "779078576813867513025055433535559686129/13685690504052736000000000000000000000000",
+      "upper_fraction": "6881402428870046409063336332048512644640398103756239950219646239615991/120860269701533322711328122871375462400000000000000000000000000000000000",
+      "lower": 0.05692650850047788,
+      "upper": 0.056936844885948024,
+      "width": 1.0336385470140878e-05,
+      "tail_upper": 9.014512051793333e-09
+    },
+    "blocks": 2
+  },
+  {
+    "sites": 2394,
+    "links": 4788,
+    "primal_vertices": 468,
+    "primal_incidence": {
+      "5": 2844,
+      "8": 18
+    },
+    "twisted_rank": 4788,
+    "gauss_nullity": 0,
+    "physical_neutral_bits": 4788,
+    "neutral_dimension": "4^2394",
+    "neutral_log10": 1441.331619239142,
+    "pentagons": 2844,
+    "neutral_first_excited_multiplicity": 2844,
+    "singleton_charge_cost_hist": {
+      "5": 7180,
+      "6": 2
+    },
+    "singleton_charge_cost_range": [
+      5,
+      6
+    ],
+    "exceptional_singletons": [
+      [
+        618,
+        2,
+        619
+      ],
+      [
+        1216,
+        2,
+        1217
+      ]
+    ],
+    "neutral_electric_gap_over_kappa": 5,
+    "rooted_cycle_charge_hist": {
+      "(0, 2, 2)": 2,
+      "(1, 1, 1)": 24,
+      "(1, 2, 2)": 68,
+      "(2, 2, 2)": 2300
+    },
+    "min_rooted_cycles_per_charge": 0,
+    "local_singly_occupied_trivial_dim": 4197376,
+    "local_singly_occupied_nontrivial_dim": 4193280,
+    "local_one_doublon_trivial_dim": 50331648,
+    "fermionic_modes": 114912,
+    "half_filled_particle_number": 57456,
+    "ground_band_dimension": "4197376^2394",
+    "ground_band_log10": 15855.409032645413,
+    "full_grand_canonical_dim": "2^119700",
+    "half_filled_gap": "min(U,kappa)",
+    "selected_addition_modes_trivial": 14364,
+    "selected_addition_modes_charged": 43092,
+    "selected_addition_mode_counts_by_flux_cost": {
+      "5": 43080,
+      "6": 12
+    },
+    "addition_band_dimension": "2394*50331648*4197376^2393",
+    "probe_pentagons": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        5,
+        18,
+        114,
+        99,
+        239
+      ]
+    ],
+    "atomic_log_S_bounds": {
+      "lower_fraction": "1556856521613020723023357852991761175787/13685690504052736000000000000000000000000",
+      "upper_fraction": "13751316706773698750665798980738012747303099382631417730238591901202573/120860269701533322711328122871375462400000000000000000000000000000000000",
+      "lower": 0.11375798109360939,
+      "upper": 0.11377863660848044,
+      "width": 2.065551487104947e-05,
+      "tail_upper": 1.8013974834718898e-08
+    },
+    "blocks": 4
+  },
+  {
+    "sites": 4786,
+    "links": 9572,
+    "primal_vertices": 932,
+    "primal_incidence": {
+      "5": 5676,
+      "8": 42
+    },
+    "twisted_rank": 9572,
+    "gauss_nullity": 0,
+    "physical_neutral_bits": 9572,
+    "neutral_dimension": "4^4786",
+    "neutral_log10": 2881.459118495628,
+    "pentagons": 5676,
+    "neutral_first_excited_multiplicity": 5676,
+    "singleton_charge_cost_hist": {
+      "5": 14352,
+      "6": 6
+    },
+    "singleton_charge_cost_range": [
+      5,
+      6
+    ],
+    "exceptional_singletons": [
+      [
+        618,
+        2,
+        619
+      ],
+      [
+        1216,
+        2,
+        1217
+      ],
+      [
+        1814,
+        2,
+        1815
+      ],
+      [
+        2412,
+        2,
+        2413
+      ],
+      [
+        3010,
+        2,
+        3011
+      ],
+      [
+        3608,
+        2,
+        3609
+      ]
+    ],
+    "neutral_electric_gap_over_kappa": 5,
+    "rooted_cycle_charge_hist": {
+      "(0, 2, 2)": 6,
+      "(1, 1, 1)": 56,
+      "(1, 2, 2)": 156,
+      "(2, 2, 2)": 4568
+    },
+    "min_rooted_cycles_per_charge": 0,
+    "local_singly_occupied_trivial_dim": 4197376,
+    "local_singly_occupied_nontrivial_dim": 4193280,
+    "local_one_doublon_trivial_dim": 50331648,
+    "fermionic_modes": 229728,
+    "half_filled_particle_number": 114864,
+    "ground_band_dimension": "4197376^4786",
+    "ground_band_log10": 31697.572109540917,
+    "full_grand_canonical_dim": "2^239300",
+    "half_filled_gap": "min(U,kappa)",
+    "selected_addition_modes_trivial": 28716,
+    "selected_addition_modes_charged": 86148,
+    "selected_addition_mode_counts_by_flux_cost": {
+      "5": 86112,
+      "6": 36
+    },
+    "addition_band_dimension": "4786*50331648*4197376^4785",
+    "probe_pentagons": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        5,
+        18,
+        114,
+        99,
+        239
+      ]
+    ],
+    "atomic_log_S_bounds": {
+      "lower_fraction": "3112412411211327143019962691904164155103/13685690504052736000000000000000000000000",
+      "upper_fraction": "27491145262581003433870724278117012952628501940381773290276483224375737/120860269701533322711328122871375462400000000000000000000000000000000000",
+      "lower": 0.2274209262798724,
+      "upper": 0.22746222005354527,
+      "width": 4.129377367286665e-05,
+      "tail_upper": 3.601290040057003e-08
+    },
+    "blocks": 8
+  },
+  {
+    "sites": 9570,
+    "links": 19140,
+    "primal_vertices": 1860,
+    "primal_incidence": {
+      "5": 11340,
+      "8": 90
+    },
+    "twisted_rank": 19140,
+    "gauss_nullity": 0,
+    "physical_neutral_bits": 19140,
+    "neutral_dimension": "4^9570",
+    "neutral_log10": 5761.7141170086,
+    "pentagons": 11340,
+    "neutral_first_excited_multiplicity": 11340,
+    "singleton_charge_cost_hist": {
+      "5": 28696,
+      "6": 14
+    },
+    "singleton_charge_cost_range": [
+      5,
+      6
+    ],
+    "exceptional_singletons": [
+      [
+        618,
+        2,
+        619
+      ],
+      [
+        1216,
+        2,
+        1217
+      ],
+      [
+        1814,
+        2,
+        1815
+      ],
+      [
+        2412,
+        2,
+        2413
+      ],
+      [
+        3010,
+        2,
+        3011
+      ],
+      [
+        3608,
+        2,
+        3609
+      ],
+      [
+        4206,
+        2,
+        4207
+      ],
+      [
+        4804,
+        2,
+        4805
+      ],
+      [
+        5402,
+        2,
+        5403
+      ],
+      [
+        6000,
+        2,
+        6001
+      ],
+      [
+        6598,
+        2,
+        6599
+      ],
+      [
+        7196,
+        2,
+        7197
+      ],
+      [
+        7794,
+        2,
+        7795
+      ],
+      [
+        8392,
+        2,
+        8393
+      ]
+    ],
+    "neutral_electric_gap_over_kappa": 5,
+    "rooted_cycle_charge_hist": {
+      "(0, 2, 2)": 14,
+      "(1, 1, 1)": 120,
+      "(1, 2, 2)": 332,
+      "(2, 2, 2)": 9104
+    },
+    "min_rooted_cycles_per_charge": 0,
+    "local_singly_occupied_trivial_dim": 4197376,
+    "local_singly_occupied_nontrivial_dim": 4193280,
+    "local_one_doublon_trivial_dim": 50331648,
+    "fermionic_modes": 459360,
+    "half_filled_particle_number": 229680,
+    "ground_band_dimension": "4197376^9570",
+    "ground_band_log10": 63381.89826333192,
+    "full_grand_canonical_dim": "2^478500",
+    "half_filled_gap": "min(U,kappa)",
+    "selected_addition_modes_trivial": 57420,
+    "selected_addition_modes_charged": 172260,
+    "selected_addition_mode_counts_by_flux_cost": {
+      "5": 172176,
+      "6": 84
+    },
+    "addition_band_dimension": "9570*50331648*4197376^9569",
+    "probe_pentagons": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        5,
+        18,
+        114,
+        99,
+        239
+      ]
+    ],
+    "atomic_log_S_bounds": {
+      "lower_fraction": "1244704838081587996602634473945794022747/2737138100810547200000000000000000000000",
+      "upper_fraction": "10994160474839122560056114974575002672655861411176496882070453174144413/24172053940306664542265624574275092480000000000000000000000000000000000",
+      "lower": 0.45474681665239847,
+      "upper": 0.4548293869436749,
+      "width": 8.257029127650101e-05,
+      "tail_upper": 7.20107515322723e-08
+    },
+    "blocks": 16
+  }
+]

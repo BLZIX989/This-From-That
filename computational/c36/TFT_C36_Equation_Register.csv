@@ -1,0 +1,37 @@
+canonical_id,sector,role,status,latex
+C36.01,Geometry and topology,Graph data,Input,"\boxed{\Gamma=(V,E,s,d),\qquad s,d:E\longrightarrow V,\quad \Gamma\ \text{connected}.}"
+C36.02,Geometry and topology,Signed incidence,Definition,"D_{ve}=\delta_{v,d(e)}-\delta_{v,s(e)},\qquad \partial_1=D:\Z^E\to\Z^V ."
+C36.03,Geometry and topology,Oriented face boundary,Input / definition,"C_{ep}=c_{ep},\qquad \partial_2=C:\Z^P\to\Z^E ."
+C36.04,Geometry and topology,Boundary composition,Admissibility / cycle consequence,\boxed{\underbrace{DC}_{\text{boundary of a boundary}}=0.}
+C36.05,Microscopic configuration and state space,Residue-group configurations,Model choice,"\mathcal A=R^E,\qquad |\mathcal A|=4^{|E|}."
+C36.06,Microscopic configuration and state space,Finite Hilbert space,Definition,"\mathcal H=\ell^2(\mathcal A;\C),\qquad \langle A'|A\rangle=\delta_{A',A}."
+C36.07,Microscopic configuration and state space,Fourier electric basis,Definition,|\lambda\rangle=4^{-|E|/2} \sum_{A\in\mathcal A}\zeta^{-\sum_e\lambda_eA_e}|A\rangle .
+C36.08,Microscopic configuration and state space,Link shifts and clocks,Definition / identity,"X_e|A\rangle=|A+\mathbf e_e\rangle,\qquad Z_e|A\rangle=\zeta^{A_e}|A\rangle,\qquad Z_eX_e=\zeta X_eZ_e ."
+C36.09,Gauge symmetry and constraints,Effective gauge group,Definition / consequence,"\mathcal G=R^V/R\id,\qquad |\mathcal G|=4^{|V|-1}."
+C36.10,Gauge symmetry and constraints,Gauge action,Definition,"U(g)|A\rangle=|A+D^Tg\rangle,\qquad g\in R^V ."
+C36.11,Gauge symmetry and constraints,Invariant projector,Definition / consequence,"P_{\rm phys}=4^{-|V|}\sum_{g\in R^V}U(g),\qquad \mathcal H_{\rm phys}=\operatorname{ran}P_{\rm phys}."
+C36.12,Gauge symmetry and constraints,Neutral Gauss constraint,Consequence,"\boxed{(\forall v,\ G_v|\psi\rangle=0) \quad\Longleftrightarrow\quad D\lambda=0\pmod4,\qquad G_v=U(\mathbf e_v)-I}"
+C36.13,Gauge symmetry and constraints,Neutral cardinality,Lean-verified theorem,\boxed{\dim\mathcal H_{\rm phys}=|\ker_R D|=4^{|E|-|V|+1}.}
+C36.14,Hamiltonian and interactions,Electric energy,Model choice,H_E|\lambda\rangle= \left[\sum_{e\in E}a_e(1-\cos(\pi\lambda_e/2))\right]|\lambda\rangle .
+C36.15,Hamiltonian and interactions,Closed-cycle shift,Definition,"T_p|\lambda\rangle=|\lambda+c_p\rangle,\qquad c_p=C\mathbf e_p\pmod4 ."
+C36.16,Hamiltonian and interactions,Magnetic energy,Model choice,H_B=\sum_{p\in P}\frac{J_p}{2}(2I-T_p-T_p^\dagger).
+C36.17,Hamiltonian and interactions,Total Hamiltonian,Definition,\boxed{H=\underbrace{H_E}_{\text{electric}}+\underbrace{H_B}_{\text{magnetic cycle shifts}}.}
+C36.18,Hamiltonian and interactions,Positive quadratic form,Lean real form + analytical complex extension,"\langle\psi,H\psi\rangle= \sum_\lambda V_E(\lambda)|\psi_\lambda|^2+ \sum_{p,\lambda}\frac{J_p}{2} |\psi_\lambda-\psi_{\lambda+c_p}|^2\ge0 ."
+C36.19,Hamiltonian and interactions,Ground-shifted Hamiltonian,Derived definition / positivity,"E_0=\min\sigma(H),\qquad K=H-E_0 I\succeq0 ."
+C36.20,Dynamical evolution,Schrodinger equation,Evolution law,"\boxed{i\hbar\,\partial_t|\psi(t)\rangle=H|\psi(t)\rangle,\qquad |\psi(0)\rangle\in\mathcal H_{\rm phys}.}"
+C36.21,Dynamical evolution,Unitary solution,Consequence,"|\psi(t)\rangle=e^{-itH/\hbar}|\psi(0)\rangle,qquad \|\psi(t)\|=\|\psi(0)\| ."
+C36.22,Dynamical evolution,Variational action,Equivalent law,"\boxed{\delta S=0,\quad S=\int\left[\frac{i\hbar}{2} (\langle\psi,\dot\psi\rangle-\langle\dot\psi,\psi\rangle) -\langle\psi,H\psi\rangle\right]\dd t.}"
+C36.23,Spectral geometry,Finite spectral decomposition,Standard finite spectral theorem,"K=\sum_{E\in\sigma(K)} E P_E,\qquad P_EP_{E'}=\delta_{EE'}P_E,\qquad \sum_E P_E=I ."
+C36.24,Spectral geometry,Probe spectral probability,Definition,"\mu_f=\sum_{E>0}\frac{\|P_Ef\|^2}{\|f\|^2}\,\delta_E,\qquad \mu_f((0,\infty))=1 ."
+C36.25,Spectral geometry,Inverse moments,Definition,"m_n(f)=\int_{(0,\infty)} E^{-n}\dd\mu_f(E),\qquad m_0=1 ."
+C36.26,Spectral geometry,Spectral-edge reconstruction,Prior Lean theorem; finite hypotheses,\boxed{\Delta_f=\min\operatorname{supp}\mu_f =\lim_{n\to\infty}m_n^{-1/n} =\lim_{n\to\infty}\frac{m_n}{m_{n+1}}.}
+C36.27,Thermodynamics and statistical mechanics,Partition function,Definition,\boxed{Z(\beta_T)=\Tr_{\mathcal H_{\rm phys}}e^{-\beta_TH}.}
+C36.28,Thermodynamics and statistical mechanics,Gibbs state,Definition,"\rho_{\beta_T}=\frac{e^{-\beta_TH}}{Z(\beta_T)},\qquad \langle O\rangle_{\beta_T}=\Tr(\rho_{\beta_T}O)."
+C36.29,Thermodynamics and statistical mechanics,"Free energy, energy, entropy",Derived definitions / identities,"\mathcal F=-\beta_T^{-1}\ln Z,\qquad U=-\partial_{\beta_T}\ln Z,\qquad S=k_B(\ln Z+\beta_T U)."
+C36.30,Thermodynamics and statistical mechanics,Heat capacity,Consequence,C_V=k_B\beta_T^2\bigl(\langle H^2\rangle_{\beta_T} -\langle H\rangle_{\beta_T}^2\bigr)\ge0 .
+C36.31,Effective fields and physical identification,Euclidean moments,Prior Lean theorem,"C_f(\tau)=\int e^{-\tau E}\dd\mu_f(E),\quad m_{n+1}=\frac{1}{n!}\int_0^\infty\tau^n C_f(\tau)\dd\tau."
+C36.32,Effective fields and physical identification,Normalized Stieltjes response,Definition,"F_f(t)=\int\frac{\dd\mu_f(E)}{1+tX},\qquad Q_f(t)=F_f(t)^{-1}."
+C36.33,Effective fields and physical identification,Irreducible distinction,Prior Lean theorem,"D_f(t)=Q_f(t)-\frac{Q_f(0)+Q_f(2t)}2,\quad \inf_{A,B\in\mathbb R}\max_{j=0,1,2}|Q_f(jt)-A-Bjt|=\frac{D_f(t)}2 ."
+C36.34,Effective fields and physical identification,Finite Schur complement,Analytical identity,"H_{\rm eff}(\eps)=PHP-PHQ\,(QHQ-\eps Q)^{-1}_{Q\mathcal H}\,QHP ."
+C36.35,Effective fields and physical identification,Dimensional calibration,Unfixed input,"H_{\rm phys}=E_{\rm unit}\widehat H,\qquad x_{\rm phys}=\ell_{\rm unit}\widehat x,\qquad t_{\rm unit}=\hbar/E_{\rm unit}."
+C36.36,Effective fields and physical identification,Continuum and observation test,Conditional criterion; open,"\boxed{O_{\rm target}=\lim_{h\to0,\,L\to\infty}\mathcal R_{h,L}O_{h,L}, \qquad |O_{\rm target}-O_{\rm obs}|\le \epsilon_{\rm obs}.}"

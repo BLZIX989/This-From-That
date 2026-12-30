@@ -1,0 +1,10 @@
+{
+  "gauge_covariance_flag_checks": 36864,
+  "flag_orbits": 6,
+  "allowed_two_flag_hops": 2,
+  "max_norm_coefficient": 918720,
+  "band_isolation_ratio_upper": "1/1837440",
+  "band_isolation_ratio_decimal": 5.442354580285615e-07,
+  "local_ground_trivial_dim": 4197376,
+  "local_ground_nontrivial_dim": 4193280
+}

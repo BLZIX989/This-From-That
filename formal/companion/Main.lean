@@ -1,0 +1,11 @@
+import ThisFromThat
+
+#check ThisFromThat.kernel_tangent_identity
+#check ThisFromThat.kernel_tangent_lower
+#check ThisFromThat.FiniteCompressedSpectrum.midpointDefect_eq_distinction
+#check ThisFromThat.FiniteCompressedSpectrum.distinction_lower_bound
+#check ThisFromThat.FiniteCompressedSpectrum.distinction_pos
+#check ThisFromThat.affine_fit_midpoint_error
+#check ThisFromThat.affine_fit_error_ge_half_midpoint_defect
+#check ThisFromThat.plaquette_exact_jensen_equality
+#check ThisFromThat.plaquette_exact_minimax_error

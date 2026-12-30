@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite this repository and identify the specific manuscript, commit or reproducibility archive."
+title: "This From That: Finite Mathematical Foundations and Constructive Microscopic-to-Physical Reconstruction"
+authors:
+  - family-names: Blaze
+    given-names: Keith
+repository-code: "https://github.com/BLZIX989/This-From-That"
+type: software

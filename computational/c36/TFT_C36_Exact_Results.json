@@ -1,0 +1,36 @@
+{
+  "scope": "Explicit circulant size-matched benchmark; not identification of archived geometry.",
+  "vertices": 9570,
+  "oriented_edges": 19140,
+  "connected": true,
+  "degree": 4,
+  "square_faces_verified": 9570,
+  "tree_minor_determinant": 1,
+  "independent_mod4_gauss_constraints": 9569,
+  "free_Z4_labels": 9571,
+  "neutral_states_exact": "4^9571",
+  "neutral_states_decimal_digits": 5763,
+  "log10_neutral_states": "5762.31617699992803878138992281624551839669071",
+  "scientific_mantissa": "2.07098522215975240926162472134013336440042854",
+  "graph_sha256": "5811e6fa9564d332d7cd52edffffec83798f4688a864353e00a095e3741a192e",
+  "deterministic_reconstruction_test": "passed",
+  "plaquette_characteristic_polynomial": "(-4*a - b + x)**2*(8*a*b - 8*a*x - 2*b*x + x**2)",
+  "plaquette_couplings": {
+    "a": 1,
+    "b": 3
+  },
+  "plaquette_eigenvalues": [
+    2,
+    7,
+    7,
+    12
+  ],
+  "plaquette_gap": 5,
+  "electric_magnetic_commutator_nonzero": true,
+  "large_graph_example_couplings": {
+    "a_e": "1",
+    "J_p": "1/19140"
+  },
+  "large_graph_magnetic_budget": "1/2",
+  "large_graph_gap_lower_bound": "1/2 (analytic min-max and trial-state estimate; arithmetic exact)"
+}
