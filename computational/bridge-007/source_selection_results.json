@@ -1,0 +1,170 @@
+{
+  "exact_assertions": 333905,
+  "finite_susceptibility": [
+    {
+      "graph": "K1,1",
+      "m0_dimension": 5,
+      "m1_dimension": 4,
+      "E0": -6,
+      "chi": [
+        [
+          "4",
+          "-4"
+        ],
+        [
+          "-4",
+          "4"
+        ]
+      ],
+      "eigenvalues": {
+        "8": 1,
+        "0": 1
+      },
+      "selected_vector": [
+        1,
+        -1
+      ],
+      "ground_norm": "5"
+    },
+    {
+      "graph": "K2,2",
+      "m0_dimension": 85,
+      "m1_dimension": 80,
+      "E0": -20,
+      "chi": [
+        [
+          "52/15",
+          "16/5",
+          "-10/3",
+          "-10/3"
+        ],
+        [
+          "16/5",
+          "52/15",
+          "-10/3",
+          "-10/3"
+        ],
+        [
+          "-10/3",
+          "-10/3",
+          "52/15",
+          "16/5"
+        ],
+        [
+          "-10/3",
+          "-10/3",
+          "16/5",
+          "52/15"
+        ]
+      ],
+      "eigenvalues": {
+        "40/3": 1,
+        "4/15": 2,
+        "0": 1
+      },
+      "selected_vector": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "ground_norm": "9"
+    }
+  ],
+  "geometry": {
+    "geometry_rows": [
+      {
+        "N": 600,
+        "lift_nodes": 3600,
+        "edges": 7200,
+        "bipartition": [
+          1800,
+          1800
+        ]
+      },
+      {
+        "N": 1198,
+        "lift_nodes": 7188,
+        "edges": 14376,
+        "bipartition": [
+          3594,
+          3594
+        ]
+      },
+      {
+        "N": 2394,
+        "lift_nodes": 14364,
+        "edges": 28728,
+        "bipartition": [
+          7182,
+          7182
+        ]
+      },
+      {
+        "N": 4786,
+        "lift_nodes": 28716,
+        "edges": 57432,
+        "bipartition": [
+          14358,
+          14358
+        ]
+      },
+      {
+        "N": 9570,
+        "lift_nodes": 57420,
+        "edges": 114840,
+        "bipartition": [
+          28710,
+          28710
+        ]
+      }
+    ],
+    "nonflat_witness": {
+      "lift_cycle": [
+        1,
+        25,
+        12,
+        18,
+        6,
+        0,
+        900,
+        121,
+        213,
+        45
+      ],
+      "base_cycle": [
+        0,
+        4,
+        2,
+        3,
+        1,
+        0,
+        150,
+        20,
+        35,
+        7
+      ],
+      "length": 10,
+      "quaternion_Zphi": [
+        [
+          0,
+          0
+        ],
+        [
+          -4181,
+          -6765
+        ],
+        [
+          -6765,
+          -10946
+        ],
+        [
+          -2584,
+          -4181
+        ]
+      ],
+      "note": "real scalar normalization suppressed; nonzero imaginary part implies nonidentity SO(3) holonomy"
+    },
+    "cycles_tested": 2
+  }
+}

@@ -1,0 +1,44 @@
+equation_id,proof_id,title,source_file,start_line,end_line,pdf_page,raw_tex,raw_sha256,source_sha256,scope,status
+MS.01,GRSM.T20,Static susceptibility and strict staggered sign,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,22,25,1,"\boxed{H_2=J_{\mathrm{ex}} K,\qquad
+ K=\sum_{ij\in E(\widetilde{\mathcal G})}(\mathbf S_i\cdot\mathbf S_j-4I),
+ \quad J_{\mathrm{ex}}=\frac{a^2}{4}
+ \left(\frac1U+\frac3{U+\kappa}\right)>0.}",89875fa4e10eb3b1a33b6f4a06e17b488e641abc2c98ead46359bb3910f8fd6e,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Connected bipartite lift with archived maximal-spin singlet; identity spin,PROVED_CONDITIONAL_FINITE
+MS.02,GRSM.T20,Static susceptibility and strict staggered sign,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,36,41,2,"\boxed{\begin{aligned}
+ E(\mathbf h)&=E(0)-\tfrac12\mathbf h^T\chi\mathbf h+O(\|\mathbf h\|^3),\\
+ J_{\rm ex}\chi_{ij}&=\widehat\chi_{ij}
+ =2\langle0|S_i^z R_K S_j^z|0\rangle
+ =\langle0|S_i^- R_K S_j^+|0\rangle .
+\end{aligned}}",4c932002fcf8a49986df4f89aad881f025ffff6afbad113c84c02fb76469c5bd,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Connected bipartite lift with archived maximal-spin singlet; identity spin,PROVED_CONDITIONAL_FINITE
+MS.03,GRSM.T20,Static susceptibility and strict staggered sign,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,47,48,2,"\boxed{\eta_i\eta_j\widehat\chi_{ij}>0
+\quad\text{for every }i,j\text{ in a connected cover}.}",4f3c41f2dbe797c04ea10498866985a9e0ff4c803b7185d14aa144f77d88ccf0,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Connected bipartite lift with archived maximal-spin singlet; identity spin,PROVED_CONDITIONAL_FINITE
+MS.04,GRSM.T21,Exact source null space and unique trace-normalized spatial response,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,54,56,3,"\boxed{\widehat\chi\succeq0,\qquad
+ \ker\widehat\chi=\operatorname{span}\{\mathbf1\},\qquad
+ \operatorname{rank}\widehat\chi=6N-1.}",84770a644f155592a252d619f83d327c565c3582fe7146b378c16f24c4e75ab3,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Spatial ray only; specified local trace norm; spin-axis degeneracy,PROVED_CONDITIONAL_FINITE
+MS.05,GRSM.T21,Exact source null space and unique trace-normalized spatial response,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,63,65,3,"\boxed{\max_{\|\mathbf f\|_2=1}\mathbf f^T\widehat\chi\mathbf f
+ =\lambda_1,\qquad
+ \mathbf f_*=\pm D_\eta\mathbf v,\quad v_i>0.}",73333359bc1c7f70ac0f407b5f3ca2eb207e17129bf32249cc0c0b084e37bb67,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Spatial ray only; specified local trace norm; spin-axis degeneracy,PROVED_CONDITIONAL_FINITE
+MS.06,GRSM.T22,Source metric nonselection obstruction,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,71,75,3,"\boxed{G=C^{1/2}(I-\varepsilon\mathbf w\mathbf w^T)C^{1/2}>0,
+\quad
+\underset{\mathbf f^TG\mathbf f=1}{\arg\max}
+\,\mathbf f^TC\mathbf f
+ =\operatorname{span}(\mathbf f_0)\cap\{\mathbf f^TG\mathbf f=1\}.}",2abe01f2b9e9dca1ea850f44b73dace2623cf11c6bff630139694a29135f6073,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Physical normalization not selected; no spontaneous source dynamics,PROVED_OBSTRUCTION
+MS.07,GRSM.T23,Finite projected strong-coupling response transfer,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,82,83,4,"\boxed{\lim_{a\to0,\;a\ne0}J_{\rm ex}(a)\,
+ \chi^{\rm full}_{ij}(a)=\widehat\chi_{ij}.}",9b92724a4f00f68c81be1d3ec1a32a73772cd51e672070b94c02684840e9a06b,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,"Fixed finite size, a tends to zero; no uniform bound",PROVED_CONDITIONAL_FINITE
+MS.08,GRSM.T24,Conditional microscopic static scalar matching contribution,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,89,90,4,"\boxed{c_{R,\mathrm{spin}}^{\rm conditional}
+ =\frac{2jk\,\chi^{\rm full}_{ij}}{V_{\rm phys}G_{\rm ew}r_qr_\ell}.}",14d89fa9ffcebbdecf858aa4578726408e6afb80a1a05e8bfc95009872c497e1,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Requires independently derived source dictionary and volume/time calibration; not full physical c_R,PROVED_CONDITIONAL_FINITE
+MS.09,GRSM.T25,Covariant second-order exchange for original spin transporter,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,97,98,4,"\boxed{H_2^{V}=J_{\mathrm{ex}}\sum_{(i,j)\in E(\widetilde{\mathcal G})}
+ \big(\mathbf S_j\cdot R_{ji}\mathbf S_i-4I\big).}",8b80043c4c8783108aca79144f3cfa134cd544ed753ccd59369094e22d7d9cfb,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,"Exact second-order, arbitrary spin rotation on edge; not an all-order result",PROVED_CONDITIONAL_FINITE
+MS.10,GRSM.T26,Exact nonflat original 600-cell lifted spin holonomy obstruction,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,112,117,5,"\boxed{\begin{aligned}
+ Q_{\gamma}&\ \propto\
+ -(4181+6765\phi)\,\mathrm i-(6765+10946\phi)\,\mathrm j\\
+ &\hspace{16mm}-(2584+4181\phi)\,\mathrm k,\quad
+ \Re Q_\gamma=0,\quad \operatorname{Ad}Q_\gamma\ne I .
+\end{aligned}}",692503e8924139b217dbb027854c7ed4bc52d11c82ac9b0f7977adf6f2405afd,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Regular 600-cell original full hopping; cannot remove by local spin frames; no no-go for other selectors,PROVED_OBSTRUCTION
+MS.11,GRSM.T27,Exact dimer and balanced four-node response spectra,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,124,131,5,"\boxed{\begin{aligned}
+ \widehat\chi_{K_{1,1}}&=\begin{pmatrix}4&-4\\-4&4\end{pmatrix},
+ &\operatorname{spec}&=(8,0),\\
+ \widehat\chi_{K_{2,2}}&=\frac1{15}
+ \begin{pmatrix}52&48&-50&-50\\48&52&-50&-50\\
+ -50&-50&52&48\\-50&-50&48&52\end{pmatrix},
+ &\operatorname{spec}&=(40/3,4/15,4/15,0).
+\end{aligned}}",8fda6728e024d4b15fd713c0c05901462f61bf8e9a56d69f67bc2cc343c0e249,0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb,Identity spin small exact systems; not full many-body graph spectra,PROVED_FINITE_IDENTITY

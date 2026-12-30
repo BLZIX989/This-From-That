@@ -3122,3 +3122,46 @@ OR.10,TFT-BRIDGE-006,"Independent electronic orbit sources, distance and pair co
               \frac{|c_n|\rho^{n+1}}{4M}\right)
  \quad\Longrightarrow\quad
  \operatorname{sgn}\mathcal D_{XY}=\operatorname{sgn}c_n.}",89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94
+MS.01,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,22,25,MS.01,explicit,Static susceptibility and strict staggered sign [PROVED_CONDITIONAL_FINITE],MS,MS.01,84f237b11f82c616d9cd1e7769cfaaeaa3936b32fd0c99fd9c0e9b91a072268e,"\boxed{H_2=J_{\mathrm{ex}} K,\qquad
+ K=\sum_{ij\in E(\widetilde{\mathcal G})}(\mathbf S_i\cdot\mathbf S_j-4I),
+ \quad J_{\mathrm{ex}}=\frac{a^2}{4}
+ \left(\frac1U+\frac3{U+\kappa}\right)>0.}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+MS.02,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,36,41,MS.02,explicit,Static susceptibility and strict staggered sign [PROVED_CONDITIONAL_FINITE],MS,MS.02,0630573b199c86bf10e2a7f23e5b78c2496aef2c3bacf136c0cb64f7c3bd8b59,"\boxed{\begin{aligned}
+ E(\mathbf h)&=E(0)-\tfrac12\mathbf h^T\chi\mathbf h+O(\|\mathbf h\|^3),\\
+ J_{\rm ex}\chi_{ij}&=\widehat\chi_{ij}
+ =2\langle0|S_i^z R_K S_j^z|0\rangle
+ =\langle0|S_i^- R_K S_j^+|0\rangle .
+\end{aligned}}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+MS.03,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,47,48,MS.03,explicit,Static susceptibility and strict staggered sign [PROVED_CONDITIONAL_FINITE],MS,MS.03,374829beb94e056de058b57414d624eb4bcd1e19c65d52491e157761be4e9760,"\boxed{\eta_i\eta_j\widehat\chi_{ij}>0
+\quad\text{for every }i,j\text{ in a connected cover}.}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+MS.04,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,54,56,MS.04,explicit,Exact source null space and unique trace-normalized spatial response [PROVED_CONDITIONAL_FINITE],MS,MS.04,f5f22c10a624cb6c6edd1ae6f31bb5f2340cc2b832bfd6e444138eba51b034d7,"\boxed{\widehat\chi\succeq0,\qquad
+ \ker\widehat\chi=\operatorname{span}\{\mathbf1\},\qquad
+ \operatorname{rank}\widehat\chi=6N-1.}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+MS.05,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,63,65,MS.05,explicit,Exact source null space and unique trace-normalized spatial response [PROVED_CONDITIONAL_FINITE],MS,MS.05,7af50c25c612fd1571c7e98c7c8054df99eb79f3da2ca65059778149371782f4,"\boxed{\max_{\|\mathbf f\|_2=1}\mathbf f^T\widehat\chi\mathbf f
+ =\lambda_1,\qquad
+ \mathbf f_*=\pm D_\eta\mathbf v,\quad v_i>0.}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+MS.06,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,71,75,MS.06,explicit,Source metric nonselection obstruction [PROVED_OBSTRUCTION],MS,MS.06,b2721f4e7e977406ddae8f292f39df614d9255624f70c8100cd7eff3f03078ae,"\boxed{G=C^{1/2}(I-\varepsilon\mathbf w\mathbf w^T)C^{1/2}>0,
+\quad
+\underset{\mathbf f^TG\mathbf f=1}{\arg\max}
+\,\mathbf f^TC\mathbf f
+ =\operatorname{span}(\mathbf f_0)\cap\{\mathbf f^TG\mathbf f=1\}.}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+MS.07,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,82,83,MS.07,explicit,Finite projected strong-coupling response transfer [PROVED_CONDITIONAL_FINITE],MS,MS.07,55a27dc4992ec0990c6f98a81edff5aa56da0a72ad193a22fa10d89356ccf07d,"\boxed{\lim_{a\to0,\;a\ne0}J_{\rm ex}(a)\,
+ \chi^{\rm full}_{ij}(a)=\widehat\chi_{ij}.}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+MS.08,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,89,90,MS.08,explicit,Conditional microscopic static scalar matching contribution [PROVED_CONDITIONAL_FINITE],MS,MS.08,5f87237d262cb1ef2cb04fe2355fbf9f9e37a524c57c7a0435ad7ee532bd4b0b,"\boxed{c_{R,\mathrm{spin}}^{\rm conditional}
+ =\frac{2jk\,\chi^{\rm full}_{ij}}{V_{\rm phys}G_{\rm ew}r_qr_\ell}.}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+MS.09,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,97,98,MS.09,explicit,Covariant second-order exchange for original spin transporter [PROVED_CONDITIONAL_FINITE],MS,MS.09,652d291bee144a7d8c8a18e7476ea560528c1892218dfe3a6510ece4d0f2e94b,"\boxed{H_2^{V}=J_{\mathrm{ex}}\sum_{(i,j)\in E(\widetilde{\mathcal G})}
+ \big(\mathbf S_j\cdot R_{ji}\mathbf S_i-4I\big).}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+MS.10,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,112,117,MS.10,explicit,Exact nonflat original 600-cell lifted spin holonomy obstruction [PROVED_OBSTRUCTION],MS,MS.10,721e82ae8d46047581bea386ed9d8de5dadb20a0f902ff400a7ebed29cbc4222,"\boxed{\begin{aligned}
+ Q_{\gamma}&\ \propto\
+ -(4181+6765\phi)\,\mathrm i-(6765+10946\phi)\,\mathrm j\\
+ &\hspace{16mm}-(2584+4181\phi)\,\mathrm k,\quad
+ \Re Q_\gamma=0,\quad \operatorname{Ad}Q_\gamma\ne I .
+\end{aligned}}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
+MS.11,TFT-BRIDGE-007,Microscopic low-energy source selection and nonflat spin transport,TFT_BRIDGE_007_Microscopic_Source_Selection.tex,124,131,MS.11,explicit,Exact dimer and balanced four-node response spectra [PROVED_FINITE_IDENTITY],MS,MS.11,a9e3ed5087c3500b83dcb43cbaf853a7c657b09de76d7b6a8087488c44daa4de,"\boxed{\begin{aligned}
+ \widehat\chi_{K_{1,1}}&=\begin{pmatrix}4&-4\\-4&4\end{pmatrix},
+ &\operatorname{spec}&=(8,0),\\
+ \widehat\chi_{K_{2,2}}&=\frac1{15}
+ \begin{pmatrix}52&48&-50&-50\\48&52&-50&-50\\
+ -50&-50&52&48\\-50&-50&48&52\end{pmatrix},
+ &\operatorname{spec}&=(40/3,4/15,4/15,0).
+\end{aligned}}",0800c879472d0e1520d0eb0016fd7cd2e66882bbe91fdd4264c4c60e6a1245cb
