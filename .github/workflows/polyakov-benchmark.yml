@@ -4,10 +4,12 @@ on:
   push:
     paths:
       - 'computational/polyakov/**'
+      - 'formal/lean-4.19/polyakov/**'
       - '.github/workflows/polyakov-benchmark.yml'
   pull_request:
     paths:
       - 'computational/polyakov/**'
+      - 'formal/lean-4.19/polyakov/**'
       - '.github/workflows/polyakov-benchmark.yml'
   workflow_dispatch:
 
@@ -22,5 +24,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Check exact rational discrete action
+      - name: Check original rational discrete action
         run: python3 computational/polyakov/polyakov_discrete.py
+      - name: Verify variable metric, stress, Weyl and switch
+        run: python3 computational/polyakov/test_worldsheet.py
+      - name: Reproduce continuum refinement certificate
+        run: |
+          python3 computational/polyakov/convergence.py > "$RUNNER_TEMP/polyakov-results.json"
+          cmp computational/polyakov/convergence-results.json "$RUNNER_TEMP/polyakov-results.json"
