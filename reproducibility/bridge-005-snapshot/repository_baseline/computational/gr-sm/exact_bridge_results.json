@@ -1,0 +1,75 @@
+{
+  "T01 common symbol accepts factorized blocks": true,
+  "T01 common symbol rejects species-dependent block": true,
+  "R80 densitized metric reconstruction": true,
+  "R108-R109 conditional two-polarization dimension": true,
+  "T02 five independent constraints": true,
+  "SU3 cubic anomaly": true,
+  "SU3 squared hypercharge": true,
+  "SU2 squared hypercharge": true,
+  "cubic hypercharge": true,
+  "mixed gravitational hypercharge": true,
+  "SU2 doublet parity": true,
+  "minimal_family_hypercharges": [
+    "1/6",
+    "-2/3",
+    "1/3",
+    "-1/2",
+    "1",
+    "1/2"
+  ],
+  "T03 maximal common central kernel": true,
+  "center_kernel_integer_triples": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      1,
+      0,
+      4
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      5
+    ]
+  ],
+  "P0314 photon eigenmode": true,
+  "P0314 Z eigenmode": true,
+  "P0314 orthogonal neutral eigenmodes": true,
+  "P0202 Higgs stationarity": true,
+  "P0202 Higgs mass squared": true,
+  "unbroken Q on lower Higgs": true,
+  "SM electric charges": true,
+  "SM one-loop b coefficients canonical gY": true,
+  "GUT-normalized b1": true,
+  "b_Y_2_3": [
+    "41/6",
+    "-19/6",
+    "-7"
+  ],
+  "T05 C2 zz": true,
+  "T05 C2 xx": true,
+  "T05 C3 zxx": true,
+  "T05 exact noncommuting mixed derivative incl contacts": true,
+  "T05 published scalar expression": true,
+  "mixed_derivative": "-a*b**2*(c**2/h0 + t)/cosh(b*h0)**2 + b*e - b*(-a*c**2/h0**2 + 2*c*d/h0)*tanh(b*h0)",
+  "scope": "Symbolic consequences of selected input field content and a specified finite two-state theory; not physical identification or a new Lean kernel check."
+}

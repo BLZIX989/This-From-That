@@ -1,0 +1,3 @@
+38 exact assertions passed
+projected two-cell {'physical_dimension': 3270, 'projected_unnormalized_trace_words': [0, 0, 0, -79872], 'orthogonal': [0, 0, 0, 0], 'coefficient': '104/1635', 'decimal': 0.06360856269113149, 'note': 'Gauge-fixed tree, residual diagonal projector; full-rank formula does not apply.'}
+actual coefficients [(600, '11520000/276441601', 0.04167245435682453), (1198, '45926528/1102160001', 0.041669565179584124), (2394, '183399552/4401436033', 0.041668117092910614), (4786, '732985472/17591345025', 0.04166739217258914), (9570, '2930716800/70336590721', 0.04166702949287237)]

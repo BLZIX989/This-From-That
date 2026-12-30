@@ -1,0 +1,11 @@
+{
+  "repository": "BLZIX989/This-From-That",
+  "branch": "research/gr-sm-constructive-bridges",
+  "baseline_commit": "cd07b70fe9b2e497d9a6f68236f9da747b314c11",
+  "published_commit": "daa5f049d7aae438600e670466801e674b9be984",
+  "verified_tree": "9893de1347dd62d0b1274470c6040c30779004c1",
+  "verified_git_blob_count": 17,
+  "prior_T01_T05_exact_rerun": "26 assertions; byte-identical archived JSON; T04 analytical and not one of the checks",
+  "prior_results_sha256": "ebb7a414c34eacd7a756b2433e1c453e264f56d0fbb07426f233063fc39fa915",
+  "main_branch_modified": false
+}

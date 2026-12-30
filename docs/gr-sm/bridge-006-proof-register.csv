@@ -1,0 +1,29 @@
+proof_id,title,status,dependency_nodes,source_registry_anchors,source_file,source_line,pdf_page,equation_labels,raw_tex,sha256_exact_raw_tex,source_sha256,verification,scope
+GRSM.T13,Independent gauge-invariant orbit probes and atomic singlet sum,PROVED_FINITE_IDENTITY,GRSM.B02;GRSM.B15,FM.11–19;ES.02;EX.06,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,44,2,OR.01;OR.03,"\boxed{\sum_{f\in X,g\in Y}P^{(f,g)}_s
+=4I-\mathbf S_X\cdot\mathbf S_Y.}",ebb67f7000a1c7b9573ebd2f58cfd96769217e91314b740371d8e2c9b587bec5,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Gauge/number invariance and exact spin projector algebra,Identity spin and atomic single occupation for OR.03
+GRSM.T14,Pair-source contact spin decomposition,PROVED_CONDITIONAL_FINITE,GRSM.B02;GRSM.B15,ES.02;FM.18;archived_projected_two_cell.py:91–121,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,35,2,OR.02,"\boxed{V^\dagger V=I_4,\qquad
+ C=c_s P_s+c_t P_t,\qquad
+ c_s,c_t\ge0,\quad
+ \Delta_{ST}=c_s-c_t.}",48ecd10d873193520aa9c0201e38ca0ad2bc79462197b47d588accf1873ab81d,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,"Equivariance, Gram whitening and Schur lemma",Singlet base vector and positive Gram matrix; no contact difference sign
+GRSM.T15,Mixed Gibbs Hessian and lifted distance exclusion,PROVED_CONDITIONAL_FINITE,GRSM.B02;GRSM.B03;GRSM.B15;GRSM.B22,GRSM.T05;GRSM.T10;FM.18;Bridge 003,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,61,2,OR.04;OR.05,"\boxed{\mathcal D_{XY}=O(\beta^{2d+2}),\qquad
+ d=\infty\ \Longrightarrow\ \mathcal D_{XY}=0
+ \text{ for all real }\beta>0.}",dd027b5c5c897a0a3e5e8603179dc71fe972a92f326f3e27ea81fbb6387830e0,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,"Duhamel, balanced flow, Euler tour and independent spin rotations; exact path traces",Spin-independent hopping; finite graph; not uniform in volume
+GRSM.T16,Canonical shortest-path leading transport coefficient,PROVED_CONDITIONAL_FINITE,GRSM.B03;GRSM.B04;GRSM.B15;GRSM.B22,FM.13;FM.18;GRSM.T11;ES.09,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,90,3,OR.06;OR.07,"\boxed{\begin{aligned}
+ \mathcal D_{XY}(\beta,\theta;\mathbf u,\mathbf v)
+ &=-\underbrace{\frac{\ell_{2d+2}(F)\mathcal W_{XY}(\theta)}
+               {2(2d+1)!}}_{\text{canonical transport coefficient}}\,
+       a^{2d}\beta^{2d+2}(\mathbf u\cdot\mathbf v)
+       +O(\beta^{2d+3}).
+\end{aligned}}",a38fceb3d907f416621d36db1191aa5f47c99aacc4d68402ff8fe8a1af1d5812,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Fixed-number determinant and independent exact signed-Fock path/diamond traces,"Full twisted rank, identity spin; fixed finite graph and high temperature"
+GRSM.T17,Adjacent cross-source positive coefficient and source nonselection,PROVED_CONDITIONAL_FINITE,GRSM.B02;GRSM.B15;GRSM.B22,GRSM.T07;GRSM.T09;OR.07;ES.04,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,103,3,OR.08,"\boxed{\mathcal D_{XY}=
+ \underbrace{\frac{F^2}{6(2F-1)(2F-3)}}_{C_F>0}
+ a^2\beta^4\,\mathbf u\cdot\mathbf v+O(\beta^5),
+ \qquad \lim_{F\to\infty}C_F=\tfrac1{24}.}",10aecbf3ad1787ffa4773497b2d1101d5c87e275c0864bb7896ccf1b9c5c3dda,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Exact rational five-size evaluation and separate projected two-cell certificate,Infinitesimal source Hessian at high temperature; not physical c_R
+GRSM.T18,Phase interference and contact-preserving loop exclusion,PROVED_CONDITIONAL_FINITE,GRSM.B03;GRSM.B04;GRSM.B22,GRSM.T10;GRSM.T11;OR.07,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,113,4,OR.09,"\boxed{\mathcal W_{XY}''(0)=
+ -\mathbb E_h\sum_{f\in X,g\in Y}
+           \sum_{p,q:g\to f,\ |p|=|q|=d}
+           (\Phi_p-\Phi_q)^2\le0.}",d354162267abe307e6afe68d7d3e68ae85326bb4db027c7cfaa336b691e66e78,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Shortest path pair squared-phase identity and diamond exact check,"Abelian phase, identity spin, leading coefficient; not non-Abelian transporter"
+GRSM.T19,Explicit finite high-temperature sign interval,PROVED_CONDITIONAL_FINITE,GRSM.B04;GRSM.B15;GRSM.B22,OR.04;OR.07–08;GRSM.T05,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,122,4,OR.10,"\boxed{0<\beta<\min\left(\frac{\rho}{2},
+              \frac{|c_n|\rho^{n+1}}{4M}\right)
+ \quad\Longrightarrow\quad
+ \operatorname{sgn}\mathcal D_{XY}=\operatorname{sgn}c_n.}",a2a2c39138e0319003ba57b6e641980a65ab25c43a99094b77ed6e175152cf6c,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Complex trace bounds and Cauchy coefficient estimate,Fixed finite volume and nonzero leading coefficient; no uniform limit

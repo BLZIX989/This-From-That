@@ -1,0 +1,153 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.83in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}\definecolor{proofred}{HTML}{912E35}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily THIS FROM THAT}\fancyhead[R]{\small\sffamily TFT-BRIDGE-006}\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\theequation}{OR.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\dd}{\mathrm d}
+\begin{document}
+\begin{center}
+{\color{proofred}\sffamily TFT-BRIDGE-006 / ORBIT-RESOLVED RESPONSE}\par\vspace{8pt}
+{\huge\bfseries\color{navy}This From That}\par\vspace{6pt}
+{\Large Independent electronic sources, distance-controlled\\response and pair-channel contact}\par\vspace{6pt}
+Keith Blaze\quad December 30, 2026
+\end{center}
+\textbf{Abstract.} The finite canonical FM.18 Hamiltonian is tested with two independent, disjoint gauge-invariant orbit spin probes. A balanced-flow and spin-rotation argument proves that their mixed free-energy response starts no earlier than inverse-temperature order $2d+2$, where $d$ is the distance in the lifted orbit graph. In the identity-spin transporter and full-rank twisted Gauss sector the leading coefficient is computed exactly by the canonical fermion determinant. At adjacent orbits it is strictly positive for parallel spin sources, favoring antiparallel orientations to leading order, whereas the shared source in Bridge 005 favors alignment. A phase-interference formula, explicit finite sign interval and an exact conditional spin-block decomposition of the archived pair-source vertex are obtained. A separate projected two-cell signed-Fock calculation confirms the adjacent sign without assuming full twisted rank. These results narrow the source dictionary obstruction; they do not establish weak isospin, the physical Higgs potential, a continuum limit or general relativity.
+
+\section{Source definition and pair-channel bridge}
+Use FM.05--19, FM.27--35, EX.06, GRSM.T05--12 and the Bridge 003 lifted graph. Let $N$ be the number of tetrahedral sites, $F=24N$, and restrict to the number-$F$ sector of $2F$ spin modes. The exact physical projection $\Pi$ is the FM.11 group average. Each lifted node $X=(x,\alpha)$ corresponds to four flags. The identity-spin transporter is $L(h)P(p_{xy})\otimes I_2$. The hopping $aT(\theta)$ is the original FM.18 term, with the external Abelian phase of Bridge 003. Write $H_0=H_E+H_U$. For two distinct lifted nodes $X,Y$ and independent real source energies $j,k$, let
+\begin{equation}
+\boxed{\begin{aligned}
+S_X(\mathbf u)&=\tfrac12\sum_{f\in X}c_f^\dagger
+ (\mathbf u\cdot\boldsymbol\sigma)c_f,\quad |\mathbf u|=|\mathbf v|=1,\\
+H(j,k)&=H_0+aT(\theta)-jS_X(\mathbf u)-kS_Y(\mathbf v),\\
+\Gamma(j,k)&=-\log\Tr_{\Pi,F}\exp[-\beta H(j,k)] .
+\end{aligned}}\label{or:source}
+\end{equation}
+Both spin operators preserve total particle number and commute with $\Pi$, because the gauge translations permute flags within an orbit and do not act on spin. They are distinct from the neutral one-particle spinor $b_{X,s}=\frac12\sum_{f\in X}c_{f,s}$ of ES.02: $S_X$ is the collective four-flag spin, not the spin of $b_X$ alone. At $j=k=0$ the original Hamiltonian is unchanged.
+
+The archived two-cell code \texttt{archived\_projected\_two\_cell.py}, lines 91--121, uses the symmetric and antisymmetric neutral orbitals on two cells. In the notation above these are $b_{\pm,s}=(b_{X,s}\pm b_{Y,s})/\sqrt2$. The four pair-source columns are $A^\dagger_{\sigma\tau}=b_{+,\sigma}^\dagger b_{-,\tau}^\dagger$; their expansion gives the coefficient $(-1)^x/8$ in that code. They change particle number by two but are gauge invariant. This is a different probe from the number-preserving $S_X,S_Y$. Their number-preserving contact compression can be linked exactly under explicit assumptions.
+
+Let $\psi$ be a normalized spin-singlet physical vector in the number-$F$ sector, $W e_{\sigma\tau}=A^\dagger_{\sigma\tau}\psi$, $G=W^\dagger W$, and suppose $G>0$. With $V=WG^{-1/2}$, $D=U\sum_f n_{f,\uparrow}n_{f,\downarrow}$, $C=V^\dagger D V$, the contact matrix in the whitened four-column source space obeys
+\begin{equation}
+\boxed{V^\dagger V=I_4,\qquad
+ C=c_s P_s+c_t P_t,\qquad
+ c_s,c_t\ge0,\quad
+ \Delta_{ST}=c_s-c_t.}\label{or:contact}
+\end{equation}
+Here $P_s=(I-\sum_{i=1}^3\sigma_i\otimes\sigma_i)/4$ and $P_t=I-P_s$. Indeed, $W$ intertwines the tensor spin representation with the physical spin action because $\psi$ is a singlet. Hence $G$ and $G^{-1/2}$ commute with that representation, and so does $V^\dagger D V$. The latter is positive because $D\ge0$. The singlet and triplet are irreducible, inequivalent and occur once; Schur's lemma gives the displayed form. Positivity of $C$ does not fix the sign of $\Delta_{ST}$. The result justifies the archived contact-block diagnostic when the stated singlet and rank conditions hold; it does not prove those assumptions for every parameter or identify the pair columns with physical weak doublets.
+
+On the atomic singly occupied flag band, each pair of distinct flags has a singlet projector $P^{(f,g)}_s=\frac14-\mathbf s_f\cdot\mathbf s_g$, with $\mathbf s_f=\frac12\boldsymbol\sigma_f$. Summing over two whole orbits yields the gauge-invariant identity
+\begin{equation}
+\boxed{\sum_{f\in X,g\in Y}P^{(f,g)}_s
+=4I-\mathbf S_X\cdot\mathbf S_Y.}\label{or:singlet}
+\end{equation}
+It follows by expanding the collective spin and counting 16 pairs. This is an atomic-band operator identity, not an identification of the contact $C$ with the Gibbs response. It explains why a positive orbit-spin coupling is a singlet-favoring tendency in that band.
+
+\section{Mixed susceptibility and exact distance exclusion}
+Define the source Hessian at zero probe energies:
+\begin{equation}
+\boxed{\mathcal D_{XY}(\beta,\theta;\mathbf u,\mathbf v)
+=\left.\partial_j\partial_k\Gamma\right|_{j=k=0}
+=-\beta^2\int_0^1\!
+ \langle S_X(\mathbf u)(t)S_Y(\mathbf v)\rangle_c\,\dd t.}\label{or:hessian}
+\end{equation}
+Here $A(t)=e^{t\beta H(0,0)} A e^{-t\beta H(0,0)}$; the trace is the normalized physical Gibbs trace. The identity follows from differentiation of the exponential and the logarithm. The bare Hamiltonian has no $jk$ contact term; the mixed current derivatives, in contrast, must retain the $H_{\theta\theta}$ diamagnetic insertion when differentiating this expression. Simultaneous spin rotations commute with $H(0,0)$ and $\Pi$, so the Hessian tensor is a scalar multiple of $\mathbf u\cdot\mathbf v$. In particular, orthogonal sources give zero exactly.
+
+Let $d=d_{\rm lift}(X,Y)$ be the shortest path in the lifted orbit graph of Bridge 003. Count a hopping occurrence as a directed transfer of one particle between lifted nodes. Atomic factors, source operators and the gauge projector preserve orbit number. Thus an orbit-number rotation forces every traced hopping word to have balanced incoming and outgoing flow at every node. If the support of the hopping occurrences does not connect $X$ to $Y$, separate spin rotations of the two connected components leave every other factor and $\Pi$ invariant. A word with exactly one spin insertion in each component has zero trace (rotate the corresponding vector to its negative). If the support does connect them, the balanced connected directed multigraph is Eulerian, and an Euler tour contains a route from $X$ to $Y$ and back. It uses at least $2d$ hopping occurrences. Every mixed term also contains two source factors. The same exclusion applies to the numerator of the log derivative; each single-source derivative vanishes by global spin symmetry. Since the finite trace is analytic near $\beta=0$ with nonzero constant term,
+\begin{equation}
+\boxed{\mathcal D_{XY}=O(\beta^{2d+2}),\qquad
+ d=\infty\ \Longrightarrow\ \mathcal D_{XY}=0
+ \text{ for all real }\beta>0.}\label{or:distance}
+\end{equation}
+The disconnected assertion follows by independent component rotations of the full Hamiltonian. This theorem is independent of twisted rank, but depends on spin-independent hopping and number-preserving atomic terms. It is a Taylor exclusion, not a uniform decay-in-distance continuum theorem.
+
+\section{Exact leading coefficient in the full-rank sector}
+Assume the full twisted rank condition verified for the five finite geometries in Bridge 003 and recovered in Bridge 005. As in ES.09, in a trace of words containing hopping and spin sources only, every nonidentity gauge translation has zero link-coordinate diagonal. Consequently the normalized trace at infinite temperature is the uniform link average of the unconstrained canonical fermion trace at fixed particle number $F$. This argument does not apply to the gauge-fixed tree with a residual diagonal group; that benchmark is independently tested below.
+
+At degree $n=2d+2$, exclusion of extra atomic factors leaves just $2d$ hops and both probes. For fixed link configuration $h$, set the spinless Hermitian hopping matrix $K(h,\theta)$, and $A=aK\otimes I_2-jP_X\otimes(\mathbf u\cdot\boldsymbol\sigma)/2-kP_Y\otimes(\mathbf v\cdot\boldsymbol\sigma)/2$. The canonical trace equals $[t^F]\det(I+t e^{-\beta A})$. The determinant is evaluated from the analytic formal expansion
+\[
+\det(I+t e^{-\beta A})=(1+t)^{2F}
+ \exp\left(\sum_{m\ge1}\frac{(-\beta)^m}{m!}
+ L_m(t)\Tr A^m\right),\qquad
+ L_m(t)=(t\partial_t)^m\log(1+t).
+\]
+At minimal degree $n$ the coefficient containing both probes must occur in one trace: traces with just one Pauli factor vanish, and a trace with both must have at least $2d$ hops. There are precisely $n$ cyclic positions of the word $P_X K^d P_Y K^d$ (with the two inserted Pauli matrices), since each leg must have length $d$. The spin trace is $\frac12\mathbf u\cdot\mathbf v$. The remaining flag trace is $\|P_XK^dP_Y\|_{\rm HS}^2$ by Hermiticity. Define
+\begin{equation}
+\boxed{\begin{aligned}
+ \ell_m(F)&=\frac{[t^F](1+t)^{2F}L_m(t)}{\binom{2F}{F}}
+ =\sum_{r=1}^{\min(m,F)}(-1)^{r-1}(r-1)!
+ \left\{\begin{matrix}m\\r\end{matrix}\right\}
+ \frac{(F)_r}{(2F)_r},\\
+ \mathcal W_{XY}(\theta)&=\mathbb E_h
+            \|P_X K(h,\theta)^d P_Y\|_{\rm HS}^2 .
+\end{aligned}}\label{or:cumulants}
+\end{equation}
+The braces are Stirling numbers of the second kind and $(F)_r$ is the falling factorial. To derive the sum, expand the Euler derivative $(t\partial_t)^m$ into $t^r\partial_t^r$ and extract the binomial coefficient; terms $r>F$ vanish. At fixed finite geometry the exact leading coefficient becomes
+\begin{equation}
+\boxed{\begin{aligned}
+ \mathcal D_{XY}(\beta,\theta;\mathbf u,\mathbf v)
+ &=-\underbrace{\frac{\ell_{2d+2}(F)\mathcal W_{XY}(\theta)}
+               {2(2d+1)!}}_{\text{canonical transport coefficient}}\,
+       a^{2d}\beta^{2d+2}(\mathbf u\cdot\mathbf v)
+       +O(\beta^{2d+3}).
+\end{aligned}}\label{or:leading}
+\end{equation}
+There is no denominator correction at leading order because there is no lower-order mixed coefficient. The signs of the two source insertions cancel and $n$ is even. Formula OR.07 is independent of $U,\kappa$ at leading order but not at subsequent orders. At zero phase, each shortest path gives a positive permutation contribution, so $\mathcal W_{XY}(0)>0$ for connected nodes; phases can cause cancellations.
+
+For one adjacent orbit pair joined by a single base link, the transporter is a permutation on four flags and $\mathcal W=4$. For $m=4$, the exact binomial formula gives
+$\ell_4(F)=-F^2/[2(2F-1)(2F-3)]$ for integer $F\ge2$. Hence
+\begin{equation}
+\boxed{\mathcal D_{XY}=
+ \underbrace{\frac{F^2}{6(2F-1)(2F-3)}}_{C_F>0}
+ a^2\beta^4\,\mathbf u\cdot\mathbf v+O(\beta^5),
+ \qquad \lim_{F\to\infty}C_F=\tfrac1{24}.}\label{or:adjacent}
+\end{equation}
+For normalized source spinors define $s=(1-\mathbf u\cdot\mathbf v)/2$. The mixed quadratic term is $jk C_F a^2\beta^4(1-2s)$ and decreases with $s$ at sufficiently high temperature, for positive $j,k$ in the infinitesimal-source Hessian. This is the opposite of the homogeneous source's positive slope ES.04. The formula does not assert a global minimum of the full finite-source functional at arbitrary temperature. The large-$F$ coefficient limit is only a limit of Taylor coefficients, not an interchange with a fixed-temperature thermodynamic limit.
+
+\section{Phase interference and a finite sign interval}
+For $\theta_e=\theta v_e$ on base links, fix $h$. A shortest path $p$ of length $d$ from flag $g$ to flag $f$ has signed phase $\Phi_p=\sum_{e\in p}\pm v_e$. Then $(P_XK^dP_Y)_{fg}$ is its walk sum; at $\theta=0$ every walk has weight one. Expanding the absolute square and differentiating twice gives
+\begin{equation}
+\boxed{\mathcal W_{XY}''(0)=
+ -\mathbb E_h\sum_{f\in X,g\in Y}
+           \sum_{p,q:g\to f,\ |p|=|q|=d}
+           (\Phi_p-\Phi_q)^2\le0.}\label{or:phase}
+\end{equation}
+In particular gradients give zero. A phase-sensitive pair requires two paths with nonzero circulation in a closed walk of length at most $2d$; if $2d$ is below the lifted girth then $\mathcal W''=0$. Formula OR.07 can be differentiated in phase on a bounded complex neighborhood (finite-dimensional analyticity). Thus $\partial_\theta^2\mathcal D_{XY}$ at zero has coefficient $-\ell_n a^{2d}\mathcal W''/(2(n-1)!)$ times the spin dot product. Squared phase differences include self and cross derivatives and therefore do not discard the diamagnetic contact. This is a first-coefficient formula, not a full phase-response sign theorem; relative non-Abelian spin transport is outside its hypotheses.
+
+A finite sign interval can be given without numerical diagonalization. At fixed real $\theta$, let $B=\|H(0,0)|_{\Pi,F}\|>0$, $\rho=(4B)^{-1}$, $M=3\rho^2\|S_X\|\|S_Y\|$ and $n=2d+2$. Use the normalized trace $Z(0)=1$ at $\beta=0$. On $|\beta|\le\rho$, $|Z-1|\le e^{1/4}-1<1/3$ and the double Duhamel derivative has modulus at most $\rho^2\|S_X\|\|S_Y\|e^{1/4}$. With single-source derivatives zero, $|\mathcal D_{XY}|\le M$ there. By the Cauchy coefficient estimate the tail for $0<\beta\le\rho/2$ is bounded by $2M\beta^{n+1}/\rho^{n+1}$. If $c_n$ denotes the nonzero coefficient of $\beta^n$ in OR.07, then
+\begin{equation}
+\boxed{0<\beta<\min\left(\frac{\rho}{2},
+              \frac{|c_n|\rho^{n+1}}{4M}\right)
+ \quad\Longrightarrow\quad
+ \operatorname{sgn}\mathcal D_{XY}=\operatorname{sgn}c_n.}\label{or:interval}
+\end{equation}
+The interval may be very small. One may substitute an upper bound for $B$, such as $\kappa L+UF/2+96N|a|$ (sum of term norms from ES.08), and $\|S_X\|,\|S_Y\|\le2$. No useful volume-uniform interval is obtained by this estimate.
+
+\section{Independent verification and limitations}
+The exact certificate \texttt{orbit\_certificate.py} checks canonical cumulants on all five archived $N$, and directly constructs signed-Fock hopping and spin matrices on paths of lengths one through three and a diamond with two geodesics. It evaluates the integer traces for words with one insertion of each source before and at the predicted order. It checks orthogonal spin probes, all lower-order exclusions and exact rational agreement with OR.07, with no eigenvalue rounding. The diamond has $\mathcal W(0)=4$, $\mathcal W''(0)=-2$ for a phase on one path.
+
+The independent gauge-fixed tree benchmark uses the archived one-orbit two-cell truncation, with $F=8$, 16 modes, 12,870 half-filled bitstrings and residual diagonal $V_4$ projector of rank 3,270. Its direct normalized coefficient (not OR.08 applied to a tree) is $104/1635=0.0636085626911315$. The projected integer word trace with $2S_X,2S_Y$ and $4\Pi$ is $-79872$, while every lower mixed trace and the orthogonal response vanish. All 38 assertions passed.
+
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+$N$ & $C_F$ for adjacent orbits & Decimal\\
+\midrule
+600 & $11520000/276441601$ & 0.0416724543568245\\
+1198 & $45926528/1102160001$ & 0.0416695651795841\\
+2394 & $183399552/4401436033$ & 0.0416681170929106\\
+4786 & $732985472/17591345025$ & 0.0416673921725891\\
+9570 & $2930716800/70336590721$ & 0.0416670294928724\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $d=1,2,3,4$ the exact fractions $-\ell_{2d+2}(F)/[2(2d+1)!]$ have alternating signs $+,-,+,-$ at the five physical model sizes. Multiplication by the nonnegative path weight preserves that sign when nonzero; no universal all-distance sign claim is needed. These are coefficients, not calibrated physical observables.
+
+GRSM.B02 and B15 advance through explicit independently admissible channels, but remain open for physical scalar identification. B22 obtains a local mixed derivative theorem; B03 and B04 obtain graph-distance information, not a uniform continuum estimate. The source dictionary now has a stronger obstruction: two natural gauge-admissible source arrangements give opposite alignment tendencies despite the same zero-source Hamiltonian. Neither is a derived weak representation. The next obligation is to obtain a microscopic low-energy source map that identifies actual independently defined excitations and their scalar collective variable, controls the contact and exchange contributions through refinement and normalizes the response in physical volume and time. In particular, the high-temperature coefficient is not $c_R$, $G$, an electroweak coupling or an independently predicted physical constant. No new Lean kernel verification is asserted.
+
+\section*{Source and reproducibility}
+Canonical equations FM.05--19, FM.27--35 and EX.06, Bridge 003 lifting and twist certificates, GRSM.T05--12 and ES.02--09, source code \texttt{archived\_projected\_two\_cell.py} (in computational/finite-canonical), original GRSM-B001--B018 archive and the GRSM.B01--B26 active dependency map. Repository checkpoint \texttt{8fc786899e7e49f22513db4884e8d2011c9f2b59}. Equations OR.01--10 are additive identifiers and do not renumber any archived equations.
+\end{document}

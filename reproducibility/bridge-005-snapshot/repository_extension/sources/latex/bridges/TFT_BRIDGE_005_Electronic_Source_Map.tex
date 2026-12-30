@@ -1,0 +1,228 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.83in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}\definecolor{teal}{HTML}{126A68}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily THIS FROM THAT}\fancyhead[R]{\small\sffamily TFT-BRIDGE-005}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\theequation}{ES.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\Var}{\operatorname{Var}}\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\dd}{\mathrm d}\newcommand{\id}{\mathrm I}
+\begin{document}
+\begin{center}
+{\color{teal}\sffamily TFT-BRIDGE-005 / ELECTRONIC SOURCE CERTIFICATE}\par\vspace{8pt}
+{\huge\bfseries\color{navy}This From That}\par\vspace{6pt}
+{\Large Electronic scalar alignment and\\geometry-dependent mixed gauge response}\par\vspace{6pt}
+Keith Blaze\quad December 30, 2026
+\end{center}
+\textbf{Abstract.} The fixed half-filled FM.18 physical Hamiltonian admits explicit number-preserving gauge-invariant two-spinor source insertions. For the identity-spin-transporter benchmark a homogeneous common spin source has strictly positive scalar discrepancy slope at every positive inverse temperature and every finite hopping energy. Independent orbit sources instead exhibit exact atomic nonselection. The polarized atomic character trace is derived, including the exact canonical particle-number coefficient. The mixed Abelian phase response is delayed by lifted-cycle topology and has a controlled finite-volume Gibbs bound. A determinant argument and exact twisted-holonomy enumeration evaluate its first nonzero high-temperature coefficient on all five archived geometries: positive for the regular 600-cell and negative for the four connected sums in the specified probes. This is an electronic result in the full finite model, not a diagonalization of its many-body space. The homogeneous finite spin-source partition function cannot exactly equal the archived auxiliary Gaussian functional on an open source interval. Physical weak-doublet identification, continuum convergence and the renormalized coefficient $c_R$ remain open. No new Lean kernel check is asserted.
+
+\section{Model and meaning of the source}
+The frozen reference is repository commit \texttt{cd07b70fe9b2e497d9a6f68236f9da747b314c11}, canonical FM.05--19 and FM.27--35, EX.05--06, Bridge 003, Bridge 004 (SA.01--29) and GRSM.T05. The finite system has $N$ tetrahedral sites, $L=2N$ base edges, 24 flags per site and two spin modes per flag. Let $F=24N$ denote the number of flags. The fixed sector has $n=F$ fermions in $2F$ modes, and the physical projector is the exact group average $\Pi$ of FM.11. All traces below are on the entire fixed-number physical sector, not the atomic band alone.
+
+Orient each base edge once. On the stated $S_{xy}=I_2$ benchmark, write $A_e=c_y^\dagger W_{xy}(\hat h)c_x$, where $W=L(h)P(p_{xy})\otimes I_2$. The Hamiltonian with external phase is
+\begin{equation}
+H(a,\boldsymbol\theta)=H_E+H_U+
+ a\sum_{e}\bigl(e^{i\theta_e}A_e+e^{-i\theta_e}A_e^\dagger\bigr).
+\end{equation}
+Here $a,U,\kappa$ are energies, $U,\kappa>0$, $\theta_e$ is dimensionless, and $\beta>0$ is inverse energy. No independent phase field or additional term is inserted at zero source. The phase is the electronic number-current source of Bridge 003, not the relative $SU(2)$ Haar twist of Bridge 004.
+
+\section{GRSM.T06: actual invariant spinor probes}
+Each $V_4$ left orbit $\alpha\subset S_4$ has four flag elements. At site $x$ define a normalized annihilator and collective spin for that orbit:
+\begin{equation}
+\boxed{b_{x\alpha s}=\frac12\sum_{f\in\alpha}c_{xfs},
+\quad \{b_{x\alpha s},b_{y\gamma t}^\dagger\}
+=\delta_{xy}\delta_{\alpha\gamma}\delta_{st}I.}
+\tag{ES.02}\label{es:car}
+\end{equation}
+The canonical CAR and disjoint supports prove the identity, and all annihilator-annihilator anticommutators vanish. Left gauge translation permutes the four summands, so $b$ commutes with the exact residual gauge action. There are six such independent doublets per site. Linear annihilators change particle number and are not sources within the fixed half-filled sector. The following number-preserving bilinears are admissible:
+\[
+D_{x\alpha}(J)=\sum_{f\in\alpha}c_{xf}^\dagger Jc_{xf},
+\qquad b_{x\alpha}^\dagger Jb_{x\alpha},\quad J=J^\dagger\in M_2(\mathbb C).
+\]
+Both commute with $\Pi$ and total number. They transform covariantly under simultaneous spin-frame rotation of $c$ and $J$. Here the last spin factor of FM.06 is used; it is not an independently derived weak-isospin representation.
+
+For external nonzero spinors $H_q,H_\ell$ let $r_i=H_i^\dagger H_i$ and $P_i=H_iH_i^\dagger/r_i$. Use the dimensionless discrepancy $s=1-|H_q^\dagger H_\ell|^2/(r_qr_\ell)\in[0,1]$. For energies $k_q,k_\ell>0$, put $J=k_qP_q+k_\ell P_\ell$, $\tau=k_q+k_\ell$, and
+\begin{equation}
+h^2=\tau^2-4k_qk_\ell s,\qquad
+V(J)=-\sum_{x,f}c_{xf}^\dagger(J-\tfrac{\tau}{2}I)c_{xf}.\tag{ES.03}
+\end{equation}
+The traceless centering removes a source-dependent multiple of the fixed number when comparing weights. Sources are genuinely external: when both weights vanish, $V=0$ and the zero-phase Hamiltonian is FM.18 exactly. The baseline at nonzero aligned weights is explicitly biased, not the unperturbed Hamiltonian. With $S_{xy}=I_2$, a common global spin rotation diagonalizes $J-\tau I/2=h\sigma_3/2$ without changing $H(a,\theta)$, so in this frame
+\[
+\mathcal H_s=H(a,\boldsymbol\theta)-h M,\quad
+M=\tfrac12\sum_{x,f}(n_{xf\uparrow}-n_{xf\downarrow}),\quad
+\Gamma=-\log\Tr_{\mathrm{phys},n}e^{-\beta\mathcal H_s}.
+\]
+In particular, the fixed projector is source independent. No quark/lepton label has been assigned to a flag orbit.
+
+\section{GRSM.T07: exact electronic alignment}
+Every term of the identity-spin Hamiltonian commutes with the total spin. Decompose the physical space into $M=m$ eigenspaces and put $Z_m=\Tr_m e^{-\beta H(a,\boldsymbol\theta)}$. A spin flip gives $Z_m=Z_{-m}$. The extremal fully polarized states, one up or down fermion in every flag and neutral electric state, are physical: a nonidentity local $V_4$ permutation of 24 flags has 12 transpositions, hence even fermion sign. Hopping annihilates the fully occupied spin species and the empty species, and both atomic energies vanish. Thus $Z_{\pm F/2}=1$; in particular some nonzero $m$ occurs. For $h>0$,
+\[
+Z=\sum_m Z_m e^{\beta hm},\quad
+\langle M\rangle=\frac{\sum_{m>0}2m Z_m\sinh(\beta hm)}{Z}>0.
+\]
+Differentiate $h^2$ rather than the individual spinor chart. Because the trace is an even real-analytic function of $h$ and positive on the real axis, its log is locally analytic in $h^2$ also at $h=0$. The result is
+\begin{equation}
+\boxed{\Gamma_s=\frac{2\beta k_q k_\ell}{h}\langle M\rangle>0,\qquad
+\Gamma_s\big|_{h=0}=2\beta^2 k_qk_\ell\langle M^2\rangle_{h=0}>0.}
+\tag{ES.04}\label{es:slope}
+\end{equation}
+Indeed $\partial_h\langle M\rangle=\beta\Var(M)$, which also gives $0<\Gamma_s\le 2\beta^2 k_qk_\ell(F/2)^2$. The aligned endpoint is the strict global minimizer within this declared external-source family, for every finite $N$ and $a$ and any real base phase. The statement is thermal and does not assume a simple ground state, a continuum limit, a scalar kinetic term or a weak gauge group. It is not a claim of the Higgs vacuum selecting its own spinor directions.
+
+\section{GRSM.T08: polarized atomic trace}
+At $a=0$, let $u=e^{-\beta U/2}$, $z=e^{-\beta\kappa}$, $x=e^{\beta h/2}$ and $t$ be a formal number fugacity. On one flag empty and doubly occupied states cost $U/2$, while singles have zero Hubbard energy and weights $tx^{\pm1}$. A nonidentity local $V_4$ permutation swaps 12 flag pairs. In each pair only identical occupied subsets contribute to the trace; exchanging one occupied mode in each flag gives the fermionic minus sign. The identity and nonidentity traces are therefore
+\[
+A(t,x)=[u+t(x+x^{-1})+ut^2]^{24},\quad
+B(t,x)=[u^2-t^2(x^2+x^{-2})+u^2t^4]^{12}.
+\]
+The character projectors give $D_0=(A+3B)/4$, $D_\chi=(A-B)/4$ for each nontrivial character. Their coefficients are nonnegative because they are traces of positive occupation/weight operators on character eigenspaces. The FM.12 Gauss condition fixes the matter character at each site from the electric assignment (negative equals positive in $\mathbb F_2^2$), giving the exact canonical extension of FM.28--30:
+\begin{equation}
+\boxed{Z_{n=F}(0,h)=[t^F]\sum_{\lambda\in(V_4^*)^E}
+z^{|\mathrm{supp}\lambda|}\prod_x D_{(\delta_{\rm twist}^{\mathsf T}\lambda)_x}(t,x).}
+\tag{ES.05}\label{es:atomic}
+\end{equation}
+Setting $t=x=1$ before the number extraction recovers the unpolarized grand-canonical FM.28 local traces exactly, including the sign in the twelfth power. This is not a computation of the full exponential-sized sum at large $N$.
+
+For the archived one-orbit two-cell benchmark, replace the powers 24 and 12 by 4 and 2. With an untwisted link fixed to identity, the remaining diagonal $V_4$ projection gives $[t^8](D_0^2+3zD_\chi^2)$. Independent signed Fock enumeration of all 12,870 half-filled bitstrings verifies the entire magnetization polynomial. At $u=1/2,z=1/3,x=2$ the exact values are
+\[
+Z=312259/256,\quad \langle M\rangle=725070/312259,
+\quad \Var_{h=0}(M)=6484/3823.
+\]
+For $\beta=1,k_q=k_\ell=\log2$, this gives at alignment $\Gamma_s/\log2=725070/312259$. The unweighted physical dimension is 3,270; 64 exact assertions include all integer CAR, gauge and Ward checks, character-polynomial comparisons and these trace identities. Floating-point full benchmark Gibbs diagnostics at $U=\kappa=\beta=1$, $k_i=1/2$ diagonalize five magnetization sectors (the remaining four follow by spin flip), not merely a chosen ground state.
+\begin{center}\small
+\begin{tabular}{rrrr}
+\toprule
+$a$ & $\Gamma_s(0)$ & $\Gamma_s(0.37)$ & $\Gamma_s(1)$\\
+\midrule
+0 & .767667939737 & .766009833837 & .759984497176\\
+.05 & .766908702017 & .765245086762 & .759238134285\\
+.10 & .764637361933 & .762957544203 & .757004795273\\
+.30 & .740986609667 & .739155986462 & .733685380737\\
+\bottomrule
+\end{tabular}
+\end{center}
+These decimals are diagnostics, not interval enclosures. The strict sign is independently analytical.
+
+\section{GRSM.T09: source nonselection and a matching obstruction}
+The same microscopic gauge action admits two independently supported sources: apply the $q$ insertion in one flag orbit and the $\ell$ insertion in a different orbit. At $a=0$ independently rotating the spin of every flag in each of those orbits commutes with $H_E,H_U,\Pi$ and fixed number. One can rotate each rank-one projector independently to the same reference projector, so all relative-orientation dependence is unitarily removable. Consequently
+\begin{equation}
+\boxed{\Gamma_s^{\rm shared}>0,\qquad
+\Gamma_s^{\rm disjoint}(a=0)=0.}
+\tag{ES.06}\label{es:nonselect}
+\end{equation}
+The two choices are distinct gauge-admissible external source dictionaries with the same zero-source Hamiltonian. This is a constructive nonselection of the scalar dictionary, not an objection to the shared-source theorem.
+
+There is also a functional obstruction to exact matching of the homogeneous spin dictionary to SA.05. At fixed graph, weights and $\beta$, the electronic $Z(h)$ is a finite exponential polynomial, dominated as $h\to+\infty$ by the largest spin. Thus $\Gamma_{\rm el}(h)=-\beta(F/2)h+O(1)$ (in fact the extremal weight is one). The auxiliary SA.05 partition function is of the form $\int e^{h^2 R/2}\dd\mu$ with positive finite $\mu$ independent of $h$ and $R\ge R_{\min}>0$. Hence
+\[
+\Gamma_{\rm aux}(h)\le -h^2R_{\min}/2-\log\mu(1).
+\]
+Both are real analytic on the real line. Equality on any open interval of $h$ (even allowing an additive constant and positive constant source and functional rescalings) would imply equality for all real $h$, contradicting the distinct linear and quadratic asymptotics. This excludes exact functional matching for this dictionary, not matching one derivative at one calibrated point, a nontrivial source reparametrization, other composite sources or a scaling limit.
+
+\section{GRSM.T10: mixed electronic Ward and finite-volume bound}
+Write the phase along an edge direction $v$ as $\theta_e=\theta v_e$ with $\|v\|_\infty\le1$. Complex conjugation in the real flag/electric-configuration basis gives $\overline{H(a,\theta)}=H(a,-\theta)$ and preserves fixed $M$ and the physical projection. Thus $Z_m'(0)=0$. Set $K_m=\partial_\theta^2[-\log Z_m]|_0$ for nonempty sectors. Differentiating the spin-sector probabilities $p_m=Z_m(0)e^{\beta hm}/Z$ gives
+\begin{equation}
+\boxed{\Gamma_{s\theta\theta}\big|_0
+=-\frac{2\beta k_q k_\ell}{h}\Cov_{p}(M,K_m).}
+\tag{ES.07}\label{es:mixed}
+\end{equation}
+There is no general covariance sign. The phase insertions at zero phase are
+\[H_\theta=ia\sum_e v_e(A_e-A_e^\dagger),\quad H_{\theta\theta}=-a\sum_e v_e^2(A_e+A_e^\dagger).\]
+At fixed diagonal source frame $H_{s\theta}=H_{s\theta\theta}=0$. Thus GRSM.T05 reduces to $-\beta^2 C_2(H_s,H_{\theta\theta})+\beta^3 C_3(H_s,H_\theta,H_\theta)$; the diamagnetic contact is retained. The original phase Ward identity extends to the biased source since its bilinear preserves base-site number: for $G(w)=\exp(i\sum_x w_x N_x)$, $\mathcal H_s(\theta+\dd w)=G(w)\mathcal H_s(\theta)G(w)^\dagger$. For a tree all static scalar-phase responses vanish, even though the scalar slope is strictly positive.
+
+Let $r$ be the girth of the six-sheet orbit cover. The atomic operator, source and physical projector preserve every lifted-orbit number. In the Duhamel expansion of $Z$ in hopping, each closed trace monomial has balanced directed orbit flow; a nonzero net flow decomposes into cycles with lengths at least $r$. Thus every monomial below order $r$ is independent of phase, even for the full Gibbs trace, not just the atomic Feshbach band. A tree gives exact cancellation at every order. The archived five geometries have $r=10,8,8,8,8$, verified again by exact reconstruction.
+
+For explicit finite-volume control let $B=48 L=96N$, $M_*=F/2$, $b=\beta |a| B$ and $S_r(b)=\sum_{j\ge r} j^2 b^j/j!$. Each edge hopping and its phase derivatives have norm at most 48 (the spinful one-particle two-site block has 48 positive and 48 negative unit eigenvalues, and second quantization sums occupied eigenvalues). The derivatives along $\|v\|_\infty\le1$ do not increase this bound. The trace of a product of atomic Gibbs factors with simplex times and bounded hopping insertions is at most $Z_0 B^j$ by Schatten H\"older; the simplex volume is $\beta^j/j!$. Inserting $M^k$ gives an additional $(\beta M_*)^k$ in the $h$ derivatives. Also $Z\ge e^{-b}Z_0$ by the eigenvalue perturbation bound. For $A=Z_{\theta\theta}|_0$, $|\partial_h^k A|/Z\le(\beta M_*)^k e^b S_r(b)$ for $k=0,1,2$ and $|\partial_h^k Z|/Z\le(\beta M_*)^k$ from the exact magnetization decomposition. Since $K=\Gamma_{\theta\theta}=-A/Z$, the quotient derivative yields
+\[
+|K_h|\le2\beta M_*e^bS_r(b),\qquad
+|K_{hh}|\le6(\beta M_*)^2e^bS_r(b).
+\]
+Spin flip gives $K_h(0)=0$, so $|K_h(h)|\le h\sup_{t\in[0,h]}|K_{hh}(t)|$. Composing with $h^2=\tau^2-4k_qk_\ell s$ yields the endpoint-safe estimate
+\begin{equation}
+\boxed{|\Gamma_{s\theta\theta}|
+\le12 k_qk_\ell(\beta M_*)^2e^bS_r(b).}
+\tag{ES.08}\label{es:bound}
+\end{equation}
+In particular it is $O(a^r)$ at fixed finite $N,\beta$ and $O(\beta^{r+2})$ for fixed finite model and source energies. This extensive estimate is not a uniform thermodynamic bound.
+
+\section{GRSM.T11: leading flux coefficient from the full projected trace}
+We now calculate a nonzero coefficient, rather than only an exclusion order. Work at fixed finite size, $a\ne0$, with the specified homogeneous source and $S_{xy}=I_2$. The full-rank twisted Gauss map of FM.13 admits only the zero gauge section in its kernel. In the link-configuration basis the operator $T(\theta)^r$ is diagonal in the link variables. In the trace with $\Pi=4^{-N}\sum_g U_g$ every nonidentity $g$ shifts link configurations without fixed points. Thus at $\beta=0$ the projected trace of any such operator preserving number is $4^{-N}$ times the unprojected configuration sum. The full-rank property is recertified by parallel transport along a spanning tree and testing all four root values at every remaining edge. This trace step does not apply to general $H_E$ insertions, but none appears in the first phase-sensitive Taylor coefficient of total order $r$.
+
+Let $K(\ell,\theta)$ be the spinless $F\times F$ flag hopping matrix for fixed link configuration $\ell\in V_4^E$, and $T=\dd\Gamma(K\otimes I_2)$. Put $\zeta=\beta h$ and define
+\[
+D(t,\zeta)=(1+t e^{\zeta/2})^F(1+t e^{-\zeta/2})^F,\quad
+L_j(t)=(t\partial_t)^j\log(1+t).
+\]
+The exterior-power trace identity gives
+\[
+\Tr_n e^{u T}e^{\zeta M}
+=[t^F]\prod_{\sigma=\pm1}\det(I+t e^{\sigma\zeta/2}e^{u K}).
+\]
+It follows by diagonalizing $K$ and tracing the two possible occupations of each one-particle eigenmode. Expand the log determinant in $u$ using the scalar Taylor coefficients $L_j$. Below $r$ the one-particle moments cannot depend on base phase, as a closed flag walk projects to a balanced orbit walk. Consequently, the first phase-sensitive determinant term, at order $u^r$, is the first phase-sensitive log term multiplied by the zero-order determinant $D$. Taking $\partial_\theta^2$ eliminates all products of lower-order terms. Define
+\[
+Q_r(\zeta)=\frac{[t^F]D(t,\zeta)
+[L_r(t e^{\zeta/2})+L_r(t e^{-\zeta/2})]}
+{[t^F]D(t,\zeta)},\qquad
+\mathcal W_v=-\partial_\theta^2\left(4^{-L}\sum_{\ell}\Tr K(\ell,\theta)^r\right)\big|_0.
+\]
+The normalization by $4^{-L}$ and the cancellation of $4^{L-N}$ follow from the fixed number physical trace, not an independent probability assumption. At fixed $\zeta$, the coefficient of $\beta^r$ in $\Gamma_{\theta\theta}$ is $a^r\mathcal W_v Q_r(\zeta)/r!$, since $r$ is even. All contributions containing an atomic Hamiltonian factor below or at total order $r$ have fewer than $r$ hops unless they contain only hopping. Higher-order coefficients are analytic near $\zeta=0$, even by spin flip. At fixed $h$, substitute $\zeta=\beta h$ and differentiate in $s$. The chain rule in $h^2$ gives
+\begin{equation}
+\boxed{\lim_{\beta\downarrow0}
+\frac{\Gamma_{s\theta\theta}|_0}{k_qk_\ell a^r\beta^{r+2}}
+=-\frac{2\mathcal W_v}{r!}Q_r''(0).}
+\tag{ES.09}\label{es:leading}
+\end{equation}
+The error is $O(\beta^{r+3})$ at fixed finite size, fixed $a,U,\kappa,k_i$ and $s$; no explicit common sign radius is obtained. The argument uses finite-dimensional analyticity and the exact phase exclusion, not a continuum approximation to the many-body spectrum.
+
+\section{GRSM.T12: exact signed coefficients on five geometries}
+The combinatorial coefficient can be calculated using coefficient extraction without huge integers from full Fock enumeration. For a rational function $A(t)$ write
+\[
+\mathbb E_F[A]=\frac{[t^F](1+t)^{2F} A(t)}{\binom{2F}{F}}.
+\]
+This notation is a linear coefficient functional, not a probability expectation. Differentiate $D(t,\zeta)$ twice at zero: $D'(0)=0$, $D''(0)/D(0)=(F/2)L_2(t)$. The numerator's summed $L_r$ has second derivative $L_{r+2}/2$. Consequently
+\[
+Q_r''(0)=F\left(\mathbb E_F[L_2L_r]-\mathbb E_F[L_2]\mathbb E_F[L_r]\right)
++\tfrac12\mathbb E_F[L_{r+2}].
+\]
+The numerator recurrence $L_j=N_j/(1+t)^j$ is $N_1=t$ and $N_{j+1}=t[(1+t)N_j'-jN_j]$. For any monomial numerator $t^i$ over $(1+t)^d$ with $0\le i\le d$ and the flags here, the coefficient ratio equals $(F)_i(F)_{d-i}/(2F)_d$, with falling factorials. This yields exact fractions. An independent signed-Fock trace on spinful four- and six-cycles at half filling, comparing the $0$ and $\pi$ edge phases, gives $(Q_4,Q_4'')=(-16/35,24/49)$ and $(Q_6,Q_6'')=(92/77,-310/121)$ exactly. Those smaller rings test the algebra, not the actual projectivity model.
+
+For the five FM geometries choose the base edge of the first step of the archived shortest lifted-cycle witness, oriented from smaller to larger site index. A phase-sensitive length-$r$ walk in the lift must be a simple cycle: any shorter component would violate the girth, and a nonzero circulation needs at least $r$ steps. Enumerate each unoriented length-$r$ lifted simple cycle containing a lift of the chosen edge exactly once. For each cycle $c$, let $n_e(c)$ be the signed net traversals of that base edge. Its holonomy on the four flags in its starting orbit is a left translation by $h_c\in V_4$. As independent base link variables range over $V_4$, the result is affine-linear over $\mathbb F_2$ (normality of $V_4$ moves each factor through the projectivity permutations). Let $H_c\subseteq V_4$ be the image of the linear part. The mean number of fixed flags is
+\[
+f_c=4/|H_c|\ \text{if identity is in the affine image, and zero otherwise}.
+\]
+Each oriented start contributes, so $\mathcal W_v=2r\sum_c f_c n_e(c)^2$. This formula includes repeated visits to the same base edge with correlated link variables; independent Haar averaging of each traversal would be incorrect. The exact Python enumeration records affine-image sizes and signed flows. For the 600-cell it finds 360 cycles with $n_e^2=1,f_c=1$ and nine with $n_e^2=4,f_c=2$, giving $\mathcal W_v=8640$. Each tested connected sum has six cycles with $n_e^2=1,f_c=1$, giving $\mathcal W_v=96$ for the chosen edge.
+
+\begin{center}\small
+\begin{tabular}{rrrrrr}
+\toprule
+$N$ & $r$ & Edge & $\mathcal W_v$ & $Q_r''(0)$ & Limit (ES.09)\\
+\midrule
+600 &10&(22,27)&8640&$-43.233436644260$&$+.205873507830$\\
+1198&8&(600,602)&96&$3.876435042339$&$-.018459214487$\\
+2394&8&(600,602)&96&$3.875718030709$&$-.018455800146$\\
+4786&8&(600,602)&96&$3.875359142875$&$-.018454091157$\\
+9570&8&(600,602)&96&$3.875179603334$&$-.018453236206$\\
+\bottomrule
+\end{tabular}
+\end{center}
+All signs come from exact rational values, not the rounded table. For example, the 600-cell coefficient is $3575675076174900101335680000/17368310832546976968883672949$. The two-block coefficient is $-518872561534182445145662528/28109135515510010617205444895$. Therefore, with all other finite parameters fixed and $\beta>0$ sufficiently small,
+\begin{equation}
+\boxed{\Gamma_{s\theta\theta}^{600}>0,
+\qquad \Gamma_{s\theta\theta}^{\rm connected\ sum}<0}
+\tag{ES.10}\label{es:sign}
+\end{equation}
+for these directions. The sign contrast is an exact asymptotic result in the full projected electronic model. Directions are specified separately on each graph; this does not establish a universal local curvature coupling, an equal-geometry bulk subtraction, a finite-temperature or low-temperature sign, or a gravitational force. No enormous many-body matrix was built.
+
+\section{Implications and next proof target}
+The common spin source interlocks FM.06/11/18, FM.28--30, Bridge 003 and GRSM.T05, and gives a direct electronic finite realization of scalar alignment. The high-temperature cycle coefficient also exposes a geometry dependence of the mixed response, joining the electronic workfront to the geometric cutoff workfront. The prior auxiliary scalar positivity remains valid in its own action. Its mixed relative transport is not the electron-number phase, and its exact functional equality with this homogeneous dictionary is ruled out. The independent-orbit counterexample further shows that choosing a shared dictionary is not forced by the gauge constraints.
+
+If a future microscopic map identifies $s=\delta_{\rm phys}/(G r_q r_\ell)$ and a physical volume $V_{\rm phys}$ at inverse temperature $\beta$, the static free-energy-density candidate would be
+\[
+c_{\rm candidate}=\frac{\Gamma_s}{\beta V_{\rm phys}G r_qr_\ell}.
+\]
+This is a conversion under specified assumptions, not $c_R$ derived from FM.18. The external source weights, spin versus weak representation, normalization, dynamical scalar action, phase charge and renormalization remain independent matching obligations. No measured constants are predicted. GRSM.B02 is advanced but partial; GRSM.B15 remains open and GRSM.B22 retains its finite theorem status. The continuum geometry, gauge and gravity branches remain open where previously classified.
+
+The next finite target, proposed TFT-BRIDGE-006, is to calculate orbit-resolved mixed scalar and phase responses from two independently defined electronic channels, including the matched local low-energy pair-source vertices, rather than a homogeneous total-spin source. Compute the actual order-$r$ coefficient for all edges and perturb the shared spin transporter/geometry on controlled configurations; derive intensive locality-sensitive and finite-temperature error estimates. In parallel derive independent chiral/gauge representation selection and identify the physical stress-source dictionary. Reject any source map that requires inserting the desired electroweak coupling by hand.
+
+\section*{Reproducibility and source lineage}
+The new theorem IDs GRSM.T06--T12 are distinct from historical FM, B, EX, SA and earlier GRSM identifiers. The local equation labels ES.01--ES.10 designate this manuscript only. The underlying checkpoint is the \href{https://github.com/BLZIX989/This-From-That/tree/cd07b70fe9b2e497d9a6f68236f9da747b314c11}{Dec. 30 research branch commit}. Source references include \texttt{docs/canonical-equations.md}; \texttt{docs/gr-sm/README.md}; \texttt{conditional-reconstruction.md}; the Bridge 003 and Bridge 004 LaTeX manuscripts and the original \texttt{computational/bridge-003} geometry files. The Python certificates and result JSON accompany this manuscript in \texttt{computational/bridge-005}. Exact checks are distinct from the floating-point Gibbs diagnostic. The restored cover-girth data are byte-identical to the previous certificate. No Lean executable was available in this environment; no new kernel verification, continuum mass-gap resolution or full GR/SM derivation is claimed.
+\end{document}

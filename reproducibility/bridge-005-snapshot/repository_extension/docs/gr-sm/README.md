@@ -1,0 +1,83 @@
+# GR + SM constructive bridge map
+
+**TFT-GRSM checkpoint — December 30, 2026.** This is a dependency and obstruction program, not a claim that general relativity and the Standard Model have already been derived from FM.18. The desired outcome is the common low-energy GR + SM effective dynamics, with its field content, global structure, parameters and errors computed from one specified microscopic model. A nonperturbative ultraviolet completion is a stronger, separate goal.
+
+## How to read it
+
+- [Conditional reconstruction and new mathematical bridges](conditional-reconstruction.md): explicit variations, gauge/fermion algebra, electroweak symmetry breaking, running, stress exchange and finite joint source identities.
+- [Obstruction campaign](obstruction-campaign.md): concrete pass/fail calculations, required data and proposed proof order.
+- [Bridge register](bridge-register.csv): 26 named nodes, dependencies, original anchors, exact acceptance tests.
+- [Equation crosswalk](equation-bridge-crosswalk.csv): all 2,290 canonical raw groups, all 324 published equation blocks, all 2,720 historical concordance rows, all 18 original dependency phases and 18 correction rows, FM.01–36 plus three separately identified working crosswalk entries, B.1–43, C36.01–36, C00–22, and SA.01–29 (5,540 routed records total). Routing is an index, not a proof or inferred equation equivalence.
+- [Registry sources and reproducibility](../../computational/gr-sm/README.md): original register references and hashes, exact algebra and noncommuting response test, independent dependency validation.
+
+The new identifiers GRSM.B01–B26 and GRSM.T01–T05 do **not** renumber the original B-, FM-, R-, SA-, CAL-, C36- or UFT-series. The source equation inventory explicitly labels all raw canonical groups as pending individual equation audit; this map preserves that status. A source string, a proof under hypotheses, a kernel-checked lemma, a computational certificate and a physical identification are different objects.
+
+## Two coupled reconstruction paths
+
+```mermaid
+flowchart TD
+  A["B01: One archived microscopic specification"] --> B["B02: Physical joint sources"]
+  A --> C["B03: Refinement & locality"]
+  B --> D["B04: Controlled joint effective limit"]
+  C --> D
+  D --> E["B05: Relativistic positive continuum"]
+  E --> G["B06–07: Dimension, metric & common cone"]
+  G --> H["B08: Nonlinear gravitational constraints"]
+  H --> I["B09–10: Einstein dynamics & normalization"]
+  E --> J["B11–14: Gauge algebra, chiral matter & anomaly tests"]
+  B --> K["B15 / B22: Electronic scalar and mixed response"]
+  J --> L["B16–20: Gauge kinetics, Higgs, flavor, RG & quantum consistency"]
+  K --> L
+  I --> M["B21: Joint Ward identities & stress coupling"]
+  L --> M
+  M --> N["B23: EFT corrections"]
+  N --> O["B24: Independent parameter matching"]
+  O --> P["B25–26: GR/SM observables & neutrino extension"]
+  classDef open fill:#fff3df,stroke:#bd8025,color:#3b2a10
+  class B,C,D,E,H,K,O open
+```
+
+The diagram compresses the full acyclic register. Arrows indicate required inputs, never a proof that the antecedent already holds.
+
+## Evidence hierarchy and the shortest bottleneck chain
+
+| Layer | What the archive establishes | Missing bridge |
+| --- | --- | --- |
+| Finite specification | FM.01–36, B.1–11; projected finite Hamiltonian, exact model-specific Gauss fibers, finite spectra, controlled small-hopping Feshbach | B01–04: one model-to-action equivalence and uniform joint-source limit |
+| Geometry | CAL.464–486 conditional 600-cell reconstruction; finite seam cost and competing kinetic signs | B03, B06–10: derive selection, dimension, causal metric, dynamical massless tensor, normalization |
+| Positive spectral response | B.12–16, C00/04, kernel foundation; dense-probe spectral edge under hypotheses | B04–05: continuum local measure/correlations and physical probe maps |
+| Internal gauge | FM.05–13: residual V4; C36 is another finite Z4 gauge benchmark; exact gauge projection | B11–14: connected effective Lie algebra, chiral matter, global form; not just relabeling V4 |
+| Source response | Bridges 002–003 finite exchange and current; Bridge 004 positive auxiliary scalar slope and mixed relative SU(2) response | B15–16, B22: same electronic projected source family, physical matching and contact terms |
+| GR form | URS R116–137, R141–180 and ADM P0312 imply Einstein dynamics under their geometric assumptions | B06–10: derive the assumptions and coefficient from microscopic sources |
+| SM form | URS P0201–02, P0313–17 and C20 conditional anomalies, Higgs and perturbative RG | B11–20: actual representation, gauge normalization, flavor, continuum quantization |
+| Joint physical identification | B.38–43: observational nonselection and acceptance criteria; URS P0322–24 | B21–26: stress/gauge coupling from the same action, EFT errors, independently calibrated parameters and observations |
+
+## What is newly established here
+
+| ID | Result | Level |
+| --- | --- | --- |
+| GRSM.T01 | Exact necessary-and-sufficient common principal-symbol factorization test, when the reference kinetic block is nonsingular | Conditional linear algebra; exact symbolic examples |
+| GRSM.T02 | Unique relative hypercharges of a **specified** minimal family under Yukawa invariance and mixed anomaly equations; all listed local anomalies then cancel | Conditional algebra; rank and rational certificates |
+| GRSM.T03 | Exact maximal central kernel Z6 of that specified family plus Higgs in integer hypercharge normalization | Conditional group representation argument; finite center enumeration |
+| GRSM.T04 | Joint metric/gauge Ward identity and paired stress exchange equations | Conditional continuum variation of a common invariant functional |
+| GRSM.T05 | Third mixed electronic Gibbs derivative with all contact insertions for any smooth fixed-gauge-projection family | Exact finite analytic theorem; noncommuting two-level symbolic check |
+
+None of T01–T05 establishes the missing microscopic operator maps by itself. They convert necessary steps into checkable equalities and prevent circular claims. They are not newly kernel-formalized. The archived Bridge 004 Lean source supplies 14 separate prior dependency reports; its continuous integral proof is an analytic/interval certificate, not one Lean theorem.
+
+## Central target
+
+With natural units and a specified regime, the joint effective functional must reduce to the Einstein-Hilbert plus correctly normalized chiral gauge-Higgs-matter functional, including the allowed corrections and quantum matching terms. In particular, each term must be obtained as a derivative of **one** projected microscopic source functional, not spliced from independently calibrated effective theories.
+
+```math
+\Gamma_h[J_g,J_A,J_H,J_\psi]\longrightarrow\Gamma_{\mathrm{GR+SM}}[g,A,H,\psi]+\Delta\Gamma
+```
+
+The symbol means controlled convergence of the appropriate effective action or generating functionals (and their functional derivatives after the respective Legendre transformation); sources J are not the classical fields. The field dictionary, normalization, Schur/Legendre construction, state, gauge fixing/quotient and convergence topology must be specified. GR in the infrared and the SM in its measured regime are not an exact all-energy quantum identity.
+
+## TFT-BRIDGE-005 checkpoint
+
+[Electronic scalar alignment and geometric mixed response](bridge-005-electronic-source.md) extends this map with GRSM.T06–T12 and ES.01–10, including an explicit electronic source, exact polarized atomic trace, all-orders finite-temperature alignment, a contact-preserving mixed response, a topology-delayed Gibbs bound and exact leading coefficients with opposite signs on the 600-cell and seam geometries. The [new proof register](bridge-005-proof-register.csv) and [computations](../../computational/bridge-005/README.md) record the scope. The homogeneous spin-source dictionary is not the electroweak scalar dictionary and cannot exactly match SA.05 over an open source interval. B02 remains partial, B15 open and B22 finite. The 26-node obligation map and 5,540-row historic routing are unchanged.
+
+## Immediate next move (updated)
+
+Continue **TFT-BRIDGE-006** as a proposed orbit-resolved electronic source-map investigation, beginning with B02/B15/B22. The homogeneous common spin source is gauge-admissible and gives a positive scalar slope, but the independent-orbit counterexample and linear-versus-quadratic functional obstruction prevent exact identification with the auxiliary scalar model. Derive distinct electronic channel insertions and evaluate their mixed responses, including the current contact and projected loop coefficients. Establish normalization, physical weak representation and controlled locality/temperature estimates. B03 and B06–08 remain parallel geometry and gravitational obligations. No status is upgraded purely from the finite result.

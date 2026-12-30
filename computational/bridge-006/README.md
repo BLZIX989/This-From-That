@@ -1,0 +1,5 @@
+# Exact orbit-resolved source certificate
+
+Run python orbit_certificate.py from this directory using Python 3, NumPy and SciPy. The default output is orbit_results.json. The program uses fractions, signed bitstring creation/annihilation matrices, integer traces and small Pauli matrices. It tests the leading canonical determinant formula on one-edge, two-edge and three-edge paths and a two-geodesic diamond. The 16-mode projected tree uses a separate residual diagonal V4 trace, not the full-rank determinant formula. All 38 assertions passed. The leading coefficients for the five full-rank geometries use the already verified rank and adjacency properties in Bridge 003/005. The analytic proof is the source of the general finite theorem; these independent finite tests check the signs and factorials.
+
+The phase diamond check tests the exact two-path interference algebra. The manuscript's finite Cauchy sign interval requires no floating-point eigenvalue enclosure. There is no continuum convergence claim and no Lean kernel check.
