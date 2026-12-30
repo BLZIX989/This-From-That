@@ -81,6 +81,7 @@ This catalog is a curated proof checkpoint, not a dump of the full archive. It r
 
 | PDF | Editable source (where supplied) |
 | --- | --- |
+| [TFT COSMO 023: uniform physical spectral residue](../manuscripts/gravity-cosmology/TFT_COSMO_023_Spectral_Residue.pdf) | [TeX](../sources/latex/gravity-cosmology/TFT_COSMO_023_Spectral_Residue.tex) |
 | [TFT COSMO 019–021: discrete–continuum voxel program](../manuscripts/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.pdf) | [TeX](../sources/latex/gravity-cosmology/TFT_COSMO_019_021_Discrete_Continuum.tex) |
 | [This From That Cosmology Connection 001](../manuscripts/gravity-cosmology/This_From_That_Cosmology_Connection_001.pdf) | [TeX](../sources/latex/gravity-cosmology/This_From_That_Cosmology_Connection_001.tex) |
 | [This From That Propagation Metric 001](../manuscripts/gravity-cosmology/This_From_That_Propagation_Metric_001.pdf) | [TeX](../sources/latex/gravity-cosmology/This_From_That_Propagation_Metric_001.tex) |
@@ -154,3 +155,5 @@ Original ZIPs are retained intact, including bundled copies necessary for a self
 - [LaTeX source directories](../sources/latex/)
 
 Exact duplicate loose files are represented once, except original experiment-local dependencies needed for independent runs. Distinct Lean source versions are preserved even when archived and unverified. Superseded theorem cards, general synthesis documents, third-party references, browser captures, and non-research media are excluded from the active collection. The corrected claim-card register and proof volumes retain the statements and limitations. Files formerly committed on the repository remain in Git history.
+
+- [TFT COSMO 023 Reproducibility](../reproducibility/gravity-cosmology/TFT_COSMO_023_Spectral_Residue_Reproducibility.zip) — [13 fresh Lean declarations](../formal/lean-4.19/cosmo-023/VoxelResidue.lean).

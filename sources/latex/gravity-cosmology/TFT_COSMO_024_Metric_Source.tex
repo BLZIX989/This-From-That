@@ -1,0 +1,277 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Hcal}{\mathcal H}
+\title{\textbf{This From That}\\ TFT-COSMO-024 / BRIDGE-014 Foundations\\Shear-Sensitive Gauge Sources and Local Metric Reconstruction}
+\author{Keith Blaze}
+\date{December 30, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Following COSMO-021's kinematic rank obstruction and COSMO-022's
+fixed-regulator strong-coupling spectral stability theorem, we begin a
+parallel many-body metric-source investigation. A centered, positive
+gauge-covariant electric and magnetic discretization matches the original
+rigid Kogut--Susskind Hamiltonian exactly at the identity metric.
+For a single interior vertex metric insertion at zero magnetic coupling,
+six explicit gauge-invariant plaquette energy branches reconstruct all
+six components of the metric nonlinearly. The linearized source map has
+Gram matrix $(9/32)I$. A shear-force Fourier calculation exposes a
+long-wavelength cancellation despite local full rank. We separately
+verify the associated scalar algebra, abstract tensor-factor and constraint identities,
+and a conditional backreaction theorem in Lean 4. This is an external-source extension
+and not a derived geometric action, graviton, or continuum gravity theorem.
+\end{abstract}
+
+\section{Separate the proof obligations}
+COSMO-022 has closed the existential uniform spectral gap at fixed
+regulator and sufficiently strong coupling; its numerical threshold
+and continuum extension are open. COSMO-023 retains the uniform
+nonzero plaquette-source residue obligation. BRIDGE-014 retains
+certified spin-chain scaling and starts the broader many-body formal
+foundation. We allocate COSMO-024 to the parallel metric-source
+investigation to avoid overwriting COSMO-023. The present proposal does
+not modify the original FM.18 action or identify its discrete gauge
+sector with the continuous SU(2) voxel regulator.
+
+\section{Metric-dependent regulator (CV.20)}
+Let $g_x$ be a positive-definite symmetric $3\times3$ metric source at
+each vertex of a finite open cubic complex, with
+\[
+ M_x=\frac{g_x}{\sqrt{\det g_x}}.
+\]
+These are independent \emph{external sources}; shared-edge or cell
+embedding consistency and a metric phase space will be separate
+conditions. The choice of $M$ follows from the continuum Yang--Mills
+Hamiltonian on a prescribed spatial metric, unit lapse and zero shift.
+Writing electric momentum $\Pi^i$ as a density and
+$B^i=\epsilon^{ijk}F_{jk}/2$, the Legendre transform of the usual action
+has density
+\[
+ \frac12\frac{g_{ij}}{\sqrt{\det g}}
+ \left(g_{\rm YM}^2\Pi^{ia}\Pi^{ja}
+   +g_{\rm YM}^{-2}B^{ia}B^{ja}\right).
+\]
+It is the same densitized spatial coefficient for electric and magnetic
+parts, rather than six independently fitted constants.
+The Kogut--Susskind canonical formulation supplies the link rotors
+and gauge-invariant physical subspace \cite{ks}. Here we construct a
+particular finite-regulator extension, not a unique consequence of the
+original rigid Hamiltonian.
+
+\paragraph{Electric sector.}
+On $\Hcal=\bigotimes_e L^2(\SU)$ let $L_{x,+i}$ and $L_{x,-i}$ be
+the Hermitian outward gauge generators on incident positive and negative
+links, respectively, in the common color frame at $x$; missing links
+are zero. Thus $G_x=\sum_{i,\epsilon}L_{x,\epsilon i}$ annihilates physical
+states. Introduce
+\[
+ C_{xi}=\tfrac12(L_{x,+i}-L_{x,-i}),\qquad
+ D_{xi}=\tfrac12(L_{x,+i}+L_{x,-i}).
+\]
+Both transform in the adjoint at $x$. The oriented centered flux $C$
+changes sign under axis reflection and $D$ is even. Define the closed
+electric quadratic form by its expression on finite spin-network sums:
+\[
+ T(g)=\sum_x\left[
+ \sum_{ij}(M_x)_{ij} C_{xi}\cdot C_{xj}
+ +\sum_i(M_x)_{ii}D_{xi}^2\right].
+\]
+Products along distinct axes commute. At the identity source,
+$C_{xi}^2+D_{xi}^2=(L_{x,+i}^2+L_{x,-i}^2)/2$, so counting both endpoints
+gives $T(I)=\sum_e E_e^2$ exactly.
+
+\paragraph{Magnetic sector.}
+At $x$, for a normal axis $i$ use four signed quadrants
+$q=(\epsilon_j,\epsilon_k)\in\{\pm1\}^2$ in the cyclic transverse plane
+$(j,k)$. For the oriented plaquette loop based at $x$, decompose
+$U_q=u_{0,q}I+i\mathbf u_q\cdot\boldsymbol\sigma$. Use
+$\mathbf b_q=\epsilon_j\epsilon_k\mathbf u_q$ (orientation-corrected)
+and $r_q=1-u_{0,q}$. Absent quadrants have both entries zero. Write
+\[
+ B_{xi}=\tfrac14\sum_q\mathbf b_q,\qquad
+ R_{xi}=\tfrac14\sum_q(|\mathbf b_q|^2+r_q^2)-|B_{xi}|^2\geq0 .
+\]
+The nonnegative residual is the clover variance plus a scalar remainder.
+Since $|\mathbf u|^2+(1-u_0)^2=2-2u_0=2-\operatorname{Tr}U$,
+\[
+ V(g)=\sum_x\left[
+ \sum_{ij}(M_x)_{ij} B_{xi}\cdot B_{xj}+\sum_i(M_x)_{ii}R_{xi}\right]
+\]
+obeys $V(I)=\sum_p(2-\operatorname{Tr}U_p)$: each plaquette's four
+corners contribute one quarter. All quantities are gauge invariant
+after color contraction, including cross-face terms. Define
+\[
+ \boxed{H(g,\gamma)=T(g)+\gamma V(g),\qquad\gamma=4/g_{\rm YM}^4.}
+\]
+For $\gamma\geq0$ this is nonnegative. At $g=I$ it equals the prior
+dimensionless Hamiltonian up to $2\gamma N_p$.
+If $mI\preceq M_x\preceq MI$ for all vertices with $0<m\leq M$,
+then the electric form is between $mT(I)$ and $MT(I)$ and the magnetic
+multiplication operator is between $mV(I)$ and $MV(I)$. The electric
+form thus closes on the common Casimir form domain and has compact
+resolvent in a finite box; the bounded potential preserves
+self-adjointness there by form/operator perturbation. No spin cutoff
+or modification of the Gauss constraint was introduced.
+
+For smooth classical fields, $C$ approximates the oriented electric flux
+and $B$ approximates the curvature density; near the identity, in the
+$\sigma^a/2$ convention, $\mathbf u\sim a^2\mathbf F/2$.
+The magnetic residual is higher order for smooth interior fields.
+Multiplying by $g_{\rm YM}^2/(2a)$ gives the leading continuum
+Hamiltonian coefficients. This is a classical consistency check,
+not a quantum continuum reconstruction.
+
+\section{Exact electric metric tomography (CV.21--23)}
+Fix an interior vertex $x$ and vary only $g_x$; all other metrics are
+identity. Set $\gamma=0$. For an elementary plaquette $p$ incident
+to $x$ in directions $\epsilon_i i,\epsilon_j j$, write
+$\psi_p=\operatorname{Tr}U_p$. Haar orthogonality normalizes $\psi_p$.
+Only its four fundamental links carry nonzero spin. At its corner $x$
+the two nontrivial outward generators obey
+\[
+ (L_i+L_j)\psi_p=0,\qquad
+ L_i^2\psi_p=L_j^2\psi_p=\tfrac34\psi_p,\qquad
+ L_i\cdot L_j\psi_p=-\tfrac34\psi_p.
+\]
+The mixed product follows by squaring Gauss law. The two link
+representations are unchanged by the electric Hamiltonian and the
+physical intertwiner is unique at each bivalent corner. Consequently
+these are exact eigenbranches, even within the degenerate electric
+band, not a nondegenerate Hellmann--Feynman assumption.
+
+\begin{theorem}[Single-vertex metric reconstruction]
+For a plaquette in plane $ij$ with quadrant sign
+$\sigma=\epsilon_i\epsilon_j$, the vacuum-subtracted electric
+eigenvalue is exactly
+\[
+ \boxed{E_{ij,\sigma}=\frac94+
+ \frac38(M_{ii}+M_{jj}-\sigma M_{ij}).}
+\]
+The six branches (three planes, two signs) determine the local
+positive-definite spatial metric uniquely:
+\begin{align*}
+ S_{ij}:=M_{ii}+M_{jj}
+ &=\tfrac43(E_{ij,+}+E_{ij,-}-\tfrac92),\\
+ M_{ij}&=\tfrac43(E_{ij,-}-E_{ij,+}),\\
+ M_{ii}&=\tfrac12(S_{ij}+S_{ik}-S_{jk}),\qquad
+ \boxed{g=\frac{M}{\det M}.}
+\end{align*}
+\end{theorem}
+\begin{proof}
+The three unperturbed corners contribute $9/4$; at $x$ each of the two
+axes carries $C_i^2+D_i^2=3/8$ on this state, and
+$C_i\cdot C_j=-(3/16)\sigma$. Hence the eigenvalue formula. Sum and
+difference give the inverse, and $\det M=(\det g)^{-1/2}$ gives the
+metric inversion. A full interior vertex in an open box with at least
+two cells per side permits both signs for all three planes.
+\end{proof}
+
+At $g=I+h$, the first variation is
+$\delta M_{ij}=h_{ij}-\tfrac12\operatorname{tr}h\,\delta_{ij}$.
+Let $k$ be the normal axis, distinct from $i,j$. Then
+\[
+ \boxed{\delta E_{ij,\sigma}=-\frac38(h_{kk}+\sigma h_{ij}).}
+\]
+In the interleaved chart $(h_{11},h_{23},h_{22},h_{31},h_{33},h_{12})$
+with paired $+$ and $-$ rows the Jacobian consists of three blocks
+$-\tfrac38\begin{pmatrix}1&1\\1&-1\end{pmatrix}$. Therefore
+\[
+ J^TJ=\frac9{32}I_6,\qquad
+ \det J=-\frac{729}{32768},\qquad \operatorname{rank}J=6.
+\]
+This strengthens COSMO-021 from kinematic completeness to an exact
+local \emph{energy response} in a specified external-metric regulator.
+It does not prove full rank of the interacting vacuum susceptibility,
+nor does it determine a dynamical metric or continuum stress tensor.
+
+\section{Local shear is not an infrared gravitational mode (CV.24)}
+For a fixed plaquette, label the corners $0,a\hat i,a\hat j,
+a(\hat i+\hat j)$. The four shear forces have signs $+,-,-,+$
+multiplying $-3/8$. Thus uniform shear cancels, while the normal
+diagonal forces sum to $-3/2$. The shear-source Fourier transform is
+exactly
+\[
+ \widehat t_{ij}(\mathbf k)=-\frac38
+ (1-e^{-iak_i})(1-e^{-iak_j})=O(a^2k_i k_j).
+\]
+This is a controlled obstruction against interpreting rank six at a
+vertex as a nonzero long-distance shear source. Finite $\gamma$
+interactions and connected source response must be analyzed before
+claiming a gravitational polarization; local forcing is not by
+itself a long-range coupling.
+
+\section{Beginning many-body backreaction (CV.25)}
+For an actual interacting isolated eigenbranch one would use
+$\delta\Delta=\langle n|\delta H|n\rangle-
+\langle0|\delta H|0\rangle$; in a degenerate band one first diagonalizes
+the projected derivative. Our electric result already specifies a
+nonzero local force $t$ for particular excitations.
+If an independent positive stiffness form $C$ on the physical metric
+tangent space is available, stationarity of
+\[
+ E(h)=\frac12 C(h,h)+t(h)
+\]
+is $C(h_*,v)+t(v)=0$ for every variation $v$. Then
+$E(h_*+v)-E(h_*)=C(v,v)/2\geq0$.
+For a finite nonsingular positive matrix this is $h_*=-C^{-1}t$.
+For illustration only, choosing $C=\kappa I$ for one vertex and one
+plaquette force gives an energy decrease $-9/(64\kappa)$ in the
+quadratic model. Neither $C$ nor $\kappa$ is derived by the source
+construction. One must not identify them with Einstein curvature or
+Newton's constant.
+
+\section{Formal and computational evidence; next phases}
+The exact SymPy check computes the spin-$1/2$ singlet contraction,
+the full paired Jacobian and its Gram matrix, a nonorthogonal rational
+SPD metric and exact reconstruction from six energy branches, and the
+Fourier factorization. The Lean file \texttt{MetricSource.lean}
+contains 24 freshly checked declarations: flux, Wilson and clover
+partition arithmetic; Gauss cross consequences; paired source
+inversion, norm and finite sums; electric energy inversion; Fourier
+identity; and abstract symmetric bilinear-form minimization. The companion
+\texttt{ManyBodyCore.lean} adds eight checked algebraic theorems on
+disjoint tensor-factor commutation, tensor projection, physical submodules
+and local constraint preservation (32 declarations total). Lean 4.19.0
+and Mathlib revision
+\texttt{c44e0c8ee63ca166450922a373c7409c5d26b00b} were used.
+The representation theory, operator domains, continuum Legendre
+transform, geometric dynamics and interacting spectral problem
+are analytic or open, not kernel-formalized.
+
+\begin{center}
+\begin{tabular}{p{.24\linewidth}p{.62\linewidth}}
+\toprule
+Track & Next proof obligation \\
+\midrule
+BRIDGE-014 & Certified finite many-body spectra; formal local operator,
+constraint and source framework; source thresholds and volume scaling. \\
+COSMO-023 & Uniform nonzero projected plaquette residue in full
+strong-coupling theory. \\
+COSMO-024A & Interacting stress matrix and source Gram at nonzero
+$\gamma$; control finite-volume and infrared scaling, including shear
+cancellation. \\
+COSMO-024B & Derive stiffness, kinetic form, shared metric compatibility
+and constraint algebra from microscopic dynamics, not a fitted term. \\
+Continuum & Joint renormalization/refinement, two physical tensor
+polarizations, Ward identities, universal coupling, correct static
+response and gravitational action; original FM.18 mapping remains open. \\
+\bottomrule
+\end{tabular}
+\end{center}
+The program begins now in parallel. It distinguishes a source-complete
+gauge Hamiltonian, an actual dynamical metric, and physical
+gravitational reconstruction.
+
+\begin{thebibliography}{9}
+\bibitem{ks} J. Kogut and L. Susskind, Hamiltonian formulation of Wilson's
+lattice gauge theories, Phys. Rev. D 11, 395 (1975),
+\href{https://doi.org/10.1103/PhysRevD.11.395}{doi:10.1103/PhysRevD.11.395}.
+\bibitem{tft} K. Blaze, TFT-COSMO-019--022, This From That, December 30, 2026.
+\end{thebibliography}
+\end{document}

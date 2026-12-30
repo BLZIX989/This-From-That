@@ -18,3 +18,14 @@ CV.16,Spectrum enclosed by quarter-grid relative intervals; delta=8 c2 |gamma|,a
 CV.17,Forbidden cutoffs 23/8 and 25/8; physical band rank Np,analytic rank transport; Lean cutoff arithmetic,open boxes; all spins,CV.15;CV.16
 CV.18,3(1-delta)<=gap<=3(1+delta); inf_n gap>=93/32,analytic theorem plus Lean conditional gap,existential coupling window; fixed regulator,CV.17
 CV.19,C_Wp(t)<=4 exp(-93t/32); chi_Wp<=256/93,analytic spectral theorem; Lean scalar bound,bounded plaquette sources; dimensionless time,CV.18
+CV.20,M=g/sqrt(det g); centered flux and clover forms match H(I) up to constant,analytic candidate construction; Lean partitions,external SPD metrics; finite full SU2 Hilbert,CV.01;CV.12
+CV.21,"E_ij,sign=9/4+(3/8)(Mii+Mjj-sign Mij)",analytic Gauss-singlet calculation; exact symbolic cross check,one interior vertex metric; gamma=0,CV.20
+CV.22,Six paired branch energies reconstruct M and g=M/det M,exact algebra; Lean inverse scalar identities,gamma=0; identified branches,CV.21
+CV.23,Energy-source Jacobian Gram=(9/32)I; det=-729/32768,exact symbolic and Lean paired norm/injectivity,local rank six; not quantum vacuum susceptibility,CV.21;CV.22
+CV.24,Shear Fourier source=-(3/8)(1-exp(-iak_i))(1-exp(-iak_j)),exact factorization; Lean algebra,gamma=0 four-corner plaquette response,CV.21;CV.23
+CV.25,"E(h+v)-E(h)=C(v,v)/2 at stationarity; h*=-C^-1 t if C positive nonsingular",Lean abstract bilinear-form proof,conditional stiffness; not derived geometry,CV.23
+CV.26,epsilon_p<=208|gamma|/3; local trace deviation bounds,analytic reset and trace-distance proof; Lean scalar implications,full fixed-regulator vacuum; all link representations,CV.14;CV.18
+CV.27,m1=4-q; m0=q-mu^2,analytic rotor Casimir commutator and spectral measure,elementary plaquette trace,CV.14;CV.19
+CV.28,Z_p>=5363/16384 under additional window,analytic spectral split and rational certificate; fresh Lean conditional inequalities,uniform local band overlap; not momentum-resolved,CV.18;CV.26;CV.27
+CV.29,C_p(t)>=Z_* exp(-99t/32); chi_p>=5363/25344,analytic spectral integration; fresh Lean scalar arithmetic,dimensionless local response; no continuum normalization,CV.19;CV.28
+CV.30,Z(c)>=eta g_*||c||^2/(b-a) given covariance floor and moment margin,conditional theorem; fresh Lean scalar implication,all smearing hypotheses remain open,CV.28

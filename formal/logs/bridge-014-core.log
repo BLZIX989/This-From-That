@@ -1,0 +1,8 @@
+'TFT.Bridge014.ManyBody.mem_physical' depends on axioms: [propext, Quot.sound]
+'TFT.Bridge014.ManyBody.disjoint_factor_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge014.ManyBody.tensor_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge014.ManyBody.physical_invariant' depends on axioms: [propext, Quot.sound]
+'TFT.Bridge014.ManyBody.projection_range_fixed' depends on axioms: [propext, Quot.sound]
+'TFT.Bridge014.ManyBody.physical_range' depends on axioms: [propext, Quot.sound]
+'TFT.Bridge014.ManyBody.mem_constrained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Bridge014.ManyBody.constrained_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]

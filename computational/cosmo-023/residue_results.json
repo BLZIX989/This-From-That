@@ -1,0 +1,55 @@
+{
+  "intersecting_plaquettes": {
+    "rational": "13",
+    "decimal": 13.0
+  },
+  "local_energy_coefficient": {
+    "rational": "52",
+    "decimal": 52.0
+  },
+  "local_probability_coefficient": {
+    "rational": "208/3",
+    "decimal": 69.33333333333333
+  },
+  "extra_coupling_cap": {
+    "rational": "3/54525952",
+    "decimal": 5.501967210036058e-08
+  },
+  "q_floor": {
+    "rational": "63/64",
+    "decimal": 0.984375
+  },
+  "mu_squared_ceiling": {
+    "rational": "1/16384",
+    "decimal": 6.103515625e-05
+  },
+  "band_floor": {
+    "rational": "93/32",
+    "decimal": 2.90625
+  },
+  "band_ceiling": {
+    "rational": "99/32",
+    "decimal": 3.09375
+  },
+  "complement_floor": {
+    "rational": "403/128",
+    "decimal": 3.1484375
+  },
+  "residue_numerator_floor": {
+    "rational": "5363/65536",
+    "decimal": 0.0818328857421875
+  },
+  "residue_floor": {
+    "rational": "5363/16384",
+    "decimal": 0.32733154296875
+  },
+  "susceptibility_floor": {
+    "rational": "5363/25344",
+    "decimal": 0.2116082702020202
+  },
+  "susceptibility_ceiling": {
+    "rational": "256/93",
+    "decimal": 2.752688172043011
+  },
+  "scope": "Fixed-regulator COSMO-022 strong-coupling window intersected with extra_coupling_cap; exact scalar arithmetic only."
+}
