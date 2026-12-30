@@ -50,11 +50,7 @@ A theorem at one level does not automatically establish the next.
 The defining specification is a tuple of six mathematical objects (B.1):
 
 ```math
-\boxed{
-\mathfrak M=
-\bigl(\mathcal C,\mathcal H_{\mathrm{kin}},
-\mathcal U,\mathcal A,H,\rho_0\bigr)
-}
+\boxed{ \mathfrak M= \bigl(\mathcal C,\mathcal H_{\mathrm{kin}}, \mathcal U,\mathcal A,H,\rho_0\bigr) }
 ```
 
 | Object | Role |
@@ -69,11 +65,15 @@ The defining specification is a tuple of six mathematical objects (B.1):
 The historical relational construction preserves the elementary resource transformation and its exact invariants:
 
 ```math
-\begin{aligned}
-\mathcal B &: (ab,bc,cd)\longleftrightarrow(ac,bc,bd),\\
-\delta\mathbf d&=\delta\mathfrak p=\delta\beta_1=0,\\
-H_N&=(1+\eta)M_N-B_N.
-\end{aligned}
+\mathcal B : (ab,bc,cd)\longleftrightarrow(ac,bc,bd),
+```
+
+```math
+\delta\mathbf d=\delta\mathfrak p=\delta\beta_1=0,
+```
+
+```math
+H_N=(1+\eta)M_N-B_N.
 ```
 
 This historical graph Hamiltonian is distinct from the finite gauge–fermion realization below; their full microscopic equivalence is a separate proof obligation.
@@ -81,12 +81,19 @@ This historical graph Hamiltonian is distinct from the finite gauge–fermion re
 The organizing principles of the research are
 
 ```math
-\begin{aligned}
-\delta S&=0 &&\text{variational dynamics},\\
-K&\succeq0 &&\text{spectral stability},\\
-\partial_{k-1}\partial_k&=0 &&\text{topological consistency},\\
-S&=S_{\mathrm{TD}}^{\mathrm{SK}} &&\text{effective real-time formulation}.
-\end{aligned}
+\delta S=0 \qquad \text{variational dynamics},
+```
+
+```math
+K\succeq0 \qquad \text{spectral stability},
+```
+
+```math
+\partial_{k-1}\partial_k=0 \qquad \text{topological consistency},
+```
+
+```math
+S=S_{\mathrm{TD}}^{\mathrm{SK}} \qquad \text{effective real-time formulation}.
 ```
 
 The fourth relation is an effective-action reconstruction target, not a claim that every closed finite Hamiltonian is fundamentally irreversible.
@@ -114,9 +121,7 @@ The canonical finite equations retain the historical CAL and UFT numbering; the 
 **FM.01 — Dual geometry**
 
 ```math
-X=(X_0,X_1,X_2,X_3),\qquad
-\mathcal G=(\mathcal T,E),\qquad
-xy\in E\iff |x\cap y|=3.
+X=(X_0,X_1,X_2,X_3),\qquad \mathcal G=(\mathcal T,E),\qquad xy\in E\iff |x\cap y|=3.
 ```
 
 **FM.02 — Cellular consistency (B.2)**
@@ -128,16 +133,13 @@ xy\in E\iff |x\cap y|=3.
 Consequently (B.3),
 
 ```math
-Z_j=\ker\partial_j,\quad B_j=\mathrm{im}\,\partial_{j+1},
-\qquad B_j\subseteq Z_j,\qquad H_j(\mathcal C)=Z_j/B_j.
+Z_j=\ker\partial_j,\quad B_j=\mathrm{im}\,\partial_{j+1}, \qquad B_j\subseteq Z_j,\qquad H_j(\mathcal C)=Z_j/B_j.
 ```
 
 **FM.03 — Tetrahedral projectivity**
 
 ```math
-p_{xy}\in S_4,\qquad
-p_{yx}=p_{xy}^{-1},\qquad
-p_\gamma=p_{v_{m-1}v_0}\cdots p_{v_0v_1}.
+p_{xy}\in S_4,\qquad p_{yx}=p_{xy}^{-1},\qquad p_\gamma=p_{v_{m-1}v_0}\cdots p_{v_0v_1}.
 ```
 
 The projectivity maps shared vertices and identifies the missing vertices in the local frames. The ordinary boundary operator and the potentially nonflat twisted gauge map must not be conflated.
@@ -145,8 +147,7 @@ The projectivity maps shared vertices and identifies the missing vertices in the
 **FM.04 — Tested connected-sum family**
 
 ```math
-N_k=598k+2,\qquad L_k=2N_k,\qquad C_5=708k+12,
-\quad k\in\{1,2,4,8,16\}.
+N_k=598k+2,\qquad L_k=2N_k,\qquad C_5=708k+12, \quad k\in\{1,2,4,8,16\}.
 ```
 
 Here $N$ is the number of tetrahedra (dual sites), $L$ is the number of dual links, and $C_5$ is the number of unoriented simple pentagons. The regular 600-cell and the tested connected sums have degree four and girth five. The gluing is a specified construction, not a dynamically selected universe.
@@ -156,35 +157,29 @@ Here $N$ is the number of tetrahedra (dual sites), $L$ is the number of dual lin
 **FM.05 — Residual gauge group**
 
 ```math
-V_4=\{e,(01)(23),(02)(13),(03)(12)\}
-\cong\mathbb F_2^2.
+V_4=\{e,(01)(23),(02)(13),(03)(12)\} \cong\mathbb F_2^2.
 ```
 
 **FM.06 — Local fermionic carrier**
 
 ```math
-W_x=\mathbb C[S_4]\otimes\mathbb C^2,
-\qquad \mathcal F_x=\bigwedge W_x,
-\qquad \dim W_x=48.
+W_x=\mathbb C[S_4]\otimes\mathbb C^2, \qquad \mathcal F_x=\bigwedge W_x, \qquad \dim W_x=48.
 ```
 
 **FM.07 — Total kinematical space**
 
 ```math
-\mathcal H_{\mathrm{kin}}
-=\mathbb C[V_4^E]\otimes\bigwedge\left(\bigoplus_x W_x\right),
-\qquad \dim\mathcal H_{\mathrm{kin}}=4^L2^{48N}.
+\mathcal H_{\mathrm{kin}} =\mathbb C[V_4^E]\otimes\bigwedge\left(\bigoplus_x W_x\right), \qquad \dim\mathcal H_{\mathrm{kin}}=4^L2^{48N}.
 ```
 
 **FM.08 — Canonical anticommutation and number sectors**
 
 ```math
-\begin{aligned}
-\{c_i,c_j^\dagger\}&=\delta_{ij}I,&
-\{c_i,c_j\}&=0,\\
-\widehat n&=\sum_i c_i^\dagger c_i,&
-\mathcal H^{(n)}&=\ker(\widehat n-nI).
-\end{aligned}
+\{c_i,c_j^\dagger\}=\delta_{ij}I,\qquad \{c_i,c_j\}=0,
+```
+
+```math
+\widehat n=\sum_i c_i^\dagger c_i,\qquad \mathcal H^{(n)}=\ker(\widehat n-nI).
 ```
 
 ### Gauge constraints and physical projection — FM.09–FM.13
@@ -198,8 +193,7 @@ A_{xy}g=p_{xy}gp_{xy}^{-1},\qquad A_{yx}=A_{xy}^{-1}.
 **FM.10 — Twisted coboundary**
 
 ```math
-(\delta g)_{xy}=g_y+A_{xy}g_x,\qquad
-h_{xy}\longmapsto h_{xy}+(\delta g)_{xy}.
+(\delta g)_{xy}=g_y+A_{xy}g_x,\qquad h_{xy}\longmapsto h_{xy}+(\delta g)_{xy}.
 ```
 
 Addition is in $\mathbb F_2^2$; the link coordinates are expressed in the target frame.
@@ -207,44 +201,45 @@ Addition is in $\mathbb F_2^2$; the link coordinates are expressed in the target
 **FM.11 — Gauge representation and group-average projector (B.4)**
 
 ```math
-U_g=T_{\delta g}\otimes
-\Gamma\left(\bigoplus_x L(g_x)\otimes I_2\right),
-\qquad
-\Pi=4^{-N}\sum_{g\in V_4^N}U_g.
+U_g=T_{\delta g}\otimes \Gamma\left(\bigoplus_x L(g_x)\otimes I_2\right), \qquad \Pi=4^{-N}\sum_{g\in V_4^N}U_g.
 ```
 
 ```math
-\Pi^2=\Pi=\Pi^\dagger,\qquad
-\mathrm{im}\,\Pi=\mathcal H_{\mathrm{kin}}^{V_4^N}.
+\Pi^2=\Pi=\Pi^\dagger,\qquad \mathrm{im}\,\Pi=\mathcal H_{\mathrm{kin}}^{V_4^N}.
 ```
 
 **FM.12 — Physical Hilbert space and Gauss constraint**
 
 ```math
-\mathcal H_{\mathrm{phys}}=\mathrm{im}\,\Pi,\qquad
-\delta^{\mathsf T}\lambda+\mu=0.
+\mathcal H_{\mathrm{phys}}=\mathrm{im}\,\Pi,\qquad \delta^{\mathsf T}\lambda+\mu=0.
 ```
 
 Here $\lambda$ labels electric characters and $\mu$ labels matter characters. In general a twisted Gauss map $D_\tau$ of rank $r_\tau$ has fibers (B.5)
 
 ```math
-|D_\tau^{-1}(q)|=
-\begin{cases}
-2^{2L-r_\tau},&q\in\mathrm{im}\,D_\tau,\\
-0,&q\notin\mathrm{im}\,D_\tau.
-\end{cases}
+|D_\tau^{-1}(q)|=2^{2L-r_\tau},\qquad q\in\mathrm{im}\,D_\tau,
+```
+
+```math
+|D_\tau^{-1}(q)|=0,\qquad q\notin\mathrm{im}\,D_\tau.
 ```
 
 **FM.13 — Exact counting for the tested full-rank twist (B.6)**
 
 ```math
-\begin{aligned}
-\mathrm{rank}_{\mathbb F_2}\,\delta&=2N,\\
-\dim\mathcal H_{E,0}&=4^{L-N},\\
-\dim\mathcal H_{\mathrm{phys}}^{(n)}
-&=4^{L-N}\binom{48N}{n},\\
-\dim\mathcal H_{\mathrm{phys}}&=4^{L-N}2^{48N}.
-\end{aligned}
+\mathrm{rank}_{\mathbb F_2}\,\delta=2N,
+```
+
+```math
+\dim\mathcal H_{E,0}=4^{L-N},
+```
+
+```math
+\dim\mathcal H_{\mathrm{phys}}^{(n)} =4^{L-N}\binom{48N}{n},
+```
+
+```math
+\dim\mathcal H_{\mathrm{phys}}=4^{L-N}2^{48N}.
 ```
 
 For $L=2N$ the neutral electric dimension is $4^N$ and the grand-canonical physical dimension is $2^{50N}$. The projectivity twist is essential to this counting.
@@ -254,40 +249,31 @@ For $L=2N$ the neutral electric dimension is $4^N$ and the grand-canonical physi
 **FM.14 — Electric energy**
 
 ```math
-H_E|\lambda\rangle
-=\kappa|\mathrm{supp}\,\lambda|\,|\lambda\rangle.
+H_E|\lambda\rangle =\kappa|\mathrm{supp}\,\lambda|\,|\lambda\rangle.
 ```
 
 **FM.15 — Centered Hubbard energy**
 
 ```math
-H_U=\frac U2\sum_{x,f}
-(n_{xf\uparrow}+n_{xf\downarrow}-1)^2.
+H_U=\frac U2\sum_{x,f} (n_{xf\uparrow}+n_{xf\downarrow}-1)^2.
 ```
 
 **FM.16 — Gauge-dressed flag and spin transporter**
 
 ```math
-W_{xy}(h)=L(h_{xy})P(p_{xy})\otimes S_{xy},
-\qquad S_{xy}\in U(2),\qquad S_{yx}=S_{xy}^\dagger.
+W_{xy}(h)=L(h_{xy})P(p_{xy})\otimes S_{xy}, \qquad S_{xy}\in U(2),\qquad S_{yx}=S_{xy}^\dagger.
 ```
 
 **FM.17 — Hopping**
 
 ```math
-T=\sum_{xy\in E}\left(
-c_y^\dagger W_{xy}(\widehat h)c_x+
-c_x^\dagger W_{xy}(\widehat h)^\dagger c_y
-\right),\qquad T=T^\dagger.
+T=\sum_{xy\in E}\left( c_y^\dagger W_{xy}(\widehat h)c_x+ c_x^\dagger W_{xy}(\widehat h)^\dagger c_y \right),\qquad T=T^\dagger.
 ```
 
 **FM.18 — Canonical finite Hamiltonian**
 
 ```math
-\boxed{
-H(a)=H_E+H_U+aT,
-\qquad H_{\mathrm{phys}}=H(a)|_{\mathrm{im}\,\Pi}.
-}
+\boxed{ H(a)=H_E+H_U+aT, \qquad H_{\mathrm{phys}}=H(a)|_{\mathrm{im}\,\Pi}. }
 ```
 
 **FM.19 — Exact conservation and gauge invariance**
@@ -305,26 +291,19 @@ No independent magnetic plaquette action, phenomenological friction, or geometri
 **FM.20 — Unitary evolution**
 
 ```math
-i\hbar\dot\psi=H_{\mathrm{phys}}\psi,
-\qquad
-\psi(t)=e^{-itH_{\mathrm{phys}}/\hbar}\psi(0).
+i\hbar\dot\psi=H_{\mathrm{phys}}\psi, \qquad \psi(t)=e^{-itH_{\mathrm{phys}}/\hbar}\psi(0).
 ```
 
 **FM.21 — Shifted positive Hamiltonian**
 
 ```math
-E_0=\min\mathrm{spec}(H_{\mathrm{phys}}),\qquad
-K=H_{\mathrm{phys}}-E_0 I\succeq0,\qquad P_0=\mathbf 1_{\{0\}}(K).
+E_0=\min\mathrm{spec}(H_{\mathrm{phys}}),\qquad K=H_{\mathrm{phys}}-E_0 I\succeq0,\qquad P_0=\mathbf 1_{\{0\}}(K).
 ```
 
 **FM.22 — Variational dynamics**
 
 ```math
-\delta\int dt\left[
-\frac{i\hbar}{2}
-(\langle\psi,\dot\psi\rangle-\langle\dot\psi,\psi\rangle)
--\langle\psi,H_{\mathrm{phys}}\psi\rangle
-\right]=0.
+\delta\int dt\left[ \frac{i\hbar}{2} (\langle\psi,\dot\psi\rangle-\langle\dot\psi,\psi\rangle) -\langle\psi,H_{\mathrm{phys}}\psi\rangle \right]=0.
 ```
 
 The entire ground eigenspace is retained by $P_0$; a unique vacuum is not presumed.
@@ -332,13 +311,15 @@ The entire ground eigenspace is retained by $P_0$; a unique vacuum is not presum
 The physical state and observable spaces are dynamically closed (B.7–B.8), provided the specified observable algebra is a unital finite-dimensional operator algebra containing the invariant Hamiltonian:
 
 ```math
-\begin{aligned}
-\Pi e^{-itH/\hbar}&=e^{-itH/\hbar}\Pi,\\
-\mathcal A_{\mathrm{phys}}
-&=(\mathcal A\cap\mathcal U(\mathcal G_{\mathrm{gauge}})')|_{\mathcal H_{\mathrm{phys}}},\\
-e^{itH_{\mathrm{phys}}/\hbar}\mathcal A_{\mathrm{phys}}
-e^{-itH_{\mathrm{phys}}/\hbar}&=\mathcal A_{\mathrm{phys}}.
-\end{aligned}
+\Pi e^{-itH/\hbar}=e^{-itH/\hbar}\Pi,
+```
+
+```math
+\mathcal A_{\mathrm{phys}} =(\mathcal A\cap\mathcal U(\mathcal G_{\mathrm{gauge}})')|_{\mathcal H_{\mathrm{phys}}},
+```
+
+```math
+e^{itH_{\mathrm{phys}}/\hbar}\mathcal A_{\mathrm{phys}} e^{-itH_{\mathrm{phys}}/\hbar}=\mathcal A_{\mathrm{phys}}.
 ```
 
 ### Spectral invariants — FM.23–FM.26
@@ -346,16 +327,13 @@ e^{-itH_{\mathrm{phys}}/\hbar}&=\mathcal A_{\mathrm{phys}}.
 **FM.23 — Positive spectral measure and Euclidean correlation**
 
 ```math
-\nu_f=\sum_{E>0}\|P_Ef\|^2\delta_E,
-\qquad C_f(s)=\langle f,e^{-sK}f\rangle.
+\nu_f=\sum_{E>0}\|P_Ef\|^2\delta_E, \qquad C_f(s)=\langle f,e^{-sK}f\rangle.
 ```
 
 **FM.24 — Inverse moments and the observable edge**
 
 ```math
-m_j=\int_{(0,\infty)}E^{-j}\,d\nu_f(E),\qquad
-m_{j+1}^2\leq m_jm_{j+2},\qquad
-\Delta_f=\lim_{j\to\infty}\frac{m_j}{m_{j+1}}.
+m_j=\int_{(0,\infty)}E^{-j}\,d\nu_f(E),\qquad m_{j+1}^2\leq m_jm_{j+2},\qquad \Delta_f=\lim_{j\to\infty}\frac{m_j}{m_{j+1}}.
 ```
 
 Here $f\neq0$ and $f\perp\mathrm{im}\,P_0$. The limit is in moment order, not spatial system size.
@@ -363,8 +341,7 @@ Here $f\neq0$ and $f\perp\mathrm{im}\,P_0$. The limit is in moment order, not sp
 **FM.25 — Neutral pure-electric gap**
 
 ```math
-\boxed{\Delta_{E,0}=5\kappa,\qquad
-\mathrm{mult}(5\kappa)=C_5.}
+\boxed{\Delta_{E,0}=5\kappa,\qquad \mathrm{mult}(5\kappa)=C_5.}
 ```
 
 Nonzero twisted neutral support contains a cycle, so at least five links are needed in the tested graphs. Each pentagonal projectivity fixes exactly one nonzero character. This is not the full interacting gauge–matter gap.
@@ -372,10 +349,11 @@ Nonzero twisted neutral support contains a cycle, so at least five links are nee
 **FM.26 — Exact two-energy benchmark**
 
 ```math
-\begin{aligned}
-m_j&=\tfrac12\bigl[(5\kappa)^{-j}+(10\kappa)^{-j}\bigr],\\
-v&=\frac{m_1m_5}{m_3^2}-1=\frac29,\qquad D(1)=\frac{2}{35}.
-\end{aligned}
+m_j=\tfrac12\bigl[(5\kappa)^{-j}+(10\kappa)^{-j}\bigr],
+```
+
+```math
+v=\frac{m_1m_5}{m_3^2}-1=\frac29,\qquad D(1)=\frac{2}{35}.
 ```
 
 The best affine three-point reciprocal-response approximation has error $1/35$ for this particular normalized probe.
@@ -385,43 +363,49 @@ The best affine three-point reciprocal-response approximation has error $1/35$ f
 **FM.27 — Gibbs ensemble**
 
 ```math
-Z(\beta,a)=\mathrm{Tr}_{\mathrm{phys}}\,e^{-\beta H(a)},\qquad
-\rho_\beta=Z^{-1}e^{-\beta H_{\mathrm{phys}}},\qquad
-\beta=(k_BT)^{-1}.
+Z(\beta,a)=\mathrm{Tr}_{\mathrm{phys}}\,e^{-\beta H(a)},\qquad \rho_\beta=Z^{-1}e^{-\beta H_{\mathrm{phys}}},\qquad \beta=(k_BT)^{-1}.
 ```
 
 **FM.28 — Exact local character traces at zero hopping and chemical potential**
 
 ```math
-\begin{aligned}
-u&=e^{-\beta U/2},\\
-A_0&=(2+2u)^{24},& B_0&=[2(1-u^2)]^{12},\\
-d_0&=(A_0+3B_0)/4,& d_\chi&=(A_0-B_0)/4\quad(\chi\neq0).
-\end{aligned}
+u=e^{-\beta U/2},
+```
+
+```math
+A_0=(2+2u)^{24},\qquad B_0=[2(1-u^2)]^{12},
+```
+
+```math
+d_0=(A_0+3B_0)/4,\qquad d_\chi=(A_0-B_0)/4\quad(\chi\neq0).
 ```
 
 **FM.29 — Gauge-projected atomic partition function (CAL.465–CAL.486)**
 
 ```math
-\begin{aligned}
-b&=\frac{B_0}{A_0}=2^{-12}\tanh^{12}(\beta U/4),\\
-r&=\frac{1-b}{1+3b},\qquad z=e^{-\beta\kappa},\\
-Z(\beta,0)&=d_0^N\sum_{\lambda\in(V_4^*)^E}
-z^{|\mathrm{supp}\,\lambda|}
-r^{|\mathrm{supp}(\delta^{\mathsf T}\lambda)|}.
-\end{aligned}
+b=\frac{B_0}{A_0}=2^{-12}\tanh^{12}(\beta U/4),
+```
+
+```math
+r=\frac{1-b}{1+3b},\qquad z=e^{-\beta\kappa},
+```
+
+```math
+Z(\beta,0)=d_0^N\sum_{\lambda\in(V_4^*)^E} z^{|\mathrm{supp}\,\lambda|} r^{|\mathrm{supp}(\delta^{\mathsf T}\lambda)|}.
 ```
 
 **FM.30 — Dual character form**
 
 ```math
-\begin{aligned}
-Z(\beta,0)&=d_0^N\left(\frac{1+3r}{4}\right)^N(1+3z)^L\,S,\\
-S&=\sum_{\sigma\in V_4^N}
-b^{|\mathrm{supp}\,\sigma|}
-q^{|\{xy:\sigma_y\neq A_{xy}\sigma_x\}|},\\
-q&=\frac{1-z}{1+3z}.
-\end{aligned}
+Z(\beta,0)=d_0^N\left(\frac{1+3r}{4}\right)^N(1+3z)^L\,S,
+```
+
+```math
+S=\sum_{\sigma\in V_4^N} b^{|\mathrm{supp}\,\sigma|} q^{|\{xy:\sigma_y\neq A_{xy}\sigma_x\}|},
+```
+
+```math
+q=\frac{1-z}{1+3z}.
 ```
 
 At $U=0$ one obtains $r=1$ and factorization, so the geometry-sensitive matter–electric response disappears. The twisted connection is required in the comparison; an ordinary untwisted Potts equality test is insufficient.
@@ -431,13 +415,19 @@ At $U=0$ one obtains $r=1$ and factorization, so the geometry-sensitive matter�
 **FM.31 — Half-filled atomic ground band**
 
 ```math
-\begin{aligned}
-n&=24N,\\
-D_0&=\frac{2^{24}+3\cdot2^{12}}4=4197376,\\
-D_\chi&=\frac{2^{24}-2^{12}}4=4193280,\\
-\dim P_{\mathrm{at}}&=D_0^N,\qquad
-g_{\mathrm{at}}=\min(U,\kappa).
-\end{aligned}
+n=24N,
+```
+
+```math
+D_0=\frac{2^{24}+3\cdot2^{12}}4=4197376,
+```
+
+```math
+D_\chi=\frac{2^{24}-2^{12}}4=4193280,
+```
+
+```math
+\dim P_{\mathrm{at}}=D_0^N,\qquad g_{\mathrm{at}}=\min(U,\kappa).
 ```
 
 Here $\dim P_{\mathrm{at}}$ denotes the rank of its ground-band projector. The gap is measured above the complete degenerate atomic band, not above a unique interacting ground state.
@@ -445,8 +435,7 @@ Here $\dim P_{\mathrm{at}}$ denotes the rank of its ground-band projector. The g
 **FM.32 — Selected single-fermion addition energies**
 
 ```math
-E_{\mathrm{add}}(x,\chi)=\frac U2+\kappa d_x(\chi),
-\qquad d_x(0)=0,\qquad d_x(\chi\neq0)\in\{5,6\}.
+E_{\mathrm{add}}(x,\chi)=\frac U2+\kappa d_x(\chi), \qquad d_x(0)=0,\qquad d_x(\chi\neq0)\in\{5,6\}.
 ```
 
 The charge costs are exact for the tested geometries and the specified polarized reference-state addition modes.
@@ -454,19 +443,13 @@ The charge costs are exact for the tested geometries and the specified polarized
 **FM.33 — Sufficient band-isolation condition**
 
 ```math
-B=96N,\qquad\|T\|\leq B,\qquad
-g_{\mathrm{band}}(a)\geq g_{\mathrm{at}}-2|a|B>0
-\quad\text{if}\quad \frac{|a|}{g_{\mathrm{at}}}<\frac1{192N}.
+B=96N,\qquad\|T\|\leq B,\qquad g_{\mathrm{band}}(a)\geq g_{\mathrm{at}}-2|a|B>0 \quad\text{if}\quad \frac{|a|}{g_{\mathrm{at}}}<\frac1{192N}.
 ```
 
 **FM.34 — Exact second-order virtual exchange (B.9)**
 
 ```math
-\boxed{
-H_{\mathrm{eff}}^{(2)}
-=-a^2\sum_{e\in E}PT_e
-\left(\frac{Q_0}{U}+\frac{Q_1}{U+\kappa}\right)T_eP.
-}
+\boxed{ H_{\mathrm{eff}}^{(2)} =-a^2\sum_{e\in E}PT_e \left(\frac{Q_0}{U}+\frac{Q_1}{U+\kappa}\right)T_eP. }
 ```
 
 Here $P=P_{\mathrm{at}}$, $Q=I-P$, and $Q_j$ are the projections onto accessible virtual hole–doublon sectors with $j$ excited electric links. The first hop creates virtual defects; $PTP=0$.
@@ -474,12 +457,15 @@ Here $P=P_{\mathrm{at}}$, $Q=I-P$, and $Q_j$ are the projections onto accessible
 **FM.35 — Feshbach reduction and controlled remainder (B.11)**
 
 ```math
-\begin{aligned}
-F(E)&=PHP-PHQ(QHQ-EQ)^{-1}QHP,\\
-d&=|E|+|a|B<g_{\mathrm{at}},\\
-\|F(E)-H_{\mathrm{eff}}^{(2)}\|
-&\leq\frac{|a|^2B^2d}{g_{\mathrm{at}}(g_{\mathrm{at}}-d)}.
-\end{aligned}
+F(E)=PHP-PHQ(QHQ-EQ)^{-1}QHP,
+```
+
+```math
+d=|E|+|a|B<g_{\mathrm{at}},
+```
+
+```math
+\|F(E)-H_{\mathrm{eff}}^{(2)}\| \leq\frac{|a|^2B^2d}{g_{\mathrm{at}}(g_{\mathrm{at}}-d)}.
 ```
 
 The inverse is taken on the range of $Q$. This is a finite-dimensional bound under the stated small-hopping condition; the extensive bound is not uniform in system size.
@@ -487,9 +473,7 @@ The inverse is taken on the range of $Q$. This is a finite-dimensional bound und
 **FM.36 — Operational observables**
 
 ```math
-\langle O\rangle_\rho=\mathrm{Tr}(\rho O),\qquad
-O(t)=e^{itH/\hbar}Oe^{-itH/\hbar},\qquad
-\ell(x,y)=a_{\mathrm{geom}}d_{\mathcal G}(x,y).
+\langle O\rangle_\rho=\mathrm{Tr}(\rho O),\qquad O(t)=e^{itH/\hbar}Oe^{-itH/\hbar},\qquad \ell(x,y)=a_{\mathrm{geom}}d_{\mathcal G}(x,y).
 ```
 
 The graph-distance conversion is a proposed calibration, not a derived physical metric. The hopping energy $a$ and geometric length scale $a_{\mathrm{geom}}$ have different units.
@@ -501,10 +485,7 @@ The constructive exchange manuscript extends FM.34 by evaluating the link Fourie
 For the half-filled identity-spin-transporter benchmark, the microscopic exchange coefficient is (EX.03; B.10)
 
 ```math
-\boxed{
-J_{\mathrm{ex}}=\frac{a^2}{4}\left(\frac1U+\frac3{U+\kappa}\right)
-=\frac{a^2(4U+\kappa)}{4U(U+\kappa)}>0
-}
+\boxed{ J_{\mathrm{ex}}=\frac{a^2}{4}\left(\frac1U+\frac3{U+\kappa}\right) =\frac{a^2(4U+\kappa)}{4U(U+\kappa)}>0 }
 ```
 
 for $a\neq0$, $U,\kappa>0$. The coefficient has units of energy, and the denominators arise from the virtual electric and occupation sectors.
@@ -512,18 +493,13 @@ for $a\neq0$, $U,\kappa>0$. The coefficient has units of energy, and the denomin
 Four spin-half flags form one collective spin in each of the six local flag orbits (EX.05):
 
 ```math
-\mathbf S_{x,\alpha}=\sum_{f\in\alpha}\mathbf s_{x,f},
-\qquad
-V(\widetilde{\mathcal G})=\{(x,\alpha):\alpha\in V_4\backslash S_4\}.
+\mathbf S_{x,\alpha}=\sum_{f\in\alpha}\mathbf s_{x,f}, \qquad V(\widetilde{\mathcal G})=\{(x,\alpha):\alpha\in V_4\backslash S_4\}.
 ```
 
 The induced six-sheet cover carries the exact second-order operator (EX.06):
 
 ```math
-\boxed{
-H_2=J_{\mathrm{ex}}\sum_{ij\in E(\widetilde{\mathcal G})}
-(\mathbf S_i\cdot\mathbf S_j-4).
-}
+\boxed{ H_2=J_{\mathrm{ex}}\sum_{ij\in E(\widetilde{\mathcal G})} (\mathbf S_i\cdot\mathbf S_j-4). }
 ```
 
 On the tested connected balanced bipartite covers, the finite antiferromagnetic sign argument establishes a unique physical singlet ground state of the second-order Hamiltonian, with each collective spin maximal ($j=2$). At each fixed size the result transfers to sufficiently small nonzero hopping by the Feshbach error estimate.
@@ -531,11 +507,11 @@ On the tested connected balanced bipartite covers, the finite antiferromagnetic 
 If $\gamma_{\widetilde{\mathcal G}}>0$ is the dimensionless second-order singlet gap, the conditional full-model bound is (EX.13–EX.14)
 
 ```math
-\begin{aligned}
-\epsilon(a)&=\frac{|a|^2 B^2(2|a|B)}{g(g-2|a|B)},\qquad g=\min(U,\kappa),\\
-\Delta_{\mathrm{full}}(a)&\geq J_{\mathrm{ex}}\gamma_{\widetilde{\mathcal G}}-2\epsilon(a),
-\qquad 2|a|B<g.
-\end{aligned}
+\epsilon(a)=\frac{|a|^2 B^2(2|a|B)}{g(g-2|a|B)},\qquad g=\min(U,\kappa),
+```
+
+```math
+\Delta_{\mathrm{full}}(a)\geq J_{\mathrm{ex}}\gamma_{\widetilde{\mathcal G}}-2\epsilon(a), \qquad 2|a|B<g.
 ```
 
 No large-system numerical value of the true singlet gap is claimed. A collective spin-two representation is not, by itself, a graviton.
@@ -553,8 +529,7 @@ No large-system numerical value of the true singlet gap is claimed. A collective
 The largest benchmark has 19,140 dual links, 459,360 fermionic modes, and 57,420 collective-spin cover vertices.
 
 ```math
-\dim\mathcal H_{E,0}=4^{9570},\qquad
-\dim\mathcal H_{\mathrm{phys}}=2^{478500}.
+\dim\mathcal H_{E,0}=4^{9570},\qquad \dim\mathcal H_{\mathrm{phys}}=2^{478500}.
 ```
 
 These are exact dimension counts, not claims that matrices of those dimensions have been diagonalized.
@@ -566,19 +541,25 @@ These are exact dimension counts, not claims that matrices of those dimensions h
 For a ground vector $\Omega$ and a Hermitian physical observable $O$, remove the entire ground-space component:
 
 ```math
-\begin{aligned}
-f_O&=(I-P_0)O\Omega,\\
-\nu_O(B)&=\langle f_O,P_K(B)f_O\rangle,\\
-m_n(O)&=\int_{(0,\infty)}E^{-n}\,d\nu_O(E),\\
+f_O=(I-P_0)O\Omega,
+```
+
+```math
+\nu_O(B)=\langle f_O,P_K(B)f_O\rangle,
+```
+
+```math
+m_n(O)=\int_{(0,\infty)}E^{-n}\,d\nu_O(E),
+```
+
+```math
 \boxed{\Delta_O=\lim_{n\to\infty}\frac{m_n(O)}{m_{n+1}(O)}}.
-\end{aligned}
 ```
 
 A single observable can miss a lower excitation. Recovering the global positive edge requires a spanning family of vacuum-orthogonal probes (or a sufficiently dense family in an appropriate infinite-dimensional generalization). For a nonzero finite spectral measure, large Euclidean times give the same accessible edge:
 
 ```math
-C_O(s)=\int e^{-sE}\,d\nu_O(E),\qquad
-\Delta_O=-\lim_{s\to\infty}\frac1s\log C_O(s).
+C_O(s)=\int e^{-sE}\,d\nu_O(E),\qquad \Delta_O=-\lim_{s\to\infty}\frac1s\log C_O(s).
 ```
 
 ### Irreducible spectral distinction (B.14–B.16)
@@ -586,30 +567,23 @@ C_O(s)=\int e^{-sE}\,d\nu_O(E),\qquad
 The Euclidean susceptibility is determined by the positive spectral measure:
 
 ```math
-\chi(i\xi)=2\int_{(0,\infty)}
-\frac{E}{E^2+\hbar^2\xi^2}\,d\nu_O(E).
+\chi(i\xi)=2\int_{(0,\infty)} \frac{E}{E^2+\hbar^2\xi^2}\,d\nu_O(E).
 ```
 
 For a nonzero measure with finite inverse moments, normalize the inverse-energy weights and frequency scale:
 
 ```math
-d\pi=\frac{E^{-1}d\nu_O}{m_1},\qquad
-X=\frac{E^{-2}}{m_3/m_1},\qquad
-t=\frac{m_3}{m_1}\hbar^2\xi^2,
-\qquad \mathbb E_\pi[X]=1.
+d\pi=\frac{E^{-1}d\nu_O}{m_1},\qquad X=\frac{E^{-2}}{m_3/m_1},\qquad t=\frac{m_3}{m_1}\hbar^2\xi^2, \qquad \mathbb E_\pi[X]=1.
 ```
 
 ```math
-\boxed{
-v_O=\mathrm{Var}_\pi(X)=\frac{m_1m_5}{m_3^2}-1\geq0.
-}
+\boxed{ v_O=\mathrm{Var}_\pi(X)=\frac{m_1m_5}{m_3^2}-1\geq0. }
 ```
 
 Equality holds precisely when the measure is concentrated at one positive energy. Define
 
 ```math
-Q_O(t)=\left[\int\frac{d\pi(X)}{1+tX}\right]^{-1},\qquad
-D_O(t)=Q_O(t)-\frac{Q_O(0)+Q_O(2t)}2.
+Q_O(t)=\left[\int\frac{d\pi(X)}{1+tX}\right]^{-1},\qquad D_O(t)=Q_O(t)-\frac{Q_O(0)+Q_O(2t)}2.
 ```
 
 The irreducible spectral distinction theorem gives
@@ -621,10 +595,7 @@ The irreducible spectral distinction theorem gives
 The best unrestricted affine fit on the three points $0,t,2t$ has exact minimax error
 
 ```math
-\boxed{
-\inf_{A,B\in\mathbb R}\max_{j\in\{0,1,2\}}
-|Q_O(jt)-(A+Bjt)|=\frac{D_O(t)}2.
-}
+\boxed{ \inf_{A,B\in\mathbb R}\max_{j\in\{0,1,2\}} |Q_O(jt)-(A+Bjt)|=\frac{D_O(t)}2. }
 ```
 
 Thus even freely adjusted single-pole reciprocal responses cannot reproduce a genuinely multienergy response at all three points. This is a scale-invariant mathematical obstruction to degeneracy, not a prediction of any particular particle spectrum.
@@ -634,20 +605,21 @@ Thus even freely adjusted single-pole reciprocal responses cannot reproduce a ge
 With the standard grand-unified normalization for hypercharge, the one-loop Standard Model inverse couplings evolve as
 
 ```math
-\mathbf a(t)=\mathbf a_0+\mathbf b\,t,\qquad
-b_i=-\frac{\beta_i^{(1)}}{2\pi},\qquad
-t=\log(\mu/M_Z),
-\qquad \beta^{(1)}=(41/10,-19/6,-7).
+\mathbf a(t)=\mathbf a_0+\mathbf b\,t,\qquad b_i=-\frac{\beta_i^{(1)}}{2\pi},\qquad t=\log(\mu/M_Z), \qquad \beta^{(1)}=(41/10,-19/6,-7).
 ```
 
 Projecting perpendicular to the all-equal direction with $P=I-\mathbf 1\mathbf 1^{\mathsf T}/3$ gives the coupling dispersion
 
 ```math
-\begin{aligned}
-R(t)&=\|P\mathbf a(t)\|^2=A+2Bt+Ct^2,\\
-A&=\|P\mathbf a_0\|^2,\quad B=(P\mathbf a_0)\cdot(P\mathbf b),\quad C=\|P\mathbf b\|^2,\\
-R(t)&=C(t+B/C)^2+A-B^2/C\quad(C>0).
-\end{aligned}
+R(t)=\|P\mathbf a(t)\|^2=A+2Bt+Ct^2,
+```
+
+```math
+A=\|P\mathbf a_0\|^2,\quad B=(P\mathbf a_0)\cdot(P\mathbf b),\quad C=\|P\mathbf b\|^2,
+```
+
+```math
+R(t)=C(t+B/C)^2+A-B^2/C\quad(C>0).
 ```
 
 A strictly positive minimum obstructs exact one-loop meeting under the stated fixed particle content and boundary data. This is separate from the finite microscopic construction; it uses calibrated electroweak and strong-coupling inputs. Thresholds, extra degrees of freedom, and higher-loop corrections are not covered by that obstruction.
@@ -663,10 +635,7 @@ H_J(t)=H_{\mathrm{phys}}-\sum_\alpha J_\alpha(t)O_\alpha.
 ```
 
 ```math
-\boxed{
-Z_{\mathrm{SK}}[J_+,J_-]
-=\mathrm{Tr}(U_{J_+}\rho_{0,\mathrm{phys}}U_{J_-}^\dagger).
-}
+\boxed{ Z_{\mathrm{SK}}[J_+,J_-] =\mathrm{Tr}(U_{J_+}\rho_{0,\mathrm{phys}}U_{J_-}^\dagger). }
 ```
 
 Real sources and normalized density operators imply
@@ -678,19 +647,17 @@ Z_{\mathrm{SK}}[J,J]=1,\qquad |Z_{\mathrm{SK}}[J_+,J_-]|\leq1.
 ### Connected response, fluctuations, and passivity (B.19–B.21)
 
 ```math
-\begin{aligned}
-\chi_R(t,t')&=\frac{i}{\hbar}\Theta(t-t')
-\mathrm{Tr}(\rho_0[O(t),O(t')]),\\
-N(t,t')&=\frac12\mathrm{Tr}(\rho_0\{\delta O(t),\delta O(t')\}).
-\end{aligned}
+\chi_R(t,t')=\frac{i}{\hbar}\Theta(t-t') \mathrm{Tr}(\rho_0[O(t),O(t')]),
+```
+
+```math
+N(t,t')=\frac12\mathrm{Tr}(\rho_0\{\delta O(t),\delta O(t')\}).
 ```
 
 For a real test function $f$, positivity of the physical state gives
 
 ```math
-\iint f(t)N(t,t')f(t')\,dt\,dt'
-=\mathrm{Tr}(\rho_0 A_f^2)\geq0,\qquad
-A_f=\int f(t)\delta O(t)\,dt.
+\iint f(t)N(t,t')f(t')\,dt\,dt' =\mathrm{Tr}(\rho_0 A_f^2)\geq0,\qquad A_f=\int f(t)\delta O(t)\,dt.
 ```
 
 Therefore $N\succeq0$.
@@ -698,21 +665,25 @@ Therefore $N\succeq0$.
 Under the additional Gibbs equilibrium hypothesis, write
 
 ```math
-p_n=\frac{e^{-\beta E_n}}{Z},\qquad
-\omega_{mn}=\frac{E_m-E_n}{\hbar}.
+p_n=\frac{e^{-\beta E_n}}{Z},\qquad \omega_{mn}=\frac{E_m-E_n}{\hbar}.
 ```
 
 The finite thermal correlation spectra are exact:
 
 ```math
-\begin{aligned}
-C^>(t)&=\sum_{n,m}p_n|\delta O_{nm}|^2e^{-i\omega_{mn}t},\\
-C^<(t)&=\sum_{n,m}p_m|\delta O_{nm}|^2e^{-i\omega_{mn}t},\\
-\chi_R''(\omega)&=\frac\pi\hbar\sum_{n,m}
-(p_n-p_m)|O_{nm}|^2\delta(\omega-\omega_{mn}),\\
-\widetilde N(\omega)&=\pi\sum_{n,m}
-(p_n+p_m)|\delta O_{nm}|^2\delta(\omega-\omega_{mn}).
-\end{aligned}
+C^>(t)=\sum_{n,m}p_n|\delta O_{nm}|^2e^{-i\omega_{mn}t},
+```
+
+```math
+C^<(t)=\sum_{n,m}p_m|\delta O_{nm}|^2e^{-i\omega_{mn}t},
+```
+
+```math
+\chi_R''(\omega)=\frac\pi\hbar\sum_{n,m} (p_n-p_m)|O_{nm}|^2\delta(\omega-\omega_{mn}),
+```
+
+```math
+\widetilde N(\omega)=\pi\sum_{n,m} (p_n+p_m)|\delta O_{nm}|^2\delta(\omega-\omega_{mn}).
 ```
 
 With Fourier convention $\widetilde f(\omega)=\int e^{i\omega t}f(t)\,dt$, the absorptive response is a nonnegative measure at positive frequency.
@@ -722,10 +693,7 @@ With Fourier convention $\widetilde f(\omega)=\int e^{i\omega t}f(t)\,dt$, the a
 Detailed balance gives $p_m=p_ne^{-\beta\hbar\omega_{mn}}$ and therefore
 
 ```math
-\boxed{
-\widetilde N(\omega)=\hbar\coth\left(\frac{\beta\hbar\omega}{2}\right)
-\chi_R''(\omega),\qquad \omega\neq0.
-}
+\boxed{ \widetilde N(\omega)=\hbar\coth\left(\frac{\beta\hbar\omega}{2}\right) \chi_R''(\omega),\qquad \omega\neq0. }
 ```
 
 The static zero-frequency component must be handled separately: exactly degenerate transitions can contribute to static fluctuations without producing absorptive commutator response.
@@ -735,65 +703,47 @@ The static zero-frequency component must be handled separately: exactly degenera
 Introduce average and difference sources:
 
 ```math
-J_r=\frac{J_++J_-}{2},\qquad J_a=J_+-J_-,
-\qquad W_{\mathrm{SK}}=-i\hbar\log Z_{\mathrm{SK}}.
+J_r=\frac{J_++J_-}{2},\qquad J_a=J_+-J_-, \qquad W_{\mathrm{SK}}=-i\hbar\log Z_{\mathrm{SK}}.
 ```
 
 Near zero sources the connected generating functional is
 
 ```math
-\begin{aligned}
-W_{\mathrm{SK}}[J_r,J_a]
-={}&\int dt\,J_a(t)\langle O\rangle_\beta\\
-&+\iint dt\,dt'\,J_a(t)\chi_R(t-t')J_r(t')\\
-&+\frac{i}{2\hbar}\iint dt\,dt'\,J_a(t)N(t-t')J_a(t')\\
-&+O(J^3).
-\end{aligned}
+W_{\mathrm{SK}}[J_r,J_a] ={}\int dt\,J_a(t)\langle O\rangle_\beta +\iint dt\,dt'\,J_a(t)\chi_R(t-t')J_r(t') +\frac{i}{2\hbar}\iint dt\,dt'\,J_a(t)N(t-t')J_a(t') +O(J^3).
 ```
 
 For a separately specified retained variable $q$ coupled by $H_{\mathrm{int}}=-g_q qO$, one obtains the quadratic influence action
 
 ```math
-\begin{aligned}
-S_{\mathrm{TD}}^{\mathrm{SK},(2)}
-={}&S_0[q_+]-S_0[q_-]\\
-&+g_q\int dt\,q_a(t)\langle O\rangle_\beta\\
-&+g_q^2\iint dt\,dt'\,q_a(t)\chi_R(t-t')q_r(t')\\
-&+\frac{ig_q^2}{2\hbar}\iint dt\,dt'\,q_a(t)N(t-t')q_a(t').
-\end{aligned}
+S_{\mathrm{TD}}^{\mathrm{SK},(2)} ={}S_0[q_+]-S_0[q_-] +g_q\int dt\,q_a(t)\langle O\rangle_\beta +g_q^2\iint dt\,dt'\,q_a(t)\chi_R(t-t')q_r(t') +\frac{ig_q^2}{2\hbar}\iint dt\,dt'\,q_a(t)N(t-t')q_a(t').
 ```
 
 The normalization, causality, and quadratic positivity conditions follow from microscopic unitarity and state positivity:
 
 ```math
-S_{\mathrm{TD}}^{\mathrm{SK},(2)}[q_r,0]=0,\qquad
-\mathrm{Im}\,S_{\mathrm{TD}}^{\mathrm{SK},(2)}\geq0,\qquad
-\chi_R(t)=0\quad(t<0).
+S_{\mathrm{TD}}^{\mathrm{SK},(2)}[q_r,0]=0,\qquad \mathrm{Im}\,S_{\mathrm{TD}}^{\mathrm{SK},(2)}\geq0,\qquad \chi_R(t)=0\quad(t<0).
 ```
 
 Under quadratic influence and semiclassical saddle-point assumptions, the generalized Langevin equation is
 
 ```math
-\begin{aligned}
-M\ddot q(t)+V'(q(t))={}&g_q\langle O\rangle_\beta\\
-&+g_q^2\int_{t_i}^t\chi_R(t-t')q(t')\,dt'+\xi(t),\\
-\mathbb E[\xi(t)]&=0,\qquad
-\mathbb E[\xi(t)\xi(t')]=g_q^2N(t-t').
-\end{aligned}
+M\ddot q(t)+V'(q(t))={}g_q\langle O\rangle_\beta +g_q^2\int_{t_i}^t\chi_R(t-t')q(t')\,dt'+\xi(t),
+```
+
+```math
+\mathbb E[\xi(t)]=0,\qquad \mathbb E[\xi(t)\xi(t')]=g_q^2N(t-t').
 ```
 
 A local friction coefficient is conditional on controlled low-frequency regularity:
 
 ```math
-\eta=g_q^2\lim_{\omega\downarrow0}
-\frac{\chi_R''(\omega)}{\omega}\geq0.
+\eta=g_q^2\lim_{\omega\downarrow0} \frac{\chi_R''(\omega)}{\omega}\geq0.
 ```
 
 If this limit exists as an ordinary coefficient and a white-noise, Markovian approximation is valid, one obtains
 
 ```math
-M\ddot q+\eta\dot q+V_{\mathrm{eff}}'(q)=\xi,\qquad
-\mathbb E[\xi(t)\xi(t')]=2\eta k_BT\delta(t-t').
+M\ddot q+\eta\dot q+V_{\mathrm{eff}}'(q)=\xi,\qquad \mathbb E[\xi(t)\xi(t')]=2\eta k_BT\delta(t-t').
 ```
 
 These effective equations are not exact generic consequences of a finite Hamiltonian. Higher connected cumulants, memory, and low-frequency spectral structure must be controlled.
@@ -803,9 +753,7 @@ These effective equations are not exact generic consequences of a finite Hamilto
 A nonzero finite closed-system correlation cannot permanently decay to zero. Grouping identical frequencies gives
 
 ```math
-C(t)=\sum_{j=1}^r c_je^{-i\omega_jt},\qquad
-\lim_{\mathcal T\to\infty}\frac1{\mathcal T}\int_0^{\mathcal T}|C(t)|^2dt
-=\sum_j|c_j|^2.
+C(t)=\sum_{j=1}^r c_je^{-i\omega_jt},\qquad \lim_{\mathcal T\to\infty}\frac1{\mathcal T}\int_0^{\mathcal T}|C(t)|^2dt =\sum_j|c_j|^2.
 ```
 
 The right-hand side is positive if the correlation is nonzero. This remains true even when the finite Hilbert space is extraordinarily large.
@@ -817,33 +765,25 @@ The right-hand side is positive if the correlation is nonzero. This remains true
 A normalized Gaussian of temporal width $\sigma>0$ defines a finite-resolution observation:
 
 ```math
-W_\sigma(t)=\frac1{\sqrt{2\pi}\sigma}e^{-t^2/(2\sigma^2)},
-\qquad C_\sigma=W_\sigma*C.
+W_\sigma(t)=\frac1{\sqrt{2\pi}\sigma}e^{-t^2/(2\sigma^2)}, \qquad C_\sigma=W_\sigma*C.
 ```
 
 The exact Fourier transform yields
 
 ```math
-\boxed{
-C_\sigma(t)=\sum_j c_j e^{-\sigma^2\omega_j^2/2}e^{-i\omega_jt}.
-}
+\boxed{ C_\sigma(t)=\sum_j c_j e^{-\sigma^2\omega_j^2/2}e^{-i\omega_jt}. }
 ```
 
 For a nonempty set of represented nonzero frequencies, put
 
 ```math
-C_{\mathrm{static}}=\sum_{\omega_j=0}c_j,\qquad
-\omega_*=\min_{\omega_j\neq0,\,c_j\neq0}|\omega_j|,
-\qquad A_{\mathrm{osc}}=\sum_{\omega_j\neq0}|c_j|.
+C_{\mathrm{static}}=\sum_{\omega_j=0}c_j,\qquad \omega_*=\min_{\omega_j\neq0,\,c_j\neq0}|\omega_j|, \qquad A_{\mathrm{osc}}=\sum_{\omega_j\neq0}|c_j|.
 ```
 
 Then (B.24)
 
 ```math
-\boxed{
-\sup_t|C_\sigma(t)-C_{\mathrm{static}}|
-\leq A_{\mathrm{osc}}e^{-\sigma^2\omega_*^2/2}.
-}
+\boxed{ \sup_t|C_\sigma(t)-C_{\mathrm{static}}| \leq A_{\mathrm{osc}}e^{-\sigma^2\omega_*^2/2}. }
 ```
 
 For $0<\varepsilon<A_{\mathrm{osc}}$, the sufficient resolution is (B.25)
@@ -855,9 +795,7 @@ For $0<\varepsilon<A_{\mathrm{osc}}$, the sufficient resolution is (B.25)
 After combining equal frequencies, the surviving long-time mean square is (B.26)
 
 ```math
-\lim_{\mathcal T\to\infty}\frac1{\mathcal T}
-\int_0^{\mathcal T}|C_\sigma(t)-C_{\mathrm{static}}|^2dt
-=\sum_{\omega_j\neq0}|c_j|^2e^{-\sigma^2\omega_j^2}.
+\lim_{\mathcal T\to\infty}\frac1{\mathcal T} \int_0^{\mathcal T}|C_\sigma(t)-C_{\mathrm{static}}|^2dt =\sum_{\omega_j\neq0}|c_j|^2e^{-\sigma^2\omega_j^2}.
 ```
 
 The multiplier is strictly positive at every finite resolution. Consequently (B.27),
@@ -871,17 +809,13 @@ The multiplier is strictly positive at every finite resolution. Consequently (B.
 For finite self-adjoint $H$, define the Gaussian average of unitary channels:
 
 ```math
-\boxed{
-\Phi_\sigma(\rho)=\int_{\mathbb R}W_\sigma(t)
-e^{-itH/\hbar}\rho e^{itH/\hbar}\,dt.
-}
+\boxed{ \Phi_\sigma(\rho)=\int_{\mathbb R}W_\sigma(t) e^{-itH/\hbar}\rho e^{itH/\hbar}\,dt. }
 ```
 
 This map is completely positive, trace preserving, and unital because it is a probability mixture of unitary conjugations. In an energy eigenbasis,
 
 ```math
-\langle n|\Phi_\sigma(\rho)|m\rangle
-=e^{-\sigma^2(E_n-E_m)^2/(2\hbar^2)}\rho_{nm}.
+\langle n|\Phi_\sigma(\rho)|m\rangle =e^{-\sigma^2(E_n-E_m)^2/(2\hbar^2)}\rho_{nm}.
 ```
 
 Distinct-energy coherences are damped; energy populations and coherence inside degenerate blocks remain invariant. If $[H,\Pi]=0$, physical projection is preserved exactly:
@@ -895,25 +829,19 @@ Distinct-energy coherences are damped; energy populations and coherence inside d
 Gaussian convolution adds variances:
 
 ```math
-\Phi_{\sigma_1}\circ\Phi_{\sigma_2}
-=\Phi_{\sqrt{\sigma_1^2+\sigma_2^2}}.
+\Phi_{\sigma_1}\circ\Phi_{\sigma_2} =\Phi_{\sqrt{\sigma_1^2+\sigma_2^2}}.
 ```
 
 With $s=\sigma^2$, define $\mathcal E_s=\Phi_{\sqrt{s}}$ for $s>0$ and $\mathcal E_0=\mathrm{id}$. Then
 
 ```math
-\boxed{
-\mathcal E_{s_1}\circ\mathcal E_{s_2}=\mathcal E_{s_1+s_2},
-\qquad s_1,s_2\geq0.
-}
+\boxed{ \mathcal E_{s_1}\circ\mathcal E_{s_2}=\mathcal E_{s_1+s_2}, \qquad s_1,s_2\geq0. }
 ```
 
 Differentiating the energy-basis formula yields the exact dephasing generator:
 
 ```math
-\boxed{
-\frac{d\rho}{ds}=-\frac1{2\hbar^2}[H,[H,\rho]].
-}
+\boxed{ \frac{d\rho}{ds}=-\frac1{2\hbar^2}[H,[H,\rho]]. }
 ```
 
 The evolution variable $s$ is squared temporal resolution, not microscopic physical time. A physical-time master equation needs an independently justified relation $s=s(t)$.
@@ -923,16 +851,13 @@ The evolution variable $s$ is squared temporal resolution, not microscopic physi
 Concavity and unitary invariance of von Neumann entropy imply
 
 ```math
-S_{\mathrm{vN}}(\rho)=-\mathrm{Tr}(\rho\log\rho),
-\qquad S_{\mathrm{vN}}(\mathcal E_s(\rho))\geq S_{\mathrm{vN}}(\rho).
+S_{\mathrm{vN}}(\rho)=-\mathrm{Tr}(\rho\log\rho), \qquad S_{\mathrm{vN}}(\mathcal E_s(\rho))\geq S_{\mathrm{vN}}(\rho).
 ```
 
 The semigroup property gives monotonicity in resolution:
 
 ```math
-S_{\mathrm{vN}}(\mathcal E_{s_2}(\rho))
-\geq S_{\mathrm{vN}}(\mathcal E_{s_1}(\rho)),
-\qquad s_2\geq s_1\geq0.
+S_{\mathrm{vN}}(\mathcal E_{s_2}(\rho)) \geq S_{\mathrm{vN}}(\mathcal E_{s_1}(\rho)), \qquad s_2\geq s_1\geq0.
 ```
 
 At the same time,
@@ -948,17 +873,13 @@ This is a mechanism for coarse-grained entropy increase without energy relaxatio
 The asymptotic energy-block projection is
 
 ```math
-\mathcal D_H(\rho)=\sum_E P_E\rho P_E,\qquad
-\omega_{\min}=\min_{E\neq E'}\frac{|E-E'|}{\hbar}.
+\mathcal D_H(\rho)=\sum_E P_E\rho P_E,\qquad \omega_{\min}=\min_{E\neq E'}\frac{|E-E'|}{\hbar}.
 ```
 
 For at least two distinct energies, orthogonality in Hilbert–Schmidt norm gives
 
 ```math
-\boxed{
-\|\mathcal E_s(\rho)-\mathcal D_H(\rho)\|_2
-\leq e^{-s\omega_{\min}^2/2}\|\rho-\mathcal D_H(\rho)\|_2.
-}
+\boxed{ \|\mathcal E_s(\rho)-\mathcal D_H(\rho)\|_2 \leq e^{-s\omega_{\min}^2/2}\|\rho-\mathcal D_H(\rho)\|_2. }
 ```
 
 When there is only one distinct energy, the channel and energy-block projection are both the identity. The rate depends on the smallest nonzero Bohr frequency, not merely the vacuum gap.
@@ -970,9 +891,7 @@ When there is only one distinct energy, the channel and energy-block projection 
 On admissible microscopic models with a common identified source space and preparation protocol, define
 
 ```math
-\mathfrak M_1\sim_{\mathrm{obs}}\mathfrak M_2
-\iff Z_{\mathrm{SK}}^{(1)}[J_+,J_-]=Z_{\mathrm{SK}}^{(2)}[J_+,J_-]
-\quad\text{for all admissible sources}.
+\mathfrak M_1\sim_{\mathrm{obs}}\mathfrak M_2 \iff Z_{\mathrm{SK}}^{(1)}[J_+,J_-]=Z_{\mathrm{SK}}^{(2)}[J_+,J_-] \quad\text{for all admissible sources}.
 ```
 
 This defines an equivalence relation, hence the quotient
@@ -986,20 +905,25 @@ This defines an equivalence relation, hence the quotient
 An auxiliary finite Hilbert space $\mathcal K$, normalized density operator $\sigma$, and arbitrary auxiliary self-adjoint Hamiltonian $B$ produce the extended model
 
 ```math
-\begin{aligned}
-\mathcal H'&=\mathcal H\otimes\mathcal K,\\
-H'&=H\otimes I+I\otimes B,\\
-\rho'&=\rho\otimes\sigma,\\
-O_\alpha'&=O_\alpha\otimes I.
-\end{aligned}
+\mathcal H'=\mathcal H\otimes\mathcal K,
+```
+
+```math
+H'=H\otimes I+I\otimes B,
+```
+
+```math
+\rho'=\rho\otimes\sigma,
+```
+
+```math
+O_\alpha'=O_\alpha\otimes I.
 ```
 
 For the specified restricted observables, the source-dependent evolution factorizes and the extra trace equals one:
 
 ```math
-Z'_{\mathrm{SK}}=Z_{\mathrm{SK}}\mathrm{Tr}(U_B\sigma U_B^\dagger)
-=Z_{\mathrm{SK}},\qquad
-\dim\mathcal H'=\dim\mathcal H\dim\mathcal K.
+Z'_{\mathrm{SK}}=Z_{\mathrm{SK}}\mathrm{Tr}(U_B\sigma U_B^\dagger) =Z_{\mathrm{SK}},\qquad \dim\mathcal H'=\dim\mathcal H\dim\mathcal K.
 ```
 
 Thus
@@ -1019,11 +943,11 @@ The CAL research series investigates geometry selection, residual-gauge electric
 The conditional geometric reconstruction in CAL.464 takes the form
 
 ```math
-\begin{gathered}
-\mathcal V_{\mathrm{inc}}=0,\qquad
-\mathrm{girth}(\mathcal G)\geq5,\\
+\mathcal V_{\mathrm{inc}}=0,\qquad \mathrm{girth}(\mathcal G)\geq5,
+```
+
+```math
 (6-r)V_v=12,\qquad r=5.
-\end{gathered}
 ```
 
 Under the original additional spherical complex regularity and reconstruction hypotheses, this selects the regular 600-cell. It is not a derivation of those hypotheses from the canonical action.
@@ -1041,9 +965,7 @@ M_{10}''(0)=-58{,}800-24{,}000\sqrt5.
 The corresponding kinetic coefficient in the specified high-temperature expansion is
 
 ```math
-\Gamma_{\mathrm{hop}}(0)=
-\left(\frac{217}{1728}+\frac{155\sqrt5}{3024}\right)(\beta a)^{10}
-+O((\beta a)^{12}).
+\Gamma_{\mathrm{hop}}(0)= \left(\frac{217}{1728}+\frac{155\sqrt5}{3024}\right)(\beta a)^{10} +O((\beta a)^{12}).
 ```
 
 Its positive sign and the negative second variation of the specified curvature functional obstruct matching the response with a positive scalar curvature-only coefficient along that deformation. No extra geometric penalty is added to FM.18.
@@ -1053,16 +975,13 @@ Its positive sign and the negative second variation of the specified curvature f
 For the enlarged two-doublet model, define
 
 ```math
-Q=H_qH_q^\dagger+H_\ell H_\ell^\dagger,\qquad
-\tau=\mathrm{Tr}\,Q,\quad G=g_2^2g_Y^2,\quad
-\delta=G\det Q,\quad h=\sqrt{\tau^2-4\delta/G}.
+Q=H_qH_q^\dagger+H_\ell H_\ell^\dagger,\qquad \tau=\mathrm{Tr}\,Q,\quad G=g_2^2g_Y^2,\quad \delta=G\det Q,\quad h=\sqrt{\tau^2-4\delta/G}.
 ```
 
 The shared-link construction at fixed amplitudes yields an alignment response. In the notation of the reconciled CAL manuscript,
 
 ```math
-\partial_\delta[-\log Z(h)]=\frac{2}{Gh}\langle B\rangle_h>0
-\qquad(h>0).
+\partial_\delta[-\log Z(h)]=\frac{2}{Gh}\langle B\rangle_h>0 \qquad(h>0).
 ```
 
 The aligned endpoint minimizes this finite shared-link contribution under the stated full-support and positive-weight assumptions. Independently rotated weak arrows can remain isospectral, so spectral traces alone do not select relative orientation.
@@ -1159,20 +1078,13 @@ The final physical bridge requires independent tests, not agreement by definitio
 For a specified reconstruction map and observable regime,
 
 ```math
-\boxed{
-\sup_{x\in\mathcal D_\alpha}
-|\mathcal O_\alpha^{\mathrm{micro}}(x)-\mathcal O_\alpha^{\mathrm{eff}}(x)|
-\leq\varepsilon_\alpha.
-}
+\boxed{ \sup_{x\in\mathcal D_\alpha} |\mathcal O_\alpha^{\mathrm{micro}}(x)-\mathcal O_\alpha^{\mathrm{eff}}(x)| \leq\varepsilon_\alpha. }
 ```
 
 Physical validation additionally requires
 
 ```math
-\boxed{
-|\mathcal O_\alpha^{\mathrm{eff}}-\mathcal O_\alpha^{\mathrm{experiment}}|
-\leq\varepsilon_{\mathrm{model}}+\varepsilon_{\mathrm{measurement}}.
-}
+\boxed{ |\mathcal O_\alpha^{\mathrm{eff}}-\mathcal O_\alpha^{\mathrm{experiment}}| \leq\varepsilon_{\mathrm{model}}+\varepsilon_{\mathrm{measurement}}. }
 ```
 
 Current research priorities:
