@@ -1,0 +1,42 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+=== TFT_C36_Gauss.lean ===
+'TFT.C36.total_divergence_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.div_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.reach_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.red_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.red_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.kernelProdEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.neutralEquivRed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.neutral_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.benchmark_exponent' depends on axioms: [propext]
+'TFT.C36.benchmark_connected' depends on axioms: [propext, Quot.sound]
+'TFT.C36.exact_benchmark_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.square_flux_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.neutral_shift' depends on axioms: [propext, Quot.sound]
+'TFT.C36.neutral_shift_inverse' depends on axioms: [propext, Quot.sound]
+VERIFIED 14 declarations. Lean exit 0.
+=== TFT_C36_Plaquette.lean ===
+'TFT.C36.shifted_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.plaquette_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.plaquette_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.plaquette_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.plaquette_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.plaquette_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.plaquette_energy_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.plaquette_gap_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.plaquette_ground_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.rational_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.rational_benchmark_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFIED 11 declarations. Lean exit 0.
+=== TFT_C36_Dynamics.lean ===
+'TFT.C36.permutation_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.permutation_energy_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.microscopic_form_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.eigenvalue_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.gap_from_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.strict_gap_from_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.large_benchmark_magnetic_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.C36.large_benchmark_half_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFIED 8 declarations. Lean exit 0.
+ALL THREE FILES VERIFIED
