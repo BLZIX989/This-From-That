@@ -1,0 +1,26 @@
+name: Polyakov finite benchmark
+
+on:
+  push:
+    paths:
+      - 'computational/polyakov/**'
+      - '.github/workflows/polyakov-benchmark.yml'
+  pull_request:
+    paths:
+      - 'computational/polyakov/**'
+      - '.github/workflows/polyakov-benchmark.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-finite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check exact rational discrete action
+        run: python3 computational/polyakov/polyakov_discrete.py
