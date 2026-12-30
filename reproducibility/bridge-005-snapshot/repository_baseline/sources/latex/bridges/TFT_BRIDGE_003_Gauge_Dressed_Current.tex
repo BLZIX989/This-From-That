@@ -1,0 +1,168 @@
+\documentclass[11pt,letterpaper]{article}
+\ifdefined\pdfmapfile\pdfmapfile{+cm.map}\pdfmapfile{+cmextra.map}\pdfmapfile{+symbols.map}\fi
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173650}\definecolor{teal}{HTML}{126A68}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal,hypertexnames=false}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily THIS FROM THAT}\fancyhead[R]{\small\sffamily TFT-BRIDGE-003}
+\fancyfoot[C]{\thepage}\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\J}{J_{\rm eff}}\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\ket}[1]{\lvert #1\rangle}\newcommand{\bra}[1]{\langle #1\rvert}
+\renewcommand{\theequation}{CR.\ifnum\value{equation}<10 0\fi\arabic{equation}}
+\begin{document}
+\begin{center}
+{\color{teal}\sffamily TFT-BRIDGE-003 / CURRENT RESPONSE CERTIFICATE}\par\vspace{6pt}
+{\huge\bfseries\color{navy}This From That}\par\vspace{6pt}
+{\Large Gauge-dressed current and electromagnetic alignment}\par
+December 30, 2026
+\end{center}\hrule
+\textbf{Abstract.} Varying a common Abelian probe phase in FM.17--18 yields an exact gauge-compatible number current, continuity equation, and static Ward identity. The second-order exchange is flux independent. A particle-hole involution on the bipartite lifted carrier eliminates current transitions within the entire isolated atomic low band for identity spin transport. We derive the leading dynamical charge-polarizability tensor of the \emph{full} finite electronic Hamiltonian as hopping tends to zero at fixed size, with resolvent and state-dressing bounds. An exact signed-Fock certificate and independent projected two-cell numerical calculation verify the local coefficients. Exact girth certificates delay possible static flux dependence to order ten in the regular cover and order eight in its connected sums. The physical two-doublet alignment coefficient $c_R$ remains unidentified; a charge-response coefficient is not a scalar alignment coefficient.
+
+\section{Source, gauge compatibility and continuity}
+For an oriented base link $e=(x,y)$ set $A_e=c_y^\dagger W_{xy}(\widehat h)c_x$, with the FM.16 transporter. Retain the original Hamiltonian at zero source:
+\begin{equation}
+H(\theta)=H_E+H_U+a\sum_e(e^{i\theta_e}A_e+e^{-i\theta_e}A_e^\dagger).
+\end{equation}
+The dimensionless Abelian link phase $\theta$ is a diagnostic external source, not a new dynamical gauge field. Since each hopping is invariant under the exact residual $V_4$ action, the derivatives preserve the physical sector. Let $N_x$ count all particles on base site $x$:
+\begin{align}
+j_e&=-\partial_{\theta_e} H=-ia(e^{i\theta_e}A_e-e^{-i\theta_e}A_e^\dagger),\\
+D_e&=\partial_{\theta_e}^2 H=-a(e^{i\theta_e}A_e+e^{-i\theta_e}A_e^\dagger),\\
+\hbar\dot N_x&=\sum_{e:\,y=x} j_e-\sum_{e:\,x\text{ is tail}}j_e .
+\end{align}
+This uses $[N_y,A_e]=A_e$, $[N_x,A_e]=-A_e$. The physical number flux is $j_e/\hbar$; electric charge and the source's laboratory units require identification. For a scalar vertex phase $v$, write $(dv)_e=v_y-v_x$ and $G(v)=\exp(i\sum_x v_x N_x)$. Then
+\begin{equation}
+H(\theta+dv)=G(v)H(\theta)G(v)^\dagger.
+\end{equation}
+The static ground energy is invariant along gradient sources; for a simple ground, the Hessian $K(0)$ kills every gradient. On a tree all link phases are gradients. This is a static Ward identity, not an assertion of full spacetime gauge dynamics.
+
+\section{Response and Feshbach observable dressing}
+At zero source let $\ket0$ be the normalized simple ground, $\Delta_n=E_n-E_0>0$. For a real edge direction $v$ define $j_v=\sum v_ej_e$, $D_v=\sum v_e^2D_e$. Causal linear response of the source-dependent current gives the directional energy-response kernel
+\begin{equation}
+K_v(z)=\langle D_v\rangle-\chi_v(z),\quad
+\chi_v(z)=\sum_{n>0}\frac{2\Delta_n |\bra n j_v\ket0|^2}{\Delta_n^2-(\hbar z)^2}.
+\end{equation}
+The induced current is $-K_v(z)\theta_v(z)$. At zero frequency this is the exact ground-energy curvature including the contact (diamagnetic) term. A tree has $\langle D_v\rangle=\chi_v(0)$, not zero paramagnetic response.
+
+Let $P$ be the complete physical atomic ground projection, $Q=I-P$, $g=\min(U,\kappa)$, $B=96N$ and $d=|E|+|a|B<g$. The exact reconstruction and compression for a band eigenvector are
+\begin{align}
+R_E&=(QHQ-EQ)^{-1},\\
+W_E&=P-R_EQHP,\\
+F(E)&=PHP-PHQ R_E QHP,\\
+W_E^\dagger W_E&=P+PHQ R_E^2 QHP .
+\end{align}
+Here the inverse is on $Q$. For projected eigenvectors $p_n=P\ket n$, the physical current matrix element is $\bra{p_m}W_{E_m}^\dagger j_e W_{E_n}\ket{p_n}$. It is not generally $Pj_eP$. At fixed $E$, $\partial_{\theta_e}F=W_E^\dagger (\partial_{\theta_e}H)W_E$. With $t=|a|B/(g-d)$,
+\begin{equation}
+\norm{W_E-P}\le t,\qquad
+\norm{W_E^\dagger j_e W_E-Pj_eP}\le(2t+t^2)\norm{j_e}.
+\end{equation}
+These are finite-dimensional bounds, not uniform in $N$. Differentiation is at fixed $E$; the energy-dependent norm matrix is necessary for normalized eigenstates.
+
+\section{Particle-hole selection: no low-band charge pole}
+The six-sheet flag-orbit cover of EX.06 is connected bipartite in the five benchmark geometries. Fix $\eta_f=\pm1$ on its two parts (constant within each four-flag orbit). Identity spin transport means each allowed microscopic hop joins opposite signs. Define the unitary particle-hole map on each flag by
+\[
+C c_{f\uparrow} C^\dagger=\eta_f c_{f\downarrow}^\dagger,\qquad
+C c_{f\downarrow} C^\dagger=-\eta_f c_{f\uparrow}^\dagger.
+\]
+Explicitly its even local factor sends empty to double, double to minus empty, and each single to $-\eta_f$ times itself. Products of such even factors commute with permutations of flags having the same $\eta$. Thus $C$ commutes with the residual gauge projection. It preserves half filling and the centered Hubbard and electric energies, and reverses each hopping because $-\eta_f\eta_{f'}=1$. In the fixed half-filled sector $C^2=I$ (the count of empty and double flags is even). Hence
+\begin{equation}
+CH(\theta)C^\dagger=H(-\theta),\quad Cj_e(0)C^\dagger=-j_e(0),\quad CP=\xi P,\quad \xi=\pm1.
+\end{equation}
+The atomic band stays isolated for $2|a|B<g$, by FM.33. Its projection commutes with $C$ and is continuous in $a$; its rank in each parity sector is constant, so all band states have parity $\xi$. The odd compression of the current vanishes exactly within that band. This removes small-denominator low-band poles from the charge response at zero phase. If $S_{xy}$ is not identity the necessary particle-hole covariance must be rechecked.
+
+\section{Exact local virtual current weights}
+The first hop on one link reaches a hole--doublon band of energy $U$ with electric character $0$, or energy $U+\kappa$ for each of the three nonzero characters. Let $D_{\lambda,+}$ and $D_{\lambda,-}$ denote the two directed hopping maps from $P$ into the virtual sector, with the $1/4$ normalized Fourier factor. Distinct directions and distinct link values give orthogonal defect patterns. On each orbit pair the signed-Fock Gram for one direction is one half of the total Gram. In the physical atomic state $\phi$,
+\[
+S_e(\phi)=\sum_{\alpha=1}^6
+\langle\phi,(4-\mathbf S_{x\alpha}\cdot\mathbf S_{y,p\alpha})\phi\rangle .
+\]
+From EX.03--06 and the exact Fourier Gram,
+\begin{equation}
+\boxed{\norm{Q_\lambda j_e\phi/a}^2=S_e(\phi)/4
+\quad(\lambda=0,1,2,3).}
+\end{equation}
+The same holds for $T_e\phi$ without the $a$; directed orthogonality cancels common Abelian phases in $H_{\rm eff}^{(2)}$. Distinct base edges have orthogonal first-hop defect ranges. This yields a diagonal leading microscopic current tensor, not a postulated isotropic electromagnetic continuum.
+
+For one matched pair of spin-two orbits, $\phi$ is the unique exchange singlet and $S_e=4-(-6)=10$. Six independent pairs in the two-cell benchmark give $S_e=60$. The exact certificate uses all 256 singly occupied spin strings, 2,048 virtual target states, and all four link Fourier characters. It independently checks 823,680 directed particle-hole hopping cases on the half-filled 16-mode Fock space.
+
+\section{Dynamical coefficient of the full microscopic model}
+For finite fixed $N$, assume the identity-spin exchange singlet theorem of EX.06 and its positive dimensionless second-order gap $\gamma$, so that the gap of $H_2$ is $a^2\gamma$. At sufficiently small nonzero $a$, FM.35 implies a simple full electronic ground whose normalized atomic component converges to the exchange ground $\phi$. On the opposite particle-hole parity sector, define
+\[
+L_a=H_{-\xi}(a)-E_0(a)I,\qquad L_0=H_{-\xi}(0).
+\]
+Since the opposite parity contains no atomic ground, $L_0\succeq gI$ and $L_a\succeq(g-d)I$ for $d=|E_0|+|a|B$. For $|\hbar z|<g-d$, the expansion of $\chi$ has the positive semidefinite coefficient of $(\hbar z)^2$,
+\begin{equation}
+\mathcal P_{ef}(a)=2\operatorname{Re}\bra{j_e\psi_a}L_a^{-3}\ket{j_f\psi_a}.
+\end{equation}
+It comes from the entire full electronic current operator and the entire opposite parity block, with no low-band inversion. At fixed size,
+\begin{equation}
+\boxed{\lim_{a\to0}\frac{\mathcal P_{ef}(a)}{a^2}
+=\delta_{ef}\frac{S_e(\phi)}{2}
+\left(\frac{1}{U^3}+\frac{3}{(U+\kappa)^3}\right).}
+\end{equation}
+Indeed $j_e/a$ is independent of $a$ at zero source; $L_a^{-1}\to L_0^{-1}$ in norm and $\psi_a\to\phi$ in norm. Four first-hop weights and orthogonal edge ranges evaluate the limit. This is a fixed-size electronic strong-coupling asymptotic result, not only a spin-Hamiltonian calculation. The term $-\mathcal P(\hbar z)^2$ enters $K(z)$; $\mathcal P$ has units inverse energy.
+
+\textbf{Explicit control.} Let $\epsilon=a^2B^2d/[g(g-d)]$ (FM.35). The normalized projected ground $p$ is the lowest eigenvector of $F(E_0)$ by Schur inertia; $|E_0-E_0^{(2)}|\le\epsilon$. Applying $H_2-E_0^{(2)}$ to $p$ gives norm at most $2\epsilon$. After phase alignment, $\norm{p-\phi}\le 2\sqrt2\epsilon/(a^2\gamma)$, and $\norm{\psi_a-p}\le2t$. Put $b_\psi=2t+2\sqrt2\epsilon/(a^2\gamma)$, $r_a=1/(g-d)$, $r_0=1/g$, $b_R=d/[g(g-d)]$, and $m_e=\norm{j_e/a}$. The resolvent identity, telescoping the cube, and Cauchy--Schwarz yield
+\begin{equation}
+\left|\frac{\mathcal P_{ef}(a)}{a^2}-\mathcal P^{(0)}_{ef}\right|
+\le 2m_em_f[2 b_\psi r_a^3+b_R(r_a^2+r_ar_0+r_0^2)].
+\end{equation}
+Here $\mathcal P^{(0)}$ is the displayed limit. The enclosure certifies convergence for each fixed finite size and cannot specify a usable large-system $a$ without a bound on $\gamma$. The static leading diamagnetic expectation and paramagnetic response coincide: each is $2\J S_e+o(a^2)$, so the leading $a^2$ stiffness cancels. For non-gradient directions higher-order static stiffness can survive.
+
+\section{Two-cell numerical and large finite results}
+In units $U=\kappa=\hbar=1$, a single matched pair has $\mathcal P/a^2\to55/8=6.875$; six pairs have $165/4=41.25$. A separate sparse computation gauge-fixes one link and imposes the signed diagonal $V_4$ matter projection. It works on the 4,900-state fixed-magnetization sector of eight flags, then on its physical and opposite-parity blocks. For one matched pair:
+\begin{center}\small
+\begin{tabular}{rrr}
+\toprule
+$a$ & Numerical $\mathcal P/a^2$ & $|\langle D\rangle-\chi(0)|$\\\midrule
+0.300&7.472324575&$1.4\cdot10^{-15}$\\
+0.100&6.749889912&$8.4\cdot10^{-17}$\\
+0.050&6.831105058&$1.4\cdot10^{-17}$\\
+0.020&6.867405312&$1.8\cdot10^{-18}$\\
+0.010&6.873080889&$7.6\cdot10^{-18}$\\
+0.005&6.874518944&$3.2\cdot10^{-18}$\\\bottomrule
+\end{tabular}
+\end{center}
+These are numerical, not interval-certified eigenvalues; the exact limit and Ward cancellation are analytical. On the large graph, $\sum_e S_e=-E_0^{(2)}/\J\in[96N,102N]$. There are $2N$ base links, so the mean diagonal coefficient satisfies
+\begin{equation}
+\boxed{24\,L\le\lim_{a\to0}\frac{\overline{\mathcal P_{ee}(a)}}{a^2}
+\le \frac{51}{2}L,\qquad L=U^{-3}+3(U+\kappa)^{-3}.}
+\end{equation}
+For $U=\kappa=1$ this is the dimensionless numerical enclosure $[33,561/16]$ in the chosen energy units. This result holds at each certified size, including 9,570 base sites and 57,420 lifted orbit sites. It uses the exact singlet energy enclosure, not a new many-body ground-state diagonalization.
+
+\section{Static flux is delayed by lifted-cycle topology}
+Every atomic-to-atomic term in the convergent FM.35 resolvent series consists of directed hops interleaved with atomic resolvents and $P,Q$. The latter preserve each lifted orbit's total occupation. Thus the integer net flow of hops on lifted edges has zero divergence. If fewer than $r$ hops occur, where $r$ is the lifted graph girth, balanced flow must vanish on every edge: any nonzero finite integral circulation contains a directed cycle of length at most the hop count. Therefore each corresponding monomial's common Abelian phase cancels.
+
+An exhaustive integer BFS certificate reconstructs the lifted graph at all five sizes. It excludes cycles shorter than the recorded girth; the pentagon holonomy lifts to decagons in the regular graph, and seam graphs have eight-cycles.
+\begin{center}
+\begin{tabular}{rrrc}
+\toprule
+$N$&Lift sites& Lift girth $r$&First candidate order\\\midrule
+600&3600&10&$a^{10}$\\
+1198&7188&8&$a^8$\\
+2394&14364&8&$a^8$\\
+4786&28716&8&$a^8$\\
+9570&57420&8&$a^8$\\\bottomrule
+\end{tabular}
+\end{center}
+For $b=|a|B/(g-|E|)<1$, use the Neumann series of $QH_0Q-E$:
+\begin{equation}
+\norm{F(E,\theta)-F(E,0)}\le
+\frac{2(|a|B)^r}{(g-|E|)^{r-1}(1-b)}.
+\end{equation}
+For a phase direction with $\norm v_\infty\le1$, the second directional derivative is bounded by
+\[
+\norm{\partial_v^2 F(E,0)}\le(g-|E|)\sum_{n\ge r}n^2 b^n.
+\]
+The derivatives of individual hopping factors obey the same $B$ norm bound, and each order has $n$ factors. The series converges locally uniformly; the sum is $O(|a|^r)$ at fixed size. Particle-hole symmetry makes $F(E,\theta)=F(E,-\theta)$ since $C=\xi I$ on $P$. For the simple ground state, $E'=0$ and the differentiated eigenvalue equation divides the second derivative of $F$ by $1-\langle p,F_Ep\rangle\ge1$. Thus static ground-energy stiffness also starts no earlier than $a^r$. These are exclusion orders, not a calculation that the order-$r$ term is nonzero. A loop response must still be evaluated and matched.
+
+\section{Why this is not yet the electromagnetic alignment coefficient}
+The reconciled CAL alignment investigation (including CAL.343 and subsequent shared-response work, as summarized in the current README) uses two weak doublets $H_q,H_\ell$, $Q_s=H_qH_q^\dagger+H_\ell H_\ell^\dagger$, $\delta=g_2^2g_Y^2\det Q_s$. Its shared-link response has positive $\partial_\delta[-\log Z]$ under specified hypotheses, while the isolated renormalized gauge contribution reads
+\[
+c_R=c(\mu)+\frac{3}{32\pi^2}\log\frac{\mu^2}{m_Z^2}.
+\]
+Neither the scalar source $Q_s$ nor its normalization has been identified in FM.18. The Abelian current-current response alone cannot fix its orientation potential: for a hypothetical source-dependent family, adding $\lambda\delta I$ leaves all fixed-$\delta$ current derivatives and normalized current correlations unchanged, yet shifts the free energy's alignment derivative by $\lambda$ (or by $\beta\lambda$ for $-\log Z$). This is a nonidentifiability counterfamily, not a proposed addition to the original action. A microscopic identification of the two-doublet source and its common transport is required.
+
+\textbf{Verification status.} The exact local Fock and geometry certificates, the independent projected numerical check, and twelve Lean declarations (finite-gradient cancellation, particle-hole compression, phase Gram, scalar spectral and coefficient bounds) are supplied with actual logs. The high-dimensional physical application, Feshbach estimates and circulation exclusion are analytical derivations based on those certificates and the previous singlet theorem, not entirely kernel-formalized. The original scalar alignment coefficient, the physical charge normalization and the real spin connection remain open.
+
+\textbf{References.} This From That: FM.16--18, FM.31--35; EX.03--06; TFT-BRIDGE-001/002; current CAL alignment summary in the research README (December 30, 2026). G. E. Santoro, \emph{Lecture Notes on Statistical Mechanics}, sec. 9.8, \href{https://cm.sissa.it/sites/default/files/2024-01/LNotes_SM.pdf}{SISSA} (Peierls lattice coupling); M. Eckstein, \emph{Nonequilibrium dynamical mean-field theory}, sec. 8.2, \href{https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/deliver/index/docId/1481/file/Eckstein_Dissertation.pdf}{Universit\"at Augsburg} (variation of hopping and current response).
+\end{document}

@@ -29,3 +29,5 @@ This is a proof-centered checkpoint. The repository retains the exact source sta
 - Keep distinct Lean source versions and original self-contained proof ZIPs, with drafts and companion material explicitly marked unverified. Embedded duplicate files in these ZIPs and experiment-local imports are intentionally retained for reproducibility.
 - Omit standalone superseded notes, broad conceptual syntheses, raw search captures, third-party references, and unrelated media. The [archive migration ledger](archive-import-manifest.csv) records the selection; previously committed originals remain in Git history. The uploaded archive itself is not modified.
 - No new theorem or physical identification is implied by publication in this checkpoint.
+
+TFT-BRIDGE-006 extends GRSM.T01–T12 with GRSM.T13–T19 and OR.01–10. The finite identities, conditional contact theorem, distance exclusion, exact leading coefficient, adjacent sign, phase interference and sign interval are proved analytically in the Bridge 006 manuscript. The 38 exact assertions are a separate computational certificate, not a kernel check. No historical IDs are superseded.

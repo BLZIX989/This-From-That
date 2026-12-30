@@ -1,0 +1,56 @@
+PASS B001 n=3 d1d0=0
+PASS B001 n=3 graph Laplacian
+PASS B001 n=4 d1d0=0
+PASS B001 n=4 d2d1=0
+PASS B001 n=4 graph Laplacian
+PASS B001 n=5 d1d0=0
+PASS B001 n=5 d2d1=0
+PASS B001 n=5 d3d2=0
+PASS B001 n=5 graph Laplacian
+PASS B001 n=6 d1d0=0
+PASS B001 n=6 d2d1=0
+PASS B001 n=6 d3d2=0
+PASS B001 n=6 d4d3=0
+PASS B001 n=6 graph Laplacian
+PASS B002 loop transforms by conjugation
+PASS B003 V4 projection
+PASS B003 invariant Hamiltonian commutation
+PASS B004 symbolic double commutator
+PASS B004 semigroup monomial factors (integer energy differences)
+PASS B004 Gaussian Schur matrix example PSD
+PASS B005 exact reduced Hessian
+PASS B005 directional positivity not full positivity
+PASS B006 full gauge-null vector
+PASS B006 reduced Ward vector
+PASS B007 C0-only counterexample
+PASS B008 n=4 vertex Gram
+PASS B008 n=4 tangent projector
+PASS B008 n=4 scalar response
+PASS B008 n=5 vertex Gram
+PASS B008 n=5 tangent projector
+PASS B008 n=5 scalar response
+PASS B008 n=6 vertex Gram
+PASS B008 n=6 tangent projector
+PASS B008 n=6 scalar response
+PASS B008 n=7 vertex Gram
+PASS B008 n=7 tangent projector
+PASS B008 n=7 scalar response
+PASS B008 n=8 vertex Gram
+PASS B008 n=8 tangent projector
+PASS B008 n=8 scalar response
+PASS B009 exact relative metric floor
+PASS B010 spectral derivative lower/upper PSD
+PASS FM.26 exact inverse moment variance
+PASS B012 general cubic anomaly
+PASS B012 general gravitational sum
+PASS B012 alternate odd color family
+PASS B012 trace index equality forces N=3
+PASS B013 massless photon eigenvector
+PASS B013 Z mass eigenvector
+PASS B013 Higgs mass curvature
+PASS B015 mixed Hessian commuting example sign=-1
+PASS B015 mixed Hessian commuting example sign=1
+PASS B016 alignment chain derivative
+PASS B017 auxiliary invariant trace
+PASS B018 finite resolvent remainder example
+All exact symbolic/rational checks passed; B011 and B014 are analytic variational derivations, not kernel-checked.

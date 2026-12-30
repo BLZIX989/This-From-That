@@ -1,0 +1,47 @@
+equation_id,proof_id,title,source_file,start_line,end_line,pdf_page,raw_tex,raw_sha256,source_sha256,scope,status
+OR.01,GRSM.T13,Independent gauge-invariant orbit probes and atomic singlet sum,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,22,27,1,"\boxed{\begin{aligned}
+S_X(\mathbf u)&=\tfrac12\sum_{f\in X}c_f^\dagger
+ (\mathbf u\cdot\boldsymbol\sigma)c_f,\quad |\mathbf u|=|\mathbf v|=1,\\
+H(j,k)&=H_0+aT(\theta)-jS_X(\mathbf u)-kS_Y(\mathbf v),\\
+\Gamma(j,k)&=-\log\Tr_{\Pi,F}\exp[-\beta H(j,k)] .
+\end{aligned}}",2c9c7483f92c62a8b80efa86ea5682a748e7dc7868b5485c0b11b738b34e87dc,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Identity spin and atomic single occupation for OR.03,PROVED_FINITE_IDENTITY
+OR.02,GRSM.T14,Pair-source contact spin decomposition,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,35,38,2,"\boxed{V^\dagger V=I_4,\qquad
+ C=c_s P_s+c_t P_t,\qquad
+ c_s,c_t\ge0,\quad
+ \Delta_{ST}=c_s-c_t.}",48ecd10d873193520aa9c0201e38ca0ad2bc79462197b47d588accf1873ab81d,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Singlet base vector and positive Gram matrix; no contact difference sign,PROVED_CONDITIONAL_FINITE
+OR.03,GRSM.T13,Independent gauge-invariant orbit probes and atomic singlet sum,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,44,45,2,"\boxed{\sum_{f\in X,g\in Y}P^{(f,g)}_s
+=4I-\mathbf S_X\cdot\mathbf S_Y.}",ebb67f7000a1c7b9573ebd2f58cfd96769217e91314b740371d8e2c9b587bec5,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Identity spin and atomic single occupation for OR.03,PROVED_FINITE_IDENTITY
+OR.04,GRSM.T15,Mixed Gibbs Hessian and lifted distance exclusion,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,52,55,2,"\boxed{\mathcal D_{XY}(\beta,\theta;\mathbf u,\mathbf v)
+=\left.\partial_j\partial_k\Gamma\right|_{j=k=0}
+=-\beta^2\int_0^1\!
+ \langle S_X(\mathbf u)(t)S_Y(\mathbf v)\rangle_c\,\dd t.}",bc90dfa46e0bd3b16628d8940db4688c15933b5b4e166954feb52bc052fc67d1,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Spin-independent hopping; finite graph; not uniform in volume,PROVED_CONDITIONAL_FINITE
+OR.05,GRSM.T15,Mixed Gibbs Hessian and lifted distance exclusion,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,61,63,2,"\boxed{\mathcal D_{XY}=O(\beta^{2d+2}),\qquad
+ d=\infty\ \Longrightarrow\ \mathcal D_{XY}=0
+ \text{ for all real }\beta>0.}",dd027b5c5c897a0a3e5e8603179dc71fe972a92f326f3e27ea81fbb6387830e0,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Spin-independent hopping; finite graph; not uniform in volume,PROVED_CONDITIONAL_FINITE
+OR.06,GRSM.T16,Canonical shortest-path leading transport coefficient,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,79,86,3,"\boxed{\begin{aligned}
+ \ell_m(F)&=\frac{[t^F](1+t)^{2F}L_m(t)}{\binom{2F}{F}}
+ =\sum_{r=1}^{\min(m,F)}(-1)^{r-1}(r-1)!
+ \left\{\begin{matrix}m\\r\end{matrix}\right\}
+ \frac{(F)_r}{(2F)_r},\\
+ \mathcal W_{XY}(\theta)&=\mathbb E_h
+            \|P_X K(h,\theta)^d P_Y\|_{\rm HS}^2 .
+\end{aligned}}",ab115569a13d8bdd735d406ad08f7a0b748da5f378cc2eb44e31b246bbe168d7,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,"Full twisted rank, identity spin; fixed finite graph and high temperature",PROVED_CONDITIONAL_FINITE
+OR.07,GRSM.T16,Canonical shortest-path leading transport coefficient,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,90,96,3,"\boxed{\begin{aligned}
+ \mathcal D_{XY}(\beta,\theta;\mathbf u,\mathbf v)
+ &=-\underbrace{\frac{\ell_{2d+2}(F)\mathcal W_{XY}(\theta)}
+               {2(2d+1)!}}_{\text{canonical transport coefficient}}\,
+       a^{2d}\beta^{2d+2}(\mathbf u\cdot\mathbf v)
+       +O(\beta^{2d+3}).
+\end{aligned}}",a38fceb3d907f416621d36db1191aa5f47c99aacc4d68402ff8fe8a1af1d5812,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,"Full twisted rank, identity spin; fixed finite graph and high temperature",PROVED_CONDITIONAL_FINITE
+OR.08,GRSM.T17,Adjacent cross-source positive coefficient and source nonselection,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,103,106,3,"\boxed{\mathcal D_{XY}=
+ \underbrace{\frac{F^2}{6(2F-1)(2F-3)}}_{C_F>0}
+ a^2\beta^4\,\mathbf u\cdot\mathbf v+O(\beta^5),
+ \qquad \lim_{F\to\infty}C_F=\tfrac1{24}.}",10aecbf3ad1787ffa4773497b2d1101d5c87e275c0864bb7896ccf1b9c5c3dda,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Infinitesimal source Hessian at high temperature; not physical c_R,PROVED_CONDITIONAL_FINITE
+OR.09,GRSM.T18,Phase interference and contact-preserving loop exclusion,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,113,116,4,"\boxed{\mathcal W_{XY}''(0)=
+ -\mathbb E_h\sum_{f\in X,g\in Y}
+           \sum_{p,q:g\to f,\ |p|=|q|=d}
+           (\Phi_p-\Phi_q)^2\le0.}",d354162267abe307e6afe68d7d3e68ae85326bb4db027c7cfaa336b691e66e78,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,"Abelian phase, identity spin, leading coefficient; not non-Abelian transporter",PROVED_CONDITIONAL_FINITE
+OR.10,GRSM.T19,Explicit finite high-temperature sign interval,TFT_BRIDGE_006_Orbit_Resolved_Source.tex,122,125,4,"\boxed{0<\beta<\min\left(\frac{\rho}{2},
+              \frac{|c_n|\rho^{n+1}}{4M}\right)
+ \quad\Longrightarrow\quad
+ \operatorname{sgn}\mathcal D_{XY}=\operatorname{sgn}c_n.}",a2a2c39138e0319003ba57b6e641980a65ab25c43a99094b77ed6e175152cf6c,89151b62e293afc5c1dc7f95ce546f6959d89eec95903af635eca6a296811b94,Fixed finite volume and nonzero leading coefficient; no uniform limit,PROVED_CONDITIONAL_FINITE

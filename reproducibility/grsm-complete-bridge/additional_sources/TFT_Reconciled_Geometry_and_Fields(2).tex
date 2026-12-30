@@ -1,0 +1,149 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,amsthm,booktabs,hyperref}
+\usepackage{xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black}
+\allowdisplaybreaks
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\calK}{\mathcal K}
+\newcommand{\status}[1]{\par\noindent\textit{Status: #1.}\par}
+\title{\textbf{This From That}\\[6pt]\Large Microscopic Gauge Fields, Geometric Selection and Spin Curvature\\\large Reconciled Research Manuscript: CAL-001--016}
+\author{Keith Blaze}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We reconcile the finite spectral, gauge-matter, electric-dressing, incidence-defect, hopping and spin-curvature investigations. The original microscopic hopping law admits an exact Clifford--connection factorization. Its separated connection is the Levi-Civita spin transport of the specified round three-sphere. Gauge-projected fermionic hopping produces a positive tenth-order directional stiffness on the 600-cell, while a specified dual-weighted curvature functional has negative second variation. These results rule out a positive scalar curvature-only explanation of that response, but do not establish universal geometric selection or a complete continuum field theory. Exact identities, archived computational certificates and conditional physical interpretations are distinguished throughout.
+\end{abstract}
+\tableofcontents
+\section{Scope and conventions}
+This manuscript consolidates the available conversation results and supplied research summaries, retaining historical CAL tags where useful. It is a synthesis rather than a new execution of every archived certificate. The physical Hamiltonian, Euclidean determinant and continuum effective action are distinct objects. We use $\beta$ for inverse temperature, $a$ for hopping amplitude, $U$ for Hubbard coupling, $\kappa$ for electric coupling and $R$ for spherical radius. The residual finite gauge group is $V_4$, not an established identification with the local spin-frame group $SU(2)$. All comparisons must specify their ensemble and normalization.
+\section{Electromagnetic vacuum selection}
+For two fixed-amplitude scalar doublets define $Q=H_qH_q^\dagger+H_\ell H_\ell^\dagger$, $\tau=\Tr Q$, $G=g_2^2g_Y^2$, $\delta=G\det Q$ and $h=(\tau^2-4\delta/G)^{1/2}$. The aligned configuration has $\delta=0$. A finite Dirac block $X=\left(\begin{smallmatrix}0&B\\B^T&C\end{smallmatrix}\right)$ transformed by unitary congruence satisfies
+\begin{equation} X'=UXU^T,\qquad X'X'^\dagger=UXX^\dagger U^\dagger.\end{equation}
+Independent weak-arrow rotations can therefore be isospectral. Pure spectral traces alone do not select relative orientation. In the canonical common-quaternion inner fluctuation, by contrast, $B_q=\mathcal Q(H)M_q$, $B_\ell=\mathcal Q(H)M_\ell$, with $\mathcal Q(H)^\dagger\mathcal Q(H)=|H|^2I$. The two independent doublets are an enlarged configuration space, not the canonical one-doublet fluctuation.
+
+For shared $U(2)$ links, the homogeneous discrepancy gives
+\begin{align}
+S_e&=2\kappa_e\Tr Q-2\kappa_e\Re\Tr(QU_e),\\
+Z(h)&=\int e^{-S_g+\tau A+hB}\,dU,\\
+A&=\sum_e\kappa_e\Re\Tr U_e,\quad B=\sum_e\kappa_e\Re\Tr(\sigma_3U_e).
+\end{align}
+Conjugation by $\sigma_1$ reverses $B$ while preserving the measure and gauge action. Thus $Z(h)=\int e^{-S_g+\tau A}\cosh(hB)dU$ and, for full support and positive link weights,
+\begin{equation}
+\underbrace{\partial_\delta(-\log Z)}_{\text{alignment response}}=\frac{2}{Gh}\underbrace{\langle B\rangle_h}_{>0\ (h>0)}.
+\end{equation}
+The aligned endpoint minimizes this finite shared-link action. The connected susceptibility is
+\begin{equation} c_{\rm mic}=\frac{2}{G\tau V_4}\int_0^\tau\!\operatorname{Var}_s(B)\,ds.\end{equation}
+Here $V_4$ in a volume denominator denotes four-volume, not the finite group. Independent Haar links yield $F(z)=\sum_{n\ge0}z^n/[n!(n+1)!]$ and
+\begin{equation} c_{\rm mic}=\frac{2}{GV_4}\sum_e\kappa_e^2\frac{F'(\kappa_e^2\tau^2)}{F(\kappa_e^2\tau^2)}.\end{equation}
+For regular four-dimensional spacing $b$ with $\kappa_e=b^2$, this tends to $4/G$ at fixed couplings; it is not a renormalized physical prediction. With $S_g=\beta_g P$, the derivative of the susceptibility involves $-\operatorname{Cov}((B-\langle B\rangle)^2,P)$ and has no general sign.
+
+The Gaussian neutral mass determinant is $p^4+Sp^2+\delta$, where $S=m_Z^2$ at alignment. Its cutoff response is
+\begin{align}
+\Delta f_\Lambda^g&=\frac32\int_{|p|\le\Lambda}\frac{d^4p}{(2\pi)^4}\log\left(1+\frac{\delta}{p^2(p^2+S)}\right),\\
+c_g(\Lambda)&=\frac3{32\pi^2}\log(1+\Lambda^2/S),\\
+c_R&=\underbrace{c(\mu)}_{\text{matching datum}}+\underbrace{\frac3{32\pi^2}\log(\mu^2/S)}_{\text{isolated gauge contribution}}.
+\end{align}
+At fixed couplings $\mu dc/d\mu=-3/(16\pi^2)$. The archived fixed-amplitude threshold is $c_{\rm crit}(0)=0.00125777327594688484\ldots$; it is conditional on the effective model and not a measured constant. The finite Gibbs calibration of 431 blocks for 99 percent alignment likewise assumes the specified 999 equally weighted competitors. Neither result fixes the physical configuration measure.
+
+For varying doublets $\Phi_x=(H_{q,x},H_{\ell,x})$, $K_x=\Phi_x^\dagger\Phi_x$ and $z_x=H_{q,x}^\dagger H_{\ell,x}$, independent-link integration gives
+\begin{equation} \Gamma_{\rm orient}=-\sum_{\langle xy\rangle}\kappa_{xy}^2\Re(z_x\overline z_y)+O(\kappa^4).\end{equation}
+This supplies a relational phase stiffness, not a complete continuum action. A sufficient full-theory alignment condition is $\Delta f_g\ge\alpha\delta$, $\Delta f_{\rm rest}\ge-\eta\delta$, $\alpha>\eta$ on the entire allowed interval.
+\section{Physical excitations and the original geometry}
+The original carrier is $\mathbb C^2\otimes\ell^2(S_4)$ per tetrahedron, with 48 one-particle modes. The 600-cell has 120 primal vertices, 720 edges, 600 tetrahedra and 1200 dual links. Its dual graph is four-regular with girth five. The residual twisted coboundary $\delta_G$ has rank 1200 over $\mathbb F_2$, giving $4^{600}$ connection orbits in the specified quotient sector. Electric characters obey
+\begin{equation}\delta_G^T\lambda=\mu,\qquad E_E=\kappa|\supp\lambda|.\end{equation}
+A single-cell nontrivial character requires a support component containing a cycle: a tree has at least two leaves with nonzero boundary. The shortest support has five edges, and the archived pentagonal holonomies realize every nonzero character. Hence the minimum isolated dressing cost is $5\kappa$. This is a local electric theorem, not a global interacting spectral gap.
+
+The atomic half-filled addition costs are $U/2$ and $U/2+5\kappa$ for neutral and charged sources. The atomic two-addition contact splitting is zero. In the projected two-cell benchmark ($U=\kappa=1$, $a=0.3$), the archived numerical contact expectations are
+\begin{align} C_s&=2.26657312309285, & C_t&=2.19273984850884,\\ \Delta_{ST}&=C_s-C_t=0.0738332745840107>0.\end{align}
+These are microscopic spin channels, not established weak-isospin particle assignments. The benchmark is numerical, not interval-certified. The exact complementary excitation operator is
+\begin{equation}\boxed{K_{\rm eff}(E)=\underbrace{PKP}_{\text{source compression}}-\underbrace{PKQ(QKQ-EQ)^{-1}QKP}_{\text{virtual complementary states}}.}\tag{CAL.446}\end{equation}
+Here $K=H_{\rm physical}-E_0$, $Q=I-P$, and the equation holds off the complementary spectrum. The full 600-cell interacting ground state and odd representations remain unresolved.
+\section{Conditional rigidity and incidence defects}
+For a closed simplicial three-manifold with spherical vertex links and uniform edge incidence $r$, each vertex link is a triangulated sphere whose vertices have degree $r$. Euler's relation and $3F=2E$ imply $(6-r)V_v=12$. With the required girth and regularity hypotheses, $r\ge5$ and $r<6$, hence $r=5$. The archived rigidity conclusion identifies the 600-cell under its additional topology and incidence hypotheses; this local Euler calculation alone is not a global uniqueness proof. The connected sum of two 600-cells along removed tetrahedra has 1198 tetrahedra and six seam edges of nonuniform incidence. Its 1428 pentagonal cycles contrast with 720 in the original.
+\section{Exact atomic gauge-matter response}
+At zero hopping the projected Hamiltonian is
+\begin{equation}H_0=\underbrace{\kappa\sum_e(I-A_e)}_{\text{electric energy}}+\underbrace{U\sum_{xf}(n_{xf\uparrow}-1/2)(n_{xf\downarrow}-1/2)}_{\text{centered Hubbard interaction}}.\tag{CAL.467}\end{equation}
+Set $u=e^{-\beta U/2}$ and $z=e^{-\beta\kappa}$. After subtracting the atomic reference energy, the identity and nonidentity signed local thermal characters are
+\begin{align} \mathcal A&=(2+2u)^{24}, &\mathcal B&=[2(1-u^2)]^{12},\\ d_0&=(\mathcal A+3\mathcal B)/4,&d_1&=(\mathcal A-\mathcal B)/4,\\ b&=\mathcal B/\mathcal A=2^{-12}\tanh^{12}(\beta U/4),&r&=d_1/d_0=(1-b)/(1+3b).
+\end{align}
+The sign in $\mathcal B$ follows from fermionic exchange of 12 flag pairs. Integrating the Gauss constraint gives
+\begin{equation}\boxed{Z_{\mathcal G}=d_0^N\sum_{\lambda\in V_4^E}\underbrace{z^{|\supp\lambda|}}_{\text{electric weight}}\underbrace{r^{|\supp(\delta_G^T\lambda)|}}_{\text{matter character weight}}.}\tag{CAL.472}\end{equation}
+At $U=0$, $r=1$ and $Z=d_0^N(1+3z)^E$, independent of holonomy at fixed counts. For transposition cycles the reduced transfer matrix is
+\begin{equation}T=\begin{pmatrix}1&3rz\\r&(1+2r)z\end{pmatrix},\quad \det T=z(1-r)(1+3r).\end{equation}
+The leading connected cycle weight is $[(1-r)(1+3r)]^m$. For the seam the missing pentagon count relative to bulk is $1198(720/600)-1428=48/5$. Thus
+\begin{equation}\boxed{\Delta F_{\#}=\underbrace{\frac{48}{5\beta}}_{\text{bulk-subtracted count}}\underbrace{\left[\frac{16b}{(1+3b)^2}\right]^5e^{-5\beta\kappa}}_{\text{connected fluctuation}}+O(e^{-6\beta\kappa}/\beta).}\tag{CAL.465}\end{equation}
+The archived sufficient remainder bound uses $\beta U\ge10$, $\beta\kappa\ge93$. Hopping continuity follows from the connected thermal susceptibility and the bound
+\begin{equation}|\Delta F_{\#}(a)-\Delta F_{\#}(0)|\le\frac{\beta a^2}{2}\left(\|T_{\#}\|^2+\frac{1198}{600}\|T_{600}\|^2\right).\tag{CAL.482}\end{equation}
+The same atomic mechanism favors triangular cycles:
+\begin{equation}\beta(f_5-f_{600})=-2[(1-r)(1+3r)]^3z^3+O(z^4).\tag{CAL.483}\end{equation}
+Thus defect suppression does not imply selection of girth five.
+\section{Original hopping and competing geometry preferences}
+The microscopic link is $K_{yx}=aV_{yx}\otimes L_{q_{yx}}$, where $V_{yx}=\rho(\overline p_y(p_x-p_y)/|p_x-p_y|)$. For a regular cycle of length $m$, quaternionic conjugation gives $\mathcal H_m=-Q_m^m$, $Q_m^2=-1$. Hence the full hopping holonomy angles for $m=3,4,5$ are $\pi/2,\pi,\pi/2$ respectively. These are not spin-connection curvature angles.
+
+At $U=\kappa=0$ in the freely acting residual gauge sector, with $t=\beta a$ and $h=K/a$,
+\begin{equation} Z_{\rm hop}=4^{-N}\sum_q\det(I+e^{-th(q)}),\qquad \|h\|\le4.\tag{CAL.491}\end{equation}
+A closed walk contributes $48\Pr_q(W=I)\Re\mathcal H$. The archived moment counts are
+\begin{center}\begin{tabular}{lrrr}\toprule Geometry & $M_2/N$ & $M_4/N$ & $M_6/N$\\\midrule 5-cell&192&1344&10848\\16-cell&192&1200&--\\600-cell&192&1344&11136\\\bottomrule\end{tabular}\end{center}
+The 5-cell has 12 directed twice-traversed triangles per cell, each contributing $48(1/2)(-1)=-24$. The difference is $-288$ in the sixth moment. The 16-cell has 12 directed squares per cell, each contributing $48(1/4)(-1)=-12$. The nonfree gauge stabilizer requires separate projection, accounted for in the archived low-order calculation.
+\begin{align} f_5-f_{600}&=\frac{t^6}{10\beta}+O(t^8/\beta),\tag{CAL.496}\\ f_{16}-f_{600}&=-\frac{3t^4}{4\beta}+O(t^6/\beta).\tag{CAL.502}\end{align}
+The archived bound for $0<|t|\le1/100$ is $\beta(f_5-f_{600})\ge(2/25)t^6$. Restoring interactions by operator-norm estimates yields the sufficient condition $12\beta U+4\beta\kappa<(2/25)t^6$. This regime is not the atomic low-temperature regime above. No common parameter region has been established.
+
+For a static equilateral product metric with common primal length $\ell$, $\vartheta=\arccos(1/3)$ and conventional Euclidean Einstein-Regge sign,
+\begin{equation} f_{\rm Regge}(r)=-\frac{\ell}{8\pi G_h}(12\pi/r-6\vartheta).\tag{CAL.504}\end{equation}
+The differences relative to the 600-cell are $-\ell/(5G_h)$ and $-3\ell/(40G_h)$ for the 5- and 16-cell. The seam cost is $9\ell/(10G_h)$. These equal-length comparisons are not common-radius comparisons.
+\section{Exact Clifford--spin connection separation}
+For distinct nonantipodal unit quaternions, write $p_y^{-1}p_x=\cos\ell+J\sin\ell$, $J^2=-1$. Then
+\begin{align}p_y^{-1}\frac{p_x-p_y}{|p_x-p_y|}&=\frac{p_y^{-1}p_x-1}{\sqrt{2-2\cos\ell}}\\&=-\sin(\ell/2)+J\cos(\ell/2)\\&=J(\cos(\ell/2)+J\sin(\ell/2)).\end{align}
+Therefore
+\begin{equation}\boxed{V_{yx}=\underbrace{\rho(J_{yx})}_{\text{Clifford direction}}\underbrace{\rho(R_{yx})}_{\text{spin transport}},\quad R_{yx}=\frac{1+\overline p_yp_x}{\sqrt{2+2\Re(\overline p_yp_x)}}.}\tag{CAL.524}\end{equation}
+In a change of local spinor frame $\psi_x'=g_x\psi_x$, the consistent transformation is $R_{yx}'=g_yR_{yx}g_x^{-1}$ and $J_{yx}'=g_yJ_{yx}g_y^{-1}$ in matrix representation. Hence $V_{yx}'=g_yV_{yx}g_x^{-1}$ and closed holonomies transform by conjugation. This is a frame covariance statement; the coordinate formula is in a chosen trivialization, not an independent local gauge-field integration law. The inverse convention in the supplied summary corresponds to $\psi_x'=g_x^{-1}\psi_x$.
+
+For $p_y=p_xe^{\ell J}$, $R_{yx}=e^{-\ell J/2}$ exactly. With $\omega=p^{-1}dp$, forward transport is $I-\omega(dx)/2+O(dx^2)$ and
+\begin{equation}\boxed{\mathcal A=\tfrac12\omega,\qquad \mathcal F=d\mathcal A+\mathcal A\wedge\mathcal A=-\tfrac14\omega\wedge\omega.}\tag{CAL.529}\end{equation}
+The bi-invariant metric on $SU(2)$ has $\nabla_XY=[X,Y]/2$ for left-invariant fields, so this is its Levi-Civita spin lift. This identifies exact finite geodesic spin transport on the assumed round sphere, not a dynamical derivation of that sphere or an independent Yang--Mills field.
+\section{Separated holonomy and common-radius curvature}
+For regular dual cycles let $q=e^{\pi i/m}$, $p_j=q^jp_0q^{-j}$, and $d_m=p_1\cdot p_0=3\cos^2(\pi/m)-1$. The product is $W_m=-(q^{-1}R_0)^m$ and $\Re(q^{-1}R_0)=\sqrt{2/3}$. Setting $\eta=\arctan(1/\sqrt2)$ gives
+\begin{equation}\boxed{\theta_m=\pi-m\eta=\tfrac12(2\pi-m\arccos(1/3)),\qquad m=3,4,5.}\tag{CAL.554}\end{equation}
+The angle is half the Euclidean equilateral deficit and half the area of the corresponding unit-sphere dual polygon. The latter statement does not identify the curved spherical tetrahedral dihedral angles with Euclidean ones.
+\begin{center}\begin{tabular}{lrrr}\toprule Geometry & incidence & full hopping angle & separated angle\\\midrule 5-cell&3&$\pi/2$&1.2951535276\\16-cell&4&$\pi$&0.6796738189\\600-cell&5&$\pi/2$&0.0641941102\\\bottomrule\end{tabular}\end{center}
+At common radius $R$, choose the spatial circumcentric weight $w_e=\ell_e/A_e^*$ with $A_e^*=2R^2\theta_e$. Then
+\begin{equation}\mathcal I_{\rm spin}=\sum_e\underbrace{\frac{\ell_e}{A_e^*}}_{\text{dual weight}}\underbrace{2\theta_e^2}_{\text{fundamental log norm}}=\frac1R\sum_e\widehat\ell_e\theta_e.\tag{CAL.557}\end{equation}
+At unit radius the exact expressions are $10\arccos(-1/4)(\pi-3\eta)$, $12\pi(\pi-4\eta)$ and $144\pi(\pi-5\eta)$. The archived rational enclosures establish
+\begin{align}\mathcal I_5&\simeq23.616821275526984867,\\\mathcal I_{16}&\simeq25.623099315833501508,\\\mathcal I_{600}&\simeq29.040731298285612350,\\\mathcal I_{\rm cont}&=3\pi^2\simeq29.608813203268075856.
+\end{align}
+The continuum norm sums independent orthonormal curvature planes in the fundamental spin representation; it differs from $\int|\mathrm{Riem}|^2=24\pi^2/R$. The 600-cell attains about 98.0814 percent of the specified continuum integral. A positive coefficient multiplying this functional alone favors coarser discretizations at fixed radius. The earlier unweighted full-hopping holonomy densities $\pi^2,3\pi^2,3\pi^2/5$ are superseded as a proposed spin-curvature comparison, not as hopping observables.
+\section{Exact tenth-order geometric response}
+Move one primal vertex toward a neighbor along $p(s)=p(0)\cos s+u\sin s$, with $u$ a unit tangent, and reconstruct the 20 affected circumcenters using $y=X_{\rm tet}^{-1}\mathbf1$, $p=y/\|y\|$. Keep radius, combinatorics and uniform hopping amplitude fixed. This is a kinematic deformation, not a certified physical constraint direction.
+\begin{align}\log\det(I+e^{-th})={}&48N\log2+\frac{t^2}{8}\Tr h^2-\frac{t^4}{192}\Tr h^4\\&+\frac{t^6}{2880}\Tr h^6-\frac{17t^8}{645120}\Tr h^8+\frac{31t^{10}}{14515200}\Tr h^{10}+O(t^{12}).\tag{CAL.561}\end{align}
+All reduced even walks through order six are absent; the 57,600 cyclically reduced eight-step words have nonidentity quotient flag holonomy and vanish under the regular trace. Thus lower moments are constant. Of 1008 cyclically distinct ten-step words meeting the affected centers, 672 contribute: 630 with identity probability $1/4$ and 42 with probability $1/2$. The exact differentiation over $\mathbb Q(\sqrt5)$ yields
+\begin{equation}M_{10}'(0)=0,\qquad M_{10}''(0)=-58800-24000\sqrt5.\tag{CAL.564}\end{equation}
+Since the lower coefficients are constant across lifts, logarithmic averaging does not change the leading response. Hence
+\begin{align}\Gamma_{\rm hop}''(0)&=-\frac{31t^{10}}{14515200}M_{10}''(0)+O(t^{12})\\&=\underbrace{\left(\frac{217}{1728}+\frac{155\sqrt5}{3024}\right)}_{c_{\rm kin}=0.2401919763599429\ldots>0}t^{10}+O(t^{12}).\tag{CAL.565}\end{align}
+At sufficiently small nonzero $t$, the directional stiffness is positive. Regular symmetry supplies stationarity for the vertex displacement in the stated symmetric ensemble; the leading moment derivative alone would not establish all-order stationarity. The sign persists by finite-dimensional continuity near zero Hubbard and electric coupling at fixed such $t$, with no quantified physical range.
+
+For the same deformation the archived curvature jet gives $\mathcal I_{\rm spin}'(0)=0$ and
+\begin{equation}-0.084360745432393266587016\le\mathcal I_{\rm spin}''(0)\le-0.084360745432393266587015.\tag{CAL.566}\end{equation}
+Consequently
+\begin{equation}\boxed{\alpha_{\rm dir}(t)=\frac{\overbrace{\Gamma_{\rm hop}''(0)}^{\text{positive}}}{\underbrace{\mathcal I_{\rm spin}''(0)}_{\text{negative}}}=-2.84720073452211094182\ldots\,t^{10}+O(t^{12}).}\tag{CAL.567}\end{equation}
+This is not a universal negative gravitational coupling. It excludes a positive scalar multiple of the specified curvature functional as the sole explanation of this kinetic response.
+\section{General response and physical constraints}
+The provisional regulated determinant $\Gamma_F=-\frac12\log\det M$, $M=D^\dagger D+m^2I$, has exact Hessian
+\begin{align}\Gamma_F''={}&\underbrace{\tfrac12\|M^{-1/2}M'M^{-1/2}\|_{\HS}^2}_{\text{positive spectral term}}\\&-\underbrace{\Tr(M^{-1}D'^\dagger D')}_{\text{direct term}}-\underbrace{\Re\Tr(M^{-1}D^\dagger D'')}_{\text{transport acceleration}}.\tag{CAL.535}\end{align}
+The examples $D=sI_n$ and $D=\sqrt{d^2-s^2}I_n$ give respectively $-n/m^2$ and $n/(m^2+d^2)$ at zero. Positivity of $M$ does not force positivity of its effective-action Hessian. This determinant is not an extra term to add to the already integrated hopping determinant.
+\begin{equation}K^F_{ab}=\tfrac12\Tr(M^{-1}M_aM^{-1}M_b)-\tfrac12\Tr(M^{-1}M_{ab}).\tag{CAL.541}\end{equation}
+At a flat reference the curvature Gram matrix is $G_{ab}=\sum_p w_p\Re\Tr(\mathcal J_{pa}^\dagger\mathcal J_{pb})$, $\mathcal J_{pa}=\partial_a\log W_p$. A uniform positive bound requires $K^F\succeq2\alpha G$ on the physical tangent, including nonnegative response on $\ker G$. At a nonflat reference, the background-curvature and weight derivatives must also be retained. For $L_p=\log W_p$,
+\begin{align}\partial_s^2\sum_p w_p\|L_p\|^2=\sum_p\big[&w_p''\|L_p\|^2+4w_p'\Re\Tr(L_p^\dagger L_p')\\&+2w_p\|L_p'\|^2+2w_p\Re\Tr(L_p^\dagger L_p'')\big].\end{align}
+The complete constrained response must be computed from the physical effective action. If matter variables $b$ are eliminated at stationary solutions with invertible $K_{bb}$, the reduced Hessian is
+\begin{equation}\boxed{K_{\rm phys}=E^T\left[\underbrace{K_{qq}}_{\text{direct geometric response}}-\underbrace{K_{qb}K_{bb}^{-1}K_{bq}}_{\text{relaxation of matter}}\right]E.}\end{equation}
+Here $E$ spans the admissible tangent after gauge reduction; for nonlinear constraints the Hessian must be that of the constrained Lagrangian. A single positive directional response cannot establish positivity of this matrix.
+\section{Reconciled selection criterion and conclusion}
+The correct physical comparison is $\mathfrak f_{\calK}=\Gamma_{\rm phys}[\calK]/(\beta V_{\rm phys}[\calK])$ with a common physical measure, scale and parameters. A connected-sum seam comparison additionally requires consistent bulk subtraction. The complete action must be assembled without counting the same integrated degrees of freedom twice. The three tested differences and all relevant alternative configurations must be controlled before a universal selection claim is warranted.
+\begin{equation}\boxed{\begin{gathered}\text{Microscopic transport and interactions}\\\Downarrow\\\text{Gauge projection and connected fluctuations}\\\Downarrow\\\text{Incidence-defect penalty and competing cycle responses}\\\Downarrow\\\text{Exact Clifford--spin separation}\\\Downarrow\\\text{Positive directional kinetic stiffness}\\\Downarrow\\\text{Full constrained Hessian (open)}\\\Downarrow\\\text{Dynamical geometry and physical particle selection (open)}\end{gathered}}\end{equation}
+The 600-cell is relevant as an exact finite geometry supporting nontrivial dressing, a small positive uniform deficit and an explicitly calculated microscopic restoring response. It is not yet forced by the full theory. The positive curvature-only selection hypothesis fails under the specified common-radius weighting, and the physical electromagnetic coefficient remains undetermined. The next calculation is the complete spin--Clifford Hessian with constraints, followed by interacting excitation reconstruction and renormalized matching.
+\section*{Provenance and reproducibility}
+The source record comprises the conversation's CAL-001--016 investigations, the supplied summaries dated December 30, 2026 (012742, 032035, 033600 and 035012), and the archive \texttt{TFT\_CAL016\_Separated\_Spin\_Connection\_and\_Response\_Reproducibility.zip}. The archive includes \texttt{verify\_600cell.py}, \texttt{half\_angle.py}, \texttt{curvature\_interval.py}, \texttt{lower\_walk\_certificate.py}, \texttt{geometric\_response.py}, \texttt{exact\_kinetic\_jet.py}, \texttt{exact\_curvature\_jet.py} and \texttt{high\_precision.py}. The supplied final summary reports successful independent reruns including the separate 55-digit verification. This compilation preserves those reported results but does not claim a fresh rerun of the numerical or exact arithmetic programs. Historical equation tags are selective; untagged equations use local manuscript numbering. No new physical parameters or curvature potentials are introduced.
+\end{document}

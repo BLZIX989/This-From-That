@@ -1,0 +1,19 @@
+﻿id,topic,problem,correction,reason,phase,status
+C01,Dirac–Kähler,D_A^2 = Hodge Laplacian without qualification,add d_A^2+(d_A†)^2; vanish only under conditions,curvature changes degree,VII,corrected in text
+C02,Reduced action,all matter eliminated then treated independently,"retain x, eliminate y; Sred=S(x,y*)",implicit function theorem; invertible Kyy,XII,corrected in text
+C03,Lorentzian Regge,unsigned curvature sum,"signed hinges, boundary and corner prescription required",causal types and boost branches not fixed,XI,open implementation
+C04,Gauge normalization,coupling both inside F and outside,absorbed connection inverse-square or canonical F,trace T^aT^b=δab/2,"IX,XI,XIV",corrected in text
+C05,Higgs potential,ambiguous quartic normalization,V=-mu² H†H+lambda(H†H)²; mH²=2lambda v²,tree-level expansion,"X,XIV",symbolic check
+C06,Majorana,missing factor 1/2,symmetric MR with 1/2 bilinear,avoid double counting,"X,XIV",corrected in text
+C07,One forms,only diagonal basis pairs,"span all ai[D,bj]",matrix rank,X,numerical model-specific audit open
+C08,Gauge group,Lie algebra implies a global group,allow central quotient,faithful action on representations,IX,corrected in text
+C09,Open systems,Tr rho(dot rho-L rho) conservative action,Lindblad separately; auxiliary response formulation,Tr rho dot rho total derivative,"VIII,XI",corrected in text
+C10,Continuum,action value convergence implies stationarity,tested derivative convergence and compactness required,sin(nx)/n counterexample,XII,corrected in text
+C11,CCR,"finite [X,P]=i hbar I",trace obstruction,trace cyclicity,VIII,derived
+C12,Dimension,spectral plateau implies dimension,finite limits zero and scaling control required,heat trace derivative,IV,derived
+C13,Particle parameters,fit treated as prediction,"independent data, parameter rank and held-out tests",identifiability,"XIV,XVI",open
+C14,Hessian,classical Hessian equals quantum propagator,"distinct quantum effective Hessian, gauge quotient",Legendre transform,"XII,XIII",corrected
+C15,Register groups,historical key treated as exact equivalence,retain 2290 raw string groups plus original keys,no inferred algebraic equivalence,all,verified inventory
+C16,Lorentzian scalar sign,positive contraction in mostly-plus signature,negative metric contraction minus V,positive time kinetic energy,XIV,corrected
+C17,Hypercharge,raw gY interchangeable with g1,g1=sqrt(5/3)gY,scheme and coefficient transformation,XIV,corrected
+C18,Historical source completeness,all later equations claimed recovered,later phase reconstruction; exact transcripts missing,recover original text before equation-by-equation certification,VI–XVI,open

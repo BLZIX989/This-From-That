@@ -1,0 +1,265 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,bm,xcolor,hyperref,fancyhdr,microtype,slashed}
+\definecolor{deep}{HTML}{20384A}
+\hypersetup{colorlinks=true,linkcolor=deep,urlcolor=deep,hypertexnames=false}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textsc{This From That}}\rhead{\small GR + SM Bridge Campaign}\cfoot{\thepage}
+\setlength{\headheight}{14pt}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\dd}{\mathrm d}\newcommand{\tr}{\operatorname{tr}}\newcommand{\id}{\mathrm I}
+\newcommand{\RR}{\mathbb R}\newcommand{\CC}{\mathbb C}
+\allowdisplaybreaks
+\title{\textcolor{deep}{This From That}\\[5pt]The Complete Bridge Map to General Relativity and the Standard Model\\[5pt]\large Mathematical closure, physical selection and the remaining obstructions}
+\author{Keith Blaze\\Research reconciliation and independent bridge verification}
+\date{December 30, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This report interlocks the variational equation register, historical identifier registry, URS canonical concordance and recent microscopic geometry, gauge and spectral investigations. It supplies mathematical proofs, exact arithmetic checks and a machine-readable directed dependency map. The complete classical general-relativistic and Standard Model equations follow from an expressly specified continuum effective action, not from the microscopic switch law alone. Remaining requirements include selection of a connected local geometric phase, a single clock and propagation tensor, a constrained gapless spin-two response, an anomaly-free chiral continuum construction with correct matter content, and independently matched coefficients. Pure four-dimensional Yang--Mills existence and mass gap remain open. Historical identifiers and equations are preserved without reclassifying their status.
+\end{abstract}
+\tableofcontents
+\newpage
+\section{Reconciliation and scope}
+The source inventory consists of 2,720 variational equation occurrences, 4,412 historical identifier records, 161 entries in the master source manifest and 2,290 exact-string groups in the URS MASTER 003 canonical registry. The latter are not 2,290 independent theorems. The concordance maps the 2,720 entries into exact-string groups; an occurrence relationship is not an algebraic equivalence proof. The archive also contains the URS publication index, correction ledger and dependency matrix. Both older registries retain their identifiers and have new bridge equations appended under a separate GRSM namespace. The 45-node supplementary map gives register identifiers and manuscript locations, records hypotheses, proof or obstruction status and testable acceptance conditions. It is a roadmap over available sources, not a proof of each of several thousand historical formulas. The source-routing register maps 80 explicit equation identifiers to bridge nodes and supplies provisional family routes for 2,439 other occurrences; 201 historical-context occurrences are intentionally left unmapped. The historical-identifier index is separately retained and stage-routed only where its metadata supports it. Neither routing operation constitutes individual verification.
+
+The newest reconciliation, Tensor Criticality manuscript and finite algebra bottom derivation materially change the earlier narrative. For the 600-cell, a separated spin connection and positive tenth-order directional stiffness coexist with a negative curvature-functional second variation. For the graph-switch model, an isolated directional subspace yields a rank-six metric tangent, but the independent product comparator has four massive, momentum-independent poles. For the candidate finite algebra, hypercharge and anomaly conditions are exact conditional consequences of selected bimodules, but odd color dimensions other than three and arbitrary copies of the representation survive. Finite dephasing cannot select populations. These are obstructions, not missing algebraic simplifications.
+
+We use signature $(-,+,+,+)$, units $c=\hbar=1$ except when shown, anti-Hermitian internal connection $A$ and Hermitian Yang--Mills generators $T^a$ with $\tr(T^aT^b)=\delta^{ab}/2$ in fundamental non-Abelian representations. The Einstein convention is $\kappa=8\pi G$. A label such as A16-0069 is an unchanged source identifier; GRSM-B001 is a new bridge proof. An established conditional result does not discharge the assumption that the universe realizes its hypotheses. Exact scripts check finite instances and symbolic identities; they are not Lean kernel proofs.
+
+\section{Dependency architecture}
+The shared trunk is the admissible microscopic configuration space, gauge projection, invariant state or measure and reduction of a coupled action. The gravity branch requires directional geometry, physical refinement, a common Lorentzian metric, gravitational constraints and a critical tensor response. The particle branch requires the internal algebra, chiral representations, anomaly cancellation, finite Dirac data, electroweak breaking and quantum gauge reconstruction. They join only after their effective descriptions use the same metric, clock, matter degrees of freedom and stress tensor. An edge of the dependency graph means an obligation for the proposed route, not that its satisfaction has already been proved.
+\[
+\boxed{\begin{gathered}
+\underbrace{(\mathcal C_h,H_h,\mu_h,\mathcal G_h)}_{\text{specified microscopic theory}}\\
+\Downarrow\quad\text{projection, selection, connected refinement}\\
+\underbrace{\Gamma_h^{\rm phys}[q,U,H,\psi]}_{\text{one gauge-consistent effective action}}\\
+\Downarrow\quad\text{controlled variations and correlation limits}\\
+\begin{matrix}\underbrace{g_{\mu\nu},\ \chi_{\rm TT}}_{\text{gravity branch}}&
+\underbrace{A,\ H,\ \Psi}_{\text{particle branch}}\end{matrix}\\
+\Downarrow\quad\text{joint constraints and coefficient matching}\\
+\underbrace{\Gamma_{\rm GR+SM}[g,A,H,\Psi]}_{\text{continuum theory to be identified}}
+\end{gathered}}
+\]
+A Euclidean determinant is not automatically a causal in-out or in-in effective action. The variational limit must preserve derivatives, and a quantum propagator is the inverse of an appropriately gauge-reduced quantum effective Hessian, not ordinarily a bare classical Hessian.
+
+\section{Finite foundations}
+\subsection{Finite cellular geometry: GRSM-B001}
+Choose a finite oriented simplicial complex $K_h$, and let $C_k=\CC^{N_k}\otimes V_F$ for a finite internal space $V_F$. The boundary of an oriented simplex is the alternating sum of its faces. Every twice-deleted face occurs twice with opposite signs, so $\partial_k\partial_{k+1}=0$. Tensoring by the internal identity preserves this result. Choose positive definite Gram matrices $W_k$ on cochains; then $d_{k-1}^*=W_{k-1}^{-1}d_{k-1}^\dagger W_k$. For the standard vertex inner product, the graph Laplacian is degree minus adjacency; for other weights use the weighted adjoint. Its higher-degree counterpart has the identity
+% GRSM-B001
+\begin{equation}\boxed{d_kd_{k-1}=0,\qquad \langle u,\Delta_k u\rangle=\|d_k u\|^2+\|d_{k-1}^*u\|^2\ge0.}\tag{GRSM-B001}\end{equation}
+The harmonic kernel is the intersection of the two nullspaces. The exact and coexact ranges are orthogonal and their orthogonal complement is harmonic. This proves finite Hodge decomposition, not physical dimension or a time law. When transport is covariant, $D_A^2=F_A\wedge$ for a smooth connection, not generally zero. This preserves URS correction C01 rather than confusing the curved squared Dirac--K\"ahler operator with the ordinary Hodge Laplacian.
+
+\subsection{Transport and curvature: GRSM-B002}
+For a link from $x$ to $y$, specify $U_{yx}\in G$, $U_{xy}=U_{yx}^{-1}$. Under $\psi_x'=g_x\psi_x$, covariance requires $U'_{yx}=g_yU_{yx}g_x^{-1}$ and $U'_{yx}\psi'_x-\psi'_y=g_y(U_{yx}\psi_x-\psi_y)$. Loop products transform by conjugation. For a smooth connection, parallel transport solves $\dot U=-A(\dot x)U$. A consistently oriented rectangular loop gives $U_\square=I-h^2F_{\mu\nu}+O(h^3)$. Unitarity implies $\Re\tr(I-U_\square)=\frac12\tr[(I-U_\square)^\dagger(I-U_\square)]$, so the leading contribution is $h^4\tr(F^\dagger F)/2+O(h^5)$. A normalized Riemann sum on an orthogonal four-dimensional mesh converges for fixed smooth fields to the classical Yang--Mills integral. It does not prove convergence of a fluctuating measure.
+% GRSM-B002
+\begin{equation}\boxed{A'_\mu=gA_\mu g^{-1}-(\partial_\mu g)g^{-1},\quad F'_{\mu\nu}=gF_{\mu\nu}g^{-1},\quad D_{[\lambda}F_{\mu\nu]}=0.}\tag{GRSM-B002}\end{equation}
+Conjugating $[D_\mu,D_\nu]$ proves the curvature transformation; Jacobi proves Bianchi. Spin and internal actions commute on different tensor factors. The archival CAL.524 Clifford direction times spin transport factorization is a specific instance on round $S^3$, not identification of the residual finite flag group with the spin group. A16-0069--0076, A16-0081 and H03-0386, H03-0388 are the source connections.
+
+\subsection{Gauss projection: GRSM-B003}
+Let $U(g)$ be a finite-dimensional unitary representation of a compact gauge group, with normalized Haar measure. Define $P=\int U(g)\dd g$. Inversion invariance gives $P^\dagger=P$ and left invariance yields $P^2=P$. Its range is precisely the invariant subspace; multiplying on the left by any $U(k)$ leaves $P$ unchanged, and an invariant vector is fixed. If $H$ commutes with each $U(g)$, it commutes with their integral.
+% GRSM-B003
+\begin{equation}\boxed{P^2=P=P^\dagger,\qquad [H,U(g)]=0\ \forall g\ \Longrightarrow\ [H,P]=0.}\tag{GRSM-B003}\end{equation}
+The projected Hamiltonian is self-adjoint on the finite physical Hilbert space. For infinite-dimensional unbounded generators require domain invariance or strong commutation. These identities do not select the physical Hamiltonian or gauge group.
+
+\subsection{Finite resolution: GRSM-B004}
+For finite self-adjoint $H=\sum_aE_aP_a$, average unitary conjugation over a centered Gaussian time of variance $2s\hbar^2$. Its characteristic function yields $e^{-s(E_a-E_b)^2}$ on each off-diagonal block. The map is completely positive and trace preserving, even on any auxiliary extension, as a positive probability average of such maps. It is unital. Multiplication of factors proves the semigroup property, differentiation gives the generator and concavity of entropy gives $S(\Phi_s\rho)\ge S(\rho)$. Composition makes entropy nondecreasing with $s$.
+% GRSM-B004
+\begin{equation}\boxed{\Phi_s(\rho)=\sum_{a,b}e^{-s(E_a-E_b)^2}P_a\rho P_b,\qquad \partial_s\Phi_s(\rho)=-[H,[H,\Phi_s(\rho)]].}\tag{GRSM-B004}\end{equation}
+For distinct energies separated by $d>0$, orthogonality of blocks gives $\|\Phi_s\rho-\sum_aP_a\rho P_a\|_2\le e^{-sd^2}\|\rho-\sum_aP_a\rho P_a\|_2$. If $H$ commutes with the gauge representation, so do its spectral projections; the channel preserves the Gauss sector. For a single energy it is the identity. All block populations remain unchanged and every energy-block diagonal state is fixed. Thus observation alone cannot select the vacuum. The variance clock and population redistribution require independent dynamics; see A16-0028--0032 and the renormalized-selection archive.
+
+\subsection{Schur reduction: GRSM-B005}
+Let $S(q,b)$ be twice continuously differentiable, $S_b(q,b_*(q))=0$ and $K_{bb}=S_{bb}$ invertible on the branch. The implicit function theorem gives $Db_*=-K_{bb}^{-1}K_{bq}$. Differentiate $D_qS_{\rm red}=S_q$ once again. For a matrix $E$ spanning the physical retained tangent, this gives
+% GRSM-B005
+\begin{equation}\boxed{K_{\rm phys}=E^T\left(\underbrace{K_{qq}}_{\text{direct}}-\underbrace{K_{qb}K_{bb}^{-1}K_{bq}}_{\text{relaxation}}\right)E.}\tag{GRSM-B005}\end{equation}
+For nonlinear constraints use the constrained Lagrangian Hessian. For real symmetric positive diagonal blocks $A=K_{qq}>0$, $D=K_{bb}>0$, $C=K_{bq}$, put $B=D^{-1/2}CA^{-1/2}$. Then $A-C^TD^{-1}C=A^{1/2}(I-B^TB)A^{1/2}$. If $\|B\|\le\eta<1$, this is bounded below by $(1-\eta^2)A$. This holds for positive physical energy or Euclidean blocks, not indiscriminately for the Lorentzian action. A single favorable direction cannot certify the full Hessian: $A=D=I_2$, $C=\operatorname{diag}(0,2)$ gives eigenvalues $1,-3$. This links H03-0396, H03-0400 and the full constrained geometric response.
+
+\subsection{Gauge Ward identity: GRSM-B006}
+For a differentiable gauge-invariant finite action, let $R_\alpha$ generate infinitesimal gauge transformations. The identity $DS(x)R_\alpha(x)=0$ differentiates in any direction $v$ to $D^2S[v,R_\alpha]+DS\,DR_\alpha[v]=0$. At stationarity the latter term vanishes. If the eliminated branch is locally unique and gauge equivariant, the reduced action is invariant too. In block form $AR_q+C^TR_b=0$, $CR_q+DR_b=0$; elimination yields the stated result.
+% GRSM-B006
+\begin{equation}\boxed{KR_\alpha=0\quad(DS=0),\qquad (A-C^TD^{-1}C)R_q=0.}\tag{GRSM-B006}\end{equation}
+This provides a check before counting physical modes: gauge null directions must not be counted as massless particles. Gauge fixing, constraints and inverses must be specified. A small numerical eigenvalue alone is not a Ward identity.
+
+\subsection{Stationary continuum limit: GRSM-B007}
+Let interpolated stationary states $q_h$ converge strongly to $q$ and the derivatives of the pulled-back actions converge uniformly along the sequence on bounded tangent tests to those of a differentiable $S$. If only a discrete tangent space is available, require $v_h\to v$ for every admissible test $v$. By adding and subtracting $DS(q_h)[v_h]$, continuity and uniform control show $DS(q)[v]=\lim_h DS_h(q_h)[v_h]=0$.
+% GRSM-B007
+\begin{equation}\boxed{q_h\to q,\qquad DS_h\to DS,\qquad DS_h(q_h)=0\quad\Longrightarrow\quad DS(q)=0.}\tag{GRSM-B007}\end{equation}
+Action values alone are insufficient: $S_n(x)=x+\sin(nx)/n$ converges uniformly to $x$ but has stationary points at $\pi/n\to0$ despite the limit derivative being one. This corrects the implied limit in A16-0096 and URS correction C10. Compactness, second-derivative and quantum correlation convergence are separate obligations. If $K$ is boundedly invertible and $K_h\to K$ in operator norm, the resolvent identity gives inverse convergence; tensor criticality instead demands scale-sensitive estimates.
+\section{Gravity: necessary bridges}
+\subsection{Permutation invariance: GRSM-B008}
+Take potential unoriented edges of a complete graph on $n\ge4$ vertices. Let $U$ be the unsigned vertex-edge incidence matrix; the degree-preserving perturbation space is $V=\ker U$. Since $UU^T=(n-2)I+\mathbf1\mathbf1^T$, its dimension is $n(n-3)/2$. For a permutation-invariant self-adjoint response $W$, entries depend only on whether two edges coincide, share one vertex or are disjoint; write values $a,b,c$. For $v\in V$, the sum over other edges sharing either endpoint of $ij$ is $-2v_{ij}$ by its two zero row sums. The total sum vanishes, so the disjoint sum is $v_{ij}$. Hence
+% GRSM-B008
+\begin{equation}\boxed{W|_{\ker U}=(a-2b+c)I,\qquad P_V=I-U^T(UU^T)^{-1}U.}\tag{GRSM-B008}\end{equation}
+If degree constraints also require $W=P_VWP_V$, then $W=(a-2b+c)P_V$. This is the exact symmetry result of Tensor Criticality 001. A strengthened bound follows for any Hermitian $K$ restricted to $V$: $\inf_{r\in\RR}\|K-rI\|_{\rm op}=(\lambda_{\max}-\lambda_{\min})/2$. The maximum spectral distance to $r$ is minimized at the midpoint of the extremes. Thus a physical response with finite spectral spread cannot be an arbitrarily small operator-norm perturbation of an invariant scalar response on that space. This is a measurable symmetry-breaking requirement, not evidence for a selected phase.
+
+\subsection{Common propagation metric: GRSM-B009}
+Let $C_s,C_f,C_g$ be positive definite spatial propagation tensors after time kinetic terms are normalized with one physical clock and chart. The generalized eigenvalues $r_i$ of two such tensors $A,B$ are those of $A^{-1}B$, similar to the positive matrix $A^{-1/2}BA^{-1/2}$. A common coordinate change acts by similarity. Thus $\mathcal D(A,B)=\sum_i\log^2r_i$ is invariant under common congruence and common scalar rescaling, and vanishes exactly if $A=B$. If one sector's overall coefficient is unknown, minimize over a positive multiplier $t$ by writing $\log(tr_i)=\log t+\log r_i$ and completing the square.
+% GRSM-B009
+\begin{equation}\boxed{\min_{t>0}\mathcal D(A,tB)=\sum_i(\log r_i-\overline{\log r})^2,\quad t_*=\exp(-\overline{\log r}).}\tag{GRSM-B009}\end{equation}
+The archived relative eigenvalues $8,2,2$ give the floor $\frac83\log^22$ and $t_*=2^{-5/3}$. This rejects a common metric under that coordinate identification even with an independent scale adjustment, not an observed anisotropy of the universe. For the fully calibrated case, $\mathcal D\le\epsilon^2$ implies $r_i\in[e^{-\epsilon},e^\epsilon]$, hence $e^{-\epsilon}A\preceq B\preceq e^\epsilon A$. This turns the mismatch into a quantitative metric bound. Local interactions and unitarity alone do not force agreement: a number-conserving density-density interaction vanishes in each one-particle sector with only one species, leaving distinct bare hopping dispersions intact. A derived contraction or uniform continuum estimate is needed.
+
+\subsection{Spectral positivity and tensor criticality: GRSM-B010}
+Let $K=H-E_0\ge0$ on a vacuum-orthogonal physical sector and $W_k(\dd E)$ be the positive matrix-valued spectral measure of specified centered tensor probes. Its symmetric Euclidean response is $\chi(i\omega,k)=2\int E(E^2+\hbar^2\omega^2)^{-1}W_k(\dd E)$. If its support lies above $d>0$, the integrands give
+% GRSM-B010
+\begin{equation}\boxed{0\preceq-\partial_{\omega^2}\chi(0,k)\preceq\frac{\hbar^2}{d^2}\chi(0,k).}\tag{GRSM-B010}\end{equation}
+Also $\chi(0,k)\preceq2W_k([d,\infty))/d$ for finite covariance. For a massless transverse-traceless pole the target is
+\[
+\chi_{\rm TT}(i\omega,k)\sim\frac{I_2}{Z_T(\omega^2+c_*^2|k|^2)},\qquad Z_T,c_*^2>0 .
+\]
+This requires $|k|^2\chi(0,k)\to I_2/(Z_Tc_*^2)$ and $|k|^4[-\partial_{\omega^2}\chi(0,k)]\to I_2/(Z_Tc_*^4)$ if regular terms are controlled. B010 excludes both limits together under a uniform accessible gap: multiply by $|k|^4$. The right side vanishes since $|k|^2\chi$ is bounded. Therefore the normalized accessible gap must close in physical units. The converse is false: a vanishing energy with vanishing residue or a continuum cut need not produce a relativistic pole. The archived independent-cell model's four massive poles fail this test despite positive tensor residues and a rank-six tangent.
+
+For the separate pure Yang--Mills objective, the desired condition is instead $K_{\rm YM}\ge m(I-P_0)$, $m>0$. Bounds $\langle f,K^{-j}f\rangle\le m^{-j}\|f\|^2$ for every positive integer $j$ on a dense vacuum-orthogonal family are equivalent to that inequality: spectral weight below $m$ violates the bound for sufficiently large $j$, and density excludes a nonzero low-energy projection. This reproduces the all-orders result of the constructive SU(2) archive. Finite inverse moment collections cannot exclude an arbitrarily small atom with tiny weight. Gravity needs closure of a tensor-channel gap, while pure Yang--Mills needs persistence of its physical gap; the channels cannot be conflated.
+
+\subsection{Einstein variation: GRSM-B011}
+Given a common Lorentzian metric, an Einstein--Hilbert leading action and universal minimally coupled matter, the classical equations follow. Use compactly supported variations or boundary conditions appropriate to an Einstein--Hilbert action with its Gibbons--Hawking--York boundary term. The Levi-Civita variation is $\delta R_{\mu\nu}=\nabla_\rho\delta\Gamma^\rho_{\mu\nu}-\nabla_\nu\delta\Gamma^\rho_{\mu\rho}$. Its contraction is a divergence and $\delta\sqrt{-g}=-\frac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}$. Put $S_g=(2\kappa)^{-1}\int\sqrt{-g}(R-2\Lambda)$ and $T_{\mu\nu}=-2(\sqrt{-g})^{-1}\delta S_m/\delta g^{\mu\nu}$. Then
+\[
+\delta(S_g+S_m)=\frac12\int\sqrt{-g}\big[\kappa^{-1}(G_{\mu\nu}+\Lambda g_{\mu\nu})-T_{\mu\nu}\big]\delta g^{\mu\nu}.
+\]
+The fundamental lemma gives the full metric equation, not merely a symmetric ansatz.
+% GRSM-B011
+\begin{equation}\boxed{G_{\mu\nu}+\Lambda g_{\mu\nu}=\kappa T_{\mu\nu},\qquad \nabla^\mu T_{\mu\nu}=0.}\tag{GRSM-B011}\end{equation}
+Contracted Bianchi and metric compatibility give stress conservation. The matter action's diffeomorphism identity independently yields it on matter shell: vary the metric by $\delta_\xi g^{\mu\nu}=-2\nabla^{(\mu}\xi^{\nu)}$, vary the matter fields by Lie derivatives and integrate by parts. A11-0174--0214 and A10-0077--0085 are consistent under these conventions. Restoring units gives $8\pi GT_{\mu\nu}/c^4$.
+
+Under the restrictive assumptions of a local natural symmetric divergence-free tensor of the metric involving at most second derivatives in dimension four, Lovelock's theorem restricts the metric equation to $aG_{\mu\nu}+bg_{\mu\nu}$. It does not derive those assumptions from the graph. The spectral heat coefficients in A16-0038--0044 produce a Euclidean curvature term and higher-curvature corrections for a specified Laplace-type operator and geometry. A positive physically normalized Lorentzian Einstein coefficient, suppression of curvature corrections and a universal stress coupling remain necessary matching tasks. A16-0087 is a matching relation, not a prediction of $G$.
+
+For a $3+1$ split, use spatial metric $\gamma_{ij}$, lapse $N$, shift $N^i$ and $K_{ij}=(\dot\gamma_{ij}-\mathcal L_{\bm N}\gamma_{ij})/(2N)$. The bulk ADM Lagrangian is $N\sqrt\gamma(R^{(3)}+K_{ij}K^{ij}-K^2-2\Lambda)/(2\kappa)$. Lapse and shift variations give the normal and mixed projections of Einstein's equation. In particular $R^{(3)}+K^2-K_{ij}K^{ij}=2\Lambda+2\kappa\rho$ with $\rho=T_{\mu\nu}n^\mu n^\nu$, and $D_j(K^j{}_i-\delta^j_iK)=\kappa T_{\mu\nu}n^\mu\gamma^\nu{}_i$ with the stated sign convention. These constraints must arise before a physical TT projection. Around flat vacuum with vanishing $\Lambda$, linearized Einstein in harmonic gauge is $\Box\bar h_{\mu\nu}=-2\kappa T_{\mu\nu}$; residual gauge removal and constraints leave two tensor polarizations with $\omega^2=|k|^2$ and positive residue for $G>0$.
+
+For a homogeneous isotropic metric and perfect fluid, the same equations give $H^2+k/a^2=\kappa\rho/3+\Lambda/3$, $\ddot a/a=-\kappa(\rho+3p)/6+\Lambda/3$ and $\dot\rho+3H(\rho+p)=0$ in proper time. In the weak static Newtonian limit $\nabla^2\Phi=4\pi G\rho$ in SI units for mass density $\rho$. These are classical consequences, not independent microscopic checks. The physical volume and clock must be derived rather than chosen to reproduce Friedmann equations.
+\section{Standard Model: internal and chiral bridges}
+\subsection{Anomaly identities and nonselection: GRSM-B012}
+For the input algebra $\CC\oplus\mathbb H\oplus M_3(\CC)$ and chosen bimodules, per generation the all-left Weyl matter is $Q:(3,2)_{1/6}$, $u^c:(\overline3,1)_{-2/3}$, $d^c:(\overline3,1)_{1/3}$, $L:(1,2)_{-1/2}$, $e^c:(1,1)_1$, with optional $\nu^c:(1,1)_0$. The Higgs is $(1,2)_{1/2}$. With $Q_{\rm em}=T_3+Y$, the mixed color anomaly is $[2(1/6)-2/3+1/3]/2=0$ and mixed weak anomaly $[3(1/6)-1/2]/2=0$. The pure color anomaly is $2-1-1=0$, mixed gravitational sum $1-2+1-1+1=0$ and cubic hypercharge sum $6(1/6)^3+3(-2/3)^3+3(1/3)^3+2(-1/2)^3+1=0$. Four doublets per generation cancel the usual global $SU(2)$ mod-two anomaly.
+
+For the family replacing color triplets by $N$-plets with $N\ge3$, write $q=1/(2N)$, $h=1/2$, $l=-Nq$. The left Weyl charges are $q,-q-h,-q+h,l,-l+h,-l-h$. Then the mixed color sum $2q+(-q-h)+(-q+h)=0$ and mixed weak sum $Nq+l=0$. The gravitational sum vanishes because both quark and lepton families have equal left and conjugate right multiplicities. Expanding the cubic sum yields $-6h^2(Nq+l)=0$. The pure color cancellation remains $2-1-1=0$; the weak doublet count $N+1$ is even for every odd $N$.
+% GRSM-B012
+\begin{equation}\boxed{Y_Q=\frac1{2N},\quad Y_u=\frac{N+1}{2N},\quad Y_d=\frac{1-N}{2N},\quad \mathcal A_{Y^3}=-6h^2(Nq+l)=0.}\tag{GRSM-B012}\end{equation}
+Here $u,d$ are physical right-handed particles, not their all-left conjugates. Thus anomaly cancellation alone cannot select $N=3$ or three generations, since anomalies add. The archived trace-index condition $I_2=(N+1)/2$, $I_N=2$ yields $N=3$ if equality is independently imposed, not otherwise. With a sterile neutrino, Yukawa invariance and anomaly cancellation allow two Abelian directions; a neutral Majorana term imposes $l+h=0$. Without the sterile neutrino the mixed gravitational anomaly imposes the extra constraint. The selected algebra and bimodule content are indispensable. The archived orientability obstruction is exact: equal sterile particle and antiparticle bimodules have opposite gradings but represented zero-cycles act identically on them.
+
+For the specified physical chiral fields, the representation of $(z,q,c)\in U(1)\times SU(2)\times SU(3)$ is $\operatorname{diag}(zc\otimes q,z^4c,z^{-2}c,z^{-3}q,z^{-6},1)$ with charge $6Y$. Its kernel is generated by $(e^{i\pi/3},-I_2,e^{2i\pi/3}I_3)$: the electron fixes $z^6=1$, quarks fix the center of $c$, leptons fix the center of $q$ and these conditions suffice. The faithful image is the quotient by $\mathbb Z_6$; selecting permitted bundle sectors requires additional global topology. The gauge algebra and representations are input rather than forced from the switch Hamiltonian.
+
+\subsection{Electroweak breaking: GRSM-B013}
+Let the Higgs doublet have $V=-\mu^2 H^\dagger H+\lambda(H^\dagger H)^2$, $\mu^2,\lambda>0$. Completing the square gives $H^\dagger H=v^2/2=\mu^2/(2\lambda)$. The gauge representative $H=(0,(v+h_0)/\sqrt2)^T$ leaves $T_3+Y$ unbroken. With $D_\mu H=(\partial_\mu-ig_2\sigma^aW_\mu^a/2-ig_YB_\mu/2)H$, the neutral gauge mass matrix is
+\[
+M^2=\frac{v^2}{4}\begin{pmatrix}g_2^2&-g_2g_Y\\-g_2g_Y&g_Y^2\end{pmatrix}.
+\]
+Its determinant vanishes and trace is positive; orthogonal eigenvectors are proportional to $(g_Y,g_2)$ and $(g_2,-g_Y)$. The charged terms give the $W$ mass; differentiating the potential twice at its minimum gives $2\lambda v^2$.
+% GRSM-B013
+\begin{equation}\boxed{m_W^2=\frac{g_2^2v^2}{4},\quad m_Z^2=\frac{(g_2^2+g_Y^2)v^2}{4},\quad m_\gamma^2=0,\quad m_H^2=2\lambda v^2.}\tag{GRSM-B013}\end{equation}
+The mixing convention is $\tan\theta_W=g_Y/g_2$, $e=g_2\sin\theta_W=g_Y\cos\theta_W$. Fermion masses are singular values of $vY_f/\sqrt2$; mismatch of diagonalizing matrices produces quark and lepton mixing. An optional Majorana sector with invertible $M_R$ has exact zero-momentum Schur mass $-m_DM_R^{-1}m_D^T$, $m_D=vY_\nu/\sqrt2$. As a physical light mass approximation it requires hierarchy and kinetic normalization. Neither charges nor the vacuum polynomial determine $g_i$, $\mu^2$, $\lambda$ or the Yukawa matrices. The separate two-doublet alignment study enlarges the configuration space; finite Haar-link alignment does not fix renormalized $c_R$ after all matching terms.
+
+\subsection{Common classical action and all field equations: GRSM-B014}
+The classical low-energy target, on a time-oriented spin Lorentzian manifold and using the selected representations above, is the action
+\begin{align}
+S_{\rm target}&=\int\dd^4x\sqrt{-g}\left[\frac{R-2\Lambda}{2\kappa}-\frac14 B_{\mu\nu}B^{\mu\nu}-\frac14 W^a_{\mu\nu}W^{a\mu\nu}\right.\nonumber\\
+&\hspace{10mm}\left.-\frac14 G^A_{\mu\nu}G^{A\mu\nu}-(D_\mu H)^\dagger D^\mu H-V(H)+\mathcal L_{\rm kin,f}-\mathcal Y\right],\\
+\mathcal Y&=\bar Q_L\widetilde H Y_u u_R+\bar Q_L H Y_d d_R+\bar L_L H Y_e e_R+\mathrm{h.c.}
+\end{align}
+For the fermionic kinetic notation use a tetrad and a consistent mostly-plus convention with $\{\gamma^\mu,\gamma^\nu\}=-2g^{\mu\nu}I$ and the corresponding spin connection preserving this Clifford multiplication. Then
+\[
+\mathcal L_{\rm kin,f}=\frac{i}{2}\sum_{r}\big[\bar\Psi_r\gamma^\mu D_\mu\Psi_r-(D_\mu\bar\Psi_r)\gamma^\mu\Psi_r\big],
+\]
+with chirality restrictions for $Q_L,u_R,d_R,L_L,e_R$ in each generation. The opposite Clifford convention of the archived geometric Dirac operator can be converted with a factor of $i$ and the corresponding connection and adjoint conventions; mixing the signs without conversion gives an incorrect massive wave equation. Here $\widetilde H=i\sigma^2H^*$ and generation matrices act in flavor space; the chiral kinetic term is the sum of the corresponding Weyl kinetic terms, equivalently written with chiral projectors in consistent spinor conventions. Gauge couplings are already included in canonical field-strength components. An optional neutrino term $\bar L_L\widetilde H Y_\nu\nu_R+\frac12\nu_R^T C M_R\nu_R+\mathrm{h.c.}$ adds the seesaw sector. A strong-interaction topological $\theta$ term is allowed, with coefficient another physical input. A general curved-space effective action can contain $\xi RH^\dagger H$ and higher operators. Their finite coefficients must be matched or bounded to justify the minimal target, not removed by assertion.
+
+For each matter multiplet, the spin derivative plus $-i(g_Y YB_\mu+g_2T^aW_\mu^a+g_3t^AG_\mu^A)$ matches H03-0386 after convention translation. In canonical fields the three curvatures are
+\begin{align}
+B_{\mu\nu}&=\partial_\mu B_\nu-\partial_\nu B_\mu,\\
+W^a_{\mu\nu}&=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g_2\epsilon^{abc}W_\mu^bW_\nu^c,\\
+G^A_{\mu\nu}&=\partial_\mu G_\nu^A-\partial_\nu G_\mu^A+g_3f^{ABC}G_\mu^BG_\nu^C .
+\end{align}
+ Varying canonical gauge potentials gives $D_\mu F_i^{a\mu\nu}=J_i^{a\nu}$, with $J_i^{a\nu}=-\delta\mathcal L_m/\delta A^a_{i\nu}$ using the volume-normalized functional derivative. For the scalar the matter-current contribution is $ig_i[H^\dagger T_i^aD^\nu H-(D^\nu H)^\dagger T_i^aH]$; the fermionic contribution is $-g_i\sum_r\bar\Psi_r\gamma^\nu T^a_{i,r}\Psi_r$ with the stated definition of $J$. For the Abelian sector use the ordinary metric covariant divergence. Varying $H^\dagger$ gives $D_\mu D^\mu H-\partial_{H^\dagger}V-\partial_{H^\dagger}\mathcal Y=0$. Varying each conjugate spinor yields its first-order covariant equation with Yukawa sources, for example $i\slashed D Q_L-\widetilde H Y_u u_R-HY_d d_R=0$ and the remaining independent equations are
+\begin{align}
+i\slashed D u_R-Y_u^\dagger\widetilde H^\dagger Q_L&=0,&
+i\slashed D d_R-Y_d^\dagger H^\dagger Q_L&=0,\\
+i\slashed D L_L-HY_e e_R&=0,&
+i\slashed D e_R-Y_e^\dagger H^\dagger L_L&=0.
+\end{align}
+Their conjugates follow by variation of the independent unbarred variables. For the optional neutrino sector include the corresponding Dirac and Majorana variations. In the Higgs equation $\partial_{H^\dagger}V=(-\mu^2+2\lambda H^\dagger H)H$, and $\partial_{H^\dagger}\mathcal Y$ is obtained by differentiating the displayed Yukawa polynomial. The gauge and Higgs stress tensors are
+\begin{align}
+T^{\rm gauge}_{\mu\nu}&=\sum_i\big(F_{\mu\alpha}^{a}F_{\nu}^{a\ \alpha}-\tfrac14g_{\mu\nu}F_{\alpha\beta}^{a}F^{a\alpha\beta}\big),\\
+T^H_{\mu\nu}&=(D_\mu H)^\dagger D_\nu H+(D_\nu H)^\dagger D_\mu H\\
+&\quad -g_{\mu\nu}\big[(D_\alpha H)^\dagger D^\alpha H+V(H)\big].
+\end{align}
+The fermion stress, including the Yukawa action, is precisely the tetrad/metric derivative of the spinor action, symmetrized by local frame invariance; the definition in B011 fixes its sign without an independent external source. Varying the metric yields B011 with total matter stress, including gauge, scalar and fermion sectors.
+% GRSM-B014
+\begin{equation}\boxed{\frac{\delta S_{\rm target}}{\delta(g,A,H^\dagger,\bar\Psi)}=0\ \Longrightarrow\ (\mathrm{Einstein},\ \mathrm{Yang\!-\!Mills},\ \mathrm{Higgs},\ \mathrm{chiral\ matter}).}\tag{GRSM-B014}\end{equation}
+Gauge invariance of the whole action gives a Ward identity linking the gauge divergence and matter Euler derivatives. On matter shell $D_\nu J_i^\nu=0$. Diffeomorphism invariance gives $\nabla^\mu T_{\mu\nu}=0$ for total on-shell stress, not independent conservation of mutually interacting sectors. This is the structural interlock between GR and SM; it neither makes the internal group a spacetime isometry nor forces equality of gauge couplings. At quantum level anomaly control, gauge reconstruction, renormalization, field normalization and a physical state remain required. The coupled classical equations are not a nonperturbative quantum construction. For perturbation theory one may expand the specified action about a physical vacuum, add a covariant gauge-fixing term such as $-(\nabla^\mu A^a_\mu)^2/(2\xi)$ for an unbroken sector and its Faddeev--Popov determinant from the variation of the gauge condition. Broken electroweak sectors require the corresponding gauge-Goldstone mixing cancellation. The cubic and quartic gauge vertices follow from squaring the displayed curvatures, fermion-gauge vertices from the covariant derivative and Higgs-scalar/fermion couplings from expanding the same potential and Yukawa terms. This constructs the formal perturbative Lagrangian and vertices once renormalization conditions have been specified. It does not prove positivity of the gauge-fixed measure or existence of the interacting continuum.
+
+The one-loop gauge coupling separation in the repository has the exact projection formula: with $a_i(t)=\alpha_i^{-1}(M_Z)+b_i t$, $t=\log(\mu/M_Z)$, $b_i=-\beta_i^{(1)}/(2\pi)$ and $P=I-\mathbf1\mathbf1^T/3$, minimize $R(t)=\|Pa_0+tPb\|^2$. Completing the square yields
+\[
+\inf_{t\in\RR}R(t)=\|Pa_0\|^2-\frac{[(Pa_0)\cdot(Pb)]^2}{\|Pb\|^2}
+\]
+if $Pb\ne0$. The restricted physical interval can only raise the minimum. Equality requires collinearity of projected slope and intercept. Using $\beta^{(1)}=(41/10,-19/6,-7)$ requires the specified Standard Model field content and grand-unified hypercharge normalization, $g_1=\sqrt{5/3}\,g_Y$. It is not a theorem against unification under other field content, thresholds or nonperturbative flow. This connects A18's mismatch to a falsifiable matching condition.
+
+\section{The current GitHub bridge checkpoint}
+The \href{https://github.com/BLZIX989/This-From-That}{public This From That repository} was inspected at main commit \href{https://github.com/BLZIX989/This-From-That/commit/5c85bb58d232643558a7e8d5c7fd826eb2dcdd65}{\texttt{5c85bb5}} (the full hash is in the source manifest). Its proof-lineage document points to Bridge 004 as the immediate next target. The repository's canonical-equations document describes the projectivity-twisted fixed tetrahedral model using FM.01--FM.36 and exchange relations EX.03, EX.05, EX.06 and EX.13--EX.14. It explicitly declines to assign unconfirmed FM.37--FM.39 numbers individually. Its B.1--B.43 registry is distinct from the new GRSM namespace, and the proof-centered checkpoint distinguishes checked Lean sources from analytical results and unverified drafts. The repository was inspected through its public rendered pages; a direct Git transfer failed certificate validation, so no checkout, fresh kernel check or remote modification is asserted.
+
+The primary specified model is
+\[
+\mathfrak M=(\mathcal C,\mathcal H_{\rm kin},\mathcal U,\mathcal A,H,\rho_0),
+\quad H(a)=H_E+H_U+aT,\quad H_{\rm phys}=H(a)|_{\operatorname{im}\Pi}.
+\]
+FM.01--04 specify cellular geometry and projectivity; FM.05--08 specify the residual $V_4$ group, 48-mode local fermionic carrier, Fock space and number sectors; FM.09--13 fix the twisted Gauss law and group-average constraints. FM.14--19 specify electric energy, Hubbard interaction, reciprocal spin-flag transporter, hopping and conserved quantities. FM.20--26 give unitary evolution, shifted positivity and finite probe spectral response. FM.27--30 provide the atomic thermal character sums, and FM.31--36 isolate the atomic band, virtual exchange and proposed operational length calibration. These slots are not interchangeable with the separate historical regular-graph switch law $H_N=(1+\eta)M_N-B_N$ in A18-0041. The joint equivalence or embedding of the two models needs proof; similarly the C36 untwisted benchmark is not the projectivity-twisted model.
+
+\subsection{Finite mixed-current response: GRSM-B015}
+Bridge 003 establishes a dimensionless external-phase current for a specified finite model, not the measured electromagnetic current. The precise Bridge 004 target is to derive an actual source family $H(\delta,\theta)$ from the shared-transport dynamics, with $\delta$ the relative scalar alignment invariant and $\theta$ external link phase. For a fixed finite physical Hilbert space, assume the family is twice continuously differentiable and gauge invariant, set $Z=\tr e^{-\beta H}$, $\Gamma=-\log Z$, $\rho=e^{-\beta H}/Z$ and $X_i=\partial_iH$. Duhamel differentiation of the exponential gives
+\[
+\partial_i e^{-\beta H}=-\beta\int_0^1 e^{-(1-s)\beta H}X_i e^{-s\beta H}\,\dd s .
+\]
+Cyclicity yields $\partial_i\Gamma=\beta\langle X_i\rangle$. Define centered $\widehat X_i=X_i-\tr(\rho X_i)I$ and the real symmetric Kubo--Mori form
+\[
+\mathcal K_\rho(X,Y)=\int_0^1\tr(\rho^{1-s}\widehat X\rho^s\widehat Y)\,\dd s.
+\]
+For Hermitian operators this is real by the substitution $s\mapsto1-s$ and trace cyclicity. Each quadratic term is the squared Hilbert--Schmidt norm of $\rho^{s/2}\widehat X\rho^{(1-s)/2}$, so the form is positive semidefinite and obeys Cauchy--Schwarz. Differentiating the normalized expectation now proves
+% GRSM-B015
+\begin{equation}\boxed{\partial_\delta\partial_\theta\Gamma=\beta\langle H_{\delta\theta}\rangle-\beta^2\mathcal K_\rho(H_\delta,H_\theta).}\tag{GRSM-B015}\end{equation}
+In particular the difference from the direct source term obeys
+\[
+|\partial_\delta\partial_\theta\Gamma-\beta\langle H_{\delta\theta}\rangle|
+\le\beta^2[\mathcal K_\rho(H_\delta,H_\delta)\mathcal K_\rho(H_\theta,H_\theta)]^{1/2}.
+\] The mixed sign is not fixed by positivity. For a single source $\delta$ the analogous second derivative subtracts the nonnegative connected fluctuation. If phase reversal is implemented by a unitary or antiunitary symmetry and $H(\delta,-\theta)$ is isospectral with $H(\delta,\theta)$, then $\Gamma$ is even in $\theta$ and the mixed derivative vanishes at $\theta=0$ for all $\delta$. The mixed phase stiffness $\partial_\delta\partial_\theta^2\Gamma$ could still be nonzero, requiring differentiability of order three. This is an exact bridge identity that specifies precisely what must be computed, rather than introducing a new free scalar potential or fitting $c_R$. The existing finite current response and scalar source dependence must be shown to share the same $H(\delta,\theta)$, gauge projection and normalization. No claim to complete TFT-BRIDGE-004 is made until that is done.
+
+\subsection{Alignment in the shared-link ensemble: GRSM-B016}
+For the enlarged two-doublet model in the reconciled geometry manuscript, $Q=H_qH_q^\dagger+H_\ell H_\ell^\dagger$, $\tau=\tr Q$, $G=g_2^2g_Y^2$, $\delta=G\det Q$, $h=(\tau^2-4\delta/G)^{1/2}$. At fixed $\tau$ the shared-link partition function is $Z(h)=\int e^{-S_g+\tau A+hB}\dd U$ with a transformation preserving measure and action and reversing $B$. Thus $Z(h)=\int e^{-S_g+\tau A}\cosh(hB)\dd U$, and $\partial_h\log Z=\langle B\rangle_h>0$ for $h>0$ provided the full-support measure gives nonzero weight to $B\ne0$. The chain rule gives
+% GRSM-B016
+\begin{equation}\boxed{\partial_\delta[-\log Z(h)]=\frac{2}{Gh}\langle B\rangle_h>0\qquad(h>0,\ G>0).}\tag{GRSM-B016}\end{equation}
+The endpoint $h=0$ is reached continuously via the variance limit. This proves finite alignment for that shared-link contribution, not the original full Hubbard and spin-flag Hamiltonian. The isolated Gaussian gauge coefficient is $c_R=c(\mu)+\frac3{32\pi^2}\log(\mu^2/m_Z^2)$ in the archived convention. The counterterm $c(\mu)$ and all other contributions are not supplied by B016. B015 is a concrete way to calculate mixed response once the full source dependence is reconstructed.
+
+\subsection{Closed time path and observational nonselection: GRSM-B017}
+The repository B.17--22 relations begin with $H_J=H_{\rm phys}-\sum_\alpha J_\alpha O_\alpha$ for physical Hermitian source observables. For normalized $\rho$, $Z[J_+,J_-]=\tr(U_+\rho U_-^\dagger)$ has $Z[J,J]=1$ and $|Z|\le1$. The latter follows by diagonalizing $\rho$ and averaging matrix elements of the unitary $U_-^\dagger U_+$, each bounded by one. The symmetrized connected noise is positive since a real smeared centered observable $A_f$ is Hermitian and $\tr(\rho A_f^2)\ge0$. Gibbs detailed balance gives the fluctuation-dissipation relationship at nonzero frequency; a static exactly degenerate component requires separate treatment. A nonzero finite closed-system oscillatory sum cannot irreversibly decay: after grouping frequencies, its long-time mean square is the sum of the squared nonzero coefficients. A Markov friction coefficient requires a controlled low-frequency limit.
+
+For the B.38--41 nonselection construction take any auxiliary finite Hilbert space $K$, normalized state $\sigma$ and self-adjoint $B$. Put $H'=H\otimes I+I\otimes B$, $\rho'=\rho\otimes\sigma$ and $O_\alpha'=O_\alpha\otimes I$. Factorization of the source evolutions, followed by taking the trace, proves
+% GRSM-B017
+\begin{equation}\boxed{Z'[J_+,J_-]=Z[J_+,J_-]\tr(U_B\sigma U_B^\dagger)=Z[J_+,J_-].}\tag{GRSM-B017}\end{equation}
+The auxiliary dimension is arbitrary, so identified restricted measurements need not uniquely identify a microscopic system. A physical derivation must define observable minimality or a justified identifiability condition. In the repository resolution convention $s_{\rm repo}=\sigma^2$; B004 instead uses $s=\sigma^2/(2\hbar^2)$, exactly the same Gaussian channel with a rescaled parameter. This reconciles B.23--37 without changing its identifiers.
+
+\subsection{Virtual exchange and controlled finite reduction: GRSM-B018}
+For FM.31--35, subtract the degenerate atomic ground energy and write $H=H_0+aT$, $P$ the atomic band, $Q=I-P$, $PH_0P=0$, $PH_0Q=0$, $PTP=0$, $QH_0Q\ge gQ>0$ and $\|T\|\le B$. If $d=|E|+|a|B<g$, the complementary perturbed resolvent exists and has norm at most $(g-d)^{-1}$. The resolvent identity comparing it to $(QH_0Q)^{-1}$ then gives
+% GRSM-B018
+\begin{equation}\boxed{\|F(E)+a^2PTQ(QH_0Q)^{-1}QTP\|\le\frac{|a|^2B^2d}{g(g-d)}.}\tag{GRSM-B018}\end{equation}
+Here $F(E)=PHP-PHQ(QHQ-EQ)^{-1}QHP$. In the canonical benchmark the accessible denominators are $U$ and $U+\kappa$, leading to EX.03, $J_{\rm ex}=a^2(1/U+3/(U+\kappa))/4>0$ for $a\ne0$. The six-sheet-cover second-order operator EX.06 and fixed-size singlet result require the stated identity-spin-transporter and balanced bipartite cover conditions. Since $B=96N$ is extensive, the sufficient small-hopping condition shrinks with $N$. It does not give a uniform interacting gap or prove emergence of physical spin-two gravity. A locality-sensitive cluster expansion or other uniform estimate must replace the extensive global bound.
+
+\section{Concrete obstruction campaign}
+The first decisive experiment is a connected refinement of the switch law, with microscopic inputs fixed before comparing anisotropy or Einstein equations. At every volume and resolution form degree-preserving tangents, define physical translations or an equivalent relational structure and compute centered mixed spectral measures. B008 and the archived product obstruction define null hypotheses. Establish a dynamically preferred phase, stable three-dimensional directional band and rank-six metric tangent. In a common clock and chart reconstruct scalar, fermion and gauge tensors. B009 is a falsification test; the tensor response must pass B010 with correct scaling, not merely large susceptibility. Compute the full constrained Schur response B005, not only a positive directional coefficient. Compare common-volume free energies of competing geometries with identical measure, normalization and counterterms. The 600-cell, 5-cell and 16-cell comparisons occupy different parameter regimes.
+
+The particle campaign should start with the original finite carrier and residual gauge projection. Deriving the selected faithful internal algebra and chiral multiplicity from it is the missing link between the finite graph and the bottom-up Standard Model reconstruction. Classify odd-color counterexamples before imposing equality of couplings. Resolve the sterile-neutrino orientability obstruction or formulate a valid alternative. Compute the full effective potential and renormalized alignment coefficient $c_R$ at a stated scale, including bosonic, fermionic and gauge terms. Then calculate chiral excitations, masses, mixing and couplings; run consistent renormalization group equations with thresholds and compare independent observables. Recorded Higgs benchmark A18-0053--0056 gives $-0.0128-0.0632=-0.0760$ at the stated scale; the mismatch is model- and scheme-dependent, not a universal nonunification theorem.
+
+For the continuum gauge branch, let spacing be $h$ and transfer gap dimensionless. Physical energy scales as gap divided by $h$ in units $c=\hbar=1$. A fixed-coupling finite-volume dimensionless lower bound does not prove a finite nonzero physical mass in the continuum. Construct a renormalized trajectory, prove nontrivial correlation limits satisfying Osterwalder--Schrader axioms or a suitable equivalent constructive formulation and prove the uniform physical gap on a dense physical sector. With convergent centered time correlations a uniform bound $\langle f,e^{-tK_h}f\rangle\le e^{-mt}\|f\|^2$ passes to the limit. Any continuum spectral weight at energy below $m$ contradicts it at large $t$; density proves the gap. The conditions are missing. The Clay Mathematics Institute problem remains unresolved.
+
+The final identification is joint, not a simultaneous fit. A gauge-consistent effective action must retain relevant degrees of freedom without counting an integrated determinant twice. Its first variations give classical equations, second variations controlled responses and higher correlations scattering and nonlinear tests. Derive coefficient matching for $G,\Lambda$, gauge couplings, Higgs and flavor parameters in one scheme. Demonstrate regulator and volume independence and at least one held-out dimensionless prediction with quantified uncertainty not used to tune the model. This distinguishes mathematical correspondence from physical identification. Low-energy GR plus the Standard Model as an effective field theory does not require a UV-complete quantum gravity theory; a claim of fundamental all-energy completion would need that additional construction.
+
+\section{Proof and reproducibility status}
+The bridge map records each obligation, its dependencies and source anchor. PROVED IDENTITY means an identity under definitions; PROVED CONDITIONAL means a proof under stated assumptions; PROVED OBSTRUCTION means an exact counterexample or restriction. ARCHIVED CONDITIONAL denotes a result in an earlier manuscript, not necessarily freshly checked. AUDITED OBSTRUCTION denotes a recorded model-dependent mismatch. OPEN denotes a missing input or proof. New labels are independent of historical identifiers; no old proof status or supersession is changed.
+
+The exact certificate uses symbolic and rational matrix algebra to verify the cochain law, group projection, Schur and Ward nullspace identities, permutation response on complete-edge spaces, rational spectral inequalities and electroweak and anomaly relations. The certificate verifies finite examples and symbolic identities, not physical continuum existence. The archive retains original file entries and adds the bridge manuscript, CSV map, appended registries, newer source documents, scripts and check output.
+
+\begin{thebibliography}{12}
+\bibitem{urs} K. Blaze, \emph{URS MASTER 003 canonical equation registry, dependency matrix, correction ledger and concordance}, December 2026.
+\bibitem{ten} K. Blaze, \emph{This From That: Tensor Criticality 001}, December 2026, secs. 3--8.
+\bibitem{met} K. Blaze, \emph{Dynamical Metric Universality 001; Propagation Metric 001; Cosmology Connection 001}, December 2026.
+\bibitem{cal} K. Blaze, \emph{Reconciled Geometry and Fields}, revised source, December 30, 2026, CAL.446--567.
+\bibitem{af} K. Blaze, \emph{TFT AF Bottom Derivation; TFT SM Gauge Reverse Derivation; TFT AF Vacuum Selection}, December 2026.
+\bibitem{gap} K. Blaze, \emph{SU(2) Constructive Investigation; SU(2) SCI Exact Certificate}, December 2026.
+\bibitem{lov} D. Lovelock, J. Math. Phys. 12, 498--501 (1971); A. Navarro and J. Navarro, \emph{Lovelock's theorem revisited}, arXiv:1005.2386.
+\bibitem{os} K. Osterwalder and R. Schrader, Commun. Math. Phys. 31, 83--112 (1973); 42, 281--305 (1975).
+\bibitem{jw} A. Jaffe and E. Witten, \emph{Quantum Yang--Mills Theory}, Clay Mathematics Institute, \url{https://www.claymath.org/millennium/yang-mills-the-maths-gap/}.
+\bibitem{sm} S. Weinberg, \emph{The Quantum Theory of Fields}, Vol. II, Cambridge (1996).
+\bibitem{wald} R. M. Wald, \emph{General Relativity}, University of Chicago (1984).
+\end{thebibliography}
+\end{document}

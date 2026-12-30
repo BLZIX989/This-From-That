@@ -1,0 +1,27 @@
+# Proof lineage and open obligations
+
+This is a proof-centered checkpoint. The repository retains the exact source statements, analytical derivations, recorded computational evidence and limitations of the research campaign. A checked Lean lemma does not certify every claim of its surrounding manuscript.
+
+| Proof layer | Authoritative evidence | Boundary of the result |
+| --- | --- | --- |
+| Formal spectral and algebraic foundation | [Kernel foundation](../manuscripts/formal-foundations/TFT_Kernel_Verified_Foundation.pdf), [proof volumes](../manuscripts/formal-foundations/), [Lean source manifest](../formal/source-manifest.csv) | Finite and conditional mathematical statements, not physical reconstruction |
+| Corrected proof campaign (C00–C22) | [Integrated collection](../manuscripts/formal-foundations/TFT_Integrated_Proof_Collection.pdf), [claim cards](registers/01_Proof_Series/TFT_claim_cards.csv), [proof archive](../reproducibility/formal-foundations/TFT_Proof_Series_Reproducibility.zip) | Superseded individual working sheets replaced by corrected statements and dispositions |
+| Finite canonical specification | [FM.01–FM.36](../manuscripts/finite-microscopic/TFT_Finite_Canonical_Equations.pdf), [finite archive](../reproducibility/finite-microscopic/TFT_Finite_Canonical_Reproducibility.zip) | Specified projectivity-twisted finite gauge model; not universal physical dynamics |
+| Gauge benchmarks and exchange | [C36](../manuscripts/finite-microscopic/This_From_That_C36.pdf), [constructive exchange](../manuscripts/finite-microscopic/TFT_Constructive_Exchange.pdf) | Distinct finite models; analytical and computational claims must not be conflated with kernel-checked sublemmas |
+| Geometry and selection | [CAL reconciliation](../manuscripts/calibration-geometry/TFT_Reconciled_Geometry_and_Fields.pdf), [CAL packages](../reproducibility/calibration-geometry/) | Atomic, hopping, and geometry comparison certificates include adverse signs and counterexamples; no unrestricted geometry selection theorem |
+| Scalar alignment | [Shared transport selection](../manuscripts/calibration-geometry/TFT_CAL_Shared_Transport_Selection.pdf), [master response reconstruction](../manuscripts/calibration-geometry/TFT_CAL_Master_Response_Reconstruction.pdf) | Conditional auxiliary alignment and fixed-geometry Hessian; physical embedding, normalization and matching remain open |
+| Bridge 001–004 | [Manuscripts](../manuscripts/bridges/), [reproducibility packages](../reproducibility/bridges/) | Controlled finite exchange and spectral-current response, including order exclusions. The current is a dimensionless external phase derivative, not yet the measured electromagnetic current. |
+| Independent physical identification | [Canonical reference](canonical-equations.md#physical-validation-and-open-problems) | Continuum limit, physical normalization, observable matching and empirical tests remain open |
+
+## Bridge 004 result and next proof target: TFT-BRIDGE-005
+
+[Bridge 004](../manuscripts/bridges/TFT_BRIDGE_004_Scalar_Alignment.pdf) reconstructs a weighted auxiliary shared-transport source with strictly positive scalar-discrepancy slope and nonpositive second derivative. It proves the mixed relative-SU(2) response identity and rigorously encloses a negative mixed sign at a specified symmetric orthogonal endpoint. The unequal-weight aligned sign is a numerical diagnostic only. Its 14 archived Lean declarations verify algebraic substatements, not the continuous integral or physical matching.
+
+[GR + SM constructive bridge map](gr-sm/README.md) now links the original equation registries to 26 acceptance tests, with conditional derivations and exact finite certificates. The next finite target is an actual electronic scalar-source map on the FM.18 physical sector. The new third mixed electronic Gibbs derivative (GRSM.T05) supplies all necessary contact/cumulant terms, but deriving the electronic insertion family, identifying the physical electromagnetic phase and c_R, and controlling the matching remain open.
+
+## Exclusion policy
+
+- Retain analytical results, exact certificates, documented numerical checks, corrections, negative results, and required source dependencies.
+- Keep distinct Lean source versions and original self-contained proof ZIPs, with drafts and companion material explicitly marked unverified. Embedded duplicate files in these ZIPs and experiment-local imports are intentionally retained for reproducibility.
+- Omit standalone superseded notes, broad conceptual syntheses, raw search captures, third-party references, and unrelated media. The [archive migration ledger](archive-import-manifest.csv) records the selection; previously committed originals remain in Git history. The uploaded archive itself is not modified.
+- No new theorem or physical identification is implied by publication in this checkpoint.

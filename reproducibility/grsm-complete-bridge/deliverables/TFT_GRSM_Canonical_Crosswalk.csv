@@ -1,0 +1,90 @@
+repository_identifier,bridge_nodes,source,commit,relation,scope
+FM.01,F02;G03,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Geometry; projectivity distinct from ordinary boundary
+FM.02,F02;G03,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Geometry; projectivity distinct from ordinary boundary
+FM.03,F02;G03,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Geometry; projectivity distinct from ordinary boundary
+FM.04,F02;G03,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Geometry; projectivity distinct from ordinary boundary
+FM.05,F03;F10;S02,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Finite carrier, state space and CAR"
+FM.06,F03;F10;S02,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Finite carrier, state space and CAR"
+FM.07,F03;F10;S02,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Finite carrier, state space and CAR"
+FM.08,F03;F10;S02,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Finite carrier, state space and CAR"
+FM.09,F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Twisted gauge projection and counting
+FM.10,F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Twisted gauge projection and counting
+FM.11,F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Twisted gauge projection and counting
+FM.12,F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Twisted gauge projection and counting
+FM.13,F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Twisted gauge projection and counting
+FM.14,F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Canonical gauge-matter Hamiltonian and conserved quantities
+FM.15,F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Canonical gauge-matter Hamiltonian and conserved quantities
+FM.16,F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Canonical gauge-matter Hamiltonian and conserved quantities
+FM.17,F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Canonical gauge-matter Hamiltonian and conserved quantities
+FM.18,F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Canonical gauge-matter Hamiltonian and conserved quantities
+FM.19,F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Canonical gauge-matter Hamiltonian and conserved quantities
+FM.20,F03;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Unitary evolution and shifted band positivity
+FM.21,F03;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Unitary evolution and shifted band positivity
+FM.22,F03;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Unitary evolution and shifted band positivity
+FM.23,G08;S13;F12,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Spectral measure and finite observable edge; not global gap
+FM.24,G08;S13;F12,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Spectral measure and finite observable edge; not global gap
+FM.25,G08;S13;F12,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Spectral measure and finite observable edge; not global gap
+FM.26,G08;S13;F12,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Spectral measure and finite observable edge; not global gap
+FM.27,F06,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Atomic thermodynamics and character weights
+FM.28,F06,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Atomic thermodynamics and character weights
+FM.29,F06,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Atomic thermodynamics and character weights
+FM.30,F06,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Atomic thermodynamics and character weights
+FM.31,F11;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Atomic band, Feshbach and exchange"
+FM.32,F11;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Atomic band, Feshbach and exchange"
+FM.33,F11;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Atomic band, Feshbach and exchange"
+FM.34,F11;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Atomic band, Feshbach and exchange"
+FM.35,F11;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Atomic band, Feshbach and exchange"
+FM.36,G06;J05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Operational observable and proposed scale calibration
+FM.37,F11,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Group reference only; EX labels confirmed, individual mapping not verified"
+FM.38,F11,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Group reference only; EX labels confirmed, individual mapping not verified"
+FM.39,F11,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"Group reference only; EX labels confirmed, individual mapping not verified"
+B.1,F02;F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Specification topology and Gauss/dynamical closure
+B.2,F02;F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Specification topology and Gauss/dynamical closure
+B.3,F02;F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Specification topology and Gauss/dynamical closure
+B.4,F02;F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Specification topology and Gauss/dynamical closure
+B.5,F02;F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Specification topology and Gauss/dynamical closure
+B.6,F02;F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Specification topology and Gauss/dynamical closure
+B.7,F02;F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Specification topology and Gauss/dynamical closure
+B.8,F02;F03;F04;F10,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Specification topology and Gauss/dynamical closure
+B.9,F11;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Exchange and Feshbach
+B.10,F11;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Exchange and Feshbach
+B.11,F11;F07,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Exchange and Feshbach
+B.12,G08;S13,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Spectral edge and irreducible distinction
+B.13,G08;S13,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Spectral edge and irreducible distinction
+B.14,G08;S13,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Spectral edge and irreducible distinction
+B.15,G08;S13,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Spectral edge and irreducible distinction
+B.16,G08;S13,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Spectral edge and irreducible distinction
+B.17,F12;S15,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"SK, response, noise and fluctuation-dissipation"
+B.18,F12;S15,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"SK, response, noise and fluctuation-dissipation"
+B.19,F12;S15,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"SK, response, noise and fluctuation-dissipation"
+B.20,F12;S15,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"SK, response, noise and fluctuation-dissipation"
+B.21,F12;S15,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"SK, response, noise and fluctuation-dissipation"
+B.22,F12;S15,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,"SK, response, noise and fluctuation-dissipation"
+B.23,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.24,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.25,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.26,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.27,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.28,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.29,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.30,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.31,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.32,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.33,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.34,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.35,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.36,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.37,F05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Gaussian suppression/semigroup/entropy/gauge preservation
+B.38,F12;J05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Observational equivalence and nonselection
+B.39,F12;J05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Observational equivalence and nonselection
+B.40,F12;J05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Observational equivalence and nonselection
+B.41,F12;J05,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Observational equivalence and nonselection
+B.42,J03;J05;J04,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Quantitative observable correspondence and experiment
+B.43,J03;J05;J04,docs/canonical-equations.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,group-level cross-reference; not algebraic equivalence,Quantitative observable correspondence and experiment
+EX.03,F11,docs/canonical-equations.md; docs/proof-lineage.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,checkpoint cross-reference,Positive exchange coefficient under benchmark assumptions
+EX.05,F11,docs/canonical-equations.md; docs/proof-lineage.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,checkpoint cross-reference,Collective spins on six-sheet cover
+EX.06,F11,docs/canonical-equations.md; docs/proof-lineage.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,checkpoint cross-reference,Second-order spin Hamiltonian
+EX.13,F11,docs/canonical-equations.md; docs/proof-lineage.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,checkpoint cross-reference,Fixed-size error bound
+EX.14,F11,docs/canonical-equations.md; docs/proof-lineage.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,checkpoint cross-reference,Conditional full-model gap
+TFT-BRIDGE-003,S15,docs/canonical-equations.md; docs/proof-lineage.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,checkpoint cross-reference,"Dimensionless current, not electromagnetic current"
+TFT-BRIDGE-004,S15;S08,docs/canonical-equations.md; docs/proof-lineage.md,5c85bb58d232643558a7e8d5c7fd826eb2dcdd65,checkpoint cross-reference,Open physical source response; see GRSM-B015
