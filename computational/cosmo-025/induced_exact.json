@@ -1,0 +1,142 @@
+{
+  "Haar": {
+    "pair_norm": "3/16",
+    "shared_j0": "9/64",
+    "shared_j1": "3/64",
+    "vertex": "3/16",
+    "design_size": 24
+  },
+  "geometry": [
+    {
+      "n": 1,
+      "periodic": false,
+      "plaquettes": 6,
+      "supports": 30,
+      "counts": {
+        "((0, 1), 'edge')": 4,
+        "((0, 2), 'edge')": 4,
+        "((1, 2), 'edge')": 4
+      }
+    },
+    {
+      "n": 2,
+      "periodic": false,
+      "plaquettes": 36,
+      "supports": 324,
+      "counts": {
+        "((0, 1), 'edge')": 32,
+        "((0, 2), 'edge')": 32,
+        "((1, 2), 'edge')": 32,
+        "((0, 1), 'vertex')": 32,
+        "((0, 2), 'vertex')": 32,
+        "((1, 2), 'vertex')": 32
+      }
+    },
+    {
+      "n": 3,
+      "periodic": false,
+      "plaquettes": 108,
+      "supports": 1188,
+      "counts": {
+        "((0, 1), 'edge')": 108,
+        "((0, 2), 'edge')": 108,
+        "((1, 2), 'edge')": 108,
+        "((0, 1), 'vertex')": 144,
+        "((0, 2), 'vertex')": 144,
+        "((1, 2), 'vertex')": 144
+      }
+    },
+    {
+      "n": 4,
+      "periodic": false,
+      "plaquettes": 240,
+      "supports": 2928,
+      "counts": {
+        "((0, 1), 'edge')": 256,
+        "((0, 2), 'edge')": 256,
+        "((1, 2), 'edge')": 256,
+        "((0, 1), 'vertex')": 384,
+        "((0, 2), 'vertex')": 384,
+        "((1, 2), 'vertex')": 384
+      }
+    },
+    {
+      "n": 5,
+      "periodic": true,
+      "plaquettes": 375,
+      "supports": 6375,
+      "counts": {
+        "((0, 1), 'edge')": 500,
+        "((0, 2), 'edge')": 500,
+        "((0, 1), 'vertex')": 1000,
+        "((0, 2), 'vertex')": 1000,
+        "((1, 2), 'edge')": 500,
+        "((1, 2), 'vertex')": 1000
+      }
+    },
+    {
+      "n": 6,
+      "periodic": true,
+      "plaquettes": 648,
+      "supports": 11016,
+      "counts": {
+        "((0, 1), 'edge')": 864,
+        "((0, 2), 'edge')": 864,
+        "((0, 1), 'vertex')": 1728,
+        "((0, 2), 'vertex')": 1728,
+        "((1, 2), 'edge')": 864,
+        "((1, 2), 'vertex')": 1728
+      }
+    },
+    {
+      "n": 8,
+      "periodic": true,
+      "plaquettes": 1536,
+      "supports": 26112,
+      "counts": {
+        "((0, 1), 'edge')": 2048,
+        "((0, 2), 'edge')": 2048,
+        "((0, 1), 'vertex')": 4096,
+        "((0, 2), 'vertex')": 4096,
+        "((1, 2), 'edge')": 2048,
+        "((1, 2), 'vertex')": 4096
+      },
+      "inhomogeneous_test": {
+        "q_over_pi": [
+          "1/2",
+          "1/2",
+          "0"
+        ],
+        "weights": {
+          "3": "1840",
+          "9/2": "45",
+          "13/2": "15",
+          "6": "36"
+        }
+      }
+    }
+  ],
+  "uniform_shear_weights": {
+    "9/2": "9/256",
+    "13/2": "3/256",
+    "6": "3/128"
+  },
+  "uniform": {
+    "tracefree_diagonal_norm1": {
+      "chi_gamma2": "3/2",
+      "I_gamma2": "1/6",
+      "K_gamma1": "2",
+      "K_gamma2": "-11/6"
+    },
+    "offdiagonal_hij1": {
+      "chi_gamma2": "45/1664",
+      "I_gamma2": "97853/91113984",
+      "K_gamma1": "4",
+      "K_gamma2": "-3463/4992"
+    },
+    "constant_conformal": {
+      "I": "0"
+    }
+  },
+  "normalized_shear_inertia_ratio_to_diagonal": "97853/30371328"
+}

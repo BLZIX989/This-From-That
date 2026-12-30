@@ -1,0 +1,26 @@
+'TFT.COSMO.Constrained.face_dimension_table' does not depend on any axioms
+'TFT.COSMO.Constrained.face_generic_frozen' does not depend on any axioms
+'TFT.COSMO.Constrained.face_axial_dimension' does not depend on any axioms
+'TFT.COSMO.Constrained.face_planar_dimension' does not depend on any axioms
+'TFT.COSMO.Constrained.inertia_rank_table' does not depend on any axioms
+'TFT.COSMO.Constrained.generic_five' does not depend on any axioms
+'TFT.COSMO.Constrained.nyquist_one_four' does not depend on any axioms
+'TFT.COSMO.Constrained.nyquist_two_three' does not depend on any axioms
+'TFT.COSMO.Constrained.nyquist_three_three' does not depend on any axioms
+'TFT.COSMO.Constrained.phase_count_second_class' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.Constrained.low_momentum_phase_count' does not depend on any axioms
+'TFT.COSMO.Constrained.adm_phase_count' does not depend on any axioms
+'TFT.COSMO.Constrained.adm_configuration_count' does not depend on any axioms
+'TFT.COSMO.Constrained.second_class_scalar' depends on axioms: [propext]
+'TFT.COSMO.Constrained.trace_contact_cleared' does not depend on any axioms
+'TFT.COSMO.Constrained.trace_contact_second_cleared' does not depend on any axioms
+'TFT.COSMO.Constrained.anisotropic_inertia_ratio' does not depend on any axioms
+'TFT.COSMO.Constrained.cross_nyquist_denominator' does not depend on any axioms
+'TFT.COSMO.Constrained.cross_half_numerator' does not depend on any axioms
+'TFT.COSMO.Constrained.cross_edge_numerator' does not depend on any axioms
+'TFT.COSMO.Constrained.connected_weight_below_gap' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.Constrained.axial_tt_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.COSMO.Constrained.vertex_displacement_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.COSMO.Constrained.triangulated_euler' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.Constrained.triangulated_edge_quotient' depends on axioms: [propext, Quot.sound]
+'TFT.COSMO.Constrained.axial_regge_hessian' depends on axioms: [propext, Quot.sound]
