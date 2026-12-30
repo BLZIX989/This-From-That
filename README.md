@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-012; proposed BRIDGE-013
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -68,6 +68,68 @@ The [full equation registry](docs/canonical-equations.md) specifies each model a
 
 A **mathematical theorem** concerns precise hypotheses. A **microscopic derivation** concerns a specified model. A **physical identification** requires independent evidence relating the model to observed quantities. One does not automatically imply the next.
 
+## Current frontier — spectral reconstruction and continuum admissibility
+
+The current research checkpoint extends the finite-model program through BRIDGE-012. The following status describes the research record and subsequent analytical work; it does not assert that every recent manuscript has been imported into this repository.
+
+| Investigation | Current result | Evidence status |
+| --- | --- | --- |
+| Scalar alignment (BRIDGE-004) | Exact auxiliary scalar slope and finite mixed SU(2) response | Finite result; electronic source map and electromagnetic identification open |
+| Geometry selection (CAL.465–CAL.486) | Atomic matter–electric trace produces a low-temperature seam penalty within the girth-five comparison | Model-specific; shorter triangular cycles remain favored by this contribution |
+| Transport and curvature | Hopping distinguishes regular geometries; a specified free-hopping curvature-matching direction has negative coefficient | Model-specific analytical and computational results; no universal positive curvature penalty established |
+| Soft-mode criteria (BRIDGE-009–010) | Geometric softness can constrain quantum excitation energies through vacuum variance and torque/chirality correlations | Conditional inequalities, not unconditional gap closure |
+| Isolated-loop response (BRIDGE-011) | Source-resolved infrared excitation in a twisted spin-2 exchange benchmark | Numerical; ten-site benchmark discrepancy unresolved |
+| Finite-size scaling (BRIDGE-012) | Exact geometric spectral closure; independent numerical evidence for a positive spin-2 quantum gap | Geometric theorem; quantum thermodynamic gap not proved |
+| Spectral decoupling (proposed BRIDGE-013) | Uniform suppression of unrenormalized Euclidean response under a positive quantum gap and the earlier soft-mode hypotheses | Analytical consequence; not yet kernel-verified or archived as a completed bridge |
+| Full flag lift | Intersecting holonomies on the 3,600-vertex model | Many-body spectrum and physical continuum limit open |
+
+### BRIDGE-012 — geometric softness is not quantum gap closure
+
+The controlled even-cycle family preserves spin two, antiferromagnetic exchange and half-turn holonomy. In exchange units its reference Hamiltonian is
+
+```math
+\frac{H_N}{J_{\mathrm{ex}}}=\sum_{j=1}^{N-1}\mathbf S_j\cdot\mathbf S_{j+1}+\mathbf S_N\cdot R_\pi\mathbf S_1-4NI,
+\qquad R_\pi=\operatorname{diag}(-1,-1,1).
+```
+
+The transverse connection-Laplacian floor is exact (FS.08–09):
+
+```math
+\lambda_N^\perp=4\sin^2\!\left(\frac{\pi}{2N}\right)=\frac{\pi^2}{N^2}+O(N^{-4}).
+```
+
+Independent numerical work on the twisted spin-2 chain reports a thermodynamic gap estimate of $\Delta_\infty/J\approx0.0890\pm0.0007$ ([Nakano and Sakai, 2018](https://arxiv.org/abs/1809.01393)); a separate DMRG study reports $0.0891623(9)$ ([Ueda and Kusakabe, 2011](https://doi.org/10.1103/PhysRevB.84.054446)). These are reported numerical benchmarks, not a TFT proof of a positive thermodynamic gap.
+
+The ten-site TFT value $0.07568453334115684$ differs from the reported reference $0.0757841496301$ by approximately $9.96\times10^{-5}$ in exchange units (0.13145%). Operator construction, symmetry sectors and the distinction between the dominant source excitation and the lowest excitation must be reconciled before claiming numerical reproduction.
+
+### Proposed BRIDGE-013 — conditional spectral decoupling
+
+Let $g_N$ be the connected vacuum variance of a normalized geometric source, and let $\Delta_N$ bound its positive excitation energies from below. Under the earlier soft-mode inequality (including its vanishing-chirality hypothesis),
+
+```math
+\Delta_N g_N\le J_{\mathrm{ex}}s^2\lambda_N^\perp.
+```
+
+For a Hermitian source with connected positive spectral measure $\mu_N$ of total weight $g_N$ and no connected zero-energy weight, the Euclidean susceptibility satisfies
+
+```math
+\chi_N(i\xi)=2\int_{\Delta_N}^{\infty}\frac{E}{E^2+\hbar^2\xi^2}\,d\mu_N(E)
+\le\frac{2g_N}{\Delta_N}
+\le\frac{2J_{\mathrm{ex}}s^2\lambda_N^\perp}{\Delta_N^2}.
+```
+
+At fixed exchange coupling and spin, a uniformly positive gap therefore implies $g_N=O(N^{-2})$ and $\sup_\xi\chi_N(i\xi)=O(N^{-2})$. This is conditional source decoupling, not a proof that the hypotheses hold for the chain. Pole dominance alone does not establish a surviving nonzero residue.
+
+### Continuum scaling
+
+Thermodynamic growth ($N\to\infty$), lattice refinement ($h\to0$) and the vacuum limit ($\beta\to\infty$) are distinct. For a candidate relativistic dispersion with dimensionless gap $d_h$ and velocity $v_h$, finite physical mass and velocity require
+
+```math
+J(h)d_h\to mc_*^2,\qquad J(h)hv_h\to\hbar c_*.
+```
+
+If $v_h$ tends to a finite nonzero value, a fixed positive dimensionless gap is incompatible with a finite mass under the required $J(h)\sim h^{-1}$ scaling. Source normalization, correlation length and energy scaling must be controlled jointly. No physical field identification follows from the isolated-cycle limit alone.
+
 ## Reproduce the research
 
 ```bash
@@ -110,7 +172,12 @@ Research manuscripts, source packages and reproducibility archives are organized
 
 ## Open research questions
 
-See the [GR + SM obstruction campaign](docs/gr-sm/obstruction-campaign.md) and [bridge register](docs/gr-sm/bridge-register.csv). The next proposed finite step is Bridge 005: derive the electronic scalar-source map and use the exact third mixed source identity, without assuming the auxiliary SU(2) probe is electromagnetic.
+See the [GR + SM obstruction campaign](docs/gr-sm/obstruction-campaign.md) and [bridge register](docs/gr-sm/bridge-register.csv). The electronic scalar-source map and exact third mixed source identity remain open obligations from the Bridge 005 direction; the auxiliary SU(2) probe is not assumed to be electromagnetic. The immediate spectral frontier is BRIDGE-012 validation and the proposed BRIDGE-013 investigation.
+
+- Reconcile the ten-site twisted-chain benchmark against the canonical Hamiltonian and matching excitation sectors.
+- Compute source variance, transported chirality, excitation energies, spectral weights, pole residues and infrared fractions across increasing even cycles.
+- Test the hypotheses of conditional source decoupling and determine whether a physically normalized source retains a nonzero response.
+- Establish joint thermodynamic/refinement scaling and transfer to the full flag lift before claiming continuum field reconstruction.
 
 - Establish controlled transfer from finite spin benchmarks to the full electronic Hamiltonian.
 - Recover and test the original spin transporter; determine geometry selection without adding an unjustified term to the microscopic action.
