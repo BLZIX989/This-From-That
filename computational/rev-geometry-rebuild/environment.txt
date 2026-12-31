@@ -1,0 +1,6 @@
+Fresh local execution: Python 3.12.16; pinned dependency versions in requirements-pyrate.txt; h5py wheel version 3.16.0, HDF5 2.0.0.
+User input archive SHA-256: 57a5f2dedec455ed8e217ddc343a2193ea711a02d7a4f8426d0f95ade8f7fbb0 (root file pyrate-master.zip).
+User FSG SM3RHN PDF SHA-256: 4980238feba7a1c12d96a0aa6d0e9cfd59761fb2d94135904598bf543e78abf6.
+Initial regeneration exported the SM successfully, but the wrapper looked for the wrong filename (*_RGEs.py instead of RGEs.py); it was corrected and all three generations subsequently succeeded twice. The scientific source is unchanged. Only the post-export EndCommands setting is set to the no-op "true" and command-line switches select Python-only output. The downloaded h5py wheel resolves the older missing-Cython source-build limitation.
+The FSG_SM3RHN.model is reconstructed from report sections 1-2, not its unavailable original model source. Only the gauge-sector beta functions are independently checked against the report. All 15 numerical evaluations use synthetic real Yukawa matrices and exact rational representations of the binary64 inputs; these are not RG trajectories or measured parameters.
+The SM-2_RGEs.py SHA-256 matches the interrupted session exactly; the SM3RHN model/output do not byte-match that session. Fresh two-run replay verified the archived exports byte-for-byte.

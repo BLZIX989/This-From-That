@@ -1,0 +1,65 @@
+/tmp/tft-pyrate-6i41mv_d/pyrate-master/src/PyLie/PyLieDB.py:1064: SyntaxWarning: invalid escape sequence '\o'
+  ret += '\oplus'
+/tmp/tft-pyrate-6i41mv_d/pyrate-master/src/PyLie/PyLie.py:834: SyntaxWarning: invalid escape sequence '\!'
+  1) The matrices {M_i} given by this method are in conformity with the usual requirements in particle physics: \!\(
+/tmp/tft-pyrate-6i41mv_d/pyrate-master/src/PyLie/PyLie.py:1895: SyntaxWarning: invalid escape sequence '\['
+  The first one (indices) indicates the position of equal representations in the  input list. So indices={G1, G2, \[CenterEllipsis]}
+/tmp/tft-pyrate-6i41mv_d/pyrate-master/src/PyLie/Math.py:121: SyntaxWarning: invalid escape sequence '\['
+  (* \[Lambda] is the representation; \[Mu] is the conjugacy class. This method computes the character of conjugacy class \mu in the irreducible representation \[Lambda]  *
+/tmp/tft-pyrate-6i41mv_d/pyrate-master/src/PyLie/Math.py:137: SyntaxWarning: invalid escape sequence '\['
+  (* This method finds all the rim hooks \[Xi] with length l and returns a list with all the possibilities {partition\\[Xi], leg length of rim hook \[Xi]} which is writen as {partition\\[Xi],ll(\[Xi])}*)
+/tmp/tft-pyrate-6i41mv_d/pyrate-master/src/PyLie/Math.py:218: SyntaxWarning: invalid escape sequence '\['
+  4) The number of semi-standard Young tableau given by the partition \[Lambda], where the cell can have any positive integer value smaller or equal to n is given by hookContentFormula(Lambda, n).
+/tmp/tft-pyrate-6i41mv_d/pyrate-master/src/IO/Latex.py:70: SyntaxWarning: invalid escape sequence '\e'
+  self.string += "\n\end{document}"
+/tmp/tft-pyrate-6i41mv_d/pyrate-master/src/IO/Latex.py:691: SyntaxWarning: invalid escape sequence '\e'
+  self.string += ' \\quad,\\quad '.join([self.totex(v[0]) + '\equiv' + self.totex(v[1], baseMul=True) for k,v in group]) + '\n'
+
+============================================================================
+
+             PyR@TE version 3.0 released August 4th 2020
+
+       L. Sartore,
+
+       F. Lyonnet, I. Schienbein (version 2)
+       and F.Staub, A.Wingerter (version 1)
+    Please cite arXiv:2007.12700
+    Also, please consider citing 1906.04625 when using the 3-loop results
+
+============================================================================
+
+Loading the YAML file: /tmp/tft-pyrate-6i41mv_d/pyrate-master/models/SM.model ... Done.
+Loading the model ... Done.
+Expanding the Lagrangian ...
+     |####                | 20.0%      |########            | 40.0%      |############        | 60.0%      |################    | 80.0%      |####################| 100.0%  (0.064 seconds)
+Mapping the model onto the general Lagrangian ...
+     |####                | 20.0%      |########            | 40.0%      |############        | 60.0%      |################    | 80.0%      |####################| 100.0%  (0.007 seconds)
+Initializing tensor quantities... Done. (0.464 seconds)
+Checking gauge invariance ... All OK ! (0.084 seconds)
+Computing the RGES ...
+     -> GaugeCouplings
+         -> 1-loop
+         |          | 0.0%          |###       | 33.3%          |#######   | 66.7%          |##########| 100.0%  (0.001 seconds)
+     -> Yukawas
+         -> 1-loop
+         |          | 0.0%          |###       | 33.3%          |#######   | 66.7%          |##########| 100.0%  (0.007 seconds)
+     -> QuarticTerms
+         -> 1-loop
+         |          | 0.0%          |##########| 100.0%  (0.017 seconds)
+     -> ScalarMasses
+         -> 1-loop
+         |          | 0.0%          |##########| 100.0%  (0.002 seconds)
+     -> Vevs
+         -> 1-loop
+         |          | 0.0%          |##########| 100.0%  (0.001 seconds)
+    ... Done
+Re-combining the RGES ...
+     |##                  | 11.1%      |####                | 22.2%      |#######             | 33.3%      |#########           | 44.4%      |###########         | 55.6%      |#############       | 66.7%      |################    | 77.8%      |##################  | 88.9%      |####################| 100.0%  (0.031 seconds)
+Applying substitutions ...
+-> All done in 1.016 seconds.
+
+Exporting results...
+	Exporting to Python... Done.
+Running user-defined commands : 
+	-> 'true'
+End of the run.
