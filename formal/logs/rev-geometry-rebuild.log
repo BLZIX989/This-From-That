@@ -1,0 +1,40 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib revision: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source SHA-256: df0a1755481ecb5bb9a7d63f54dc83e781c1ee6177cdf77fe3c2e1d6bbe78a69
+stage/formal/lean-4.19/rev-geometry-rebuild/GeometryRebuild.lean:58:0: warning: automatically included section variable(s) unused in theorem 'TFT.GeometryRebuild.koszul_overlap':
+  [NormedAddCommGroup E]
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup E] [NormedSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+stage/formal/lean-4.19/rev-geometry-rebuild/GeometryRebuild.lean:186:0: warning: automatically included section variable(s) unused in theorem 'TFT.GeometryRebuild.torsionfree_slot_cancellation':
+  [NormedAddCommGroup E]
+  [NormedSpace ℝ E]
+  [NormedAlgebra ℝ R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAlgebra ℝ R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'TFT.GeometryRebuild.koszul_covector_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.metric_curvature_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.riemann_pair_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.stationarity_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.curvature_parameter_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.volume_trace_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.raise_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.eval_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.eval_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.pullback_metric_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.koszul_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.raised_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.vector_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.curvature_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.curvature_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.differential_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.torsionfree_slot_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.contracted_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.dominated_action_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.test_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.flrw_lapse_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.volume_density_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.GeometryRebuild.EH_density_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit status: 0

@@ -1,0 +1,293 @@
+{
+  "checks": 62,
+  "gauge_benchmark": {
+    "inputs_binary64": [
+      "0.46000000000000002",
+      "0.65000000000000002",
+      "1.22"
+    ],
+    "matrices_binary64": [
+      [
+        [
+          "0.22",
+          "0.031",
+          "0"
+        ],
+        [
+          "0.017000000000000001",
+          "0.47999999999999998",
+          "0.089999999999999997"
+        ],
+        [
+          "0",
+          "0.043999999999999997",
+          "0.93000000000000005"
+        ]
+      ],
+      [
+        [
+          "0.012",
+          "0",
+          "0.002"
+        ],
+        [
+          "0.001",
+          "0.016",
+          "0.0030000000000000001"
+        ],
+        [
+          "0",
+          "0.0040000000000000001",
+          "0.024"
+        ]
+      ],
+      [
+        [
+          "0.0030000000000000001",
+          "0.00020000000000000001",
+          "0"
+        ],
+        [
+          "0",
+          "0.0050000000000000001",
+          "0"
+        ],
+        [
+          "0.001",
+          "0",
+          "0.010200000000000001"
+        ]
+      ],
+      [
+        [
+          "0.080000000000000002",
+          "0.017000000000000001",
+          "0"
+        ],
+        [
+          "0.021999999999999999",
+          "0.13",
+          "0.0089999999999999993"
+        ],
+        [
+          "0",
+          "0.031",
+          "0.17999999999999999"
+        ]
+      ]
+    ],
+    "max_ulp_error": "4396977171822472608280999544561657/3245185536584267267831560205762560",
+    "values": [
+      {
+        "beta": "beta_g1",
+        "exact": "23330102632883488737813531416443424181950866857977/58460065493236116728147393308651320786237301719040",
+        "loop": 1,
+        "model": "SM-1",
+        "ulp_error": "4396977171822472608280999544561657/3245185536584267267831560205762560",
+        "ulp_error_decimal": "1.354923200000000",
+        "value": "0.39907759999999998"
+      },
+      {
+        "beta": "beta_g2",
+        "exact": "-1270988809314664307640643140735944455676879437125/1461501637330902918203684832716283019655932542976",
+        "loop": 1,
+        "model": "SM-1",
+        "ulp_error": "120301732162459278957462228303173/162259276829213363391578010288128",
+        "ulp_error_decimal": "0.7414166666666667",
+        "value": "-0.86964583333333334"
+      },
+      {
+        "beta": "beta_g3",
+        "exact": "-1161065861000519787394154150282344315112050800875/91343852333181432387730302044767688728495783936",
+        "loop": 1,
+        "model": "SM-1",
+        "ulp_error": "97487645148866996051243547346709/162259276829213363391578010288128",
+        "ulp_error_decimal": "0.6008140000000000",
+        "value": "-12.710936"
+      },
+      {
+        "beta": "beta_g1",
+        "exact": "23330102632883488737813531416443424181950866857977/58460065493236116728147393308651320786237301719040",
+        "loop": 1,
+        "model": "SM-2",
+        "ulp_error": "4396977171822472608280999544561657/3245185536584267267831560205762560",
+        "ulp_error_decimal": "1.354923200000000",
+        "value": "0.39907759999999998"
+      },
+      {
+        "beta": "beta_g1",
+        "exact": "507954917835773178617717772059288302324429115956342017887419069007540786067638441436349133/397858589127829313724305798517456672080364920637878173952371181514527597610026700426444800",
+        "loop": 2,
+        "model": "SM-2",
+        "ulp_error": "2901376668627694130169617664127527602177798478842206316012279655471088333/88342353238919216479164875037145925791374194843780947906080310064630988800",
+        "ulp_error_decimal": "0.03284241999735969",
+        "value": "1.2767222619204801"
+      },
+      {
+        "beta": "beta_g2",
+        "exact": "-1270988809314664307640643140735944455676879437125/1461501637330902918203684832716283019655932542976",
+        "loop": 1,
+        "model": "SM-2",
+        "ulp_error": "120301732162459278957462228303173/162259276829213363391578010288128",
+        "ulp_error_decimal": "0.7414166666666667",
+        "value": "-0.86964583333333334"
+      },
+      {
+        "beta": "beta_g2",
+        "exact": "10260658491989526958148191316354121741710843562453050284958674756340500709204924034730275/1989292945639146568621528992587283360401824603189390869761855907572637988050133502132224",
+        "loop": 2,
+        "model": "SM-2",
+        "ulp_error": "347200330522388571813213957988281184889089859316356135742374278118263075/1766847064778384329583297500742918515827483896875618958121606201292619776",
+        "ulp_error_decimal": "0.1965084230795821",
+        "value": "5.1579424309941668"
+      },
+      {
+        "beta": "beta_g3",
+        "exact": "-1161065861000519787394154150282344315112050800875/91343852333181432387730302044767688728495783936",
+        "loop": 1,
+        "model": "SM-2",
+        "ulp_error": "97487645148866996051243547346709/162259276829213363391578010288128",
+        "ulp_error_decimal": "0.6008140000000000",
+        "value": "-12.710936"
+      },
+      {
+        "beta": "beta_g3",
+        "exact": "-2142811929134223202927259214099548771998619383879853707958560990463738759109603259675/30354201441027016733116592294117482916287606860189680019559568902170379456331382784",
+        "loop": 2,
+        "model": "SM-2",
+        "ulp_error": "100976207924851185966111618538431605565152244934182351229203478186725/431359146674410236714672241392314090778194310760649159697657763987456",
+        "ulp_error_decimal": "0.2340884821924687",
+        "value": "-70.593585975151996"
+      },
+      {
+        "beta": "beta_g1",
+        "exact": "23330102632883488737813531416443424181950866857977/58460065493236116728147393308651320786237301719040",
+        "loop": 1,
+        "model": "FSG_SM3RHN-2",
+        "ulp_error": "4396977171822472608280999544561657/3245185536584267267831560205762560",
+        "ulp_error_decimal": "1.354923200000000",
+        "value": "0.39907759999999998"
+      },
+      {
+        "beta": "beta_g1",
+        "exact": "507286720696296112185789319745154694334007500359221179296208745147867834969965861200204493/397858589127829313724305798517456672080364920637878173952371181514527597610026700426444800",
+        "loop": 2,
+        "model": "FSG_SM3RHN-2",
+        "ulp_error": "11162759260168579211336406692612775511262595773395888080179565983202022093/88342353238919216479164875037145925791374194843780947906080310064630988800",
+        "ulp_error_decimal": "0.1263579568678597",
+        "value": "1.2750427779084801"
+      },
+      {
+        "beta": "beta_g2",
+        "exact": "-1270988809314664307640643140735944455676879437125/1461501637330902918203684832716283019655932542976",
+        "loop": 1,
+        "model": "FSG_SM3RHN-2",
+        "ulp_error": "120301732162459278957462228303173/162259276829213363391578010288128",
+        "ulp_error_decimal": "0.7414166666666667",
+        "value": "-0.86964583333333334"
+      },
+      {
+        "beta": "beta_g2",
+        "exact": "10244947994380823655177205264705074883855539545685945056768935822104426846229903748266275/1989292945639146568621528992587283360401824603189390869761855907572637988050133502132224",
+        "loop": 2,
+        "model": "FSG_SM3RHN-2",
+        "ulp_error": "49688368801904908207841146626777802689639144180887676402159029573224157/1766847064778384329583297500742918515827483896875618958121606201292619776",
+        "ulp_error_decimal": "0.02812262011377726",
+        "value": "5.150044902556667"
+      },
+      {
+        "beta": "beta_g3",
+        "exact": "-1161065861000519787394154150282344315112050800875/91343852333181432387730302044767688728495783936",
+        "loop": 1,
+        "model": "FSG_SM3RHN-2",
+        "ulp_error": "97487645148866996051243547346709/162259276829213363391578010288128",
+        "ulp_error_decimal": "0.6008140000000000",
+        "value": "-12.710936"
+      },
+      {
+        "beta": "beta_g3",
+        "exact": "-2142811929134223202927259214099548771998619383879853707958560990463738759109603259675/30354201441027016733116592294117482916287606860189680019559568902170379456331382784",
+        "loop": 2,
+        "model": "FSG_SM3RHN-2",
+        "ulp_error": "100976207924851185966111618538431605565152244934182351229203478186725/431359146674410236714672241392314090778194310760649159697657763987456",
+        "ulp_error_decimal": "0.2340884821924687",
+        "value": "-70.593585975151996"
+      }
+    ]
+  },
+  "generated": {
+    "FSG_SM3RHN-2_RGEs.py": "04b6b0101550e6bcaa4d322d1481061208d447170218cbc54bb7967f687e4cb1",
+    "SM-1_RGEs.py": "70f309b758ac12c8afae105f2880b5983b8599f1f868cdbf4c3bb240693be365",
+    "SM-2_RGEs.py": "a6d5e938f714fb9c628544e63b7c106918a96b6324861701c9638f19af767568"
+  },
+  "input_fingerprints": {
+    "report": "4980238feba7a1c12d96a0aa6d0e9cfd59761fb2d94135904598bf543e78abf6"
+  },
+  "numpy": "2.3.5",
+  "status": "PASS",
+  "sympy": "1.14.0",
+  "tests": {
+    "FLRW G00": true,
+    "FLRW GHY cancels endpoint primitive": true,
+    "FLRW Ricci symmetry": true,
+    "FLRW compatibility": true,
+    "FLRW contracted Bianchi component 0": true,
+    "FLRW contracted Bianchi component 1": true,
+    "FLRW contracted Bianchi component 2": true,
+    "FLRW contracted Bianchi component 3": true,
+    "FLRW curvature first pair skew": true,
+    "FLRW curvature last pair skew": true,
+    "FLRW curvature pair interchange": true,
+    "FLRW determinant": true,
+    "FLRW differential Bianchi all components": true,
+    "FLRW exact EH boundary decomposition": true,
+    "FLRW first Bianchi": true,
+    "FLRW lapse variation": true,
+    "FLRW lapse versus Einstein equation": true,
+    "FLRW metric inverse": true,
+    "FLRW scalar curvature": true,
+    "FLRW torsion free": true,
+    "FSG_SM3RHN-2 beta_g1 loop 1 binary64 < 3 ULP": true,
+    "FSG_SM3RHN-2 beta_g1 loop 1 exact coefficient": true,
+    "FSG_SM3RHN-2 beta_g1 loop 2 binary64 < 3 ULP": true,
+    "FSG_SM3RHN-2 beta_g1 loop 2 exact coefficient": true,
+    "FSG_SM3RHN-2 beta_g2 loop 1 binary64 < 3 ULP": true,
+    "FSG_SM3RHN-2 beta_g2 loop 1 exact coefficient": true,
+    "FSG_SM3RHN-2 beta_g2 loop 2 binary64 < 3 ULP": true,
+    "FSG_SM3RHN-2 beta_g2 loop 2 exact coefficient": true,
+    "FSG_SM3RHN-2 beta_g3 loop 1 binary64 < 3 ULP": true,
+    "FSG_SM3RHN-2 beta_g3 loop 1 exact coefficient": true,
+    "FSG_SM3RHN-2 beta_g3 loop 2 binary64 < 3 ULP": true,
+    "FSG_SM3RHN-2 beta_g3 loop 2 exact coefficient": true,
+    "RHN g1 exact trace shift": true,
+    "RHN g2 exact trace shift": true,
+    "RHN g3 trace shift": true,
+    "SM-1 beta_g1 loop 1 binary64 < 3 ULP": true,
+    "SM-1 beta_g1 loop 1 exact coefficient": true,
+    "SM-1 beta_g2 loop 1 binary64 < 3 ULP": true,
+    "SM-1 beta_g2 loop 1 exact coefficient": true,
+    "SM-1 beta_g3 loop 1 binary64 < 3 ULP": true,
+    "SM-1 beta_g3 loop 1 exact coefficient": true,
+    "SM-2 beta_g1 loop 1 binary64 < 3 ULP": true,
+    "SM-2 beta_g1 loop 1 exact coefficient": true,
+    "SM-2 beta_g1 loop 2 binary64 < 3 ULP": true,
+    "SM-2 beta_g1 loop 2 exact coefficient": true,
+    "SM-2 beta_g2 loop 1 binary64 < 3 ULP": true,
+    "SM-2 beta_g2 loop 1 exact coefficient": true,
+    "SM-2 beta_g2 loop 2 binary64 < 3 ULP": true,
+    "SM-2 beta_g2 loop 2 exact coefficient": true,
+    "SM-2 beta_g3 loop 1 binary64 < 3 ULP": true,
+    "SM-2 beta_g3 loop 1 exact coefficient": true,
+    "SM-2 beta_g3 loop 2 binary64 < 3 ULP": true,
+    "SM-2 beta_g3 loop 2 exact coefficient": true,
+    "chart Christoffel inhomogeneous transformation": true,
+    "chart Ricci flat": true,
+    "chart Riemann flat": true,
+    "chart determinant": true,
+    "chart metric inverse": true,
+    "chart nonzero connection witness": true,
+    "chart scalar flat": true,
+    "neutrino trace positive synthetic": true,
+    "unequal positive causal speeds": true
+  }
+}

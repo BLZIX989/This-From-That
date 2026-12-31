@@ -2,7 +2,11 @@
 
 December 2026. Research checkpoints, not a completed theory of fundamental physics.
 
-## Current checkpoint — Einstein–Yang–Mills Gauss and deformation algebra
+## Current checkpoint — Reconciled geometric and action foundations (REV.50–58)
+
+The previously interrupted geometric research has been independently rebuilt against main commit `51b32a8a64c42eb621f1e7e7dea3d46cc7a28211`, preserving merged PRs 36–37 and the later causal-geometry manuscripts. [REV.50–58](geometric-action-rebuild.md) reconstruct nondegenerate duality and chart transitions, local curvature and Bianchi, contraction, actual density and measurable action derivatives, a nontrivial FLRW EH/GHY boundary and lapse witness, and fresh PyR@TE generation. [Verification](verification-geometry-rebuild.md) distinguishes recovered byte-identical SM output from new proofs and computations; no unrecovered results are counted. 23 new kernel reports and 62 exact/computational checks locally passed, bringing cumulative totals to **58 canonical results + 11 P1 supplemental results, 397 checks, 131 Lean declarations**. The [48-page running LaTeX manuscript](../../manuscripts/reverse-reconstruction/TFT_REV_001_058_P1_ADM_YM_Working_Proofs.pdf), [source](../../manuscripts/reverse-reconstruction/TFT_REV_001_058_P1_ADM_YM_Working_Proofs.tex), [formal module](../../formal/lean-4.19/rev-geometry-rebuild/GeometryRebuild.lean), [fresh reference numerical exports](../../computational/rev-geometry-rebuild/) and [SHA-256 ledger](SHA256SUMS) preserve the earlier results. Phase I remains open; global bundle, chiral/spin fields, complete EH/GHY and ADM functional kernel theorems remain explicit obligations. Neither a new microscopic mechanism nor a GCI milestone is asserted.
+
+## Previous checkpoint — Einstein–Yang–Mills Gauss and deformation algebra
 
 [P1-YM.01–06](yang-mills-adm.md) derive the classical coupled Gauss and deformation algebra, stress backreaction and regional flux differentiability. 103 exact checks and 12 kernel-verified declarations are added, with nonzero off-shell Gauss corrections. The [41-page cumulative manuscript](../../manuscripts/reverse-reconstruction/TFT_REV_001_049_P1_ADM_YM_Working_Proofs.pdf) and [verification](verification-p1-ym.md) preserve the earlier results. The reference action is not derived microscopically; Phase I remains open.
 
