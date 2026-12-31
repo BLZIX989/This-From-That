@@ -165,3 +165,6 @@ computational/invariant-governance/results.json,repository-root,computational/in
 computational/rev-001/certificate.py,repository-root,computational/rev-001/certificate.py,2f31034c4096df919885f7ef015c0a473196413fe51e837ada2cc9e5ce6fc16f
 computational/rev-001/results.json,repository-root,computational/rev-001/results.json,49f86a70712f8280d51dc76cf27d277ce663a492e7c442ffc1648549db7445db
 computational/rev-001/verification.log,repository-root,computational/rev-001/verification.log,7965ca24cd44d97265cc3d64b1431ea7bde2c72fc642472522bc12d3c4b4ea50
+computational/rev-002/certificate.py,repository-root,computational/rev-002/certificate.py,47f27e16c8e7d965bf032700e46cfad1b1443b88189c0da90896673f994cc67d
+computational/rev-002/results.json,repository-root,computational/rev-002/results.json,fb79f5f1b6a9e001ed081e672a00c1c6eda319ecf7a4e976d557fc3e69eefb20
+computational/rev-002/verification.log,repository-root,computational/rev-002/verification.log,af4ac1ecc28bc8d3e5d4bd9bf225041cefbcf061d84425510fcbb2703548d9b1

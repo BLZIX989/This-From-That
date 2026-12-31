@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 31, 2026 · **Status:** Active research · **Current frontier:** TFT-UG-001 / TFT-REV-001 — reverse-first invariant governance from established GR + SM, meeting original LSR–RTR spectral responses; SEL-001 / BRIDGE-014 and GAUGE-003C remain forward dependencies. See the [current frontier](docs/current-frontier.md).
+**Author:** Keith Blaze · **Proof checkpoint:** December 31, 2026 · **Status:** Active research · **Current frontier:** TFT-UG-001 / TFT-REV-002 — reverse-first invariant governance from established GR + SM, meeting original LSR–RTR spectral responses; SEL-001 / BRIDGE-014 and GAUGE-003C remain forward dependencies. See the [current frontier](docs/current-frontier.md).
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -16,7 +16,8 @@
 
 | Resource | What it contains |
 | --- | --- |
-| [REV-001 — established physics and reverse reconstruction](docs/reverse-reconstruction/README.md) | Reference gauge quotients, physical inputs, spectral meeting point and open microscopic tests |
+| [REV-002 — full chiral and stress vertices](docs/reverse-reconstruction/chiral-stress-vertices.md) | Conditional hypercharge reconstruction, central kernel, chiral and stress insertions, 45 exact checks and 18 verified Lean declarations |
+| [Established physics reconstruction](docs/reverse-reconstruction/README.md) | REV-001–002 reference derivations, physical input/proof registers, dependency roadmap, spectral and higher-response matching gates |
 | [New reverse-first baseline: TFT-UG-001](docs/invariant-governance/README.md) | Four levels of invariant governance, reverse GR + SM benchmarks, explicit spectral meeting point, Lean and migration registers |
 | [Universal Metric Correspondence](manuscripts/gravity-cosmology/TFT_Universal_Metric_Correspondence.pdf) | Relative common-cone matching theorem and obstruction; conditional |
 | [LSR–RTR consolidated](manuscripts/gravity-cosmology/TFT_LSR_RTR_Consolidated.pdf) | Exact finite identities and conditional spectral bridge |

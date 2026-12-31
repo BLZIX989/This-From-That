@@ -1,5 +1,9 @@
 # Formal verification
 
+## Reverse reconstruction branch extension — TFT-REV-002
+
+The branch adds [REV-001](lean-4.19/rev-001/ReferenceKernels.lean) (10 reports, [archived compiler output](logs/rev-001-reference-kernels.log)) and [REV-002](lean-4.19/rev-002/ChiralStress.lean) (18 reports, [archived compiler output](logs/rev-002-chiral-stress.log)) to the inherited baseline. The latter was locally checked with the pinned Lean 4.19.0/Mathlib revision, and the finite Z₆ center theorem is axiom-free. The other reports use only permitted foundational axioms. No source bytes of older modules are changed. Both are registered as archived-check; the repository verification script automatically selects them on fresh CI. These are scoped algebraic reference theorems, including actual four-component scalar stress and improvement contractions, not full SM/GR quantum or continuum proofs. Counts below describe the previous UG baseline rather than these additional versions.
+
 ## Current checkpoint — TFT-UG-001 (December 31, 2026)
 
 The current manifest has **40 distinct source-file versions**, of which **35** are selected for the pinned Lean 4.19 fresh verification target. Four separate companion files and the unchanged old constructive-exchange draft are excluded; its corrected version is included. Counts concern source versions and explicit axiom reports, not unique physical laws.

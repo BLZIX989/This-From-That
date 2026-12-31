@@ -1,0 +1,125 @@
+{
+  "assertions": 45,
+  "central_kernel": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      1,
+      0,
+      4
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      5
+    ]
+  ],
+  "central_subgroups": [
+    [
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  ],
+  "checkpoint": "TFT-REV-002",
+  "checks": {
+    "REV.10 SU2 doublet parity": true,
+    "REV.10 SU2 squared U1": true,
+    "REV.10 SU3 cubic": true,
+    "REV.10 SU3 squared U1": true,
+    "REV.10 U1 cubic": true,
+    "REV.10 Weyl components": true,
+    "REV.10 Yukawa charge sums": true,
+    "REV.10 mixed gravitational": true,
+    "REV.11 minimal conditional uniqueness": true,
+    "REV.11 no Yukawa zero-quark branch": true,
+    "REV.12 Majorana neutrality": true,
+    "REV.12 independent Y and B-L basis": true,
+    "REV.12 sterile SU3 mixed": true,
+    "REV.12 sterile cubic": true,
+    "REV.12 sterile gravity": true,
+    "REV.12 sterile solution": true,
+    "REV.13 center kernel exhaustive": true,
+    "REV.13 subgroup alternatives": true,
+    "REV.14 SU2 Hermitian traceless": true,
+    "REV.14 SU2 Lie closure": true,
+    "REV.14 SU2 normalization": true,
+    "REV.14 SU3 Hermitian traceless": true,
+    "REV.14 SU3 Lie closure": true,
+    "REV.14 SU3 normalization": true,
+    "REV.14 Yang Mills cubic quartic": true,
+    "REV.14 Yang Mills curvature": true,
+    "REV.14 antifundamental representation": true,
+    "REV.14 gauge covariance infinitesimal": true,
+    "REV.14 scalar covariant derivative action": true,
+    "REV.14 scalar seagull Hessian": true,
+    "REV.15 charged vertex": true,
+    "REV.15 electric charges and vectorlike photon": true,
+    "REV.15 neutral vertex": true,
+    "REV.16 scalar current Ward": true,
+    "REV.17 scalar diagonal shell": true,
+    "REV.17 scalar stress Ward": true,
+    "REV.18 Clifford convention": true,
+    "REV.18 chirality projectors": true,
+    "REV.18 electromagnetic Ward": true,
+    "REV.18 fermion inverse square": true,
+    "REV.18 fermion stress contraction": true,
+    "REV.19 gauge stress Ward": true,
+    "REV.19 gauge stress trace": true,
+    "REV.20 improvement Ward": true,
+    "REV.20 improvement nonunique": true
+  },
+  "electric_charges": {
+    "dL": "-1/3",
+    "dR": "-1/3",
+    "eL": "-1",
+    "eR": "-1",
+    "nuL": "0",
+    "uL": "2/3",
+    "uR": "2/3"
+  },
+  "integer_hypercharges": {
+    "H": 3,
+    "L": -3,
+    "Q": 1,
+    "dc": 2,
+    "ec": 6,
+    "uc": -4
+  },
+  "minimal_family_weyl_components": 15,
+  "scope": "fixed reference representations; classical/tree-level vertices and anomaly coefficients; no microscopic identification",
+  "sympy": "1.14.0"
+}

@@ -123,3 +123,6 @@ jobs:
 
       - name: Replay REV-001 exact reference kernel certificate
         run: python computational/rev-001/certificate.py --check computational/rev-001/results.json
+
+      - name: Replay REV-002 exact chiral and stress vertex certificate
+        run: python computational/rev-002/certificate.py --check computational/rev-002/results.json

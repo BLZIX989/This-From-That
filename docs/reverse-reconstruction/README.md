@@ -1,6 +1,25 @@
-# TFT-REV-001 — Established Physical Foundations and Reverse Reconstruction
+# TFT-REV — Established Physical Foundations and Reverse Reconstruction
 
-December 2026. Research checkpoint, not a completed theory of fundamental physics.
+December 2026. Research checkpoints, not a completed theory of fundamental physics.
+
+## Current checkpoint — TFT-REV-002
+
+[Full chiral and stress vertices](chiral-stress-vertices.md) (REV.10–20) continues REV-001 on the same dedicated research branch. The [foundation roadmap](foundation-roadmap.md) records the dependency and acceptance gates of the complete reverse program. The minimal one-family hypercharge line follows from the specified Yukawa types and mixed anomalies; adding a sterile conjugate neutrino changes the solution space. Exact finite central phases yield the Z₆ kernel; local data do not select a global quotient. Independent classical/tree-level current and metric-source vertices give Ward contractions for scalar, Dirac and gauge fields. A conserved improvement yields different stress insertions with the same flat propagation and Ward identity, so a microscopic metric source must be reconstructed independently.
+
+**Verification:** 45 exact SymPy 1.14.0 checks, replayed against the saved [certificate](../../computational/rev-002/results.json), and 18 Lean 4.19.0 declarations locally kernel-checked with Mathlib revision `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The [source](../../formal/lean-4.19/rev-002/ChiralStress.lean) and [actual compiler dependency reports](../../formal/logs/rev-002-chiral-stress.log) are registered; only allowed foundational axioms occur. The source manifest adds one archived-check version; GitHub Actions is extended for fresh replay, which is not presumed successful before observation. The unchanged REV-001 source and script were separately replayed locally (10 reports and 24 checks). [Proof register](proof-register.csv), [inputs](physical-inputs.csv), and [reconciliation](reconciliation.md) record scope and provenance. No new GCI milestone, physical coupling, continuum derivation or measured effect is asserted.
+
+Replay:
+```sh
+python computational/rev-002/certificate.py --check computational/rev-002/results.json
+cd formal/lean-4.19
+lake env lean rev-002/ChiralStress.lean
+```
+
+The next dependencies are electroweak scalar/flavor dynamics and independent nonlinear metric variation, with quantum consistency and continuum limits still open.
+
+---
+
+## TFT-REV-001 baseline
 
 ## Starting authority
 
