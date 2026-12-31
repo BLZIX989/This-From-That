@@ -15,7 +15,7 @@ theorem determinant_variation_two (a b c d u v w z : ℝ) :
     (a+u)*(d+z)-(b+v)*(c+w)-(a*d-b*c) =
       (u*d+a*z-v*c-b*w)+(u*z-v*w) := by ring
 
-def loweredGamma (a b c : ℝ) := (a+b-c)/2
+noncomputable def loweredGamma (a b c : ℝ) := (a+b-c)/2
 
 theorem torsion_free (a b c : ℝ) : loweredGamma a b c=loweredGamma b a c := by
   unfold loweredGamma
