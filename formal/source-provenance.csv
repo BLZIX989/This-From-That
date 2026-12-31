@@ -61,3 +61,4 @@ formal/lean-4.19/rev-phase1/FunctionalGeometry.lean,repository-root,formal/lean-
 formal/lean-4.19/rev-p1-adm/MatterConstraints.lean,repository-root,formal/lean-4.19/rev-p1-adm/MatterConstraints.lean,d0c67f189833932186b03a43bf0f8bd665a24157e80a10e2d51c480e3e9cf120
 formal/lean-4.19/rev-p1-ym/YangMillsConstraints.lean,repository-root,formal/lean-4.19/rev-p1-ym/YangMillsConstraints.lean,e87018497bc7eeea4421887e5a9941cbb7993b3d528764b7a7fac0251ff5125b
 formal/lean-4.19/rev-p1-chiral/ChiralConstraints.lean,repository-root,formal/lean-4.19/rev-p1-chiral/ChiralConstraints.lean,512d471db2c0f5c73c3721638624b4a93cc4e9ad22c43c59d4804be18627b7dc
+formal/lean-4.19/rtr-ew-001/CollectiveScalar.lean,repository-root,formal/lean-4.19/rtr-ew-001/CollectiveScalar.lean,901a325f7630adc5984d0d122da32ba952e85a96e93cf934c870e5a7a3f0b9cc

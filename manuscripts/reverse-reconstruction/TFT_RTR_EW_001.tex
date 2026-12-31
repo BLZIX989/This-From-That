@@ -1,0 +1,107 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,hyperref}
+setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newcommand{\dd}{\mathrm d}
+\title{This From That\\TFT-RTR-EW-001: Collective Spectral Instability and Electroweak Scalar Reconstruction}
+\author{Keith Blaze --- working proof supplement}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This checkpoint derives conditional collective instability, radial vertex ratios and a local canonical interface to the coupled gravity--gauge--fermion system. It preserves the exact convex response of RTR-001 and the independent electroweak reference of REV-003. No microscopic interaction, scalar representation, physical parameter or new GCI milestone is selected.
+\end{abstract}
+\section{Inputs and convexity barrier (EW.01)}
+The previous repository documents are RTR-001 (Relational Quantum Backreaction), COSMO-028 (collective phase space, including the finite two-cell witness), BRIDGE-004 (scalar alignment, not a canonical scalar source), REV.21--30 (electroweak reference), and P1-CH.01--06 (chiral canonical constraints). None is overwritten. Denote the source matrix element by $g>0$, not the gauge coupling, and an isolated gap by $\Delta>0$. Natural units are used except where stated. The effective field and source normalization are independent of physical spacetime volume and units until a source map and continuum limit are established.
+
+For $H(J)=\left(\begin{smallmatrix}0&-gJ\\-gJ&\Delta\end{smallmatrix}\right)$ the ground-state energy is $E=(\Delta-\sqrt{\Delta^2+4g^2J^2})/2$. The induced field $\phi=-E'(J)$ is strictly increasing; inversion yields
+\begin{equation}
+J=\frac{\Delta\phi}{2g^2\sqrt{1-\phi^2/g^2}},\qquad
+\Gamma=E+J\phi=\frac{\Delta}{2}(1-\sqrt{1-\phi^2/g^2}).
+\end{equation}
+Let $k_0=\Delta/(2g^2)$ and $s_\phi=\sqrt{1-\phi^2/g^2}$. Direct differentiation gives
+\begin{equation}
+\Gamma''=k_0s_\phi^{-3},\quad \chi=k_0^{-1}s_\phi^3,\quad
+\Gamma''\chi=1.
+\end{equation}
+By the binomial series $1-\sqrt{1-4t}=2\sum_{n\ge1}C_{n-1}t^n$,
+\begin{equation}
+a_{2n}=\frac{\Delta C_{n-1}}{4^ng^{2n}},\qquad
+a_{2n}=C_{n-1}a_4^{n-1}/a_2^{n-2}.
+\end{equation}
+The series converges for $|\phi|<g$ and converges at the endpoints, though its derivative diverges there. The bound is on polarization amplitude, not ultraviolet momentum. More generally $E_0(J)=\inf_{\|u\|=1}\langle u,(H-JO)u\rangle$ is the pointwise infimum of affine functions and therefore concave. Its Legendre--Fenchel transform $\sup_J(E_0(J)+J\phi)$ is a supremum of affine functions, hence convex, even in the absence of a differentiable inverse. An exact equilibrium transform cannot possess a negative Hessian. Linear susceptibility determines only the quadratic coefficient.
+
+\section{Collective instability and extraction (EW.02)}
+On a specified finite tensor product of two-state channels, choose product trial vectors $u(\boldsymbol\phi)=\bigotimes_i u_i(\phi_i)$ with $u_i=(\sqrt{(1+s_i)/2},\,\phi_i/(g_i\sqrt{2(1+s_i)}))$, $s_i=\sqrt{1-\phi_i^2/g_i^2}$. These are normalized and $\langle g_i\sigma_x\rangle=\phi_i$, $\langle \Delta_i |1\rangle\langle 1|\rangle=\Gamma_i$. If the independently specified projected interaction is $-\sum_{i<j}K_{ij}O_iO_j$, $K$ real symmetric with zero diagonal, its product-state expectation is $-\frac12\phi^TK\phi$. This is a variational upper bound, not the exact Legendre transform of the coupled system. For an actual microscopic projected interaction $W$, without adding terms, calculate
+\begin{equation}
+K_{ij}^{\rm eff}=-\partial_i\partial_j\langle u(\boldsymbol\phi),W u(\boldsymbol\phi)\rangle\big|_0.
+\end{equation}
+All overlap, projection and local Hilbert-factor hypotheses must be checked; residual higher derivatives need not vanish. In any normalized smooth chart, $\partial_i\partial_j\langle u,Wu\rangle=2\operatorname{Re}(\langle \partial_i u,W\partial_j u\rangle+\langle u,W\partial_{ij}u\rangle)$ for fixed self-adjoint $W$. Linear terms must vanish at a stationary reference before using a Hessian test. No value of this kernel is assumed for TFT.
+
+For the exact product benchmark $F=\sum_i\Gamma_i-\phi^TK\phi/2$, the Hessian at the origin is $D-K$, $D=\operatorname{diag}(k_{0,i})$. Set $u=D^{1/2}\phi$. Then $\phi^T(D-K)\phi=u^T(1-D^{-1/2}KD^{-1/2})u$. By the real symmetric spectral theorem there is a negative direction if and only if
+\begin{equation}
+\boxed{\lambda_{\max}(D^{-1/2}KD^{-1/2})>1.}
+\end{equation}
+If a computed remainder in the Hessian is $R$ with $\|D^{-1/2}RD^{-1/2}\|\le\epsilon$, a sufficient robust instability criterion is $\lambda_{\max}>1+\epsilon$; $\lambda_{\max}<1-\epsilon$ certifies positive Hessian. This follows by the Rayleigh quotient and is not a bound on the actual TFT remainder. A negative direction in a restricted energy does not certify a continuum vacuum, particle pole or gauge symmetry breaking.
+
+\section{Broken radial branch and obstruction (EW.03)}
+For the conditional isotropic radial energy $F(\rho)=\Gamma(\rho)-K\rho^2/2$, let $r=K/k_0$. This is a new benchmark assumption, not an interaction inserted into the microscopic Hamiltonian. Since $F'=\rho k_0(s_\rho^{-1}-r)$, $r\le1$ gives the unique minimum at zero; $r=1$ leaves strictly positive quartic stiffness. If $r>1$, the radial minimum lies at
+\begin{equation}
+v_0^2=g^2(1-r^{-2}),\qquad F(v_0)-F(0)=-\frac{\Delta(r-1)^2}{4r}.
+\end{equation}
+The sign change of $F'$ proves global radial minimality on the closed interval $[0,g]$. Differentiating successively gives
+\begin{align}
+F''(v_0)&=k_0(r^3-r)=k_0 r^3v_0^2/g^2,\\
+F'''(v_0)&=3k_0 v_0 r^5/g^2,\\
+F''''(v_0)&=3k_0 r^5(5r^2-4)/g^2 .
+\end{align}
+For four real components, $\rho=\sqrt{\phi\cdot\phi}$, the Hessian at a nonzero stationary point is $F''(v_0)nn^T$, $n=\phi/v_0$; the other three directions are tangent to the sphere. An isotropic kinetic normalization $Z>0$ gives canonical radial coordinate $h=\sqrt Z(\rho-v_0)$, $v=\sqrt Z v_0$, $m_h^2=F''/Z$, $\lambda_3=F'''/Z^{3/2}$, $\lambda_4=F''''/Z^2$. Thus
+\begin{equation}
+\boxed{\frac{v\lambda_3}{3m_h^2}=r^2,\qquad
+\frac{v^2\lambda_4}{3m_h^2}=r^2(5r^2-4).}
+\end{equation}
+The tree-level single-doublet REV.22 polynomial target makes both ratios equal to one. For every $r>1$ both are strictly greater than one: writing $r^2=t>1$, $t(5t-4)-1=(t-1)(5t+1)>0$. Thus the saturated benchmark with a negative quadratic term alone cannot exactly reproduce the reference tree-level radial vertices at a finite nonzero vacuum and constant canonical kinetic normalization. In the limit $r\downarrow1$ both ratios approach one while $v_0\to0$ and $F''\to0$ at fixed microscopic parameters. This is a conditional obstruction, not a prediction about measured scattering or exclusion of more general effective field redefinitions, derivative operators, loops or additional derived collective terms.
+
+\section{Dynamical normalization and electroweak interface (EW.04)}
+For the isolated transition with positive gap, the linear response in the gap has $\chi(\omega)=2g^2\Delta/(\Delta^2-\omega^2)$ in natural units. This follows from adding the two resolvent denominators $g^2[(\Delta-\omega)^{-1}+(\Delta+\omega)^{-1}]$. Its inverse is $k_0-I_0\omega^2$ with $I_0=1/(2g^2\Delta)$ (restore $\hbar^2$ in the coefficient of angular frequency squared). Spatial stiffness is independent; no relativistic speed follows. The isolated two-state chart is not a derivation of the broken-branch $Z$.
+
+An isotropic four-channel scalar is insufficient to establish $H\sim(\mathbf1,\mathbf2)_{1/2}$. If an independently constructed source intertwiner yields this representation and canonically normalized covariant kinetic term, $H=(\phi_1+i\phi_2,\phi_3+i\phi_4)^T/\sqrt2$ has $H^\dagger H=\rho^2/2$ and nonzero vacuum stabilizer generated by $T_3+Y$ in a chosen gauge. The gauge-boson reference matrix is $v^2/4$ times $\operatorname{diag}(g_2^2,g_2^2)$ and the neutral block $(g_2,-g_Y)^T(g_2,-g_Y)$. Its rank is three when $v,g_2,g_Y$ are positive. The physical global quotient is not fixed. Local gauge redundancy is not literally spontaneously broken in gauge-invariant observables; the fixed-gauge condensate is a reference coordinate, not a physical order parameter on its own. Chiral matter matching requires $\delta^3\Gamma_{\rm micro}/(\delta H\delta\bar\psi_L\delta\psi_R)$ and the conjugate doublet for up-type couplings, with independently derived source maps. No such vertices are computed here.
+
+\section{Local canonical interface (EW.05)}
+Continue P1-CH using its mostly-plus signature and opposite Clifford convention. Choose torsion-free reference gravity, time gauge and supported variations. On a local split triad chart assume the previous odd reduction, with half-density spinors $\chi$ and $\bar\chi$. Decompose an oriented triad as $e=R b(h)$ with $R\in SO(3)$ and a smooth local section $b$ of the metric-to-triad map, and write $\chi=S(R)\xi$, $\bar\chi=\bar\xi S(R)^{-1}$ using a local spin lift. Then
+\begin{align}
+\delta e &= R(\delta b+R^{-1}\delta R\,b),\\
+\frac i2(\bar\chi\delta\chi-\delta\bar\chi\,\chi)
+&=\frac i2(\bar\xi\delta\xi-\delta\bar\xi\,\xi)
++i\bar\xi S^{-1}\delta S\,\xi .
+\end{align}
+Contracting the first with the triad momentum, the coefficient of $R^{-1}\delta R$ is the total rotation moment map (geometric plus spin). On its zero level the canonical one-form descends locally to the metric section with its induced conjugate momentum and the dressed odd variables. This is the cotangent-plus-spin reduction of an assumed split chart, not a proof that the unreduced Einstein--Cartan or torsion-free tetrad action induces that split chart. Boost reduction and possible rotational velocity shifts in the gravitational momentum still require a full variational derivation.
+
+For a reference real effective multiplet $\varphi$ with constant positive $Z$ and potential $F$, induced metric $h_{ij}$, $s=\sqrt{\det h}$, lapse $N$ and shift $X^i$, the scalar density is
+\[
+L=N s\left[\tfrac Z2 ((\dot\varphi-X^iD_i\varphi)/N)^2
+-\tfrac Z2 h^{ij}D_i\varphi\cdot D_j\varphi-F\right],
+\]
+with temporal connection term also subtracted from $\dot\varphi$ in a charged representation. Then $p=sZ D_n\varphi$. Substituting the velocity into $p\dot\varphi-L$ gives the normal density and spatial generator
+\begin{equation}
+\boxed{\mathcal H_\varphi=\frac{p\cdot p}{2sZ}+s(\tfrac Z2 h^{ij}D_i\varphi\cdot D_j\varphi+F),\qquad
+\mathcal D_i^\varphi=p\cdot D_i\varphi.}
+\end{equation}
+The temporal connection contributes the scalar moment map with the sign fixed by the covariant-velocity convention. The same lapse derivative yields the normal stress projection $T_{nn}=\mathcal H_\varphi/s$. In the reference local canonical chart, the torsion-free symmetrized Dirac spatial density in half-density variables is
+\[
+\mathcal H_f=-\tfrac i2\bar\xi\alpha^i\overleftrightarrow{\nabla}_i\xi
++m\bar\xi\beta\xi,
+\]
+where $\alpha^i=\gamma^0\gamma^a b_a{}^i$, $\beta=\gamma^0$, and the derivative includes intrinsic spin and gauge connections and the density connection. A chiral mass must instead come from a gauge-invariant Yukawa pairing. The symmetric extrinsic curvature contracts to zero with the totally antisymmetric spin-current tensor of P1-CH.05; time rotation coupling is retained in the rotation generator. For the conditional reduced chart the normal target is
+\[
+\mathcal H_\perp^{\rm ref}=\mathcal H_{\rm ADM}+\mathcal H_{\rm YM}+\mathcal H_f+
+\mathcal H_\varphi+\mathcal H_{\rm Yukawa}.
+\]
+Here the mass term is counted only once, not in both $\mathcal H_f$ and $\mathcal H_{\rm Yukawa}$. The ADM and Yang--Mills terms retain REV.37--40 and P1-YM conventions. This is not a derivation of the full graded functional constraint algebra: differentiation through the induced spin connection, complete primary/secondary and boost constraints, torsion choice, boundary terms and field-dependent brackets remain open. The reference scalar potential is not added to TFT.
+
+\section{Acceptance and evidence (EW.06)}
+The benchmark mathematical conclusions are conditional. The decisive next calculation is to construct the actual scalar probes and projected chart of the unchanged TFT Hamiltonian, evaluate the constrained Hessian and its errors, check the gauge intertwiner and continuum isolation, and determine whether the radial obstruction survives additional derived terms. Both the absence and presence of a negative direction are admissible outcomes. There is no numerical fit or identification of $g$ with a gauge coupling.
+
+The accompanying SymPy 1.14.0 certificate replays 40 exact identities including all components of the radial Hessian, eight Taylor coefficients and the normal Legendre transform. The Lean module states local real algebra kernels only; it does not formalize the square-root differentiation, global graded algebra or the spectral theorem. Kernel status is tracked by the repository's manifest and CI rather than assumed from source availability. Phase I and all physical identification gates remain open.
+\end{document}
