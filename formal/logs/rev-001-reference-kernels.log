@@ -1,0 +1,24 @@
+rev-001/ReferenceKernels.lean:50:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+rev-001/ReferenceKernels.lean:60:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+rev-001/ReferenceKernels.lean:64:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+rev-001/ReferenceKernels.lean:68:17: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+rev-001/ReferenceKernels.lean:68:17: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+rev-001/ReferenceKernels.lean:71:41: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+rev-001/ReferenceKernels.lean:71:41: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'TFT.Rev001.maxwell_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Rev001.einstein_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Rev001.off_cone_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Rev001.null_cone_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Rev001.maxwell_gauge_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Rev001.einstein_gauge_slice_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Rev001.einstein_gauge_slice_offdiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Rev001.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Rev001.positive_inverse_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.Rev001.unequal_positive_speeds' depends on axioms: [propext, Classical.choice, Quot.sound]
