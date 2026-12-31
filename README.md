@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 31, 2026 · **Status:** Active research · **Current frontier:** SEL-001 / BRIDGE-014 — certified transported-exchange response and original electronic source map; parallel gauge frontier GRSM.B11 / GAUGE-003C — spin-inclusive excitation selection. See the [current frontier](docs/current-frontier.md).
+**Author:** Keith Blaze · **Proof checkpoint:** December 31, 2026 · **Status:** Active research · **Current frontier:** TFT-UG-001 / TFT-REV-001 — reverse-first invariant governance from established GR + SM, meeting original LSR–RTR spectral responses; SEL-001 / BRIDGE-014 and GAUGE-003C remain forward dependencies. See the [current frontier](docs/current-frontier.md).
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -16,10 +16,14 @@
 
 | Resource | What it contains |
 | --- | --- |
+| [REV-001 — established physics and reverse reconstruction](docs/reverse-reconstruction/README.md) | Reference gauge quotients, physical inputs, spectral meeting point and open microscopic tests |
+| [New reverse-first baseline: TFT-UG-001](docs/invariant-governance/README.md) | Four levels of invariant governance, reverse GR + SM benchmarks, explicit spectral meeting point, Lean and migration registers |
+| [Universal Metric Correspondence](manuscripts/gravity-cosmology/TFT_Universal_Metric_Correspondence.pdf) | Relative common-cone matching theorem and obstruction; conditional |
+| [LSR–RTR consolidated](manuscripts/gravity-cosmology/TFT_LSR_RTR_Consolidated.pdf) | Exact finite identities and conditional spectral bridge |
+| [Common virtual-exchange mechanism](manuscripts/gravity-cosmology/TFT_Graviton_Consolidated.pdf) | Gravity response reconstruction with explicit limitations |
 | [Canonical equations and research specification](docs/canonical-equations.md) | Complete original equation reference, FM.01–FM.36, B.1–B.43, dependencies and open problems |
 | [BRIDGE-009–013 continuation](manuscripts/bridges/TFT_BRIDGE_009_013_Continuation.pdf) | Reconciled twisted spin-two numerical benchmarks and conditional source-decoupling theorem |
 | [Proof manuscript index](docs/research-index.md) | Curated analytical proofs, formal statements, exact certificates, and their original archives |
-| [REV-001 — established physics and reverse reconstruction](docs/reverse-reconstruction/README.md) | Reference gauge quotients, physical inputs, spectral meeting point and open microscopic tests |
 | [GR + SM constructive bridge map](docs/gr-sm/README.md) | 26 proof obligations, complete register routing, conditional field equations and exact identities |
 | [Proof lineage and open obligations](docs/proof-lineage.md) | Evidence hierarchy, corrections, conditional results, and the next research target |
 | [Integrated proof collection](manuscripts/formal-foundations/TFT_Integrated_Proof_Collection.pdf) | Corrected C00–C22 proof campaign with stated hypotheses |
@@ -36,6 +40,10 @@
 | [SYNC-006 — comparative physics](docs/comparative-physics/README.md) | Independent comparative benchmarks and mapping to GR–SM proof obligations |
 | [Variable-metric Polyakov benchmark](https://github.com/BLZIX989/This-From-That/pull/13) | Exact rational variations, auxiliary metric and Weyl identities, convergence diagnostics and Lean checks |
 | [Computational reproducibility](computational/README.md) | Exact certificates, numerical diagnostics, recorded JSON outputs and commands |
+
+## Research strategy — reverse first, meet in the middle
+
+Start with independently validated GR and SM reference constraints, derive their physical Ward, anomaly and principal-symbol requirements, and compare those to the original projected microscopic connected response. This is **unification by invariant governance**, not an assumption of a uniquely selected action. Keep the original forward chain and the 26 GRSM obligations; see [TFT-UG-001](docs/invariant-governance/README.md).
 
 ## Mathematical architecture
 

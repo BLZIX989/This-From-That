@@ -117,5 +117,9 @@ jobs:
       - name: Replay gauge-003c-moments exact certificate
         run: python computational/gauge-003c-moments/certificate.py --check computational/gauge-003c-moments/results.json
 
+
+      - name: Replay reverse-first invariant-governance exact controls
+        run: python computational/invariant-governance/certificate.py | cmp - computational/invariant-governance/results.json
+
       - name: Replay REV-001 exact reference kernel certificate
         run: python computational/rev-001/certificate.py --check computational/rev-001/results.json

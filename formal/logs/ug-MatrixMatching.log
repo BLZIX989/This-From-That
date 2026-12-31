@@ -1,0 +1,12 @@
+invariant-governance/MatrixMatching.lean:34:0: warning: automatically included section variable(s) unused in theorem 'TFT.UG.MatrixMatching.congruence_preserves_matching':
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+invariant-governance/MatrixMatching.lean:44:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.UG.MatrixMatching.normalized_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.MatrixMatching.normalizer_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.MatrixMatching.exact_matching_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.MatrixMatching.congruence_preserves_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.MatrixMatching.relative_quadratic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

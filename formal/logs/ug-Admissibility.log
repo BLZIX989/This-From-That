@@ -1,0 +1,9 @@
+'TFT.UG.necessary_not_prohibited' does not depend on any axioms
+'TFT.UG.undetermined_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.necessity_monotone' does not depend on any axioms
+'TFT.UG.prohibition_monotone' does not depend on any axioms
+'TFT.UG.prediction_equivalence' does not depend on any axioms
+'TFT.UG.observable_invariant' does not depend on any axioms
+'TFT.UG.no_unique_representative' does not depend on any axioms
+'TFT.UG.pointwise_not_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,28 @@
 # Formal verification
 
+## Current checkpoint — TFT-UG-001 (December 31, 2026)
+
+The current manifest has **40 distinct source-file versions**, of which **35** are selected for the pinned Lean 4.19 fresh verification target. Four separate companion files and the unchanged old constructive-exchange draft are excluded; its corrected version is included. Counts concern source versions and explicit axiom reports, not unique physical laws.
+
+Seven [new independent modules](lean-4.19/invariant-governance/) contain 68 theorem declarations with fresh kernel checks: admissibility (9), finite spectral matching and contraction (19), reverse GR/SM algebra (17), matrix matching (5), dispersion polynomial (5), reference principal symbols (8), corrected constructive exchange (5). The old finite-canonical draft passed all 9 existing reports **without modifying its source bytes**. The old constructive-exchange draft failed due to a noncomputable real division definition; the new version fixes this and adds five explicit reports. BRIDGE-009–013 and SYNC-006 ComparativePhysics were freshly checked and moved from pending-check to archived-check with new logs. No original archived report or source is overwritten. The local verification run passed 33 manifest targets; the two subsequently added modules (Dispersion and ReferencePrincipal) separately passed. Together all 35 active source versions and 513 explicit reports were freshly checked. Counts include overlapping historical versions and helper lemmas.
+
+| Module | Fresh check log | Scope |
+|---|---|---|
+| [Admissibility](lean-4.19/invariant-governance/Admissibility.lean) | [9](logs/ug-Admissibility.log) | logical classification, representational equivalence |
+| [Spectral matching](lean-4.19/invariant-governance/SpectralMatching.lean) | [19](logs/ug-SpectralMatching.log) | finite variance, strict distinction, no uniform floor, scalar contraction limit |
+| [Reverse GRSM](lean-4.19/invariant-governance/ReverseGRSM.lean) | [17](logs/ug-ReverseGRSM.log) | algebraic Ward, coupling, anomaly and mass matrices; Gram positivity, block square |
+| [Matrix matching](lean-4.19/invariant-governance/MatrixMatching.lean) | [5](logs/ug-MatrixMatching.log) | actual matrix normalizer algebra, congruence and scalar relative bound |
+| [Dispersion](lean-4.19/invariant-governance/Dispersion.lean) | [5](logs/ug-Dispersion.log) | LSR.061–063 / RTR (50)–(53) polynomial matching |
+| [Reference principal](lean-4.19/invariant-governance/ReferencePrincipal.lean) | [8](logs/ug-ReferencePrincipal.log) | flat Maxwell characteristic kernel, wave and Clifford identity |
+| [Constructive exchange](lean-4.19/invariant-governance/ConstructiveExchange.lean) | [5](logs/ug-ConstructiveExchange.log) | corrected finite algebra version |
+| [Finite canonical archive](lean-4.19/drafts/TFT_Finite_Canonical_Draft.lean) | [9](logs/ug-finite-canonical.log) | existing source verified unchanged |
+| [Spectral decoupling](lean-4.19/bridge-009-013/SpectralDecoupling.lean) | [18](logs/ug-recheck-SpectralDecoupling.log) | existing pending candidate verified |
+| [Comparative physics](lean-4.19/comparative-physics/ComparativePhysics.lean) | [7](logs/ug-recheck-ComparativePhysics.log) | existing pending candidate verified |
+
+See [proof coverage and remaining gaps](../docs/invariant-governance/proof-coverage.csv), [declaration inventory](../docs/invariant-governance/lean-declarations.csv) and [new baseline](../docs/invariant-governance/README.md). The integrated cases are scoped statements, not complete GR, SM, interacting Fock-space or continuum theorems. The older collection summary below is retained as a historical record and does not supersede the current manifest.
+
+## Historical collection summary
+
 This collection exposes **21 historical Lean source versions** recovered from the existing repository (35 historical archive source occurrences), plus one new BRIDGE-009–013 formalization candidate and nine freshly checked COSMO/BRIDGE sources and one merged Polyakov module (32 total distinct versions, 46 direct source occurrences). Source bytes are preserved exactly; duplicate bytes have one organized location. Both versions of `TFT_Core_Proofs.lean` are kept separately.
 
 | Source group | Files | Status | Evidence |
@@ -41,9 +64,9 @@ lake exe cache get
 bash verify.sh
 ```
 
-The script checks each of the 25 previously or freshly checked source versions and the new BRIDGE-009–013 pending-check candidate independently (so overlapping declaration names do not collide). It rejects failed compilation, admitted-proof diagnostics, unexpected axiom dependencies or missing dependency reports for explicit `#print axioms` commands. Standard reported dependencies allowed are `propext`, `Classical.choice` and `Quot.sound`. The script writes fresh logs under a temporary directory by default (or a path supplied in `TFT_LOG_DIR`); archived logs remain untouched.
+The script checks each manifest-selected archived-check or pending-check source version independently (so overlapping declaration names do not collide). It rejects failed compilation, admitted-proof diagnostics, unexpected axiom dependencies or missing dependency reports for explicit `#print axioms` commands. Standard reported dependencies allowed are `propext`, `Classical.choice` and `Quot.sound`. The script writes fresh logs under a temporary directory by default (or a path supplied in `TFT_LOG_DIR`); archived logs remain untouched.
 
-The default target attempts the new BRIDGE-009–013 source and validates its explicit axiom reports, but does not attempt the two historical drafts. Its pending-check status is not a claim of successful fresh verification. To examine them independently, run `lake env lean drafts/TFT_Finite_Canonical_Draft.lean` or `lake env lean drafts/TFT_Constructive_Exchange_Draft.lean`. Do not interpret a successful compilation of a sublemma as a full proof of the corresponding physical claim.
+The default target includes the now-verified BRIDGE-009–013 and comparative-physics modules, the unchanged verified canonical draft, and the corrected constructive exchange version. It excludes the original noncompiling constructive exchange draft and separate companion. Do not interpret a successful compilation of a sublemma as a full proof of the corresponding physical claim.
 
 The companion has its own archived Lean 4.37.1 configuration. Its import-compatible directory layout comes from the organized collection. Do not mix it into the Lean 4.19 project or assume its dependencies are available or verified.
 
@@ -63,4 +86,4 @@ COSMO-026 checks discrete dimension tables, conditional finite spectral support,
 
 COSMO-027 formalizes cleared axial residual and Ward arithmetic, scalar pure-frame cancellation, two-dimensional trace obstruction, refinement scaling arithmetic and finite N=4 spin energy enumeration. The analytic phase-space arguments and numerical solver remain outside its scope.
 
-The default selection is 26 source versions: 25 archived-check and one pending-check, as selected by verify.sh from source-manifest.csv. This is a target count, not a fresh pass count. SEL-001 is not Lean-checked.
+The historical selection was 26 source versions; the current manifest selects 35. This is a target count, while actual pass counts are recorded by verify.sh. SEL-001 is not Lean-checked.

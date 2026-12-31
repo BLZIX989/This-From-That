@@ -1,0 +1,5 @@
+'TFT.UG.Dispersion.polynomial_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Dispersion.leading_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Dispersion.quartic_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Dispersion.sextic_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Dispersion.common_leading_distinct_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
