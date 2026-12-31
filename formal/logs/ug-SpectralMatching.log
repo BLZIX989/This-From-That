@@ -1,0 +1,29 @@
+invariant-governance/SpectralMatching.lean:36:17: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+invariant-governance/SpectralMatching.lean:82:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+invariant-governance/SpectralMatching.lean:99:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+invariant-governance/SpectralMatching.lean:110:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+invariant-governance/SpectralMatching.lean:113:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.UG.Spectral.contraction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.contraction_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.centered_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.centered_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.variance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.positive_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.spectral_residual_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.spectral_residual_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.two_atom_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.inverse_energy_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.response_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.relative_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.no_positive_residual_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.normalized_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.relative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.collapse_without_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.scalar_field_redefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.offdiagonal_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Spectral.common_speed_not_from_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]

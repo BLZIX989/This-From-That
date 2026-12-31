@@ -1,0 +1,8 @@
+'TFT.UG.Reference.lorentzDot_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Reference.maxwell_gauge_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Reference.maxwell_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Reference.maxwell_nonnull_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Reference.wave_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Reference.maxwell_physical_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.UG.Reference.clifford_square' depends on axioms: [propext, Quot.sound]
+'TFT.UG.Reference.minkowski_principal' depends on axioms: [propext, Classical.choice, Quot.sound]

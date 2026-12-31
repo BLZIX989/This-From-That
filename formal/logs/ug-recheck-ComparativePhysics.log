@@ -1,0 +1,7 @@
+'TFT.ComparativePhysics.cubic_hypercharge_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.ComparativePhysics.mixed_gravitational_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.ComparativePhysics.hypercharge_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.ComparativePhysics.generation_anomaly_nonselection' depends on axioms: [propext, Quot.sound]
+'TFT.ComparativePhysics.adm_pure_trace_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.ComparativePhysics.neutral_gram_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.ComparativePhysics.rg_rational_residual_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
