@@ -2,7 +2,13 @@
 
 December 2026. Research checkpoints, not a completed theory of fundamental physics.
 
-## Current checkpoint — TFT-REV-002
+## Current checkpoints — TFT-REV-003 and TFT-REV-004
+
+PR 33 was merged at `2acf7892af420d17e4333789d0169faaee8ba897`. The continuation branch preserves that baseline, adding [electroweak breaking, mass matrices and flavor](electroweak-flavor.md) (REV.21–30) and [nonlinear Einstein variation, boundaries and constraints](nonlinear-gravity.md) (REV.31–40). The tree-level SM reference fixes conditional mass and vertex relations but not the independent physical couplings, Higgs potential or flavor parameters. The classical vacuum ADM bracket has metric-dependent structure functions; its analytical derivation is not represented as a machine formalization of continuum functional calculus.
+
+38 + 32 exact reference checks have been executed locally with SymPy 1.14.0. The two new Lean sources contain 18 + 18 algebraic declarations; all 36 passed actual Lean 4.19 kernel verification and permitted-axiom checks in scoped [GitHub Actions replay 52940534522](https://github.com/BLZIX989/This-From-That/actions/runs/52940534522). Both full and fast CI replay remain enabled. The actual source-bound reports are archived and the evidence details are recorded in [verification and reproducibility](verification-003-004.md). The corresponding earlier REV-001/002 source versions and evidence are unchanged. The cumulative [running LaTeX source](../../manuscripts/reverse-reconstruction/TFT_REV_001_004_Working_Proofs.tex) and [compiled PDF](../../manuscripts/reverse-reconstruction/TFT_REV_001_004_Working_Proofs.pdf) include all REV.01–40 derivations. Verify the [SHA-256 evidence ledger](SHA256SUMS) from repository root with `sha256sum -c docs/reverse-reconstruction/SHA256SUMS`. No new microscopic or GCI result is asserted.
+
+## TFT-REV-002
 
 [Full chiral and stress vertices](chiral-stress-vertices.md) (REV.10–20) continues REV-001 on the same dedicated research branch. The [foundation roadmap](foundation-roadmap.md) records the dependency and acceptance gates of the complete reverse program. The minimal one-family hypercharge line follows from the specified Yukawa types and mixed anomalies; adding a sterile conjugate neutrino changes the solution space. Exact finite central phases yield the Z₆ kernel; local data do not select a global quotient. Independent classical/tree-level current and metric-source vertices give Ward contractions for scalar, Dirac and gauge fields. A conserved improvement yields different stress insertions with the same flat propagation and Ward identity, so a microscopic metric source must be reconstructed independently.
 
