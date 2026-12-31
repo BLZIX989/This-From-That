@@ -168,6 +168,7 @@ Exact duplicate loose files are represented once, except original experiment-loc
 
 ## Gauge reconstruction
 
+- [TFT-GAUGE-001 — Projectivity, quaternionic holonomy and continuous symmetry obstruction](gauge/TFT_GAUGE_001.md) — [equations](gauge/equation-register.csv), [exact certificate](../computational/gauge-001-holonomy-origin/README.md). The original regular 600-cell projectivity and spin holonomies agree exactly (S4 and binary octahedral on the base; V4 and Q8 on the lift). Classifies fixed-link local linear and collective product symmetries without assuming physical SM gauge emergence. GRSM.B11 remains OPEN and the controlling SEL-001/BRIDGE-014 frontier is unchanged.
 - [TFT-GAUGE-001 — Projectivity, quaternionic holonomy and continuous symmetry obstruction](gauge/TFT_GAUGE_001.md) — [equations](gauge/equation-register.csv), [original holonomy certificate](../computational/gauge-001-holonomy-original/README.md). The original regular 600-cell projectivity and spin holonomies agree exactly (S4 and binary octahedral on the base; V4 and Q8 on the lift). Classifies fixed-link local linear and collective product symmetries without assuming physical SM gauge emergence. GRSM.B11 remains OPEN and the controlling SEL-001/BRIDGE-014 frontier is unchanged.
 ## Microscopic gauge selection
 
@@ -176,6 +177,14 @@ Exact duplicate loose files are represented once, except original experiment-loc
 ### Gauge holonomy and fourth-order continuation
 
 - [TFT-GAUGE-HOLONOMY-001](gauge-holonomy/README.md) — independent joint flag–spin holonomy reconstruction from PR #22, with nonconflicting GAH.001–030 identifiers and [exact certificate](../computational/gauge-holonomy/README.md). Preserves merged PR #21 GAU.001–029. Base S4/2O and lift V4/Q8; finite symmetry and normalized trace bound.
+- [TFT-GAUGE-002 independent holonomy continuation](gauge-002-holonomy/README.md) — exact fourth-order pair transfer; local generator obstruction and 15-sheet pair-cover signed holonomy classification; [equation register](gauge-002-holonomy/equation-register.csv), [certificate](../computational/gauge-002-holonomy/README.md). A single component type permits full parallel su(3) on the derived transfer labels; physical low-energy band and local gauge emergence remain open. SEL-001/BRIDGE-014 remains controlling frontier.
+## Higher-order collective gauge dynamics
+
+[TFT-GAUGE-002](gauge-002/README.md) derives an exact fourth-order neutral paired transfer, denominator-resolved path weights valid for all positive Hubbard/electric energies, and a full-graph support theorem precluding cancellation by other bonds. [Register](gauge-002/equation-register.csv) and [replay](../computational/gauge-002/README.md). Fixed-location invariance is obstructed; the physical connected gauge algebra remains OPEN.
+
+## Collective transport and spectral selection
+
+[TFT-GAUGE-003A](gauge-003/README.md) certifies the complete algebraic spectrum of the reduced signed pair-label transfer operator: 27000 states, 83 distinct eigenvalues, nine ground states, zero kinetic separation of the candidate triplet from six competing states. [Register](gauge-003/equation-register.csv), [certificate](../computational/gauge-003/README.md). The connected fourth-order supports are enumerated; the complete many-body spectrum and GRSM.B11 remain open.
 - [TFT-GAUGE-002](gauge-002/README.md) — exact fourth-order pair transfer; local generator obstruction and 15-sheet pair-cover signed holonomy classification; [equation register](gauge-002/equation-register.csv), [normalized certificate](../computational/gauge-002-normalized/README.md). A single component type permits full parallel su(3) on the derived transfer labels; physical low-energy band and local gauge emergence remain open. SEL-001/BRIDGE-014 remains controlling frontier.
 ## Higher-order collective gauge dynamics
 

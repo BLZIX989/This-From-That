@@ -1,0 +1,18 @@
+id,subject,verification,scope,canonical_anchors
+GAU3.001,neutral pair carrier dimension,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.002,signed projectivity transport,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.003,composition and inverse edge checks,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.004,reduced kinetic operator,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.005,covariant Laplacian energy identity,analytic,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.006,holonomy fixed space theorem,analytic,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.007,parallel commutant and ground multiplicity,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.008,kinetic triplet nonselection,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.009,scalar cover decomposition and sign switch,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.010,transitive automorphisms and walk moments,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.011,minimal polynomial certificate,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.012,exact characteristic multiplicities,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.013,algebraic kinetic gap and excited multiplicity,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.014,closed four-hop support decomposition,analytic,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.015,zero cubic coefficient,analytic,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.016,connected and disconnected support counts,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
+GAU3.017,normalized disconnected cancellation,analytic and exact certificate,reduced label transfer or connected support; not physical gauge band,GAU.026–029;GAU2.009–012;G2.006;G2.014–016;FM.35;CAL.524
