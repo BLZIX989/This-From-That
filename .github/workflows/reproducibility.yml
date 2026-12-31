@@ -78,9 +78,13 @@ jobs:
       - name: Rerun GAUGE-001 original PR 22 joint holonomy certificate
         run: python computational/gauge-001-holonomy-origin/certificate.py --check computational/gauge-001-holonomy-origin/results.json
       - name: Rerun GAUGE-001 algebra and original holonomy certificate
+      - name: Rerun GAUGE-001 original microscopic symmetry certificate
         run: python computational/gauge-001/certificate.py --check computational/gauge-001/results.json
 
-      - name: Rerun GAUGE-HOLONOMY-001 joint projectivity and spin certificates
+      - name: Rerun GAUGE-001 original joint holonomy snapshot certificate
+        run: python computational/gauge-001-holonomy-original/certificate.py --check computational/gauge-001-holonomy-original/results.json
+
+      - name: Rerun GAUGE-HOLONOMY-001 reconciled joint holonomy certificate
         run: python computational/gauge-holonomy/certificate.py --check computational/gauge-holonomy/results.json
 
       - name: Rerun GAUGE-002 exact fourth-order pair transfer and color transport
@@ -90,3 +94,11 @@ jobs:
 
       - name: Rerun GAUGE-003A exact reduced pair-cover spectrum
         run: python computational/gauge-003/certificate.py --check computational/gauge-003/results.json
+      - name: Rerun GAUGE-002 collective transfer certificate
+        run: python computational/gauge-002/certificate.py --check computational/gauge-002/results.json
+
+      - name: Rerun GAUGE-002 normalized transfer and pair holonomy certificate
+        run: python computational/gauge-002-normalized/certificate.py --check computational/gauge-002-normalized/results.json
+
+      - name: Rerun GAUGE-003A complete spectrum and coherent embedding certificate
+        run: python computational/gauge-003a/certificate.py --check computational/gauge-003a/results.json

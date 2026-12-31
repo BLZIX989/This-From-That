@@ -1,3 +1,5 @@
+> Historical PR #22 checkpoint; its overlapping provisional GAU labels are reconciled under the distinct [GAH register](../gauge-holonomy/README.md). Original independent replay retained separately from PR #21.
+
 # TFT-GAUGE-001 — Projectivity, quaternionic holonomy and continuous symmetry obstruction
 
 Research checkpoint (2026-12-30). Local identifiers GAU.001–030 supplement, do not supersede, canonical FM, EX, CAL, MS, VAR or GRSM registers. Evidence: analytic finite theorems and freshly executed exact certificates; no new Lean verification, physical SM identification or continuum claim. Base inspected: 34b42303b9ad961fe917064d1810f8a815ee383c.
@@ -127,4 +129,4 @@ This is a conservative rigorous lower bound, not an exact eigenvalue, ground-sta
 
 For actual low-energy projectors P_h and independently constructed Hermitian physical source generators T_h^a, test both ||(I-P_h)T_h^a P_h|| and ||P_h([T_h^a,T_h^b]-if^ab_c T_h^c)P_h||; require a nondegenerate normalized Gram form, three independent ideals, locality/scaling and Ward identities. Merely finding an algebra in an unconstrained carrier or freely choosing a control Hamiltonian is insufficient. Keep the original electron Hamiltonian unchanged. Investigate projected collective operators beyond product rotations; no claim that they must or must not generate SU3. Known emergence mechanisms (e.g. Levin and Wen, Phys. Rev. B 71, 045110, doi:10.1103/PhysRevB.71.045110) motivate testing the phase, not substituting a string-net Hamiltonian. Under GUT-GCI-001, mathematical structure and a precisely scoped microscopic obstruction advance; no independent physical constants or higher milestone are obtained. V1–V2 analytic, V4 exact executed certificates; not V3/V5/V6/V7.
 
-Run: python computational/gauge-001/certificate.py --check computational/gauge-001/results.json (SymPy 1.14.0 for the archived geometry/seed checks). See the companion equation register and README. All geometry inputs reused from the existing repository; no historical archive bytes changed.
+Run: python computational/gauge-001-holonomy-original/certificate.py --check computational/gauge-001-holonomy-original/results.json (SymPy 1.14.0 for the archived geometry/seed checks). See the companion equation register and README. All geometry inputs reused from the existing repository; no historical archive bytes changed.

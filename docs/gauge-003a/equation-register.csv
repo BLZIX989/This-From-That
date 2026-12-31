@@ -1,0 +1,13 @@
+id,subject,verification,scope,canonical_anchors
+G3A.001,exact signed pair adjacency,exact,27000 coefficient states,GAU2.009;G2.014–016
+G3A.002,positive covariant Laplacian kernel,analytic,unitary transport regular graph,G2.015
+G3A.003,transposition scalar reduction,analytic and exact switching,three 1800 components,G2.016
+G3A.004,complete characteristic polynomial,exact factorization,spin-suppressed kinetic operator,G2.014–016
+G3A.005,ninefold kinetic minimum,analytic and exact,no energetic triplet selection,GRSM.B11
+G3A.006,vertex transitivity certificate,exact graph automorphisms,ordinary scalar components,FM.03
+G3A.007,annihilation and CRT trace,analytic and exact,all roots and multiplicities,G3A.004
+G3A.008,kinetic gap above ninefold space,exact rational root isolation,not physical spectral gap,GAU2.009
+G3A.009,microscopic coherent embedding Gram,analytic and exact Fourier Gram,27000 chosen atomic states,GAU.026–029
+G3A.010,axis mismatch bound,analytic and exact holonomy replay,arbitrary coherent axes,BRIDGE-008;GAH.019–021
+G3A.011,second-order coherent leakage,analytic with exact witnesses,not all entangled embeddings,FM.34;MS.09
+G3A.012,next spin-inclusive projector,analytic scope criterion,actual low-energy selection open,BRIDGE-014;GRSM.B11
