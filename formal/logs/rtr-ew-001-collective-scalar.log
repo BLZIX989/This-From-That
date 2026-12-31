@@ -1,0 +1,17 @@
+rtr-ew-001/CollectiveScalar.lean:10:17: warning: this tactic is never executed
+rtr-ew-001/CollectiveScalar.lean:10:17: warning: 'ring' tactic does nothing
+rtr-ew-001/CollectiveScalar.lean:36:36: warning: unused variable `b`
+rtr-ew-001/CollectiveScalar.lean:55:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+rtr-ew-001/CollectiveScalar.lean:62:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+'TFT.RTR.EW.local_curvature_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.inverse_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.catalan_low_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.stationary_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.collective_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.radial_mass_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.radial_cubic_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.radial_quartic_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.cubic_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.quartic_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.dynamical_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.RTR.EW.normal_legendre' depends on axioms: [propext, Classical.choice, Quot.sound]

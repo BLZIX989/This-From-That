@@ -184,6 +184,12 @@ computational/rev-p1-adm/verification.log,repository-root,computational/rev-p1-a
 computational/rev-p1-ym/certificate.py,repository-root,computational/rev-p1-ym/certificate.py,1e9a63d21bf2ccecee622ae6a5adf106b71fde864c614a50a98107c74e12b79a
 computational/rev-p1-ym/results.json,repository-root,computational/rev-p1-ym/results.json,ae33e549585d40da936576855e006dbc3ba47062489b6788cf4faf4c3b204a03
 computational/rev-p1-ym/verification.log,repository-root,computational/rev-p1-ym/verification.log,ae33e549585d40da936576855e006dbc3ba47062489b6788cf4faf4c3b204a03
+computational/rev-p1-chiral/certificate.py,repository-root,computational/rev-p1-chiral/certificate.py,6b849b3f7ecbf949e809b2bb57041c70ef0ed82eb5dd898c36a6681d170bc3c3
+computational/rev-p1-chiral/results.json,repository-root,computational/rev-p1-chiral/results.json,06ae2e920f76292bddf60e1255208df975330c23e2f47e66024a4dade0e2b8fc
+computational/rev-p1-chiral/verification.log,repository-root,computational/rev-p1-chiral/verification.log,06ae2e920f76292bddf60e1255208df975330c23e2f47e66024a4dade0e2b8fc
+computational/rtr-ew-001/certificate.py,repository-root,computational/rtr-ew-001/certificate.py,185b82013e0b1f4f72f72c80e01db2e9dd96cdaf2093503a726a4180c56646c5
+computational/rtr-ew-001/results.json,repository-root,computational/rtr-ew-001/results.json,581c3930dfd0143706554151e90aa8b25da4a51c1462af75212f50058b57fd86
+computational/rtr-ew-001/verification.log,repository-root,computational/rtr-ew-001/verification.log,581c3930dfd0143706554151e90aa8b25da4a51c1462af75212f50058b57fd86
 computational/rev-geometry-rebuild/FSG_SM3RHN-2.log,repository-root,computational/rev-geometry-rebuild/FSG_SM3RHN-2.log,4ad9ebc2e492290a47c9af2a8f4dcb2f5e390b5ed96d9cafac06dbdea1894115
 computational/rev-geometry-rebuild/FSG_SM3RHN.model,repository-root,computational/rev-geometry-rebuild/FSG_SM3RHN.model,e5cdcf4f89a4720850b8a021f867b93190d35a373dbb843ea9acc1b1aee992e4
 computational/rev-geometry-rebuild/SM-1.log,repository-root,computational/rev-geometry-rebuild/SM-1.log,fb37375995f8f309e74a07f598170312597de40311a6e7f614b4d468a91e2334

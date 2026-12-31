@@ -41,3 +41,7 @@ P1-ADM.IN.02,canonical boundary domain,reference hypotheses,closed slices or sup
 P1-YM.IN.01,compact gauge group and invariant pairing,reference hypotheses,compact Lie group; positive invariant form,natural units,group and normalization not selected by TFT,P1-YM.01
 P1-YM.IN.02,Yang-Mills coupling and gravitational coupling,independent reference input,g>0; kappa=8 pi G,curvature absorbs no g,classical action; no fit or microscopic determination,P1-YM.01–05
 P1-YM.IN.03,regional gauge boundary data,reference hypotheses,fixed smearing; admissible traces or surface generator,vector density flux,regional algebra and modular equilibrium independent,P1-YM.06; supplied gauge-modular note
+P1-CH.IN.01,spin structure and time gauge,reference hypotheses,oriented time-oriented spin manifold; invertible tetrad,mostly-plus metric; opposite Clifford sign,global spin structure not selected,P1-CH.01–02
+P1-CH.IN.02,chiral representation and pairing,reference input,unitary internal representation; Grassmann fields,natural units,SM representation content not derived,P1-CH.02–04
+P1-CH.IN.03,connection variational choice,reference input,torsion-free or independent Lorentz connection,distinct actions,spin current obstructs naive equivalence,P1-CH.05
+P1-CH.IN.04,canonical domain,reference hypotheses,compact support or closed slice; split canonical chart,fixed smearings; time gauge,full reduction and boundary algebra open,P1-CH.03–06
