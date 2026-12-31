@@ -1,0 +1,16 @@
+claim,analytical,numerical,lean,archive,novelty,scope
+Cellular identities,yes,not required,statement-specific,yes,known,finite complexes
+Spectral moment positivity,yes,not required,statement-specific,yes,known,positive measures
+C36 finite gap,yes,recorded,sublemmas only,yes,not assessed,finite benchmark
+BRIDGE-013 decoupling,conditional,recorded,pending,yes,not assessed,source gap hypothesis
+COSMO-022 uniform gap,conditional application,exact coefficients,scalar implications only,yes,known theorem application,fixed regulator
+COSMO-023 residue,conditional,exact arithmetic,finite sum and scalar only,yes,not assessed,fixed regulator
+COSMO-024 metric source,yes,recorded,algebra only,yes,not assessed,external source
+COSMO-025 induced metric,leading order,recorded,arithmetic only,yes,not assessed,no gravitational pole
+COSMO-026 constraints,conditional,recorded,discrete algebra only,yes,not assessed,no continuum no-go
+COSMO-027 phase space,conditional,recorded,substatements only,yes,not assessed,no autonomous geometry
+COSMO-028 collective phase space,finite,recorded,substatements only,yes,not assessed,no GR identification
+PCV string and spin,benchmark,numerical,partial arithmetic,yes,known benchmark,no empirical validation
+SEL-001,yes,two rings previously reported,no,no,not assessed,complete spectrum only
+GRSM.B01,partial,model specific,no full equivalence,yes,not assessed,open common action
+GR and SM reconstruction,conditional,model specific,no full derivation,yes,known effective theories,physical emergence open
