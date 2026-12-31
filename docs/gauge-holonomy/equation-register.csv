@@ -1,0 +1,31 @@
+id,subject,verification,scope,canonical_anchors
+GAH.001,finite projection obstruction,analytic,finite and connected topology,FM.05;GRSM.B11
+GAH.002,quaternion quotient,analytic,abstract Q8 extension,FM.05;FM.16
+GAH.003,Pauli cocycle,analytic and exact,projective not FM.11,FM.11
+GAH.004,twisted group algebra,analytic and exact,complex matrix algebra,FM.06
+GAH.005,normal projectivity subgroup,analytic,finite group quotient,FM.05;FM.09
+GAH.006,tetrahedral representation,analytic and exact,all 576 products,FM.06
+GAH.007,diagonal residual embedding,analytic and exact,kinematic SU3 embedding,GRSM.B11
+GAH.008,skew generator closure,analytic and exact,chosen seed not dynamic,GRSM.B11
+GAH.009,symmetric generator closure,analytic and exact,chosen seed not dynamic,GRSM.B11
+GAH.010,nonselection of completion,analytic and exact,two distinct Lie closures,GRSM.B11
+GAH.011,left S4 commutant,analytic,regular carrier,FM.06
+GAH.012,left V4 commutant,analytic,regular carrier,FM.06;FM.11
+GAH.013,SM tensor product kernel,analytic,kinematic central quotient,GRSM.B14
+GAH.014,Hubbard pair projection,analytic,full site Fock space,FM.15
+GAH.015,decomposable pairs,analytic,24 pair lines,FM.15
+GAH.016,Hubbard connected symmetry,analytic and exact tangent rank,U2 flag blocks,FM.15
+GAH.017,local SU3 obstruction,analytic,number-preserving linear symmetry,FM.15;GRSM.B11
+GAH.018,gauge commuting Hubbard subgroup,analytic and exact,six flag orbits,FM.11;FM.15
+GAH.019,orthogonal quaternion witnesses,analytic and exact,archived CAL.524,BRIDGE-008
+GAH.020,lifted rotation and spinor holonomies,analytic and exact,3601 fundamental loops,CAL.524;FM.16
+GAH.021,joint flag-spin isomorphism,analytic and exact,V4 labels and quaternion lines,CAL.524;FM.09;FM.16
+GAH.022,base rotation holonomy,analytic and exact,601 fundamental loops,CAL.524;FM.16
+GAH.023,binary octahedral spinor extension,analytic and exact,regular 600-cell only,CAL.524;FM.16
+GAH.024,transport-compatible local unitaries,analytic,fixed-link full Fock symmetry,FM.16–19
+GAH.025,root holonomy centralizer,analytic and exact geometry,U2 commutant on cover,FM.11;FM.15–19
+GAH.026,number phase only,analytic and exact geometry,not physical hypercharge,GRSM.B11
+GAH.027,collective product symmetry,analytic and exact modular tests,irreducible fixed spins and nonzero exchange,FM.34;MS.09
+GAH.028,finite exchange symmetry,analytic and exact geometry,V4 modulo scalar phase,MS.09
+GAH.029,normalized commutator energy,analytic,full tensor spin trace not ground response,SEL-001;BRIDGE-014
+GAH.030,quantitative geometric lower bound,analytic and exact graph distances,finite not uniform,BRIDGE-008;BRIDGE-014
