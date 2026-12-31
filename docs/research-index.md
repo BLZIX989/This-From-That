@@ -165,3 +165,7 @@ Exact duplicate loose files are represented once, except original experiment-loc
 ## Comparative physics synchronization
 
 [TFT-SYNC-006 comparative physics](comparative-physics/README.md) registers the supplied PHY, C, DYN-C and SM references, provides independent certificates and routes them to the existing GR–SM proof obligations. The original current frontier and canonical proof statuses remain unchanged.
+
+## Microscopic gauge selection
+
+[TFT-GAUGE-001](gauge-001/README.md) reconciles the supplied projectivity proposals, proves a restricted Hubbard and full spin-holonomy symmetry obstruction, and resolves the four-spin multiplicity characters of the original second-order operator and constructs an exact but nonunique two-orbit neutral M3 corner. [Equation register](gauge-001/equation-register.csv) and [exact certificate](../computational/gauge-001/README.md). GRSM.B11 remains open.

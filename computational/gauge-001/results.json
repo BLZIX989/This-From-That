@@ -1,0 +1,191 @@
+{
+  "finite": {
+    "cocycle_triples": 128,
+    "imaginary_symmetric_completion_dimension": 8,
+    "projector_product_entries": 36864,
+    "projector_ranks": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "s4_commutant_complex_dimension": 96,
+    "s4_multiplication_pairs": 576,
+    "skew_completion_dimension": 3,
+    "v4_commutant_complex_dimension": 576
+  },
+  "four_spin_orbit": {
+    "character_order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "matched_pair_commutant_contains_M3": true,
+    "matched_pair_matrix_unit_products": 81,
+    "matched_pair_neutral_dimension": 27,
+    "matched_pair_neutral_multiplicity": 3,
+    "maximal_spin_dimension": 5,
+    "multiplicity_by_spin": {
+      "0": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "1": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "2": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "same_site_spin_one_character_counts": {
+      "1": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "2": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "3": [
+        6,
+        7,
+        7,
+        7
+      ],
+      "4": [
+        21,
+        20,
+        20,
+        20
+      ],
+      "5": [
+        60,
+        61,
+        61,
+        61
+      ],
+      "6": [
+        183,
+        182,
+        182,
+        182
+      ]
+    },
+    "spin_and_v4_commutant_unitary_dimension": 8,
+    "spin_commutant_unitary_dimension": 14
+  },
+  "geometry": {
+    "base_edges": 1200,
+    "base_fundamental_cycles": 601,
+    "base_sites": 600,
+    "based_halfturn_count": 2155,
+    "common_spin_fixed_dimension": 0,
+    "conjugation_holonomy_order": 6,
+    "full_hubbard_gauge_hopping_lie_dimension": 1,
+    "lift_edges": 7200,
+    "lift_fundamental_cycles": 3601,
+    "lift_nodes": 3600,
+    "maximal_spin_additive_rotation_lie_dimension": 0,
+    "orthogonal_witnesses": [
+      {
+        "based_loop": [
+          0,
+          6,
+          18,
+          12,
+          25,
+          1,
+          45,
+          213,
+          121,
+          900,
+          0
+        ],
+        "non_tree_edge": [
+          1,
+          45
+        ],
+        "quaternion_Zphi": [
+          [
+            0,
+            0
+          ],
+          [
+            -4181,
+            -6765
+          ],
+          [
+            -6765,
+            -10946
+          ],
+          [
+            -2584,
+            -4181
+          ]
+        ]
+      },
+      {
+        "based_loop": [
+          0,
+          6,
+          870,
+          843,
+          902,
+          2,
+          26,
+          62,
+          50,
+          44,
+          0
+        ],
+        "non_tree_edge": [
+          2,
+          26
+        ],
+        "quaternion_Zphi": [
+          [
+            0,
+            0
+          ],
+          [
+            6765,
+            10946
+          ],
+          [
+            -2584,
+            -4181
+          ],
+          [
+            -4181,
+            -6765
+          ]
+        ]
+      }
+    ],
+    "projectivity_holonomy_order": 24
+  },
+  "hubbard": {
+    "compact_lie_dimension": 96,
+    "kernel_complex_dimension": 96,
+    "leakage_columns": 2304,
+    "leakage_rank": 2208,
+    "one_particle_modes": 48,
+    "same_flag_dimension": 24,
+    "two_particle_dimension": 1128,
+    "v4_hubbard_compact_lie_dimension": 24
+  },
+  "scope": "exact finite canonical carrier, Hubbard and regular-600-cell CAL.524 transport; no full many-body diagonalization"
+}
