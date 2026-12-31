@@ -18,6 +18,8 @@ jobs:
           python-version: '3.11'
       - name: Verify archival provenance
         run: python scripts/check_repository.py
+      - name: Validate equation-registry navigation indexes
+        run: python scripts/build_registry_indexes.py --check
       - name: Verify cumulative reverse-reconstruction SHA-256 ledger
         run: sha256sum -c docs/reverse-reconstruction/SHA256SUMS
 
@@ -136,7 +138,7 @@ jobs:
         run: python computational/rev-004/certificate.py --check computational/rev-004/results.json
 
       - name: Replay Phase I functional and geometric certificates
-        run: python computational/rev-phase1/certificate.py --archive pyrate-master.zip --check computational/rev-phase1/results.json
+        run: python computational/rev-phase1/certificate.py --archive sources/supplied/pyrate/pyrate-master.zip --check computational/rev-phase1/results.json
 
       - name: Replay Phase I Einstein-scalar ADM and boundary controls
         run: python computational/rev-p1-adm/certificate.py --check computational/rev-p1-adm/results.json
@@ -374,7 +376,7 @@ jobs:
       - name: Fresh generation from original archive and compare exports
         run: |
           set -e
-          python computational/rev-geometry-rebuild/regenerate.py --archive pyrate-master.zip --output "$RUNNER_TEMP/pyrate-geometry-rebuild"
+          python computational/rev-geometry-rebuild/regenerate.py --archive sources/supplied/pyrate/pyrate-master.zip --output "$RUNNER_TEMP/pyrate-geometry-rebuild"
           for p in computational/rev-geometry-rebuild/generated/*_RGEs.py; do
             cmp "$p" "$RUNNER_TEMP/pyrate-geometry-rebuild/${p##*/}"
           done

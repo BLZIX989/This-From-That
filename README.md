@@ -137,6 +137,8 @@ The long-running [GUT-GCI-001 framework](docs/research-status-log.md#grand-unifi
 | **[Status archive and full historical README](docs/research-status-log.md)** | Dated checkpoints, exact equations, evidence counts, corrections, past branches and the complete prior research narrative |
 | [Current research frontier](docs/current-frontier.md) | Next formal and microscopic proof obligations |
 | [Proof and manuscript index](docs/research-index.md) | Published and working manuscripts, provenance and related formal sources |
+| [Repository layout & archival policy](docs/repository-layout.md) | File organization, relocation ledger and source preservation |
+| [GR/SM equation registers](registers/grsm-progress/README.md) | Historical identifier lookup and normalized expression groups |
 | [Canonical equations](docs/canonical-equations.md) | Microscopic specifications, precise assumptions and original identifiers |
 | [Reverse reconstruction](docs/reverse-reconstruction/README.md) | SM/GR analytical references, proof registers and Phase I |
 | [Independent SM/GR registry](independent-physics/README.md) | Machine-readable equations, sources, constants and verification |
