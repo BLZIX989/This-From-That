@@ -44,3 +44,4 @@ formal/lean-4.19/rev-002/ChiralStress.lean,d2fda11efdf4952ed922f2c6b2d1842973020
 formal/lean-4.19/rev-003/ElectroweakFlavor.lean,a6da121b7ae83b1e84dd4f8e5d171b625c541d9700d4f9ce070710b63b5999b8,archived-check,formal/logs/rev-003-electroweak-flavor.log
 formal/lean-4.19/rev-004/NonlinearGravity.lean,6ee2bcb645dde569b897570478d56de6ca641e41b5f6cb797f1b2b920fcdccf7,archived-check,formal/logs/rev-004-nonlinear-gravity.log
 formal/lean-4.19/rev-phase1/FunctionalGeometry.lean,28e608bd017134f7a15d2ab742e7dc9e3f435dcf98a65e1b6a7a2f91820c884b,archived-check,formal/logs/rev-phase1-functional-geometry.log
+formal/lean-4.19/rev-p1-adm/MatterConstraints.lean,118f9821dca0f05034ba12eb88b6f695a14176353d70b0227d613f04f7c80bcc,pending-check,
