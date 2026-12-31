@@ -25,3 +25,7 @@ TFT-SYNC-006 minimal SM anomaly and hypercharge branches,conditional theorem,exa
 TFT-SYNC-006 electroweak Gram kernel,conditional theorem,exact symbolic,pending-check,yes,known algebra,assumed scalar vacuum; no physical identification
 TFT-SYNC-006 frozen one-loop RG separation,conditional theorem,exact rational and 45-digit rerun,pending-check,yes,reference benchmark,no UV completion claim
 TFT-SYNC-006 graph-only switches,archived degree sector,465 states and reversible connected graph,not checked,yes,reference reproduction,not electronic gauge transport
+TFT-GAUGE-001 discrete seed and kinematic completions,analytic,exact group and matrix tests,not checked,repository-origin,known algebra,kinematic not dynamic gauge selection
+TFT-GAUGE-001 joint projectivity and spinor holonomy,finite theorem,601 base and 3601 lift cycles exact,not checked,repository-origin,TFT-specific exact certificate,original CAL.524 fixed regular geometry; not dynamical link holonomy
+TFT-GAUGE-001 Hubbard and transport symmetry,conditional finite theorem,exact tangent rank and geometry,not checked,repository-origin,TFT-specific synthesis,full Fock on-site linear fixed-link class; particle number only
+TFT-GAUGE-001 collective symmetry and normalized commutator bound,conditional finite theorem,exact modular minors and graph distances,not checked,repository-origin,TFT-specific synthesis,spin-2 product and additive generators; not ground response or refinement
