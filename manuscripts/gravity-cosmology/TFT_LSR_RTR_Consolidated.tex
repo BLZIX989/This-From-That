@@ -1,0 +1,2298 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathrsfs,mathtools,booktabs,longtable,array,xcolor,hyperref,microtype}
+\usepackage[T1]{fontenc}\usepackage{calc}
+\setlength{\emergencystretch}{3em}
+\allowdisplaybreaks[2]
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black}
+\title{\textsc{This From That}\\[8pt] Laplacian Spectral Relativity and Relational Quantum Backreaction\\[6pt]\large Microscopic spectral factorization, induced dynamics and universal metric reconstruction}
+\author{Keith Blaze}
+\date{December 31, 2026\\TFT-LSR-RTR-001}
+\begin{document}
+\maketitle
+\begin{abstract}
+The two supplied derivations are consolidated in a single proof record. Part I preserves LSR.001--099; Part II preserves the detailed numerical equation namespace, including (53). Exact finite operator identities, inverse spectral moments, sixth-order dispersion, spectral-action matching and common-cone criteria are distinguished from conditional physical reconstruction. No new microscopic simulation or Lean verification is asserted.
+\end{abstract}
+\section*{Editorial and mathematical conventions}
+The two equation namespaces are intentionally retained to preserve provenance. Hopping weights in the energy-valued Hamiltonian carry energy units; in the dimensionless factorization benchmark an overall hopping scale is extracted first. All inverse resolvents are restricted to the excited-state subspace. Odd-frequency terms beyond the leading Berry term are not excluded by positivity; the even-frequency dispersion proof assumes they vanish or are negligible at the required order. A common principal cone is a hypothesis to test, not a consequence of the finite factorization. The massive dispersion formula is a quadratic effective approximation unless the full pole is controlled. Interactive interface fragments have been removed. Historical numerical benchmarks are not new computational certificates.
+\clearpage\tableofcontents\clearpage
+\section{Part I: Consolidated LSR equation register}\label{part-i-canonical-lsr-equation-register}
+
+\subsection{\texorpdfstring{\textbf{I. Microscopic mathematical foundation}}{I. Microscopic mathematical foundation}}\label{i.-microscopic-mathematical-foundation}
+
+\subsubsection{\texorpdfstring{\textbf{Definition 1 --- Relational quantum structure}}{Definition 1 --- Relational quantum structure}}\label{definition-1-relational-quantum-structure}
+
+Let the microscopic system be
+
+\[ \boxed{ \mathfrak M= (\mathcal C,\mathcal H_{\mathrm{kin}}, \mathcal U,\mathcal A,H,\rho). } \tag{LSR.001} \]
+
+Here:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.4706}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5294}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Object
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mathematical responsibility
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(\mathcal C\) & Admissible relational configurations \\
+\(\mathcal H_{\mathrm{kin}}\) & Microscopic kinematic Hilbert space \\
+\(\mathcal U\) & Relational transport operators \\
+\(\mathcal A\) & Observable algebra \\
+\(H\) & Microscopic Hamiltonian \\
+\(\rho\) & Quantum state \\
+\(\Pi\) & Physical gauge projection \\
+\end{longtable}
+
+The physical Hilbert space is
+
+\[ \mathcal H_{\mathrm{phys}} = \operatorname{Ran}\Pi, \qquad [H,\Pi]=0. \tag{LSR.002} \]
+
+Assume the microscopic Hamiltonian has the TFT decomposition
+
+\[ \boxed{ H=H_{\mathrm{hop}}+H_U+H_E. } \tag{LSR.003} \]
+
+The original transport architecture is represented schematically by
+
+\[ W_{xy} = L(h_{xy})P(p_{xy})\otimes S_{xy}, \tag{LSR.004} \]
+
+with quaternionic, permutation and spin transport contributions.
+
+For the following construction, require
+
+\[ W_{yx}=W_{xy}^{\dagger}, \qquad W_{xy}^{\dagger}W_{xy}=\mathbf1. \tag{LSR.005} \]
+
+These are explicit mathematical hypotheses. Their canonical realization throughout the original microscopic configuration space remains a separate obligation.
+
+\subsection{\texorpdfstring{\textbf{II. Exact relational Laplacian theorem}}{II. Exact relational Laplacian theorem}}\label{ii.-exact-relational-laplacian-theorem}
+
+\subsubsection{\texorpdfstring{\textbf{Theorem 1 --- Microscopic spectral geometry}}{Theorem 1 --- Microscopic spectral geometry}}\label{theorem-1-microscopic-spectral-geometry}
+
+Let
+
+\[ \mathcal G=(\mathcal V,\mathcal E) \]
+
+be a finite undirected graph with positive symmetric edge weights \(w_{xy}\).
+
+Define the covariant incidence operator
+
+\[ (D_W\psi)_{xy} = \sqrt{w_{xy}} (\psi_x-W_{xy}\psi_y). \tag{LSR.006} \]
+
+Then the associated connection Laplacian satisfies
+
+\[ \boxed{ L_W=D_W^\dagger D_W\succeq0. } \tag{LSR.007} \]
+
+\textbf{Proof.}
+
+For every \(\psi\),
+
+\[ \begin{aligned} \langle\psi,L_W\psi\rangle &=\langle D_W\psi,D_W\psi\rangle\\ &=\sum_{\{x,y\}\in\mathcal E} w_{xy}\|\psi_x-W_{xy}\psi_y\|^2\\ &\geq0. \end{aligned} \]
+
+Hence \(L_W\) is positive semidefinite. \(\square\)
+
+Expanding the quadratic form,
+
+\[ \begin{aligned} \langle\psi,L_W\psi\rangle =\sum_{\{x,y\}}w_{xy}\big[ &\|\psi_x\|^2+\|\psi_y\|^2\\ &-2\operatorname{Re} \langle\psi_x,W_{xy}\psi_y\rangle \big]. \end{aligned} \]
+
+Define
+
+\[ (A_W\psi)_x = \sum_{y\sim x}w_{xy}W_{xy}\psi_y, \]
+
+and
+
+\[ (D_w\psi)_x = \sum_{y\sim x}w_{xy}\psi_x. \]
+
+Therefore,
+
+\[ \boxed{L_W=D_w-A_W.} \tag{LSR.008} \]
+
+For the negative-adjacency hopping convention,
+
+\[ H_{\mathrm{hop}}^{(1)}=-A_W, \]
+
+we obtain the first central correspondence:
+
+\[ \boxed{ H_{\mathrm{hop}}^{(1)}=L_W-D_w. } \tag{LSR.009} \]
+
+This establishes an exact algebraic relationship between LSR geometry and microscopic quantum transport.
+
+\subsubsection{\texorpdfstring{\textbf{Corollary 1 --- Regular-graph spectral equivalence}}{Corollary 1 --- Regular-graph spectral equivalence}}\label{corollary-1-regular-graph-spectral-equivalence}
+
+If the graph is weighted regular,
+
+\[ D_w=d_w\mathbf1, \]
+
+then
+
+\[ \operatorname{spec}(H_{\mathrm{hop}}^{(1)}) = \operatorname{spec}(L_W)-d_w. \tag{LSR.010} \]
+
+Consequently,
+
+\[ e^{-itH_{\mathrm{hop}}^{(1)}/\hbar} = e^{itd_w/\hbar} e^{-itL_W/\hbar}. \tag{LSR.011} \]
+
+The two one-particle evolutions differ only by a global phase.
+
+This is an exact finite-dimensional result, independent of any continuum or gravitational assumptions.
+
+\subsection{\texorpdfstring{\textbf{III. Interacting spectral correspondence}}{III. Interacting spectral correspondence}}\label{iii.-interacting-spectral-correspondence}
+
+\subsubsection{\texorpdfstring{\textbf{Theorem 2 --- Second-quantized LSR--RTR identity}}{Theorem 2 --- Second-quantized LSR--RTR identity}}\label{theorem-2-second-quantized-lsrrtr-identity}
+
+Define fermionic second quantization by
+
+\[ d\Gamma(B) = \sum_{x,y}c_x^\dagger B_{xy}c_y. \]
+
+By linearity,
+
+\[ d\Gamma(L_W-D_w) = d\Gamma(L_W)-d\Gamma(D_w). \]
+
+The interacting Hamiltonian becomes
+
+\[ \boxed{ H= d\Gamma(L_W) -d\Gamma(D_w) +H_U+H_E. } \tag{LSR.012} \]
+
+On a weighted regular graph in a fixed particle-number sector \(N\),
+
+\[ d\Gamma(D_w)=d_wN\mathbf1. \]
+
+Define
+
+\[ \widetilde H=d\Gamma(L_W)+H_U+H_E. \]
+
+Then
+
+\[ H=\widetilde H-d_wN\mathbf1. \]
+
+If \(E_0\) and \(\widetilde E_0\) are the respective ground-state energies,
+
+\[ E_0=\widetilde E_0-d_wN. \]
+
+It follows that
+
+\[ \boxed{ H-E_0 = \widetilde H-\widetilde E_0. } \tag{LSR.013} \]
+
+For an isolated ground state, define the reduced resolvent
+
+\[ R_0=(H-E_0)^{-1}_{\perp}. \]
+
+Substitution gives
+
+\[ \boxed{ R_0= \left[ d\Gamma(L_W)+H_U+H_E-\widetilde E_0 \right]^{-1}_{\perp}. } \tag{LSR.014} \]
+
+This is the exact mathematical interface between Laplacian Spectral Relativity and Spectral Positivity Governance.
+
+The geometric Laplacian is an explicit constituent of the interacting operator generating quantum spectral response.
+
+It does not follow that the geometric eigenvalues and interacting excitation energies are identical. The Hubbard and electric interactions, physical projection and vacuum structure remain essential.
+
+\subsection{\texorpdfstring{\textbf{IV. Spectral factorization and the origin of relativistic scaling}}{IV. Spectral factorization and the origin of relativistic scaling}}\label{iv.-spectral-factorization-and-the-origin-of-relativistic-scaling}
+
+\subsubsection{\texorpdfstring{\textbf{Theorem 3 --- Graded square-root correspondence}}{Theorem 3 --- Graded square-root correspondence}}\label{theorem-3-graded-square-root-correspondence}
+
+Let
+
+\[ D_W:\mathcal H_V\rightarrow\mathcal H_E. \]
+
+Construct the graded self-adjoint operator
+
+\[ \boxed{ \mathscr D_W= \begin{pmatrix} 0&D_W^\dagger\\ D_W&0 \end{pmatrix}. } \tag{LSR.015} \]
+
+Its grading is
+
+\[ \gamma= \begin{pmatrix} \mathbf1_V&0\\ 0&-\mathbf1_E \end{pmatrix}, \]
+
+satisfying
+
+\[ \{\gamma,\mathscr D_W\}=0. \]
+
+Squaring yields
+
+\[ \boxed{ \mathscr D_W^2= \begin{pmatrix} L_W&0\\ 0&D_WD_W^\dagger \end{pmatrix}. } \tag{LSR.016} \]
+
+Suppose
+
+\[ L_Wv_n=\lambda_nv_n, \qquad \lambda_n>0. \]
+
+Define
+
+\[ u_n=\frac{D_Wv_n}{\sqrt{\lambda_n}}. \]
+
+Then
+
+\[ D_W^\dagger u_n=\sqrt{\lambda_n}v_n. \]
+
+Consequently,
+
+\[ \mathscr D_W \frac1{\sqrt2} \begin{pmatrix} v_n\\ \pm u_n \end{pmatrix} = \pm\sqrt{\lambda_n} \frac1{\sqrt2} \begin{pmatrix} v_n\\ \pm u_n \end{pmatrix}. \]
+
+Therefore,
+
+\[ \boxed{ \operatorname{spec}_{\ne0}(\mathscr D_W) = \{\pm\sqrt{\lambda_n}\}. } \tag{LSR.017} \]
+
+The nonzero spectra of the two Laplacian blocks coincide, including multiplicities. Their zero-mode dimensions need not coincide.
+
+\subsubsection{\texorpdfstring{\textbf{The original LSR dispersion obstruction}}{The original LSR dispersion obstruction}}\label{the-original-lsr-dispersion-obstruction}
+
+For a translation-invariant scalar lattice,
+
+\[ \lambda_L(\mathbf k) = 2\sum_r w_r [1-\cos(\ell\mathbf k\cdot d_r)]. \tag{LSR.018} \]
+
+Expanding,
+
+\[ \begin{aligned} \lambda_L(\mathbf k) ={}&\ell^2\sum_r w_r(\mathbf k\cdot d_r)^2\\ &-\frac{\ell^4}{12} \sum_r w_r(\mathbf k\cdot d_r)^4\\ &+\frac{\ell^6}{360} \sum_r w_r(\mathbf k\cdot d_r)^6\\ &+O(\ell^8|\mathbf k|^8). \end{aligned} \tag{LSR.019} \]
+
+The original LSR quantum evolution,
+
+\[ i\partial_t\psi=\Omega_0L\psi, \]
+
+implies
+
+\[ \partial_t^2\psi=-\Omega_0^2L^2\psi. \]
+
+Therefore,
+
+\[ \boxed{ \omega(\mathbf k)=\Omega_0\lambda_L(\mathbf k) =O(|\mathbf k|^2). } \tag{LSR.020} \]
+
+The original microscopic quantum walk has dynamical exponent \(z=2\), not \(z=1\).
+
+This obstruction was independently identified in both supplied reconciliations.
+
+However, consider the alternative factorized evolution
+
+\[ i\partial_t\Psi = \frac{c_*}{\ell}\mathscr D_W\Psi, \tag{LSR.021} \]
+
+where the weights are dimensionless.
+
+By Theorem 3,
+
+\[ \partial_t^2\Psi = -\frac{c_*^2}{\ell^2}\mathscr D_W^2\Psi. \]
+
+Restricting the second-order equation to the vertex block,
+
+\[ \boxed{ \partial_t^2\psi + \frac{c_*^2}{\ell^2}L_W\psi=0. } \tag{LSR.022} \]
+
+For a scalar gapless branch with a quadratic Laplacian symbol,
+
+\[ \omega^2(\mathbf k) = c_*^2g^{ij}k_i k_j +O(c_*^2\ell^2|\mathbf k|^4). \tag{LSR.023} \]
+
+This establishes an exact algebraic mechanism through which the original LSR geometry can support relativistic scaling.
+
+It does not establish that the original TFT Hamiltonian generates the factorized dynamics.
+
+\subsubsection{\texorpdfstring{\textbf{Three realizations of the same spatial spectrum}}{Three realizations of the same spatial spectrum}}\label{three-realizations-of-the-same-spatial-spectrum}
+
+Original quantum walk --- quadratic
+
+Graded spectral factorization --- linear
+
+Collective induced dynamics --- linear, if matched
+
+Analytical infrared comparison with normalized coefficients, not simulated microscopic TFT data.
+
+\subsection{\texorpdfstring{\textbf{V. Spectral Positivity Governance}}{V. Spectral Positivity Governance}}\label{v.-spectral-positivity-governance}
+
+We now derive the second route to relativistic dynamics directly from quantum response.
+
+Let the microscopic Hamiltonian depend smoothly on real relational source coordinates \(q^A\):
+
+\[ H=H(\mathbf q). \]
+
+Define the source operators
+
+\[ \boxed{ Q_A=\partial_AH, \qquad H_{AB}=\partial_A\partial_BH. } \tag{LSR.024} \]
+
+Assume a nondegenerate isolated physical ground state,
+
+\[ H|0\rangle=E_0|0\rangle. \]
+
+Let
+
+\[ P_\perp=\mathbf1-|0\rangle\langle0|, \]
+
+and introduce connected source vectors
+
+\[ |\eta_A\rangle=P_\perp Q_A|0\rangle. \tag{LSR.025} \]
+
+The reduced resolvent is positive on the excited-state subspace:
+
+\[ R_0=P_\perp[(H-E_0)|_{\operatorname{Ran}P_\perp}]^{-1}P_\perp. \]
+
+\subsubsection{\texorpdfstring{\textbf{Theorem 4 --- Positive connected spectral moments}}{Theorem 4 --- Positive connected spectral moments}}\label{theorem-4-positive-connected-spectral-moments}
+
+Define
+
+\[ \boxed{ M_{AB}^{(r)} = \langle\eta_A|R_0^r|\eta_B\rangle. } \tag{LSR.026} \]
+
+For every real \(r\) for which the moments exist,
+
+\[ M^{(r)}\succeq0. \]
+
+\textbf{Proof.}
+
+For arbitrary coefficients \(z_A\), let
+
+\[ |\eta_z\rangle=\sum_Az_A|\eta_A\rangle. \]
+
+Then
+
+\[ \begin{aligned} z^\dagger M^{(r)}z &=\langle\eta_z|R_0^r|\eta_z\rangle\\ &=\|R_0^{r/2}\eta_z\|^2\\ &\geq0. \end{aligned} \]
+
+Thus \(M^{(r)}\) is positive semidefinite. \(\square\)
+
+Using the spectral decomposition of \(H\),
+
+\[ \boxed{ M_{AB}^{(r)} = \int_0^\infty E^{-r}\,d\mu_{AB}(E), } \tag{LSR.027} \]
+
+where
+
+\[ d\mu_{AB}(E) = \sum_{n>0} \langle0|Q_A|n\rangle \langle n|Q_B|0\rangle \delta(E-\Delta_n)\,dE, \]
+
+and
+
+\[ \Delta_n=E_n-E_0. \]
+
+The resulting hierarchy is:
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Spectral moment & Mathematical response \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(M^{(0)}\) & Connected covariance \\
+\(M^{(1)}\) & Static susceptibility \\
+\(M^{(2)}\) & Quantum geometric tensor \\
+\(M^{(3)}\) & Induced inertia \\
+\(M^{(5)}\) & Fourth-order temporal response \\
+\(M^{(7)}\) & Sixth-order temporal response \\
+\end{longtable}
+
+These quantities originate from one interacting spectral measure rather than independently supplied phenomenological coefficients.
+
+\subsection{\texorpdfstring{\textbf{VI. Relational Quantum Backreaction}}{VI. Relational Quantum Backreaction}}\label{vi.-relational-quantum-backreaction}
+
+\subsubsection{\texorpdfstring{\textbf{Theorem 5 --- Exact vacuum-energy Hessian}}{Theorem 5 --- Exact vacuum-energy Hessian}}\label{theorem-5-exact-vacuum-energy-hessian}
+
+Differentiating the ground-state eigenvalue equation,
+
+\[ H|0\rangle=E_0|0\rangle, \]
+
+and projecting orthogonally to the ground state gives
+
+\[ P_\perp|\partial_A0\rangle = -R_0Q_A|0\rangle. \tag{LSR.028} \]
+
+The Hellmann--Feynman identity yields
+
+\[ \partial_AE_0=\langle0|Q_A|0\rangle. \]
+
+Differentiating once more,
+
+\[ \boxed{ K_{AB} = \partial_A\partial_BE_0 = \langle H_{AB}\rangle_0 - 2\operatorname{Re}M_{AB}^{(1)}. } \tag{LSR.029} \]
+
+Define
+
+\[ A_{AB}=\langle H_{AB}\rangle_0, \]
+
+and
+
+\[ B_{AB}=2\operatorname{Re}M_{AB}^{(1)}. \]
+
+Then
+
+\[ \boxed{K=A-B.} \tag{LSR.030} \]
+
+Because \(B\succeq0\),
+
+\[ K\preceq A. \]
+
+At a stable vacuum minimum,
+
+\[ \boxed{0\preceq K\preceq A.} \tag{LSR.031} \]
+
+Quantum backreaction therefore reduces the direct static stiffness by a positive semidefinite spectral response.
+
+\subsubsection{\texorpdfstring{\textbf{Theorem 6 --- Induced temporal inertia}}{Theorem 6 --- Induced temporal inertia}}\label{theorem-6-induced-temporal-inertia}
+
+The symmetric Euclidean frequency-dependent susceptibility is
+
+\[ \chi_{AB}(i\omega) = 2\operatorname{Re} \int_0^\infty \frac{E}{E^2+\hbar^2\omega^2} \,d\mu_{AB}(E). \tag{LSR.032} \]
+
+For controlled inverse moments, expand
+
+\[ \frac{E}{E^2+\hbar^2\omega^2} = \frac1E -\frac{\hbar^2\omega^2}{E^3} +\frac{\hbar^4\omega^4}{E^5} -\frac{\hbar^6\omega^6}{E^7} +\cdots. \]
+
+Therefore,
+
+\[ \begin{aligned} \chi(i\omega) ={}&2\operatorname{Re}M^{(1)} -2\hbar^2\omega^2\operatorname{Re}M^{(3)}\\ &+2\hbar^4\omega^4\operatorname{Re}M^{(5)}\\ &-2\hbar^6\omega^6\operatorname{Re}M^{(7)} +\cdots. \end{aligned} \]
+
+Define
+
+\[ \boxed{ \begin{aligned} I&=2\hbar^2\operatorname{Re}M^{(3)},\\ J&=2\hbar^4\operatorname{Re}M^{(5)},\\ L&=2\hbar^6\operatorname{Re}M^{(7)}. \end{aligned} } \tag{LSR.033} \]
+
+It follows that
+
+\[ I,J,L\succeq0. \]
+
+The even-frequency Euclidean response kernel becomes
+
+\[ \boxed{ \mathcal K_E(\omega) = K+\omega^2I-\omega^4J+\omega^6L+\cdots. } \tag{LSR.034} \]
+
+Below the excitation threshold, analytic continuation produces the corresponding even retarded kernel,
+
+\[ \mathcal K_R(\omega) = K-\omega^2I-\omega^4J-\omega^6L+\cdots. \tag{LSR.035} \]
+
+In the general case, the antisymmetric Berry response must also be included:
+
+\[ \boxed{ \mathcal F_{AB} = -2\hbar\operatorname{Im}M_{AB}^{(2)}. } \tag{LSR.036} \]
+
+With a consistent Fourier convention, the full low-frequency kernel has the structure
+
+\[ \boxed{ \mathcal K_R = K+i\omega\mathcal F -\omega^2I-\omega^4J-\omega^6L+\cdots. } \tag{LSR.037} \]
+
+This is the microscopic response mechanism missing from the original LSR formulation.
+
+It establishes induced second-order temporal coefficients without postulating a relativistic wave equation. Promoting the sources to autonomous physical dynamical coordinates still requires a justified collective reduction.
+
+\subsection{\texorpdfstring{\textbf{VII. Universal spectral constraints}}{VII. Universal spectral constraints}}\label{vii.-universal-spectral-constraints}
+
+The positivity of the spectral measure imposes additional restrictions on the induced dynamics.
+
+\subsubsection{\texorpdfstring{\textbf{Theorem 7 --- Spectral moment inequality}}{Theorem 7 --- Spectral moment inequality}}\label{theorem-7-spectral-moment-inequality}
+
+For a real scalar source channel, define
+
+\[ B=2\int E^{-1}\,d\mu(E), \]
+
+\[ I=2\hbar^2\int E^{-3}\,d\mu(E), \]
+
+and
+
+\[ J=2\hbar^4\int E^{-5}\,d\mu(E). \]
+
+By Cauchy--Schwarz,
+
+\[ \left(\int E^{-3}\,d\mu\right)^2 \leq \left(\int E^{-1}\,d\mu\right) \left(\int E^{-5}\,d\mu\right). \]
+
+Hence
+
+\[ \boxed{I^2\leq BJ.} \tag{LSR.038} \]
+
+Similarly,
+
+\[ \boxed{J^2\leq IL.} \tag{LSR.039} \]
+
+Equality in either nontrivial scalar inequality occurs when the spectral measure is supported on a single positive excitation energy.
+
+Thus a genuinely dispersed excitation spectrum produces strict inequalities.
+
+For matrix-valued response, the corresponding block Gram matrices satisfy
+
+\[ \boxed{ \begin{pmatrix} B&I\\ I&J \end{pmatrix} \succeq0, \qquad \begin{pmatrix} I&J\\ J&L \end{pmatrix} \succeq0. } \tag{LSR.040} \]
+
+When the relevant matrices are invertible, Schur complementation gives
+
+\[ J\succeq IB^{-1}I, \]
+
+\[ L\succeq JI^{-1}J. \tag{LSR.041} \]
+
+These are exact mathematical restrictions on the higher-order effective dynamics.
+
+The microscopic theory cannot choose its induced temporal coefficients arbitrarily.
+
+\subsection{\texorpdfstring{\textbf{VIII. Reconstructing spatial geometry}}{VIII. Reconstructing spatial geometry}}\label{viii.-reconstructing-spatial-geometry}
+
+For a scalar translation-invariant relational network, the quadratic propagation tensor is
+
+\[ \boxed{ G_{\mathrm{prop}}^{ij} = \ell^2\sum_r w_r d_r^id_r^j. } \tag{LSR.042} \]
+
+For every spatial covector \(k_i\),
+
+\[ k_iG_{\mathrm{prop}}^{ij}k_j = \ell^2\sum_rw_r(\mathbf k\cdot d_r)^2. \]
+
+Therefore,
+
+\[ G_{\mathrm{prop}}\succeq0. \]
+
+If the positively weighted directions span the spatial vector space,
+
+\[ \boxed{G_{\mathrm{prop}}\succ0.} \tag{LSR.043} \]
+
+After normalization, define the candidate inverse spatial metric
+
+\[ g^{ij} = \frac{G_{\mathrm{prop}}^{ij}}{\ell^2}. \tag{LSR.044} \]
+
+The normalization of the weights must be fixed consistently across sectors.
+
+\subsubsection{\texorpdfstring{\textbf{Theorem 8 --- Freudenthal propagation obstruction}}{Theorem 8 --- Freudenthal propagation obstruction}}\label{theorem-8-freudenthal-propagation-obstruction}
+
+Consider the seven positive edge directions
+
+\[ \begin{aligned} d_1&=(1,0,0),&d_2&=(0,1,0),\\ d_3&=(0,0,1),&d_4&=(1,1,0),\\ d_5&=(1,0,1),&d_6&=(0,1,1),\\ d_7&=(1,1,1). \end{aligned} \]
+
+Then
+
+\[ \frac{G_{\mathrm{prop}}}{\ell^2} = \begin{pmatrix} w_1+w_4+w_5+w_7&w_4+w_7&w_5+w_7\\ w_4+w_7&w_2+w_4+w_6+w_7&w_6+w_7\\ w_5+w_7&w_6+w_7&w_3+w_5+w_6+w_7 \end{pmatrix}. \tag{LSR.045} \]
+
+For equal weights \(w_r=w>0\),
+
+\[ G_F=w\ell^2 \begin{pmatrix} 4&2&2\\ 2&4&2\\ 2&2&4 \end{pmatrix}. \]
+
+Writing
+
+\[ G_F=w\ell^2(2\mathbf1+2\mathbf e\mathbf e^T), \qquad \mathbf e=(1,1,1)^T, \]
+
+immediately gives
+
+\[ \boxed{ \operatorname{spec}(G_F)=w\ell^2\{2,2,8\}. } \tag{LSR.046} \]
+
+For scalar inertia, the principal speed ratio is
+
+\[ \boxed{ \frac{c_\parallel}{c_\perp}=2. } \tag{LSR.047} \]
+
+Moreover, for arbitrary strictly positive weights,
+
+\[ G_{\mathrm{prop}}^{12} = \ell^2(w_4+w_7)>0. \]
+
+Consequently, no strictly positive scalar weighting of these seven directions produces a tensor proportional to the identity in the reference Euclidean coordinates.
+
+This is an exact obstruction for the specified Freudenthal scalar Laplacian, not a general obstruction to emergent relativity.
+
+The physical question is whether independently reconstructed sectors agree on the same metric.
+
+\subsection{\texorpdfstring{\textbf{IX. Dynamical Metric Universality}}{IX. Dynamical Metric Universality}}\label{ix.-dynamical-metric-universality}
+
+Let \(s\) label an independently identified physical collective sector.
+
+Assume that its physical constraints have been reduced, its inertia is positive definite and its static stiffness has a gapless expansion,
+
+\[ K_s(\mathbf k) = C_s^{ij}k_i k_j+O(|\mathbf k|^4). \tag{LSR.048} \]
+
+Define
+
+\[ \boxed{ C_s^{ij} = \left. \frac12 \frac{\partial^2K_s} {\partial k_i\partial k_j} \right|_{\mathbf k=0}. } \tag{LSR.049} \]
+
+The normalized principal propagation tensor is
+
+\[ \boxed{ V_s^{ij} = I_s^{-1/2}C_s^{ij}I_s^{-1/2}. } \tag{LSR.050} \]
+
+For a scalar response channel whose inertia is entirely induced,
+
+\[ \boxed{ V_s^{ij} = \frac{ \left.\partial_{k_i}\partial_{k_j}K_s\right|_0 }{ 4\hbar^2\displaystyle\int E^{-3}\,d\mu_s(E) }. } \tag{LSR.051} \]
+
+This equation is a direct candidate microscopic reconstruction of the propagation tensor.
+
+It relates spatial stiffness to temporal spectral inertia.
+
+\subsubsection{\texorpdfstring{\textbf{Theorem 9 --- Conditional universal metric correspondence}}{Theorem 9 --- Conditional universal metric correspondence}}\label{theorem-9-conditional-universal-metric-correspondence}
+
+Suppose the following conditions hold in a controlled infrared and refinement limit:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The physical collective inertia remains positive and admits a controlled normalization.
+\item
+  The homogeneous physical stiffness vanishes.
+\item
+  The normalized Berry term is \(o(|\mathbf k|)\).
+\item
+  Higher-frequency and spatial corrections are uniformly subleading on the scale \(\omega=O(|\mathbf k|)\).
+\item
+  The normalized propagation tensors converge to a common positive spatial metric:
+\end{enumerate}
+
+\[ V_s^{ij} \longrightarrow c_*^2g^{ij}\mathbf1_s. \]
+
+Then the leading collective characteristic equation in every such sector is
+
+\[ \boxed{ \omega^2 = c_*^2g^{ij}k_i k_j +o(|\mathbf k|^2). } \tag{LSR.052} \]
+
+\textbf{Proof.}
+
+Normalize the retarded kernel by the inertia:
+
+\[ \widehat{\mathcal K}_s = I_s^{-1/2}\mathcal K_s^RI_s^{-1/2}. \]
+
+Using the preceding hypotheses,
+
+\[ \widehat{\mathcal K}_s = V_s^{ij}k_i k_j -\omega^2\mathbf1_s +o(|\mathbf k|^2) \]
+
+on the stated frequency scale.
+
+Taking the common-metric limit,
+
+\[ \widehat{\mathcal K}_s = \left( c_*^2g^{ij}k_i k_j-\omega^2 \right)\mathbf1_s +o(|\mathbf k|^2). \]
+
+The leading characteristic roots therefore satisfy Equation (LSR.052). \(\square\)
+
+For a nondissipative isolated physical pole, this supplies the required relativistic infrared dispersion. Existence of such a pole and its positive residue must be verified independently.
+
+The corresponding inverse spacetime metric, in a common time coordinate and vanishing-shift frame, is
+
+\[ \boxed{ g_{\mathrm{eff}}^{\mu\nu} = \begin{pmatrix} -c_*^{-2}&0\\ 0&g^{ij} \end{pmatrix}. } \tag{LSR.053} \]
+
+Its signature is Lorentzian because \(g^{ij}\succ0\).
+
+For massless characteristic covectors,
+
+\[ \boxed{ g_{\mathrm{eff}}^{\mu\nu}k_\mu k_\nu=0. } \tag{LSR.054} \]
+
+This is the common causal geometry required by LSR.
+
+It is a conditional reconstruction of the principal characteristic cone, not yet a derivation of the full nonlinear Lorentzian field theory.
+
+\subsection{\texorpdfstring{\textbf{X. Coordinate-invariant universality theorem}}{X. Coordinate-invariant universality theorem}}\label{x.-coordinate-invariant-universality-theorem}
+
+Two sectors may possess anisotropic coordinate representations while sharing precisely the same physical propagation geometry.
+
+Let \(V_s,V_t\) be positive-definite spatial propagation matrices, with a common temporal normalization.
+
+Define
+
+\[ \mathcal U_{st} = V_s^{-1/2}V_tV_s^{-1/2}. \tag{LSR.055} \]
+
+Its eigenvalues coincide with the generalized eigenvalues of the pair \((V_t,V_s)\).
+
+Under a common invertible coordinate transformation \(T\),
+
+\[ V_s'=TV_sT^T, \qquad V_t'=TV_tT^T. \]
+
+Then
+
+\[ (V_s')^{-1}V_t' = T^{-T}(V_s^{-1}V_t)T^T. \]
+
+The transformed matrix is similar to \(V_s^{-1}V_t\).
+
+Consequently, its eigenvalues are unchanged.
+
+\subsubsection{\texorpdfstring{\textbf{Theorem 10 --- Invariant common-cone criterion}}{Theorem 10 --- Invariant common-cone criterion}}\label{theorem-10-invariant-common-cone-criterion}
+
+Define
+
+\[ \boxed{ \mathcal E_{st} = \left[ \sum_{j=1}^{3} \ln^2\lambda_j(\mathcal U_{st}) \right]^{1/2}. } \tag{LSR.056} \]
+
+Then
+
+\[ \boxed{ \mathcal E_{st}=0 \iff V_s=V_t. } \tag{LSR.057} \]
+
+\textbf{Proof.}
+
+If \(V_s=V_t\), then \(\mathcal U_{st}=\mathbf1\), and every logarithm vanishes.
+
+Conversely, if \(\mathcal E_{st}=0\), every eigenvalue of the positive-definite symmetric matrix \(\mathcal U_{st}\) equals one.
+
+Therefore,
+
+\[ \mathcal U_{st}=\mathbf1, \]
+
+and hence
+
+\[ V_t=V_s. \]
+
+\(\square\)
+
+This is a necessary and sufficient common-metric criterion for the specified scalar propagation tensors. Matrix-valued polarization sectors require the stronger direction-dependent principal-symbol comparison of Theorem 9.
+
+\subsubsection{\texorpdfstring{\textbf{Exact analytical benchmark}}{Exact analytical benchmark}}\label{exact-analytical-benchmark}
+
+Take
+
+\[ V_1=G_F= \begin{pmatrix} 4&2&2\\ 2&4&2\\ 2&2&4 \end{pmatrix}, \]
+
+and introduce an illustrative second sector,
+
+\[ V_2(\eta) = (1-\eta)G_F+4\eta\mathbf1. \]
+
+Their generalized eigenvalues are exactly
+
+\[ \boxed{ \lambda(\mathcal U_{12}) = \left\{ 1+\eta,\, 1+\eta,\, 1-\frac{\eta}{2} \right\}. } \tag{LSR.058} \]
+
+Therefore,
+
+\[ \boxed{ \mathcal E_{12}(\eta) = \sqrt{ 2\ln^2(1+\eta) + \ln^2(1-\eta/2) }. } \tag{LSR.059} \]
+
+\subsection{\texorpdfstring{\textbf{XI. The unified dispersion relation through sixth order}}{XI. The unified dispersion relation through sixth order}}\label{xi.-the-unified-dispersion-relation-through-sixth-order}
+
+For a decoupled physical polarization with negligible odd-frequency response, write
+
+\[ \begin{aligned} K(k)&=C_2k^2+C_4k^4+C_6k^6+\cdots,\\ I(k)&=I_0+I_2k^2+I_4k^4+\cdots,\\ J(k)&=J_0+J_2k^2+\cdots,\\ L(k)&=L_0+\cdots. \end{aligned} \]
+
+The pole equation is
+
+\[ K(k)-I(k)\omega^2 -J(k)\omega^4-L(k)\omega^6=0. \tag{LSR.060} \]
+
+Assume
+
+\[ \omega^2=c_*^2k^2+\alpha k^4+\beta k^6+O(k^8). \]
+
+Equating the coefficients of \(k^2\),
+
+\[ C_2-I_0c_*^2=0. \]
+
+Thus,
+
+\[ \boxed{c_*^2=\frac{C_2}{I_0}.} \tag{LSR.061} \]
+
+Equating the coefficients of \(k^4\),
+
+\[ C_4-I_0\alpha-I_2c_*^2-J_0c_*^4=0. \]
+
+Hence,
+
+\[ \boxed{ \alpha= \frac{C_4-I_2c_*^2-J_0c_*^4}{I_0}. } \tag{LSR.062} \]
+
+Finally, equating the coefficients of \(k^6\),
+
+\[ \boxed{ \beta= \frac{ C_6-I_2\alpha-I_4c_*^2 -2J_0c_*^2\alpha -J_2c_*^4-L_0c_*^6 }{I_0}. } \tag{LSR.063} \]
+
+The consolidated dispersion law is therefore
+
+\[ \boxed{ \omega_s^2 = c_*^2k^2+\alpha_sk^4+\beta_sk^6+\cdots. } \tag{LSR.064} \]
+
+The important physical implication is that different sectors could share the same leading relativistic geometry while retaining distinct higher-order spectral corrections.
+
+\[ c_{\mathrm{grav}}=c_{\mathrm{EM}} \]
+
+does not require
+
+\[ \alpha_{\mathrm{grav}}=\alpha_{\mathrm{EM}} \]
+
+or
+
+\[ \beta_{\mathrm{grav}}=\beta_{\mathrm{EM}}. \]
+
+This provides a precise realization of \textbf{unity without degeneracy}.
+
+\subsection{\texorpdfstring{\textbf{XII. Spectral dimension and spacetime reconstruction}}{XII. Spectral dimension and spacetime reconstruction}}\label{xii.-spectral-dimension-and-spacetime-reconstruction}
+
+Define the normalized heat trace
+
+\[ P(\sigma) = \frac1N\operatorname{Tr}e^{-\sigma L}. \tag{LSR.065} \]
+
+The effective spectral dimension is
+
+\[ \boxed{ d_s(\sigma) = -2\frac{d\ln P(\sigma)}{d\ln\sigma}. } \tag{LSR.066} \]
+
+For an infinite three-dimensional continuum with a positive quadratic spatial symbol,
+
+\[ P(\sigma)\propto\sigma^{-3/2}, \]
+
+and hence
+
+\[ d_s=3. \]
+
+Consider more generally an anisotropic Euclidean diffusion operator with symbol
+
+\[ p_0^2+\kappa_z|\mathbf k|^{2z}, \qquad \kappa_z>0. \]
+
+Its return probability scales as
+
+\[ P(\sigma) \propto \int_{\mathbb R}dp_0 \int_{\mathbb R^3}d^3k\, e^{-\sigma(p_0^2+\kappa_z|\mathbf k|^{2z})}. \]
+
+Rescaling
+
+\[ p_0=\sigma^{-1/2}u, \qquad \mathbf k=\sigma^{-1/(2z)}\mathbf v \]
+
+gives
+
+\[ P(\sigma) \propto \sigma^{-1/2-3/(2z)}. \]
+
+Therefore,
+
+\[ \boxed{d_s=1+\frac3z.} \tag{LSR.067} \]
+
+For relativistic scaling,
+
+\[ z=1\implies d_s=4. \]
+
+For hypothetical ultraviolet scaling with \(z=3\),
+
+\[ d_s=2. \]
+
+A finite graph does not establish either continuum dimension automatically. For a finite Laplacian with zero modes, the spectral dimension approaches zero at both diffusion-time endpoints.
+
+A genuine continuum scaling window must be established through controlled refinement.
+
+\subsection{\texorpdfstring{\textbf{XIII. Spectral action and Einstein--Hilbert reconstruction}}{XIII. Spectral action and Einstein--Hilbert reconstruction}}\label{xiii.-spectral-action-and-einsteinhilbert-reconstruction}
+
+The original LSR manuscript proposed a spectral action of the form
+
+\[ S_{\mathrm{LSR}} = \operatorname{Tr}f(L/\Lambda^2). \]
+
+To establish its continuum interpretation, assume that a suitably normalized sequence of relational Laplacians converges to a positive scalar Laplace--Beltrami operator,
+
+\[ \Delta_g = -\frac1{\sqrt g} \partial_i(\sqrt g\,g^{ij}\partial_j). \tag{LSR.068} \]
+
+For this section, the target is a smooth closed four-dimensional Riemannian manifold, with a separately established Euclidean spacetime operator rather than merely a three-dimensional spatial Laplacian.
+
+The heat-kernel expansion is
+
+\[ \operatorname{Tr}e^{-t\Delta_g} \sim \frac1{(4\pi t)^2} \int_M \left[ 1+\frac t6R+O(t^2) \right]dV_g. \]
+
+Therefore,
+
+\[ \boxed{ \operatorname{Tr}e^{-t\Delta_g} = \frac{\operatorname{Vol}(M)}{16\pi^2t^2} + \frac1{96\pi^2t} \int_MR\,dV_g +O(1). } \tag{LSR.069} \]
+
+This corrects the original LSR curvature coefficient, as identified in both supplied investigations.
+
+Define the cutoff moments
+
+\[ F_2=\int_0^\infty uf(u)\,du, \qquad F_1=\int_0^\infty f(u)\,du. \]
+
+For a suitable smooth cutoff function,
+
+\[ \boxed{ \begin{aligned} S_{\mathrm{LSR}} \sim{}& \frac{\Lambda^4F_2}{16\pi^2} \int_MdV_g\\ &+ \frac{\Lambda^2F_1}{96\pi^2} \int_MR\,dV_g\\ &+O(\Lambda^0). \end{aligned} } \tag{LSR.070} \]
+
+Introduce
+
+\[ A_0=\frac{\Lambda^4F_2}{16\pi^2}, \qquad A_R=\frac{\Lambda^2F_1}{96\pi^2}. \]
+
+Then
+
+\[ S_{\mathrm{LSR}} = \int_M\sqrt g(A_0+A_RR+\cdots)d^4x. \tag{LSR.071} \]
+
+\subsubsection{\texorpdfstring{\textbf{Gravitational coupling}}{Gravitational coupling}}\label{gravitational-coupling}
+
+In natural units, matching the magnitude of the curvature coefficient to the Einstein--Hilbert normalization gives
+
+\[ A_R=\frac1{16\pi G}. \]
+
+Thus,
+
+\[ \boxed{ G_{\mathrm{match}} = \frac{6\pi}{\Lambda^2F_1}. } \tag{LSR.072} \]
+
+If the cutoff is calibrated to the Planck energy,
+
+\[ \Lambda=M_P=G^{-1/2}, \]
+
+then consistency requires
+
+\[ \boxed{F_1=6\pi\approx18.84956.} \tag{LSR.073} \]
+
+This is a calibration condition, not a prediction of \(G\).
+
+The dimensionless spectral moment must ultimately be determined independently.
+
+\subsubsection{\texorpdfstring{\textbf{Cosmological term}}{Cosmological term}}\label{cosmological-term}
+
+The magnitude of the ratio of the volume and curvature coefficients is
+
+\[ \frac{A_0}{2A_R} = 3\Lambda^2\frac{F_2}{F_1}. \]
+
+Consequently, under the corresponding Einstein--Hilbert coefficient matching,
+
+\[ \boxed{ |\Lambda_{\mathrm{cos,match}}| = 3\Lambda^2 \left|\frac{F_2}{F_1}\right|. } \tag{LSR.074} \]
+
+The sign depends on the action and continuation conventions.
+
+This also exposes a major unresolved physical problem: for a Planck-scale cutoff and ordinary order-one spectral moments, the bare cosmological term is enormously larger than the observed effective cosmological constant.
+
+The original LSR spectral action does not solve this discrepancy by itself.
+
+\subsubsection{\texorpdfstring{\textbf{Conditional Einstein variation}}{Conditional Einstein variation}}\label{conditional-einstein-variation}
+
+If a Lorentzian continuation with the correct normalization produces
+
+\[ S_{\mathrm{eff}} = \frac{c_*^3}{16\pi G} \int_M\sqrt{-g}(R-2\Lambda_{\mathrm{cos}})\,d^4x + S_{\mathrm{matter}}, \tag{LSR.075} \]
+
+where \(x^0=c_*t\), then metric variation yields
+
+\[ \boxed{ G_{\mu\nu} + \Lambda_{\mathrm{cos}}g_{\mu\nu} = \frac{8\pi G}{c_*^4}T_{\mu\nu}. } \tag{LSR.076} \]
+
+The trace-reversed form is
+
+\[ \boxed{ R_{\mu\nu} = \frac{8\pi G}{c_*^4} \left( T_{\mu\nu}-\frac12g_{\mu\nu}T \right) + \Lambda_{\mathrm{cos}}g_{\mu\nu}. } \tag{LSR.077} \]
+
+This establishes the conditional variational endpoint of the original LSR gravitational reconstruction.
+
+The outstanding task is to derive the effective action itself from the original microscopic theory.
+
+\subsection{\texorpdfstring{\textbf{XIV. Direct correspondence between spectral action and quantum response}}{XIV. Direct correspondence between spectral action and quantum response}}\label{xiv.-direct-correspondence-between-spectral-action-and-quantum-response}
+
+This is one of the most important additional mathematical interfaces obtained by combining the two investigations.
+
+Let
+
+\[ X(\mathbf q)=\frac{L_W(\mathbf q)}{\Lambda^2}. \]
+
+Define
+
+\[ S_{\mathrm{spec}}(\mathbf q) = \operatorname{Tr}f(X(\mathbf q)). \]
+
+The exact first variation is
+
+\[ \boxed{ \partial_AS_{\mathrm{spec}} = \operatorname{Tr}(f'(X)X_A). } \tag{LSR.078} \]
+
+In an eigenbasis of \(X\),
+
+\[ X|n\rangle=x_n|n\rangle, \]
+
+the second variation is
+
+\[ \boxed{ \begin{aligned} \partial_A\partial_BS_{\mathrm{spec}} ={}&\operatorname{Tr}(f'(X)X_{AB})\\ &+\sum_{m,n} f'^{[1]}(x_m,x_n) (X_A)_{mn}(X_B)_{nm}, \end{aligned} } \tag{LSR.079} \]
+
+where
+
+\[ f'^{[1]}(x,y) = \begin{cases} \dfrac{f'(x)-f'(y)}{x-y},&x\ne y,\\[6pt] f''(x),&x=y. \end{cases} \]
+
+Compare this with the exact interacting vacuum Hessian,
+
+\[ \boxed{ K_{AB}^{\mathrm{RTR}} = \langle H_{AB}\rangle_0 - 2\operatorname{Re} \langle\eta_A|R_0|\eta_B\rangle. } \tag{LSR.080} \]
+
+Both have a direct variation and a spectral transition contribution.
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+LSR spectral action & RTR microscopic response \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(f'(X)X_{AB}\) & Direct Hamiltonian stiffness \\
+Divided differences & Inverse excitation energies \\
+Geometric eigenvectors & Interacting quantum eigenstates \\
+Spectral cutoff & Physical excitation spectrum \\
+Geometric Hessian & Vacuum-energy Hessian \\
+\end{longtable}
+
+\subsubsection{\texorpdfstring{\textbf{A restricted exact correspondence}}{A restricted exact correspondence}}\label{a-restricted-exact-correspondence}
+
+There is a useful regime in which the two constructions can be related more strongly.
+
+Consider noninteracting fermions with one-particle Hamiltonian
+
+\[ h(\mathbf q)=L_W(\mathbf q)-d_w\mathbf1, \]
+
+where \(d_w\) is constant in the source coordinates.
+
+Suppose the lowest \(N\) eigenvalues are separated from the remaining spectrum by a positive gap.
+
+The fixed-particle-number ground-state energy is
+
+\[ E_0(\mathbf q) = \sum_{n=1}^{N}\epsilon_n(\mathbf q). \]
+
+Choose a smooth function \(F\) that agrees with \(x\) on the occupied spectral interval and vanishes on the unoccupied spectral interval.
+
+Then, locally in source space,
+
+\[ \boxed{ E_0(\mathbf q)=\operatorname{Tr}F(h(\mathbf q)). } \tag{LSR.081} \]
+
+Consequently,
+
+\[ \boxed{ \partial_A\partial_BE_0 = \partial_A\partial_B \operatorname{Tr}F(h). } \tag{LSR.082} \]
+
+For an occupied state \(n\) and unoccupied state \(m\),
+
+\[ F'(\epsilon_n)=1, \qquad F'(\epsilon_m)=0. \]
+
+The divided difference becomes
+
+\[ \frac{F'(\epsilon_n)-F'(\epsilon_m)} {\epsilon_n-\epsilon_m} = -\frac1{\epsilon_m-\epsilon_n}. \]
+
+Thus,
+
+\[ \boxed{ \begin{aligned} \partial_A\partial_BE_0 ={}&\sum_{n\in\mathrm{occ}} \langle n|h_{AB}|n\rangle\\ &-2\operatorname{Re} \sum_{\substack{n\in\mathrm{occ}\\m\in\mathrm{unocc}}} \frac{ \langle n|h_A|m\rangle \langle m|h_B|n\rangle }{ \epsilon_m-\epsilon_n }. \end{aligned} } \tag{LSR.083} \]
+
+This is exactly the noninteracting fermionic vacuum-response Hessian.
+
+\textbf{We therefore have an explicit mathematical regime in which the spectral-action variation and the connected quantum response are not merely analogous: they are equal.}
+
+The restriction is essential. The occupation-weighted function \(F\) is not automatically the original LSR ultraviolet cutoff function \(f\). The equality also does not extend automatically to the interacting Hubbard--electric Hamiltonian.
+
+Nevertheless, this provides a concrete starting point for deriving an interacting spectral-action correspondence.
+
+\subsection{\texorpdfstring{\textbf{XV. Entanglement-generated relational geometry}}{XV. Entanglement-generated relational geometry}}\label{xv.-entanglement-generated-relational-geometry}
+
+The original LSR weighting hypothesis is
+
+\[ \boxed{ w_{xy}[\rho] = \alpha I_\rho(x:y), \qquad \alpha\geq0. } \tag{LSR.084} \]
+
+Here,
+
+\[ I_\rho(x:y) = S(\rho_x)+S(\rho_y)-S(\rho_{xy}), \]
+
+and
+
+\[ S(\rho)=-\operatorname{Tr}(\rho\ln\rho). \]
+
+Equivalently,
+
+\[ I_\rho(x:y) = D_{\mathrm{rel}} (\rho_{xy}\Vert\rho_x\otimes\rho_y). \]
+
+Positivity of quantum relative entropy gives
+
+\[ I_\rho(x:y)\geq0. \]
+
+Consequently,
+
+\[ \boxed{ \langle\psi,L_W[\rho]\psi\rangle = \alpha\sum_{\{x,y\}} I_\rho(x:y) \|\psi_x-W_{xy}\psi_y\|^2 \geq0. } \tag{LSR.085} \]
+
+Thus the original LSR weighting prescription defines a mathematically admissible positive state-dependent connection Laplacian.
+
+For fixed transporters and differentiable reduced states,
+
+\[ \boxed{ \dot L_W[\rho] = \alpha\sum_e \dot I_\rho(e)\,D_e^\dagger D_e, } \tag{LSR.086} \]
+
+where \(D_e\) is the unweighted covariant edge difference.
+
+If the transporters themselves evolve, additional derivative terms appear.
+
+\subsubsection{\texorpdfstring{\textbf{Exact two-qubit benchmark}}{Exact two-qubit benchmark}}\label{exact-two-qubit-benchmark}
+
+For the pure state
+
+\[ |\Psi(\theta)\rangle = \cos\theta|00\rangle+\sin\theta|11\rangle, \]
+
+the mutual information is
+
+\[ I_\rho(x:y) = 2h_2(\sin^2\theta), \]
+
+where
+
+\[ h_2(p)=-p\ln p-(1-p)\ln(1-p). \]
+
+The two-vertex scalar Laplacian is
+
+\[ L[\rho] = \alpha I_\rho(x:y) \begin{pmatrix} 1&-1\\ -1&1 \end{pmatrix}. \]
+
+Its spectrum is
+
+\[ \boxed{ \operatorname{spec}(L[\rho]) = \{0,4\alpha h_2(\sin^2\theta)\}. } \tag{LSR.087} \]
+
+At maximal entanglement,
+
+\[ \theta=\frac{\pi}{4}, \]
+
+we obtain
+
+\[ \boxed{\lambda_1=4\alpha\ln2.} \tag{LSR.088} \]
+
+This establishes a quantitative relationship between correlations and the Laplacian spectrum under the proposed weighting law.
+
+It does not establish that quantum correlations physically generate spacetime distances, nor that maximally entangled states create gravitational wormholes.
+
+The weighting law must be derived from the original microscopic dynamics.
+
+\subsection{\texorpdfstring{\textbf{XVI. Cosmological correspondence}}{XVI. Cosmological correspondence}}\label{xvi.-cosmological-correspondence}
+
+Retain the original LSR connectivity hypothesis,
+
+\[ \dot N_e=-\Gamma(t)N_e, \]
+
+and the proposed connectivity-to-scale-factor mapping,
+
+\[ a(t)=a_0 \left(\frac{N_e(t)}{N_e(0)}\right)^{-\gamma}. \tag{LSR.089} \]
+
+Integrating,
+
+\[ N_e(t) = N_e(0) \exp\left[-\int_0^t\Gamma(t')dt'\right]. \]
+
+Therefore,
+
+\[ a(t) = a_0 \exp\left[\gamma\int_0^t\Gamma(t')dt'\right]. \]
+
+The Hubble parameter is
+
+\[ \boxed{ H_{\mathrm{cos}}=\gamma\Gamma(t). } \tag{LSR.090} \]
+
+Differentiating again,
+
+\[ \boxed{ \frac{\ddot a}{a} = \gamma\dot\Gamma+\gamma^2\Gamma^2. } \tag{LSR.091} \]
+
+For constant positive \(\gamma\),
+
+\[ \boxed{ \ddot a>0 \iff \dot\Gamma>-\gamma\Gamma^2. } \tag{LSR.092} \]
+
+For constant \(\Gamma\), the expansion is exponential.
+
+If the resulting cosmology is additionally required to satisfy spatially flat Einstein--Friedmann dynamics with a conserved effective perfect fluid, then
+
+\[ H^2=\frac{8\pi G}{3}\rho_{\mathrm{eff}}, \]
+
+and
+
+\[ \dot H = -4\pi G \left( \rho_{\mathrm{eff}}+\frac{p_{\mathrm{eff}}}{c_*^2} \right). \]
+
+Defining
+
+\[ w_{\mathrm{eff}} = \frac{p_{\mathrm{eff}}}{\rho_{\mathrm{eff}}c_*^2}, \]
+
+we derive
+
+\[ w_{\mathrm{eff}} = -1-\frac{2\dot H}{3H^2}. \]
+
+Substitution yields
+
+\[ \boxed{ w_{\mathrm{eff}} = -1-\frac{2\dot\Gamma} {3\gamma\Gamma^2}. } \tag{LSR.093} \]
+
+This provides a conditional relationship between relational connectivity evolution and the effective cosmological equation of state.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.4507}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5493}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Connectivity evolution
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Conditional effective equation of state
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(\dot\Gamma=0\) & \(w_{\mathrm{eff}}=-1\) \\
+\(\dot\Gamma<0\) & \(w_{\mathrm{eff}}>-1\) \\
+\(\dot\Gamma>0\) & \(w_{\mathrm{eff}}<-1\) \\
+\(\dot\Gamma=-\gamma\Gamma^2\) & \(w_{\mathrm{eff}}=-1/3\) \\
+\end{longtable}
+
+These are consequences of the specified cosmological assumptions. They do not independently establish a microscopic origin of dark energy or observational agreement.
+
+\section{\texorpdfstring{\textbf{XVII. Consolidated LSR--RTR correspondence theorem}}{XVII. Consolidated LSR--RTR correspondence theorem}}\label{xvii.-consolidated-lsrrtr-correspondence-theorem}
+
+\subsubsection{\texorpdfstring{\textbf{Master theorem}}{Master theorem}}\label{master-theorem}
+
+Let a relational microscopic quantum system possess:
+
+\begin{itemize}
+\tightlist
+\item
+  A positive covariant connection Laplacian constructed from its microscopic transporters.
+\item
+  A compatible interacting Hamiltonian and physical gauge projection.
+\item
+  A well-defined connected spectral response with controlled inverse-energy moments.
+\item
+  A justified physical collective reduction.
+\item
+  A controlled refinement limit with common normalized principal propagation tensors.
+\end{itemize}
+
+Then the system admits the following conditional spectral--dynamical reconstruction:
+
+\[ \boxed{ \begin{gathered} L_W=D_W^\dagger D_W\\[3pt] H=d\Gamma(L_W-D_w)+H_U+H_E\\[3pt] R_0=(H-E_0)^{-1}_\perp\\[3pt] M^{(r)}=V^\dagger R_0^rV\\[3pt] K=A-2\operatorname{Re}M^{(1)}\\[3pt] I=2\hbar^2\operatorname{Re}M^{(3)}\\[3pt] \mathcal D_s=I_s^{-1/2}K_sI_s^{-1/2}\\[3pt] \mathcal D_s(\mathbf k) = c_*^2g^{ij}k_i k_j\mathbf1_s +o(|\mathbf k|^2). \end{gathered} } \tag{LSR.094} \]
+
+The corresponding leading massless characteristic geometry is
+
+\[ \boxed{ g_{\mathrm{eff}}^{\mu\nu}k_\mu k_\nu=0. } \tag{LSR.095} \]
+
+If, in addition, the microscopic continuum effective action is shown to possess the required gravitational and Standard Model field content, symmetries, constraints and interaction coefficients, then its low-energy physical correspondence takes the form
+
+\[ \boxed{ \Gamma_{\mathrm{eff}} = S_{\mathrm{GR}} + S_{\mathrm{SM}} + \delta S. } \tag{LSR.096} \]
+
+The final statement is conditional on the additional action-level reconstruction. It is not a consequence of common-cone convergence alone.
+
+\subsection{\texorpdfstring{\textbf{XIX. Mathematical proof register}}{XIX. Mathematical proof register}}\label{xix.-mathematical-proof-register}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3750}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.1146}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5104}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Result
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Equation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Status
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Connection Laplacian positivity & LSR.007 & Proven \\
+Hopping--Laplacian identity & LSR.009 & Proven \\
+Interacting resolvent correspondence & LSR.014 & Proven under regularity and fixed particle number \\
+Graded spectral factorization & LSR.016--017 & Proven \\
+Original quantum-walk obstruction & LSR.020 & Proven \\
+Factorized linear dispersion & LSR.022--023 & Conditional \\
+Positive spectral moments & LSR.026--027 & Proven \\
+Vacuum-energy Hessian & LSR.029 & Proven \\
+Induced temporal response & LSR.033--037 & Proven under spectral assumptions \\
+Spectral moment inequalities & LSR.038--041 & Proven \\
+Freudenthal obstruction & LSR.045--047 & Proven \\
+Common principal geometry & LSR.052 & Conditional theorem \\
+Invariant metric diagnostic & LSR.056--057 & Proven \\
+Sixth-order dispersion & LSR.061--063 & Proven under scalar reduction \\
+Spectral dimension scaling & LSR.067 & Proven for specified symbol \\
+Scalar spectral-action expansion & LSR.070 & Established continuum result \\
+Gravitational coupling & LSR.072 & Matching relation \\
+Einstein equations & LSR.076--077 & Conditional variation \\
+Spectral-action Hessian & LSR.079 & Proven \\
+Free-fermion Hessian correspondence & LSR.081--083 & Proven under occupation-gap assumptions \\
+Correlation-weighted Laplacian & LSR.085 & Proven under weighting hypothesis \\
+Cosmological equation of state & LSR.093 & Conditional \\
+Complete GR--SM emergence & LSR.096 & Open \\
+\end{longtable}
+
+\subsection{\texorpdfstring{\textbf{XX. The next mathematically necessary derivation}}{XX. The next mathematically necessary derivation}}\label{xx.-the-next-mathematically-necessary-derivation}
+
+The strongest remaining opportunity is no longer to construct another candidate geometric operator.
+
+We already possess one.
+
+The objective is to determine whether the original interacting microscopic theory generates the same normalized geometry through its independent quantum responses.
+
+Define the LSR--RTR correspondence defect
+
+\[ \boxed{ \mathfrak E_s(\ell,k) = \sup_{|\widehat{\mathbf k}|=1} \left\| \frac{ I_{s,\ell}^{-1/2} K_{s,\ell}(k\widehat{\mathbf k}) I_{s,\ell}^{-1/2} }{k^2} - c_*^2g^{ij} \widehat k_i\widehat k_j\mathbf1_s \right\|. } \tag{LSR.097} \]
+
+The decisive target is
+
+\[ \boxed{ \lim_{\substack{\ell\to0\\k\to0}} \mathfrak E_s(\ell,k)=0 \qquad \text{for every physical sector }s. } \tag{LSR.098} \]
+
+The joint limit must be controlled, and the metric and temporal normalization must be independently reconstructed rather than fitted separately to each sector.
+
+This leads to the proposed next checkpoint:
+
+\textbf{TFT-LSR-RTR-002 --- Interacting Spectral Action and Universal Propagation Selection.}
+
+Its primary objective is to extend the exact free-fermion spectral-action correspondence in Equations (LSR.081--083) to the original interacting Hubbard--electric microscopic dynamics, or establish a rigorous obstruction.
+
+\subsection{\texorpdfstring{\textbf{Conclusion --- Unity without degeneracy}}{Conclusion --- Unity without degeneracy}}\label{conclusion-unity-without-degeneracy}
+
+The two investigations can now be reconciled through one central mathematical principle:
+
+\[ \boxed{ \begin{gathered} \underbrace{L_W}_{\text{Relational geometry}} \quad\longleftrightarrow\quad \underbrace{H}_{\text{Microscopic evolution}} \\[5pt] \Downarrow\\[5pt] \underbrace{d\mu_s(E)}_{\text{Distinct quantum responses}} \\[5pt] \Downarrow\\[5pt] \underbrace{ I_s^{-1/2}C_s^{ij}I_s^{-1/2} }_{\text{Normalized propagation}} \\[5pt] \Downarrow\\[5pt] \underbrace{ c_*^2g^{ij}\mathbf1_s }_{\text{Universal causal geometry}} \end{gathered} } \tag{LSR.099} \]
+
+The proposed physical unity resides in the common geometry, not the compulsory equality of all microscopic spectra.
+
+\[ \boxed{ V_{\mathrm{grav}}^{ij} = V_{\mathrm{EM}}^{ij} = V_{\mathrm{matter}}^{ij} } \]
+
+can coexist with distinct spectral measures, particle masses, interaction strengths and higher-order dispersion coefficients.
+
+\textbf{Unification does not require degeneracy.}
+
+The original LSR hypothesis supplies the geometric question. Spectral Positivity Governance supplies the mathematical constraints. Relational Quantum Backreaction supplies the candidate dynamical mechanism. Dynamical Metric Universality supplies the decisive physical test.
+
+Together, they constitute a coherent mathematical reconstruction program within This From That.
+
+\subsubsection{\texorpdfstring{\textbf{Verification and scope}}{Verification and scope}}\label{verification-and-scope}
+
+I consolidated both supplied chats into a single 99-equation derivation, assigned provisional LSR equation identifiers and added the restricted free-fermion spectral-action correspondence, the two-qubit correlation benchmark and the conditional cosmological equation-of-state derivation.
+
+The finite-dimensional proofs and analytical calculations are presented explicitly. No new canonical FM.18 simulations, Lean 4 verification, full interacting continuum proof or repository modifications have been performed. The common-metric limit and complete GR--SM reconstruction remain open.
+
+\section{Part II: Detailed derivations and equation (53) cross-reference}\label{part-ii-detailed-derivations-and-equation-53-cross-reference}
+
+\subsection{\texorpdfstring{\textbf{I. Microscopic foundation}}{I. Microscopic foundation}}\label{i.-microscopic-foundation}
+
+Let the original microscopic relational system be represented by
+
+\[ \boxed{ \mathfrak M_\ell= \left( \mathcal C_\ell, \mathcal H_{\mathrm{kin},\ell}, \mathcal U_\ell, \mathcal A_\ell, H_\ell, \rho_\ell \right). } \]
+
+Here, \(\ell\) denotes the spatial refinement scale. The microscopic Hamiltonian retains its original decomposition,
+
+\[ \boxed{ H_\ell= \underbrace{H_{\mathrm{hop}}[K]}_{\text{Relational transport}} + \underbrace{H_U}_{\text{Local matter interactions}} + \underbrace{H_E}_{\text{Gauge-sector energy}}. } \tag{1} \]
+
+The microscopic transporter is represented as
+
+\[ K_{yx}=a_{yx}W_{yx}, \]
+
+with the spin, permutation and gauge contributions contained in \(W_{yx}\). For the following finite-dimensional theorem, assume that the hopping amplitudes admit a positive-weight decomposition and that the transporters are unitary with consistent edge reversal.
+
+\[ w_{xy}=w_{yx}>0, \qquad W_{xy}^{\dagger}=W_{yx}. \]
+
+The physical Hilbert space is selected through the Gauss projection,
+
+\[ \boxed{ \mathcal H_{\mathrm{phys}} = \operatorname{Ran}\Pi, \qquad \Pi^2=\Pi=\Pi^\dagger, \qquad [H,\Pi]=0. } \tag{2} \]
+
+These conditions establish the admissible quantum evolution. They do not independently select a continuum spacetime, a particular gauge group or a physical particle spectrum.
+
+\subsection{\texorpdfstring{\textbf{II. Exact construction of relational spectral geometry}}{II. Exact construction of relational spectral geometry}}\label{ii.-exact-construction-of-relational-spectral-geometry}
+
+Let the microscopic graph contain a vertex Hilbert space \(\mathcal H_V\) and an oriented-edge Hilbert space \(\mathcal H_E\). The covariant incidence operator maps vertex states into relational differences across edges.
+
+\[ B_W:\mathcal H_V\longrightarrow\mathcal H_E. \]
+
+For an oriented edge \(e=(x,y)\), define
+
+\[ \boxed{ (B_W\psi)_e = \sqrt{w_{xy}} \left(\psi_y-W_{yx}\psi_x\right). } \tag{3} \]
+
+The corresponding connection Laplacian is
+
+\[ \boxed{ L_W=B_W^\dagger B_W. } \tag{4} \]
+
+Its quadratic form follows immediately from the definition of the adjoint.
+
+\[ \begin{aligned} \langle\psi,L_W\psi\rangle &= \langle\psi,B_W^\dagger B_W\psi\rangle \\ &= \langle B_W\psi,B_W\psi\rangle \\ &= \sum_{\{x,y\}\in E} w_{xy} \|\psi_y-W_{yx}\psi_x\|^2. \end{aligned} \]
+
+Every summand is nonnegative. Consequently,
+
+\[ \boxed{ \underbrace{ \langle\psi,L_W\psi\rangle }_{\text{Relational deformation energy}} = \underbrace{ \|B_W\psi\|^2 }_{\text{Positive quadratic form}} \geq0. } \tag{5} \]
+
+This proves spectral positivity of the connection Laplacian without requiring a continuum approximation.
+
+The kernel also admits an exact characterization.
+
+\[ \boxed{ L_W\psi=0 \quad\Longleftrightarrow\quad B_W\psi=0. } \tag{6} \]
+
+Equivalently,
+
+\[ \psi_y=W_{yx}\psi_x \qquad \text{for every edge }(x,y). \]
+
+Transporting such a state around a closed relational loop \(\gamma\) gives
+
+\[ W_\gamma\psi_x=\psi_x. \]
+
+Therefore, on a connected graph, the zero-energy subspace is determined by the common fixed vectors of the holonomy group at a reference vertex.
+
+\[ \boxed{ \ker L_W \cong \bigcap_{\gamma} \ker(W_\gamma-\mathbf1). } \tag{7} \]
+
+This is an important structural result. Nontrivial microscopic holonomy can eliminate globally parallel states, obstruct geometric zero modes and distinguish internal sectors even when those sectors occupy the same underlying graph. A nontrivial holonomy does not necessarily eliminate every zero mode; that depends on its invariant subspace.
+
+\subsection{\texorpdfstring{\textbf{III. Exact equivalence with microscopic hopping}}{III. Exact equivalence with microscopic hopping}}\label{iii.-exact-equivalence-with-microscopic-hopping}
+
+Expanding Equation (5) gives
+
+\[ \begin{aligned} \langle\psi,L_W\psi\rangle ={}& \sum_{\{x,y\}} w_{xy} \left( \|\psi_x\|^2+\|\psi_y\|^2 \right) \\ &- 2\sum_{\{x,y\}} w_{xy} \operatorname{Re} \langle\psi_y,W_{yx}\psi_x\rangle. \end{aligned} \]
+
+Define the weighted degree operator,
+
+\[ (D_w\psi)_x = \left(\sum_{y\sim x}w_{xy}\right)\psi_x, \]
+
+and the covariant adjacency operator,
+
+\[ (A_W\psi)_x = \sum_{y\sim x}w_{xy}W_{xy}\psi_y. \]
+
+The operator identity is therefore
+
+\[ \boxed{ L_W=D_w-A_W. } \tag{8} \]
+
+Since the one-particle microscopic hopping Hamiltonian is
+
+\[ H_{\mathrm{hop}}^{(1)}=-A_W, \]
+
+it follows that
+
+\[ \boxed{ \underbrace{H_{\mathrm{hop}}^{(1)}}_{\text{Quantum transport}} = \underbrace{L_W}_{\text{Spectral geometry}} - \underbrace{D_w}_{\text{Degree contribution}}. } \tag{9} \]
+
+Equation (9) is the first exact bridge between Laplacian Spectral Relativity and Relational Transport Response. It establishes that the geometric connection Laplacian is already implicit in the specified microscopic hopping operator.
+
+On a weighted regular graph,
+
+\[ D_w=d_w\mathbf1, \]
+
+so that
+
+\[ \operatorname{spec}(H_{\mathrm{hop}}^{(1)}) = \operatorname{spec}(L_W)-d_w. \]
+
+The corresponding excitation-energy differences are identical.
+
+\[ \boxed{ E_n-E_m=\lambda_n-\lambda_m. } \tag{10} \]
+
+This equivalence is exact for the one-particle construction. Interacting many-body excitation energies need not equal the one-particle Laplacian eigenvalue differences.
+
+\subsection{\texorpdfstring{\textbf{IV. The interacting spectral Hamiltonian}}{IV. The interacting spectral Hamiltonian}}\label{iv.-the-interacting-spectral-hamiltonian}
+
+For a one-particle operator \(X\), define its fermionic second quantization,
+
+\[ d\Gamma(X) = \sum_{x,y}c_x^\dagger X_{xy}c_y. \]
+
+Linearity gives
+
+\[ d\Gamma(L_W-D_w) = d\Gamma(L_W)-d\Gamma(D_w). \]
+
+Substituting into the microscopic Hamiltonian yields
+
+\[ \boxed{ H= \underbrace{d\Gamma(L_W)}_{\text{Relational spectral geometry}} - \underbrace{d\Gamma(D_w)}_{\text{Local degree energy}} + \underbrace{H_U+H_E}_{\text{Interacting quantum dynamics}}. } \tag{11} \]
+
+On a regular graph in a fixed particle-number sector,
+
+\[ d\Gamma(D_w)=Nd_w\mathbf1. \]
+
+Defining the shifted Hamiltonian,
+
+\[ \widetilde H=d\Gamma(L_W)+H_U+H_E, \]
+
+gives
+
+\[ H=\widetilde H-Nd_w\mathbf1. \]
+
+Consequently,
+
+\[ H-E_0=\widetilde H-\widetilde E_0. \]
+
+The reduced resolvent becomes
+
+\[ \boxed{ \mathscr R_0= \left[ \underbrace{d\Gamma(L_W)}_{\text{LSR}} + \underbrace{H_U+H_E}_{\text{Quantum interactions}} -\widetilde E_0 \right]_{\perp}^{-1}. } \tag{12} \]
+
+This establishes the precise relationship between the two spectral structures. LSR contributes the relational spatial operator, while RTR investigates the connected quantum response of the full interacting Hamiltonian containing that operator.
+
+The degree contribution cannot generally be discarded on irregular graphs or when its deformation dependence produces nonconstant physical contributions. Those terms must be retained in the shared-edge calculation.
+
+\subsection{\texorpdfstring{\textbf{V. Graded spectral factorization}}{V. Graded spectral factorization}}\label{v.-graded-spectral-factorization}
+
+The second investigation introduces an additional mathematical structure that resolves the square-root spectral problem at the operator level.
+
+On the enlarged Hilbert space
+
+\[ \mathcal H_{\mathrm{gr}} = \mathcal H_V\oplus\mathcal H_E, \]
+
+construct the self-adjoint operator
+
+\[ \boxed{ \mathscr D_W= \begin{pmatrix} 0&B_W^\dagger\\ B_W&0 \end{pmatrix}. } \tag{13} \]
+
+Its square is
+
+\[ \begin{aligned} \mathscr D_W^2 &= \begin{pmatrix} 0&B_W^\dagger\\ B_W&0 \end{pmatrix} \begin{pmatrix} 0&B_W^\dagger\\ B_W&0 \end{pmatrix} \\[4pt] &= \begin{pmatrix} B_W^\dagger B_W&0\\ 0&B_WB_W^\dagger \end{pmatrix}. \end{aligned} \]
+
+Thus,
+
+\[ \boxed{ \mathscr D_W^2= \begin{pmatrix} L_W&0\\ 0&L_E \end{pmatrix}, \qquad L_E=B_WB_W^\dagger. } \tag{14} \]
+
+Introduce the grading operator
+
+\[ \gamma= \begin{pmatrix} \mathbf1_V&0\\ 0&-\mathbf1_E \end{pmatrix}. \]
+
+Direct multiplication establishes
+
+\[ \boxed{ \gamma^2=\mathbf1, \qquad \{\gamma,\mathscr D_W\}=0. } \tag{15} \]
+
+This is an exact graded spectral structure. It supplies a discrete Dirac-type factorization, although it does not by itself establish a physical Dirac operator with the Clifford algebra, spinor representations or chirality of relativistic fermions.
+
+\subsubsection{\texorpdfstring{\textbf{Spectral factorization theorem}}{Spectral factorization theorem}}\label{spectral-factorization-theorem}
+
+Suppose
+
+\[ L_Wv_n=\lambda_nv_n, \qquad \lambda_n>0, \qquad \|v_n\|=1. \]
+
+Define
+
+\[ u_n=\frac{B_Wv_n}{\sqrt{\lambda_n}}. \]
+
+Its normalization follows from
+
+\[ \begin{aligned} \|u_n\|^2 &= \frac{\langle v_n,B_W^\dagger B_Wv_n\rangle} {\lambda_n} \\ &= \frac{\lambda_n}{\lambda_n} =1. \end{aligned} \]
+
+Furthermore,
+
+\[ B_Wv_n=\sqrt{\lambda_n}u_n, \]
+
+\[ B_W^\dagger u_n=\sqrt{\lambda_n}v_n. \]
+
+Consequently,
+
+\[ \mathscr D_W \begin{pmatrix} v_n\\ \pm u_n \end{pmatrix} = \begin{pmatrix} \pm\sqrt{\lambda_n}v_n\\ \sqrt{\lambda_n}u_n \end{pmatrix}. \]
+
+Therefore,
+
+\[ \boxed{ \mathscr D_W \frac1{\sqrt2} \begin{pmatrix} v_n\\ \pm u_n \end{pmatrix} = \pm\sqrt{\lambda_n} \frac1{\sqrt2} \begin{pmatrix} v_n\\ \pm u_n \end{pmatrix}. } \tag{16} \]
+
+The complete nonzero spectrum is consequently
+
+\[ \boxed{ \operatorname{spec}_{\ne0}(\mathscr D_W) = \left\{ \pm\sqrt{\lambda_n}:\lambda_n>0 \right\}, } \tag{17} \]
+
+including multiplicities.
+
+This proves that the original relational Laplacian possesses a natural local square-root realization on an enlarged graded state space.
+
+\subsection{\texorpdfstring{\textbf{VI. The exact obstruction in the original LSR dynamics}}{VI. The exact obstruction in the original LSR dynamics}}\label{vi.-the-exact-obstruction-in-the-original-lsr-dynamics}
+
+The September 2026 LSR manuscript proposed first-order quantum evolution generated directly by the graph Laplacian.
+
+\[ i\hbar\partial_t\psi = \hbar\Omega_0L_W\psi. \]
+
+Differentiating once more gives
+
+\[ \boxed{ \partial_t^2\psi+\Omega_0^2L_W^2\psi=0. } \tag{18} \]
+
+For an eigenmode,
+
+\[ \omega_n=\Omega_0\lambda_n. \]
+
+If the normalized spatial Laplacian has quadratic infrared behavior,
+
+\[ \lambda(\mathbf k)\sim\ell^2g^{ij}k_i k_j, \]
+
+then
+
+\[ \boxed{ \omega(\mathbf k) \sim \Omega_0\ell^2g^{ij}k_i k_j. } \tag{19} \]
+
+The resulting scaling is quadratic rather than relativistic. This is the original LSR temporal obstruction, identified independently in both supplied investigations.
+
+The graded factorization establishes a mathematically different possibility. Suppose the microscopic or effective dynamics generate
+
+\[ i\partial_t\Psi = \frac{c_D}{\ell}\mathscr D_W\Psi. \]
+
+Differentiating gives
+
+\[ \partial_t^2\Psi = -\frac{c_D^2}{\ell^2}\mathscr D_W^2\Psi. \]
+
+Restricting the second-order equation to the vertex sector yields
+
+\[ \boxed{ \partial_t^2\psi + \frac{c_D^2}{\ell^2}L_W\psi =0. } \tag{20} \]
+
+The resulting frequencies satisfy
+
+\[ \boxed{ \omega_n^2 = \frac{c_D^2}{\ell^2}\lambda_n. } \tag{21} \]
+
+This produces linear infrared dispersion whenever the Laplacian spectrum is quadratic.
+
+Exact mathematical distinction between Laplacian-generated evolution and graded square-root evolution. Microscopic selection of the second route remains unproved.
+
+The factorization repairs the mathematical possibility of relativistic propagation. It does not yet prove that the original interacting TFT Hamiltonian selects this evolution, nor does it determine the coefficient \(c_D\).
+
+\subsection{\texorpdfstring{\textbf{VII. Reconstruction of the spatial metric}}{VII. Reconstruction of the spatial metric}}\label{vii.-reconstruction-of-the-spatial-metric}
+
+Consider a translation-invariant relational network with edge displacements
+
+\[ \mathbf r_r=\ell\mathbf d_r. \]
+
+For the scalar, untwisted sector, its Fourier-space Laplacian is
+
+\[ \boxed{ \lambda_L(\mathbf k) = 2\sum_r w_r \left[ 1-\cos(\ell\mathbf k\cdot\mathbf d_r) \right]. } \tag{22} \]
+
+Expanding the cosine gives
+
+\[ \begin{aligned} \lambda_L(\mathbf k) ={}& \ell^2\sum_r w_r(\mathbf k\cdot\mathbf d_r)^2 \\ &- \frac{\ell^4}{12} \sum_r w_r(\mathbf k\cdot\mathbf d_r)^4 \\ &+ \frac{\ell^6}{360} \sum_r w_r(\mathbf k\cdot\mathbf d_r)^6 \\ &+O(\ell^8|\mathbf k|^8). \end{aligned} \]
+
+Define the second-, fourth- and sixth-order directional tensors,
+
+\[ G^{ij}=\sum_r w_r d_r^id_r^j, \]
+
+\[ T^{ijkl} = \sum_r w_r d_r^id_r^jd_r^kd_r^l, \]
+
+\[ U^{ijklmn} = \sum_r w_r d_r^id_r^jd_r^kd_r^ld_r^md_r^n. \]
+
+The normalized spectral operator therefore has the expansion
+
+\[ \boxed{ \begin{aligned} \frac{\lambda_L(\mathbf k)}{\ell^2} ={}& \underbrace{G^{ij}k_i k_j} _{\text{Principal propagation geometry}} \\ &- \underbrace{ \frac{\ell^2}{12}T^{ijkl}k_i k_j k_k k_l }_{\text{Fourth-order correction}} \\ &+ \underbrace{ \frac{\ell^4}{360} U^{ijklmn}k_i k_j k_k k_l k_m k_n }_{\text{Sixth-order correction}} \\ &+O(\ell^6|\mathbf k|^8). \end{aligned} } \tag{23} \]
+
+For positive weights,
+
+\[ u_iG^{ij}u_j = \sum_r w_r(\mathbf u\cdot\mathbf d_r)^2. \]
+
+If the edge directions span three-dimensional space, this expression is strictly positive for every nonzero \(\mathbf u\).
+
+\[ \boxed{ G\succ0. } \tag{24} \]
+
+The relational edge distribution therefore defines a positive-definite candidate inverse spatial metric, up to physical normalization. This conclusion does not yet establish Lorentzian spacetime, which requires the temporal dynamics and common causal structure.
+
+\subsection{\texorpdfstring{\textbf{VIII. The exact Freudenthal anisotropy theorem}}{VIII. The exact Freudenthal anisotropy theorem}}\label{viii.-the-exact-freudenthal-anisotropy-theorem}
+
+For the seven-direction Freudenthal network, take
+
+\[ \begin{aligned} d_1&=(1,0,0),& d_2&=(0,1,0),\\ d_3&=(0,0,1),& d_4&=(1,1,0),\\ d_5&=(1,0,1),& d_6&=(0,1,1),\\ d_7&=(1,1,1). \end{aligned} \]
+
+The principal propagation tensor becomes
+
+\[ \boxed{ G= \begin{pmatrix} w_1+w_4+w_5+w_7&w_4+w_7&w_5+w_7\\ w_4+w_7&w_2+w_4+w_6+w_7&w_6+w_7\\ w_5+w_7&w_6+w_7&w_3+w_5+w_6+w_7 \end{pmatrix}. } \tag{25} \]
+
+For equal unit weights,
+
+\[ G_F= \begin{pmatrix} 4&2&2\\ 2&4&2\\ 2&2&4 \end{pmatrix}. \]
+
+Writing
+
+\[ G_F=2\mathbf1+2\mathbf u\mathbf u^\mathsf T, \qquad \mathbf u=(1,1,1)^\mathsf T, \]
+
+immediately establishes its eigenvalues. Along the distinguished diagonal direction,
+
+\[ G_F\mathbf u=8\mathbf u. \]
+
+For every \(\mathbf v\perp\mathbf u\),
+
+\[ G_F\mathbf v=2\mathbf v. \]
+
+Hence,
+
+\[ \boxed{ \operatorname{spec}(G_F)=\{2,2,8\}. } \tag{26} \]
+
+For scalar inertia, the principal speed ratio is exactly
+
+\[ \boxed{ \frac{c_\parallel}{c_\perp} = \sqrt{\frac82}=2. } \tag{27} \]
+
+Moreover, strictly positive scalar weights cannot eliminate the off-diagonal components in the reference Euclidean coordinates, since
+
+\[ G^{12}=w_4+w_7>0. \]
+
+Thus,
+
+\[ \boxed{ w_r>0 \quad\Longrightarrow\quad G_F(w)\ne g_0\mathbf1 } \tag{28} \]
+
+for every scalar \(g_0\).
+
+This proves a restricted isotropy obstruction. It does not establish a physical violation of relativity because the propagation tensor itself may define the effective spatial metric. The physically decisive question is whether other independently reconstructed sectors share that metric.
+
+\subsubsection{\texorpdfstring{\textbf{Exact higher-order directional corrections}}{Exact higher-order directional corrections}}\label{exact-higher-order-directional-corrections}
+
+The same seven-edge network allows the fourth- and sixth-order dispersion coefficients to be calculated exactly for the scalar benchmark.
+
+Along a unit coordinate axis,
+
+\[ \widehat k_x=(1,0,0), \]
+
+four of the seven edge directions have unit projection and three have zero projection. Therefore,
+
+\[ \boxed{ \lambda_x(k) = 4\ell^2k^2 -\frac{\ell^4}{3}k^4 +\frac{\ell^6}{90}k^6 +O(\ell^8k^8). } \tag{29} \]
+
+Along the distinguished diagonal,
+
+\[ \widehat k_\parallel = \frac1{\sqrt3}(1,1,1), \]
+
+the directional moments are
+
+\[ \sum_r(\widehat k_\parallel\cdot d_r)^2=8, \]
+
+\[ \sum_r(\widehat k_\parallel\cdot d_r)^4 =\frac{44}{3}, \]
+
+\[ \sum_r(\widehat k_\parallel\cdot d_r)^6 =\frac{308}{9}. \]
+
+Consequently,
+
+\[ \boxed{ \lambda_\parallel(k) = 8\ell^2k^2 -\frac{11}{9}\ell^4k^4 +\frac{77}{810}\ell^6k^6 +O(\ell^8k^8). } \tag{30} \]
+
+For a perpendicular unit direction,
+
+\[ \widehat k_\perp = \frac1{\sqrt2}(1,-1,0), \]
+
+the corresponding expansion is
+
+\[ \boxed{ \lambda_\perp(k) = 2\ell^2k^2 -\frac{\ell^4}{12}k^4 +\frac{\ell^6}{720}k^6 +O(\ell^8k^8). } \tag{31} \]
+
+These are exact Taylor coefficients of the specified equal-weight scalar Laplacian. They are not yet the dispersion coefficients of the interacting gravitational or electromagnetic sectors.
+
+They provide independent analytical benchmarks against which the eventual microscopic response calculation can be compared.
+
+\subsection{\texorpdfstring{\textbf{IX. Quantum reconstruction of geometric inertia}}{IX. Quantum reconstruction of geometric inertia}}\label{ix.-quantum-reconstruction-of-geometric-inertia}
+
+Let the microscopic Hamiltonian depend smoothly on shared-edge geometric variables,
+
+\[ H=H(\mathbf s), \qquad \mathbf s=(s_1,\ldots,s_m). \]
+
+Define the geometric source operators,
+
+\[ \boxed{ Q_e=\frac{\partial H}{\partial s_e}, \qquad H_{ef}=\frac{\partial^2H}{\partial s_e\partial s_f}. } \tag{32} \]
+
+For the original hopping architecture,
+
+\[ \partial_eK_{yx} = (\partial_ea_{yx})W_{yx} + a_{yx}\partial_eW_{yx}. \]
+
+Therefore,
+
+\[ \boxed{ \begin{aligned} Q_e={}& -\sum_{\langle x,y\rangle} \Big[ c_y^\dagger \big( (\partial_ea_{yx})W_{yx} \\ &\hspace{42pt} +a_{yx}\partial_eW_{yx} \big)c_x+\mathrm{h.c.} \Big] \\ &+\partial_eH_U+\partial_eH_E. \end{aligned} } \tag{33} \]
+
+Using the exact hopping-Laplacian correspondence, this can equivalently be expressed as
+
+\[ \boxed{ Q_e= d\Gamma(\partial_eL_W-\partial_eD_w) + \partial_eH_U+\partial_eH_E. } \tag{34} \]
+
+For quantum-valued gauge transporters, this expression is understood as the corresponding operator-valued hopping contraction on the joint matter-gauge Hilbert space.
+
+Equation (34) is particularly important because it explicitly connects variations of LSR geometry to the microscopic quantum source operators used in RTR. It also identifies the missing input in the full shared-edge calculation: the actual deformation dependence of the amplitudes, transporters and interactions.
+
+Assume a fixed physical Hilbert space, a twice-differentiable Hamiltonian and an isolated, nondegenerate ground state,
+
+\[ H|0\rangle=E_0|0\rangle. \]
+
+Define
+
+\[ P_\perp=\mathbf1-|0\rangle\langle0|, \]
+
+\[ \boxed{ \mathscr R_0= \sum_{n>0} \frac{|n\rangle\langle n|}{E_n-E_0}. } \tag{35} \]
+
+Differentiating the ground-state eigenvalue equation gives
+
+\[ (H-E_0)|\partial_e0\rangle = -(Q_e-\partial_eE_0)|0\rangle. \]
+
+Projecting onto the excited-state subspace,
+
+\[ P_\perp|\partial_e0\rangle = -\mathscr R_0Q_e|0\rangle. \]
+
+The Hellmann-Feynman relation is
+
+\[ \partial_eE_0=\langle Q_e\rangle_0. \]
+
+Differentiating again establishes the exact vacuum-energy Hessian.
+
+\[ \boxed{ \mathsf K_{ef} = \underbrace{\langle H_{ef}\rangle_0} _{\text{Direct geometric stiffness}} - \underbrace{ 2\operatorname{Re} \langle0|Q_e\mathscr R_0Q_f|0\rangle }_{\text{Virtual quantum backreaction}}. } \tag{36} \]
+
+This equation is the dynamical complement to the LSR geometric Laplacian.
+
+\subsection{\texorpdfstring{\textbf{X. Spectral Positivity Governance}}{X. Spectral Positivity Governance}}\label{x.-spectral-positivity-governance}
+
+Define the connected geometric source vectors,
+
+\[ |\eta_e\rangle=P_\perp Q_e|0\rangle, \]
+
+and the matrix-valued spectral measure,
+
+\[ \boxed{ d\mu_{ef}(E) = \sum_{n>0} \langle\eta_e|n\rangle \langle n|\eta_f\rangle \delta(E-\Delta_n)\,dE, } \tag{37} \]
+
+where
+
+\[ \Delta_n=E_n-E_0>0. \]
+
+For any complex vector \(u\),
+
+\[ u^\dagger d\boldsymbol\mu(E)u = \sum_{n>0} \left| \sum_f u_f\langle n|\eta_f\rangle \right|^2 \delta(E-\Delta_n)\,dE. \]
+
+Every term is nonnegative. Thus,
+
+\[ \boxed{ d\boldsymbol\mu(E)\succeq0. } \tag{38} \]
+
+Define the inverse spectral moments,
+
+\[ \mathsf M^{(r)}_{ef} = \int_0^\infty E^{-r}\,d\mu_{ef}(E). \]
+
+Equivalently,
+
+\[ \boxed{ \mathsf M^{(r)}_{ef} = \langle\eta_e|\mathscr R_0^r|\eta_f\rangle. } \tag{39} \]
+
+The symmetric temporal response hierarchy follows.
+
+\[ \boxed{ \begin{aligned} \mathsf B&=2\operatorname{Re}\mathsf M^{(1)},\\ \mathsf I&=2\hbar^2\operatorname{Re}\mathsf M^{(3)},\\ \mathsf J&=2\hbar^4\operatorname{Re}\mathsf M^{(5)},\\ \mathsf L&=2\hbar^6\operatorname{Re}\mathsf M^{(7)}. \end{aligned} } \tag{40} \]
+
+For real geometric deformation directions,
+
+\[ \boxed{ \mathsf B,\mathsf I,\mathsf J,\mathsf L\succeq0. } \tag{41} \]
+
+Furthermore,
+
+\[ u^\mathsf T\mathsf Iu = 2\hbar^2 \sum_{n>0} \frac{ |\langle n|Q_u|0\rangle|^2 }{\Delta_n^3}, \]
+
+where
+
+\[ Q_u=\sum_eu_eQ_e. \]
+
+Consequently,
+
+\[ \boxed{ u^\mathsf T\mathsf Iu>0 \quad\Longleftrightarrow\quad P_\perp Q_u|0\rangle\ne0. } \tag{42} \]
+
+This proves positive induced spectral inertia in every non-null real source direction. It does not, without a physical constraint reduction, prove the absence of ghosts throughout the complete gravitational theory.
+
+\subsubsection{\texorpdfstring{\textbf{Higher-order spectral bounds}}{Higher-order spectral bounds}}\label{higher-order-spectral-bounds}
+
+For a scalar source direction, let
+
+\[ m_r=\int_0^\infty E^{-r}\,d\mu(E). \]
+
+The Cauchy-Schwarz inequality establishes
+
+\[ \boxed{ m_r^2\leq m_{r-2}m_{r+2}. } \tag{43} \]
+
+Applying this to the temporal response hierarchy gives
+
+\[ \boxed{ I^2\leq BJ, \qquad J^2\leq IL. } \tag{44} \]
+
+Equality holds for a nonzero spectral measure supported at a single positive excitation energy.
+
+If the source-visible excitation threshold is bounded below by \(\Delta_*>0\), then
+
+\[ m_{r+2}\leq\frac{m_r}{\Delta_*^2}. \]
+
+Consequently,
+
+\[ \boxed{ I\leq\frac{\hbar^2}{\Delta_*^2}B, \qquad J\leq\frac{\hbar^2}{\Delta_*^2}I, \qquad L\leq\frac{\hbar^2}{\Delta_*^2}J. } \tag{45} \]
+
+These inequalities provide rigorous governance of the induced temporal coefficients. Their uniform validity under refinement must still be established for the relevant physical sectors.
+
+\subsection{\texorpdfstring{\textbf{XI. Controlled temporal dispersion}}{XI. Controlled temporal dispersion}}\label{xi.-controlled-temporal-dispersion}
+
+The symmetric retarded susceptibility of a real source direction has the spectral representation
+
+\[ \chi^R(\omega) = 2\int_0^\infty \frac{E} {E^2-\hbar^2(\omega+i0)^2} \,d\mu(E). \]
+
+Below the source-visible excitation threshold, the geometric series gives
+
+\[ \frac{E}{E^2-\hbar^2\omega^2} = \frac1E \sum_{j=0}^{\infty} \left(\frac{\hbar^2\omega^2}{E^2}\right)^j. \]
+
+Therefore,
+
+\[ \boxed{ \chi^R(\omega) = B+I\omega^2+J\omega^4+L\omega^6+\cdots. } \tag{46} \]
+
+The induced inverse response kernel is
+
+\[ \boxed{ \mathcal K^R(\omega) = K-I\omega^2-J\omega^4-L\omega^6-\cdots, } \tag{47} \]
+
+where
+
+\[ K=A-B. \]
+
+For
+
+\[ q=\frac{\hbar^2\omega^2}{\Delta_*^2}<1, \]
+
+the remainder after the sixth-order term satisfies
+
+\[ \boxed{ 0\leq \chi^R(\omega) - (B+I\omega^2+J\omega^4+L\omega^6) \leq \frac{2\hbar^8\omega^8m_9}{1-q}. } \tag{48} \]
+
+This establishes a controlled low-frequency expansion when the relevant inverse moments exist and the frequency lies below the source-visible threshold.
+
+It is not a proof of arbitrary ultraviolet behavior. At sufficiently high frequencies, excitation thresholds, resonances and nonanalytic response can invalidate the derivative expansion. The exact spectral representation must then replace its truncated polynomial.
+
+\subsection{\texorpdfstring{\textbf{XII. The combined LSR--RTR dispersion theorem}}{XII. The combined LSR--RTR dispersion theorem}}\label{xii.-the-combined-lsrrtr-dispersion-theorem}
+
+Suppose the physical collective reduction has been established and produces an isolated scalar propagation channel or a decoupled tensor polarization. Assume homogeneous stiffness cancellation, no relevant odd-frequency terms and a regular even-momentum expansion.
+
+Write
+
+\[ K(k)=Ck^2+Dk^4+Fk^6+O(k^8), \]
+
+\[ I(k)=I_0+I_2k^2+I_4k^4+O(k^6), \]
+
+\[ J(k)=J_0+J_2k^2+O(k^4), \]
+
+\[ L(k)=L_0+O(k^2). \]
+
+The pole equation becomes
+
+\[ \begin{aligned} 0={}&Ck^2+Dk^4+Fk^6 \\ &-(I_0+I_2k^2+I_4k^4)\omega^2 \\ &-(J_0+J_2k^2)\omega^4 -L_0\omega^6+\cdots. \end{aligned} \]
+
+Seek a solution of the form
+
+\[ \boxed{ \omega^2=c_*^2k^2+\alpha k^4+\beta k^6+O(k^8). } \tag{49} \]
+
+Matching the second-order coefficients gives
+
+\[ C-I_0c_*^2=0. \]
+
+Hence,
+
+\[ \boxed{ c_*^2=\frac{C}{I_0}. } \tag{50} \]
+
+Matching the fourth-order coefficients gives
+
+\[ D-I_0\alpha-I_2c_*^2-J_0c_*^4=0. \]
+
+Therefore,
+
+\[ \boxed{ \alpha= \frac{ D-I_2c_*^2-J_0c_*^4 }{I_0}. } \tag{51} \]
+
+Matching the sixth-order coefficients gives
+
+\[ \begin{aligned} 0={}&F-I_0\beta-I_2\alpha-I_4c_*^2 \\ &-2J_0c_*^2\alpha-J_2c_*^4-L_0c_*^6. \end{aligned} \]
+
+Consequently,
+
+\[ \boxed{ \beta= \frac{ F-I_2\alpha-I_4c_*^2 -2J_0c_*^2\alpha -J_2c_*^4-L_0c_*^6 }{I_0}. } \tag{52} \]
+
+These equations establish the combined dispersion hierarchy. The fourth- and sixth-order physical coefficients receive contributions from spatial relational structure, momentum-dependent inertia and higher inverse-energy moments.
+
+This is stronger than identifying higher-order dispersion with the Laplacian expansion alone. It also corrects the proposition that positive temporal moments automatically determine the signs of all higher-order spatial dispersion coefficients.
+
+The complete result is
+
+\[ \boxed{ \begin{gathered} \underbrace{C,D,F}_{\text{Spatial restoring response}} \\ + \\ \underbrace{I_0,I_2,I_4,J_0,J_2,L_0} _{\text{Quantum temporal response}} \\ \Downarrow\\ \underbrace{ c_*^2,\alpha,\beta }_{\text{Physical dispersion coefficients}}. \end{gathered} } \tag{53} \]
+
+For coupled polarizations, the corresponding calculation requires matrix-valued perturbation theory, including possible mode mixing.
+
+\subsection{\texorpdfstring{\textbf{XIII. Exact correspondence between the two relativistic routes}}{XIII. Exact correspondence between the two relativistic routes}}\label{xiii.-exact-correspondence-between-the-two-relativistic-routes}
+
+The two investigations establish distinct mathematical constructions for relativistic scaling.
+
+The first construction uses the graded spectral operator,
+
+\[ \omega_D^2(\mathbf k) = \frac{c_D^2}{\ell^2}\lambda_L(\mathbf k). \]
+
+The second uses the normalized collective response,
+
+\[ \omega_R^2(\mathbf k) \in \operatorname{spec} \left( I^{-1/2}K(\mathbf k)I^{-1/2} \right) \]
+
+at leading quadratic order.
+
+For a finite physical collective sector with positive-definite inertia, introduce the phase-space variables
+
+\[ q=I^{1/2}\phi, \qquad p=\dot q. \]
+
+Then
+
+\[ \ddot q+\mathcal L_Rq=0, \]
+
+where
+
+\[ \boxed{ \mathcal L_R=I^{-1/2}KI^{-1/2}. } \tag{54} \]
+
+If \(\mathcal L_R\succeq0\), define
+
+\[ \mathscr D_R= \begin{pmatrix} 0&\mathcal L_R^{1/2}\\ \mathcal L_R^{1/2}&0 \end{pmatrix}. \]
+
+Its square is
+
+\[ \boxed{ \mathscr D_R^2= \begin{pmatrix} \mathcal L_R&0\\ 0&\mathcal L_R \end{pmatrix}. } \tag{55} \]
+
+The positive-frequency spectrum is therefore
+
+\[ \omega_n=\sqrt{\lambda_n(\mathcal L_R)}. \]
+
+This establishes that a stable second-order collective system possesses a first-order spectral representation.
+
+The converse relationship is also established: the square of a self-adjoint first-order generator produces a positive second-order operator. However, the square-root operator \(\mathcal L_R^{1/2}\) need not be local. Establishing a local microscopic realization equivalent to \(\mathscr D_W\) remains a separate requirement.
+
+The central correspondence defect is now
+
+\[ \boxed{ \mathcal E_{\mathrm{LSR-RTR}} = I^{-1/2}KI^{-1/2} - \frac{c_D^2}{\ell^2}L_W, } \tag{56} \]
+
+where the two operators must first be identified on a common physical state space through a justified map.
+
+The desired correspondence is
+
+\[ \boxed{ \mathcal E_{\mathrm{LSR-RTR}} \longrightarrow0 } \tag{57} \]
+
+in an appropriate infrared and refinement limit.
+
+For full dispersion equivalence, the higher-frequency terms in Equation (47) must also be incorporated. Equation (57) alone establishes the leading quadratic dynamical correspondence.
+
+\subsection{\texorpdfstring{\textbf{XIV. Universal metric reconstruction}}{XIV. Universal metric reconstruction}}\label{xiv.-universal-metric-reconstruction}
+
+For each independently identified physical sector \(s\), define
+
+\[ C_s^{ij} = \left. \frac12 \frac{\partial^2K_s(\mathbf k)} {\partial k_i\partial k_j} \right|_{\mathbf k=0}. \]
+
+Its normalized principal propagation tensor is
+
+\[ \boxed{ V_s^{ij} = I_s^{-1/2}C_s^{ij}I_s^{-1/2}. } \tag{58} \]
+
+The common-metric hypothesis requires
+
+\[ \boxed{ V_s^{ij} \longrightarrow c_*^2g^{ij}\mathbf1_s. } \tag{59} \]
+
+The sector label may refer to independently established electromagnetic, gravitational or matter propagation channels. Their identification cannot be inferred merely from the dimensions of the response matrices.
+
+For two positive-definite scalar-channel propagation tensors \(V_s\) and \(V_t\), define
+
+\[ \mathcal U_{st} = V_s^{-1/2}V_tV_s^{-1/2}. \]
+
+The common-cone condition is
+
+\[ \boxed{ \mathcal U_{st}=\mathbf1. } \tag{60} \]
+
+An invariant quantitative defect is
+
+\[ \boxed{ \epsilon_{st} = \max_j |\lambda_j(\mathcal U_{st})-1|. } \tag{61} \]
+
+A second diagnostic is
+
+\[ \boxed{ \mathcal E_{st} = \left[ \sum_{j=1}^{3} \ln^2\lambda_j(\mathcal U_{st}) \right]^{1/2}. } \tag{62} \]
+
+Both diagnostics vanish precisely when the two propagation tensors agree. Their generalized eigenvalues are invariant under simultaneous invertible spatial coordinate transformations, assuming a common temporal normalization.
+
+\subsection{\texorpdfstring{\textbf{XV. Reconstruction of spectral dimension}}{XV. Reconstruction of spectral dimension}}\label{xv.-reconstruction-of-spectral-dimension}
+
+The LSR heat trace supplies a separate diagnostic of emergent dimensionality.
+
+\[ P_\ell(\sigma) = \frac1{N_\ell} \operatorname{Tr}e^{-\sigma L_\ell}. \]
+
+The scale-dependent spectral dimension is
+
+\[ \boxed{ d_s(\sigma) = -2\frac{d\ln P_\ell(\sigma)}{d\ln\sigma}. } \tag{64} \]
+
+For a continuum spatial operator with symbol
+
+\[ \lambda(\mathbf k)=G^{ij}k_i k_j, \]
+
+the heat trace per coordinate volume becomes
+
+\[ P(\sigma) = \int_{\mathbb R^3} \frac{d^3k}{(2\pi)^3} e^{-\sigma G^{ij}k_i k_j}. \]
+
+Using the Gaussian integral,
+
+\[ \boxed{ P(\sigma) = \frac1{ (4\pi\sigma)^{3/2} \sqrt{\det G} }. } \tag{65} \]
+
+Consequently,
+
+\[ \boxed{ d_s=3. } \tag{66} \]
+
+The spectral dimension is independent of the anisotropy of a constant positive-definite \(G\). Thus, recovering spectral dimension three does not independently prove spatial isotropy or common-metric propagation.
+
+For an anisotropic Euclidean spacetime diffusion operator with symbol
+
+\[ \omega_E^2+b|\mathbf k|^{2z}, \]
+
+the heat trace scales as
+
+\[ P(\sigma) \propto \sigma^{-1/2-3/(2z)}. \]
+
+Therefore,
+
+\[ \boxed{ d_s=1+\frac3z. } \tag{67} \]
+
+A relativistic regime with \(z=1\) has spectral dimension four. A hypothetical \(z=3\) ultraviolet regime has spectral dimension two. These are analytical scaling results, not evidence that TFT necessarily undergoes such a dimensional crossover.
+
+\subsection{\texorpdfstring{\textbf{XVI. Corrected gravitational spectral action}}{XVI. Corrected gravitational spectral action}}\label{xvi.-corrected-gravitational-spectral-action}
+
+The original LSR spectral-action construction must be retained with the corrected heat-kernel coefficients established in both investigations.
+
+For a positive scalar Laplace-Beltrami operator on a smooth, closed four-dimensional Riemannian manifold,
+
+\[ \operatorname{Tr}e^{-t\Delta_g} \sim \frac1{(4\pi t)^2} \int_M \left[ 1+\frac t6R+t^2a_4(x)+\cdots \right]dV_g. \]
+
+Thus,
+
+\[ \boxed{ \operatorname{Tr}e^{-t\Delta_g} = \frac{\operatorname{Vol}(M)}{16\pi^2t^2} + \frac1{96\pi^2t} \int_MR\,dV_g +O(1). } \tag{68} \]
+
+Define the cutoff moments,
+
+\[ F_2=\int_0^\infty uf(u)\,du, \qquad F_1=\int_0^\infty f(u)\,du. \]
+
+The scalar spectral action becomes
+
+\[ \boxed{ \begin{aligned} S_{\mathrm{LSR}} \sim{}& \underbrace{ \frac{\Lambda^4F_2}{16\pi^2} \int_MdV_g }_{\text{Cosmological volume term}} \\ &+ \underbrace{ \frac{\Lambda^2F_1}{96\pi^2} \int_MR\,dV_g }_{\text{Gravitational curvature term}} \\ &+O(\Lambda^0). \end{aligned} } \tag{69} \]
+
+In natural units, matching the magnitude of the curvature coefficient to the Einstein-Hilbert action yields
+
+\[ \frac{\Lambda^2F_1}{96\pi^2} = \frac1{16\pi G_{\mathrm{match}}}. \]
+
+Therefore,
+
+\[ \boxed{ G_{\mathrm{match}} = \frac{6\pi}{\Lambda^2F_1}. } \tag{70} \]
+
+The volume term cannot be discarded because its metric variation contributes to the cosmological constant.
+
+Writing the leading Euclidean spectral action as
+
+\[ S_E[g]=A_0\int_MdV_g+A_1\int_MR\,dV_g, \]
+
+its variation with respect to the inverse metric, ignoring boundary terms on a closed manifold, gives
+
+\[ \boxed{ \frac{\delta S_E}{\delta g^{\mu\nu}} = \sqrt g \left[ A_1 \left(R_{\mu\nu}-\frac12g_{\mu\nu}R\right) -\frac12A_0g_{\mu\nu} \right]. } \tag{71} \]
+
+This proves the appearance of the Einstein tensor in the variation of the leading scalar spectral action.
+
+The derivation remains conditional on obtaining the appropriate four-dimensional continuum operator, action normalization, Lorentzian continuation and matter coupling from the microscopic theory. It does not independently determine Newton's constant or the physical cosmological constant.
+
+\subsection{\texorpdfstring{\textbf{XVII. Matching the geometric and quantum actions}}{XVII. Matching the geometric and quantum actions}}\label{xvii.-matching-the-geometric-and-quantum-actions}
+
+Define the finite LSR spectral action,
+
+\[ S_{\mathrm{LSR}}(\mathbf s) = \operatorname{Tr}f(X(\mathbf s)), \]
+
+where
+
+\[ X(\mathbf s)=\frac{L_W(\mathbf s)}{\Lambda^2}. \]
+
+The first variation is
+
+\[ \boxed{ \partial_eS_{\mathrm{LSR}} = \operatorname{Tr}[f'(X)X_e]. } \tag{72} \]
+
+The second variation is
+
+\[ \boxed{ \begin{aligned} \partial_f\partial_eS_{\mathrm{LSR}} ={}& \operatorname{Tr}[f'(X)X_{ef}] \\ &+ \sum_{m,n} f'^{[1]}(x_m,x_n) (X_e)_{mn}(X_f)_{nm}. \end{aligned} } \tag{73} \]
+
+The divided difference is
+
+\[ f'^{[1]}(x,y) = \begin{cases} \dfrac{f'(x)-f'(y)}{x-y},&x\ne y,\\[6pt] f''(x),&x=y. \end{cases} \]
+
+Independently, the microscopic vacuum-energy Hessian is
+
+\[ \partial_f\partial_eE_0 = \langle H_{ef}\rangle_0 - 2\operatorname{Re}\mathsf M_{ef}^{(1)}. \]
+
+These two Hessians are mathematically distinct. One is governed by geometric spectral divided differences, while the other is governed by interacting quantum transition energies.
+
+The proposed matching condition is
+
+\[ \boxed{ \underbrace{ \delta^2\Gamma_{\mathrm{LSR}}^{\mathrm{ren}} }_{\text{Renormalized spectral geometry}} - \underbrace{ \delta^2\Gamma_{\mathrm{RTR}}^{\mathrm{ren}} }_{\text{Renormalized quantum dynamics}} \longrightarrow0. } \tag{74} \]
+
+Both effective actions must first be expressed in common physical units, field variables and renormalization conventions. Equality of their unnormalized finite Hessians is neither required nor established.
+
+\subsection{\texorpdfstring{\textbf{XVIII. Gravitational tensor reconstruction}}{XVIII. Gravitational tensor reconstruction}}\label{xviii.-gravitational-tensor-reconstruction}
+
+The combined LSR--RTR architecture now supplies a direct formulation of the COSMO-029 gravitational target.
+
+For shared-edge squared lengths in a local simplex, the spatial metric is reconstructed through the Gram matrix,
+
+\[ G_{ij} = \frac12(s_{0i}+s_{0j}-s_{ij}). \]
+
+The corresponding tangent map is
+
+\[ \boxed{ \delta G_{ij} = \frac12 (\delta s_{0i}+\delta s_{0j}-\delta s_{ij}). } \tag{75} \]
+
+For the seven-direction Freudenthal construction, the local metric-compatible edge data satisfy
+
+\[ \boxed{ s_7=s_4+s_5+s_6-s_1-s_2-s_3. } \tag{76} \]
+
+The six independent metric components can therefore be reconstructed from the compatible edge variables. The additional edge combination represents a compatibility direction; identifying it as a gauge redundancy requires an independent dynamical constraint argument.
+
+The previously derived intrinsic curvature benchmark,
+
+\[ \delta^2S_R = -\frac12(a-b)^2-\frac12(c-d)^2, \]
+
+gives equal polarization responses for the specified test deformations,
+
+\[ \boxed{ \delta^2S_R^{(+)} = \delta^2S_R^{(\times)} =-32. } \tag{77} \]
+
+These supplied results establish equality in that intrinsic geometric benchmark, not equality of the complete quantum response or all-direction propagation.
+
+After establishing the physical gravitational constraints, define the transverse-traceless projector for nonzero momentum,
+
+\[ P_{ij} = \delta_{ij}-\frac{k_i k_j}{|\mathbf k|^2}, \]
+
+\[ \Lambda_{ij,kl} = \frac12 \left( P_{ik}P_{jl} + P_{il}P_{jk} - P_{ij}P_{kl} \right). \]
+
+The projector satisfies
+
+\[ \boxed{ \Lambda^2=\Lambda, \qquad \operatorname{Tr}\Lambda=2. } \tag{78} \]
+
+The physical tensor response must be obtained by justified constraint reduction, rather than simply discarding the remaining components through projection.
+
+The required inverse tensor kernel is
+
+\[ \boxed{ \mathcal K_{\mathrm{TT}}^R = \mathsf K_T -\omega^2\mathsf I_T -\omega^4\mathsf J_T -\omega^6\mathsf L_T+\cdots, } \tag{79} \]
+
+with any additional direct kinetic, antisymmetric or constraint-induced terms accounted for.
+
+The graviton pole equation is
+
+\[ \boxed{ \det\mathcal K_{\mathrm{TT}}^R(\omega,\mathbf k)=0. } \tag{80} \]
+
+The desired infrared limit is
+
+\[ \boxed{ \mathsf K_T(0)=0, \qquad \mathsf I_T\succ0, \qquad \mathsf C_T^{ij} = c_*^2g^{ij}\mathsf I_T. } \tag{81} \]
+
+Under suitable regularity and isolated-pole conditions, this gives
+
+\[ \omega_\lambda^2 = c_*^2g^{ij}k_i k_j +\alpha_\lambda k^4 +\beta_\lambda k^6+\cdots. \]
+
+The two physical tensor modes would then be candidates for massless helicity-two gravitational excitations. Their identification as gravitons additionally requires the correct transformation properties, positive physical pole residues, gravitational constraint algebra and universal coupling to stress-energy.
+
+\subsection{\texorpdfstring{\textbf{XIX. Relational correlations and dynamical geometry}}{XIX. Relational correlations and dynamical geometry}}\label{xix.-relational-correlations-and-dynamical-geometry}
+
+The original LSR prescription for state-dependent relational weights can also be incorporated into the consolidated construction.
+
+Let
+
+\[ I_\rho(x:y) = S(\rho_x)+S(\rho_y)-S(\rho_{xy}). \]
+
+Define the candidate weights
+
+\[ w_{xy}[\rho]=\alpha I_\rho(x:y), \qquad \alpha\geq0. \]
+
+Since quantum mutual information is nonnegative,
+
+\[ \boxed{ L_W[\rho] = B_W[\rho]^\dagger B_W[\rho] \succeq0. } \tag{82} \]
+
+For fixed transporters, the time variation of the geometric quadratic form is
+
+\[ \boxed{ \frac{d}{dt} \langle\psi,L_W[\rho]\psi\rangle = \alpha\sum_{\{x,y\}} \frac{dI_\rho(x:y)}{dt} \|\psi_y-W_{yx}\psi_x\|^2, } \tag{83} \]
+
+for a fixed test state \(\psi\).
+
+If the transporters themselves evolve, their derivative contributions must also be included.
+
+The resulting state-geometry feedback hypothesis is
+
+\[ \boxed{ \rho \longrightarrow I_\rho(x:y) \longrightarrow L_W[\rho] \longrightarrow H[L_W[\rho]] \longrightarrow \rho(t). } \tag{84} \]
+
+This construction preserves geometric positivity, but the closed feedback evolution requires independent derivation from a consistent underlying quantum system. Mutual information is not exclusively an entanglement measure, and the existence of correlations does not establish a gravitational wormhole.
+
+\subsection{\texorpdfstring{\textbf{XX. Conditional cosmological reconstruction}}{XX. Conditional cosmological reconstruction}}\label{xx.-conditional-cosmological-reconstruction}
+
+Suppose a collective relational connectivity variable \(N_e(t)\) satisfies
+
+\[ \dot N_e=-\Gamma(t)N_e. \]
+
+Suppose further that the physical cosmological scale factor is related to this variable by
+
+\[ a(t)=a_0 \left(\frac{N_e(t)}{N_e(0)}\right)^{-\gamma}. \]
+
+For constant \(\gamma\), differentiation gives
+
+\[ \boxed{ H_{\mathrm{cos}} = \frac{\dot a}{a} = \gamma\Gamma. } \tag{85} \]
+
+A second derivative establishes
+
+\[ \boxed{ \frac{\ddot a}{a} = \gamma\dot\Gamma+\gamma^2\Gamma^2. } \tag{86} \]
+
+For positive \(\gamma\), accelerated expansion occurs precisely when
+
+\[ \boxed{ \dot\Gamma>-\gamma\Gamma^2. } \tag{87} \]
+
+For constant positive \(\Gamma\),
+
+\[ N_e(t)=N_e(0)e^{-\Gamma t}, \]
+
+and therefore
+
+\[ \boxed{ a(t)=a_0e^{\gamma\Gamma t}. } \tag{88} \]
+
+These are exact consequences of the proposed connectivity-volume law. They do not yet derive that law, the physical decoherence rate or the Friedmann constraints from the microscopic Hamiltonian.
+
+\subsection{\texorpdfstring{\textbf{XXI. The consolidated spectral correspondence theorem}}{XXI. The consolidated spectral correspondence theorem}}\label{xxi.-the-consolidated-spectral-correspondence-theorem}
+
+The combined investigations can now be expressed as a conditional theorem.
+
+\textbf{Theorem.} Let a family of microscopic relational quantum systems possess unitary covariant transporters, positive hopping weights, a consistent physical Hilbert space and an isolated nondegenerate reference ground state at each finite regulator. Suppose that the relational Laplacians admit a controlled continuum principal symbol, that the interacting quantum response admits a physically justified collective reduction and that its inverse spectral moments and derivative expansions are controlled in the relevant scaling regime.
+
+Suppose further that the physical massless sectors satisfy homogeneous stiffness cancellation, positive inertia and the universal metric correspondence,
+
+\[ I_s^{-1/2}C_s^{ij}I_s^{-1/2} \longrightarrow c_*^2g^{ij}\mathbf1_s. \]
+
+Then the corresponding physical collective branches possess the common leading infrared dispersion,
+
+\[ \boxed{ \omega_s^2(\mathbf k) = c_*^2g^{ij}k_i k_j + o(|\mathbf k|^2). } \tag{89} \]
+
+If the physical pole kernels additionally possess the required analytic expansions, the higher-order corrections are determined by their spatial and temporal response coefficients through Equations (51) and (52), or their matrix-valued generalizations.
+
+The proof follows from the exact connection-Laplacian construction, the graded spectral factorization, the positive connected spectral measure, the induced response hierarchy and the normalized collective pole equation. The common-metric correspondence is a hypothesis of this theorem, not a conclusion derived from positivity alone.
+
+For a massive sector with the corresponding positive normalized homogeneous stiffness, the analogous quadratic effective dispersion is
+
+\[ \boxed{ \omega_s^2 = \frac{m_s^2c_*^4}{\hbar^2} + c_*^2g^{ij}k_i k_j + o(|\mathbf k|^2), } \tag{90} \]
+
+provided the physical pole and kinetic normalization justify that mass identification.
+
+\subsection{\texorpdfstring{\textbf{XXII. The consolidated master equation}}{XXII. The consolidated master equation}}\label{xxii.-the-consolidated-master-equation}
+
+The complete research architecture can now be represented as one continuous mathematical dependency chain.
+
+\[ \boxed{ \begin{gathered} \underbrace{ (\mathcal C,\mathcal H_{\mathrm{kin}}, \mathcal U,\mathcal A,H,\rho) }_{\text{This From That}} \\[6pt] \Downarrow\\ \underbrace{ B_W,\quad L_W=B_W^\dagger B_W }_{\text{Laplacian Spectral Relativity}} \\[6pt] \Downarrow\\ \underbrace{ \mathscr D_W^2=L_W\oplus L_E }_{\text{Exact spectral factorization}} \\[6pt] \Downarrow\\ \underbrace{ H=d\Gamma(L_W-D_w)+H_U+H_E }_{\text{Interacting relational dynamics}} \\[6pt] \Downarrow\\ \underbrace{ Q_e=\partial_eH }_{\text{Geometric quantum coupling}} \\[6pt] \Downarrow\\ \underbrace{ \mathscr R_0=(H-E_0)^{-1}_\perp }_{\text{Common spectral mechanism}} \\[6pt] \Downarrow\\ \underbrace{ d\boldsymbol\mu(E)\succeq0 }_{\text{Spectral Positivity Governance}} \\[6pt] \Downarrow\\ \underbrace{ \mathsf K,\mathsf I,\mathsf J,\mathsf L }_{\text{Relational Quantum Backreaction}} \\[6pt] \Downarrow\\ \underbrace{ \mathcal K_{\mathrm{phys}}^R(\omega,\mathbf k) }_{\text{Physical constraint reduction}} \\[6pt] \Downarrow\\ \underbrace{ I_s^{-1/2}C_s^{ij}I_s^{-1/2} \longrightarrow c_*^2g^{ij}\mathbf1_s }_{\text{Dynamical Metric Universality}} \\[6pt] \Downarrow\\ \underbrace{ \omega_s^2= \omega_{0,s}^2+c_*^2g^{ij}k_i k_j +\alpha_sk^4+\beta_sk^6+\cdots }_{\text{Relativistic physical correspondence}} \\[6pt] \Downarrow\\ \underbrace{ \Gamma_{\mathrm{GR}} +\Gamma_{\mathrm{SM}} +\delta\Gamma }_{\text{Ultimate effective-action target}} \end{gathered} } \tag{91} \]
+
+The arrows represent a combination of exact constructions, conditional mathematical implications and unresolved physical derivations. In particular, the final effective-action correspondence has not been established by the preceding identities alone.
+
+\subsection{\texorpdfstring{\textbf{XXIII. The next decisive microscopic calculation}}{XXIII. The next decisive microscopic calculation}}\label{xxiii.-the-next-decisive-microscopic-calculation}
+
+The reconciliation substantially narrows the next investigation. It is no longer necessary to begin by proposing another geometric Laplacian or independently constructing another relativistic wave equation. The central finite-dimensional operators and their mathematical relationships are now specified.
+
+The decisive calculation is to derive the full shared-edge response from the original microscopic Hamiltonian and compare it with the independently reconstructed LSR principal geometry.
+
+\[ \boxed{ \begin{gathered} \partial_eL_W,\quad \partial_eD_w,\quad \partial_eH_U,\quad \partial_eH_E \\[5pt] \Downarrow\\ Q_e \\[5pt] \Downarrow\\ |\eta_e\rangle=P_\perp Q_e|0\rangle \\[5pt] \Downarrow\\ \mathsf M^{(r)}_{ef} = \langle\eta_e|\mathscr R_0^r|\eta_f\rangle, \\ r=1,3,5,7 \\[5pt] \Downarrow\\ \mathsf K_T,\mathsf I_T,\mathsf C_T^{ij} \\[5pt] \Downarrow\\ \underbrace{ \mathsf C_T^{ij} - c_*^2g^{ij}_{\mathrm{LSR}}\mathsf I_T }_{\text{Microscopic relativistic correspondence defect}} \overset{?}{=}0. \end{gathered} } \tag{92} \]
+
+The value of \(c_*\) must be independently normalized or derived. Selecting it separately for each sector to minimize the defect would not establish universal relativistic correspondence.
+
+The same calculation should be performed for independently identified electromagnetic and matter sectors. Their generalized propagation eigenvalues would then provide a dimensionless and coordinate-invariant test of whether the original microscopic theory naturally reconstructs a common spacetime.
+
+\subsection{\texorpdfstring{\textbf{XXIV. Final mathematical interpretation}}{XXIV. Final mathematical interpretation}}\label{xxiv.-final-mathematical-interpretation}
+
+The consolidated result distinguishes three forms of spectral structure.
+
+\[ \boxed{ \underbrace{L_W=B_W^\dagger B_W} _{\text{Geometry}} } \]
+
+determines the relational spatial operator.
+
+\[ \boxed{ \underbrace{\mathscr D_W^2=L_W\oplus L_E} _{\text{Spectral factorization}} } \]
+
+establishes a mathematical route from quadratic spatial spectra to linear frequency scaling.
+
+\[ \boxed{ \underbrace{ \mathsf M^{(r)} = \mathsf V^\dagger\mathscr R_0^r\mathsf V }_{\text{Quantum dynamical response}} } \]
+
+determines the induced stiffness, inertia and higher temporal response coefficients.
+
+Their proposed physical correspondence is
+
+\[ \boxed{ \underbrace{ I_s^{-1/2}K_sI_s^{-1/2} }_{\text{Quantum propagation}} \sim \underbrace{ \frac{c_*^2}{\ell^2}L_W }_{\text{Relational spectral geometry}}. } \tag{93} \]
+
+This is the central result to establish in the next phase of This From That.
+
+The exact finite operator identities, graded factorization, positive spectral moments, scalar directional expansions and conditional dispersion formulas have been reconciled analytically here. I have also introduced the combined sixth-order dispersion calculation and the first-order representation of the normalized collective operator. I have not performed a new microscopic many-body simulation, kernel-checked these results in Lean 4, verified the proposed identifiers against the current repository or established the common-metric limit. No repository files have been modified.
+
+The resulting research principle is:
+
+\textbf{Geometry emerges through relational spectral structure. Inertia and restoring forces emerge through connected quantum response. Relativity emerges if those independently reconstructed structures converge to one universal causal geometry, while preserving the distinct physical identities of matter, gauge fields and gravitation.}
+
+That is the precise mathematical form of unity without degeneracy that the combined LSR--RTR investigation is now positioned to test.
+
+\section*{Additional proof controls}
+For the holonomy kernel characterization, evaluation at a root vertex is injective on parallel sections by connectedness. Conversely, any root vector fixed by every based loop extends by path transport, independently of path. This establishes surjectivity. The graded factorization has additional zero modes in the edge block, which must not be counted as physical fermions without a separate constraint argument.
+
+For the scalar dispersion theorem, set $x=k^2$ and $y=\omega^2$. If the exact reduced kernel is analytic near $(0,0)$, vanishes there, and has $\partial_y\mathcal K(0,0)=-I_0\ne0$, the implicit function theorem gives a unique analytic branch $y(x)$. If $C_2/I_0>0$, the branch is positive for sufficiently small positive $x$. Equations (53) and (LSR.061)--(LSR.063) then follow by coefficient matching, with $C=C_2$, $D=C_4$, $F=C_6$. For coupled sectors or a closing source threshold, uniform control of the exact kernel must replace this scalar argument.
+
+A counterexample to unconditional metric universality is obtained by taking two independent collective scalar channels with positive inertias $I_1=I_2=1$ and stiffnesses $K_1=k^2$, $K_2=2k^2$. Both are stable and gapless, but their normalized propagation speeds differ by $\sqrt{2}$. Positive spectral measures alone cannot force equality of spatial stiffness and temporal inertia across sectors. The target (LSR.099) therefore remains a conditional physical correspondence.
+\end{document}
