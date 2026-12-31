@@ -1,0 +1,19 @@
+id,subject,verification,scope,canonical_anchors
+G3C.001,Total-spin-two lowering isometry,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.002,Original flag character embeddings,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.003,Neutral physical paired insertion operators,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.004,Trace-complete insertion frame,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.005,Matrix spectral measure,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.006,Three identical diagonal responses,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.007,Positive support threshold,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.008,First moment identity,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.009,Symmetry-enforced equality of class means,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.010,Auxiliary spin second moment identity,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.011,Full second moment and star-star correlations,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.012,Variance bound from recoupled stars,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.013,Certified spectral weight windows,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.014,Visible excitation support bound,analytic and exact certificate,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.015,Relative energy and visibility obligations,open obligation,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.016,Full-sector cluster isolation test,open obligation,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.017,Spin-resolved fourth-order projection obligation,open obligation,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017
+G3C.018,Local gauge dynamics acceptance gate,open obligation,"full H2 spin-inclusive pair response, not physical QCD",FM.34;GAU.026–029;PR27:G3B.007–012;PR28:G3B.013–020;GAU3.014–017

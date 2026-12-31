@@ -78,6 +78,7 @@ jobs:
       - name: Rerun GAUGE-001 original microscopic symmetry
         run: python computational/gauge-001/certificate.py --check computational/gauge-001/results.json
 
+      - name: Rerun GAUGE-001 separately reconciled joint holonomy certificate
       - name: Rerun GAUGE-001 PR 22 original joint holonomy
         run: python computational/gauge-001-holonomy-origin/certificate.py --check computational/gauge-001-holonomy-origin/results.json
 
@@ -87,6 +88,27 @@ jobs:
       - name: Rerun GAUGE-HOLONOMY-001 reconciled joint holonomy
         run: python computational/gauge-holonomy/certificate.py --check computational/gauge-holonomy/results.json
 
+      - name: Rerun GAUGE-002 collective transfer certificate
+        run: python computational/gauge-002/certificate.py --check computational/gauge-002/results.json
+      - name: Rerun GAUGE-002 exact fourth-order pair transfer and color transport
+        run: python computational/gauge-002-holonomy/certificate.py --check computational/gauge-002-holonomy/results.json
+      - name: Rerun GAUGE-003A exact reduced pair-cover spectrum
+        run: python computational/gauge-003/certificate.py --check computational/gauge-003/results.json
+
+      - name: Rerun GAUGE-002 separately reconciled normalized transfer certificate
+        run: python computational/gauge-002-normalized/certificate.py --check computational/gauge-002-normalized/results.json
+
+      - name: Rerun GAUGE-003A exact spectrum and coherent embedding certificate
+        run: python computational/gauge-003a/certificate.py --check computational/gauge-003a/results.json
+
+      - name: Rerun GAUGE-003B spin-inclusive sector selection and pair symmetries
+        run: python computational/gauge-003b/certificate.py --check computational/gauge-003b/results.json
+
+      - name: Rerun GAUGE-003B PR 28 maximal-spin selection certificate
+        run: python computational/gauge-003b-maximal/certificate.py --check computational/gauge-003b-maximal/results.json
+
+      - name: Rerun GAUGE-003C exact pair spectral sum rules
+        run: python computational/gauge-003c/certificate.py --check computational/gauge-003c/results.json
       - name: Rerun GAUGE-002 collective transfer
         run: python computational/gauge-002/certificate.py --check computational/gauge-002/results.json
 
