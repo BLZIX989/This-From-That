@@ -1,0 +1,11 @@
+rev-p1-adm/MatterConstraints.lean:83:86: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.PhaseI.MatterConstraints.density_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.MatterConstraints.hamiltonian_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.MatterConstraints.hamiltonian_path_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.MatterConstraints.weighted_weak_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.MatterConstraints.local_matter_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.MatterConstraints.integrated_matter_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.MatterConstraints.ultralocal_mixed_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.MatterConstraints.stress_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.MatterConstraints.boundary_flux_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

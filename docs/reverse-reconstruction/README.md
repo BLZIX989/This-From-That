@@ -2,7 +2,11 @@
 
 December 2026. Research checkpoints, not a completed theory of fundamental physics.
 
-## Current checkpoint — Phase I functional and geometric extension (REV.41–49)
+## Current checkpoint — Independent Phase I Einstein–scalar ADM supplement
+
+[P1-ADM.01–05](adm-matter-boundary.md) derive canonical scalar matter, weighted functional derivatives, the total classical Einstein–scalar deformation brackets and spatial boundary differentiability conditions. Five provisional results, 55 exact checks and nine kernel-verified Lean declarations extend the verified REV.01–49 baseline without assigning the other session's unavailable sequential IDs. The [running manuscript](../../manuscripts/reverse-reconstruction/TFT_REV_001_049_P1_ADM_Working_Proofs.pdf) preserves REV.01–49 and appends the new derivations. See the [verification record](verification-p1-adm.md). Phase I remains open.
+
+## Previous checkpoint — Phase I functional and geometric extension (REV.41–49)
 
 [New functional and geometric derivations](phase1-functional-geometry.md) extend the reference framework using actual Fréchet derivatives, integrated action variation, local gauge curvature and Koszul/first Bianchi identities, and the smooth-manifold shift bracket. The [closure register](phase1-closure-register.md) keeps unfinished continuum obligations explicit. The new numerical certificates replay the supplied PyR@TE archive's gauge functions against exact rationals and verify a conditional tree-level scale enclosure; full fresh RGE generation is blocked by a missing dependency. The additional user-provided h5py archive is preserved; its local offline build failed at the missing Cython dependency, as recorded in the generation log. The 23 new Lean theorem reports and 38 checks passed locally; CI replay is configured, not yet asserted green. The cumulative [31-page LaTeX PDF](../../manuscripts/reverse-reconstruction/TFT_REV_001_049_Working_Proofs.pdf) and [editable source](../../manuscripts/reverse-reconstruction/TFT_REV_001_049_Working_Proofs.tex) preserve REV.01–49. Cumulative totals: 49 numbered results, 177 computational checks and 87 kernel-verified declarations. Phase I remains open.
 
