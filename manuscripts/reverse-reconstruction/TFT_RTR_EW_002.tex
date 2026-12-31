@@ -1,0 +1,265 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{TFT-RTR-EW-002 --- Microscopic interaction curvature and atomic
+source
+obstruction}\label{tft-rtr-ew-002-microscopic-interaction-curvature-and-atomic-source-obstruction}
+
+Continuation of \href{rtr-ew-001.md}{EW.02}, reconciled against main
+\texttt{f479503c5e5a55f1f76374094b3ff6f673ddddad}. No change to FM.18 or
+its parameters. The archived physical four-flag, one-link, half-filled
+comparator (identity spin transporter) is the same as COSMO-028. It is
+not the 24-flag continuum model or a physical Higgs doublet.
+
+\subsection{EW.07 --- Exact extraction on the full ground
+branch}\label{ew.07-exact-extraction-on-the-full-ground-branch}
+
+Let the unchanged Hamiltonian be \(H=H_U+H_E+aT\) and use the archived
+physical occupation-imbalance source \(Q=(N_y-N_x)/2\). For a component
+\(W\in\{H_U,H_E,aT\}\) introduce a \emph{diagnostic} scale \(t\) in
+\(H_t=H+(t-1)W\), and source \(H_t-JQ\). At \(t=1\) no dynamics has
+changed. For a simple isolated ground branch define \(E_t(J)\),
+\(\phi=-\partial_J E_t\), \(\chi=\partial_J\phi>0\),
+\(\Gamma_t=E_t(J)+J\phi\). Differentiation at fixed \(\phi\) cancels the
+implicit \(J\) derivative. Consequently
+
+\[
+\partial_t\Gamma_t(\phi)=\langle W\rangle_{t,\phi},\qquad
+\Gamma_t''(\phi)=\chi_t(\phi)^{-1},
+\]
+
+\[
+\boxed{K_W=-\partial_\phi^2\langle W\rangle
+=\frac{\partial_t\chi_t}{\chi_t^2}\bigg|_{t=1,\phi=0}.}
+\]
+
+The equality is on the full ground family, not the restricted
+product-state family of EW.02. For the imbalance, cell exchange fixes
+the Hamiltonian components and reverses \(Q\), so \(J=0\) corresponds to
+\(\phi=0\) near a simple symmetric ground branch. Positive \(K_W\) means
+that component lowers the curvature; it is not sufficient for an
+instability.
+
+Using \(R=(H-E)^{-1}\) on the orthogonal complement of the normalized
+ground state \(\psi\), \(v=(Q-\langle Q\rangle)\psi\), \(w=Rv\), and
+\(e_W=\langle W\rangle\), we have \(\chi=2\langle v,w\rangle\),
+\(\psi_t=-R(W-e_W)\psi\) (parallel gauge), and
+
+\[
+\partial_t\chi=4\operatorname{Re}\langle (Q-\langle Q\rangle)\psi_t,w\rangle
+-2\langle w,(W-e_W)w\rangle.
+\]
+
+This follows by differentiating the projected resolvent equation; terms
+parallel to \(\psi\) vanish against \(w\). Uniform scaling of all three
+terms gives \(\Gamma_{tH}(\phi)=t\Gamma_H(\phi)\), hence
+
+\[
+\boxed{\sum_W K_W=-\chi^{-1}.}
+\]
+
+Thus the exact finite equilibrium Legendre curvature is positive where
+invertible. It cannot itself be the negative restricted Hessian of
+EW.02.
+
+\subsection{EW.08 --- Atomic source obstruction and first nonzero
+virtual
+response}\label{ew.08-atomic-source-obstruction-and-first-nonzero-virtual-response}
+
+At \(a=0\) the half-filled atomic ground band has one electron per flag
+and zero electric energy. \(Q\) commutes with \(H_U+H_E\) and is zero on
+the entire band. In the fixed-total-number two-cell system, each excess
+electron at one cell entails one hole at the other, so \(H_U\ge U|Q|\).
+For \(|J|<U\) the band stays the ground band and \(\chi_{\rm at}=0\). No
+inverse local susceptibility exists for this source. The original EW.02
+instability criterion cannot be evaluated by pretending otherwise.
+
+For the opposed fully polarized neutral atomic reference with four flags
+at each cell, a single hopping direction gives four orthogonal virtual
+states, each with two Hubbard defects. The relative signed V4 projector
+has neutral squared norm 1 and excited squared norm 3 per direction,
+checked using the actual signed Fock states. With \(d=J_y-J_x\), the
+diagonal second-order Feshbach matrix element is
+
+\[
+E^{(2)}(d)=-a^2\sum_{\epsilon=\pm1}
+\left[\frac{1}{U+\epsilon d}+\frac{3}{U+\kappa+\epsilon d}\right],
+\]
+
+\[
+C=-\partial_d^2 E^{(2)}(0)=4a^2\left[U^{-3}+3(U+\kappa)^{-3}\right]>0
+\]
+
+for \(a\ne0,U,\kappa>0\). Its two-source susceptibility matrix is
+\(C\begin{pmatrix}1&-1\\-1&1\end{pmatrix}\); the uniform charge
+direction is null. This is a restricted diagonal second-order matrix
+element, \textbf{not} the ground eigenvalue of the degenerate atomic
+effective operator. No claim of a controlled thermodynamic limit or
+global gap.
+
+\subsection{EW.09 --- Numerical full-branch
+extraction}\label{ew.09-numerical-full-branch-extraction}
+
+The original signed gauge projection was replayed at its archived
+dimensionless controls \(U=\kappa=1,a=0.3\). The fixed-eight-fermion
+physical sector has dimension 3270. Binary64 results (not
+interval-certified eigenvalues, not measured quantities):
+
+\begin{longtable}[]{@{}lr@{}}
+\toprule\noalign{}
+Quantity & Numerical value \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(\chi\) & 0.672509211728137 \\
+\(\chi^{-1}\) & 1.486968479480475 \\
+\(K_{H_U}\) & -3.148694549899386 \\
+\(K_{H_E}\) & -1.045956321145013 \\
+\(K_{aT}\) & 2.707682391563967 \\
+\end{longtable}
+
+The homogeneity identity residual is about \(4.3\times10^{-14}\); ground
+Ritz residual about \(4.9\times10^{-14}\); source linear solve residual
+about \(1.4\times10^{-12}\). The independent finite difference of
+hopping-scale susceptibility derivative differs from the response
+derivative by \(1.6\times10^{-8}\). Numerical diagnostics do not
+constitute a rigorous gap or machine-precision physical prediction.
+
+\subsection{EW.10 --- Acceptance gates}\label{ew.10-acceptance-gates}
+
+The next calculation must identify a bosonic, spin- and
+internal-representation-resolved source family from FM.18 with nonzero
+atomic susceptibility, or derive a properly restricted collective chart
+after diagonalizing the degenerate exchange operator. The full
+equilibrium Legendre transform must not be reused for the EW.02
+restricted instability test. Compute mixed spatial source responses and
+higher vertices before attempting a Higgs identification; the
+continuum/refinement, weak doublet/hypercharge, electroweak and GCI
+gates remain open.
+
+\subsection{Reproduce}\label{reproduce}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\VariableTok{OPENBLAS\_NUM\_THREADS}\OperatorTok{=}\NormalTok{1 }\VariableTok{OMP\_NUM\_THREADS}\OperatorTok{=}\NormalTok{1 }\ExtensionTok{python}\NormalTok{ computational/rtr{-}ew{-}002/certificate.py }\AttributeTok{{-}{-}check}\NormalTok{ computational/rtr{-}ew{-}002/results.json}
+\KeywordTok{(}\BuiltInTok{cd}\NormalTok{ formal/lean{-}4.19 }\KeywordTok{\&\&} \ExtensionTok{lake}\NormalTok{ env lean rtr{-}ew{-}002/InteractionCurvature.lean}\KeywordTok{)}
+\FunctionTok{sha256sum} \AttributeTok{{-}c}\NormalTok{ docs/reverse{-}reconstruction/SHA256SUMS}
+\end{Highlighting}
+\end{Shaded}
+
+\href{../../computational/rtr-ew-002/results.json}{Exact/numerical
+certificate},
+\href{../../formal/lean-4.19/rtr-ew-002/InteractionCurvature.lean}{Lean},
+\href{../../formal/logs/rtr-ew-002-interaction-curvature.log}{kernel
+log},
+\href{../../manuscripts/reverse-reconstruction/TFT_RTR_EW_002.tex}{LaTeX},
+\href{../../manuscripts/reverse-reconstruction/TFT_RTR_EW_002.pdf}{PDF}.
+Lean verifies the inverse-response derivative and finite scalar algebra,
+not the spectral hypotheses or numerical eigensolves.
+
+\end{document}

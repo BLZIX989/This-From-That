@@ -45,3 +45,5 @@ P1-CH.IN.01,spin structure and time gauge,reference hypotheses,oriented time-ori
 P1-CH.IN.02,chiral representation and pairing,reference input,unitary internal representation; Grassmann fields,natural units,SM representation content not derived,P1-CH.02–04
 P1-CH.IN.03,connection variational choice,reference input,torsion-free or independent Lorentz connection,distinct actions,spin current obstructs naive equivalence,P1-CH.05
 P1-CH.IN.04,canonical domain,reference hypotheses,compact support or closed slice; split canonical chart,fixed smearings; time gauge,full reduction and boundary algebra open,P1-CH.03–06
+EW.IN.01,Archived four-flag comparator,synthetic microscopic controls,U=kappa=1; a=0.3; eight particles,common energy units,not physical measurements,COSMO-028; FM.18 comparator
+EW.IN.02,Occupation imbalance,archived physical probe,Q=(Ny-Nx)/2,dimensionless,gauge neutral; not identified weak doublet,EW.07–10

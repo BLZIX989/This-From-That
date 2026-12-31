@@ -1,0 +1,4 @@
+Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0; SymPy 1.14.0.
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+Exact + numerical certificate generated successfully; independent --check replay: Replay passed.
+50 exact checks; numerical residuals in results.json.
