@@ -169,3 +169,7 @@ Exact duplicate loose files are represented once, except original experiment-loc
 ## Microscopic gauge selection
 
 [TFT-GAUGE-001](gauge-001/README.md) reconciles the supplied projectivity proposals, proves a restricted Hubbard and full spin-holonomy symmetry obstruction, and resolves the four-spin multiplicity characters of the original second-order operator and constructs an exact but nonunique two-orbit neutral M3 corner. [Equation register](gauge-001/equation-register.csv) and [exact certificate](../computational/gauge-001/README.md). GRSM.B11 remains open.
+
+## Higher-order collective gauge dynamics
+
+[TFT-GAUGE-002](gauge-002/README.md) derives an exact fourth-order neutral paired transfer, denominator-resolved path weights valid for all positive Hubbard/electric energies, and a full-graph support theorem precluding cancellation by other bonds. [Register](gauge-002/equation-register.csv) and [replay](../computational/gauge-002/README.md). Fixed-location invariance is obstructed; the physical connected gauge algebra remains OPEN.
