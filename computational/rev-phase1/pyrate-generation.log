@@ -16,3 +16,45 @@ Wrapper exit status 0; output indicates dependency failure, no fresh generation.
 
 Error: some dependencies are missing/outdated.
 	-h5py >= 2.10   (current: None)
+
+Follow-up: main advanced to d426521e4f58291337e1c87a8666002de08f6541 with h5py-master.zip.
+Archive SHA-256: 397be8344c99468fbfb07cefaf19563bd6dfc8b8c7f8e954bf72f7fb779daef1
+Archive commit comment: 7ccf284b4b38e70562999a17e125b5a199b5af9a
+Command: python -m pip install --no-index --no-deps --no-build-isolation --target <workspace>/phase1/h5py-env <workspace>/phase1/vendor/h5py-master
+Exit status: 1; missing Cython at metadata generation. Absolute workspace path normalized.
+Processing ./phase1/vendor/h5py-master
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Preparing metadata (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [18 lines of output]
+      Traceback (most recent call last):
+        File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 406, in <module>
+          main()
+        File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 381, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 181, in prepare_metadata_for_build_wheel
+          return hook(metadata_directory, config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/setuptools/build_meta.py", line 380, in prepare_metadata_for_build_wheel
+          self.run_setup()
+        File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/setuptools/build_meta.py", line 317, in run_setup
+          exec(code, locals())  # noqa: S102 # exec is intentional here
+          ^^^^^^^^^^^^^^^^^^^^
+        File "<string>", line 20, in <module>
+        File "<workspace>/phase1/vendor/h5py-master/setup_build.py", line 18, in <module>
+          from Cython import Tempita as tempita
+      ModuleNotFoundError: No module named 'Cython'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> from file://<workspace>/phase1/vendor/h5py-master
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
