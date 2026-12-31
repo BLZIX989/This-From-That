@@ -1,0 +1,637 @@
+{
+  "scope": "finite exact normalized spectral moments and vacuum probe sum rules, not the lowest spectral edges",
+  "geometry": {
+    "vertices": 3600,
+    "edges": 7200,
+    "bipartite": true,
+    "same_tetrahedron_distances": [
+      0,
+      5,
+      5,
+      8,
+      8,
+      5
+    ],
+    "representatives": [
+      {
+        "target": 1,
+        "distance": 5,
+        "shortest_path_count": 4,
+        "paths": [
+          [
+            0,
+            6,
+            18,
+            12,
+            25,
+            1
+          ],
+          [
+            0,
+            24,
+            13,
+            19,
+            7,
+            1
+          ],
+          [
+            0,
+            44,
+            212,
+            120,
+            901,
+            1
+          ],
+          [
+            0,
+            900,
+            121,
+            213,
+            45,
+            1
+          ]
+        ],
+        "interior_disjoint": true,
+        "six_loop_holonomies": [
+          {
+            "quaternion_Zphi": [
+              [
+                -4181,
+                -6765
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "trace_SO3": 3
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                4181,
+                6765
+              ],
+              [
+                6765,
+                10946
+              ],
+              [
+                2584,
+                4181
+              ]
+            ],
+            "trace_SO3": -1
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                -4181,
+                -6765
+              ],
+              [
+                -6765,
+                -10946
+              ],
+              [
+                -2584,
+                -4181
+              ]
+            ],
+            "trace_SO3": -1
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                -4181,
+                -6765
+              ],
+              [
+                -6765,
+                -10946
+              ],
+              [
+                -2584,
+                -4181
+              ]
+            ],
+            "trace_SO3": -1
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                4181,
+                6765
+              ],
+              [
+                6765,
+                10946
+              ],
+              [
+                2584,
+                4181
+              ]
+            ],
+            "trace_SO3": -1
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                -4181,
+                -6765
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "trace_SO3": 3
+          }
+        ],
+        "trace_sum": 2
+      },
+      {
+        "target": 2,
+        "distance": 5,
+        "shortest_path_count": 4,
+        "paths": [
+          [
+            0,
+            6,
+            870,
+            843,
+            902,
+            2
+          ],
+          [
+            0,
+            24,
+            60,
+            48,
+            42,
+            2
+          ],
+          [
+            0,
+            44,
+            50,
+            62,
+            26,
+            2
+          ],
+          [
+            0,
+            900,
+            845,
+            872,
+            8,
+            2
+          ]
+        ],
+        "interior_disjoint": true,
+        "six_loop_holonomies": [
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                -6765,
+                -10946
+              ],
+              [
+                2584,
+                4181
+              ],
+              [
+                4181,
+                6765
+              ]
+            ],
+            "trace_SO3": -1
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                6765,
+                10946
+              ],
+              [
+                -2584,
+                -4181
+              ],
+              [
+                -4181,
+                -6765
+              ]
+            ],
+            "trace_SO3": -1
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                -4181,
+                -6765
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "trace_SO3": 3
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                -4181,
+                -6765
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "trace_SO3": 3
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                -6765,
+                -10946
+              ],
+              [
+                2584,
+                4181
+              ],
+              [
+                4181,
+                6765
+              ]
+            ],
+            "trace_SO3": -1
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                6765,
+                10946
+              ],
+              [
+                -2584,
+                -4181
+              ],
+              [
+                -4181,
+                -6765
+              ]
+            ],
+            "trace_SO3": -1
+          }
+        ],
+        "trace_sum": 2
+      },
+      {
+        "target": 3,
+        "distance": 8,
+        "shortest_path_count": 48
+      },
+      {
+        "target": 4,
+        "distance": 8,
+        "shortest_path_count": 48
+      },
+      {
+        "target": 5,
+        "distance": 5,
+        "shortest_path_count": 4,
+        "paths": [
+          [
+            0,
+            6,
+            38,
+            32,
+            46,
+            5
+          ],
+          [
+            0,
+            24,
+            450,
+            362,
+            905,
+            5
+          ],
+          [
+            0,
+            44,
+            34,
+            40,
+            11,
+            5
+          ],
+          [
+            0,
+            900,
+            364,
+            455,
+            29,
+            5
+          ]
+        ],
+        "interior_disjoint": true,
+        "six_loop_holonomies": [
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                -2584,
+                -4181
+              ],
+              [
+                4181,
+                6765
+              ],
+              [
+                -6765,
+                -10946
+              ]
+            ],
+            "trace_SO3": -1
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                -4181,
+                -6765
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "trace_SO3": 3
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                2584,
+                4181
+              ],
+              [
+                -4181,
+                -6765
+              ],
+              [
+                6765,
+                10946
+              ]
+            ],
+            "trace_SO3": -1
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                -2584,
+                -4181
+              ],
+              [
+                4181,
+                6765
+              ],
+              [
+                -6765,
+                -10946
+              ]
+            ],
+            "trace_SO3": -1
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                -4181,
+                -6765
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "trace_SO3": 3
+          },
+          {
+            "quaternion_Zphi": [
+              [
+                0,
+                0
+              ],
+              [
+                -2584,
+                -4181
+              ],
+              [
+                4181,
+                6765
+              ],
+              [
+                -6765,
+                -10946
+              ]
+            ],
+            "trace_SO3": -1
+          }
+        ],
+        "trace_sum": 2
+      }
+    ]
+  },
+  "spin_checks": {
+    "three_spin_direct_log_coefficient": "-2/27",
+    "spin_lowering_isometry_shape": [
+      9,
+      5
+    ],
+    "isometry_entries": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "sqrt(2)/2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "sqrt(6)/6",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "sqrt(2)/2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "sqrt(6)/3",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "sqrt(2)/2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "sqrt(6)/6",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "sqrt(2)/2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "kraus_count": 3,
+    "pair_kraus_count_per_color": 9,
+    "first_pullback": "S2/2",
+    "second_pullback": "delta_ab I/3 + {S2a,S2b}/12 + i epsilon_abc S2c/4",
+    "spin_trace_checks": 54
+  },
+  "results": {
+    "first_distinguishing_order": 10,
+    "three_cycle_first_possible_connected_order": 16,
+    "doubled_path_words": 113400,
+    "fully_alternating_words": 2480,
+    "path_count": 4,
+    "cycle_count": 6,
+    "cycle_contribution": "8192/9",
+    "doubled_path_contribution": "1984/8505",
+    "connected_log_partition_difference_beta10": "7743424/8505",
+    "normalized_trace_moment10_difference": "9911582720/3",
+    "coefficient_decimal": 910.4554967666079,
+    "centered_ground_energy_bounds_K": [
+      -32400,
+      -10800
+    ],
+    "color_probe_mean_energy_over_J_bounds": [
+      "6",
+      "18"
+    ],
+    "U_equals_kappa_equals_1_mean_energy_over_a2_bounds": [
+      "15/4",
+      "45/4"
+    ]
+  }
+}
