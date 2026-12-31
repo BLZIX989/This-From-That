@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Id}{\mathbf 1}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\title{\textsc{This From That}\\[8pt] Universal Metric Correspondence\\\large A conditional spectral--dynamical proof}
+\author{Keith Blaze}
+\date{December 31, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We isolate the universal propagation condition of Laplacian Spectral Relativity and Relational Transport Response. We prove its equivalence to uniform relative quadratic-form convergence, establish a sufficient microscopic response estimate, and give a conditional dynamical selection theorem with an independently anchored reference metric. Positive spectral inertia alone is shown insufficient. The results identify precisely what must be established from the original Hamiltonian; they do not assert that this remaining physical obligation has been discharged.
+\end{abstract}
+\section{Statement and normalization}
+Let $h$ denote a regulator scale (with volume dependence suppressed), and let $s$ label independently identified physical sectors of finite polarization dimension $n_s$. All sectors use common spatial coordinates and a common physical clock. Assume that physical constraints have already been reduced, that the homogeneous stiffness vanishes in the massless sectors, and that the real symmetric inertia $I_s(h)$ is positive definite. Let $C_s^{ij}=C_s^{ji}$ be self-adjoint matrices on the physical polarization space. The target is
+\begin{equation}\boxed{\underbrace{I_s^{-1/2}C_s^{ij}I_s^{-1/2}}_{\text{Normalized propagation}}\longrightarrow\underbrace{c_*^2g^{ij}\Id_s}_{\text{Common causal geometry}}\quad\forall s.}\label{target}\end{equation}
+Here $g^{ij}$ is a positive-definite inverse spatial metric and $c_*>0$. Only their product $V^{ij}=c_*^2g^{ij}$ is fixed by the propagation equation; separating the speed from the metric requires an independent length normalization. We take $V$ from an independently specified LSR reference geometry and clock, not a fit to each sector. Convergence is in operator norm for each sector; a uniform statement over infinitely many sectors requires uniform estimates. All limits below must hold along the prescribed thermodynamic and refinement sequence.
+\section{Exact variational characterization}
+For a real covector $k$ write $C_s(k)=C_s^{ij}k_i k_j$ and $v(k)=V^{ij}k_i k_j$. Define
+\begin{equation}
+\epsilon_s=\sup_{|k|=1,\,u\ne0}
+\frac{|u^\dagger[C_s(k)-v(k)I_s]u|}{u^\dagger I_su}.
+\end{equation}
+\begin{theorem}The target \eqref{target} holds if and only if $\epsilon_s\to0$ for every $s$. Equivalently,
+\begin{equation}
+-\epsilon_s |k|^2 I_s\preceq C_s(k)-v(k)I_s
+\preceq\epsilon_s |k|^2 I_s.
+\end{equation}
+\end{theorem}
+\begin{proof}Set $z=I_s^{1/2}u$. The quotient is the absolute Rayleigh quotient of the Hermitian matrix $E_s(k)=I_s^{-1/2}C_s(k)I_s^{-1/2}-v(k)\Id_s$. Its supremum is the operator norm. Componentwise convergence implies uniform convergence on the unit sphere by the triangle inequality and the finite number of spatial indices. Conversely, $E_s^{ii}=E_s(e_i)$ and for $i\ne j$,
+\begin{equation} E_s^{ij}=E_s((e_i+e_j)/\sqrt2)-\tfrac12 E_s(e_i)-\tfrac12 E_s(e_j).\end{equation}
+Thus $\norm{E_s^{ii}}\le\epsilon_s$ and $\norm{E_s^{ij}}\le2\epsilon_s$. The order inequalities follow from the Rayleigh characterization.\end{proof}
+The criterion is relative to inertia, so a vanishing unnormalized defect is not sufficient when inertia itself tends to zero. For example, $I=h\Id$ and $C^{ij}=2hV^{ij}\Id$ have a vanishing raw defect but a nonvanishing normalized defect.
+\section{Microscopic spectral sufficient condition}
+On a fixed physical Hilbert space let $H(q)$ have an isolated simple ground state $|0\rangle$, with reduced resolvent $R_0$ positive on its orthogonal complement. For $Q_a=\partial_aH$ define $\eta_a=P_\perp Q_a|0\rangle$. Then
+\begin{align}
+M_{ab}^{(r)}&=\langle\eta_a,R_0^r\eta_b\rangle,\\
+K_{ab}&=\langle\partial_a\partial_bH\rangle_0-2\operatorname{Re}M_{ab}^{(1)},\\
+I_{ab}&=2\hbar^2\operatorname{Re}M_{ab}^{(3)}.
+\end{align}
+The Hessian follows by differentiating the eigenvalue equation and using $P_\perp\partial_a|0\rangle=-R_0\eta_a$. The inertia is positive on non-null real source directions since its quadratic form is $2\hbar^2\norm{R_0^{3/2}\eta_u}^2$. These formulas describe induced response; additional direct or constraint-induced contributions must be included in the physical coefficients. If the physical reduction is established and $K_s(k)$ is twice differentiable, $C_s^{ij}=\tfrac12\partial_i\partial_j K_s(0)$.
+\begin{theorem}Suppose the full physical coefficients satisfy $I_s\succeq m_s\Id_s$ with $m_s>0$, and
+\begin{equation}
+\norm{C_s^{ij}-V^{ij}I_s}\le m_s\delta_s,\qquad \delta_s\to0.
+\end{equation}
+Then \eqref{target} follows. In the purely induced, unreduced or exactly inherited response case, the required defect is
+\begin{equation}\boxed{\tfrac12\partial_i\partial_j(A_s-B_s)(0)-2\hbar^2 V^{ij}\operatorname{Re}M_s^{(3)}(0).}\end{equation}
+\end{theorem}
+\begin{proof}Conjugate the defect by $I_s^{-1/2}$ and use submultiplicativity and $\norm{I_s^{-1/2}}^2\le m_s^{-1}$. Each normalized component is bounded by $\delta_s$.\end{proof}
+This is an executable sufficient estimate, not an independent proof that the microscopic defect vanishes. The derivatives must include shared-edge amplitude, transport, degree and interaction variations, and any momentum-dependent physical reduction.
+\section{A dynamical sufficient mechanism}
+A common metric can be selected by a contraction of normalized propagation tensors, provided its dynamics are independently derived. Let $X_s^{ij}=I_s^{-1/2}C_s^{ij}I_s^{-1/2}-V^{ij}\Id_s$. Regard the collection $X$ as an element of a finite-dimensional real Hilbert space of Hermitian components with Frobenius inner product. Suppose a dimensionless infrared flow parameter $t\to\infty$ obeys
+\begin{equation} \dot X=-A(t)X+r(t),\qquad \langle X,A(t)X\rangle\ge\kappa\norm{X}^2,\quad\kappa>0.\end{equation}
+\begin{theorem}If $r(t)$ is locally integrable and $\norm{r(t)}\to0$, then every solution converges to $X=0$, hence satisfies \eqref{target}.
+\end{theorem}
+\begin{proof}The energy identity gives $\tfrac12(d/dt)\norm X^2\le-\kappa\norm X^2+\norm X\norm r$. The scalar comparison inequality (extended through zeros by continuity or regularization) yields
+\begin{equation}\norm{X(t)}\le e^{-\kappa t}\norm{X(0)}+\int_0^t e^{-\kappa(t-u)}\norm{r(u)}\,du.\end{equation}
+For any $\varepsilon>0$ choose $T$ with $\norm{r(u)}\le\kappa\varepsilon$ for $u\ge T$. The integral on $[0,T]$ tends to zero, while the remaining integral is at most $\varepsilon$. Thus $X\to0$.\end{proof}
+For a concrete sufficient structure, take equal-dimensional component spaces or a common scalar tensor subspace, and let $A$ be a symmetric weighted sector-graph Laplacian plus a nonnegative diagonal anchoring term. Its quadratic form is a sum of $a_{st}\norm{X_s-X_t}^2$ over unordered sector edges and $b_s\norm{X_s}^2$ over sectors. If the graph is connected and at least one $b_s>0$, the only zero vector is zero. Finite-dimensional compactness supplies a strictly positive coercivity constant. Without anchoring, the common mode is a null direction; contraction can enforce agreement but cannot determine the independently normalized metric or speed. This model is a sufficient mechanism, not a computed TFT renormalization flow.
+\section{Characteristic consequence}
+Assume a justified physical retarded kernel with normalized expansion, uniformly for $\omega=O(|k|)$,
+\begin{equation}
+I_s^{-1/2}\mathcal K_s^R(\omega,k)I_s^{-1/2}=C_s^{ij,\mathrm{norm}}k_i k_j-\omega^2\Id_s+o(|k|^2).
+\end{equation}
+This requires negligible odd-frequency terms on that scale, controlled higher moments and no unaccounted mass term. If the correspondence holds and real physical poles exist in that scaling regime, a normalized null eigenvector of the kernel gives
+\begin{equation}\boxed{\omega_s^2=c_*^2g^{ij}k_i k_j+o(|k|^2).}\end{equation}
+Indeed, the absolute difference between $\omega_s^2$ and $v(k)$ is bounded by the norm of the remaining kernel. Existence, multiplicity, residue positivity and physical helicity are additional requirements, not consequences of the norm estimate. The characteristic inverse metric in the common zero-shift frame is $\operatorname{diag}(-c_*^{-2},g^{ij})$.
+\section{Nonselection and falsification}
+Consider two independent two-level Hamiltonians $H_s(q)=\left(\begin{smallmatrix}0&-bq\\-bq&\Delta\end{smallmatrix}\right)+\tfrac12 a_s(k)q^2\Id$, with $\Delta,b>0$ and $a_s(k)=2b^2/\Delta+d_s|k|^2$, $d_s>0$. At $q=0$ both have the same connected measure $b^2\delta_\Delta$, the same positive inertia $I=2\hbar^2b^2/\Delta^3$, and zero homogeneous stiffness. Their static stiffnesses are $d_s|k|^2$. If $d_1\ne d_2$, their normalized speeds differ. This is an exact response counterexample, not a microscopic TFT model. It proves that spectral positivity, homogeneous cancellation and even identical temporal spectral measures do not imply the target.
+\section{Conclusion}
+The central result is the equivalence between common propagation and the vanishing inertia-relative stiffness defect, together with a coercive-flow sufficient condition. In the original TFT model the remaining task is to derive the full physical shared-edge response, prove its relative defect estimate or a microscopic contraction law, and control the thermodynamic and refinement limits in a common normalization. No numerical response matrices, independent value of $c_*$, or Lean kernel verification are supplied here. The correspondence is a conditional mathematical theorem and a falsifiable physical target, not an established derivation of universal relativity.
+\end{document}
