@@ -10,6 +10,10 @@ This catalog is a curated proof checkpoint, not a dump of the full archive. It r
 - [Conditional derivation and new bridge results](gr-sm/conditional-reconstruction.md)
 - [Obstruction campaign](gr-sm/obstruction-campaign.md)
 
+## Variational reconstruction
+
+- [TFT-VAR-001 — variational nilpotency and spectral positivity](variational/TFT_VAR_001.md): 32 scoped equations; fixed-differential factorization, harmonic source obstruction, finite projectivity cycle test, and static microscopic energy Hessian. [Equation register](variational/equation-register.csv) · [Exact certificate](../computational/var-001/README.md). No existing bridge status is promoted.
+
 ## Manuscripts
 
 ### Microscopic-to-physical bridge program
