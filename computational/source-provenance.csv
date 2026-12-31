@@ -127,3 +127,6 @@ computational/gauge-002/results.json,repository-root,computational/gauge-002/res
 computational/gauge-holonomy/certificate.py,repository-root,computational/gauge-holonomy/certificate.py,3205ccf609bb73d14cbccc5f895a2e949ea89a924ed2bc17cf3717cc52b5283b
 computational/gauge-holonomy/README.md,repository-root,computational/gauge-holonomy/README.md,d6e2e869c52673a5c3aa231aadcd867df0eeccae1f822388c442e1648719ba8c
 computational/gauge-holonomy/results.json,repository-root,computational/gauge-holonomy/results.json,9e71f0b2aac6aaafdb7398fe668891f7edf1416368381344f0fc06cd24652d79
+computational/gauge-002/README.md,repository-root,computational/gauge-002/README.md,17f957b0b2c1ca67c2c24b8eeca247567673497f0868d92a515dabf425588299
+computational/gauge-002/certificate.py,repository-root,computational/gauge-002/certificate.py,df965e4c81d7b9c5f68f5d00b119cfcc50becb53954c08bacc8a71589084d486
+computational/gauge-002/results.json,repository-root,computational/gauge-002/results.json,35d6ca20f76a8101e29c7ea085868db7e438328d8260584530baccb1b937eeda

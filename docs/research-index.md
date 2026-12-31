@@ -174,3 +174,6 @@ Exact duplicate loose files are represented once, except original experiment-loc
 
 - [TFT-GAUGE-HOLONOMY-001](gauge-holonomy/README.md) — independent joint flag–spin holonomy reconstruction from PR #22, with nonconflicting GAH.001–030 identifiers and [exact certificate](../computational/gauge-holonomy/README.md). Preserves merged PR #21 GAU.001–029. Base S4/2O and lift V4/Q8; finite symmetry and normalized trace bound.
 - [TFT-GAUGE-002](gauge-002/README.md) — exact fourth-order pair transfer; local generator obstruction and 15-sheet pair-cover signed holonomy classification; [equation register](gauge-002/equation-register.csv), [certificate](../computational/gauge-002/README.md). A single component type permits full parallel su(3) on the derived transfer labels; physical low-energy band and local gauge emergence remain open. SEL-001/BRIDGE-014 remains controlling frontier.
+## Higher-order collective gauge dynamics
+
+[TFT-GAUGE-002](gauge-002/README.md) derives an exact fourth-order neutral paired transfer, denominator-resolved path weights valid for all positive Hubbard/electric energies, and a full-graph support theorem precluding cancellation by other bonds. [Register](gauge-002/equation-register.csv) and [replay](../computational/gauge-002/README.md). Fixed-location invariance is obstructed; the physical connected gauge algebra remains OPEN.
