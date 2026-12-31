@@ -75,8 +75,8 @@ jobs:
       - name: Rerun VAR-001 exact variational and twisted-loop certificates
         run: python computational/var-001/certificate.py --check computational/var-001/results.json
 
-      - name: Rerun GAUGE-001 exact joint holonomy and symmetry certificates
-        run: python computational/gauge-001/certificate.py --check computational/gauge-001/results.json
+      - name: Rerun GAUGE-001 original PR 22 joint holonomy certificate
+        run: python computational/gauge-001-holonomy-origin/certificate.py --check computational/gauge-001-holonomy-origin/results.json
       - name: Rerun GAUGE-001 algebra and original holonomy certificate
         run: python computational/gauge-001/certificate.py --check computational/gauge-001/results.json
 
@@ -84,5 +84,9 @@ jobs:
         run: python computational/gauge-holonomy/certificate.py --check computational/gauge-holonomy/results.json
 
       - name: Rerun GAUGE-002 exact fourth-order pair transfer and color transport
+        run: python computational/gauge-002-holonomy/certificate.py --check computational/gauge-002-holonomy/results.json
       - name: Rerun GAUGE-002 exact collective transfer certificate
         run: python computational/gauge-002/certificate.py --check computational/gauge-002/results.json
+
+      - name: Rerun GAUGE-003A exact reduced pair-cover spectrum
+        run: python computational/gauge-003/certificate.py --check computational/gauge-003/results.json
