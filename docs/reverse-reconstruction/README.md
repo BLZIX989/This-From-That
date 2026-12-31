@@ -2,6 +2,10 @@
 
 December 2026. Research checkpoints, not a completed theory of fundamental physics.
 
+## Current checkpoint — Local torsion-free spin/triad symplectic reduction
+
+[P1-SR.01–05](spin-symplectic-reduction.md) reconciles draft PRs 42–43 without changing either proof source. The local gravitational metric momentum shifts by a spin-density Sylvester solution; the mechanical momentum bracket is the spin lift of the nonflat metric-space rotation connection. The [LaTeX proof](../../manuscripts/reverse-reconstruction/TFT_P1_Spin_Symplectic_Reduction.pdf), [exact certificate](../../computational/rev-p1-symplectic/results.json) (25 checks) and [Lean](../../formal/lean-4.19/rev-p1-symplectic/SpinReduction.lean) (14 kernel reports) distinguish local analytical reduction and finite verified kernels from the still-open full functional bracket. The [P1-CM charged matter](charged-matter-sources.md) predecessor contributes 32 exact checks and 11 Lean declarations; [EW.07–10](rtr-ew-002.md) contributes 50 and nine. Deduplicated cumulative union: **823 exact/computational checks, 192 Lean declarations**, from 748/169 on PR 43 plus 50/9 and 25/14. Neither Phase I closure nor GCI advancement is asserted.
+
 ## Current microscopic supplement — TFT-RTR-EW-002
 
 [EW.07–10](rtr-ew-002.md) extracts interaction curvatures on the unchanged archived projected electronic comparator using the COSMO-028 imbalance source, and proves the atomic reference has zero susceptibility for that source. 50 exact checks and nine Lean declarations passed locally. A positive hopping curvature contribution is opposed by Hubbard and electric terms; the full Legendre curvature remains positive. The [EW.01–06 predecessor](rtr-ew-001.md) remains conditional and is now indexed in the proof register. The [LaTeX manuscript](../../manuscripts/reverse-reconstruction/TFT_RTR_EW_002.pdf) and [certificate](../../computational/rtr-ew-002/results.json) distinguish conditional identities from binary64 diagnostics. Phase I and microscopic electroweak identification remain open.

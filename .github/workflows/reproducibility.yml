@@ -256,7 +256,7 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Kernel-check and audit axiom reports
+      - name: Kernel-check collective instability identities
         working-directory: formal/lean-4.19
         run: |
           set -o pipefail
@@ -276,10 +276,6 @@ jobs:
           name: rtr-ew-001-lean-log
           path: ${{ runner.temp }}/rtr-ew-001.log
 
-  rev_geometry_rebuild_lean:
-    needs: integrity
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
   rtr_p1_ew_exact:
     needs: integrity
     runs-on: ubuntu-latest
@@ -288,33 +284,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - uses: leanprover/lean-action@v1
-        with:
-          lake-package-directory: formal/lean-4.19
-          auto-config: false
-          use-mathlib-cache: true
-          build: false
-          test: false
-          lint: false
-      - name: Kernel-check and audit axiom reports
-        working-directory: formal/lean-4.19
-        run: |
-          set -o pipefail
-          lake env lean rev-geometry-rebuild/GeometryRebuild.lean | tee "$RUNNER_TEMP/rev-geometry-rebuild.log"
-          python - "$RUNNER_TEMP/rev-geometry-rebuild.log" <<'PY'
-          import sys,pathlib
-          sys.path.insert(0,'../../scripts')
-          from check_repository import reports,expected_reports
-          actual=reports(pathlib.Path(sys.argv[1]).read_text())
-          expected=expected_reports(pathlib.Path('rev-geometry-rebuild/GeometryRebuild.lean').read_text())
-          assert len(actual)==len(expected) and all(a==e or a.endswith('.'+e) for a,e in zip(actual,expected))
-          print(f'Verified {len(actual)} dependency reports')
-          PY
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: rev-geometry-rebuild-lean-log
-          path: ${{ runner.temp }}/rev-geometry-rebuild.log
+      - run: python -m pip install sympy==1.14.0
+      - run: python computational/rtr-ew-001/certificate.py --check computational/rtr-ew-001/results.json
 
   rev_p1_chiral_lean:
     needs: integrity
@@ -322,9 +293,6 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: formal/lean-4.19
@@ -333,7 +301,7 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Kernel-check and audit axiom reports
+      - name: Kernel-check chiral constraint identities
         working-directory: formal/lean-4.19
         run: |
           set -o pipefail
@@ -353,7 +321,6 @@ jobs:
           name: rev-p1-chiral-lean-log
           path: ${{ runner.temp }}/rev-p1-chiral.log
 
-  rtr_ew_002_lean:
   rev_geometry_rebuild_lean:
     needs: integrity
     runs-on: ubuntu-latest
@@ -371,12 +338,6 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Kernel-check and audit axiom reports
-        working-directory: formal/lean-4.19
-        run: |
-          set -o pipefail
-          lake env lean rtr-ew-002/InteractionCurvature.lean | tee "$RUNNER_TEMP/rtr-ew-002.log"
-          python - "$RUNNER_TEMP/rtr-ew-002.log" <<'PY'
       - name: Kernel-check reconstructed chart and action foundations
         working-directory: formal/lean-4.19
         run: |
@@ -387,7 +348,6 @@ jobs:
           sys.path.insert(0,'../../scripts')
           from check_repository import reports,expected_reports
           actual=reports(pathlib.Path(sys.argv[1]).read_text())
-          expected=expected_reports(pathlib.Path('rtr-ew-002/InteractionCurvature.lean').read_text())
           expected=expected_reports(pathlib.Path('rev-geometry-rebuild/GeometryRebuild.lean').read_text())
           assert len(actual)==len(expected) and all(a==e or a.endswith('.'+e) for a,e in zip(actual,expected))
           print(f'Verified {len(actual)} dependency reports')
@@ -395,20 +355,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: rtr-ew-002-lean-log
-          path: ${{ runner.temp }}/rtr-ew-002.log
-
-  rtr_p1_ew_exact:
-    needs: integrity
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python -m pip install -r computational/rtr-ew-002/requirements.txt
-      - run: python computational/rtr-ew-001/certificate.py --check computational/rtr-ew-001/results.json
-      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python computational/rtr-ew-002/certificate.py --check computational/rtr-ew-002/results.json
           name: rev-geometry-rebuild-lean-log
           path: ${{ runner.temp }}/rev-geometry-rebuild.log
 
@@ -482,3 +428,99 @@ jobs:
           python-version: '3.11'
       - run: python -m pip install sympy==1.14.0
       - run: python computational/rev-p1-matter/certificate.py --check computational/rev-p1-matter/results.json
+
+  rtr_ew_002_lean:
+    needs: integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Kernel-check and audit axiom reports
+        working-directory: formal/lean-4.19
+        run: |
+          set -o pipefail
+          lake env lean rtr-ew-002/InteractionCurvature.lean | tee "$RUNNER_TEMP/rtr-ew-002.log"
+          python - "$RUNNER_TEMP/rtr-ew-002.log" <<'PY'
+          import sys,pathlib
+          sys.path.insert(0,'../../scripts')
+          from check_repository import reports,expected_reports
+          actual=reports(pathlib.Path(sys.argv[1]).read_text())
+          expected=expected_reports(pathlib.Path('rtr-ew-002/InteractionCurvature.lean').read_text())
+          assert len(actual)==len(expected) and all(a==e or a.endswith('.'+e) for a,e in zip(actual,expected))
+          print(f'Verified {len(actual)} dependency reports')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rtr-ew-002-lean-log
+          path: ${{ runner.temp }}/rtr-ew-002.log
+
+  rev_p1_symplectic_lean:
+    needs: integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Kernel-check and audit axiom reports
+        working-directory: formal/lean-4.19
+        run: |
+          set -o pipefail
+          lake env lean rev-p1-symplectic/SpinReduction.lean | tee "$RUNNER_TEMP/rev-p1-symplectic.log"
+          python - "$RUNNER_TEMP/rev-p1-symplectic.log" <<'PY'
+          import sys,pathlib
+          sys.path.insert(0,'../../scripts')
+          from check_repository import reports,expected_reports
+          actual=reports(pathlib.Path(sys.argv[1]).read_text())
+          expected=expected_reports(pathlib.Path('rev-p1-symplectic/SpinReduction.lean').read_text())
+          assert len(actual)==len(expected) and all(a==e or a.endswith('.'+e) for a,e in zip(actual,expected))
+          print(f'Verified {len(actual)} dependency reports')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rev-p1-symplectic-lean-log
+          path: ${{ runner.temp }}/rev-p1-symplectic.log
+
+  rtr_ew_002_exact:
+    needs: integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r computational/rtr-ew-002/requirements.txt
+      - run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python computational/rtr-ew-002/certificate.py --check computational/rtr-ew-002/results.json
+
+  rev_p1_symplectic_exact:
+    needs: integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install sympy==1.14.0
+      - run: python computational/rev-p1-symplectic/certificate.py --check computational/rev-p1-symplectic/results.json
