@@ -141,6 +141,9 @@ jobs:
       - name: Replay Phase I Einstein-scalar ADM and boundary controls
         run: python computational/rev-p1-adm/certificate.py --check computational/rev-p1-adm/results.json
 
+      - name: Replay Einstein-Yang-Mills canonical constraints
+        run: python computational/rev-p1-ym/certificate.py --check computational/rev-p1-ym/results.json
+
   rev_003_004_lean:
     needs: integrity
     runs-on: ubuntu-latest

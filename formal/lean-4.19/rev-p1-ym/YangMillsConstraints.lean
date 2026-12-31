@@ -3,7 +3,8 @@ import Mathlib
 /-! Algebraic and actual local differential kernels for the classical
 Einstein–Yang–Mills canonical reference system. No global functional
 Poisson algebra, regional Hilbert-space construction or quantum claim. -/
-open scoped ContDiff
+open scoped ContDiff Topology
+open ContinuousLinearMap
 namespace TFT.PhaseI.YangMills
 
 section Algebra
@@ -63,6 +64,42 @@ theorem mixed_gauge_derivatives (lam : E → R) (x u v : E)
       fderiv ℝ (fderiv ℝ lam) x v u :=
   (hl.isSymmSndFDerivAt (by simp)).eq u v
 
+/-- The actual infinitesimal curvature response of two connection components
+and a twice differentiable gauge parameter along constant chart directions. -/
+theorem infinitesimal_curvature_fderiv (a b lam : E → R) (x u v : E)
+    (ha : DifferentiableAt ℝ a x) (hb : DifferentiableAt ℝ b x)
+    (hl : ContDiffAt ℝ 2 lam x) :
+    let da := fun y => -fderiv ℝ lam y u-comm (a y) (lam y)
+    let db := fun y => -fderiv ℝ lam y v-comm (b y) (lam y)
+    fderiv ℝ db x u-fderiv ℝ da x v+comm (da x) (b x)+comm (a x) (db x) =
+      comm (lam x) (fderiv ℝ b x u-fderiv ℝ a x v+comm (a x) (b x)) := by
+  have hl' : DifferentiableAt ℝ lam x := hl.differentiableAt (by norm_num : 1 ≤ (2 : WithTop ℕ∞))
+  have hfd : DifferentiableAt ℝ (fderiv ℝ lam) x :=
+    (hl.fderiv_right (m := 1) (by norm_num)).differentiableAt (by norm_num)
+  have he (w : E) : DifferentiableAt ℝ (fun y => fderiv ℝ lam y w) x :=
+    ((ContinuousLinearMap.apply ℝ R) w).differentiableAt.comp x hfd
+  have hev (w z : E) :
+      fderiv ℝ (fun y => fderiv ℝ lam y w) x z = fderiv ℝ (fderiv ℝ lam) x z w := by
+    have H := ((ContinuousLinearMap.apply ℝ R) w).hasFDerivAt.comp x hfd.hasFDerivAt
+    exact congrArg (fun L : E →L[ℝ] R => L z) H.fderiv
+  have hvar (c : E → R) (hc : DifferentiableAt ℝ c x) (w z : E) :
+      fderiv ℝ (fun y => -fderiv ℝ lam y w-comm (c y) (lam y)) x z =
+      -fderiv ℝ (fderiv ℝ lam) x z w-comm (fderiv ℝ c x z) (lam x)
+        -comm (c x) (fderiv ℝ lam x z) := by
+    have hcomm : DifferentiableAt ℝ (fun y => comm (c y) (lam y)) x := by
+      unfold comm
+      exact (hc.mul hl').sub (hl'.mul hc)
+    rw [fderiv_sub (he w).neg hcomm, fderiv_neg]
+    simp only [ContinuousLinearMap.sub_apply, ContinuousLinearMap.neg_apply]
+    rw [hev, comm_fderiv c lam x z hc hl']
+    noncomm_ring
+  dsimp only
+  rw [hvar b hb v u, hvar a ha u v]
+  exact gauge_curvature_jet (a x) (b x) (lam x) (fderiv ℝ b x u) (fderiv ℝ a x v)
+    (fderiv ℝ lam x u) (fderiv ℝ lam x v)
+    (fderiv ℝ (fderiv ℝ lam) x u v) (fderiv ℝ (fderiv ℝ lam) x v u)
+    (mixed_gauge_derivatives lam x u v hl)
+
 end Differential
 
 section Pairing
@@ -106,3 +143,5 @@ end TFT.PhaseI.YangMills
 #print axioms TFT.PhaseI.YangMills.lapse_magnetic_cancel
 #print axioms TFT.PhaseI.YangMills.mixed_gravity_cancel
 #print axioms TFT.PhaseI.YangMills.stress_energy_projection
+
+#print axioms TFT.PhaseI.YangMills.infinitesimal_curvature_fderiv
