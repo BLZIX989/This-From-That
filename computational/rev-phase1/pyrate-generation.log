@@ -1,0 +1,18 @@
+Command: python pyR@TE.py -m models/SM.model --Loops 1 --no-LatexOutput --no-MathematicaOutput --PythonOutput --Results results/
+Wrapper exit status 0; output indicates dependency failure, no fresh generation.
+
+============================================================================
+
+             PyR@TE version 3.0 released August 4th 2020
+
+       L. Sartore,
+
+       F. Lyonnet, I. Schienbein (version 2)
+       and F.Staub, A.Wingerter (version 1)
+    Please cite arXiv:2007.12700
+    Also, please consider citing 1906.04625 when using the 3-loop results
+
+============================================================================
+
+Error: some dependencies are missing/outdated.
+	-h5py >= 2.10   (current: None)

@@ -74,7 +74,7 @@ For the minimal normalized table, let ω₃=exp(2πi/3). A transformation acting
 3b+3r\equiv 0\pmod 6.\tag{REV.13a}
 ```
 
-The second equation implies a≡r mod 3; the third implies b≡r mod 2; these suffice for the first and every table entry. Therefore the common kernel is exactly ⟨(ω₃ I₃,−I₂,exp(iπ/3))⟩≅Z₆. The finite enumeration and the Lean theorem independently verify all 36 candidate triples. The subgroups of this cyclic group have orders 1,2,3,6. Within connected compact global forms obtained by central quotient of the specified product at this charge normalization, each acts consistently on these local multiplets:
+The second equation implies a≡r mod 3; the third implies b≡r mod 2; these suffice for the first and every table entry. Therefore the common kernel is exactly ⟨(ω₃ I₃,−I₂,exp(iπ/3))⟩$\cong$Z₆. The finite enumeration and the Lean theorem independently verify all 36 candidate triples. The subgroups of this cyclic group have orders 1,2,3,6. Within connected compact global forms obtained by central quotient of the specified product at this charge normalization, each acts consistently on these local multiplets:
 
 ```math
 G_\Gamma=\frac{SU(3)\times SU(2)\times U(1)}{\Gamma},
@@ -94,7 +94,7 @@ Choose Hermitian generators Tᵃ; Pauli/2 for SU(2), Gell-Mann/2 for SU(3). For 
 \tag{REV.14a}
 ```
 
-For a field Φ→UΦ, covariance D'Φ'=UDΦ fixes the inhomogeneous connection law \(\mathcal A'_\mu=U\mathcal A_\mu U^{-1}-i(\partial_\mu U)U^{-1}\). For U=1+iΩ to first order, δA=∂Ω+i[Ω,A]; the exact symbolic doublet test varies both Φ and its derivative. Curvature follows by applying the commutator to a test field: ∂μAν−∂νAμ−i[Aμ,Aν]. The independent direct-product factors commute. For each nonabelian factor using canonically normalized components Fᵃ=∂Aᵃ−∂Aᵃ+g fᵃᵇᶜ AᵇAᶜ, set F=F₀+gC. The conventional kinetic density −FᵃFᵃ/4 fixes the cubic and quartic terms −g F₀·C/2 and −g² C·C/4. These are derived from curvature and the reference action, not from the gauge algebra alone. The Abelian factor has no such pure-gauge cubic/quartic term.
+For a field Φ→UΦ, covariance D'Φ'=UDΦ fixes the inhomogeneous connection law $\mathcal A'_\mu=U\mathcal A_\mu U^{-1}-i(\partial_\mu U)U^{-1}$. For U=1+iΩ to first order, δA=∂Ω+i[Ω,A]; the exact symbolic doublet test varies both Φ and its derivative. Curvature follows by applying the commutator to a test field: ∂μAν−∂νAμ−i[Aμ,Aν]. The independent direct-product factors commute. For each nonabelian factor using canonically normalized components Fᵃ=∂Aᵃ−∂Aᵃ+g fᵃᵇᶜ AᵇAᶜ, set F=F₀+gC. The conventional kinetic density −FᵃFᵃ/4 fixes the cubic and quartic terms −g F₀·C/2 and −g² C·C/4. These are derived from curvature and the reference action, not from the gauge algebra alone. The Abelian factor has no such pure-gauge cubic/quartic term.
 
 For scalar Φ the minimally coupled density −(DΦ)†DΦ expands (Lorentz indices contracted with η):
 
@@ -109,7 +109,7 @@ In a fixed component, the two-gauge-field Hessian is −gₐg_b Φ†{Tₐ,T_b}�
 
 ## 7. REV.15 — Electroweak chiral vertices
 
-Given the reference Higgs doublet, take a nonzero neutral vacuum v/√2 and g,g'>0. The mass term from its covariant kinetic density gives the neutral block v²/4 [[g²,−gg'],[−gg',g'²]]; its zero/massive eigenvectors are already Lean-checked in UG ReverseGRSM. Define s_W=g'/√(g²+g'²), c_W=g/√(g²+g'²), e_EM=gs_W=g'c_W. The orthogonal fields are W³=s_W A+c_W Z and B=c_W A−s_W Z. Direct substitution gives
+Given the reference Higgs doublet, take a nonzero neutral vacuum v/√2 and g,g'>0. The mass term from its covariant kinetic density gives the neutral block $\frac{v^2}{4}\begin{pmatrix}g^2&-gg'\\-gg'&g'^2\end{pmatrix}$; its zero/massive eigenvectors are already Lean-checked in UG ReverseGRSM. Define $s_W=g'/\sqrt{g^2+g'^2}$, $c_W=g/\sqrt{g^2+g'^2}$, $e_{\rm EM}=gs_W=g'c_W$. The orthogonal fields are W³=s_W A+c_W Z and B=c_W A−s_W Z. Direct substitution gives
 
 ```math
 gW^3T_3+g'BY=e_{\rm EM} A Q+
@@ -140,9 +140,9 @@ It is zero between equal-mass shell states. Off-shell conservation is **not** k�
 
 ## 9. REV.17 — Metric source and scalar stress Ward
 
-Define stress by T_{μν}=−2(−g)^(−1/2) δS_m/δg^{μν}. With g=η+κ_g h, inverse metric variation −κ_g h^{μν}, the first metric response of the matter action is κ_g∫h_{μν}T^{μν}/2. If the Einstein–Hilbert term uses 1/(16πG), canonical linear-graviton normalization is κ_g=√(32πG). This numerical strength is inherited from the reference action, not predicted.
+Define stress by T_{μν}=−2(−g)^(−1/2) δS_m/δg^{μν}. With g=η+κ_g h, inverse metric variation −κ_g h^{μν}, the first metric response of the matter action is $\frac{\kappa_g}{2}\int h_{\mu\nu}T^{\mu\nu}$. If the Einstein–Hilbert term uses 1/(16πG), canonical linear-graviton normalization is κ_g=√(32πG). This numerical strength is inherited from the reference action, not predicted.
 
-For a minimally coupled real scalar S=−∫√(−g)[g^{μν}∂μφ∂νφ+m²φ²]/2, use δ√(−g)=−√(−g)g_{μν}δg^{μν}/2. The Hilbert tensor is ∂μφ∂νφ−g_{μν}[(∂φ)²+m²φ²]/2. Fourier differentiation with respect to two scalar modes (one incoming, one outgoing) yields the stripped insertion
+For a minimally coupled real scalar $S=-\tfrac12\int\sqrt{-g}(g^{\mu\nu}\partial_\mu\phi\partial_\nu\phi+m^2\phi^2)$, use $\delta\sqrt{-g}=-\tfrac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}$. The Hilbert tensor is $\partial_\mu\phi\partial_\nu\phi-\tfrac12g_{\mu\nu}[(\partial\phi)^2+m^2\phi^2]$. Fourier differentiation with respect to two scalar modes (one incoming, one outgoing) yields the stripped insertion
 
 ```math
 V_0^{\mu\nu}(p',p)=p'^\mu p^\nu+p^\mu p'^\nu-
