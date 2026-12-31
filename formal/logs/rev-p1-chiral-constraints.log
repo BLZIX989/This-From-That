@@ -1,0 +1,18 @@
+rev-p1-chiral/ChiralConstraints.lean:109:55: warning: this tactic is never executed
+rev-p1-chiral/ChiralConstraints.lean:109:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+rev-p1-chiral/ChiralConstraints.lean:109:55: warning: 'ring' tactic does nothing
+'TFT.PhaseI.Chiral.clifford_bivector' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.Chiral.spin_lift_jacobi' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.Chiral.chirality_even' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.Chiral.chirality_spin_generator' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.Chiral.projector_orthogonality' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.Chiral.projector_square' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.Chiral.gamma_flips_chirality' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.Chiral.spin_current_antisymmetric' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.Chiral.spin_current_repeated' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.Chiral.constraint_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.Chiral.constraint_reverse_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.Chiral.reduced_odd_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.Chiral.density_rescale_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.Chiral.tetrad_metric_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.Chiral.chirality_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
