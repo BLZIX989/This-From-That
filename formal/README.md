@@ -62,3 +62,5 @@ COSMO-025 checks the leading channel-weight and inverse spectral moment arithmet
 COSMO-026 checks discrete dimension tables, conditional finite spectral support, constraint and axial-displacement algebra, and a cleared Regge Hessian identity. The analytic spectral theorem, Dirac/ADM brackets and tetrahedral differentiation remain outside the kernel scope. It was freshly checked with Lean 4.19.0 and Std only.
 
 COSMO-027 formalizes cleared axial residual and Ward arithmetic, scalar pure-frame cancellation, two-dimensional trace obstruction, refinement scaling arithmetic and finite N=4 spin energy enumeration. The analytic phase-space arguments and numerical solver remain outside its scope.
+
+The default selection is 26 source versions: 25 archived-check and one pending-check, as selected by verify.sh from source-manifest.csv. This is a target count, not a fresh pass count. SEL-001 is not Lean-checked.

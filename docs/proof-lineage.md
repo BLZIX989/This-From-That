@@ -13,13 +13,13 @@ This is a proof-centered checkpoint. The repository retains the exact source sta
 | Bridge 001–004 | [Manuscripts](../manuscripts/bridges/), [reproducibility packages](../reproducibility/bridges/) | Controlled finite exchange and spectral-current response, including order exclusions. The current is a dimensionless external phase derivative, not yet the measured electromagnetic current. |
 | Independent physical identification | [Canonical reference](canonical-equations.md#physical-validation-and-open-problems) | Continuum limit, physical normalization, observable matching and empirical tests remain open |
 
-## Bridge 004 result and next proof target: TFT-BRIDGE-005
+## Historical Bridge 004 result and next proof target: TFT-BRIDGE-005
 
 [Bridge 004](../manuscripts/bridges/TFT_BRIDGE_004_Scalar_Alignment.pdf) reconstructs a weighted auxiliary shared-transport source with strictly positive scalar-discrepancy slope and nonpositive second derivative. It proves the mixed relative-SU(2) response identity and rigorously encloses a negative mixed sign at a specified symmetric orthogonal endpoint. The unequal-weight aligned sign is a numerical diagnostic only. Its 14 archived Lean declarations verify algebraic substatements, not the continuous integral or physical matching.
 
 [GR + SM constructive bridge map](gr-sm/README.md) now links the original equation registries to 26 acceptance tests, with conditional derivations and exact finite certificates. The next finite target is an actual electronic scalar-source map on the FM.18 physical sector. The new third mixed electronic Gibbs derivative (GRSM.T05) supplies all necessary contact/cumulant terms, but deriving the electronic insertion family, identifying the physical electromagnetic phase and c_R, and controlling the matching remain open.
 
-## Bridge 005 result and proposed Bridge 006
+## Historical Bridge 005 result and proposed Bridge 006
 
 [Electronic scalar alignment and geometric mixed response](gr-sm/bridge-005-electronic-source.md) supplies GRSM.T06–T12. Strict alignment for a shared microscopic spin source, zero alignment for split orbit probes at a=0, the polarized atomic character trace and the exact full finite Gibbs loop coefficient have analytical proofs with integer/rational certificates. The selected phase-edge coefficient has opposite leading high-temperature signs on the 600-cell and seam graphs. The source is a candidate external spin dictionary, not a physical Higgs assignment; exact auxiliary functional equality is excluded for it. Continue Bridge 006 on independent orbit-resolved channels and low-energy electronic pair vertices. The physical GR/SM acceptance map is unchanged. No new Lean run is claimed.
 
@@ -36,6 +36,10 @@ TFT-BRIDGE-007 (the new continuation of Bridge 006, distinct from the earlier ma
 
 Bridge 008: GRSM.T28–T33 / GF.01–09 extend MS.09–10 and MS.06–08. Exact orthogonal based holonomies imply a positive finite connection Laplacian and coherent-product frustration; loop quantum response is numerical evidence only. No historical equation is superseded.
 
-## BRIDGE-009–013 continuation and next frontier
+## Historical BRIDGE-009–013 continuation and next frontier
 
 The [continuation](gr-sm/bridge-009-013-spectral-decoupling.md) reconciles the earlier transported spin-two chain, corrects the float16 square-root defect, reproduces published finite M=0 gaps and proves a conditional collinear-source spectral-decoupling bound. The GF.05 / GRSM.T30 numerical estimates are superseded or flagged for recalculation by the [correction ledger](gr-sm/bridge-009-013-numerical-corrections.csv); historical source bytes and identifiers remain unchanged. Exact symbolic and numerical results are distinguished from the separately added [pending Lean check](../formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean). BRIDGE-014 is certified finite-size scaling, source-threshold and normalization analysis; no continuum mass gap or physical field identification is certified.
+
+## Current target
+
+See [current frontier](current-frontier.md), [SEL-001](../computational/sel-001/README.md) and [evidence ledger](evidence-ledger.csv). Earlier next-target headings record historical checkpoints, not competing current priorities.

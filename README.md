@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** BRIDGE-014 foundations, COSMO-028 and PCV-001/002; local residue proved; momentum scaling, constrained metric dynamics and continuum reconstruction open
+**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** SEL-001 follow-up — certify transported-exchange source response and its microscopic identification; see the [current frontier](docs/current-frontier.md)
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -70,7 +70,7 @@ The [full equation registry](docs/canonical-equations.md) specifies each model a
 
 A **mathematical theorem** concerns precise hypotheses. A **microscopic derivation** concerns a specified model. A **physical identification** requires independent evidence relating the model to observed quantities. One does not automatically imply the next.
 
-## Current frontier — spectral reconstruction and continuum admissibility
+## Historical checkpoints — spectral reconstruction and continuum admissibility
 
 The checkpoint extends the finite-model program through BRIDGE-013 and the distinct COSMO-019–025 voxel investigation. See the [reconciled derivation](docs/gr-sm/bridge-009-013-spectral-decoupling.md), [LaTeX source](sources/latex/bridges/TFT_BRIDGE_009_013_Continuation.tex), [reproducibility archive](reproducibility/bridges/TFT_BRIDGE_009_013_Reproducibility.zip) and [Lean candidate](formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean). The numerical correction supersedes the affected BRIDGE-008–011 estimates without replacing their historical sources.
 
@@ -134,7 +134,7 @@ From the existing centered SU(2) external-metric Hamiltonian, the physical vacuu
 - [Analytic manuscript](manuscripts/gravity-cosmology/TFT_COSMO_025_Induced_Metric_Dynamics.pdf) and [reproducibility package](reproducibility/gravity-cosmology/TFT_COSMO_025_Induced_Metric_Dynamics_Reproducibility.zip)
 - [24 fresh Lean statements](formal/lean-4.19/cosmo-025/InducedMetric.lean) and [exact checks](computational/cosmo-025/)
 
-**Next:** derive the constrained metric phase space and admissible shared-cell variations from the microscopic model, and test whether a gauge-invariant gapless tensor response can be recovered after controlling the anisotropy and static term. COSMO-023's smeared residue, BRIDGE-014 scaling and original-action equivalence remain independent open obligations. The separate Polyakov benchmark is not equated with this regulator.
+**Historical next target:** derive the constrained metric phase space and admissible shared-cell variations from the microscopic model, and test whether a gauge-invariant gapless tensor response can be recovered after controlling the anisotropy and static term. COSMO-023's smeared residue, BRIDGE-014 scaling and original-action equivalence remain independent open obligations. The separate Polyakov benchmark is not equated with this regulator.
 
 ### COSMO-026 — constrained geometry and the gravitational obstruction
 
@@ -145,7 +145,7 @@ An independent shared-edge Freudenthal simplicial regulator instead admits intri
 - [Manuscript](manuscripts/gravity-cosmology/TFT_COSMO_026_Constrained_Geometry.pdf) and [reproducibility archive](reproducibility/gravity-cosmology/TFT_COSMO_026_Constrained_Geometry_Reproducibility.zip)
 - [26 fresh Lean 4.19 Std statements](formal/lean-4.19/cosmo-026/ConstrainedGeometry.lean), [axiom log](formal/logs/cosmo-026.log), [exact certificate](computational/cosmo-026/)
 
-**Next: COSMO-027.** Derive shared-edge source pullback and physical constraint generators from the common microscopic action; first-class closure or its controlled continuum restoration, and universal matter coupling remain open. S7, S8, S9 are not complete.
+**Historical next target: COSMO-027.** Derive shared-edge source pullback and physical constraint generators from the common microscopic action; first-class closure or its controlled continuum restoration, and universal matter coupling remain open. S7, S8, S9 are not complete.
 
 ### COSMO-027 / PCV-001–002 — phase space and physical continuum validation
 
@@ -155,14 +155,14 @@ An independent shared-edge Freudenthal simplicial regulator instead admits intri
 - [Physical continuum controls](computational/physical-continuum/): conventional string reaches 49.999921563 Hz at 512 intervals, observed second-order convergence 1.999998; illustrative SI inputs, no measured data. Untwisted spin-two N=4,6,8,10 gaps 1, 0.697294541, 0.545569280, 0.453224774 J; exact N=4 and numerical triplet/sector check. Larger controlled thermodynamic scaling remains open.
 - [Geometric phase-space checks](computational/cosmo-027/): original fixed-chart FM.18 has no independent edge momentum. Exact axial shared-edge metric pullback has chart determinant (1+z)^3 and leaves the spatial Ward obstruction. Pure spin-frame rotation is statically isospectral but can have positive induced inertia; new projected four-flag 3270-dimensional electronic response checks this at a=0.3. Source inertia is not an independent symplectic metric phase space.
 
-**Next:** COSMO-028 actual microscopic shared-edge relational/source map and geometric state manifold, physical symplectic reduction and constraint closure; independent string observations and long-chain spin scaling in parallel. No gravitational or SM continuum derivation is claimed.
+**Historical next target:** COSMO-028 actual microscopic shared-edge relational/source map and geometric state manifold, physical symplectic reduction and constraint closure; independent string observations and long-chain spin scaling in parallel. No gravitational or SM continuum derivation is claimed.
 
 
 ### COSMO-028 / FD-001B — microscopic collective phase space
 
 [New manuscript](manuscripts/gravity-cosmology/TFT_COSMO_028_Collective_Phase_Space.pdf), [reproducibility ZIP](reproducibility/gravity-cosmology/TFT_COSMO_028_Collective_Phase_Space_Reproducibility.zip), [10 fresh Lean checks](formal/lean-4.19/cosmo-028/CollectivePhase.lean), [numerical and exact calculations](computational/cosmo-028/). The supplied [FD-001 manuscript](manuscripts/bridges/TFT_FD_001.pdf) and [source archive](reproducibility/bridges/TFT_FD_001_Source.zip) are byte-preserved; its symbolic certificate was rerun.
 
-The FD two-state model has an exact canonical Bloch chart with Hamiltonian Delta/2 times (1-sqrt(1-q²/g²)cos(2gp)); it reproduces the static Legendre potential and dynamical kernel. For a physical finite observable Q, P=i[H,Q] gives physical expectation bracket 2m1. The induced tangent Hamiltonian has M=1/(2m1), C=m3/(2m1²), frequency squared m3/m1. A genuine single transition requires K²v=omega²v. The four-flag electronic hopping and imbalance have nonzero physical brackets but relative closure defects .737 and .470, respectively; neither is an exact single-mode excitation. These are not identified with geometrical lengths. Next COSMO-029 derives actual joint relational-coordinate observables and their symplectic/energy moment matrices plus constraint nulls. No GR identification.
+The FD two-state model has an exact canonical Bloch chart with Hamiltonian Delta/2 times (1-sqrt(1-q²/g²)cos(2gp)); it reproduces the static Legendre potential and dynamical kernel. For a physical finite observable Q, P=i[H,Q] gives physical expectation bracket 2m1. The induced tangent Hamiltonian has M=1/(2m1), C=m3/(2m1²), frequency squared m3/m1. A genuine single transition requires K²v=omega²v. The four-flag electronic hopping and imbalance have nonzero physical brackets but relative closure defects .737 and .470, respectively; neither is an exact single-mode excitation. These are not identified with geometrical lengths. Historical next target COSMO-029 derives actual joint relational-coordinate observables and their symplectic/energy moment matrices plus constraint nulls. No GR identification.
 
 ### BRIDGE-012 — geometric softness is not quantum gap closure
 
@@ -230,7 +230,7 @@ lake exe cache get
 bash verify.sh
 ```
 
-The default verification target includes 21 source versions with archived or fresh checks and one new BRIDGE-009–013 pending-check candidate; successful fresh kernel and axiom reports are required before describing the candidate as verified. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
+The default verification target includes 25 source versions with archived or fresh checks and one new BRIDGE-009–013 pending-check candidate; successful fresh kernel and axiom reports are required before describing the candidate as verified. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
 
 Python certificates are organized by their original experiment; see [computational instructions](computational/README.md). Exact and floating-point calculations are distinguished.
 
@@ -253,7 +253,7 @@ Research manuscripts, source packages and reproducibility archives are organized
 
 ## Open research questions
 
-See the [GR + SM obstruction campaign](docs/gr-sm/obstruction-campaign.md) and [bridge register](docs/gr-sm/bridge-register.csv). The electronic scalar-source map and exact third mixed source identity remain open obligations from the Bridge 005 direction; the auxiliary SU(2) probe is not assumed to be electromagnetic. The immediate spectral frontier is BRIDGE-014 certified finite-size scaling and spectral survival, following BRIDGE-013 conditional decoupling.
+See the [GR + SM obstruction campaign](docs/gr-sm/obstruction-campaign.md) and [bridge register](docs/gr-sm/bridge-register.csv). The electronic scalar-source map and exact third mixed source identity remain open obligations from the Bridge 005 direction; the auxiliary SU(2) probe is not assumed to be electromagnetic. The sole current priority is recorded in [current frontier](docs/current-frontier.md); the following obligations remain open.
 
 - Extend the corrected twisted-chain benchmark beyond ten sites, certify ground and excitation ordering across magnetization sectors, and determine the asymptotic source threshold.
 - Compute source variance, transported chirality, excitation energies, spectral weights, pole residues and infrared fractions across increasing even cycles.
