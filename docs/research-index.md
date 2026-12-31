@@ -180,7 +180,7 @@ Exact duplicate loose files are represented once, except original experiment-loc
 - [TFT-GAUGE-002 independent holonomy continuation](gauge-002-holonomy/README.md) — exact fourth-order pair transfer; local generator obstruction and 15-sheet pair-cover signed holonomy classification; [equation register](gauge-002-holonomy/equation-register.csv), [certificate](../computational/gauge-002-holonomy/README.md). A single component type permits full parallel su(3) on the derived transfer labels; physical low-energy band and local gauge emergence remain open. SEL-001/BRIDGE-014 remains controlling frontier.
 ## Higher-order collective gauge dynamics
 
-[TFT-GAUGE-002](gauge-002/README.md) derives an exact fourth-order neutral paired transfer, denominator-resolved path weights valid for all positive Hubbard/electric energies, and a full-graph support theorem precluding cancellation by other bonds. [Register](gauge-002/equation-register.csv) and [replay](../computational/gauge-002/README.md). Fixed-location invariance is obstructed; the physical connected gauge algebra remains OPEN.
+[TFT-GAUGE-002](gauge-002/README.md) derives an exact fourth-order neutral paired transfer, denominator-resolved path weights valid for all positive Hubbard/electric energies, and a full-graph support theorem precluding cancellation by other bonds. [GAU2 register](gauge-002/transfer-equation-register.csv) and [replay](../computational/gauge-002/README.md). Fixed-location invariance is obstructed; the physical connected gauge algebra remains OPEN.
 
 ## Collective transport and spectral selection
 
@@ -194,3 +194,7 @@ Exact duplicate loose files are represented once, except original experiment-loc
 
 - [TFT-GAUGE-003A](gauge-003a/README.md) — [G3A.001–012](gauge-003a/equation-register.csv), [exact spectrum and microscopic embedding certificate](../computational/gauge-003a/README.md). Kinetic carrier has 27000 coefficient states and an exactly ninefold lowest eigenvalue, not an isolated triplet; coherent microscopic embedding has exact identity Gram but nonzero second-order leakage. Physical spin-inclusive spectral selection and GRSM.B11 remain open.
 - Post-merge reconciliation: original PR #21 and #23 scripts/results restored at gauge-001 and gauge-002; independent PR #22 and #24 originals preserved at gauge-001-holonomy-original and gauge-002-normalized, with separate equation registers and CI replay commands. No archived canonical equations or proof statuses changed.
+
+## Spin-inclusive microscopic selection
+
+[TFT-GAUGE-003B](gauge-003b/README.md) proves strict maximal-spin ground-sector selection for the original nonflat second-order exchange; the paired spin-one multiplicities are excluded from its absolute ground space. Gives an explicit conservative finite sector-gap bound and reduces the 9000 one-pair excitation positions to two spin-spectral symmetry classes (5400 transposition, 3600 three-cycle). [Register G3B.001–020](gauge-003b/equation-register.csv), [exact certificate](../computational/gauge-003b/README.md). Neither pair excitation ordering nor physical color identification is established; GRSM.B11 remains open. Reconciles the merged workflows and duplicate register/provenance headers while retaining both GAUGE-003A checkpoints (PRs 25 and 26); their 38 characteristic factors and multiplicities agree exactly.
