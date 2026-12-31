@@ -53,3 +53,5 @@ formal/lean-4.19/invariant-governance/ReverseGRSM.lean,repository-root,formal/le
 formal/lean-4.19/invariant-governance/SpectralMatching.lean,repository-root,formal/lean-4.19/invariant-governance/SpectralMatching.lean,643fe560e27aa8cd208dc854e24f2010c83a00407f1b035f7253e1e50d5723a9
 formal/lean-4.19/invariant-governance/Dispersion.lean,repository-root,formal/lean-4.19/invariant-governance/Dispersion.lean,7138802db617024152c1256e1d6e88f97d97e3b6c31d12119383b363307686b9
 formal/lean-4.19/invariant-governance/ReferencePrincipal.lean,repository-root,formal/lean-4.19/invariant-governance/ReferencePrincipal.lean,db7cafba535ef7909b27a87d937a9bcc2548c4c065d9bddd5c87b48921044277
+formal/lean-4.19/rev-001/ReferenceKernels.lean,repository-root,formal/lean-4.19/rev-001/ReferenceKernels.lean,4d1646171357191d3532352947b4428555aa1cf86b640d2c8ac49276ee259007
+formal/lean-4.19/rev-002/ChiralStress.lean,repository-root,formal/lean-4.19/rev-002/ChiralStress.lean,d2fda11efdf4952ed922f2c6b2d18429730204c7af5b4b3755c7db3b12ab7a41

@@ -1,0 +1,46 @@
+# TFT-REV — Established Physical Foundations and Reverse Reconstruction
+
+December 2026. Research checkpoints, not a completed theory of fundamental physics.
+
+## Current checkpoint — TFT-REV-002
+
+[Full chiral and stress vertices](chiral-stress-vertices.md) (REV.10–20) continues REV-001 on the same dedicated research branch. The [foundation roadmap](foundation-roadmap.md) records the dependency and acceptance gates of the complete reverse program. The minimal one-family hypercharge line follows from the specified Yukawa types and mixed anomalies; adding a sterile conjugate neutrino changes the solution space. Exact finite central phases yield the Z₆ kernel; local data do not select a global quotient. Independent classical/tree-level current and metric-source vertices give Ward contractions for scalar, Dirac and gauge fields. A conserved improvement yields different stress insertions with the same flat propagation and Ward identity, so a microscopic metric source must be reconstructed independently.
+
+**Verification:** 45 exact SymPy 1.14.0 checks, replayed against the saved [certificate](../../computational/rev-002/results.json), and 18 Lean 4.19.0 declarations locally kernel-checked with Mathlib revision `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The [source](../../formal/lean-4.19/rev-002/ChiralStress.lean) and [actual compiler dependency reports](../../formal/logs/rev-002-chiral-stress.log) are registered; only allowed foundational axioms occur. The source manifest adds one archived-check version; GitHub Actions is extended for fresh replay, which is not presumed successful before observation. The unchanged REV-001 source and script were separately replayed locally (10 reports and 24 checks). [Proof register](proof-register.csv), [inputs](physical-inputs.csv), and [reconciliation](reconciliation.md) record scope and provenance. No new GCI milestone, physical coupling, continuum derivation or measured effect is asserted.
+
+Replay:
+```sh
+python computational/rev-002/certificate.py --check computational/rev-002/results.json
+cd formal/lean-4.19
+lake env lean rev-002/ChiralStress.lean
+```
+
+The next dependencies are electroweak scalar/flavor dynamics and independent nonlinear metric variation, with quantum consistency and continuum limits still open.
+
+---
+
+## TFT-REV-001 baseline
+
+## Starting authority
+
+This branch originally forked verified main commit `8dbdbb66046c90815790306ed01ce35f1fe4b237`. Main advanced concurrently and incorporated PR 32; verified main commit `0249fd3f030fe640eb4426d738547a8dcdec9f6a` is now incorporated into this research branch, preserving both histories. The [invariant-governance baseline](../invariant-governance/README.md) is the authoritative predecessor; no changes are merged back into main. The new REV identifier namespace does not change canonical FM.01–FM.36, B.1–B.43, GRSM.B01–B26, G3CM, BRIDGE, COSMO, REL, or GCI numbering. Earlier provisional FM.37–39 mentions are not silently restored as canonical. The repository's [canonical equations](../canonical-equations.md), [bridge map](../gr-sm/README.md), [frontier](../current-frontier.md), [formal documentation](../../formal/README.md), source manifests and archive-import ledger govern the inherited baseline; historical evidence and negative results are preserved.
+
+The supplied research directive initiates a forward/reverse program. This checkpoint independently derives a reference target at the earliest locally testable physical interface: quadratic propagation and gauge reduction. It does not fit reference physics to TFT, and it does not assert uniqueness, a microscopic common cone, or a new physical effect. The earlier uploaded research diagrams are conceptual definitions of representational invariance, dynamical universality, structural necessity and necessary differentiation. A positive separation in level IV requires an independently established obstruction; the first three levels do not imply it. The sector-consensus flow is illustrative, not a calculated TFT renormalization flow.
+
+## Evidence and execution
+
+The [research derivation](reference-kernels.md), [dependency graph](dependency-graph.md), [physical input register](physical-inputs.csv), [crosswalk](proof-register.csv) and [historical reconciliation](reconciliation.md) delimit the reference assumptions and outstanding proof obligations. The [exact certificate](../../computational/rev-001/certificate.py) computes Ward identities, action variation, gauge slices, null-space ranks, kinetic normalization and the positive spectral inverse slope. Its [results](../../computational/rev-001/results.json) and [local replay log](../../computational/rev-001/verification.log) record actual SymPy 1.14.0 checks. The [Lean source](../../formal/lean-4.19/rev-001/ReferenceKernels.lean) contains ten scalar-algebra theorem declarations, all successfully kernel-checked in [GitHub Actions run 52933796772](https://github.com/BLZIX989/This-From-That/actions/runs/52933796772) on commit `2ed0d657de4f54bd71cbfbf65d57bb1d1d9e408b`. The code bytes are unchanged on the reconciled branch. The [archived compiler output](../../formal/logs/rev-001-reference-kernels.log) contains the actual ten dependency reports extracted from job 163882939905 with the GitHub timestamps removed; each report has only propext, Classical.choice and Quot.sound. The main-line toolchain is used, local Lean was unavailable, and nonfatal tactic-style linter warnings are retained. The source is registered as archived-check.
+
+Replay from repository root with Python 3.11 and SymPy 1.14.0:
+```sh
+python -m pip install sympy==1.14.0
+python computational/rev-001/certificate.py --check computational/rev-001/results.json
+python scripts/check_repository.py
+(cd formal/lean-4.19 && bash verify.sh)
+```
+
+The existing main-line reproducibility workflow is extended by one replay step. It does not disable existing checks. GitHub Actions uploads fresh Lean reports under its established artifact convention. A successful run must be read against the exact commit; previous main or PR 32 success does not certify the new file.
+
+## Scope and acceptance
+
+The verified mathematical target is the flat-background quadratic theory with fixed physical source normalization. Gauge, scalar and tensor reference principal symbols share a metric cone and possess distinct field representations and physical degrees of freedom. A first-order fermion symbol requires a separate matching condition. Reference kinetic coefficients and residues do not fix the underlying Hamiltonian or its couplings. The actual next gate is the extraction of the physical pole, inertia/gradient and residue matrices from a specified microscopic Hamiltonian, vacuum, source map, gauge quotient, refinement and scaling. No GCI advancement is awarded. It is permissible for this gate to fail. No experimental effect, continuum survival, gravity emergence or joint sector identification is established.
