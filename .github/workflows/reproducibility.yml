@@ -71,3 +71,6 @@ jobs:
         run: |
           python -m pip install -r computational/comparative-physics/requirements.txt
           bash computational/comparative-physics/verify.sh
+
+      - name: Rerun VAR-001 exact variational and twisted-loop certificates
+        run: python computational/var-001/certificate.py --check computational/var-001/results.json

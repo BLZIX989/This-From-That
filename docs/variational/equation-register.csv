@@ -1,0 +1,33 @@
+id,subject,verification,scope,canonical_anchors
+VAR.001,boundary nilpotency,analytic and exact examples,ordinary chain complex,FM.02;B.2
+VAR.002,cochain nilpotency,analytic and exact examples,ordinary real cochains,FM.02;B.3
+VAR.003,field strength,definition,independent prescribed differential,FM.02
+VAR.004,quadratic action,definition,Euclidean benchmark not FM.22,FM.22;GRSM.B01
+VAR.005,stationary Euler-Lagrange equation,analytic,arbitrary variations,FM.22;GRSM.B01
+VAR.006,source conservation,analytic and exact example,necessary not always sufficient,GRSM.B02
+VAR.007,boundary source conservation,analytic,dual source coordinates,FM.02
+VAR.008,field-strength gauge invariance,analytic,ordinary additive cochain gauge,FM.09–10 comparison
+VAR.009,action gauge invariance with source,analytic,requires nilpotency and conserved source,GRSM.B02
+VAR.010,gauge invariance gives nilpotency,conditional analytic,strictly positive target metric,GRSM.B01
+VAR.011,variational nilpotency equivalence,conditional analytic,not equivalence with stationarity alone,GRSM.B01
+VAR.012,boundary/gauge equivalence,conditional analytic,index correction in note,FM.02
+VAR.013,Hessian factorization,definition and differentiation,static cochain response,FM.21 comparison
+VAR.014,Hessian PSD,analytic and exact examples,positive response metric,FM.21 comparison
+VAR.015,kernel equality,analytic and exact examples,strict response positivity,FM.21 comparison
+VAR.016,gauge null Hessian equivalence,analytic and exact examples,strict response positivity,GRSM.B02
+VAR.017,triangle Hessian,exact computation,dimensionless cyclic triangle,FM.02 comparison
+VAR.018,triangle eigenvalues,exact eigenbasis,not particle masses,FM.23 comparison
+VAR.019,off-shell Noether identity,analytic,linear gauge transformations,GRSM.B21
+VAR.020,on-shell Euler-Lagrange condition,definition,not off-shell identity,FM.22
+VAR.021,cohomological null quotient,analytic and exact examples,real finite complex,FM.02;B.3
+VAR.022,nullity rank relation,analytic and exact examples,real finite complex,FM.02;B.3
+VAR.023,complete source solvability,analytic and exact example,range of Hessian,GRSM.B02
+VAR.024,harmonic source obstruction,analytic and exact counterexample,conserved source insufficient with cohomology,GRSM.B02
+VAR.025,prescribed-D PSD factorization,analytic and exact counterexample,ker D subset ker K,GRSM.B01;GRSM.B04
+VAR.026,prescribed-D strict-metric factorization,analytic,ker D equals ker K,GRSM.B01;GRSM.B04
+VAR.027,prescribed-D residual test,analytic and exact counterexample,microscopic test not yet evaluated,GRSM.B01;GRSM.B02
+VAR.028,twisted based-loop defect,analytic and exhaustive isolated-cycle test,F2 projectivity not ordinary chain,FM.03;FM.09–10
+VAR.029,twisted cycle rank and neutral count,analytic and exhaustive isolated-cycle test,all S4 projectivities on pentagon,FM.12;FM.25
+VAR.030,finite-to-real translation obstruction,analytic,nontrivial additive homomorphism impossible,FM.10;GRSM.B11
+VAR.031,normalized ground energy difference,analytic and exact example,original finite physical Hamiltonian abstract,FM.18;FM.21
+VAR.032,static ground energy Hessian,analytic and exact example,not dynamical cochain Hessian,FM.21–22;GRSM.B01

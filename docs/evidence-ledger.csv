@@ -1,6 +1,10 @@
 claim,analytical,numerical,lean,archive,novelty,scope
 Cellular identities,yes,not required,statement-specific,yes,known,finite complexes
 Spectral moment positivity,yes,not required,statement-specific,yes,known,positive measures
+TFT-VAR-001 variational nilpotency and cohomology,conditional theorem,exact integer/rational cases,not checked,repository-origin,known algebra/DEC,real positive quadratic benchmark not FM.22
+TFT-VAR-001 source solvability and prescribed-D factorization,conditional theorem,exact counterexamples,not checked,repository-origin,known linear algebra,fixed differential test not evaluated on microscopic source
+TFT-VAR-001 twisted loop defect and neutral count,finite theorem,24576 gauge and 24576 electric assignments,not checked,repository-origin,known finite algebra,isolated FM.09–10 pentagon not full graph
+TFT-VAR-001 static microscopic energy Hessian,analytic,exact illustrative Rayleigh quotient,not checked,repository-origin,known variational identity,FM.18/21 physical ground chart not field Hessian
 C36 finite gap,yes,recorded,sublemmas only,yes,not assessed,finite benchmark
 BRIDGE-013 decoupling,conditional,recorded,pending,yes,not assessed,source gap hypothesis
 COSMO-022 uniform gap,conditional application,exact coefficients,scalar implications only,yes,known theorem application,fixed regulator
