@@ -1,0 +1,621 @@
+identifier,bridge_id,relationship,scope,existing_anchors
+PHY.001,GRSM.B24,"reference/acceptance target, not equivalence",Canonical physics specification,B.38–43;P0322–P0324
+PHY.002,GRSM.B01,"reference/acceptance target, not equivalence",Canonical physics specification,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+PHY.003,GRSM.B01,"reference/acceptance target, not equivalence",Canonical physics specification,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+PHY.003,GRSM.B05,"reference/acceptance target, not equivalence",Canonical physics specification,FM.20–24;B.12–22;B.23–37;P0192–P0198
+PHY.004,GRSM.B01,"reference/acceptance target, not equivalence",Canonical physics specification,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+PHY.004,GRSM.B05,"reference/acceptance target, not equivalence",Canonical physics specification,FM.20–24;B.12–22;B.23–37;P0192–P0198
+PHY.005,GRSM.B01,"reference/acceptance target, not equivalence",Canonical physics specification,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+PHY.005,GRSM.B02,"reference/acceptance target, not equivalence",Canonical physics specification,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+PHY.006,GRSM.B02,"reference/acceptance target, not equivalence",Canonical physics specification,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+PHY.006,GRSM.B03,"reference/acceptance target, not equivalence",Canonical physics specification,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+PHY.007,GRSM.B11,"reference/acceptance target, not equivalence",Canonical physics specification,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+PHY.007,GRSM.B16,"reference/acceptance target, not equivalence",Canonical physics specification,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+PHY.008,GRSM.B08,"reference/acceptance target, not equivalence",Canonical physics specification,C13;R174–R180;P0312
+PHY.008,GRSM.B09,"reference/acceptance target, not equivalence",Canonical physics specification,R111–R146;R154–R173;P0311–P0312
+PHY.009,GRSM.B21,"reference/acceptance target, not equivalence",Canonical physics specification,R131–R153;R174–R180;P0313
+PHY.010,GRSM.B04,"reference/acceptance target, not equivalence",Canonical physics specification,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+PHY.010,GRSM.B05,"reference/acceptance target, not equivalence",Canonical physics specification,FM.20–24;B.12–22;B.23–37;P0192–P0198
+PHY.010,GRSM.B22,"reference/acceptance target, not equivalence",Canonical physics specification,FM.18–20;B.17–22;SA.12–15;SA.29
+PHY.011,GRSM.B04,"reference/acceptance target, not equivalence",Canonical physics specification,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+PHY.011,GRSM.B05,"reference/acceptance target, not equivalence",Canonical physics specification,FM.20–24;B.12–22;B.23–37;P0192–P0198
+PHY.011,GRSM.B22,"reference/acceptance target, not equivalence",Canonical physics specification,FM.18–20;B.17–22;SA.12–15;SA.29
+PHY.012,GRSM.B06,"reference/acceptance target, not equivalence",Canonical physics specification,R1–R101;R102–R110;P0189–P0191
+PHY.012,GRSM.B11,"reference/acceptance target, not equivalence",Canonical physics specification,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+PHY.013,GRSM.B03,"reference/acceptance target, not equivalence",Canonical physics specification,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+PHY.013,GRSM.B06,"reference/acceptance target, not equivalence",Canonical physics specification,R1–R101;R102–R110;P0189–P0191
+PHY.014,GRSM.B06,"reference/acceptance target, not equivalence",Canonical physics specification,R1–R101;R102–R110;P0189–P0191
+PHY.014,GRSM.B08,"reference/acceptance target, not equivalence",Canonical physics specification,C13;R174–R180;P0312
+PHY.015,GRSM.B06,"reference/acceptance target, not equivalence",Canonical physics specification,R1–R101;R102–R110;P0189–P0191
+PHY.015,GRSM.B10,"reference/acceptance target, not equivalence",Canonical physics specification,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+PHY.016,GRSM.B04,"reference/acceptance target, not equivalence",Canonical physics specification,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+PHY.016,GRSM.B19,"reference/acceptance target, not equivalence",Canonical physics specification,C06;C10–12;C14–15;P0316–P0317
+PHY.017,GRSM.B04,"reference/acceptance target, not equivalence",Canonical physics specification,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+PHY.017,GRSM.B05,"reference/acceptance target, not equivalence",Canonical physics specification,FM.20–24;B.12–22;B.23–37;P0192–P0198
+PHY.018,GRSM.B04,"reference/acceptance target, not equivalence",Canonical physics specification,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+PHY.018,GRSM.B10,"reference/acceptance target, not equivalence",Canonical physics specification,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+PHY.019,GRSM.B04,"reference/acceptance target, not equivalence",Canonical physics specification,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+PHY.019,GRSM.B06,"reference/acceptance target, not equivalence",Canonical physics specification,R1–R101;R102–R110;P0189–P0191
+C1.1,GRSM.B01,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+C1.2,GRSM.B01,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+C1.3,GRSM.B01,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+C2.1,GRSM.B01,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+C2.1,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C2.2,GRSM.B01,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+C2.2,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C2.3,GRSM.B01,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+C2.3,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C3.1,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C3.1,GRSM.B07,"reference/acceptance target, not equivalence",Comparative physical foundations,R72–R99;R181–R183;P0208
+C3.1,GRSM.B12,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+C3.2,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C3.2,GRSM.B07,"reference/acceptance target, not equivalence",Comparative physical foundations,R72–R99;R181–R183;P0208
+C3.2,GRSM.B12,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+C3.3,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C3.3,GRSM.B07,"reference/acceptance target, not equivalence",Comparative physical foundations,R72–R99;R181–R183;P0208
+C3.3,GRSM.B12,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+C3.4,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C3.4,GRSM.B07,"reference/acceptance target, not equivalence",Comparative physical foundations,R72–R99;R181–R183;P0208
+C3.4,GRSM.B12,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+C3.5,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C3.5,GRSM.B07,"reference/acceptance target, not equivalence",Comparative physical foundations,R72–R99;R181–R183;P0208
+C3.5,GRSM.B12,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+C4.1,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C4.1,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C4.2,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C4.2,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C4.3,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C4.3,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C4.4,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C4.4,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C4.5,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C4.5,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C4.6,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C4.6,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C5.1,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C5.1,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C5.1,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C5.2,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C5.2,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C5.2,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C5.3,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C5.3,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C5.3,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C5.4,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C5.4,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C5.4,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C5.5,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C5.5,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C5.5,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C5.6,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C5.6,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C5.6,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C5.7,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C5.7,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C5.7,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C6.1,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C6.1,GRSM.B12,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+C6.1,GRSM.B13,"reference/acceptance target, not equivalence",Comparative physical foundations,P0201–P0202;C20;P0313
+C6.1,GRSM.B15,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+C6.1,GRSM.B17,"reference/acceptance target, not equivalence",Comparative physical foundations,P0202;P0313–P0314;SA.07–09;SA.28
+C6.1,GRSM.B18,"reference/acceptance target, not equivalence",Comparative physical foundations,P0202;P0313–P0315
+C6.2,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C6.2,GRSM.B12,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+C6.2,GRSM.B13,"reference/acceptance target, not equivalence",Comparative physical foundations,P0201–P0202;C20;P0313
+C6.2,GRSM.B15,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+C6.2,GRSM.B17,"reference/acceptance target, not equivalence",Comparative physical foundations,P0202;P0313–P0314;SA.07–09;SA.28
+C6.2,GRSM.B18,"reference/acceptance target, not equivalence",Comparative physical foundations,P0202;P0313–P0315
+C6.3,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C6.3,GRSM.B12,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+C6.3,GRSM.B13,"reference/acceptance target, not equivalence",Comparative physical foundations,P0201–P0202;C20;P0313
+C6.3,GRSM.B15,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+C6.3,GRSM.B17,"reference/acceptance target, not equivalence",Comparative physical foundations,P0202;P0313–P0314;SA.07–09;SA.28
+C6.3,GRSM.B18,"reference/acceptance target, not equivalence",Comparative physical foundations,P0202;P0313–P0315
+C6.4,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C6.4,GRSM.B12,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+C6.4,GRSM.B13,"reference/acceptance target, not equivalence",Comparative physical foundations,P0201–P0202;C20;P0313
+C6.4,GRSM.B15,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+C6.4,GRSM.B17,"reference/acceptance target, not equivalence",Comparative physical foundations,P0202;P0313–P0314;SA.07–09;SA.28
+C6.4,GRSM.B18,"reference/acceptance target, not equivalence",Comparative physical foundations,P0202;P0313–P0315
+C7.1,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C7.1,GRSM.B09,"reference/acceptance target, not equivalence",Comparative physical foundations,R111–R146;R154–R173;P0311–P0312
+C7.1,GRSM.B10,"reference/acceptance target, not equivalence",Comparative physical foundations,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+C7.1,GRSM.B21,"reference/acceptance target, not equivalence",Comparative physical foundations,R131–R153;R174–R180;P0313
+C7.2,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C7.2,GRSM.B09,"reference/acceptance target, not equivalence",Comparative physical foundations,R111–R146;R154–R173;P0311–P0312
+C7.2,GRSM.B10,"reference/acceptance target, not equivalence",Comparative physical foundations,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+C7.2,GRSM.B21,"reference/acceptance target, not equivalence",Comparative physical foundations,R131–R153;R174–R180;P0313
+C7.3,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C7.3,GRSM.B09,"reference/acceptance target, not equivalence",Comparative physical foundations,R111–R146;R154–R173;P0311–P0312
+C7.3,GRSM.B10,"reference/acceptance target, not equivalence",Comparative physical foundations,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+C7.3,GRSM.B21,"reference/acceptance target, not equivalence",Comparative physical foundations,R131–R153;R174–R180;P0313
+C8.1,GRSM.B25,"reference/acceptance target, not equivalence",Comparative physical foundations,C18–19;P0318–P0321
+C8.2,GRSM.B25,"reference/acceptance target, not equivalence",Comparative physical foundations,C18–19;P0318–P0321
+C8.3,GRSM.B25,"reference/acceptance target, not equivalence",Comparative physical foundations,C18–19;P0318–P0321
+C8.4,GRSM.B25,"reference/acceptance target, not equivalence",Comparative physical foundations,C18–19;P0318–P0321
+C8.5,GRSM.B25,"reference/acceptance target, not equivalence",Comparative physical foundations,C18–19;P0318–P0321
+C8.6,GRSM.B25,"reference/acceptance target, not equivalence",Comparative physical foundations,C18–19;P0318–P0321
+C9.1,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C9.1,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C9.1,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C9.1,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C9.2,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C9.2,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C9.2,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C9.2,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C9.3,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C9.3,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C9.3,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C9.3,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C9.4,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C9.4,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C9.4,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C9.4,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C9.5,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C9.5,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C9.5,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C9.5,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C9.6,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C9.6,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C9.6,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C9.6,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C9.7,GRSM.B11,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+C9.7,GRSM.B16,"reference/acceptance target, not equivalence",Comparative physical foundations,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+C9.7,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C9.7,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C10.1,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C10.1,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C10.1,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C10.2,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C10.2,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C10.2,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C10.3,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C10.3,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C10.3,GRSM.B20,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+C11.1,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C11.2,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C11.3,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C11.4,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C11.5,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C12.1,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C12.1,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C12.1,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C12.2,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C12.2,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C12.2,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C12.3,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C12.3,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C12.3,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C12.4,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C12.4,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C12.4,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C12.5,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C12.5,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C12.5,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C12.6,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C12.6,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C12.6,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C12.7,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C12.7,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C12.7,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C13.1,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C13.1,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C13.1,GRSM.B10,"reference/acceptance target, not equivalence",Comparative physical foundations,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+C13.2,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C13.2,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C13.2,GRSM.B10,"reference/acceptance target, not equivalence",Comparative physical foundations,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+C13.3,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C13.3,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C13.3,GRSM.B10,"reference/acceptance target, not equivalence",Comparative physical foundations,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+C14.1,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C14.1,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C14.2,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C14.2,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C14.3,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C14.3,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C14.4,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C14.4,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C15.1,GRSM.B25,"reference/acceptance target, not equivalence",Comparative physical foundations,C18–19;P0318–P0321
+C15.2,GRSM.B25,"reference/acceptance target, not equivalence",Comparative physical foundations,C18–19;P0318–P0321
+C16.1,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C16.1,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C16.2,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C16.2,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C16.3,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C16.3,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C16.4,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C16.4,GRSM.B19,"reference/acceptance target, not equivalence",Comparative physical foundations,C06;C10–12;C14–15;P0316–P0317
+C17.1,GRSM.B03,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+C17.1,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C17.1,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C17.2,GRSM.B03,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+C17.2,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C17.2,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C17.3,GRSM.B03,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+C17.3,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C17.3,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C17.4,GRSM.B03,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+C17.4,GRSM.B06,"reference/acceptance target, not equivalence",Comparative physical foundations,R1–R101;R102–R110;P0189–P0191
+C17.4,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C18.1,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C18.1,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C18.2,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C18.2,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C18.3,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C18.3,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C19.1,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C19.1,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C19.1,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C19.2,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C19.2,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C19.2,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C19.3,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C19.3,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C19.3,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C19.4,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C19.4,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C19.4,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C19.5,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C19.5,GRSM.B05,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.20–24;B.12–22;B.23–37;P0192–P0198
+C19.5,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C20.1,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C20.1,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C20.2,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C20.2,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C20.3,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C20.3,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C20.4,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C20.4,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C20.5,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C20.5,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C21.1,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+C21.2,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+C21.3,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+C21.4,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+C22.1,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+C22.2,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+C22.3,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+C23.1,GRSM.B10,"reference/acceptance target, not equivalence",Comparative physical foundations,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+C23.1,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+C24.1,GRSM.B25,"reference/acceptance target, not equivalence",Comparative physical foundations,C18–19;P0318–P0321
+C25.1,GRSM.B01,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+C25.1,GRSM.B02,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+C25.1,GRSM.B03,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+C25.1,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C25.2,GRSM.B01,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+C25.2,GRSM.B02,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+C25.2,GRSM.B03,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+C25.2,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C25.3,GRSM.B01,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+C25.3,GRSM.B02,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+C25.3,GRSM.B03,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+C25.3,GRSM.B04,"reference/acceptance target, not equivalence",Comparative physical foundations,B.9–13;B.17–22;B.42–43;P0208–P0210;P0322
+C26.1,GRSM.B07,"reference/acceptance target, not equivalence",Comparative physical foundations,R72–R99;R181–R183;P0208
+C26.2,GRSM.B07,"reference/acceptance target, not equivalence",Comparative physical foundations,R72–R99;R181–R183;P0208
+C26.3,GRSM.B07,"reference/acceptance target, not equivalence",Comparative physical foundations,R72–R99;R181–R183;P0208
+C26.4,GRSM.B07,"reference/acceptance target, not equivalence",Comparative physical foundations,R72–R99;R181–R183;P0208
+C27.1,GRSM.B02,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+C27.1,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C27.1,GRSM.B10,"reference/acceptance target, not equivalence",Comparative physical foundations,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+C27.1,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C27.2,GRSM.B02,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+C27.2,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C27.2,GRSM.B10,"reference/acceptance target, not equivalence",Comparative physical foundations,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+C27.2,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C27.3,GRSM.B02,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+C27.3,GRSM.B08,"reference/acceptance target, not equivalence",Comparative physical foundations,C13;R174–R180;P0312
+C27.3,GRSM.B10,"reference/acceptance target, not equivalence",Comparative physical foundations,C01–03;C13;CAL.464–486;R120–R140;R172–R173
+C27.3,GRSM.B22,"reference/acceptance target, not equivalence",Comparative physical foundations,FM.18–20;B.17–22;SA.12–15;SA.29
+C28.1,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+C28.2,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+C28.3,GRSM.B24,"reference/acceptance target, not equivalence",Comparative physical foundations,B.38–43;P0322–P0324
+DYN-C.001,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.001,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.001,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.002,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.002,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.002,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.003,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.003,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.003,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.004,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.004,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.004,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.005,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.005,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.005,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.006,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.006,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.006,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.007,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.007,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.007,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.008,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.008,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.008,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.009,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.009,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.009,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.010,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.010,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.010,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.011,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.011,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.011,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.012,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.012,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.012,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.013,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.013,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.013,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.014,GRSM.B01,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.014,GRSM.B02,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.014,GRSM.B08,"reference/acceptance target, not equivalence",Hamiltonian and constrained dynamics,C13;R174–R180;P0312
+DYN-C.015,GRSM.B02,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.015,GRSM.B03,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+DYN-C.015,GRSM.B11,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+DYN-C.016,GRSM.B02,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.016,GRSM.B03,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+DYN-C.016,GRSM.B11,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+DYN-C.017,GRSM.B02,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.017,GRSM.B03,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+DYN-C.017,GRSM.B11,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+DYN-C.018,GRSM.B02,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.018,GRSM.B03,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+DYN-C.018,GRSM.B11,"reference/acceptance target, not equivalence",Discrete Gauss and cycle space,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+DYN-C.019,GRSM.B06,"reference/acceptance target, not equivalence",ADM constraints,R1–R101;R102–R110;P0189–P0191
+DYN-C.019,GRSM.B08,"reference/acceptance target, not equivalence",ADM constraints,C13;R174–R180;P0312
+DYN-C.019,GRSM.B09,"reference/acceptance target, not equivalence",ADM constraints,R111–R146;R154–R173;P0311–P0312
+DYN-C.019,GRSM.B21,"reference/acceptance target, not equivalence",ADM constraints,R131–R153;R174–R180;P0313
+DYN-C.020,GRSM.B06,"reference/acceptance target, not equivalence",ADM constraints,R1–R101;R102–R110;P0189–P0191
+DYN-C.020,GRSM.B08,"reference/acceptance target, not equivalence",ADM constraints,C13;R174–R180;P0312
+DYN-C.020,GRSM.B09,"reference/acceptance target, not equivalence",ADM constraints,R111–R146;R154–R173;P0311–P0312
+DYN-C.020,GRSM.B21,"reference/acceptance target, not equivalence",ADM constraints,R131–R153;R174–R180;P0313
+DYN-C.021,GRSM.B06,"reference/acceptance target, not equivalence",ADM constraints,R1–R101;R102–R110;P0189–P0191
+DYN-C.021,GRSM.B08,"reference/acceptance target, not equivalence",ADM constraints,C13;R174–R180;P0312
+DYN-C.021,GRSM.B09,"reference/acceptance target, not equivalence",ADM constraints,R111–R146;R154–R173;P0311–P0312
+DYN-C.021,GRSM.B21,"reference/acceptance target, not equivalence",ADM constraints,R131–R153;R174–R180;P0313
+DYN-C.022,GRSM.B06,"reference/acceptance target, not equivalence",ADM constraints,R1–R101;R102–R110;P0189–P0191
+DYN-C.022,GRSM.B08,"reference/acceptance target, not equivalence",ADM constraints,C13;R174–R180;P0312
+DYN-C.022,GRSM.B09,"reference/acceptance target, not equivalence",ADM constraints,R111–R146;R154–R173;P0311–P0312
+DYN-C.022,GRSM.B21,"reference/acceptance target, not equivalence",ADM constraints,R131–R153;R174–R180;P0313
+DYN-C.023,GRSM.B06,"reference/acceptance target, not equivalence",ADM constraints,R1–R101;R102–R110;P0189–P0191
+DYN-C.023,GRSM.B08,"reference/acceptance target, not equivalence",ADM constraints,C13;R174–R180;P0312
+DYN-C.023,GRSM.B09,"reference/acceptance target, not equivalence",ADM constraints,R111–R146;R154–R173;P0311–P0312
+DYN-C.023,GRSM.B21,"reference/acceptance target, not equivalence",ADM constraints,R131–R153;R174–R180;P0313
+DYN-C.024,GRSM.B06,"reference/acceptance target, not equivalence",ADM constraints,R1–R101;R102–R110;P0189–P0191
+DYN-C.024,GRSM.B08,"reference/acceptance target, not equivalence",ADM constraints,C13;R174–R180;P0312
+DYN-C.024,GRSM.B09,"reference/acceptance target, not equivalence",ADM constraints,R111–R146;R154–R173;P0311–P0312
+DYN-C.024,GRSM.B21,"reference/acceptance target, not equivalence",ADM constraints,R131–R153;R174–R180;P0313
+DYN-C.025,GRSM.B06,"reference/acceptance target, not equivalence",ADM signature and positivity obstruction,R1–R101;R102–R110;P0189–P0191
+DYN-C.025,GRSM.B08,"reference/acceptance target, not equivalence",ADM signature and positivity obstruction,C13;R174–R180;P0312
+DYN-C.025,GRSM.B09,"reference/acceptance target, not equivalence",ADM signature and positivity obstruction,R111–R146;R154–R173;P0311–P0312
+DYN-C.026,GRSM.B06,"reference/acceptance target, not equivalence",ADM signature and positivity obstruction,R1–R101;R102–R110;P0189–P0191
+DYN-C.026,GRSM.B08,"reference/acceptance target, not equivalence",ADM signature and positivity obstruction,C13;R174–R180;P0312
+DYN-C.026,GRSM.B09,"reference/acceptance target, not equivalence",ADM signature and positivity obstruction,R111–R146;R154–R173;P0311–P0312
+DYN-C.027,GRSM.B01,"reference/acceptance target, not equivalence",Physical projector transport,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.027,GRSM.B02,"reference/acceptance target, not equivalence",Physical projector transport,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.027,GRSM.B03,"reference/acceptance target, not equivalence",Physical projector transport,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+DYN-C.028,GRSM.B01,"reference/acceptance target, not equivalence",Physical projector transport,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.028,GRSM.B02,"reference/acceptance target, not equivalence",Physical projector transport,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.028,GRSM.B03,"reference/acceptance target, not equivalence",Physical projector transport,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+DYN-C.029,GRSM.B01,"reference/acceptance target, not equivalence",Physical projector transport,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.029,GRSM.B02,"reference/acceptance target, not equivalence",Physical projector transport,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.029,GRSM.B03,"reference/acceptance target, not equivalence",Physical projector transport,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+DYN-C.030,GRSM.B01,"reference/acceptance target, not equivalence",Physical projector transport,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.030,GRSM.B02,"reference/acceptance target, not equivalence",Physical projector transport,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.030,GRSM.B03,"reference/acceptance target, not equivalence",Physical projector transport,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+DYN-C.031,GRSM.B01,"reference/acceptance target, not equivalence",Physical projector transport,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+DYN-C.031,GRSM.B02,"reference/acceptance target, not equivalence",Physical projector transport,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+DYN-C.031,GRSM.B03,"reference/acceptance target, not equivalence",Physical projector transport,FM.01–04;CAL.464–486;P0010–P0013;R100–R106
+SM.001,GRSM.B11,"reference/acceptance target, not equivalence",Specified gauge representations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+SM.001,GRSM.B12,"reference/acceptance target, not equivalence",Specified gauge representations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.001,GRSM.B13,"reference/acceptance target, not equivalence",Specified gauge representations,P0201–P0202;C20;P0313
+SM.002,GRSM.B11,"reference/acceptance target, not equivalence",Specified gauge representations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+SM.002,GRSM.B12,"reference/acceptance target, not equivalence",Specified gauge representations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.002,GRSM.B13,"reference/acceptance target, not equivalence",Specified gauge representations,P0201–P0202;C20;P0313
+SM.003,GRSM.B11,"reference/acceptance target, not equivalence",Specified gauge representations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+SM.003,GRSM.B12,"reference/acceptance target, not equivalence",Specified gauge representations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.003,GRSM.B13,"reference/acceptance target, not equivalence",Specified gauge representations,P0201–P0202;C20;P0313
+SM.004,GRSM.B11,"reference/acceptance target, not equivalence",Specified gauge representations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+SM.004,GRSM.B12,"reference/acceptance target, not equivalence",Specified gauge representations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.004,GRSM.B13,"reference/acceptance target, not equivalence",Specified gauge representations,P0201–P0202;C20;P0313
+SM.005,GRSM.B11,"reference/acceptance target, not equivalence",Specified gauge representations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+SM.005,GRSM.B12,"reference/acceptance target, not equivalence",Specified gauge representations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.005,GRSM.B13,"reference/acceptance target, not equivalence",Specified gauge representations,P0201–P0202;C20;P0313
+SM.006,GRSM.B11,"reference/acceptance target, not equivalence",Specified gauge representations,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+SM.006,GRSM.B12,"reference/acceptance target, not equivalence",Specified gauge representations,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.006,GRSM.B13,"reference/acceptance target, not equivalence",Specified gauge representations,P0201–P0202;C20;P0313
+SM.007,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.007,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.007,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.007,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.007,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.008,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.008,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.008,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.008,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.008,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.009,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.009,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.009,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.009,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.009,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.010,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.010,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.010,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.010,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.010,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.011,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.011,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.011,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.011,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.011,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.012,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.012,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.012,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.012,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.012,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.013,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.013,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.013,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.013,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.013,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.014,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.014,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.014,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.014,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.014,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.015,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.015,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.015,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.015,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.015,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.016,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.016,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.016,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.016,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.016,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.017,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.017,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.017,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.017,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.017,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.018,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.018,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.018,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.018,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.018,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.019,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.019,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.019,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.019,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.019,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.020,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.020,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.020,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.020,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.020,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.021,GRSM.B12,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.06–08;FM.16–19;C20;P0192–P0195;P0201–P0202
+SM.021,GRSM.B13,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0201–P0202;C20;P0313
+SM.021,GRSM.B14,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0199–P0202;URS correction C08
+SM.021,GRSM.B20,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.021,GRSM.B26,"reference/acceptance target, not equivalence",Anomaly and hypercharge selection,P0202;P0315
+SM.022,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.022,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.022,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.023,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.023,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.023,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.024,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.024,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.024,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.025,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.025,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.025,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.026,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.026,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.026,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.027,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.027,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.027,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.028,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.028,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.028,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.029,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.029,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.029,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.030,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.030,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.030,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.031,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.031,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.031,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.032,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.032,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.032,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.033,GRSM.B15,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,FM.18;CAL.343;CAL.387–389;SA.01–29;P0202;P0206
+SM.033,GRSM.B16,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.033,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak Gram and kernel,P0202;P0313–P0314;SA.07–09;SA.28
+SM.034,GRSM.B17,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0314;SA.07–09;SA.28
+SM.034,GRSM.B18,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0315
+SM.035,GRSM.B17,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0314;SA.07–09;SA.28
+SM.035,GRSM.B18,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0315
+SM.036,GRSM.B17,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0314;SA.07–09;SA.28
+SM.036,GRSM.B18,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0315
+SM.037,GRSM.B17,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0314;SA.07–09;SA.28
+SM.037,GRSM.B18,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0315
+SM.038,GRSM.B17,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0314;SA.07–09;SA.28
+SM.038,GRSM.B18,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0315
+SM.039,GRSM.B17,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0314;SA.07–09;SA.28
+SM.039,GRSM.B18,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0315
+SM.040,GRSM.B17,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0314;SA.07–09;SA.28
+SM.040,GRSM.B18,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0315
+SM.041,GRSM.B17,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0314;SA.07–09;SA.28
+SM.041,GRSM.B18,"reference/acceptance target, not equivalence",Flavor mass and mixing,P0202;P0313–P0315
+SM.042,GRSM.B18,"reference/acceptance target, not equivalence",Neutrino effective operators,P0202;P0313–P0315
+SM.042,GRSM.B26,"reference/acceptance target, not equivalence",Neutrino effective operators,P0202;P0315
+SM.043,GRSM.B18,"reference/acceptance target, not equivalence",Neutrino effective operators,P0202;P0313–P0315
+SM.043,GRSM.B26,"reference/acceptance target, not equivalence",Neutrino effective operators,P0202;P0315
+SM.044,GRSM.B18,"reference/acceptance target, not equivalence",Neutrino effective operators,P0202;P0313–P0315
+SM.044,GRSM.B26,"reference/acceptance target, not equivalence",Neutrino effective operators,P0202;P0315
+SM.045,GRSM.B18,"reference/acceptance target, not equivalence",Neutrino effective operators,P0202;P0313–P0315
+SM.045,GRSM.B26,"reference/acceptance target, not equivalence",Neutrino effective operators,P0202;P0315
+SM.046,GRSM.B18,"reference/acceptance target, not equivalence",Neutrino effective operators,P0202;P0313–P0315
+SM.046,GRSM.B26,"reference/acceptance target, not equivalence",Neutrino effective operators,P0202;P0315
+SM.047,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak reference inputs,P0202;P0313–P0314;SA.07–09;SA.28
+SM.047,GRSM.B24,"reference/acceptance target, not equivalence",Electroweak reference inputs,B.38–43;P0322–P0324
+SM.048,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak reference inputs,P0202;P0313–P0314;SA.07–09;SA.28
+SM.048,GRSM.B24,"reference/acceptance target, not equivalence",Electroweak reference inputs,B.38–43;P0322–P0324
+SM.049,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak reference inputs,P0202;P0313–P0314;SA.07–09;SA.28
+SM.049,GRSM.B24,"reference/acceptance target, not equivalence",Electroweak reference inputs,B.38–43;P0322–P0324
+SM.050,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak reference inputs,P0202;P0313–P0314;SA.07–09;SA.28
+SM.050,GRSM.B24,"reference/acceptance target, not equivalence",Electroweak reference inputs,B.38–43;P0322–P0324
+SM.051,GRSM.B17,"reference/acceptance target, not equivalence",Electroweak reference inputs,P0202;P0313–P0314;SA.07–09;SA.28
+SM.051,GRSM.B24,"reference/acceptance target, not equivalence",Electroweak reference inputs,B.38–43;P0322–P0324
+SM.052,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.052,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.053,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.053,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.054,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.054,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.055,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.055,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.056,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.056,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.057,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.057,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.058,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.058,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.059,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.059,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.060,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.060,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.061,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.061,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.062,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.062,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.063,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.063,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.064,GRSM.B19,"reference/acceptance target, not equivalence",Renormalization and residual,C06;C10–12;C14–15;P0316–P0317
+SM.064,GRSM.B24,"reference/acceptance target, not equivalence",Renormalization and residual,B.38–43;P0322–P0324
+SM.065,GRSM.B01,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+SM.065,GRSM.B02,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+SM.065,GRSM.B11,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+SM.065,GRSM.B16,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.065,GRSM.B20,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.066,GRSM.B01,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+SM.066,GRSM.B02,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+SM.066,GRSM.B11,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+SM.066,GRSM.B16,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.066,GRSM.B20,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.067,GRSM.B01,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+SM.067,GRSM.B02,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+SM.067,GRSM.B11,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+SM.067,GRSM.B16,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.067,GRSM.B20,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
+SM.068,GRSM.B01,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.01–22;B.1–11;P0001–P0029;P0203–P0207
+SM.068,GRSM.B02,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.11–13;FM.19;FM.36;B.4–8;B.17–22;EX.03–14;SA.01–29
+SM.068,GRSM.B11,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.05–13;FM.16–19;C36.05–13;P0199–P0200
+SM.068,GRSM.B16,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,EX.03–14;Bridge 003;SA.10–15;P0199–P0200;P0205;P0313
+SM.068,GRSM.B20,"reference/acceptance target, not equivalence",Microscopic nonselection and holonomy,FM.21–24;C11–12;C14–15;C20;P0195;P0201;P0316
