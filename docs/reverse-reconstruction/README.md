@@ -2,7 +2,11 @@
 
 December 2026. Research checkpoints, not a completed theory of fundamental physics.
 
-## Current checkpoint — Independent Phase I Einstein–scalar ADM supplement
+## Current checkpoint — Einstein–Yang–Mills Gauss and deformation algebra
+
+[P1-YM.01–06](yang-mills-adm.md) derive the classical coupled Gauss and deformation algebra, stress backreaction and regional flux differentiability. 103 exact checks and 12 kernel-verified declarations are added, with nonzero off-shell Gauss corrections. The [41-page cumulative manuscript](../../manuscripts/reverse-reconstruction/TFT_REV_001_049_P1_ADM_YM_Working_Proofs.pdf) and [verification](verification-p1-ym.md) preserve the earlier results. The reference action is not derived microscopically; Phase I remains open.
+
+## Previous checkpoint — Independent Phase I Einstein–scalar ADM supplement
 
 [P1-ADM.01–05](adm-matter-boundary.md) derive canonical scalar matter, weighted functional derivatives, the total classical Einstein–scalar deformation brackets and spatial boundary differentiability conditions. Five provisional results, 55 exact checks and nine kernel-verified Lean declarations extend the verified REV.01–49 baseline without assigning the other session's unavailable sequential IDs. The [running manuscript](../../manuscripts/reverse-reconstruction/TFT_REV_001_049_P1_ADM_Working_Proofs.pdf) preserves REV.01–49 and appends the new derivations. See the [verification record](verification-p1-adm.md). Phase I remains open.
 

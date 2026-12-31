@@ -35,3 +35,6 @@ REV.IN.28,one-loop gauge coefficients,conditional on imported perturbative formu
 REV.IN.29,PyR@TE benchmark coordinates,synthetic numerical controls,g1=23/50; g2=13/20; g3=61/50; yb=3/125; yt=93/100; ytau=51/5000,dimensionless,not measured or evolved couplings,REV.49; computational/rev-phase1/results.json
 P1-ADM.IN.01,minimal real scalar potential,independent reference input,smooth V(phi),natural units,nonminimal curvature coupling excluded,P1-ADM.01–04; no fit or derivation of V
 P1-ADM.IN.02,canonical boundary domain,reference hypotheses,closed slices or supported variations and fixed smearings,positive spatial metric; density p,unrestricted boundary traces obstruct bulk differentiability; separate charges,P1-ADM.02–05
+P1-YM.IN.01,compact gauge group and invariant pairing,reference hypotheses,compact Lie group; positive invariant form,natural units,group and normalization not selected by TFT,P1-YM.01
+P1-YM.IN.02,Yang-Mills coupling and gravitational coupling,independent reference input,g>0; kappa=8 pi G,curvature absorbs no g,classical action; no fit or microscopic determination,P1-YM.01–05
+P1-YM.IN.03,regional gauge boundary data,reference hypotheses,fixed smearing; admissible traces or surface generator,vector density flux,regional algebra and modular equilibrium independent,P1-YM.06; supplied gauge-modular note
