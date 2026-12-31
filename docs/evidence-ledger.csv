@@ -25,6 +25,37 @@ TFT-SYNC-006 minimal SM anomaly and hypercharge branches,conditional theorem,exa
 TFT-SYNC-006 electroweak Gram kernel,conditional theorem,exact symbolic,pending-check,yes,known algebra,assumed scalar vacuum; no physical identification
 TFT-SYNC-006 frozen one-loop RG separation,conditional theorem,exact rational and 45-digit rerun,pending-check,yes,reference benchmark,no UV completion claim
 TFT-SYNC-006 graph-only switches,archived degree sector,465 states and reversible connected graph,not checked,yes,reference reproduction,not electronic gauge transport
+TFT-GAUGE-001 discrete seed and kinematic completions,analytic,exact group and matrix tests,not checked,repository-origin,known algebra,kinematic not dynamic gauge selection
+TFT-GAUGE-001 joint projectivity and spinor holonomy,finite theorem,601 base and 3601 lift cycles exact,not checked,repository-origin,TFT-specific exact certificate,original CAL.524 fixed regular geometry; not dynamical link holonomy
+TFT-GAUGE-001 Hubbard and transport symmetry,conditional finite theorem,exact tangent rank and geometry,not checked,repository-origin,TFT-specific synthesis,full Fock on-site linear fixed-link class; particle number only
+TFT-GAUGE-001 collective symmetry and normalized commutator bound,conditional finite theorem,exact modular minors and graph distances,not checked,repository-origin,TFT-specific synthesis,spin-2 product and additive generators; not ground response or refinement
+claim,analytical,numerical,lean,archive,novelty,scope
+Cellular identities,yes,not required,statement-specific,yes,known,finite complexes
+Spectral moment positivity,yes,not required,statement-specific,yes,known,positive measures
+TFT-VAR-001 variational nilpotency and cohomology,conditional theorem,exact integer/rational cases,not checked,repository-origin,known algebra/DEC,real positive quadratic benchmark not FM.22
+TFT-VAR-001 source solvability and prescribed-D factorization,conditional theorem,exact counterexamples,not checked,repository-origin,known linear algebra,fixed differential test not evaluated on microscopic source
+TFT-VAR-001 twisted loop defect and neutral count,finite theorem,24576 gauge and 24576 electric assignments,not checked,repository-origin,known finite algebra,isolated FM.09–10 pentagon not full graph
+TFT-VAR-001 static microscopic energy Hessian,analytic,exact illustrative Rayleigh quotient,not checked,repository-origin,known variational identity,FM.18/21 physical ground chart not field Hessian
+C36 finite gap,yes,recorded,sublemmas only,yes,not assessed,finite benchmark
+BRIDGE-013 decoupling,conditional,recorded,pending,yes,not assessed,source gap hypothesis
+COSMO-022 uniform gap,conditional application,exact coefficients,scalar implications only,yes,known theorem application,fixed regulator
+COSMO-023 residue,conditional,exact arithmetic,finite sum and scalar only,yes,not assessed,fixed regulator
+COSMO-024 metric source,yes,recorded,algebra only,yes,not assessed,external source
+COSMO-025 induced metric,leading order,recorded,arithmetic only,yes,not assessed,no gravitational pole
+COSMO-026 constraints,conditional,recorded,discrete algebra only,yes,not assessed,no continuum no-go
+COSMO-027 phase space,conditional,recorded,substatements only,yes,not assessed,no autonomous geometry
+COSMO-028 collective phase space,finite,recorded,substatements only,yes,not assessed,no GR identification
+PCV string and spin,benchmark,numerical,partial arithmetic,yes,known benchmark,no empirical validation
+SEL-001,yes,two rings previously reported,no,no,not assessed,complete spectrum only
+GRSM.B01,partial,model specific,no full equivalence,yes,not assessed,open common action
+GR and SM reconstruction,conditional,model specific,no full derivation,yes,known effective theories,physical emergence open
+TFT-SYNC-006 comparative registry,source-stated,229 tags and 620 routes verified,pending-check,yes,external reference,index and provenance only
+TFT-SYNC-006 gauge leakage and rank obstruction,conditional finite theorem,exact illustrative matrices,pending-check,yes,known algebra,original electronic gauge projector open
+TFT-SYNC-006 ADM signature obstruction,conditional finite theorem,exact symbolic signature,pending-check,yes,known algebra,unreduced ADM not physical quotient
+TFT-SYNC-006 minimal SM anomaly and hypercharge branches,conditional theorem,exact rational and symbolic,pending-check,yes,known or comparative,assumed representations and nonselection
+TFT-SYNC-006 electroweak Gram kernel,conditional theorem,exact symbolic,pending-check,yes,known algebra,assumed scalar vacuum; no physical identification
+TFT-SYNC-006 frozen one-loop RG separation,conditional theorem,exact rational and 45-digit rerun,pending-check,yes,reference benchmark,no UV completion claim
+TFT-SYNC-006 graph-only switches,archived degree sector,465 states and reversible connected graph,not checked,yes,reference reproduction,not electronic gauge transport
 TFT-GAUGE-001 finite algebra and Hubbard stabilizer,analytic restricted theorem,exact projector and leakage-rank checks,not checked,repository-origin,known algebra applied to canonical carrier,kinematic one-body operators; not full projected commutant
 TFT-GAUGE-001 original CAL.524 joint symmetry,analytic restricted theorem,3601 fundamental loops; orthogonal half-turn witnesses,not checked,repository-origin,scope-specific extension of BRIDGE-008,regular 600-cell; all link configurations; a nonzero; common phase only
 TFT-GAUGE-001 second-order orbit commutant,analytic restricted theorem,exact 16-dimensional spin character projectors,not checked,repository-origin,scope-specific application,additive one-orbit operators; no interacting spectrum or continuum claim

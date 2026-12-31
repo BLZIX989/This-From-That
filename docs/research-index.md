@@ -166,6 +166,9 @@ Exact duplicate loose files are represented once, except original experiment-loc
 
 [TFT-SYNC-006 comparative physics](comparative-physics/README.md) registers the supplied PHY, C, DYN-C and SM references, provides independent certificates and routes them to the existing GR–SM proof obligations. The original current frontier and canonical proof statuses remain unchanged.
 
+## Gauge reconstruction
+
+- [TFT-GAUGE-001 — Projectivity, quaternionic holonomy and continuous symmetry obstruction](gauge/TFT_GAUGE_001.md) — [equations](gauge/equation-register.csv), [exact certificate](../computational/gauge-001/README.md). The original regular 600-cell projectivity and spin holonomies agree exactly (S4 and binary octahedral on the base; V4 and Q8 on the lift). Classifies fixed-link local linear and collective product symmetries without assuming physical SM gauge emergence. GRSM.B11 remains OPEN and the controlling SEL-001/BRIDGE-014 frontier is unchanged.
 ## Microscopic gauge selection
 
 [TFT-GAUGE-001](gauge-001/README.md) reconciles the supplied projectivity proposals, proves a restricted Hubbard and full spin-holonomy symmetry obstruction, and resolves the four-spin multiplicity characters of the original second-order operator and constructs an exact but nonunique two-orbit neutral M3 corner. [Equation register](gauge-001/equation-register.csv) and [exact certificate](../computational/gauge-001/README.md). GRSM.B11 remains open.

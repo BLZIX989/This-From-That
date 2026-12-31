@@ -1,3 +1,10 @@
+# GAUGE-001 exact certificate
+
+Companion to [TFT-GAUGE-001](../../docs/gauge/TFT_GAUGE_001.md). Repository-origin code; no changes to archived computational files. Python 3.11 and SymPy 1.14.0 (already pinned by existing GR+SM CI). From repository root:
+
+    python computational/gauge-001/certificate.py --check computational/gauge-001/results.json
+
+Without --check, prints deterministic JSON. Reuses the original BRIDGE-008 and Bridge 003 exact geometry modules and compares the independently regenerated witness file in memory. Checks all 3601 flag-cover fundamental loops, all 601 base fundamental loops and multiplication consistency, using Z[phi] quaternion operations and exact proportionality; counts based loop classes in one deterministic tree. Verifies the kinematic S4 representation and projective cocycle, exact Hubbard leakage rank, and modular minors for five small collective symmetry tests. The rational rank upper bounds follow from the analytic theorem. No full many-body spectrum, Lean kernel proof, continuum or physical fit is claimed.
 # GAUGE-001 exact reproduction
 
 Run `python computational/gauge-001/certificate.py --check computational/gauge-001/results.json` from the repository root with Python 3.11 or later and SymPy 1.14.0. The only imported repository dependencies are the archived Bridge 003 `geometry_base.py`, `twisted_certificate.py`, and Bridge 007 `source_selection_certificate.py`. The result is deterministic. It uses exact integer, rational and golden-ratio-ring arithmetic. It checks the supplied local algebra, stabilizer leakage rank, spin multiplicity character decomposition, paired neutral matrix units and the full regular-600-cell fundamental-cycle set. All these are finite tests; the proof is stated in [the research checkpoint](../../docs/gauge-001/README.md). It neither diagonalizes the full Fock space nor proves continuum gauge emergence. The two input reports proposed the GAU numbering; the new scoped additions are registered in `docs/gauge-001/equation-register.csv`.
