@@ -1,0 +1,4 @@
+path,source_archive,archive_member,sha256
+computational/gauge-003c-moments/README.md,repository-root,computational/gauge-003c-moments/README.md,92ac16865d92ab84e9db7330eea6c1ef675ffdf1f48061f1dca8184302589dd6
+computational/gauge-003c-moments/certificate.py,repository-root,computational/gauge-003c-moments/certificate.py,3988a2268baba88b08307fa5fbf333989906c4588a1385da9e14f055dbb9a779
+computational/gauge-003c-moments/results.json,repository-root,computational/gauge-003c-moments/results.json,0ca6a2d5ff9ef2e8e6b9ce13982884d2399c085e76d4c8f5c50445a15493714f

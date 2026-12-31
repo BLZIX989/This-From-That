@@ -1,0 +1,15 @@
+id,subject,verification,scope,canonical_anchors
+G3CM.001,normalized pair spectral traces,analytic definition,equal spin-only dimension,FM.34;G3B PR27 and PR28
+G3CM.002,connected cut multiplicity theorem,analytic,first possible order twice defect distance,FM.34
+G3CM.003,exact shortest-path multiset classification,exact geometry and analytic,4 doubled paths and 6 cycles,CAL.524
+G3CM.004,simple cycle coefficient,exact Zphi holonomy and trace,8192/9,GAH
+G3CM.005,doubled path spin contraction,analytic and exact matrices,alternation mask spin trace,FM.34
+G3CM.006,connected doubled path cumulant,exact words and partition sum,1984/8505,FM.34
+G3CM.007,first exact pair class spectral distinction,analytic and rational,order ten trace difference 9911582720/3,G3B PR27 and PR28
+G3CM.008,spin lowering probe isometry,exact 9x5 CG map,first and second pullbacks,GAU.026–029
+G3CM.009,gauge neutral positive response,analytic,sum rule one per color and strict creation edge,PR27 G3B.007
+G3CM.010,first creation moment,analytic,local exchange response for nonadjacent pair,FM.34
+G3CM.011,equal class averaged response centroid,analytic exact arithmetic,6J to 18J,PR28 star bounds
+G3CM.012,second response moment correlation test,analytic,unknown actual vacuum correlator,FM.34
+G3CM.013,excitation edge selection obligations,scope,relative extremal separation remains open,GRSM.B11
+G3CM.014,conditional fourth order projection obligations,scope,4800 connected supports after spectral projector,GAU3

@@ -44,24 +44,51 @@
       [
         "0",
         "-sqrt(10)/5",
+  "bounds": {
+    "all_spin_two_energy_interval": [
+      -61200,
+      -39600
+    ],
+    "energy_norm_B": 43200,
+    "energy_width_W": 86400,
+    "one_pair_per_location_character_dimension": "9*5^3598",
+    "pair_positions_checked": 9000,
+    "physical_all_spin_two_dimension": "5^3600",
+    "propagation_C": 259201,
+    "same_tetrahedron_spin_one_pair_interval": [
+      -61183,
+      -39594
+    ],
+    "single_spin_one_energy_lower": "-122383/2",
+    "single_spin_zero_energy_lower": -61183,
+    "strict_sector_gap_lower_bound": {
+      "denominator_base": 537481267208,
+      "denominator_exponent": 65536,
+      "numerator": 28800
+    }
+  },
+  "channel": {
+    "isometry_columns": [
+      [
+        "0",
+        "0",
+        "sqrt(15)/5",
+        "0",
+        "-sqrt(30)/10",
+        "0",
+        "sqrt(10)/10",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
         "0"
       ],
       [
         "0",
         "0",
-        "sqrt(10)/10"
-      ],
-      [
-        "0",
-        "sqrt(30)/10",
-        "0"
-      ],
-      [
-        "0",
-        "0",
-        "-sqrt(30)/10"
-      ],
-      [
         "0",
         "0",
         "0"
@@ -183,4 +210,212 @@
     "small_hopping_pair_atomic_weight_bound_coefficient": "2920004809228214599680000000",
     "weight_bound_at_a_1e_minus_14": "139236679517184/476837158203125"
   }
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(10)/10",
+        "0",
+        "-sqrt(30)/10",
+        "0",
+        "sqrt(15)/5",
+        "0",
+        "0"
+      ]
+    ],
+    "isometry_shape": [
+      15,
+      3
+    ],
+    "normalized_spin2_trace_gram": 2,
+    "spin1_to_spin2_amplification": "3/2"
+  },
+  "geometry": {
+    "bipartition": [
+      1800,
+      1800
+    ],
+    "diameter": 16,
+    "eccentricity_counts": {
+      "16": 3600
+    },
+    "edges": 7200,
+    "nodes": 3600,
+    "perfect_matching_edges": 1800,
+    "root_distance_histogram": {
+      "0": 1,
+      "1": 4,
+      "2": 12,
+      "3": 36,
+      "4": 108,
+      "5": 215,
+      "6": 364,
+      "7": 460,
+      "8": 466,
+      "9": 458,
+      "10": 426,
+      "11": 384,
+      "12": 312,
+      "13": 216,
+      "14": 108,
+      "15": 27,
+      "16": 3
+    },
+    "triangles": 0
+  },
+  "neutral_multiplicity": {
+    "0": 1,
+    "1": 0,
+    "2": 3,
+    "3": 6,
+    "4": 21,
+    "5": 60,
+    "6": 183
+  },
+  "one_pair_spin_spectrum_equivalence": {
+    "orientation_preserving_geometric_generators": 6,
+    "pair_position_orbits": [
+      {
+        "positions": 5400,
+        "representative": [
+          0,
+          1
+        ],
+        "type": "relative_transposition"
+      },
+      {
+        "positions": 3600,
+        "representative": [
+          0,
+          3
+        ],
+        "type": "relative_three_cycle"
+      }
+    ],
+    "right_deck_maps": 6
+  },
+  "prior_spectral_crosscheck": {
+    "dimensions": 27000,
+    "identical_full_characteristic_factors": 38
+  },
+  "scope": "analytic finite spin-sector ordering; exact geometry and representation checks; illustrative twisted square is not the full-cover spectrum",
+  "star_representation_cases": 243,
+  "twisted_square_benchmarks": [
+    {
+      "dim": 625,
+      "ground_energy_interval": [
+        "-3067181/166266",
+        "-3171409/171916"
+      ],
+      "ground_multiplicity": 1,
+      "spins": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "twice_energy_minimal_factor": [
+        1,
+        72,
+        768,
+        -45360,
+        -973520,
+        4098368,
+        195199744,
+        527580160,
+        -8744067072,
+        -35172384768,
+        2944401408
+      ]
+    },
+    {
+      "dim": 375,
+      "ground_energy_interval": [
+        "-2528807/178706",
+        "-1770813/125140"
+      ],
+      "ground_multiplicity": 2,
+      "spins": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "twice_energy_minimal_factor": [
+        1,
+        108,
+        3796,
+        5920,
+        -2794704,
+        -55912640,
+        353276480,
+        23011478528,
+        147809890560,
+        -3510516304896,
+        -51655014114304,
+        139110180200448,
+        6493144861511680,
+        19474926101118976,
+        -388815943611400192,
+        -2577943692716277760,
+        10267209436354969600,
+        126221406982658588672,
+        -19889004824529731584,
+        -3088818086541753581568,
+        -4752780545354662674432,
+        38696310648784942006272,
+        97833074000481969242112,
+        -223222017129587631194112,
+        -747554937836075684462592,
+        355981439748008375746560,
+        1931775456451643691761664,
+        719107188388315577450496,
+        -89048637422651452686336
+      ]
+    },
+    {
+      "dim": 125,
+      "ground_energy_interval": [
+        "-10",
+        "-10"
+      ],
+      "ground_multiplicity": 5,
+      "spins": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "twice_energy_minimal_factor": [
+        1,
+        20
+      ]
+    },
+    {
+      "dim": 225,
+      "ground_energy_interval": [
+        "-455833/47566",
+        "-1881521/196336"
+      ],
+      "ground_multiplicity": 2,
+      "spins": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "twice_energy_minimal_factor": [
+        1,
+        18,
+        -220,
+        -3752,
+        10848,
+        200832,
+        30208,
+        -1695744
+      ]
+    }
+  ]
 }
