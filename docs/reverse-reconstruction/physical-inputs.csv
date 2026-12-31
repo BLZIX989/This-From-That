@@ -1,0 +1,21 @@
+identifier,quantity,classification,reference value or structure,units or convention,uncertainty or scope,provenance and next action
+REV.IN.01,speed of light,SI definition,299792458,m/s,exact numerical SI value; not microscopic proof of universal cone,CODATA 2022 table XXXII; sector comparison still required
+REV.IN.02,Planck constant,SI definition,6.62607015e-34,J s,exact,CODATA 2022 table XXXII
+REV.IN.03,elementary charge,SI definition,1.602176634e-19,C,exact; dimensionless electromagnetic coupling still measured,CODATA 2022 table XXXII
+REV.IN.04,Boltzmann constant,SI definition,1.380649e-23,J/K,exact,CODATA 2022 table XXXII
+REV.IN.05,Newton gravitational constant,empirically calibrated,6.67430e-11,m^3 kg^-1 s^-2,standard uncertainty 0.00015e-11,CODATA 2022; do not fit as proof of derived gravity
+REV.IN.06,inverse fine-structure constant,empirically calibrated,137.035999177,dimensionless low energy,standard uncertainty 0.000000021,CODATA 2022; not the high-scale running coupling
+REV.IN.07,reduced Planck mass,derived from calibrated inputs,(8 pi G)^(-1/2),natural units,depends on G and unit convention,Einstein-Hilbert normalization; not independent microscopic determination
+REV.IN.08,spacetime and common causal cone,physical postulate and experimentally constrained reference structure,locally Lorentzian 3+1,signature -+++; c=1,not derivable from positivity alone,REV.07-08; microscopic universal metric open
+REV.IN.09,SM gauge algebra,empirically successful model structure,su(3)+su(2)+u(1),hypercharge convention to be fixed,does not determine global quotient,PDG 2024 electroweak review; global form and representations next phase
+REV.IN.10,chiral family representations and multiplicity,empirically constrained model structure,quarks and leptons in three observed generations,SM representation conventions,anomaly freedom constrains but does not determine all matter content,PDG 2024; verify representation and anomaly register separately
+REV.IN.11,three gauge couplings,empirically calibrated,g1 g2 g3,normalization scheme and scale required,values deliberately deferred until common scheme and source selected,PDG 2024; freeze matching scale before quantitative work
+REV.IN.12,Higgs potential,empirically calibrated,mass and quartic parameters,renormalization scheme and scale required,independent inputs in SM; convention dependent,PDG 2024; distinguish Higgs pole mass from running parameters
+REV.IN.13,fermion Yukawa matrices,empirically calibrated,Yu Yd Ye,flavor basis and scheme required,masses and mixing jointly constrain them,PDG 2024; do not count fitted masses twice
+REV.IN.14,neutrino masses and mixing,empirically constrained extension inputs,mass splittings and mixing; absolute masses not fully determined,model and parameterization required,minimal renormalizable SM has massless neutrinos,extend only after explicit representation choice
+REV.IN.15,strong CP angle,independent allowed parameter,theta_QCD,dimensionless modulo 2 pi,experimental upper bound not a derived exact zero,source and bound to be registered in QCD phase
+REV.IN.16,cosmological constant,empirically constrained gravitational parameter,Lambda,curvature units; cosmology model required,not determined by Einstein equations,rev reference flat vacuum assumes effective Lambda zero locally for linearization
+REV.IN.17,Einstein equation,conditional mathematical consequence,G_mu_nu+Lambda g_mu_nu=8 pi G T_mu_nu,natural units,conditional on Einstein-Hilbert plus matter variation,derive complete nonlinear variation separately
+REV.IN.18,gauge Ward identities and Bianchi identity,mathematical consequence of reference actions,P1 k=0; P2 gauge directions zero,linear flat-background symbols,not proof of microscopic symmetry,REV.01-02
+REV.IN.19,reference polarizations and kinetic normalizations,conditional mathematical consequence,2 Maxwell and 2 Einstein; massless Dirac kernel dim 2 complex,source and field normalizations fixed,does not predict microscopic particles,REV.03-07
+REV.IN.20,thermal ensemble inputs,physical preparation and calibrated quantities,temperature chemical potentials and volume,ensemble and units required,not a microscopic law selection,thermal response and continuum work deferred

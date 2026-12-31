@@ -19,6 +19,7 @@
 | [Canonical equations and research specification](docs/canonical-equations.md) | Complete original equation reference, FM.01–FM.36, B.1–B.43, dependencies and open problems |
 | [BRIDGE-009–013 continuation](manuscripts/bridges/TFT_BRIDGE_009_013_Continuation.pdf) | Reconciled twisted spin-two numerical benchmarks and conditional source-decoupling theorem |
 | [Proof manuscript index](docs/research-index.md) | Curated analytical proofs, formal statements, exact certificates, and their original archives |
+| [REV-001 — established physics and reverse reconstruction](docs/reverse-reconstruction/README.md) | Reference gauge quotients, physical inputs, spectral meeting point and open microscopic tests |
 | [GR + SM constructive bridge map](docs/gr-sm/README.md) | 26 proof obligations, complete register routing, conditional field equations and exact identities |
 | [Proof lineage and open obligations](docs/proof-lineage.md) | Evidence hierarchy, corrections, conditional results, and the next research target |
 | [Integrated proof collection](manuscripts/formal-foundations/TFT_Integrated_Proof_Collection.pdf) | Corrected C00–C22 proof campaign with stated hypotheses |

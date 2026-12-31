@@ -1,0 +1,10 @@
+identifier,claim,analytical status,exact certificate,Lean declarations,physical status
+REV.01,Maxwell variation and Ward,derived conditional,Maxwell action variation and Ward and gauge kernel,,reference only
+REV.02,Einstein variation and Ward,derived conditional,Fierz-Pauli variation and Ward and gauge kernel,,reference only
+REV.03,unique Fourier gauge slices,derived conditional,Maxwell and Einstein gauge slice,TFT.Rev001.maxwell_gauge_slice;TFT.Rev001.einstein_gauge_slice_diagonal;TFT.Rev001.einstein_gauge_slice_offdiag,reference only; Lean pending compiler
+REV.04,Maxwell kernel quotient,derived conditional,axial equations and minor and null ranks,TFT.Rev001.maxwell_axial;TFT.Rev001.off_cone_zero;TFT.Rev001.null_cone_free,reference only; Lean pending compiler
+REV.05,Einstein TT kernel quotient,derived conditional,axial equations and minor and null ranks,TFT.Rev001.einstein_axial;TFT.Rev001.off_cone_zero;TFT.Rev001.null_cone_free,reference only; Lean pending compiler
+REV.06,scalar and Dirac characteristic cone,derived conditional,Clifford and Dirac square and null ranks,,reference only
+REV.07,normalized inertia and residue,derived conditional,TT Hessian and normalized light cone,TFT.Rev001.normalization,reference only; Lean pending compiler
+REV.08,positive unequal-speed counterexample,derived counterexample,unequal speed witness,TFT.Rev001.unequal_positive_speeds,no microscopic common metric theorem; Lean pending compiler
+REV.09,positive inverse spectral response,derived conditional,positive spectral inverse slope,TFT.Rev001.positive_inverse_slope,abstract scalar proof obligation; full matrix analytic formalization open

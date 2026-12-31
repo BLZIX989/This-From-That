@@ -1,0 +1,46 @@
+{
+  "assertions": 24,
+  "axial_null_physical_dimensions": {
+    "Dirac": 2,
+    "Einstein": 2,
+    "Maxwell": 2
+  },
+  "checkpoint": "TFT-REV-001",
+  "checks": {
+    "REV.01 Maxwell Ward": true,
+    "REV.01 Maxwell action variation": true,
+    "REV.01 Maxwell gauge kernel": true,
+    "REV.02 Einstein Ward": true,
+    "REV.02 Einstein gauge kernel": true,
+    "REV.02 Fierz-Pauli variation": true,
+    "REV.03 Einstein gauge slice": true,
+    "REV.03 Maxwell gauge slice": true,
+    "REV.04 Maxwell axial equations": true,
+    "REV.04 Maxwell null rank -1": true,
+    "REV.04 Maxwell null rank 1": true,
+    "REV.04 Maxwell off-shell minor": true,
+    "REV.05 Einstein axial equations": true,
+    "REV.05 Einstein null rank -1": true,
+    "REV.05 Einstein null rank 1": true,
+    "REV.05 Einstein off-shell minor": true,
+    "REV.06 Clifford relation": true,
+    "REV.06 Dirac null rank -1": true,
+    "REV.06 Dirac null rank 1": true,
+    "REV.06 Dirac symbol square": true,
+    "REV.07 TT kinetic Hessian": true,
+    "REV.07 normalized light cone": true,
+    "REV.08 unequal speed witness": true,
+    "REV.09 positive spectral inverse slope": true
+  },
+  "scalar_response_example": {
+    "S0": "3",
+    "S1": "9/4",
+    "inverse_slope": "1/4"
+  },
+  "scope": "exact reference theory only; no TFT continuum or physical identification",
+  "sympy": "1.14.0",
+  "unequal_speed_squared": [
+    "1",
+    "4"
+  ]
+}
