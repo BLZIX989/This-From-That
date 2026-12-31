@@ -1,53 +1,599 @@
+
 # This From That
 
-**Unity without degeneracy — a finite mathematical research program for the emergence of physical law.**
+**Unity Without Degeneracy — A Mathematical Research Program for the Emergence, Reconstruction and Governance of Physical Law**
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 31, 2026 · **Status:** Active research · **Current frontier:** TFT-UG-001 / TFT-REV-003–004 — reverse-first invariant governance from established GR + SM, meeting original LSR–RTR spectral responses; SEL-001 / BRIDGE-014 and GAUGE-003C remain forward dependencies. See the [current frontier](docs/current-frontier.md).
+**Author:** Keith Blaze  
+**Last research checkpoint:** December 31, 2026  
+**Status:** Active mathematical and computational research  
+**Current frontier:** TFT-UG-001 / TFT-REV — Phase I: coupled gravitational, Yang–Mills and chiral fermionic constraint reconstruction  
+**Research direction:** Reverse first, meet in the middle  
+**Latest research branch:** [Draft pull request #38](https://github.com/BLZIX989/This-From-That/pull/38)
 
-*This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
+## Overview
+
+*This From That* (TFT) is an independent mathematical physics research program investigating how geometry, matter, gauge symmetry, quantum dynamics and effective physical laws can arise from an explicitly specified microscopic relational architecture.
+
+The program combines analytical derivation, exact computational certificates, numerical spectral analysis, formal verification in Lean 4 and controlled investigations of the relationship between discrete mathematical systems and continuum physics.
+
+Its central objective is not to assume that every physical interaction must collapse into a single symmetry, coupling constant or fundamental equation. Instead, it investigates whether distinct physical structures can arise through shared mathematical governance while retaining the differences required by their dynamics.
 
 ```math
-\boxed{\text{Unification}\neq\text{Uniformity}}
+\boxed{
+\text{Unification}\neq\text{Uniformity}
+}
 ```
 
-## Start here
+This principle is designated **Unity Without Degeneracy**.
 
-| Resource | What it contains |
+The research distinguishes mathematical consistency, microscopic derivation, effective physical correspondence, dynamical selection and empirical validation. A result established at one level is not automatically promoted to another.
+
+## Current Research Direction
+
+### Reverse First — Meet in the Middle
+
+The research program has entered a bidirectional reconstruction phase.
+
+Earlier investigations proceeded primarily from finite microscopic configurations toward candidate effective gauge, matter and gravitational structures. These investigations established exact finite mathematical relationships, conditional spectral bounds, selection mechanisms and significant obstructions to premature physical identification.
+
+The present strategy preserves that forward research while independently reconstructing the established mathematical architecture of general relativity and the Standard Model.
+
+The two directions are developed separately before their correspondence is tested.
+
+```math
+\boxed{
+\begin{gathered}
+\underbrace{
+\text{Original microscopic relational architecture}
+}_{\text{Forward reconstruction}}
+\\[6pt]
+\Downarrow
+\\[6pt]
+\text{Connected spectral responses}
+\\[6pt]
+\Updownarrow
+\\[6pt]
+\text{Invariant correspondence and matching conditions}
+\\[6pt]
+\Updownarrow
+\\[6pt]
+\text{Established physical response requirements}
+\\[6pt]
+\Uparrow
+\\[6pt]
+\underbrace{
+\text{General relativity and the Standard Model}
+}_{\text{Reverse reconstruction}}
+\end{gathered}
+}
+```
+
+The meeting point is defined through independently derived mathematical requirements, including gauge constraints, Ward identities, spectral positivity, principal symbols, matter representations, gravitational response, anomaly cancellation and continuum scaling.
+
+The objective is to determine whether the original microscopic architecture satisfies these requirements without inserting the desired physical conclusions into its defining equations.
+
+See [TFT-UG-001 — Invariant Governance](docs/invariant-governance/README.md), the [current research frontier](docs/current-frontier.md) and the [GR–SM constructive bridge map](docs/gr-sm/README.md).
+
+## Latest Research Progress — December 31, 2026
+
+### TFT-REV — Established Physics Reconstruction
+
+The reverse-reconstruction program has progressed from foundational functional and geometric identities through electroweak symmetry breaking, flavor structure, nonlinear general relativity, canonical gravitational constraints, coupled Einstein–Yang–Mills dynamics and the introduction of tetrads and chiral fermionic matter.
+
+The latest investigation is preserved in [draft pull request #38](https://github.com/BLZIX989/This-From-That/pull/38), stacked on the preceding Einstein–Yang–Mills research branch.
+
+The cumulative research evidence currently consists of:
+
+| Research measure | Recorded progress |
+| --- | ---: |
+| Canonical mathematical result identifiers | 49 |
+| Provisional supplementary identifiers | 17 |
+| Total recorded result identifiers | 66 |
+| Passing exact computational checks | 614 |
+| Kernel-verified Lean 4 declarations | 123 |
+| Cumulative reverse-reconstruction manuscript | 46 pages |
+| SHA-256 artifact records in latest evidence ledger | 88 |
+| New exact checks in the chiral investigation | 279 |
+| New kernel-verified declarations in the chiral investigation | 15 |
+| Changed files verified by readback in PR #38 | 20 |
+
+These figures describe distinct categories of research evidence. They do not represent independent physical laws, completed roadmap obligations, percentages of physical unification or a completed theory of quantum gravity.
+
+The reverse-reconstruction program remains in Phase I. No new Grand Unified Theory Convergence Index milestone is asserted.
+
+### Cumulative Reverse-Reconstruction Manuscript
+
+The latest 46-page working proof manuscript consolidates the canonical REV.01–49 results and the supplementary ADM, Yang–Mills and chiral fermionic investigations.
+
+All resources in this subsection are pinned to research commit `5605678fb7a242a76540ba5d4373a8926a55d201`, rather than being presented as files already merged into the main branch.
+
+| Research artifact | Resource |
 | --- | --- |
-| [REV.01–40 running proof manuscript](manuscripts/reverse-reconstruction/TFT_REV_001_004_Working_Proofs.pdf) | Cumulative formatted reference derivations, source and SHA-256 evidence ledger |
-| [REV-003 — electroweak breaking and flavor](docs/reverse-reconstruction/electroweak-flavor.md) | Classical/tree mass, vacuum, Higgs vertices and flavor nonselection |
-| [REV-004 — nonlinear GR and ADM constraints](docs/reverse-reconstruction/nonlinear-gravity.md) | Metric variation, GHY, ADM Hamiltonian and classical vacuum bracket |
-| [REV-002 — full chiral and stress vertices](docs/reverse-reconstruction/chiral-stress-vertices.md) | Conditional hypercharge reconstruction, central kernel, chiral and stress insertions, 45 exact checks and 18 verified Lean declarations |
-| [Established physics reconstruction](docs/reverse-reconstruction/README.md) | REV-001–002 reference derivations, physical input/proof registers, dependency roadmap, spectral and higher-response matching gates |
-| [New reverse-first baseline: TFT-UG-001](docs/invariant-governance/README.md) | Four levels of invariant governance, reverse GR + SM benchmarks, explicit spectral meeting point, Lean and migration registers |
-| [Universal Metric Correspondence](manuscripts/gravity-cosmology/TFT_Universal_Metric_Correspondence.pdf) | Relative common-cone matching theorem and obstruction; conditional |
+| Cumulative proof manuscript | [Read PDF](https://github.com/BLZIX989/This-From-That/blob/5605678fb7a242a76540ba5d4373a8926a55d201/manuscripts/reverse-reconstruction/TFT_REV_001_049_P1_ADM_YM_CH_Working_Proofs.pdf) |
+| Editable manuscript | [LaTeX source](https://github.com/BLZIX989/This-From-That/blob/5605678fb7a242a76540ba5d4373a8926a55d201/manuscripts/reverse-reconstruction/TFT_REV_001_049_P1_ADM_YM_CH_Working_Proofs.tex) |
+| Analytical derivations | [Chiral tetrad and ADM reconstruction](https://github.com/BLZIX989/This-From-That/blob/5605678fb7a242a76540ba5d4373a8926a55d201/docs/reverse-reconstruction/chiral-tetrad-adm.md) |
+| Formal verification | [Lean 4 source](https://github.com/BLZIX989/This-From-That/blob/5605678fb7a242a76540ba5d4373a8926a55d201/formal/lean-4.19/rev-p1-chiral/ChiralConstraints.lean) |
+| Actual kernel-check output | [Compiler log](https://github.com/BLZIX989/This-From-That/blob/5605678fb7a242a76540ba5d4373a8926a55d201/formal/logs/rev-p1-chiral-constraints.log) |
+| Exact computational results | [Computational certificate](https://github.com/BLZIX989/This-From-That/blob/5605678fb7a242a76540ba5d4373a8926a55d201/computational/rev-p1-chiral/results.json) |
+| Verification scope | [Verification report](https://github.com/BLZIX989/This-From-That/blob/5605678fb7a242a76540ba5d4373a8926a55d201/docs/reverse-reconstruction/verification-p1-chiral.md) |
+| Cryptographic provenance | [88-entry SHA-256 evidence ledger](https://github.com/BLZIX989/This-From-That/blob/5605678fb7a242a76540ba5d4373a8926a55d201/docs/reverse-reconstruction/SHA256SUMS) |
+| Continuous integration | [GitHub Actions verification run](https://github.com/BLZIX989/This-From-That/actions/runs/52962228629) |
+
+## Phase I — Gravitational, Gauge and Matter Reconstruction
+
+### Functional and Geometric Foundations
+
+The canonical reverse-reconstruction sequence REV.01–49 develops the mathematical dependencies needed to reconstruct established physical reference theories.
+
+The investigations address functional variation, geometric identities, gauge and chiral representations, stress responses, electroweak symmetry breaking, flavor structure, nonlinear gravitational dynamics and canonical constraints.
+
+These reference derivations establish independently specified physical targets against which the microscopic architecture can subsequently be tested.
+
+The reconstruction of an established reference action is distinguished from the derivation of that action from the original microscopic system.
+
+### Einstein–Yang–Mills Reconstruction
+
+The gravitational reconstruction has been extended to coupled Yang–Mills matter, including internal gauge constraints, gauge-covariant spatial generators and gravitational backreaction.
+
+The preceding analytical investigation develops the coupled classical constraint relationships under explicitly specified regularity, canonical and support conditions.
+
+Its formal verification covers the stated local derivative and algebraic dependencies. It does not establish unrestricted global functional-Poisson closure.
+
+This investigation provides the bosonic foundation for the subsequent inclusion of fermionic matter.
+
+### P1-CH.01 — Tetrads and Spin Connections
+
+The relationship between the spacetime metric and a local orthonormal frame is reconstructed through
+
+```math
+\boxed{
+g_{\mu\nu}
+=
+\eta_{ab}e^a{}_\mu e^b{}_\nu
+}
+```
+
+The tetrad contains 16 components. Locally, for a nondegenerate tetrad, these correspond to 10 independent metric components and six Lorentz frame directions.
+
+With the specified Clifford and spin-connection conventions, the compatibility identity is
+
+```math
+\boxed{
+\partial_\mu\gamma^\nu
++
+\Gamma^\nu_{\mu\rho}\gamma^\rho
++
+[\Omega_\mu,\gamma^\nu]
+=
+0
+}
+```
+
+The computational certificate independently constructs the gravitational and spin connections on a nonflat coordinate chart and verifies their curvature correspondence.
+
+Lean verifies supporting local tetrad differentiation, Clifford algebra and commutator identities.
+
+The existence and choice of a global spin structure remain independent mathematical requirements.
+
+### P1-CH.02 — Chiral Matter Representations
+
+The left-handed and right-handed chiral projectors are
+
+```math
+P_L=\frac{1-\gamma_5}{2},
+\qquad
+P_R=\frac{1+\gamma_5}{2}.
+```
+
+Their algebra satisfies
+
+```math
+\boxed{
+\begin{aligned}
+P_L^2&=P_L,\\
+P_R^2&=P_R,\\
+P_LP_R&=0,\\
+P_L+P_R&=\mathbf 1.
+\end{aligned}
+}
+```
+
+The compatible covariant derivative preserves chirality, while Clifford multiplication exchanges the chiral subspaces.
+
+```math
+[D_\mu,P_L]=[D_\mu,P_R]=0,
+\qquad
+\gamma^\mu P_L=P_R\gamma^\mu.
+```
+
+This supplies a reference mathematical foundation for incorporating chiral matter into the gravitational reconstruction.
+
+An important structural consequence is that inequivalent chiral representations can share the same characteristic propagation cone.
+
+A common spacetime geometry therefore does not, by itself, eliminate or determine the distinctions between internal matter representations.
+
+This is a concrete example of Unity Without Degeneracy within the specified reference theory. It is not yet a microscopic derivation of the Standard Model representation content.
+
+### P1-CH.03 — Fermionic Canonical Constraints
+
+Unlike the preceding bosonic kinetic terms, the fermionic kinetic term has a first-order symplectic structure.
+
+Using Grassmann-valued fermionic half densities, the specified canonical chart gives
+
+```math
+\mathcal L_{\mathrm{vel}}
+=
+\frac{i}{2}
+\left(
+\bar\chi\dot\chi
++
+\chi\dot{\bar\chi}
+\right).
+```
+
+The primary constraints are
+
+```math
+\Phi=\pi-\frac{i}{2}\bar\chi,
+\qquad
+\bar\Phi=\bar\pi-\frac{i}{2}\chi.
+```
+
+The corresponding constraint matrix and its inverse are
+
+```math
+\boxed{
+\mathsf C=
+\begin{pmatrix}
+0&-i\\
+-i&0
+\end{pmatrix},
+\qquad
+\mathsf C^{-1}=
+\begin{pmatrix}
+0&i\\
+i&0
+\end{pmatrix}
+}
+```
+
+The invertibility of the constraint matrix establishes that these fermionic primary constraints are second class.
+
+The reduced graded Dirac bracket is
+
+```math
+\boxed{
+\{\chi_r(x),\bar\chi_s(y)\}_D
+=
+-i\delta_{rs}\delta(x-y)
+}
+```
+
+This establishes the local classical symplectic structure underlying the fermionic canonical anticommutation relations upon appropriate quantization.
+
+The complete coupled gravitational and fermionic symplectic reduction remains open.
+
+### P1-CH.04 — Charged Gauss Constraints
+
+The Yang–Mills Gauss generator is extended to include the fermionic charge obtained from the reference matter action.
+
+```math
+\boxed{
+G_{\mathrm{tot}}[\lambda]
+=
+\int_\Sigma
+\left(
+\langle\lambda,D_iE^i\rangle
++
+i\bar\chi T_\lambda\chi
+\right)d^3x
+}
+```
+
+Under the specified split canonical structure and support conditions, the charged Gauss generators satisfy
+
+```math
+\boxed{
+\{
+G_{\mathrm{tot}}[\lambda],
+G_{\mathrm{tot}}[\mu]
+\}_D
+=
+G_{\mathrm{tot}}[[\lambda,\mu]]
+}
+```
+
+The spatial Lorentz rotation moment map also commutes with the internal gauge generator in the specified chart.
+
+```math
+\boxed{
+\{J[\theta],G_{\mathrm{tot}}[\lambda]\}_D=0
+}
+```
+
+Independent exterior-algebra computational checks verify the relevant relationships using anticommuting fermionic variables.
+
+These are conditional canonical relationships, not a proof of unrestricted global gravitational and gauge constraint closure.
+
+### P1-CH.05 — Gravitational Backreaction and Torsion
+
+The chiral fermionic investigation establishes an important distinction between torsion-free metric-compatible gravity coupled to fermions and an independently varied Lorentz connection.
+
+For the specified reference fermionic action, independent variation of the Lorentz connection produces the spin-current contribution
+
+```math
+\boxed{
+\delta_\omega S_f
+=
+-\frac{i}{16}
+\int_M
+e\,\delta\omega_{\mu ab}
+\bar\psi
+\left\{
+\gamma^\mu,
+[\gamma^a,\gamma^b]
+\right\}
+\psi\,d^4x
+}
+```
+
+The exact computational certificate establishes that this source is not identically zero.
+
+Consequently, imposing a torsion-free connection before variation is not generally equivalent to independently varying the connection in the presence of spinning matter.
+
+```math
+\boxed{
+\text{Torsion-free variation}
+\not\equiv
+\text{Independent-connection variation}
+}
+```
+
+Recovering a spacetime metric or a common characteristic cone would therefore be insufficient to establish which gravitational coupling to fermionic matter emerges from the microscopic dynamics.
+
+The connection, spin current, gravitational response and treatment of torsion require independent physical identification.
+
+### P1-CH.06 — Coupled Constraint Closure
+
+**Status: Open proof obligation.**
+
+The next investigation concerns the complete gravitational and fermionic symplectic reduction and the coupled normal-deformation constraint.
+
+The reference action is
+
+```math
+\boxed{
+S_{\mathrm{ref}}
+=
+\underbrace{S_{\mathrm{grav}}[e,\omega]}_{\text{Gravitational sector}}
++
+\underbrace{S_{\mathrm{YM}}[e,A]}_{\text{Gauge sector}}
++
+\underbrace{S_{\mathrm{chiral}}[e,\omega,A,\psi]}_{\text{Chiral matter sector}}
+}
+```
+
+The complete primary and secondary constraints must be obtained from the selected variational formulation, classified and consistently reduced.
+
+The resulting graded constraint algebra must account for internal gauge transformations, local Lorentz transformations, spatial diffeomorphisms and normal deformations.
+
+The principal unresolved dependencies include the gravitational symplectic structure, spin-connection contributions to canonical momenta, boost constraints, independent-connection torsion equations and field-dependent deformation generators.
+
+Global spin bundles, general boundary charges and quantum chiral anomalies remain independent open requirements.
+
+The provisional identifier P1-CH.06 records this closure gate. It is not counted as a completed physical derivation.
+
+## Unity Without Degeneracy
+
+The central research hypothesis is that physical unification need not require the elimination of every distinction between physical sectors.
+
+The mathematical investigations increasingly distinguish common governing structures from the particular physical outcomes permitted by those structures.
+
+Within the specified reference and finite-model investigations, shared propagation geometry can coexist with inequivalent internal representations. Common microscopic interactions can produce distinct spectral sectors. Positive spectral measures can constrain response without uniquely determining their spectra. Gauge covariance can restrict admissible dynamics without uniquely selecting a physical gauge group.
+
+These observations motivate a relational interpretation of unification.
+
+```math
+\boxed{
+\begin{gathered}
+\text{Shared mathematical governance}
+\\[4pt]
++
+\\[4pt]
+\text{Distinct admissible physical sectors}
+\\[4pt]
+\Downarrow
+\\[4pt]
+\text{Unity Without Degeneracy}
+\end{gathered}
+}
+```
+
+The research program investigates which distinctions are mathematically necessary, which are dynamically selected and which remain independent empirical inputs.
+
+It does not assume that the observed separation of physical interactions has already been derived, that conventional grand unification has been disproved or that a unique alternative microscopic theory has been established.
+
+## The Microscopic–Physical Meeting Point
+
+The forward and reverse investigations are intended to meet through independently defined physical response requirements.
+
+The original finite microscopic specification is
+
+```math
+\mathfrak M_h
+=
+(
+\mathcal C_h,
+\mathcal H_{\mathrm{kin},h},
+\mathcal U_h,
+\mathcal A_h,
+H_h,
+\rho_h
+).
+```
+
+Its physical observables and connected spectral responses provide candidate effective dynamical coefficients.
+
+For a normalized Hermitian source with an appropriate connected positive spectral measure, the Euclidean response takes the form
+
+```math
+\chi_Q(i\xi)
+=
+2\int_0^\infty
+\frac{E}{E^2+\hbar^2\xi^2}
+\,d\mu_Q(E).
+```
+
+The corresponding inverse spectral moments are
+
+```math
+m_j(Q)
+=
+\int_0^\infty E^{-j}\,d\mu_Q(E),
+```
+
+when these moments exist.
+
+Positivity supplies exact inequalities, stability conditions and restrictions on admissible effective responses. It does not independently determine the physical normalization, representation content or microscopic action.
+
+The common propagation geometry target is
+
+```math
+\boxed{
+I_s^{-1/2}
+C_s^{ij}
+I_s^{-1/2}
+\longrightarrow
+c_*^2g^{ij}\mathbf 1_s
+\qquad
+\forall s
+}
+```
+
+Here the positive temporal response matrix and spatial restoring response are compared on the appropriate physical sector.
+
+This expression is a matching target, not an established universal convergence theorem.
+
+The remaining task is to derive the required response matrices from the original microscopic dynamics and establish their convergence, normalization and correspondence with independently reconstructed physical observables.
+
+## Research Evidence and Verification
+
+The repository distinguishes analytical theorems, exact computational certificates, numerical diagnostics, kernel-verified formal statements, conditional effective models and unresolved physical hypotheses.
+
+The latest chiral investigation adds 279 passing exact computational checks and 15 kernel-verified Lean declarations.
+
+The new Lean declarations passed two scoped verification replays. Three nonfatal tactic-linter warnings remain documented in the compiler output. The recorded axiom dependencies were restricted to permitted foundational axioms.
+
+The cumulative reverse-reconstruction manuscript contains 46 pages of working proofs. Its evidence ledger contains 88 SHA-256 artifact records.
+
+All 20 changed files in the latest research pull request were verified by readback against their uploaded contents.
+
+These verification results establish the recorded mathematical and computational dependencies within their respective scopes. They do not establish the unrestricted global functional graded constraint algebra, the quantum consistency of the complete coupled theory or the physical emergence of the Standard Model and general relativity.
+
+The final-head continuous-integration status is tracked separately through GitHub Actions.
+
+## Research Roadmap
+
+The research now proceeds through a bidirectional architecture in which the original microscopic program and the established-physics reconstruction remain independently testable.
+
+| Research phase | Objective | Current status |
+| --- | --- | --- |
+| Finite mathematical foundations | Establish exact relational, algebraic and spectral identities | Established within specified models |
+| Phase I — Reference reconstruction | Reconstruct classical gravitational, gauge and matter actions and constraints | Active; coupled fermionic closure open |
+| Quantum consistency | Establish quantization, physical state spaces, Ward identities and anomaly requirements | Open as an integrated reconstruction |
+| Microscopic correspondence | Derive the reference structures from the original relational architecture | Partial and conditional |
+| Dynamical selection | Determine physical geometry, gauge sectors and matter representations without inserting desired outcomes | Partial; selection and nonselection results recorded |
+| Continuum validation | Establish controlled refinement, locality, relativistic propagation and surviving spectral residues | Open |
+| Parameter determination | Derive independently normalized physical masses, couplings and response coefficients | Open |
+| Predictive validation | Produce distinctive quantitative predictions and compare them with independent observations | Open |
+
+These phases describe research objectives and dependencies. They are not newly awarded convergence milestones or replacements for the canonical proof registers.
+
+## Grand Unified Theory Convergence Index
+
+The project retains GUT-GCI-001 as its permanent research evaluation standard.
+
+Progress is assessed through structural emergence, variational integration, parameter determination, quantum consistency and predictive power.
+
+| Milestone | Current assessment |
+| --- | --- |
+| GCI-0 — Structural compatibility | Established within specified finite models |
+| GCI-1 — Variational integration | Conditional |
+| GCI-2 — Microscopic emergence | Partial |
+| GCI-3 — Structural selection | Partial; exact selection and nonselection results in specified sectors |
+| GCI-4 — Quantitative unification | Open |
+| GCI-5 — Predictive unification | Open |
+
+The expansion of the reverse-reconstruction program strengthens the mathematical reference architecture and clarifies the requirements for microscopic correspondence.
+
+It does not independently establish a new GCI milestone.
+
+No percentage of complete physical unification is asserted from equation counts, computational checks, manuscript length or formal declaration counts.
+
+## Start Here
+
+### Latest Active Research
+
+| Resource | Description |
+| --- | --- |
+| [Draft PR #38](https://github.com/BLZIX989/This-From-That/pull/38) | Tetrads, spin connections, chiral fermions and canonical reduction |
+| [Latest cumulative proof manuscript](https://github.com/BLZIX989/This-From-That/blob/5605678fb7a242a76540ba5d4373a8926a55d201/manuscripts/reverse-reconstruction/TFT_REV_001_049_P1_ADM_YM_CH_Working_Proofs.pdf) | REV.01–49 and provisional Phase I supplements |
+| [Preceding Einstein–Yang–Mills research](https://github.com/BLZIX989/This-From-That/pull/37) | Coupled gravitational and gauge constraint reconstruction |
+| [Current research frontier](docs/current-frontier.md) | Canonical research priorities and dependencies |
+| [TFT-UG-001](docs/invariant-governance/README.md) | Reverse-first invariant governance |
+| [Established physics reconstruction](docs/reverse-reconstruction/README.md) | Reference derivations, proof registers and matching gates |
+
+### Mathematical Foundations and Research Archive
+
+| Resource | Description |
+| --- | --- |
+| [REV.01–40 running proof manuscript](manuscripts/reverse-reconstruction/TFT_REV_001_004_Working_Proofs.pdf) | Earlier cumulative reference derivations |
+| [REV-003 — Electroweak breaking and flavor](docs/reverse-reconstruction/electroweak-flavor.md) | Classical and tree-level mass, vacuum, Higgs vertices and flavor nonselection |
+| [REV-004 — Nonlinear gravity](docs/reverse-reconstruction/nonlinear-gravity.md) | Metric variation, boundary terms, ADM Hamiltonian and vacuum constraints |
+| [REV-002 — Chiral and stress vertices](docs/reverse-reconstruction/chiral-stress-vertices.md) | Conditional hypercharge reconstruction and physical response insertions |
+| [Universal Metric Correspondence](manuscripts/gravity-cosmology/TFT_Universal_Metric_Correspondence.pdf) | Conditional common-cone matching and obstruction |
 | [LSR–RTR consolidated](manuscripts/gravity-cosmology/TFT_LSR_RTR_Consolidated.pdf) | Exact finite identities and conditional spectral bridge |
-| [Common virtual-exchange mechanism](manuscripts/gravity-cosmology/TFT_Graviton_Consolidated.pdf) | Gravity response reconstruction with explicit limitations |
-| [Canonical equations and research specification](docs/canonical-equations.md) | Complete original equation reference, FM.01–FM.36, B.1–B.43, dependencies and open problems |
-| [BRIDGE-009–013 continuation](manuscripts/bridges/TFT_BRIDGE_009_013_Continuation.pdf) | Reconciled twisted spin-two numerical benchmarks and conditional source-decoupling theorem |
-| [Proof manuscript index](docs/research-index.md) | Curated analytical proofs, formal statements, exact certificates, and their original archives |
-| [GR + SM constructive bridge map](docs/gr-sm/README.md) | 26 proof obligations, complete register routing, conditional field equations and exact identities |
-| [Proof lineage and open obligations](docs/proof-lineage.md) | Evidence hierarchy, corrections, conditional results, and the next research target |
-| [Integrated proof collection](manuscripts/formal-foundations/TFT_Integrated_Proof_Collection.pdf) | Corrected C00–C22 proof campaign with stated hypotheses |
-| [Kernel-verified spectral foundation](manuscripts/formal-foundations/TFT_Kernel_Verified_Foundation.pdf) | Spectral-edge reconstruction, response distinction and Euclidean inverse moments |
-| [Invariant generators and spectral response](manuscripts/spectral-universality/This_From_That_Invariant_Generators_and_Spectral_Response.pdf) | Research manuscript |
-| [Bridge 004 — scalar alignment](manuscripts/bridges/TFT_BRIDGE_004_Scalar_Alignment.pdf) | Exact auxiliary scalar slope and finite mixed SU(2) response; physical matching open |
-| [Bridge 003 — gauge-dressed current](manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | External-link phase response and controlled finite-model limit |
-| [C36 finite microscopic model](manuscripts/finite-microscopic/This_From_That_C36.pdf) | Explicit finite gauge benchmark, Gauss constraints and interacting plaquette |
-| [Lean 4 formalization](formal/README.md) | Browsable source versions, archived kernel-check logs and instructions |
-| [COSMO-019–028 — discrete–continuum voxel program](docs/cosmo/README.md) | Fourth-order SU(2) bulk operator, fixed-regulator gap/residue, metric response, gravitational obstructions and collective phase-space tests |
-| [GAUGE-001–003C — microscopic gauge selection](docs/gauge-003c/README.md) | Collective carrier, fourth-order transfer, spin-inclusive ground obstruction and normalized excitation response |
-| [GAUGE-003C-M — spectral distinction](docs/gauge-003c-moments/README.md) | Exact tenth-order trace-moment separation and vacuum probe sum rules |
-| [VAR-001 — variational nilpotency](docs/variational/TFT_VAR_001.md) | Conditional factorization theorem, microscopic compatibility and counterexamples |
-| [SYNC-006 — comparative physics](docs/comparative-physics/README.md) | Independent comparative benchmarks and mapping to GR–SM proof obligations |
-| [Variable-metric Polyakov benchmark](https://github.com/BLZIX989/This-From-That/pull/13) | Exact rational variations, auxiliary metric and Weyl identities, convergence diagnostics and Lean checks |
-| [Computational reproducibility](computational/README.md) | Exact certificates, numerical diagnostics, recorded JSON outputs and commands |
+| [Common virtual-exchange mechanism](manuscripts/gravity-cosmology/TFT_Graviton_Consolidated.pdf) | Gravitational response reconstruction and limitations |
+| [Canonical equations](docs/canonical-equations.md) | Original mathematical specification, equations and dependencies |
+| [BRIDGE-009–013 continuation](manuscripts/bridges/TFT_BRIDGE_009_013_Continuation.pdf) | Corrected twisted spin-two benchmarks and conditional source decoupling |
+| [Proof manuscript index](docs/research-index.md) | Analytical proofs, formal statements and original archives |
+| [GR–SM constructive bridge map](docs/gr-sm/README.md) | 26 proof obligations and source-register routing |
+| [Proof lineage](docs/proof-lineage.md) | Evidence hierarchy, corrections and open obligations |
+| [Integrated proof collection](manuscripts/formal-foundations/TFT_Integrated_Proof_Collection.pdf) | Corrected C00–C22 proof campaign |
+| [Kernel-verified spectral foundation](manuscripts/formal-foundations/TFT_Kernel_Verified_Foundation.pdf) | Spectral-edge reconstruction and inverse moments |
+| [Invariant generators and spectral response](manuscripts/spectral-universality/This_From_That_Invariant_Generators_and_Spectral_Response.pdf) | Spectral research manuscript |
+| [BRIDGE-004 — Scalar alignment](manuscripts/bridges/TFT_BRIDGE_004_Scalar_Alignment.pdf) | Exact auxiliary scalar slope and finite mixed response |
+| [BRIDGE-003 — Gauge-dressed current](manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | External-link response and controlled finite-model limit |
+| [C36 finite microscopic model](manuscripts/finite-microscopic/This_From_That_C36.pdf) | Explicit finite gauge benchmark and interacting plaquette |
+| [COSMO-019–028](docs/cosmo/README.md) | Discrete–continuum dynamics, metric response and collective phase space |
+| [GAUGE-001–003C](docs/gauge-003c/README.md) | Microscopic gauge selection and spectral obstructions |
+| [GAUGE-003C-M](docs/gauge-003c-moments/README.md) | Exact tenth-order spectral moment distinction |
+| [VAR-001](docs/variational/TFT_VAR_001.md) | Variational compatibility, nilpotency and counterexamples |
+| [SYNC-006](docs/comparative-physics/README.md) | Comparative physical benchmarks |
+| [Variable-metric Polyakov benchmark](https://github.com/BLZIX989/This-From-That/pull/13) | Exact variation, Weyl identities and convergence diagnostics |
+| [Lean 4 formalization](formal/README.md) | Formal sources, verification instructions and archived logs |
+| [Computational reproducibility](computational/README.md) | Exact certificates, numerical experiments and reproduction commands |
 
-## Research strategy — reverse first, meet in the middle
+## Research Strategy — Reverse First, Meet in the Middle
 
-Start with independently validated GR and SM reference constraints, derive their physical Ward, anomaly and principal-symbol requirements, and compare those to the original projected microscopic connected response. This is **unification by invariant governance**, not an assumption of a uniquely selected action. Keep the original forward chain and the 26 GRSM obligations; see [TFT-UG-001](docs/invariant-governance/README.md).
+The established-physics reconstruction begins with independently validated general relativity and Standard Model reference structures and derives their mathematical constraints, physical response requirements and consistency conditions.
+
+The original forward reconstruction begins with the explicitly specified microscopic relational architecture and investigates its admissible transformations, interactions, physical state spaces and connected spectral responses.
+
+The two investigations are compared through invariant matching conditions rather than an assumed equivalence.
+
+The original forward research, canonical equation identifiers, negative results, spectral obstructions and 26 GR–SM proof obligations remain preserved.
+
+The immediate reverse-reconstruction frontier is the completion of the coupled gravitational and fermionic symplectic reduction and the associated graded constraint relationships.
+
+The independent forward frontiers remain SEL-001, BRIDGE-014, GAUGE-003C and the original microscopic source-identification program.
+
+The ultimate objective is to establish what follows from the original mathematical rules, determine which physical distinctions survive those rules and identify the additional conditions required for empirical correspondence.
+
+**Phase I remains open. The latest research pull request remains unmerged. No new GCI milestone, complete Standard Model derivation, continuum Yang–Mills mass gap or quantum gravitational reconstruction is asserted.**
+
 
 ## Mathematical architecture
 
