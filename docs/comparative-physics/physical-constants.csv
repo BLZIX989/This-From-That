@@ -1,0 +1,22 @@
+dataset,quantity,value,uncertainty,unit,scale,scheme,classification,source
+TFT-HIST-RG,alpha_em_inverse,127.951,,dimensionless,M_Z,reported running input,frozen empirical input,TFT-COMP-002 SM.054
+TFT-HIST-RG,sin2_thetaW,0.23122,,dimensionless,M_Z,reported running input,frozen empirical input,TFT-COMP-002 SM.054
+TFT-HIST-RG,alpha_s,0.1180,,dimensionless,M_Z,reported running input,frozen empirical input,TFT-COMP-002 SM.054
+TFT-HIST-RG,M_Z,91.1876,,GeV,,historical mass input,frozen empirical input,TFT-COMP-002 section 26
+TFT-HIST-EW,G_F,1.1663785e-5,,GeV^-2,,Fermi constant,frozen empirical input,TFT-COMP-002 SM.049
+TFT-HIST-EW,m_H,125.25,,GeV,,historical mass input,frozen empirical input,TFT-COMP-002 SM.051
+CODATA-2022,c,299792458,0,m/s,,SI,SI-defined,TFT-SYNC-005; https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf
+CODATA-2022,h,6.62607015e-34,0,J s,,SI,SI-defined,TFT-SYNC-005; https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf
+CODATA-2022,e,1.602176634e-19,0,C,,SI,SI-defined,TFT-SYNC-005
+CODATA-2022,k_B,1.380649e-23,0,J/K,,SI,SI-defined,TFT-SYNC-005
+CODATA-2022,G,6.67430e-11,0.00015e-11,m^3 kg^-1 s^-2,,SI,reported empirical reference,TFT-SYNC-005
+CODATA-2022,alpha_inverse,137.035999177,0.000000021,dimensionless,zero momentum,,reported empirical reference,TFT-SYNC-005
+CODATA-2022,m_e,9.1093837139e-31,0.0000000028e-31,kg,,,reported empirical reference,TFT-SYNC-005
+CODATA-2022,m_p,1.67262192595e-27,0.00000000052e-27,kg,,,reported empirical reference,TFT-SYNC-005
+CODATA-2022,mp_me,1836.152673426,0.000000032,dimensionless,,,reported empirical reference,TFT-SYNC-005
+PDG-2026-reported,sin2_thetaW_OS,0.22342,0.00009,dimensionless,,on-shell,reported reference not freshly retrieved,TFT-COMP-002 SM.047; https://pdg.lbl.gov/2026/
+PDG-2026-reported,sin2_theta_eff_l,0.23154,0.00006,dimensionless,,effective leptonic,reported reference not freshly retrieved,TFT-COMP-002 SM.047
+PDG-2026-reported,sin2_thetaW_MSbar,0.23122,0.00006,dimensionless,M_Z,MSbar,reported reference not freshly retrieved,TFT-COMP-002 SM.047
+EW-FIT-2026-reported,M_W,80.3625,0.0077,GeV,,,reported fit input not freshly retrieved,TFT-COMP-002 SM.048
+EW-FIT-2026-reported,M_Z,91.1879,0.0020,GeV,,,reported fit input not freshly retrieved,TFT-COMP-002 SM.048
+EW-FIT-2026-reported,alpha_s,0.1177,0.0009,dimensionless,M_Z,,reported fit input not freshly retrieved,TFT-COMP-002 SM.048

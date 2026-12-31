@@ -157,3 +157,7 @@ Original ZIPs are retained intact, including bundled copies necessary for a self
 Exact duplicate loose files are represented once, except original experiment-local dependencies needed for independent runs. Distinct Lean source versions are preserved even when archived and unverified. Superseded theorem cards, general synthesis documents, third-party references, browser captures, and non-research media are excluded from the active collection. The corrected claim-card register and proof volumes retain the statements and limitations. Files formerly committed on the repository remain in Git history.
 
 - [TFT COSMO 023 Reproducibility](../reproducibility/gravity-cosmology/TFT_COSMO_023_Spectral_Residue_Reproducibility.zip) — [13 fresh Lean declarations](../formal/lean-4.19/cosmo-023/VoxelResidue.lean).
+
+## Comparative physics synchronization
+
+[TFT-SYNC-006 comparative physics](comparative-physics/README.md) registers the supplied PHY, C, DYN-C and SM references, provides independent certificates and routes them to the existing GR–SM proof obligations. The original current frontier and canonical proof statuses remain unchanged.

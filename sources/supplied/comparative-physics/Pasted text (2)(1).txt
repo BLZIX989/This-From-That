@@ -1,0 +1,520 @@
+# **TFT-SYNC-005 — Canonical Physics and Mathematical Foundations**
+
+**Research objective:** establish a rigorous, independently verifiable reference framework for *This From That* (TFT), synchronized with contemporary physics, its canonical equations, mathematical foundations, experimental measurements and unresolved research programs.
+
+Rather than beginning with a proposed unified theory and searching for compatible equations, we will work bidirectionally:
+
+\\[ \boxed{ \begin{aligned} &\text{Fundamental mathematical structures}\\\ &\updownarrow\\\ &\text{Microscopic dynamics}\\\ &\updownarrow\\\ &\text{Canonical physical equations}\\\ &\updownarrow\\\ &\text{Experimentally measured reality} \end{aligned} } \\]
+
+This extends our existing TFT investigations into spectral reconstruction, relational geometry, gauge-compatible dynamics, continuum limits, microscopic response and physical identification.
+
+The central question is not simply whether TFT can reproduce established physics, but **which physical structures become mathematically necessary under explicitly stated microscopic assumptions.**
+
+## **1. Master research hierarchy**
+
+| ID      | Physics program                            | Primary mathematical foundation            |
+| ------- | ------------------------------------------ | ------------------------------------------ |
+| PHY-001 | Classical mechanics                        | Variational calculus                       |
+| PHY-002 | Hamiltonian mechanics                      | Symplectic geometry                        |
+| PHY-003 | Special relativity                         | Lorentzian geometry                        |
+| PHY-004 | General relativity                         | Differential geometry                      |
+| PHY-005 | Quantum mechanics                          | Hilbert spaces and operator theory         |
+| PHY-006 | Quantum field theory                       | Operator algebras and distributions        |
+| PHY-007 | Quantum electrodynamics                    | Abelian gauge theory                       |
+| PHY-008 | Electroweak theory                         | Spontaneous symmetry breaking              |
+| PHY-009 | Quantum chromodynamics                     | Non-Abelian gauge theory                   |
+| PHY-010 | Standard Model                             | Representation theory                      |
+| PHY-011 | Renormalization group                      | Scale-dependent dynamical systems          |
+| PHY-012 | Statistical mechanics                      | Probability and spectral theory            |
+| PHY-013 | Thermodynamics                             | Convexity and entropy                      |
+| PHY-014 | Nonequilibrium quantum physics             | Open systems and influence functionals     |
+| PHY-015 | Cosmology                                  | Relativistic gravitational dynamics        |
+| PHY-016 | Neutrino physics                           | Flavor mixing and mass operators           |
+| PHY-017 | Effective field theory                     | Operator expansions                        |
+| PHY-018 | Lattice gauge theory                       | Discrete connections and group integration |
+| PHY-019 | Noncommutative geometry                    | Spectral triples                           |
+| PHY-020 | Spectral geometry                          | Geometric differential operators           |
+| PHY-021 | String theory and M-theory                 | Extended objects and conformal symmetry    |
+| PHY-022 | Loop quantum gravity                       | Holonomy-flux algebras                     |
+| PHY-023 | Asymptotic safety                          | Renormalization-group fixed points         |
+| PHY-024 | Causal dynamical triangulations            | Discrete gravitational path integrals      |
+| PHY-025 | Causal set theory                          | Partially ordered sets                     |
+| PHY-026 | Holography and AdS/CFT                     | Boundary-bulk duality                      |
+| PHY-027 | Quantum information and emergent spacetime | Entanglement and operator algebras         |
+| PHY-028 | Algebraic quantum field theory             | Local observable algebras                  |
+| PHY-029 | Topological quantum field theory           | Topology and category theory               |
+| PHY-030 | Grand unification and supersymmetry        | Extended symmetry groups                   |
+
+Each program will be treated according to its actual evidential and mathematical status. An experimentally established theory, a conditional mathematical theorem and a conjectural quantum-gravity framework must never be treated as equivalent.
+
+## **2. Synchronization with experimental physics**
+
+The numerical reference layer will use the CODATA 2022 adjustment, published in *Reviews of Modern Physics* in 2025, alongside the 2026 Particle Data Group review. These provide authoritative reference values and uncertainty conventions.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nist.gov\&sz=32)
+
+NIST+1
+
+
+
+### **PHY-CONST — Fundamental numerical inputs**
+
+| Constant          | Reference value                          | Status    |
+| ----------------- | ---------------------------------------- | --------- |
+| \\(c\\)           | \\(299\\,792\\,458\\) m/s                | SI exact  |
+| \\(h\\)           | \\(6.62607015\times10^{-34}\\) J s       | SI exact  |
+| \\(e\\)           | \\(1.602176634\times10^{-19}\\) C        | SI exact  |
+| \\(k_B\\)         | \\(1.380649\times10^{-23}\\) J/K         | SI exact  |
+| \\(G\\)           | \\(6.67430(15)\times10^{-11}\\) m³/kg s² | Measured  |
+| \\(\alpha^{-1}\\) | \\(137.035999177(21)\\)                  | Empirical |
+| \\(m_e\\)         | \\(9.1093837139(28)\times10^{-31}\\) kg  | Empirical |
+| \\(m_p\\)         | \\(1.67262192595(52)\times10^{-27}\\) kg | Empirical |
+| \\(m_p/m_e\\)     | \\(1836.152673426(32)\\)                 | Empirical |
+
+Source: CODATA recommended values. Parentheses indicate uncertainty in the final digits.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://tsapps.nist.gov\&sz=32)
+
+NIST Apps
+
+
+
+The distinction between SI-exact quantities and independently derived physical quantities is essential. Fixing the numerical value of \\(c\\) through a unit convention does not explain why a universal invariant propagation speed exists.
+
+### **Derived Planck scales**
+
+\\[ \boxed{ \begin{aligned} \ell_P&=\sqrt{\frac{\hbar G}{c^3}},\\\ t_P&=\sqrt{\frac{\hbar G}{c^5}},\\\ m_P&=\sqrt{\frac{\hbar c}{G}},\\\ E_P&=\sqrt{\frac{\hbar c^5}{G}},\\\ T_P&=\sqrt{\frac{\hbar c^5}{Gk_B^2}}. \end{aligned} } \tag{PHY.001} \\]
+
+Planck length
+
+## **1.61626 × 10⁻³⁵**
+
+meters
+
+Planck time
+
+## **5.39125 × 10⁻⁴⁴**
+
+seconds
+
+Planck energy
+
+## **1.22089 × 10¹⁹**
+
+GeV
+
+Planck temperature
+
+## **1.41678 × 10³²**
+
+kelvin
+
+Derived scales using empirical G and SI-defined constants. They do not independently establish spacetime discreteness.
+
+## **3. Canonical equations of established physics**
+
+We will use these equations as mathematical reconstruction targets rather than insert them into TFT by assumption.
+
+| Domain                        | Canonical equation                                          |
+| ----------------------------- | ----------------------------------------------------------- |
+| Variational mechanics         | \\(\delta S=0\\)                                            |
+| Hamiltonian mechanics         | \\(\dot f=\\{f,H\\}+\partial_t f\\)                         |
+| Special relativity            | \\(E^2=p^2c^2+m^2c^4\\)                                     |
+| Quantum mechanics             | \\(i\hbar\partial_t\psi=H\psi\\)                            |
+| Canonical quantization        | \\([X,P]=i\hbar I\\)                                        |
+| Relativistic scalar fields    | \\((\Box+m^2)\phi=0\\)                                      |
+| Relativistic fermions         | \\((i\gamma^\mu D\_\mu-m)\psi=0\\)                          |
+| Electromagnetism              | \\(dF=0,\quad d\star F=\mu_0\star J\\)                      |
+| Yang–Mills theory             | \\(D\_\mu F^{\mu\nu}=J^\nu\\)                               |
+| General relativity            | \\(G\_{\mu\nu}+\Lambda g\_{\mu\nu}=8\pi GT\_{\mu\nu}/c^4\\) |
+| Statistical mechanics         | \\(Z=\operatorname{Tr}e^{-\beta H}\\)                       |
+| Quantum statistical mechanics | \\(\rho=Z^{-1}e^{-\beta H}\\)                               |
+| Renormalization group         | \\(\mu\\,dg_i/d\mu=\beta_i(g)\\)                            |
+| Cosmology                     | \\(H^2=8\pi G\rho/3+\Lambda c^2/3-kc^2/a^2\\)               |
+| Spectral geometry             | \\(D^2=\nabla^\*\nabla+R/4\\)                               |
+| Algebraic topology            | \\(\partial\_{k-1}\partial_k=0\\)                           |
+
+Natural units are used for the relativistic matter equations; the scalar equation uses the mostly-minus metric convention. The cosmological equation uses mass-equivalent density.
+
+## **4. First mathematical proof series**
+
+### **PHY-PROOF-001 — Variational dynamics**
+
+Begin with a differentiable action:
+
+\\[ S[q]=\int\_{t_0}^{t_1}L(q,\dot q,t)\\,dt. \\]
+
+Consider an admissible variation
+
+\\[ q\_\epsilon=q+\epsilon\eta, \qquad \eta(t_0)=\eta(t_1)=0. \\]
+
+Differentiating gives
+
+\\[ \delta S= \int\_{t_0}^{t_1} \left( \frac{\partial L}{\partial q}\eta+ \frac{\partial L}{\partial\dot q}\dot\eta \right)dt. \\]
+
+Integration by parts eliminates the derivative on the variation:
+
+\\[ \delta S= \int\_{t_0}^{t_1} \left[ \frac{\partial L}{\partial q} -\frac{d}{dt} \frac{\partial L}{\partial\dot q} \right]\eta\\,dt. \\]
+
+Since \\(\eta\\) is arbitrary in the interior, the fundamental lemma of the calculus of variations establishes
+
+\\[ \boxed{ \frac{d}{dt} \frac{\partial L}{\partial\dot q} -\frac{\partial L}{\partial q}=0. } \tag{PHY.002} \\]
+
+**Established:** Euler–Lagrange dynamics follows from stationary action and the specified regularity and boundary conditions.
+
+**TFT reconstruction target:** derive an appropriate effective action from the microscopic transition law rather than postulating the continuum action independently.
+
+### **PHY-PROOF-002 — Unitarity and conservation of probability**
+
+Suppose a finite microscopic Hamiltonian satisfies
+
+\\[ H=H^\dagger. \\]
+
+Define
+
+\\[ U(t)=e^{-itH/\hbar}. \\]
+
+Then
+
+\\[ U^\dagger(t)=e^{itH/\hbar}. \\]
+
+Consequently,
+
+\\[ \boxed{ U^\dagger(t)U(t)=I. } \tag{PHY.003} \\]
+
+For every state,
+
+\\[ \\|U(t)\psi\\|^2 = \langle\psi,U^\dagger U\psi\rangle = \\|\psi\\|^2. \\]
+
+Differentiating the evolution operator yields
+
+\\[ \boxed{ i\hbar\frac{d}{dt}\psi(t)=H\psi(t). } \tag{PHY.004} \\]
+
+This extends to unbounded self-adjoint Hamiltonians through the spectral theorem and Stone's theorem, with appropriate domain conditions.
+
+**TFT relevance:** our finite microscopic Hamiltonian framework already provides a natural setting for this result. The outstanding issue is gauge-compatible evolution when the underlying geometry itself changes.
+
+### **PHY-PROOF-003 — Gauge-compatible microscopic evolution**
+
+Let \\(P\\) be an orthogonal projector onto the physical Hilbert space:
+
+\\[ P^2=P=P^\dagger. \\]
+
+For a finite-dimensional self-adjoint Hamiltonian,
+
+\\[ \boxed{ [H,P]=0 \iff [U(t),P]=0\quad\forall t. } \tag{PHY.005} \\]
+
+**Proof.** If \\(H\\) commutes with \\(P\\), every power of \\(H\\) commutes with \\(P\\). Therefore its exponential commutes with \\(P\\).
+
+Conversely, differentiating \\([U(t),P]=0\\) at \\(t=0\\) gives
+
+\\[ -\frac{i}{\hbar}[H,P]=0. \\]
+
+Hence physical states remain physical:
+
+\\[ P\psi=\psi \implies PU(t)\psi=U(t)\psi. \\]
+
+For changing geometries, however, the projectors may differ. The corresponding condition for a transport map is
+
+\\[ \boxed{ P\_{G'}T\_{G'G}=T\_{G'G}P_G. } \tag{PHY.006} \\]
+
+This is a direct connection to **TFT-DYN-001**. Establishing this identity for the original central-edge switch would be a substantive microscopic result, not merely a formal analogy.
+
+### **PHY-PROOF-004 — Gauge curvature and the Bianchi identity**
+
+Define a connection and its curvature:
+
+\\[ D=d+A, \qquad F=dA+A\wedge A. \\]
+
+The covariant derivative of the curvature is
+
+\\[ DF=dF+A\wedge F-F\wedge A. \\]
+
+Expanding,
+
+\\[ \begin{aligned} DF={}&d^2A+dA\wedge A-A\wedge dA\\\ &+A\wedge dA+A\wedge A\wedge A\\\ &-dA\wedge A-A\wedge A\wedge A. \end{aligned} \\]
+
+Every term cancels because \\(d^2=0\\). Therefore,
+
+\\[ \boxed{DF=0.} \tag{PHY.007} \\]
+
+This identity is independent of the Yang–Mills equations of motion.
+
+It establishes a crucial distinction for TFT:
+
+\\[ \underbrace{DF=0}\_{\text{geometric consistency}} \qquad\neq\qquad \underbrace{D\star F=\star J}\_{\text{physical dynamics}}. \\]
+
+A transporter construction may satisfy geometric consistency without generating a physical gauge-field action.
+
+### **PHY-PROOF-005 — Gravitational conservation**
+
+The differential Bianchi identity for a Levi-Civita connection implies
+
+\\[ \nabla^\mu R\_{\mu\nu} =\frac12\nabla\_\nu R. \\]
+
+Define
+
+\\[ G\_{\mu\nu}=R\_{\mu\nu}-\frac12Rg\_{\mu\nu}. \\]
+
+Metric compatibility gives
+
+\\[ \boxed{\nabla^\mu G\_{\mu\nu}=0.} \tag{PHY.008} \\]
+
+If the Einstein equations hold with constant \\(G\\) and \\(\Lambda\\),
+
+\\[ G\_{\mu\nu}+\Lambda g\_{\mu\nu} =\frac{8\pi G}{c^4}T\_{\mu\nu}, \\]
+
+then necessarily
+
+\\[ \boxed{\nabla^\mu T\_{\mu\nu}=0.} \tag{PHY.009} \\]
+
+This does not prove that the Einstein equations emerge from TFT. It identifies a conservation requirement that any proposed Einstein continuum limit must satisfy.
+
+### **PHY-PROOF-006 — Spectral susceptibility and positivity**
+
+For a positive excitation operator
+
+\\[ K=H-E_0I, \\]
+
+restrict attention to its strictly positive spectral subspace and define
+
+\\[ m_n=\langle v,K^{-n}v\rangle. \\]
+
+Whenever the inverse moments exist, the spectral theorem gives
+
+\\[ m_n=\int\_{(0,\infty)}E^{-n}\\,d\mu_v(E). \\]
+
+Cauchy–Schwarz implies
+
+\\[ \boxed{ m_n^2\leq m\_{n-1}m\_{n+1}. } \tag{PHY.010} \\]
+
+More generally,
+
+\\[ \sum\_{i,j=0}^{N}\overline{c_i}c_jm\_{i+j} = \int \left|\sum\_{i=0}^{N}c_iE^{-i}\right|^2 d\mu_v(E)\geq0. \\]
+
+Therefore,
+
+\\[ \boxed{ [m\_{i+j}]\_{i,j=0}^{N}\succeq0. } \tag{PHY.011} \\]
+
+This connects directly to our SPG spectral reconstruction program, including the treatment of closing spectral gaps. Importantly, positivity alone does not guarantee that inverse moments remain finite as the gap closes.
+
+## **5. Contemporary quantum gravity and unification programs**
+
+These are particularly important for TFT because they approach the relationship between microscopic mathematical structures and macroscopic physical laws from different directions.
+
+### **Canonical research equations**
+
+| Research program                | Governing mathematical structure                | Physical status             |
+| ------------------------------- | ----------------------------------------------- | --------------------------- |
+| String theory                   | Polyakov action                                 | Candidate framework         |
+| M-theory                        | Eleven-dimensional supergravity limit           | Incomplete formulation      |
+| Loop quantum gravity            | Holonomy-flux algebra                           | Candidate framework         |
+| Spin foams                      | Discrete transition amplitudes                  | Candidate framework         |
+| Asymptotic safety               | Functional RG equation                          | Fixed-point evidence        |
+| Causal dynamical triangulations | Discrete gravitational path integral            | Numerical research          |
+| Causal sets                     | Locally finite causal order                     | Candidate framework         |
+| AdS/CFT                         | Boundary-bulk partition-function correspondence | Strong theoretical evidence |
+| Noncommutative geometry         | Spectral action                                 | Mathematical framework      |
+| Emergent gravity                | Entanglement and collective response            | Model dependent             |
+| Grand unification               | Unified gauge representations                   | Experimentally unconfirmed  |
+| Supersymmetry                   | Graded symmetry algebra                         | Experimentally unconfirmed  |
+
+### **PHY-QG-001 — Noncommutative geometry**
+
+A spectral triple is specified by
+
+\\[ \boxed{(\mathcal A,\mathcal H,D).} \tag{PHY.012} \\]
+
+The algebra describes generalized coordinates, the Hilbert space carries their representation, and the Dirac operator encodes metric information.
+
+Connes' distance formula is
+
+\\[ \boxed{ d(\omega_1,\omega_2)= \sup\_{\\|[D,a]\\|\leq1} |\omega_1(a)-\omega_2(a)|. } \tag{PHY.013} \\]
+
+The spectral action takes the form
+
+\\[ S\_{\mathrm{spec}}= \operatorname{Tr}f(D_A^2/\Lambda^2) +\langle\psi,D_A\psi\rangle. \\]
+
+For appropriate four-dimensional geometries and regularity conditions, its asymptotic expansion contains
+
+\\[ \operatorname{Tr}f(D_A^2/\Lambda^2) \sim \sum\_{k\geq0} f\_{4-2k}\Lambda^{4-2k}a\_{2k}(D_A^2). \\]
+
+**TFT opportunity:** reconstruct an appropriate Dirac-type operator from the original microscopic transporters, then determine whether the spectral coefficients generate gravitational and gauge responses with the correct signs and relative normalizations.
+
+The existence of such an expansion does not establish that TFT's original Hamiltonian dynamically generates the spectral action.
+
+### **PHY-QG-002 — Loop quantum gravity**
+
+Canonical gravitational variables satisfy
+
+\\[ \boxed{ \\{A_a^i(x),E_j^b(y)\\} = 8\pi G\gamma\\, \delta_a^b\delta_j^i\delta^{(3)}(x-y) } \tag{PHY.014} \\]
+
+in units with \\(c=1\\).
+
+The kinematical area spectrum is
+
+\\[ \boxed{ A= 8\pi\gamma\ell_P^2 \sum_p\sqrt{j_p(j_p+1)}. } \tag{PHY.015} \\]
+
+The minimum nonzero single-puncture contribution is
+
+\\[ A\_{\frac12} = 4\pi\sqrt3\\,\gamma\ell_P^2 \approx 5.6855\times10^{-69}\gamma\\;\mathrm{m^2}. \\]
+
+Here \\(\gamma\\) is the Barbero–Immirzi parameter. The numerical coefficient follows from the Planck scale, but the physical area spectrum has not been experimentally verified.
+
+**TFT opportunity:** compare the representation content of our quaternion transporters with holonomy-based gravitational variables without assuming that the two constructions are physically identical.
+
+### **PHY-QG-003 — Asymptotic safety**
+
+The effective average action evolves according to the Wetterich equation,
+
+\\[ \boxed{ \partial_t\Gamma_k= \frac12\operatorname{STr} \left[ (\Gamma_k^{(2)}+R_k)^{-1} \partial_tR_k \right]. } \tag{PHY.016} \\]
+
+The dimensionless gravitational couplings in four dimensions are
+
+\\[ g_k=k^2G_k, \qquad \lambda_k=\frac{\Lambda_k}{k^2}. \\]
+
+An ultraviolet fixed point would satisfy
+
+\\[ \beta_g(g\_\*,\lambda\_\*)=0, \qquad \beta\_\lambda(g\_\*,\lambda\_\*)=0. \\]
+
+The existence of suitable fixed points is supported by calculations in various truncations, but a complete nonperturbative construction with all required physical properties remains unresolved.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://link.springer.com\&sz=32)
+
+Springer Link
+
+
+
+**TFT opportunity:** determine whether refinement of the microscopic relational system generates an actual renormalization map with a controlled continuum limit.
+
+### **PHY-QG-004 — Holography**
+
+The schematic AdS/CFT dictionary is
+
+\\[ \boxed{ Z\_{\mathrm{grav}}[\phi_0] = Z\_{\mathrm{CFT}}[\phi_0]. } \tag{PHY.017} \\]
+
+At leading semiclassical order, the Ryu–Takayanagi relation gives
+
+\\[ \boxed{ S_A=\frac{\operatorname{Area}(\gamma_A)} {4\ell_P^2} } \tag{PHY.018} \\]
+
+for dimensionless entropy in the appropriate static holographic setting.
+
+**TFT opportunity:** investigate whether microscopic correlations and relational connectivity determine geometric quantities. This would require a derived entropy–geometry relationship, not simply a comparison between graph boundaries and geometric surfaces.
+
+### **PHY-QG-005 — String theory**
+
+The Polyakov action is
+
+\\[ \boxed{ S_P= -\frac{1}{4\pi\alpha'} \int d^2\sigma\sqrt{-h}\\, h^{ab}g\_{\mu\nu}(X) \partial_aX^\mu\partial_bX^\nu. } \tag{PHY.019} \\]
+
+For the critical bosonic string,
+
+\\[ c\_{\mathrm{total}}=D-26=0 \implies D=26. \\]
+
+For the conventional critical RNS superstring,
+
+\\[ c\_{\mathrm{total}} =\frac32D-15=0 \implies D=10. \\]
+
+These dimensions arise conditionally from worldsheet conformal-anomaly cancellation. They are not experimental measurements of spacetime dimensionality.
+
+This is an excellent example of the kind of **conditional mathematical necessity** we want TFT to establish independently.
+
+## **6. Synchronizing the TFT research architecture**
+
+Forward derivation and backward empirical reconstruction. Every interface requires its own mathematical justification.
+
+| Existing TFT program | Canonical comparison                 | Primary unresolved requirement       |
+| -------------------- | ------------------------------------ | ------------------------------------ |
+| TFT-GEO              | Differential geometry                | Dynamical metric reconstruction      |
+| TFT-REL              | Gauge and lattice geometry           | Transport-preserving refinement      |
+| TFT-DYN              | Hamiltonian and constrained dynamics | Physical-state transport             |
+| TFT-SPG              | Spectral and operator theory         | Uniform spectral control             |
+| TFT-CAL              | Gauge and matter response            | Independent physical normalization   |
+| TFT-BRIDGE           | Effective field theory               | Controlled continuum identification  |
+| TFT-RG               | Renormalization group                | Microscopic scale-flow construction  |
+| TFT-SYNC             | Mathematical physics                 | Cross-program reconciliation         |
+| TFT-LEAN             | Formal verification                  | Machine-checked theorem dependencies |
+
+Our established negative results must also remain part of the synchronization. In particular, the geometry-selection obstructions, the negative directional curvature-matching coefficient and the residual one-loop gauge-coupling separation cannot be discarded merely because a new theoretical architecture appears promising.
+
+## **7. The verification standard**
+
+Every canonical equation and every new TFT result should receive a verification classification.
+
+| Level | Classification          | Requirement                              |
+| ----- | ----------------------- | ---------------------------------------- |
+| V0    | Definition              | Explicit mathematical meaning            |
+| V1    | Algebraic identity      | Exact symbolic consistency               |
+| V2    | Mathematical theorem    | Proof with stated assumptions            |
+| V3    | Formal theorem          | Lean or equivalent verification          |
+| V4    | Computational result    | Reproducible numerical implementation    |
+| V5    | Physical identification | Justified mapping to observables         |
+| V6    | Empirical validation    | Agreement with independent measurements  |
+| V7    | Independent prediction  | No calibration to the predicted quantity |
+
+These are distinct forms of verification, not necessarily sequential achievements. A mathematical theorem can be fully proven without representing physical reality.
+
+The highest-value TFT result would be an independently generated dimensionless physical constant, supported by a microscopic derivation and tested against experimental measurements.
+
+## **8. Canonical research library**
+
+The primary literature and reference collection should be organized around the following sources.
+
+| Subject                 | Foundational literature         |
+| ----------------------- | ------------------------------- |
+| General relativity      | Einstein; Wald                  |
+| Quantum mechanics       | Dirac; von Neumann              |
+| Quantum field theory    | Weinberg; Peskin and Schroeder  |
+| Gauge theory            | Yang and Mills; Wilson          |
+| Renormalization         | Wilson and Kogut; Wetterich     |
+| Mathematical physics    | Reed and Simon                  |
+| Noncommutative geometry | Connes; Chamseddine and Connes  |
+| String theory           | Polyakov; Polchinski            |
+| Loop quantum gravity    | Ashtekar; Rovelli; Thiemann     |
+| Holography              | Maldacena; Ryu and Takayanagi   |
+| Causal sets             | Bombelli, Lee, Meyer and Sorkin |
+| Statistical mechanics   | Gibbs; Kubo                     |
+| Quantum information     | Nielsen and Chuang              |
+
+**CODATA fundamental constants**
+
+Authoritative numerical constants and measurement uncertainties.[CODATA reference publication](https://www.nist.gov/publications/codata-recommended-values-fundamental-physical-constants-2022?utm_source=chatgpt.com)
+
+**Particle Data Group — 2026**
+
+Particle properties, experimental constraints and physical constants.[2026 reference tables](https://pdg.lbl.gov/2026/reviews/constants_atomic_and_related.html?utm_source=chatgpt.com)
+
+**INSPIRE-HEP**
+
+High-energy physics research literature and citation dependencies.[Research database](https://inspirehep.net/?utm_source=chatgpt.com)
+
+**arXiv**
+
+Current research across mathematical physics, quantum gravity and particle theory.[Research preprints](https://arxiv.org/?utm_source=chatgpt.com)
+
+## **9. Next research phase**
+
+I propose the following research sequence, prioritizing the equations most directly relevant to our original microscopic architecture.
+
+| Research volume | Objective                                                      |
+| --------------- | -------------------------------------------------------------- |
+| TFT-PHY-001     | Variational, Hamiltonian and constrained dynamics              |
+| TFT-PHY-002     | Gauge groups, representations and anomaly cancellation         |
+| TFT-PHY-003     | Complete Standard Model Lagrangian and parameters              |
+| TFT-PHY-004     | Einstein equations, gravitational constraints and tensor modes |
+| TFT-PHY-005     | Spectral geometry and noncommutative reconstruction            |
+| TFT-PHY-006     | Renormalization and continuum limits                           |
+| TFT-PHY-007     | Statistical mechanics and quantum thermal response             |
+| TFT-PHY-008     | Comparative quantum gravity                                    |
+| TFT-PHY-009     | Experimental constants and dimensionless invariants            |
+| TFT-PHY-010     | Unified mathematical dependency graph and Lean verification    |
+
+**Synchronization status:** this establishes the initial research index, 19 numbered canonical equations, six proof modules and the numerical reference baseline. I have chosen the proposed identifiers and research ordering; they are not recovered identifiers from the original archive. The complete literature review, archive-level reconciliation, executable numerical verification and Lean verification have not yet been performed.
+
+This is the foundation of a much larger canonical physics reference system for TFT, rather than a claim that the exhaustive investigation is already complete.
+
+The governing principle remains:
+
+\\[ \boxed{ \text{Mathematical consistency} \neq \text{Dynamical necessity} \neq \text{Physical identification} \neq \text{Empirical validation}. } \\]
+
+Ultimately, we want to determine how much of established physics can be reconstructed from the original microscopic TFT system, which additional assumptions are unavoidable, and where genuinely new physical predictions become possible.

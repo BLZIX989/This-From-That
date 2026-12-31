@@ -1,0 +1,629 @@
+# **TFT-PHY-001 — Variational, Hamiltonian and Constrained Dynamics**
+
+*Comparative research series: TFT-COMP-001 / TFT-SYNC-005*
+
+The two supplied research documents establish the comparative foundation and the canonical physics register. We can now move beyond cataloguing equations and investigate the mathematical mechanisms that generate them.
+
+The first priority is **dynamics under constraints**, because it connects the original TFT microscopic Hamiltonian, reversible geometric transformations, gauge invariance and the proposed continuum gravitational limit.
+
+We will preserve the existing PHY and C-series equation identifiers. New derivations below use the local designation **DYN-C**, without superseding the original TFT-DYN register.
+
+## **1. Fundamental dynamical reconstruction problem**
+
+Let the microscopic system be represented by
+
+\\[ \mathfrak M= (\mathcal C,\mathcal H,\mathcal U,\mathcal A,H,\rho). \\]
+
+We seek to establish the conditions under which its dynamics produces the following hierarchy:
+
+Each arrow represents an independent mathematical obligation. In particular, the existence of a microscopic Hamiltonian does not automatically establish a local relativistic continuum action.
+
+## **2. Canonical Hamiltonian mechanics**
+
+### **2.1 The Legendre transformation**
+
+Begin with the classical action
+
+\\[ S[q]=\int L(q,\dot q,t)\\,dt. \\]
+
+Define the canonical momenta
+
+\\[ \boxed{p_i=\frac{\partial L}{\partial\dot q^i}.} \tag{DYN-C.001} \\]
+
+The velocity Hessian is
+
+\\[ W\_{ij}= \frac{\partial^2L} {\partial\dot q^i\partial\dot q^j}. \\]
+
+If
+
+\\[ \det W\neq0, \\]
+
+the inverse function theorem permits a local reconstruction of the velocities from the momenta.
+
+The Hamiltonian is defined by
+
+\\[ \boxed{H(q,p,t)=p_i\dot q^i-L.} \tag{DYN-C.002} \\]
+
+Taking its differential,
+
+\\[ \begin{aligned} dH={}&\dot q^i dp_i+p_i d\dot q^i\\\ &-\frac{\partial L}{\partial q^i}dq^i -\frac{\partial L}{\partial\dot q^i}d\dot q^i -\frac{\partial L}{\partial t}dt. \end{aligned} \\]
+
+The velocity differentials cancel by DYN-C.001. Applying the Euler–Lagrange equations gives
+
+\\[ dH=\dot q^i dp_i-\dot p_i dq^i -\frac{\partial L}{\partial t}dt. \\]
+
+Comparing coefficients establishes Hamilton's equations:
+
+\\[ \boxed{ \begin{aligned} \dot q^i&=\frac{\partial H}{\partial p_i},\\\ \dot p_i&=-\frac{\partial H}{\partial q^i},\\\ \frac{\partial H}{\partial t} &=-\frac{\partial L}{\partial t}. \end{aligned} } \tag{DYN-C.003} \\]
+
+This is an exact local equivalence between regular Lagrangian and Hamiltonian dynamics.
+
+However, gauge theories generally possess singular Lagrangians. Their velocity Hessians cannot be inverted in the ordinary manner. This is why the Dirac–Bergmann constrained Hamiltonian formalism is indispensable to electromagnetism, Yang–Mills theory and canonical gravity.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.degruyterbrill.com\&sz=32)
+
+De Gruyter Brill+2
+
+
+
+### **2.2 Symplectic structure**
+
+On a canonical phase space, define
+
+\\[ \omega=\sum_i dq^i\wedge dp_i. \\]
+
+The Hamiltonian vector field is determined by
+
+\\[ \boxed{\iota\_{X_H}\omega=dH.} \tag{DYN-C.004} \\]
+
+The symplectic form is closed:
+
+\\[ d\omega=0. \\]
+
+Using Cartan's identity,
+
+\\[ \mathcal L\_{X_H}\omega =d(\iota\_{X_H}\omega)+\iota\_{X_H}d\omega. \\]
+
+Therefore,
+
+\\[ \mathcal L\_{X_H}\omega=d^2H=0. \\]
+
+We obtain the symplectic conservation theorem:
+
+\\[ \boxed{\Phi_t^\*\omega=\omega.} \tag{DYN-C.005} \\]
+
+Here \\(\Phi_t\\) is the Hamiltonian flow wherever it exists.
+
+This immediately implies preservation of the Liouville volume,
+
+\\[ \boxed{ \Phi_t^\*\left(\frac{\omega^n}{n!}\right) =\frac{\omega^n}{n!}. } \tag{DYN-C.006} \\]
+
+**TFT consequence:** microscopic reversibility alone does not establish symplecticity. A reversible central-edge switch must additionally preserve an appropriate symplectic structure if it is to admit a canonical classical Hamiltonian interpretation.
+
+## **3. Noether's theorem and conservation**
+
+Suppose an infinitesimal transformation is given by
+
+\\[ q^i\mapsto q^i+\epsilon X^i. \\]
+
+Assume the Lagrangian changes only by a total derivative,
+
+\\[ \delta L=\epsilon\frac{dB}{dt}. \\]
+
+On solutions of the Euler–Lagrange equations,
+
+\\[ \begin{aligned} \frac{\delta L}{\epsilon} &=\frac{\partial L}{\partial q^i}X^i +p_i\dot X^i\\\ &=\dot p_iX^i+p_i\dot X^i\\\ &=\frac{d}{dt}(p_iX^i). \end{aligned} \\]
+
+It follows that
+
+\\[ \frac{d}{dt}(p_iX^i-B)=0. \\]
+
+Hence the conserved Noether charge is
+
+\\[ \boxed{Q_X=p_iX^i-B.} \tag{DYN-C.007} \\]
+
+| Continuous symmetry          | Conserved quantity           |
+| ---------------------------- | ---------------------------- |
+| Time translation             | Energy                       |
+| Spatial translation          | Momentum                     |
+| Spatial rotation             | Angular momentum             |
+| Global phase rotation        | Associated \\(U(1)\\) charge |
+| Internal continuous symmetry | Corresponding Noether charge |
+
+Local gauge symmetries require a more careful treatment through Noether's second theorem and the associated constraint identities.
+
+For TFT, the distinction is particularly important: invariance under a finite discrete symmetry does not by itself imply the existence of a continuous Noether current.
+
+## **4. Dirac–Bergmann constrained dynamics**
+
+Suppose the velocity Hessian is singular,
+
+\\[ \boxed{\det W=0.} \tag{DYN-C.008} \\]
+
+The Legendre transformation may then produce primary constraints,
+
+\\[ \phi_a(q,p)=0. \\]
+
+Introduce the total Hamiltonian
+
+\\[ \boxed{H_T=H_C+u^a\phi_a.} \tag{DYN-C.009} \\]
+
+Consistency requires that the constraints remain satisfied during evolution:
+
+\\[ \boxed{ \dot\phi_a= \\{\phi_a,H_T\\} +\partial_t\phi_a \approx0. } \tag{DYN-C.010} \\]
+
+The weak equality symbol denotes equality on the constraint surface.
+
+This procedure can generate secondary constraints or determine previously undetermined multipliers. The resulting classification into first-class and second-class constraints controls the reduction to physical degrees of freedom.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.degruyterbrill.com\&sz=32)
+
+De Gruyter Brill+1
+
+
+
+### **4.1 Constraint closure**
+
+A first-class constraint system satisfies
+
+\\[ \boxed{ \\{\phi_a,\phi_b\\} =C\_{ab}{}^c(q,p)\phi_c. } \tag{DYN-C.011} \\]
+
+Suppose also that
+
+\\[ \\{\phi_a,H_C\\}=V_a{}^b\phi_b. \\]
+
+For time-independent constraints,
+
+\\[ \dot\phi_a= \left(V_a{}^b+u^cC\_{ac}{}^b\right)\phi_b. \\]
+
+Consequently, initial data satisfying the constraints remain on the constraint surface, subject to the regularity and uniqueness of the evolution.
+
+### **4.2 Second-class constraints and the Dirac bracket**
+
+For second-class constraints \\(\chi_a\\), assume that the matrix
+
+\\[ C\_{ab}=\\{\chi_a,\chi_b\\} \\]
+
+is invertible in a neighborhood of the constraint surface.
+
+Define
+
+\\[ \boxed{ \\{f,g\\}\_D= \\{f,g\\} -\\{f,\chi_a\\}(C^{-1})^{ab} \\{\chi_b,g\\}. } \tag{DYN-C.012} \\]
+
+We can directly verify that
+
+\\[ \begin{aligned} \\{\chi_c,f\\}\_D &=\\{\chi_c,f\\} -C\_{ca}(C^{-1})^{ab}\\{\chi_b,f\\}\\\ &=\\{\chi_c,f\\}-\delta_c^b\\{\chi_b,f\\}\\\ &=0. \end{aligned} \\]
+
+Therefore,
+
+\\[ \boxed{\\{\chi_c,f\\}\_D=0.} \tag{DYN-C.013} \\]
+
+This establishes that the modified bracket respects the second-class constraints exactly wherever its defining inverse exists.
+
+### **4.3 Counting physical degrees of freedom**
+
+For a regular, irreducible constraint system with \\(n\\) canonical coordinate-momentum pairs, \\(F\\) independent first-class constraints and \\(S\\) independent second-class constraints,
+
+\\[ \boxed{ N\_{\mathrm{physical}} =n-F-\frac S2. } \tag{DYN-C.014} \\]
+
+Each first-class constraint removes one phase-space dimension through the constraint and another through gauge equivalence. Each second-class constraint removes one phase-space dimension.
+
+| Physical theory                              | Canonical configuration variables | First-class constraints | Physical modes |
+| -------------------------------------------- | --------------------------------- | ----------------------- | -------------- |
+| Maxwell theory                               | 4                                 | 2                       | 2              |
+| \\(SU(2)\\) Yang–Mills                       | 12                                | 6                       | 6              |
+| \\(SU(3)\\) Yang–Mills                       | 32                                | 16                      | 16             |
+| ADM gravity, excluding lapse and shift pairs | 6                                 | 4                       | 2              |
+
+These are local classical counts in four-dimensional spacetime. In particular, the Yang–Mills counts do not imply the existence of observable free gluons in the confined quantum theory.
+
+This gives us a precise target for TFT-GEO: reconstructing six independent spatial metric components is necessary for a general three-dimensional metric, but **six metric components are not six physical gravitational propagation modes**.
+
+## **5. Canonical electromagnetism as a constrained system**
+
+Electromagnetism provides a concrete example in which gauge constraints, physical propagation and conservation can all be derived from a single action.
+
+Using natural units and metric signature \\((+,-,-,-)\\),
+
+\\[ \mathcal L=-\frac14F\_{\mu\nu}F^{\mu\nu}-J^\mu A\_\mu. \\]
+
+The canonical momentum is
+
+\\[ \pi^\mu=\frac{\partial\mathcal L} {\partial(\partial_0 A\_\mu)}. \\]
+
+Because the antisymmetric field tensor contains no \\(\dot A_0\\),
+
+\\[ \boxed{\pi^0=0.} \tag{DYN-C.015} \\]
+
+This is the primary constraint.
+
+The canonical Hamiltonian, after spatial integration by parts and neglecting boundary terms, is
+
+\\[ H_C=\int d^3x \left[ \frac12(\mathbf E^2+\mathbf B^2) -A_0(\nabla\cdot\mathbf E-\rho) +\mathbf J\cdot\mathbf A\_{\rm cov} \right], \\]
+
+where \\(\mathbf A\_{\rm cov}\\) denotes the spatial covariant components of the potential.
+
+Preserving the primary constraint gives
+
+\\[ \dot\pi^0=-\frac{\delta H_C}{\delta A_0}=0. \\]
+
+Thus,
+
+\\[ \boxed{\nabla\cdot\mathbf E-\rho=0.} \tag{DYN-C.016} \\]
+
+Gauss's law appears as a secondary constraint rather than an independent propagation equation.
+
+For source-free electromagnetism, the two constraints are first class. The physical degree-of-freedom count is therefore
+
+\\[ N\_{\mathrm{physical}}=4-2=2. \\]
+
+These are the two transverse photon polarizations.
+
+### **5.1 Exact discrete counterpart**
+
+Consider a finite oriented graph with incidence matrix \\(B\\), edge electric variables \\(E\\), and vertex charges \\(q\\).
+
+The discrete Gauss constraint is
+
+\\[ \boxed{BE=q.} \tag{DYN-C.017} \\]
+
+Suppose a graph has \\(V\\) vertices, \\(L\\) edges and \\(c_G\\) connected components.
+
+The incidence matrix satisfies
+
+\\[ \operatorname{rank}B=V-c_G. \\]
+
+By rank-nullity,
+
+\\[ \boxed{ \dim\ker B=L-V+c_G. } \tag{DYN-C.018} \\]
+
+The divergence-free electric sector is therefore the graph's cycle space.
+
+This is an exact mathematical correspondence between discrete conservation and continuum Gauss constraints. It does not yet establish the continuum photon dispersion relation or electromagnetic coupling.
+
+### **5.2 Numerical comparison of regular geometries**
+
+Using the vertex-edge graphs of the regular four-dimensional polytopes:
+
+| Geometry | Vertices | Edges | Incidence rank | Cycle-space dimension |
+| -------- | -------- | ----- | -------------- | --------------------- |
+| 5-cell   | 5        | 10    | 4              | 6                     |
+| 16-cell  | 8        | 24    | 7              | 17                    |
+| 600-cell | 120      | 720   | 119            | 601                   |
+
+02004006008005-cell16-cell600-cell
+
+These values follow exactly from the incidence-rank theorem. They refer to the original polytope graphs, not the residual-\\(V_4\\) quotient, lifted flag graph or full physical Hilbert space used in other TFT calculations.
+
+The distinction prevents us from incorrectly identifying graph-cycle dimensions with particle polarization counts.
+
+## **6. Canonical gravity and the ADM reconstruction**
+
+The ADM formulation decomposes spacetime into spatial hypersurfaces evolving through a lapse function \\(N\\) and shift vector \\(N^i\\).
+
+Using signature \\((-+++)\\),
+
+\\[ ds^2=-N^2dt^2+ q\_{ij}(dx^i+N^idt)(dx^j+N^jdt). \\]
+
+The extrinsic curvature is
+
+\\[ \boxed{ K\_{ij}= \frac1{2N} \left( \dot q\_{ij}-D_iN_j-D_jN_i \right). } \tag{DYN-C.019} \\]
+
+In natural units, after the appropriate boundary treatment, the gravitational action becomes
+
+\\[ S\_{\mathrm{ADM}} = \frac1{16\pi G} \int dt\\,d^3x\\,N\sqrt q \left[ {}^{(3)}R+K\_{ij}K^{ij}-K^2-2\Lambda \right]. \\]
+
+The canonical momentum is
+
+\\[ \boxed{ \pi^{ij} = \frac{\sqrt q}{16\pi G} (K^{ij}-q^{ij}K). } \tag{DYN-C.020} \\]
+
+The Hamiltonian action is then
+
+\\[ \boxed{ S=\int dt\\,d^3x \left[ \pi^{ij}\dot q\_{ij} -N\mathcal H-N^i\mathcal H_i \right]. } \tag{DYN-C.021} \\]
+
+For vacuum gravity,
+
+\\[ \boxed{ \begin{aligned} \mathcal H={}& \frac{16\pi G}{\sqrt q} \left( \pi^{ij}\pi\_{ij}-\frac12\pi^2 \right)\\\ &-\frac{\sqrt q}{16\pi G} ({}^{(3)}R-2\Lambda), \\\\[4pt] \mathcal H_i={}&-2D_j\pi^j{}\_i. \end{aligned} } \tag{DYN-C.022} \\]
+
+Variation with respect to lapse and shift imposes
+
+\\[ \boxed{ \mathcal H=0,\qquad \mathcal H_i=0. } \tag{DYN-C.023} \\]
+
+These are the Hamiltonian and momentum constraints of general relativity.
+
+### **6.1 The hypersurface deformation algebra**
+
+Define the smeared constraints
+
+\\[ H[N]=\int\_\Sigma N\mathcal H\\,d^3x, \\]
+
+\\[ D[\mathbf M]=\int\_\Sigma M^i\mathcal H_i\\,d^3x. \\]
+
+With consistent sign conventions and suitable boundary conditions, their Poisson brackets satisfy
+
+\\[ \boxed{ \begin{aligned} \\{D[\mathbf M],D[\mathbf N]\\} &=D[[\mathbf M,\mathbf N]],\\\ \\{D[\mathbf M],H[N]\\} &=H[\mathcal L\_{\mathbf M}N],\\\ \\{H[M],H[N]\\} &=D[q^{ij}(M\partial_jN-N\partial_jM)]. \end{aligned} } \tag{DYN-C.024} \\]
+
+The third equation is particularly significant because the inverse metric appears explicitly in the constraint algebra. Its coefficients depend on the phase-space geometry itself.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://inspirehep.net\&sz=32)
+
+INSPIRE+1
+
+
+
+This identifies a much stronger reconstruction target than merely reproducing a curvature functional.
+
+For TFT to recover canonical general relativity, the effective geometry must participate in the composition law of its dynamical transformations.
+
+## **7. The gravitational kinetic signature**
+
+There is another important mathematical consequence of the ADM action.
+
+Decompose the symmetric canonical momentum into trace and traceless parts:
+
+\\[ \pi^{ij}=\sigma^{ij}+\frac13q^{ij}\pi, \qquad q\_{ij}\sigma^{ij}=0. \\]
+
+Then
+
+\\[ \pi^{ij}\pi\_{ij} =\sigma^{ij}\sigma\_{ij}+\frac13\pi^2. \\]
+
+Consequently,
+
+\\[ \boxed{ \pi^{ij}\pi\_{ij}-\frac12\pi^2 = \sigma^{ij}\sigma\_{ij}-\frac16\pi^2. } \tag{DYN-C.025} \\]
+
+This proves that the gravitational kinetic quadratic form on the unconstrained six-dimensional symmetric-tensor space has one negative direction and five positive directions.
+
+### **ADM kinetic signature**
+
+\\[ \operatorname{signature}(\mathcal G\_{\mathrm{ADM}})=(5,1) \\]
+
+Signature before imposing the gravitational constraints and reducing to physical modes.
+
+### **7.1 Implications for Spectral Positivity Governance**
+
+Our microscopic spectral positivity condition is
+
+\\[ K\_{\mathrm{micro}}\succeq0. \\]
+
+The ADM kinetic form is indefinite before constraint reduction.
+
+These statements need not contradict one another because they concern different mathematical objects. However, they cannot be identified directly.
+
+Suppose a proposed reconstruction takes the form
+
+\\[ G\_{\mathrm{eff}}=J^\dagger K\_{\mathrm{micro}}J, \\]
+
+where \\(J\\) maps geometric variations into microscopic excitations.
+
+Then for every variation \\(v\\),
+
+\\[ v^\dagger G\_{\mathrm{eff}}v =(Jv)^\dagger K\_{\mathrm{micro}}(Jv)\geq0. \\]
+
+Therefore,
+
+\\[ \boxed{ K\_{\mathrm{micro}}\succeq0 \implies J^\dagger K\_{\mathrm{micro}}J\succeq0. } \tag{DYN-C.026} \\]
+
+**Obstruction theorem:** no positive-semidefinite microscopic operator can reproduce the full indefinite ADM kinetic form through a simple congruence transformation.
+
+This is an exact algebraic obstruction to a particular class of gravitational reconstruction mechanisms.
+
+It does not rule out emergence through constrained reduction, effective Lorentzian actions, additional variables or other dynamical mechanisms. It does establish that a positive spectral response alone is insufficient to identify the unreduced ADM kinetic structure.
+
+This deserves to be preserved alongside the earlier TFT curvature-sign obstructions.
+
+## **8. Gauge-compatible evolution on changing geometries**
+
+We can now extend PHY.006 into a more general finite-dimensional theorem directly relevant to TFT-DYN-001.
+
+Let each admissible geometry \\(G\\) possess a Hilbert space \\(\mathcal H_G\\) and physical projector \\(P_G\\).
+
+Construct the direct-sum Hilbert space
+
+\\[ \mathcal H\_{\mathrm{total}} =\bigoplus_G\mathcal H_G \\]
+
+and the global physical projector
+
+\\[ P=\bigoplus_GP_G. \\]
+
+Let the Hamiltonian have block components
+
+\\[ H\_{G'G}:\mathcal H_G\rightarrow\mathcal H\_{G'}. \\]
+
+Assume a finite collection of geometries and finite-dimensional Hilbert spaces.
+
+### **Theorem — Blockwise gauge preservation**
+
+The Hamiltonian preserves the physical subspace if and only if
+
+\\[ \boxed{ P\_{G'}H\_{G'G}=H\_{G'G}P_G \quad\forall G,G', } \tag{DYN-C.027} \\]
+
+provided \\(H=H^\dagger\\).
+
+**Proof.** The blocks of the commutator are
+
+\\[ [P,H]\_{G'G} =P\_{G'}H\_{G'G}-H\_{G'G}P_G. \\]
+
+Therefore,
+
+\\[ [P,H]=0 \iff P\_{G'}H\_{G'G}=H\_{G'G}P_G. \\]
+
+Self-adjointness ensures that invariance of the physical subspace also implies invariance of its orthogonal complement. PHY.005 then establishes preservation under unitary evolution.
+
+\\[ \boxed{ [P,e^{-itH/\hbar}]=0. } \tag{DYN-C.028} \\]
+
+This is an exact characterization of gauge-compatible quantum evolution across a finite collection of changing geometries.
+
+### **8.1 Reversible transport obstruction**
+
+Suppose an elementary geometric switch is represented by a unitary map
+
+\\[ T\_{G'G}:\mathcal H_G\rightarrow\mathcal H\_{G'}. \\]
+
+Require
+
+\\[ P\_{G'}T\_{G'G}=T\_{G'G}P_G. \\]
+
+Multiplying by the adjoint,
+
+\\[ P\_{G'}=T\_{G'G}P_GT\_{G'G}^\dagger. \\]
+
+Taking traces gives
+
+\\[ \boxed{ \operatorname{rank}P\_{G'} =\operatorname{rank}P_G. } \tag{DYN-C.029} \\]
+
+Thus, if two admissible geometries have different physical Hilbert-space dimensions, no unitary intertwiner between their complete Hilbert spaces can satisfy the required projector identity.
+
+The converse also holds for abstract finite-dimensional Hilbert spaces of equal total dimension and equal projector rank: one can choose orthonormal bases of the physical and complementary subspaces and construct a unitary mapping between them.
+
+But such an abstract construction does not guarantee compatibility with the original TFT quaternion transporter, locality or the microscopic observable algebra.
+
+### **8.2 Gauge projection is not automatically unitary**
+
+For an arbitrary proposed transition \\(T\\), define its projected version,
+
+\\[ \widetilde T=P\_{G'}TP_G. \\]
+
+This map satisfies the projector compatibility condition by construction.
+
+However,
+
+\\[ \widetilde T^\dagger\widetilde T =P_GT^\dagger P\_{G'}TP_G. \\]
+
+If \\(T\\) is unitary,
+
+\\[ \boxed{ P_G-\widetilde T^\dagger\widetilde T =P_GT^\dagger(I-P\_{G'})TP_G \succeq0. } \tag{DYN-C.030} \\]
+
+For every physical state \\(\psi\\),
+
+\\[ \boxed{ \\|\psi\\|^2-\\|\widetilde T\psi\\|^2 = \\|(I-P\_{G'})T\psi\\|^2. } \tag{DYN-C.031} \\]
+
+This is an exact expression for gauge leakage.
+
+Projection can eliminate unphysical components, but it generally does so at the cost of norm preservation. It cannot automatically repair a reversible microscopic transition.
+
+### **Interactive exact two-state example**
+
+Consider a unitary rotation of a physical state into a two-dimensional Hilbert space containing one physical and one unphysical direction.
+
+\\[ T(\theta)=\begin{pmatrix}\cos\theta&-\sin\theta\\\\\sin\theta&\cos\theta\end{pmatrix} \\]
+
+Transition angle
+
+## **30°**
+
+0°
+
+45°
+
+90°
+
+Physical probability
+
+**75.000%**
+
+Gauge leakage
+
+**25.000%**
+
+\\[ \\|PT\psi\\|^2=0.750000 \\]
+
+The original rotation remains unitary, but its projection onto the physical subspace generally does not.
+
+Exact benchmark values:
+
+| Rotation       | Physical probability | Gauge leakage |
+| -------------- | -------------------- | ------------- |
+| \\(0^\circ\\)  | \\(1\\)              | \\(0\\)       |
+| \\(30^\circ\\) | \\(3/4\\)            | \\(1/4\\)     |
+| \\(45^\circ\\) | \\(1/2\\)            | \\(1/2\\)     |
+| \\(60^\circ\\) | \\(1/4\\)            | \\(3/4\\)     |
+| \\(90^\circ\\) | \\(0\\)              | \\(1\\)       |
+
+These are analytically exact numerical benchmarks for a minimal model, not measurements or simulations of the archived TFT transporter.
+
+## **9. Comparative research results**
+
+| Result                                       | Equation      | Verification                    |
+| -------------------------------------------- | ------------- | ------------------------------- |
+| Legendre transformation                      | DYN-C.001–003 | Mathematical derivation         |
+| Symplectic conservation                      | DYN-C.004–006 | Proven                          |
+| Noether conservation                         | DYN-C.007     | Proven                          |
+| Constraint consistency                       | DYN-C.008–011 | Conditional derivation          |
+| Dirac bracket constraint preservation        | DYN-C.012–013 | Proven                          |
+| Physical mode counting                       | DYN-C.014     | Established                     |
+| Electromagnetic constraints                  | DYN-C.015–016 | Derived                         |
+| Graph cycle-space dimension                  | DYN-C.017–018 | Proven                          |
+| ADM canonical dynamics                       | DYN-C.019–024 | Established reference equations |
+| ADM kinetic signature                        | DYN-C.025     | Proven                          |
+| Positive-operator reconstruction obstruction | DYN-C.026     | Proven                          |
+| Changing-geometry gauge compatibility        | DYN-C.027–028 | Proven                          |
+| Physical-rank obstruction                    | DYN-C.029     | Proven                          |
+| Exact gauge-leakage identity                 | DYN-C.030–031 | Proven                          |
+
+## **10. Primary academic references**
+
+**Henneaux and Teitelboim — Quantization of Gauge Systems**
+
+Foundational treatment of constrained dynamics, gauge symmetry, reduced phase spaces and BRST quantization.
+
+[Academic publication](https://www.degruyterbrill.com/document/doi/10.1515/9780691213866/html?utm_source=chatgpt.com)
+
+**Brian P. Dolan — Constrained Dynamics in the Hamiltonian Formalism**
+
+Mathematical development of finite-dimensional constrained systems and Dirac brackets.
+
+[Research lecture notes](https://arxiv.org/abs/2112.12216?utm_source=chatgpt.com)
+
+**Bekaert and Park — Symmetries and Dynamics in Constrained Systems**
+
+Detailed comparative treatment of Hamiltonian symmetries, constraints and conservation.
+
+[INSPIRE-HEP publication](https://inspirehep.net/literature/818454?utm_source=chatgpt.com)
+
+**Canonical General Relativity — ADM formulation**
+
+Gravitational phase space, canonical momenta, constraint algebra and initial-value structure.
+
+[Reference equations and literature](https://www.phy.olemiss.edu/~luca/Topics/gr/adm.html?utm_source=chatgpt.com)
+
+## **11. Synchronization with This From That**
+
+The most important outcome of this investigation is that we now have three precise mathematical tests for the original microscopic dynamical architecture:
+
+\\[ \boxed{ \begin{aligned} P\_{G'}T\_{G'G}&=T\_{G'G}P_G,\\\ \operatorname{rank}P\_{G'}&=\operatorname{rank}P_G,\\\ \\|(I-P\_{G'})T\_{G'G}P_G\\|&=0. \end{aligned} } \\]
+
+The second condition applies when the transition is required to be a unitary intertwiner between complete finite-dimensional Hilbert spaces.
+
+Together with the gravitational kinetic-signature obstruction, these provide concrete falsification criteria.
+
+| TFT program | New comparative requirement                                          |
+| ----------- | -------------------------------------------------------------------- |
+| TFT-DYN     | Establish physical-state transport                                   |
+| TFT-GEO     | Recover the metric-dependent constraint algebra                      |
+| TFT-REL     | Preserve transporters and physical constraint structure              |
+| TFT-SPG     | Distinguish spectral positivity from gravitational kinetic signature |
+| TFT-BRIDGE  | Establish constrained continuum dynamics                             |
+| TFT-LEAN    | Formalize the new algebraic theorems                                 |
+| TFT-CAL     | Preserve independent physical normalization requirements             |
+
+**Synchronization status:** 31 local canonical equations have been introduced. The derivations are analytic, with exact numerical benchmarks for the graph and two-state examples. No Lean verification or executable simulation of the original central-edge switch has been performed. I selected constrained dynamics as an intermediate volume because it connects directly to TFT-DYN; the supplied comparative document identifies Standard Model representation theory as its next dedicated volume. Neither sequence supersedes the other, and no external archive has been modified.
+
+## **12. Next investigation**
+
+**TFT-COMP-002 — Standard Model Representation Theory, Anomaly Cancellation and Precision Physical Parameters**
+
+The next volume should investigate the mathematical origin of
+
+\\[ SU(3)\_C\times SU(2)\_L\times U(1)\_Y, \\]
+
+including the global quotient structure, chiral representations, hypercharge assignments, anomaly cancellation, electroweak mixing, Yukawa interactions and renormalization.
+
+In particular, we should determine which relationships follow necessarily from the specified representations:
+
+\\[ \boxed{ \begin{aligned} Q&=T_3+Y,\\\ \operatorname{Tr}Y&=0,\\\ \operatorname{Tr}Y^3&=0,\\\ m_W&=\frac{gv}{2},\\\ m_Z&=\frac{v}{2}\sqrt{g^2+g'^2},\\\ m\_\gamma&=0. \end{aligned} } \\]
+
+The anomaly traces must be evaluated over the appropriate left-handed Weyl fermion content.
+
+This will bring the comparative investigation directly into contact with our electromagnetic alignment coefficient \\(c_R\\), microscopic charge separation, gauge-group reconstruction and the unresolved origin of the observed coupling constants.
+
+The objective is not simply to recover the Standard Model equations. It is to establish exactly how much of their structure can be derived, how much must be specified, and which of those specifications the original TFT dynamics might independently generate.

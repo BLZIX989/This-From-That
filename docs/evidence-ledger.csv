@@ -14,3 +14,10 @@ PCV string and spin,benchmark,numerical,partial arithmetic,yes,known benchmark,n
 SEL-001,yes,two rings previously reported,no,no,not assessed,complete spectrum only
 GRSM.B01,partial,model specific,no full equivalence,yes,not assessed,open common action
 GR and SM reconstruction,conditional,model specific,no full derivation,yes,known effective theories,physical emergence open
+TFT-SYNC-006 comparative registry,source-stated,229 tags and 620 routes verified,pending-check,yes,external reference,index and provenance only
+TFT-SYNC-006 gauge leakage and rank obstruction,conditional finite theorem,exact illustrative matrices,pending-check,yes,known algebra,original electronic gauge projector open
+TFT-SYNC-006 ADM signature obstruction,conditional finite theorem,exact symbolic signature,pending-check,yes,known algebra,unreduced ADM not physical quotient
+TFT-SYNC-006 minimal SM anomaly and hypercharge branches,conditional theorem,exact rational and symbolic,pending-check,yes,known or comparative,assumed representations and nonselection
+TFT-SYNC-006 electroweak Gram kernel,conditional theorem,exact symbolic,pending-check,yes,known algebra,assumed scalar vacuum; no physical identification
+TFT-SYNC-006 frozen one-loop RG separation,conditional theorem,exact rational and 45-digit rerun,pending-check,yes,reference benchmark,no UV completion claim
+TFT-SYNC-006 graph-only switches,archived degree sector,465 states and reversible connected graph,not checked,yes,reference reproduction,not electronic gauge transport
