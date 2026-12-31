@@ -1,0 +1,64 @@
+
+============================================================================
+
+             PyR@TE version 3.0 released August 4th 2020
+
+       L. Sartore,
+
+       F. Lyonnet, I. Schienbein (version 2)
+       and F.Staub, A.Wingerter (version 1)
+    Please cite arXiv:2007.12700
+    Also, please consider citing 1906.04625 when using the 3-loop results
+
+============================================================================
+
+Loading the YAML file: /tmp/tft-pyrate-6i41mv_d/pyrate-master/models/FSG_SM3RHN.model ... Done.
+Loading the model ... Done.
+Expanding the Lagrangian ...
+     |###                 | 14.3%      |######              | 28.6%      |#########           | 42.9%      |###########         | 57.1%      |##############      | 71.4%      |#################   | 85.7%      |####################| 100.0%  (0.078 seconds)
+Mapping the model onto the general Lagrangian ...
+     |###                 | 14.3%      |######              | 28.6%      |#########           | 42.9%      |###########         | 57.1%      |##############      | 71.4%      |#################   | 85.7%      |####################| 100.0%  (0.007 seconds)
+Initializing tensor quantities... Done. (2.603 seconds)
+Checking gauge invariance ... All OK ! (0.119 seconds)
+Computing the RGES ...
+     -> GaugeCouplings
+         -> 1-loop
+         |          | 0.0%          |###       | 33.3%          |#######   | 66.7%          |##########| 100.0%  (0.002 seconds)
+         -> 2-loop
+         |          | 0.0%          |###       | 33.3%          |#######   | 66.7%          |##########| 100.0%  (0.006 seconds)
+     -> Yukawas
+         -> 1-loop
+         |          | 0.0%          |##        | 25.0%          |#####     | 50.0%          |########  | 75.0%          |##########| 100.0%  (0.065 seconds)
+         -> 2-loop
+         |          | 0.0%          |##        | 25.0%          |#####     | 50.0%          |########  | 75.0%          |##########| 100.0%  (0.390 seconds)
+     -> QuarticTerms
+         -> 1-loop
+         |          | 0.0%          |##########| 100.0%  (0.046 seconds)
+         -> 2-loop
+         |          | 0.0%          |##########| 100.0%  (0.691 seconds)
+     -> FermionMasses
+         -> 1-loop
+         |          | 0.0%          |##########| 100.0%  (0.001 seconds)
+         -> 2-loop
+         |          | 0.0%          |##########| 100.0%  (0.014 seconds)
+     -> ScalarMasses
+         -> 1-loop
+         |          | 0.0%          |##########| 100.0%  (0.006 seconds)
+         -> 2-loop
+         |          | 0.0%          |##########| 100.0%  (0.269 seconds)
+     -> Vevs
+         -> 1-loop
+         |          | 0.0%          |##########| 100.0%  (0.000 seconds)
+         -> 2-loop
+         |          | 0.0%          |##########| 100.0%  (0.004 seconds)
+    ... Done
+Re-combining the RGES ...
+     |#                   | 4.5%      |##                  | 9.1%      |###                 | 13.6%      |####                | 18.2%      |#####               | 22.7%      |#####               | 27.3%      |######              | 31.8%      |#######             | 36.4%      |########            | 40.9%      |#########           | 45.5%      |##########          | 50.0%      |###########         | 54.5%      |############        | 59.1%      |#############       | 63.6%      |##############      | 68.2%      |###############     | 72.7%      |###############     | 77.3%      |################    | 81.8%      |#################   | 86.4%      |##################  | 90.9%      |################### | 95.5%      |####################| 100.0%  (0.459 seconds)
+Applying substitutions ...
+-> All done in 5.314 seconds.
+
+Exporting results...
+	Exporting to Python... Done.
+Running user-defined commands : 
+	-> 'true'
+End of the run.

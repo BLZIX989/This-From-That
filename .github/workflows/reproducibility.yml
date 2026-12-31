@@ -238,3 +238,66 @@ jobs:
         with:
           name: rev-p1-ym-lean-log
           path: ${{ runner.temp }}/rev-p1-ym.log
+
+  rev_geometry_rebuild_lean:
+    needs: integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Kernel-check reconstructed chart and action foundations
+        working-directory: formal/lean-4.19
+        run: |
+          set -o pipefail
+          lake env lean rev-geometry-rebuild/GeometryRebuild.lean | tee "$RUNNER_TEMP/rev-geometry-rebuild.log"
+          python - "$RUNNER_TEMP/rev-geometry-rebuild.log" <<'PY'
+          import sys,pathlib
+          sys.path.insert(0,'../../scripts')
+          from check_repository import reports,expected_reports
+          actual=reports(pathlib.Path(sys.argv[1]).read_text())
+          expected=expected_reports(pathlib.Path('rev-geometry-rebuild/GeometryRebuild.lean').read_text())
+          assert len(actual)==len(expected) and all(a==e or a.endswith('.'+e) for a,e in zip(actual,expected))
+          print(f'Verified {len(actual)} dependency reports')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rev-geometry-rebuild-lean-log
+          path: ${{ runner.temp }}/rev-geometry-rebuild.log
+
+  rev_geometry_rebuild_pyrate:
+    needs: integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned PyR@TE dependencies
+        run: python -m pip install -r computational/rev-geometry-rebuild/requirements-pyrate.txt
+      - name: Replay exact curvature and gauge certificates
+        run: PYTHONDONTWRITEBYTECODE=1 python computational/rev-geometry-rebuild/certificate.py --check computational/rev-geometry-rebuild/results.json
+      - name: Fresh generation from original archive and compare exports
+        run: |
+          set -e
+          python computational/rev-geometry-rebuild/regenerate.py --archive pyrate-master.zip --output "$RUNNER_TEMP/pyrate-geometry-rebuild"
+          for p in computational/rev-geometry-rebuild/generated/*_RGEs.py; do
+            cmp "$p" "$RUNNER_TEMP/pyrate-geometry-rebuild/${p##*/}"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rev-geometry-rebuild-pyrate
+          path: ${{ runner.temp }}/pyrate-geometry-rebuild

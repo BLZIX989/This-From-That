@@ -1,0 +1,5 @@
+SM 1 PASS
+SM 2 PASS
+FSG_SM3RHN 2 PASS
+62 exact/computational checks PASS; SymPy 1.14.0; maximum gauge error 1.354923200000000 ULP
+fresh outputs byte-identical
