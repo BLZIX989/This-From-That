@@ -183,7 +183,7 @@ def certify(archive):
             "scope":"tree-level matching and exact rational bracketing; the ±1 sigma input interval is not a deterministic confidence bound"}}
 if __name__=="__main__":
     p=argparse.ArgumentParser()
-    p.add_argument("--archive",type=Path,default=Path("pyrate-master.zip"))
+    p.add_argument("--archive",type=Path,default=Path("sources/supplied/pyrate/pyrate-master.zip"))
     p.add_argument("--check",type=Path)
     p.add_argument("--write",type=Path)
     a=p.parse_args()

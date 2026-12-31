@@ -29,6 +29,6 @@ def run(archive,out):
             print(name,loop,"PASS",flush=True)
 if __name__=="__main__":
     a=argparse.ArgumentParser()
-    a.add_argument("--archive",type=P,default=P("pyrate-master.zip"))
+    a.add_argument("--archive",type=P,default=P("sources/supplied/pyrate/pyrate-master.zip"))
     a.add_argument("--output",type=P,required=True)
     v=a.parse_args();run(v.archive.resolve(),v.output)
