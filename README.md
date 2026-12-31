@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 30, 2026 · **Status:** Active research · **Current frontier:** SEL-001 follow-up — certify transported-exchange source response and its microscopic identification; see the [current frontier](docs/current-frontier.md)
+**Author:** Keith Blaze · **Proof checkpoint:** December 31, 2026 · **Status:** Active research · **Current frontier:** SEL-001 / BRIDGE-014 — certified transported-exchange response and original electronic source map; parallel gauge frontier GRSM.B11 / GAUGE-003C — spin-inclusive excitation selection. See the [current frontier](docs/current-frontier.md).
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -28,7 +28,12 @@
 | [Bridge 003 — gauge-dressed current](manuscripts/bridges/TFT_BRIDGE_003_Gauge_Dressed_Current.pdf) | External-link phase response and controlled finite-model limit |
 | [C36 finite microscopic model](manuscripts/finite-microscopic/This_From_That_C36.pdf) | Explicit finite gauge benchmark, Gauss constraints and interacting plaquette |
 | [Lean 4 formalization](formal/README.md) | Browsable source versions, archived kernel-check logs and instructions |
-| [COSMO-019–025 — discrete–continuum voxel program](docs/cosmo/README.md) | Exact fourth-order SU(2) cube and bulk operator, metric tangent obstruction, fixed-regulator gap, uniform local residue, shear-sensitive metric sources, Lean certificates and next-stage plan |
+| [COSMO-019–028 — discrete–continuum voxel program](docs/cosmo/README.md) | Fourth-order SU(2) bulk operator, fixed-regulator gap/residue, metric response, gravitational obstructions and collective phase-space tests |
+| [GAUGE-001–003C — microscopic gauge selection](docs/gauge-003c/README.md) | Collective carrier, fourth-order transfer, spin-inclusive ground obstruction and normalized excitation response |
+| [GAUGE-003C-M — spectral distinction](docs/gauge-003c-moments/README.md) | Exact tenth-order trace-moment separation and vacuum probe sum rules |
+| [VAR-001 — variational nilpotency](docs/variational/TFT_VAR_001.md) | Conditional factorization theorem, microscopic compatibility and counterexamples |
+| [SYNC-006 — comparative physics](docs/comparative-physics/README.md) | Independent comparative benchmarks and mapping to GR–SM proof obligations |
+| [Variable-metric Polyakov benchmark](https://github.com/BLZIX989/This-From-That/pull/13) | Exact rational variations, auxiliary metric and Weyl identities, convergence diagnostics and Lean checks |
 | [Computational reproducibility](computational/README.md) | Exact certificates, numerical diagnostics, recorded JSON outputs and commands |
 
 ## Mathematical architecture
@@ -66,13 +71,98 @@ The [full equation registry](docs/canonical-equations.md) specifies each model a
 | Microscopic exchange | Constructive exchange, singlet selection in a specified benchmark | [Exchange archive](reproducibility/finite-microscopic/TFT_FM34_Exchange_Reproducibility.zip); analytical proof and computational certificates; Lean draft |
 | C36 dynamics | Neutral-state counting and finite plaquette spectral certificates | [C36 archive](reproducibility/finite-microscopic/TFT_C36_Complete_Reproducibility.zip); full-size gap argument is analytical, not fully kernel-formalized |
 | Calibration and renormalization | Conditional selection inequalities and finite matching | [Calibration](manuscripts/calibration-geometry/TFT_Calibration.pdf), [renormalized selection](manuscripts/calibration-geometry/TFT_Renormalized_Selection.pdf); not predictions of measured constants |
+| Variational compatibility | Nilpotency, gauge symmetry and positive response interlock for a specified quadratic action | [VAR-001](docs/variational/TFT_VAR_001.md); no unconditional equivalence or physical action reconstruction |
+| Collective gauge selection | Neutral multiplicity algebra and microscopic fourth-order propagation; strict ground-sector nonselection | [GAUGE-003B](docs/gauge-003b-maximal/README.md), [GAUGE-003C](docs/gauge-003c/README.md); excited-sector selection open |
+| Geometry and gravitational response | Fixed-regulator spectral control, six-component metric source and induced inertia | [COSMO-022–028](docs/cosmo/README.md); autonomous metric dynamics, first-class constraints and physical tensor propagation open |
+| Worldsheet benchmark | Exact variable-metric Polyakov action and local algebra | [Merged implementation](https://github.com/BLZIX989/This-From-That/pull/13); microscopic worldsheet selection and general continuum convergence open |
 | Microscopic-to-physical bridge | Controlled effective descriptions and independent physical identification | [Canonical reference](docs/canonical-equations.md#physical-validation-and-open-problems); open |
 
 A **mathematical theorem** concerns precise hypotheses. A **microscopic derivation** concerns a specified model. A **physical identification** requires independent evidence relating the model to observed quantities. One does not automatically imply the next.
 
+## Latest merged results — December 31, 2026
+
+The [GR–SM bridge map](docs/gr-sm/README.md) routes 5,540 source records through 26 explicit proof obligations. Routing is not proof of equation equivalence or physical emergence. The [comparative-physics integration](docs/comparative-physics/README.md) strengthens acceptance tests without changing canonical equations or promoting existing proof statuses.
+
+### VAR-001 — stationary action, topology and spectral positivity
+
+For fixed real linear maps B, D and a positive-definite response M, the source-free quadratic action and Hessian satisfy
+
+```math
+S_0[A]=\tfrac12(DA)^TM(DA),\qquad K=D^TMD\succeq0,\qquad M\succ0,
+```
+
+```math
+DB=0\quad\Longleftrightarrow\quad S_0[A+B\lambda]=S_0[A]\ \forall A,\lambda
+\quad\Longleftrightarrow\quad KB=0.
+```
+
+With a compatible source J, stationarity produces KA=J and B^T J=0. Solvability additionally requires orthogonality to all of ker K, including cohomological zero directions; stationarity alone does not imply boundary nilpotency. For a fixed geometric D, a positive-semidefinite symmetric response can factor through D with strictly positive M precisely when its kernel agrees with ker D. The original nonflat projectivity law also obstructs naive transported-loop nilpotency; ordinary cellular boundary nilpotency is not invalidated.
+
+[Derivation and 32 scoped equations](docs/variational/TFT_VAR_001.md) · [exact computational certificate](computational/var-001/README.md). This is a finite variational benchmark and microscopic compatibility test, not a new fundamental equation or a completed effective-action derivation.
+
+### GAUGE-001–003C — collective symmetry, transport and spectral selection
+
+| Checkpoint | Established result | Remaining limitation |
+| --- | --- | --- |
+| [GAUGE-001](docs/gauge-001/README.md) | Original 3,600-node, 7,200-edge flag-orbit lift has nonflat spin holonomy; restricted connected, number-preserving, on-site one-particle symmetry commuting with the finite gauge action and acting trivially on link registers is only the common number U(1). Four-spin matched characters on two orbits furnish a neutral 27-dimensional spin-inclusive sector and an M3(C) multiplicity algebra. | Not electromagnetic U(1) or physical color; neutrality alone also permits larger multiplicities. |
+| [GAUGE-002](docs/gauge-002/README.md) / [holonomy continuation](docs/gauge-002-holonomy/README.md) | Exact fourth-order neutral pair transfer is scalar on the three labels in adapted edge frames. The 9,000-position pair cover has four components; one permits full parallel su(3), three have smaller centralizers. The fixed-location pair algebra is not conserved at fourth order. | Transfer matrix elements are not the complete effective Hamiltonian or a dynamical gauge connection. |
+| [GAUGE-003A](docs/gauge-003a/README.md) / [connected-support analysis](docs/gauge-003/README.md) | Exact 27,000-dimensional reduced kinetic spectrum: 83 distinct eigenvalues, ninefold minimum, zero triplet-selection gap; coherent microscopic embedding is isometric but not invariant under H2. Disconnected fourth-order supports cancel in the normalized expansion; 4,800 connected support sets remain. | The reduced spin-suppressed kinetic operator is not the full physical microscopic spectrum. |
+| [GAUGE-003B (PR #27)](docs/gauge-003b-pair-bound/README.md) | Rigorous positive isolated-pair ground-energy cost, including entangled spin states; vanishing normalized pair ground weight at sufficiently small hopping in the fixed finite model. | Not a full many-body spectral gap or uniform refinement bound. |
+| [GAUGE-003B (PR #28)](docs/gauge-003b-maximal/README.md) | Every ground state of the specified physical second-order exchange model lies in the all-spin-two sector. Original pair generators vanish on the true ground projector. Two excitation classes: 5,400 transposition and 3,600 three-cycle pair positions. | A collective color carrier must be sought in excited sectors or a distinct controlled regime, not identified with the second-order vacuum. |
+| [GAUGE-003C](docs/gauge-003c/README.md) | Normalized gauge-neutral insertion measures, positive threshold, exact first and second moment sum rules and equal class centroids for the invariant vacuum ensemble. | Actual vacuum correlations, visible spectral edges, isolated projectors and individual pole residues remain unknown. |
+| [GAUGE-003C-M](docs/gauge-003c-moments/README.md) | Normalized spin-sector trace moments agree through order nine and differ exactly at order ten; hence the two classes have distinct full trace spectra. | Not a proof of unequal lowest energies, actual ground-state response separation or physical color selection. |
+
+The exact transfer coefficient at U=kappa=1 is Gamma_0=65/12 in model units; the fourth-order matrix element is minus a^4 Gamma_0 times the identity in the selected adapted frames. The reduced kinetic operator has minimum -4a^4 Gamma_0 and spectral gap above its nine-dimensional ground space
+
+```math
+\Delta_{\rm kin}=\frac{7-3\sqrt5}{2}a^4\Gamma_0,\qquad
+\Delta_{\rm selection}^{\rm kin}=0.
+```
+
+Spin-inclusive exchange gives the independent paired-sector lower bound
+
+```math
+E_2(\mathrm{pair})-E_2(\mathrm{all\ spin\ two})\ge
+\frac{J_{\rm ex}}{20724481}>0.
+```
+
+For the symmetry-invariant finite ground ensemble, the dimensionless normalized creation-response moments obey
+
+```math
+6\le m_{1,T}=m_{1,C}\le18,\qquad m_{2,p}\le324.
+```
+
+In contrast, for the normalized **sector trace** moments (not the vacuum insertion moments), using K=H2/J_ex+28800 I,
+
+```math
+\tau_T(K_T^n)-\tau_C(K_C^n)=0\quad(0\le n\le9),\qquad
+\tau_T(K_T^{10})-\tau_C(K_C^{10})=\frac{9911582720}{3}.
+```
+
+The per-representative high-temperature spin-only free energy favors the transposition class sufficiently near zero dimensionless inverse temperature. This does not order the zero-temperature spectral edges. All coefficients above are finite model quantities, not measured particle masses or couplings. No new Lean proof or full 3,600-spin diagonalization is claimed for this campaign.
+
+**Next gauge acceptance gate (GRSM.B11 remains OPEN):** certify relative excitation-sector spectral edges with errors smaller than any proposed separation; compute actual connected vacuum correlations and source residues; isolate a projector independently of the desired color multiplicity; derive the complete spin-resolved normalized fourth-order interaction (including folded terms); test leakage, algebra closure, dispersion and Ward identities. No new selection term is assumed.
+
+### Variable-metric Polyakov benchmark
+
+The [merged worldsheet implementation](https://github.com/BLZIX989/This-From-That/pull/13) supplies exact rational action evaluation for prescribed face metrics, covariant and contravariant metric variations, stress-tensor identities, Weyl invariance, auxiliary metric stationarity and the on-shell area identity. Seven new test groups passed, 18 refinement records reproduced byte-for-byte, and the tested error decreased by a factor of four per refinement doubling. [Eleven Lean axiom-dependency reports](formal/logs/polyakov-worldsheet.log) concern local algebra, not formal functional differentiation or general continuum convergence. Microscopic worldsheet selection, tension determination and physical string identification remain open.
+
+### Grand Unified Theory Convergence Index (GUT-GCI-001)
+
+| Milestone | Research assessment |
+| --- | --- |
+| GCI-0 — Structural compatibility | Established within specified finite models |
+| GCI-1 — Variational integration | Conditional |
+| GCI-2 — Microscopic emergence | Partial |
+| GCI-3 — Structural selection | Partial; exact selection and nonselection theorems in specified sectors |
+| GCI-4 — Quantitative unification | Open |
+| GCI-5 — Predictive unification | Open |
+
+This is a scope-limited assessment, not a new milestone award. No complete derivation of GR, the Standard Model group/matter content, measured interactions or physical continuum dynamics is claimed.
+
 ## Historical checkpoints — spectral reconstruction and continuum admissibility
 
-The checkpoint extends the finite-model program through BRIDGE-013 and the distinct COSMO-019–025 voxel investigation. See the [reconciled derivation](docs/gr-sm/bridge-009-013-spectral-decoupling.md), [LaTeX source](sources/latex/bridges/TFT_BRIDGE_009_013_Continuation.tex), [reproducibility archive](reproducibility/bridges/TFT_BRIDGE_009_013_Reproducibility.zip) and [Lean candidate](formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean). The numerical correction supersedes the affected BRIDGE-008–011 estimates without replacing their historical sources.
+Earlier checkpoints extend the finite-model program through BRIDGE-013 and the distinct COSMO-019–028 voxel investigation. See the [reconciled derivation](docs/gr-sm/bridge-009-013-spectral-decoupling.md), [LaTeX source](sources/latex/bridges/TFT_BRIDGE_009_013_Continuation.tex), [reproducibility archive](reproducibility/bridges/TFT_BRIDGE_009_013_Reproducibility.zip) and [Lean candidate](formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean). The numerical correction supersedes the affected BRIDGE-008–011 estimates without replacing their historical sources.
 
 | Investigation | Current result | Evidence status |
 | --- | --- | --- |
@@ -230,9 +320,15 @@ lake exe cache get
 bash verify.sh
 ```
 
-The default verification target includes 25 source versions with archived or fresh checks and one new BRIDGE-009–013 pending-check candidate; successful fresh kernel and axiom reports are required before describing the candidate as verified. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
+The [formal verification register](formal/README.md) records 32 distinct Lean source versions across 46 direct source occurrences: 21 historical versions, nine freshly checked COSMO/BRIDGE sources, one merged Polyakov module and one BRIDGE-009–013 pending-check candidate. The default target selects 26 source versions (25 archived-check and one pending-check); that target count is not a fresh pass count. Successful kernel and axiom reports are required before describing the candidate as verified. Two unverified drafts and the separate Lean 4.37.1 companion are excluded. Both versions of the core file are retained and checked independently. See [formal verification](formal/README.md) for scope and logs.
 
 Python certificates are organized by their original experiment; see [computational instructions](computational/README.md). Exact and floating-point calculations are distinguished.
+
+### Main-branch reproducibility checkpoint
+
+[PR #31](https://github.com/BLZIX989/This-From-That/pull/31) reconciles overlapping GAUGE-003B/C merges: historical PR #27 is restored at the required canonical path and preserved under `gauge-003b-pair-bound`, while PR #28 is preserved under `gauge-003b-maximal`. The two GAUGE-003C branches remain separate. Central provenance, equation registers and both workflows were repaired; 42 scoped gauge provenance hashes and five affected certificate replays passed locally before merging. No canonical research equations were changed.
+
+At the inspected main commit [`c8626af`](https://github.com/BLZIX989/This-From-That/commit/c8626af4efbb7a98a65e0f6ac369e48a44c5160e), the [dedicated exact-selection workflow](https://github.com/BLZIX989/This-From-That/actions/runs/52906272251) passed; the [full Reproducibility workflow](https://github.com/BLZIX989/This-From-That/actions/runs/52906272235) also passed. Both runs certify the same inspected main commit within their configured verification scope. This README-only update produces a new commit, whose own workflow results must be checked separately; neither a workflow pass nor a documentation update constitutes additional physical or Lean proof. See [Actions](https://github.com/BLZIX989/This-From-That/actions) for the live status.
 
 ## Repository layout
 
@@ -253,13 +349,15 @@ Research manuscripts, source packages and reproducibility archives are organized
 
 ## Open research questions
 
-See the [GR + SM obstruction campaign](docs/gr-sm/obstruction-campaign.md) and [bridge register](docs/gr-sm/bridge-register.csv). The electronic scalar-source map and exact third mixed source identity remain open obligations from the Bridge 005 direction; the auxiliary SU(2) probe is not assumed to be electromagnetic. The sole current priority is recorded in [current frontier](docs/current-frontier.md); the following obligations remain open.
+See the [GR + SM obstruction campaign](docs/gr-sm/obstruction-campaign.md) and [bridge register](docs/gr-sm/bridge-register.csv). The electronic scalar-source map and exact third mixed source identity remain open obligations from the Bridge 005 direction; the auxiliary SU(2) probe is not assumed to be electromagnetic. The canonical priority remains [SEL-001 / BRIDGE-014 / GRSM.B01](docs/current-frontier.md): certified normalized connected source response and derivation from the original electronic Hamiltonian. SEL-001 proves finite complete-spectrum distinction, not ground-energy or response distinction. The parallel GRSM.B11 gauge excitation frontier is described above; the following obligations remain open.
 
 - Extend the corrected twisted-chain benchmark beyond ten sites, certify ground and excitation ordering across magnetization sectors, and determine the asymptotic source threshold.
 - Compute source variance, transported chirality, excitation energies, spectral weights, pole residues and infrared fractions across increasing even cycles.
 - Test the hypotheses of conditional source decoupling and determine whether a physically normalized source retains a nonzero response.
 - Establish joint thermodynamic/refinement scaling and transfer to the full flag lift before claiming continuum field reconstruction.
 
+- Certify the relative spin-inclusive excitation edges, actual vacuum response correlations and source residues; derive all connected fourth-order contributions before claiming gauge-group selection.
+- Recover microscopic metric phase space, first-class gravitational constraints and universal matter coupling; establish a massless spin-two response in a justified continuum limit.
 - Establish controlled transfer from finite spin benchmarks to the full electronic Hamiltonian.
 - Recover and test the original spin transporter; determine geometry selection without adding an unjustified term to the microscopic action.
 - Derive normalized response coefficients and identify physical gauge, matter and gravitational observables.
