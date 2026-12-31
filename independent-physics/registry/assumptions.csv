@@ -1,0 +1,22 @@
+assumption_id,classification,statement
+A.01,mathematical,Real smooth fields on specified local domains; adequate regularity and compact support or vanishing boundary variations.
+A.02,convention,Natural units c=hbar=1 unless SI explicitly stated; energy dimension E; spacetime coordinates of length in local Cartesian chart.
+A.03,reference postulate,Special relativity on four-dimensional Minkowski spacetime with signature (+---) for flat-space SM.
+A.04,reference postulate,Minimal renormalizable SM field content with three generations and one complex Higgs doublet; no right-handed neutrino.
+A.05,reference postulate,Gauge Lie algebra su(3)+su(2)+u(1); global quotient unspecified; hypercharge Q=T3+Y.
+A.06,convention,Hermitian generators normalized tr(Ta Tb)=delta_ab/2 in fundamental nonabelian reps; D=partial-i g A.
+A.07,reference postulate,Renormalizable scalar potential V=-mu2 Hdag H+lambda(Hdag H)^2; mu2 and lambda positive in broken tree-level branch.
+A.08,reference input,Gauge and Yukawa couplings and scalar parameters independent; matching scale and renormalization scheme required beyond tree level.
+A.09,approximation,Tree-level electroweak relations; neglect loop corrections and nonminimal operators.
+A.10,approximation,Perturbative renormalization in mass-independent MS-bar SM with all specified fields active; hypercharge g1=sqrt(5/3) gY.
+A.11,reference postulate,Four-dimensional oriented time-oriented Lorentzian manifold; GR signature (-+++); smooth nondegenerate metric.
+A.12,reference postulate,Metric-compatible torsion-free connection; Riemann convention R^rho_{sigma mu nu}=partial_mu Gamma^rho_{nu sigma}-partial_nu Gamma^rho_{mu sigma}+Gamma^rho_{mu lambda}Gamma^lambda_{nu sigma}-Gamma^rho_{nu lambda}Gamma^lambda_{mu sigma}.
+A.13,reference postulate,Einstein-Hilbert action plus appropriate non-null boundary term; G and Lambda independent inputs.
+A.14,domain,Globally hyperbolic region with spacelike slices; K_ij=(dot h_ij-L_shift h_ij)/(2N); compact slices or supported smearing for bulk brackets.
+A.15,domain,Local chosen spin lift and unitary internal representation; assume appropriate principal bundles; torsion-free reference spin transport.
+A.16,approximation,Weak gravitational field and slowly moving matter; squared velocity small compared with c squared.
+A.17,domain,Specified exact metric ansatz and matter conditions; valid only on regular coordinate domain.
+A.18,reference postulate,Classical minimally coupled matter action; no assertion of quantum gravity completeness.
+A.19,approximation,Effective-field expansion below cutoff; coefficients must be matched; no ultraviolet completion assumed.
+A.20,mathematical,Canonical quantization and perturbative formal series; distributional and gauge-fixing domains to be specified.
+A.21,approximation,First-order linear metric perturbations about Minkowski in harmonic gauge; source compatible with linearized conservation.

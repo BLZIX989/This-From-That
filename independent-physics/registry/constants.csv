@@ -1,0 +1,11 @@
+constant_id,quantity,symbol,value,standard_uncertainty,unit,classification,source_id,edition,scope
+K.001,speed of light,c,299792458,0,m s^-1,SI_exact,SRC.NIST,2022,SI definition
+K.002,Planck constant,h,6.62607015e-34,0,J s,SI_exact,SRC.NIST,2022,SI definition
+K.003,elementary charge,e,1.602176634e-19,0,C,SI_exact,SRC.NIST,2022,SI definition
+K.004,Boltzmann constant,k_B,1.380649e-23,0,J K^-1,SI_exact,SRC.NIST,2022,SI definition
+K.005,Newtonian constant,G,6.67430e-11,1.5e-15,m^3 kg^-1 s^-2,empirical_adjusted,SRC.NIST,2022,not derived
+K.006,fine structure,alpha,7.2973525643e-3,1.1e-12,1,empirical_adjusted,SRC.NIST,2022,low-energy; not alpha at MZ
+K.007,Fermi coupling,G_F,1.1663787e-5,6e-12,GeV^-2,empirical_adjusted,SRC.NIST,2022,natural units; weak matching input
+K.008,electron mass energy,m_e c^2,0.51099895069,1.6e-10,MeV,empirical_adjusted,SRC.NIST,2022,not Yukawa prediction
+K.009,muon mass energy,m_mu c^2,105.6583755,0.0000023,MeV,empirical_adjusted,SRC.NIST,2022,not Yukawa prediction
+K.010,proton mass energy,m_p c^2,938.27208943,0.00000029,MeV,empirical_adjusted,SRC.NIST,2022,not elementary particle mass

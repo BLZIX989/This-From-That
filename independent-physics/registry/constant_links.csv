@@ -1,0 +1,6 @@
+constant_id,equation_id,role
+K.007,SM.028,tree_matching_input
+K.005,GR.011,empirical_input
+K.005,GR.023,SI_input
+K.006,SM.022,low_energy_matching_only_not_tree_at_MZ
+K.001,GR.023,SI_conversion_reference

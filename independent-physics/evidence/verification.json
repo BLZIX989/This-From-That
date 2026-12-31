@@ -1,0 +1,91 @@
+{
+  "assumption_links": 168,
+  "check_count": 36,
+  "checks": {
+    "GR.010": [
+      "diagonal determinant derivative"
+    ],
+    "GR.025": [
+      "Schwarzschild Ricci 00",
+      "Schwarzschild Ricci 01",
+      "Schwarzschild Ricci 02",
+      "Schwarzschild Ricci 03",
+      "Schwarzschild Ricci 10",
+      "Schwarzschild Ricci 11",
+      "Schwarzschild Ricci 12",
+      "Schwarzschild Ricci 13",
+      "Schwarzschild Ricci 20",
+      "Schwarzschild Ricci 21",
+      "Schwarzschild Ricci 22",
+      "Schwarzschild Ricci 23",
+      "Schwarzschild Ricci 30",
+      "Schwarzschild Ricci 31",
+      "Schwarzschild Ricci 32",
+      "Schwarzschild Ricci 33"
+    ],
+    "GR.026": [
+      "flat FLRW G00"
+    ],
+    "RGE.g1.1": [
+      "independent exact gauge coefficient"
+    ],
+    "RGE.g2.1": [
+      "independent exact gauge coefficient"
+    ],
+    "RGE.g3.1": [
+      "independent exact gauge coefficient"
+    ],
+    "SM.011": [
+      "Y",
+      "Y^3"
+    ],
+    "SM.012": [
+      "SU3^2 Y",
+      "SU2^2 Y"
+    ],
+    "SM.013": [
+      "doublet multiplicity"
+    ],
+    "SM.017": [
+      "stationary"
+    ],
+    "SM.018": [
+      "radial Hessian"
+    ],
+    "SM.019": [
+      "charged mass eigenvalue"
+    ],
+    "SM.020": [
+      "neutral determinant",
+      "neutral trace"
+    ],
+    "SM.022": [
+      "charge mixing"
+    ],
+    "SM.023": [
+      "rho"
+    ],
+    "SM.032": [
+      "coefficient 41/10",
+      "coefficient -19/6",
+      "coefficient -7"
+    ]
+  },
+  "dependency_edges": 142,
+  "rows": 96,
+  "scope": "finite exact algebra/component witnesses, not complete derivations",
+  "status_counts": {
+    "exact_control": 13,
+    "import_ast_checked": 9,
+    "import_ast_crosschecked": 9,
+    "open": 1,
+    "reference_only": 64
+  },
+  "sympy": "1.14.0",
+  "theory_counts": {
+    "Coupled": 8,
+    "GR": 28,
+    "SM": 51,
+    "Shared": 9
+  }
+}

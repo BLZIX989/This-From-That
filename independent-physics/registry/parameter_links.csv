@@ -1,0 +1,15 @@
+parameter_id,equation_id,role
+P.001,SM.002,input
+P.001,SM.019,input
+P.001,SM.020,input
+P.002,SM.024,input
+P.003,SM.015,input
+P.004,SM.017,output
+P.004,SM.028,tree_matching
+P.005,GR.011,input
+P.005,GR.014,input
+P.006,GR.011,input
+P.007,SM.030,input
+P.008,GR.025,solution_scope
+P.008,GR.026,solution_scope
+P.009,GR.028,input
