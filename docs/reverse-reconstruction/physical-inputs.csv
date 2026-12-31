@@ -24,3 +24,9 @@ REV.IN.22,nonzero minimal Yukawa types,reference interaction structure,QHu^c and
 REV.IN.23,global gauge group choice,reference global definition,Gamma subgroup of Z6,local multiplets fixed,local charge table does not choose line spectrum,Tong 2017 and REV.13
 REV.IN.24,sterile singlet and Majorana term,optional reference extension,nu^c and LHnu^c or bare Majorana bilinear,not asserted measured,additional hypotheses change admissible charges,REV.12
 REV.IN.25,metric source and stress improvement,reference coupling choice,minimal Hilbert tensor or xi R phi^2,xi dimensionless in four spacetime dimensions,flat propagation and stress Ward do not select xi,REV.17-20; no insertion into TFT action
+REV.IN.21,Higgs vacuum sign and quartic,independent reference input,mu^2 and lambda,natural units,bounded tree potential requires lambda>0; broken phase requires mu^2>0,REV.21-22; coefficients not predicted
+REV.IN.22,gauge mass and scalar-vertex relations,conditional derived relation,mW^2=g^2 v^2/4; mZ^2=(g^2+gp^2)v^2/4; mh^2=2 lambda v^2,tree reference,pole masses need renormalization and inputs,REV.24-26
+REV.IN.23,Yukawa singular data and CKM,empirically calibrated,three mass spectra; three angles and one generic phase,flavor scheme and scale,no numerical fit; degeneracies alter count,REV.27-29
+REV.IN.24,Fermi constant and vacuum scale,measured input and conditional tree relation,GF/sqrt(2)=1/(2v^2),natural units; tree matching,radiative corrections and scheme required,REV.30; PDG 2024
+REV.IN.25,metric boundary and foliation,reference hypotheses,nondegenerate Lorentz metric; smooth non-null boundary; positive lapse,mostly-plus; K=+ normal derivative,boundary conditions prescribed; null/corner sectors open,REV.31-36
+REV.IN.26,Einstein and ADM constraint structure,conditional derived relation,G+Lambda g=kappa T; ADM H and H_i,kappa=8 pi G,vacuum classical brackets with supported smearings; quantum and microscopic limits open,REV.34-40

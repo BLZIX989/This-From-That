@@ -126,3 +126,35 @@ jobs:
 
       - name: Replay REV-002 exact chiral and stress vertex certificate
         run: python computational/rev-002/certificate.py --check computational/rev-002/results.json
+
+      - name: Replay REV-003 exact electroweak flavor certificate
+        run: python computational/rev-003/certificate.py --check computational/rev-003/results.json
+
+      - name: Replay REV-004 exact nonlinear gravity certificate
+        run: python computational/rev-004/certificate.py --check computational/rev-004/results.json
+
+  rev_003_004_lean:
+    needs: integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Kernel-check REV-003 and REV-004
+        run: python scripts/verify_rev_003_004.py --logs "$RUNNER_TEMP/rev-003-004-logs"
+      - name: Upload scoped Lean logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rev-003-004-lean-logs
+          path: ${{ runner.temp }}/rev-003-004-logs

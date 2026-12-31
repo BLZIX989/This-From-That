@@ -4,7 +4,7 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Proof checkpoint:** December 31, 2026 · **Status:** Active research · **Current frontier:** TFT-UG-001 / TFT-REV-002 — reverse-first invariant governance from established GR + SM, meeting original LSR–RTR spectral responses; SEL-001 / BRIDGE-014 and GAUGE-003C remain forward dependencies. See the [current frontier](docs/current-frontier.md).
+**Author:** Keith Blaze · **Proof checkpoint:** December 31, 2026 · **Status:** Active research · **Current frontier:** TFT-UG-001 / TFT-REV-003–004 — reverse-first invariant governance from established GR + SM, meeting original LSR–RTR spectral responses; SEL-001 / BRIDGE-014 and GAUGE-003C remain forward dependencies. See the [current frontier](docs/current-frontier.md).
 
 *This From That* (TFT) asks how geometry, gauge constraints, matter interactions and effective physical dynamics can arise from an explicitly specified microscopic mathematical system. The aim is to derive the relationships, establish their domain of validity, and identify what still requires physical or empirical input.
 
@@ -16,6 +16,8 @@
 
 | Resource | What it contains |
 | --- | --- |
+| [REV-003 — electroweak breaking and flavor](docs/reverse-reconstruction/electroweak-flavor.md) | Classical/tree mass, vacuum, Higgs vertices and flavor nonselection |
+| [REV-004 — nonlinear GR and ADM constraints](docs/reverse-reconstruction/nonlinear-gravity.md) | Metric variation, GHY, ADM Hamiltonian and classical vacuum bracket |
 | [REV-002 — full chiral and stress vertices](docs/reverse-reconstruction/chiral-stress-vertices.md) | Conditional hypercharge reconstruction, central kernel, chiral and stress insertions, 45 exact checks and 18 verified Lean declarations |
 | [Established physics reconstruction](docs/reverse-reconstruction/README.md) | REV-001–002 reference derivations, physical input/proof registers, dependency roadmap, spectral and higher-response matching gates |
 | [New reverse-first baseline: TFT-UG-001](docs/invariant-governance/README.md) | Four levels of invariant governance, reverse GR + SM benchmarks, explicit spectral meeting point, Lean and migration registers |
