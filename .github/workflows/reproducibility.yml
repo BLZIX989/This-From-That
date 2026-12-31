@@ -144,6 +144,9 @@ jobs:
       - name: Replay Einstein-Yang-Mills canonical constraints
         run: python computational/rev-p1-ym/certificate.py --check computational/rev-p1-ym/results.json
 
+      - name: Replay chiral tetrad and Grassmann canonical constraints
+        run: python computational/rev-p1-chiral/certificate.py --check computational/rev-p1-chiral/results.json
+
   rev_003_004_lean:
     needs: integrity
     runs-on: ubuntu-latest

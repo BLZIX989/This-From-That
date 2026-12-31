@@ -46,4 +46,4 @@ formal/lean-4.19/rev-004/NonlinearGravity.lean,6ee2bcb645dde569b897570478d56de6c
 formal/lean-4.19/rev-phase1/FunctionalGeometry.lean,28e608bd017134f7a15d2ab742e7dc9e3f435dcf98a65e1b6a7a2f91820c884b,archived-check,formal/logs/rev-phase1-functional-geometry.log
 formal/lean-4.19/rev-p1-adm/MatterConstraints.lean,d0c67f189833932186b03a43bf0f8bd665a24157e80a10e2d51c480e3e9cf120,archived-check,formal/logs/rev-p1-adm-matter-constraints.log
 formal/lean-4.19/rev-p1-ym/YangMillsConstraints.lean,e87018497bc7eeea4421887e5a9941cbb7993b3d528764b7a7fac0251ff5125b,archived-check,formal/logs/rev-p1-ym-constraints.log
-formal/lean-4.19/rev-p1-chiral/ChiralConstraints.lean,512d471db2c0f5c73c3721638624b4a93cc4e9ad22c43c59d4804be18627b7dc,pending-check,
+formal/lean-4.19/rev-p1-chiral/ChiralConstraints.lean,512d471db2c0f5c73c3721638624b4a93cc4e9ad22c43c59d4804be18627b7dc,archived-check,formal/logs/rev-p1-chiral-constraints.log
