@@ -1,0 +1,65 @@
+# TFT-GAUGE-002 — Fourth-order collective transfer and the fixed-sector obstruction
+
+Research checkpoint, December 30, 2026. Baseline: the merged TFT-GAUGE-001 collective-symmetry checkpoint, main commit `ea6b172e5e3fdb71cea39b50af9c20340eba4241`. The [GAUGE-001 paired matrix units](../gauge-001/README.md), FM.05–19, FM.34–35 and MS.09 remain unchanged. The additional supplied projectivity/holonomy report (SHA-256 `7b5ef03ba613a240ba4b7abcf8f30846ab3b0c6d26f74ef422b9a3019665c749`) corresponds to separate open PR #22 at the time of this checkpoint; it is comparative evidence, not merged or superseded here. Its provisional GAU labels conflict with the merged GAU.001–029 namespace. We use new local identifiers GAU2.001–012 and do not equate the two numbering schemes. No new interaction, spin frame rule, particle representation or fitted parameter enters this calculation.
+
+## The controlled Feshbach expansion
+
+Let $H=H_0+aT$, $H_0=H_U+H_E$, on the canonical fixed half-filled physical space. Set $P=P_{\mathrm{at}}$ and $Q=I-P$. On that space $PH_0=0$, $PTP=0$, and $D=QH_0Q\ge gQ$ for $g=\min(U,\kappa)>0$ (FM.32); all inverse operators below are reduced to $Q$. Define $R_E=(D-EQ)^{-1}$, $V=QTQ$ and $B=\|T\|$ or any upper bound (FM.33 gives $96N$ on the degree-four half-filled graph). The exact Feshbach operator is
+
+$$F(E)=-a^2 PTQ(D-EQ+aV)^{-1}QTP.\tag{GAU2.001}$$
+
+For real $|E|<g$ and $|a|B/(g-|E|)<1$, its norm-convergent Neumann expansion has coefficients
+
+$$F(E)=a^2 C_2(E)+a^3 C_3(E)+a^4 C_4(E)+\mathcal R_5(E),\tag{GAU2.002}$$
+
+$$C_2=-PT R_E TP,\quad C_3=PT R_E T R_E TP,\quad C_4=-PT R_E T R_E T R_E TP.\tag{GAU2.003}$$
+
+The reduced inverse ensures $Q$ at every virtual intermediate position; this is not the unprojected fourth power of hopping. The estimate follows from the geometric series and $\|R_E\|\le1/(g-|E|)$:
+
+$$\|\mathcal R_5(E)\|\le\frac{|a|^5 B^5}{(g-|E|)^4[1-|a|B/(g-|E|)]}.\tag{GAU2.004}$$
+
+If $E=a^2 e+O(a^3)$, expansion of $R_E$ gives the additional fourth-order energy-dependent term $-a^4e PT R_0^2 TP$. It cannot be dropped in a fourth-order eigenvalue calculation. Here both the second-order coefficient and this energy-derivative matrix element vanish between the source and destination sectors below, by support, so the transfer coefficient at fourth order is unaffected. We compute the energy-dependent Feshbach operator rather than claim the entire fourth-order Hermitian effective Hamiltonian on a chosen dressed low-energy eigenspace.
+
+## Exact local carrier and physical states
+
+Choose an actual oriented edge $x\to y$ and two distinct flag orbits at $x$, with their two images at $y$ under the canonical projectivity. A single edge admits adapted flag coordinates and spin frames in which the projectivity and the spin transporter are absorbed into the target coordinates. This is a change of basis on one edge, not a flatness assumption about the original full graph. The residual hopping on either orbit pair is the same $f\mapsto f\oplus h$ for $f,h\in V_4$. The four remaining orbit pairs are fully spin-polarized in these adapted frames; for hopping supported on this edge they are Pauli-blocked. All 16 active flags are at half filling, with each eight-flag pair having seven up electrons and one down electron. These two separate occupation counts are conserved by the single-link Hamiltonian. The four-dimensional link Fourier register is retained; the intermediate matter states have all possible holes and doublons in that fixed occupation block, not just the atomic states. Its kinematic dimension is exactly
+
+$$4\binom87^2\binom81^2=16384.\tag{GAU2.005}$$
+
+The zero-energy atomic slice within the block has 64 spin configurations before the Gauss constraint. Define normalized Fourier one-down-spin vectors $u_b=(1/2)\sum_{f\in V_4}\chi_b(f)|f\downarrow\rangle$, for three nontrivial characters $b$. They are highest-weight spin-one vectors in their four-spin orbits, while the remaining fully up quartet is highest-weight spin two. Source vector $v_b$ has the two spin-one Fourier vectors with matching character $b$ at $x$, their partner orbits at $y$ all up, and zero link electric flux. Destination vector $w_b$ has this same pair of characters at $y$ and spin-two highest weights at $x$. Each is gauge neutral at both sites since $\chi_b^2=1$. All other flag orbits are neutral spin two; they may be tensored into both vectors also on the original graph, with zero electric flux on all other edges. Both sets are orthonormal and mutually orthogonal (GAU2.006). These are selected test states in $P_{\rm at}$, not certified low-energy eigenstates of the interacting Hamiltonian.
+
+Exact signed CAR is evaluated in an interleaved up/down occupation basis. For a hop associated with $h$, Fourier transition $\lambda\to\mu$ carries $4^{-1}\chi_{\lambda+\mu}(h)$; the certificate uses the integer-scaled $4T$ and restores every factor of four. An active configuration with $d$ doublons and electric indicator $l=1_{\lambda\ne0}$ has atomic energy $dU+l\kappa$. Each virtual first and last state has $d=1$, and the middle state can have $d=0,1,2$; its zero-energy part is excluded. Signed matter gauge transforms and link phases are tested on the source, first hop and projected coefficient outputs. No numerical eigenvectors, floating-point approximations or inserted color generators are used.
+
+## Fourth-order transfer for all positive couplings
+
+For fixed first/last virtual electric indicators $i,j$, and middle doublon/electric indicators $d,l$, define the exact path coefficient $W_{ij;dl}$ by resolving the two-hop vector on both sides of the middle inverse. More explicitly, let $B_{v,i}=Q T Q_{1,i}T v$ and $B_{w,j}=Q T Q_{1,j}T w$, where $Q_{1,i}$ projects to one doublon and electric indicator $i$. Then the weight for $\langle w_c,C_4(E)v_b\rangle$ is $\langle B_{w_c,j},Q_{d,l}B_{v_b,i}\rangle$. This is independent of $U,\kappa$; the finite certificate groups the signed integer paths before any denominator is applied. For $b\ne c$ all grouped weights vanish; for $b=c$ they are independent of $b$ and the 11 nonzero weights are stored in `results.json`. Their exact rational values are $W_{00;01}=W_{00;21}=1/2$, $W_{01;01}=W_{10;01}=3/2$, $W_{01;20}=W_{10;20}=1$, $W_{01;21}=W_{10;21}=5/2$, and $W_{11;01}=9/2$, $W_{11;20}=2$, $W_{11;21}=13/2$ (GAU2.007). All are positive. The normalization divisor for these integer inner products is $4^4\cdot16=4096$ from four scaled hops and two unnormalized source/target vectors each of norm four.
+
+Consequently
+
+$$\langle w_c,C_4(E)v_b\rangle=-\delta_{cb}\Gamma_E(U,\kappa),\qquad\Gamma_E=\sum_{i,j,d,l}\frac{W_{ij;dl}}{(U+i\kappa-E)(dU+l\kappa-E)(U+j\kappa-E)}.\tag{GAU2.008}$$
+
+Every denominator is strictly positive for $E<g$, every listed weight is positive, and at least one weight is nonzero. Thus $\Gamma_E>0$ for all $U,\kappa>0$ and $E<g$. At $E=0$, write $s=1/U$, $t=1/(U+\kappa)$. Summing the weights gives the simpler exact expression
+
+$$\Gamma_0=\frac{(s+3t)^2}{2\kappa}+\frac{s^2+10st+13t^2}{2(2U+\kappa)}+\frac{st+t^2}{U}.\tag{GAU2.009}$$
+
+The first term arises from intermediate singly occupied, nonzero electric-flux states; excluding those states would change the result. The expression scales as energy$^{-3}$ under common rescaling of $U,\kappa$. It is not a fitted scalar. At $(U,\kappa)=(1,1),(2,1),(1,2)$ the exact amplitudes $-\Gamma_0$ are respectively $-65/12,-8/5,-13/6$. An independent direct four-hop recursion verifies them and the full projected output vector, whose support is exactly the source plus the transferred vector in these three benchmarks. At $(1,1)$ the source-sector Feshbach second-order, fourth-order and $E$-derivative coefficients are respectively $-5I_3/2,-93I_3/16,-7I_3/4$, and fourth-order squared leakage for each normalized source is $4225/144$. The second-order value agrees with $-4J_{\rm ex}/a^2$ on the two orbit bonds. This equality of diagonal coefficients is not a full-graph degeneracy or a physical mass prediction.
+
+## Why the transfer witness holds on the full original graph
+
+The one-link matrix element is an exact full-graph coefficient for the specified tensor-product atomic vectors, not just a truncation extrapolation. Source and destination differ in local spin representation at precisely four orbit-site blocks: the spin-one pair at $x$ becomes spin two, and the spin-two partners at $y$ become spin one. Those subspaces are orthogonal by local Casimir. A hopping monomial that never touches one of these blocks has zero matrix element between these vectors, because the reduced atomic resolvent is diagonal in flag occupations and electric Fourier states and does not act on its untouched, singly occupied spin factor. At every changed block initial and final total occupation equals four; each incident hop changes it by one, so every changed block must receive at least one incoming and one outgoing hop. Thus at least eight endpoints, or four hops, are necessary. At fourth order every endpoint must lie in the four specified blocks; the simple graph contains only the original edge between $x$ and $y$, and its flag-orbit map connects exactly the two selected orbit pairs. No cross-edge term contributes. The other four orbit pairs at this link are spectators. The full $Q$ restriction removes precisely the same zero-energy intermediate configurations as the reduced computation (all outside factors remain atomic and gauge neutral). This reasoning also excludes lower-order and energy-derivative contributions to this matrix element. This is a support theorem, not a full fourth-order diagonalization (GAU2.010).
+
+In particular, let $P_x^{\rm pair}$ be the projector to the matched spin-one pair at $x$ in the original atomic space, without imposing anything on other sites. Then $v_b\in\mathrm{im}P_x^{\rm pair}$, $w_b\perp\mathrm{im}P_x^{\rm pair}$ and
+
+$$\|(I-P_x^{\rm pair})C_4(E)P_x^{\rm pair}\|\ge\Gamma_E>0.\tag{GAU2.011}$$
+
+The matrix units $Q_{ab}^{(x)}$ of GAU.029 annihilate $w_c$ and send $v_b$ to $v_a$. Therefore the corresponding commutator $\langle w_a,[C_4(E),Q_{ab}^{(x)}]v_b\rangle=-\Gamma_E$ (also for diagonal projectors). The original fixed-location local algebra is not conserved beyond second order. This does not rule out a transported sum of multiplicity generators. In adapted two-endpoint frames the transfer is proportional to $I_3$; in archived frames the character identification is transported by projectivity, up to representation basis phases. This is label-preserving mobility, not a proof of an exact global $SU(3)$ or of a dynamical Yang–Mills gauge connection. The full orbit holonomy acts transitively on the six orbit labels (GAUGE-001); a single unordered pair cannot be chosen to be invariant under the full regular action, so a transport model must keep track of the pair bundle rather than freeze an arbitrarily chosen pair.
+
+For example, a uniform small-hopping consequence of GAU2.004 is obtained for real $|E|\le g/2$. Positivity of the weights gives $\Gamma_E\ge(8/27)\Gamma_0$ because each of the three denominators is at most $3/2$ times its value at zero. If $0<|a|<\min(g/(4B),\Gamma_0g^4/(216B^5))$, the tail is bounded by $32|a|^5 B^5/g^4<(4/27)|a|^4\Gamma_0$. Therefore
+
+$$|\langle w_b,F(E)v_b\rangle|>(4/27)|a|^4\Gamma_0.\tag{GAU2.012}$$
+
+This is an analytic finite-volume nonzero transfer statement for the exact Feshbach family in a conservative explicitly shrinking coupling interval; it is not a scale-uniform bound and does not show that either selected atomic state is an eigenvector near the true ground energy. In particular, the original FM.35 energy-dependent Schur equation must be solved before a physical dispersion or isolated propagating band can be assigned.
+
+## Status and next obligation
+
+GAUGE-001 identified a neutral paired $M_3(\mathbb C)$ at second order, and GAUGE-002 has shown that the strict fixed-pair invariant sector fails at order four, while deriving a strictly nonzero same-label transfer with the original microscopic hopping for all positive $U,\kappa$. The paired multiplicity is mobile in the restricted matrix-element sense. This is not a proof of a globally conserved color operator, nor does it resolve the much larger locally neutral 183-state multiplicity or show a ground-sector selection. The next calculation must construct the projected many-body algebra on all admissible transported pairs and competing multiplicity sectors, derive the remaining crossed-bond and pentagon terms (including processes that create or annihilate such pairs), find independent spectral projectors and test leakage and Lie closure there. A physical gauge redundancy, dynamical kinetic term, chirality, anomaly cancellation, coupling determination and controlled refinement remain separate obligations. GRSM.B11 and subsequent physical bridge statuses stay OPEN/unchanged; no GCI milestone is advanced. Local exact deterministic replay passed, no new Lean kernel proof is claimed, and remote CI status is to be checked separately.

@@ -77,3 +77,6 @@ jobs:
 
       - name: Rerun GAUGE-001 algebra and original holonomy certificate
         run: python computational/gauge-001/certificate.py --check computational/gauge-001/results.json
+
+      - name: Rerun GAUGE-002 exact collective transfer certificate
+        run: python computational/gauge-002/certificate.py --check computational/gauge-002/results.json

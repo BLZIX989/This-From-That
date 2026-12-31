@@ -121,3 +121,6 @@ computational/var-001/results.json,repository-root,computational/var-001/results
 computational/gauge-001/README.md,repository-root,computational/gauge-001/README.md,fefc8fa7cf159c2e657dabcf355227d335771ed817c1d9383a850c9725d4df64
 computational/gauge-001/certificate.py,repository-root,computational/gauge-001/certificate.py,a9060d7937badf76c89b8c60b7d32cf41fbf3b3962e7246fe58b3d5d593b0a71
 computational/gauge-001/results.json,repository-root,computational/gauge-001/results.json,0580d6c5be991da26142e7f608d660915902d8f34730148149d709890e3e912f
+computational/gauge-002/README.md,repository-root,computational/gauge-002/README.md,17f957b0b2c1ca67c2c24b8eeca247567673497f0868d92a515dabf425588299
+computational/gauge-002/certificate.py,repository-root,computational/gauge-002/certificate.py,df965e4c81d7b9c5f68f5d00b119cfcc50becb53954c08bacc8a71589084d486
+computational/gauge-002/results.json,repository-root,computational/gauge-002/results.json,35d6ca20f76a8101e29c7ea085868db7e438328d8260584530baccb1b937eeda
