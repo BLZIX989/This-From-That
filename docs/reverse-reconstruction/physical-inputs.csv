@@ -47,3 +47,6 @@ P1-CH.IN.03,connection variational choice,reference input,torsion-free or indepe
 P1-CH.IN.04,canonical domain,reference hypotheses,compact support or closed slice; split canonical chart,fixed smearings; time gauge,full reduction and boundary algebra open,P1-CH.03–06
 EW.IN.01,Archived four-flag comparator,synthetic microscopic controls,U=kappa=1; a=0.3; eight particles,common energy units,not physical measurements,COSMO-028; FM.18 comparator
 EW.IN.02,Occupation imbalance,archived physical probe,Q=(Ny-Nx)/2,dimensionless,gauge neutral; not identified weak doublet,EW.07–10
+P1-CM.IN.01,spin and gauge cocycles,reference hypotheses,chosen principal spin and gauge bundles,ordinary spin structure and torsion-free reference,no global existence theorem,P1-CM.01
+P1-CM.IN.02,chiral Yukawa fields and couplings,reference input,three flavor spaces; optional singlet neutrinos,mostly-plus; gauge pairing,not derived or fitted,P1-CM.02–04
+P1-CM.IN.03,charged canonical domain,reference hypotheses,compact support or closed slice; split chart,fixed smearings,full graded bracket and boundary charge open,P1-CM.05–06
