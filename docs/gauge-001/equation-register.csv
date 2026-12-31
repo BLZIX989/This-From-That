@@ -1,0 +1,30 @@
+id,subject,evidence,canonical_dependencies,disposition
+GAU.001,Q8 central quotient,exact algebra,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.002,Q8 extension,exact algebra,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.003,Pauli cocycle,exact algebra,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.004,twisted matrix algebra,exact algebra,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.005,signed tetrahedral representation,exact checked,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.006,S4 embedding,exact checked,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.007,semidirect product,exact algebra,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.008,real skew Lie closure,exact checked,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.009,su3 basis,exact algebra,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.010,imaginary symmetric Lie closure,exact checked conditional generator,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.011,regular representation decomposition,exact algebra,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.012,S4 unitary commutant,exact algebra,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.013,kinematic bifundamental quotient,exact conditional representation,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.014,expanded Hubbard term,exact identity,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.015,Hubbard one-body group,analytic with exact leakage rank,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.016,Hubbard connected group,analytic with exact leakage rank,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.017,one-body SU3 obstruction,analytic restricted class,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.018,Hubbard and V4 intersection,analytic restricted class,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.019,V4 Fourier projector ranks,exact checked,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.020,V4 commutant,exact checked,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.021,distinct-character color obstruction,analytic restricted class,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.022,edge intertwining condition,analytic restricted class,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.023,holonomy classification of joint Lie algebra,analytic restricted class,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.024,regular 600-cell zero parallel spin,exact checked,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.025,joint one-body symmetry U1,analytic with exact holonomy restricted class,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.026,four-spin character multiplicities,exact checked,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.027,additive collective commutant,analytic restricted class,FM.05–19; FM.34–35; EX.06; MS.09–10; GRSM.B11,new local identifier; no historical replacement
+GAU.028,matched two-orbit neutral spin-one multiplicity,exact character count,FM.34–35; MS.09; GRSM.B11,new local identifier; no historical replacement
+GAU.029,paired matrix units and conditional composite M3,analytic with exact rational factorized products,FM.34–35; MS.09; GRSM.B11,new local identifier; second order only

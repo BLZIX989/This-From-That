@@ -74,3 +74,6 @@ jobs:
 
       - name: Rerun VAR-001 exact variational and twisted-loop certificates
         run: python computational/var-001/certificate.py --check computational/var-001/results.json
+
+      - name: Rerun GAUGE-001 algebra and original holonomy certificate
+        run: python computational/gauge-001/certificate.py --check computational/gauge-001/results.json
