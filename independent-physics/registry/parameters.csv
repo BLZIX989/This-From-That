@@ -1,0 +1,10 @@
+parameter_id,symbol,classification,dimension,description,source_id
+P.001,g1 g2 g3,empirical_matching,1,gauge couplings at stated scale and scheme; g1 GUT normalized,SRC.PDGR
+P.002,Yu Yd Ye,empirical_matching,1,complex flavor matrices after basis convention,SRC.PDGR
+P.003,mu2 lambda,empirical_matching,E^2;1,Higgs mass parameter and quartic; tree-level input,SRC.FR
+P.004,v,derived_conditional,E,tree stationary point or tree GF matching; not independently predicted,SRC.TSM
+P.005,G,empirical_adjusted,E^-2 in natural units; SI in constants.csv,Newton constant K.005,SRC.NIST
+P.006,Lambda,empirical_matching,E^2,cosmological constant; model and data dependent,SRC.TGR
+P.007,gauge_fixing,convention,1,gauge-fixing parameter and ghost convention,SRC.TGAUGE
+P.008,initial_boundary_data,reference_input,field-dependent,solution initial data and appropriate boundaries,SRC.ET
+P.009,c_i,empirical_matching,operator-dependent,gravitational EFT Wilson coefficients,SRC.EFT

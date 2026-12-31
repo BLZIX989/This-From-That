@@ -1,0 +1,79 @@
+id|theory|sector|class|latex|deps|assumptions|dim|source|locator|prior|verification
+F.001|Shared|variation|identity|\frac{\delta S}{\delta\phi}=\partial_\phi\mathcal L-\partial_\mu\partial_{\partial_\mu\phi}\mathcal L||A.01 A.02|field-dependent|SRC.TQFT|Classical field theory|REV.41-43|reference_only
+F.002|Shared|symmetry|theorem|\partial_\mu j^\mu=0|F.001|A.01 A.02|E^4 for internal current divergence|SRC.TQFT|Noether theorem||reference_only
+F.003|Shared|algebra|identity|[X,[Y,Z]]+[Y,[Z,X]]+[Z,[X,Y]]=0||A.01|generator-dependent|SRC.TGAUGE|Yang-Mills theory||reference_only
+F.004|Shared|relativity|postulate|\eta_{\mu\nu}=\operatorname{diag}(1,-1,-1,-1)||A.03|1|SRC.TQFT|Lorentz invariance||reference_only
+F.005|Shared|relativity|identity|p_\mu p^\mu=m^2|F.004|A.02 A.03|E^2|SRC.TQFT|Free fields||reference_only
+F.006|Shared|spin|definition|\{\gamma^\mu,\gamma^\nu\}=2\eta^{\mu\nu}\mathbf1|F.004|A.03|1|SRC.TQFT|Dirac equation|REV.06|reference_only
+F.007|Shared|spin|definition|P_{L,R}=(1\mp\gamma^5)/2|F.006|A.03|1|SRC.TSM|Spinors and chiral representations|P1-CH.02|reference_only
+F.008|Shared|fields|theorem|(\Box+m^2)\phi=0|F.001 F.004|A.01 A.03|E^3|SRC.TQFT|Klein-Gordon equation|REV.06|reference_only
+F.009|Shared|fields|theorem|(i\gamma^\mu\partial_\mu-m)\psi=0|F.001 F.006|A.01 A.03|E^(5/2)|SRC.TQFT|Dirac equation|REV.06|reference_only
+SM.001|SM|gauge|postulate|\mathfrak g=\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)||A.04 A.05|1|SRC.TSM|Gauge structure|REV.13|reference_only
+SM.002|SM|gauge|definition|D_\mu=\partial_\mu-igA_\mu|SM.001|A.06|E|SRC.TGAUGE|Gauge covariant derivative|REV.14|reference_only
+SM.003|SM|gauge|identity|F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu-ig[A_\mu,A_\nu]|SM.002|A.06|E^2|SRC.TGAUGE|Yang-Mills theory|REV.14|reference_only
+SM.004|SM|gauge|identity|[D_\mu,D_\nu]=-igF_{\mu\nu}|SM.003|A.06|E^2|SRC.TGAUGE|Yang-Mills curvature|REV.45|reference_only
+SM.005|SM|gauge|identity|D_{[\rho}F_{\mu\nu]}=0|F.003 SM.004|A.06|E^3|SRC.TGAUGE|Bianchi identity||reference_only
+SM.006|SM|gauge|postulate|\mathcal L_{\mathrm{YM}}=-\frac14F^a_{\mu\nu}F^{a\mu\nu}|SM.003 F.004|A.04 A.06|E^4|SRC.FR|Gauge kinetic terms|REV.14|reference_only
+SM.007|SM|gauge|theorem|D_\mu F^{a\mu\nu}=J^{a\nu}|SM.006 F.001|A.01 A.06|E^3|SRC.TGAUGE|Yang-Mills field equation; current defined as negative action derivative||reference_only
+SM.008|SM|matter|postulate|Q_L:(3,2)_{1/6},\ u_R:(3,1)_{2/3},\ d_R:(3,1)_{-1/3}||A.04 A.05|1|SRC.TSM|Quark representations|REV.10|reference_only
+SM.009|SM|matter|postulate|L_L:(1,2)_{-1/2},\ e_R:(1,1)_{-1},\ H:(1,2)_{1/2}||A.04 A.05|1|SRC.TSM|Lepton and Higgs representations|REV.10|reference_only
+SM.010|SM|charge|definition|Q=T_3+Y|SM.001 SM.008 SM.009|A.05|1|SRC.TSM|Electroweak charge||reference_only
+SM.011|SM|anomaly|condition|\sum_{\mathrm{LH}}Y^3=\sum_{\mathrm{LH}}Y=0|SM.008 SM.009|A.04 A.05|1|SRC.TSM|Local anomaly conditions; convert RH to conjugate LH|REV.10|exact_control
+SM.012|SM|anomaly|condition|\sum_{\mathrm{LH}}T(R_3)Y=\sum_{\mathrm{LH}}T(R_2)Y=0|SM.008 SM.009|A.04 A.05|1|SRC.TSM|Mixed anomalies with multiplicities|REV.10|exact_control
+SM.013|SM|anomaly|condition|n_{\mathrm{SU}(2)\ doublet}=4\ \text{per generation}|SM.008 SM.009|A.04|1|SRC.TSM|Global SU(2) anomaly criterion imported|REV.10|exact_control
+SM.014|SM|fermion|postulate|\mathcal L_f=\sum_f i\bar\psi_f\gamma^\mu D_\mu\psi_f|F.007 SM.002 SM.008 SM.009|A.03 A.04|E^4|SRC.FR|Chiral kinetic terms|P1-CM.02|reference_only
+SM.015|SM|Higgs|postulate|V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2|SM.009|A.07|E^4|SRC.TSM|Broken symmetry|REV.21|reference_only
+SM.016|SM|Higgs|postulate|\mathcal L_H=(D_\mu H)^\dagger D^\mu H-V(H)|SM.002 SM.015|A.03 A.07|E^4|SRC.FR|Higgs kinetic term|REV.23|reference_only
+SM.017|SM|Higgs|theorem|v^2=\mu^2/\lambda|SM.015|A.07 A.09|E^2|SRC.TSM|Tree vacuum|REV.21|exact_control
+SM.018|SM|Higgs|theorem|m_h^2=2\lambda v^2|SM.015 SM.017|A.07 A.09|E^2|SRC.TSM|Radial mass|REV.22|exact_control
+SM.019|SM|electroweak|theorem|m_W^2=g_2^2v^2/4|SM.016 SM.017|A.09|E^2|SRC.TSM|Gauge mass matrix|REV.23-24|exact_control
+SM.020|SM|electroweak|theorem|m_Z^2=(g_2^2+g_Y^2)v^2/4,\quad m_\gamma^2=0|SM.016 SM.017|A.09|E^2|SRC.TSM|Neutral gauge mass matrix|REV.23-24|exact_control
+SM.021|SM|electroweak|definition|\tan\theta_W=g_Y/g_2|SM.020|A.09|1|SRC.TSM|Neutral mixing|REV.24|reference_only
+SM.022|SM|electroweak|theorem|e=g_2\sin\theta_W=g_Y\cos\theta_W|SM.010 SM.021|A.09|1|SRC.TSM|Electromagnetic coupling|REV.24|exact_control
+SM.023|SM|electroweak|theorem|\rho=m_W^2/(m_Z^2\cos^2\theta_W)=1|SM.019 SM.020 SM.021|A.09|1|SRC.TSM|Custodial tree relation|REV.25|exact_control
+SM.024|SM|Yukawa|postulate|\mathcal L_Y=-\bar Q_LY_dHd_R-\bar Q_LY_u\widetilde H u_R-\bar L_LY_eHe_R+\mathrm{h.c.}|SM.008 SM.009|A.04 A.08|E^4|SRC.FR|Yukawa terms|P1-CM.02|reference_only
+SM.025|SM|Yukawa|theorem|M_f=vY_f/\sqrt2|SM.017 SM.024|A.09|E|SRC.TSM|Mass matrices|REV.28|reference_only
+SM.026|SM|flavor|theorem|U_{fL}^\dagger M_f U_{fR}=D_f|SM.025|A.08|E|SRC.TSM|Biunitary diagonalization|REV.29|reference_only
+SM.027|SM|flavor|theorem|V_{\mathrm{CKM}}=U_{uL}^\dagger U_{dL}|SM.026 SM.014|A.08|1|SRC.TSM|Charged current flavor mixing|REV.30|reference_only
+SM.028|SM|matching|theorem|G_F=1/(\sqrt2 v^2)|SM.019 SM.014|A.09|E^-2|SRC.PDGR|Electroweak model; tree muon decay|REV.49|reference_only
+SM.029|SM|action|definition|\mathcal L_{\mathrm{SM}}=\sum_{a=1}^3\mathcal L_{\mathrm{YM},a}+\mathcal L_f+\mathcal L_H+\mathcal L_Y|SM.006 SM.014 SM.016 SM.024|A.04 A.08|E^4|SRC.FR|Minimal classical gauge-invariant action; topological terms separately scoped|P1-CM.02|reference_only
+SM.030|SM|QFT|definition|Z[J]=\int\mathcal D\phi\,e^{i(S+\int J\phi)}|SM.029|A.20|1|SRC.TQFT|Formal generating functional; gauge fixing and ghosts required||reference_only
+SM.031|SM|RG|definition|\mu\frac{dg_i}{d\mu}=\sum_{\ell\ge1}\frac{\mathcal B_i^{(\ell)}}{(16\pi^2)^\ell}|SM.029 SM.030|A.10|1|SRC.PYR|Loop normalization||reference_only
+SM.032|SM|RG|theorem|b_i=(41/10,-19/6,-7)|SM.008 SM.009 SM.031|A.04 A.10|1|SRC.PYR|One-loop gauge coefficients|REV.49 REV.58|exact_control
+SM.033|SM|QFT|condition|\langle\mathrm{physical}\,\mathrm{out}\vert S^\dagger S\vert\mathrm{physical}\,\mathrm{in}\rangle=\langle\mathrm{out}\vert\mathrm{in}\rangle|SM.030|A.20|1|SRC.TQFT|Perturbative unitarity; full proof gate||reference_only
+GR.001|GR|geometry|definition|ds^2=g_{\mu\nu}dx^\mu dx^\nu||A.02 A.11|E^-2|SRC.TGR|Metric||reference_only
+GR.002|GR|geometry|identity|g^{\mu\rho}g_{\rho\nu}=\delta^\mu_\nu|GR.001|A.11|1|SRC.TGR|Inverse metric|REV.46|reference_only
+GR.003|GR|geometry|postulate|\nabla_\rho g_{\mu\nu}=0,\quad\Gamma^\rho_{\mu\nu}=\Gamma^\rho_{\nu\mu}|GR.001|A.12|E (both conditions in length chart)|SRC.TGR|Levi-Civita conditions|REV.47|reference_only
+GR.004|GR|geometry|theorem|\Gamma^\rho_{\mu\nu}=\frac12g^{\rho\sigma}(\partial_\mu g_{\sigma\nu}+\partial_\nu g_{\sigma\mu}-\partial_\sigma g_{\mu\nu})|GR.002 GR.003|A.12|E in length chart|SRC.TGR|Levi-Civita connection|REV.47 REV.50|reference_only
+GR.005|GR|geometry|definition|R^\rho{}_{\sigma\mu\nu}=\partial_\mu\Gamma^\rho_{\nu\sigma}-\partial_\nu\Gamma^\rho_{\mu\sigma}+\Gamma^\rho_{\mu\lambda}\Gamma^\lambda_{\nu\sigma}-\Gamma^\rho_{\nu\lambda}\Gamma^\lambda_{\mu\sigma}|GR.004|A.12|E^2 in length chart|SRC.TGR|Curvature|REV.52|reference_only
+GR.006|GR|geometry|definition|R_{\mu\nu}=R^\rho{}_{\mu\rho\nu},\quad R=g^{\mu\nu}R_{\mu\nu}|GR.002 GR.005|A.12|E^2|SRC.TGR|Ricci contraction|REV.54|reference_only
+GR.007|GR|geometry|identity|\nabla_{[\lambda}R^\rho{}_{\sigma\mu\nu]}=0|GR.005|A.12|E^3 in length chart|SRC.TGR|Differential Bianchi|REV.53|reference_only
+GR.008|GR|geometry|definition|G_{\mu\nu}=R_{\mu\nu}-\tfrac12g_{\mu\nu}R|GR.006|A.12|E^2|SRC.TGR|Einstein tensor|REV.54|reference_only
+GR.009|GR|geometry|theorem|\nabla_\mu G^{\mu\nu}=0|GR.007 GR.008|A.12|E^3 in length chart|SRC.TGR|Contracted Bianchi|REV.54|reference_only
+GR.010|GR|variation|identity|\delta\sqrt{-g}=-\tfrac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}|GR.002|A.11|1 in length chart|SRC.TGR|Metric variation|REV.55|exact_control
+GR.011|GR|action|postulate|S_{\rm EH}=\frac1{16\pi G}\int_M\sqrt{-g}(R-2\Lambda)d^4x|GR.006|A.02 A.13|1|SRC.TGR|Einstein action|REV.31-40|reference_only
+GR.012|GR|boundary|postulate|S_{\rm GHY}=\frac1{8\pi G}\int_{\partial M}\epsilon\sqrt{\lvert h\rvert}K\,d^3x|GR.011|A.13|1|SRC.TGR|Non-null boundary; outward normal epsilon=n squared|REV.55-56|reference_only
+GR.013|GR|matter|definition|T_{\mu\nu}=-\frac2{\sqrt{-g}}\frac{\delta S_m}{\delta g^{\mu\nu}}|GR.010|A.18|E^4|SRC.TGR|Stress tensor|P1-CM.03|reference_only
+GR.014|GR|dynamics|theorem|G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi G T_{\mu\nu}|GR.011 GR.012 GR.013 F.001|A.02 A.13 A.18|E^2|SRC.TGR|Einstein equations|REV.31-40|reference_only
+GR.015|GR|conservation|theorem|\nabla_\mu T^{\mu\nu}=0|GR.009 GR.014|A.12 A.18|E^5|SRC.TGR|Covariant stress conservation|P1-CM.04|reference_only
+GR.016|GR|motion|theorem|\ddot x^\rho+\Gamma^\rho_{\mu\nu}\dot x^\mu\dot x^\nu=0|GR.004|A.11 A.17|E for proper length parameter|SRC.TGR|Geodesic equation||reference_only
+GR.017|GR|ADM|definition|ds^2=-N^2dt^2+h_{ij}(dx^i+N^idt)(dx^j+N^jdt)|GR.001|A.14|E^-2|SRC.EXACT|ADM metric||reference_only
+GR.018|GR|ADM|definition|K_{ij}=(\dot h_{ij}-\mathcal L_{\vec N}h_{ij})/(2N)|GR.017|A.14|E|SRC.TGR|Extrinsic curvature convention|REV.39|reference_only
+GR.019|GR|ADM|theorem|P^{ij}=\sqrt h(K^{ij}-h^{ij}K)/(16\pi G)|GR.011 GR.018|A.14|E^3|SRC.TGR|Canonical metric momentum|REV.39|reference_only
+GR.020|GR|ADM|theorem|\mathcal H_g=\frac{16\pi G}{\sqrt h}(P_{ij}P^{ij}-P^2/2)-\frac{\sqrt h}{16\pi G}({}^{(3)}R-2\Lambda)|GR.019|A.14|E^4 density|SRC.TGR|Hamiltonian constraint|REV.40|reference_only
+GR.021|GR|ADM|theorem|\mathcal D_i=-2h_{ij}\nabla_kP^{jk}|GR.019|A.14|E^4 density|SRC.TGR|Momentum constraint|REV.40|reference_only
+GR.022|GR|ADM|theorem|\{H[N],H[M]\}=D[h^{ij}(N\partial_jM-M\partial_jN)]|GR.020 GR.021|A.14|smeared bracket; smearing dimensions depend on convention|SRC.TGR|Canonical deformation algebra|REV.40|reference_only
+GR.023|GR|weak field|theorem|\nabla^2\Phi=4\pi G\rho|GR.014|A.16|s^-2 SI|SRC.TGR|Newtonian limit||reference_only
+GR.024|GR|waves|theorem|\Box\bar h_{\mu\nu}=-16\pi G T_{\mu\nu}|GR.014|A.02 A.21|E^2|SRC.TGR|Linearized harmonic gauge|REV.02 REV.05|reference_only
+GR.025|GR|solutions|theorem|ds^2=-(1-2GM/r)dt^2+(1-2GM/r)^{-1}dr^2+r^2d\Omega^2|GR.014|A.02 A.17|E^-2|SRC.CAD|Schwarzschild exterior; Lambda=0|REV.31-40|exact_control
+GR.026|GR|solutions|theorem|H^2=\frac{8\pi G}{3}\rho+\frac\Lambda3-\frac{k}{a^2}|GR.014|A.02 A.17|E^2|SRC.TGR|FLRW Friedmann equation|REV.56|exact_control
+GR.027|GR|solutions|theorem|\dot\rho+3H(\rho+p)=0|GR.015 GR.026|A.17|E^5|SRC.TGR|Perfect fluid conservation||reference_only
+GR.028|GR|EFT|postulate|S_{\mathrm{EFT}}=S_{\rm EH}+\int\sqrt{-g}(c_1R^2+c_2R_{\mu\nu}R^{\mu\nu}+\cdots)d^4x|GR.011|A.19|1|SRC.EFT|Higher curvature operators; reference scope beyond EH||reference_only
+C.001|Coupled|geometry|definition|D_\mu=\nabla_\mu^{\rm spin}\otimes1+1\otimes A_\mu^{(R)}|SM.002 GR.004 F.007|A.15 A.18|E|SRC.TGR|Spin geometry and internal gauge connection|P1-CM.01|reference_only
+C.002|Coupled|geometry|identity|[D_\mu,D_\nu]=\mathcal R^{\rm spin}_{\mu\nu}\otimes1+1\otimes F^{(R)}_{\mu\nu}|C.001|A.15|E^2|SRC.TGR|Tensor product curvature; internal connection absorbed coupling|P1-CM.01|reference_only
+C.003|Coupled|action|postulate|S_{\rm ref}=S_{\rm EH}+S_{\rm GHY}+S_{\rm SM}[g,A,\psi,H]|GR.011 GR.012 SM.029 C.001|A.13 A.15 A.18|1|SRC.TGR|Minimal classical coupling; signature translated from flat SM|P1-CM.02|reference_only
+C.004|Coupled|source|definition|J_a^\mu=\frac1{\sqrt{-g}}\frac{\delta S_m}{\delta A^a_\mu}|C.003|A.18|E^3|SRC.TGR|Matter source variation; connection convention D=partial+A|P1-CM.03|reference_only
+C.005|Coupled|source|theorem|D_\mu J^\mu=0|C.004 F.002|A.01 A.18|E^4|SRC.TGAUGE|Classical gauge Ward identity on shell|P1-CM.03|reference_only
+C.006|Coupled|source|theorem|\nabla_\mu T_m^\mu{}_{\nu}=F^a_{\nu\mu}J_a^\mu|C.004 GR.013|A.01 A.18|E^5|SRC.TGR|Matter diffeomorphism Ward identity on shell|P1-CM.04|reference_only
+C.007|Coupled|source|theorem|\nabla_\mu(T_m+T_{\rm YM})^\mu{}_{\nu}=0|C.006 SM.007|A.01 A.18|E^5|SRC.TGR|Total conservation; matching gauge current sign convention|P1-CM.04|reference_only
+C.008|Coupled|constraints|open_target|\{H_{\rm tot}[N],H_{\rm tot}[M]\}_D=D^{\rm cov}_{\rm tot}[\beta]+G[\lambda]+R[\vartheta]|GR.022 C.003 C.007|A.14 A.15 A.18|smeared bracket|SRC.TGR|Classical closure target; derive smearings; no assertion here|P1-CM.06|open
