@@ -12,24 +12,3 @@ G3B.010,second and third trace moments,analytic and exact bond traces,centered K
 G3B.011,full ground Feshbach comparison,analytic norm bound,triangle-free finite model and x less than one,FM.32–35
 G3B.012,vanishing paired ground-state weight,analytic and rational numerical bound,normalized atomic ground component as a tends to zero,GRSM.B11
 G3B.013,excited-sector selection frontier,scope assessment,physical color remains open,SEL-001;BRIDGE-014;GRSM.B11
-id,subject,verification,scope,canonical_anchors
-G3B.001,Spin-inclusive original H2 and Casimir blocks,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.002,Neutral multiplicity formula,analytic and exact certificate,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.003,Physical block factorization,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.004,Depolarization ground star inequality,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.005,Spin-increase Clebsch-Gordan channel,analytic and exact certificate,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.006,Variational monotonic ground energy,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.007,Triangle-free strict star lemma,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.008,Strict maximal-spin ground ordering,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.009,Physical competing spin-sector gap,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.010,Near-ground product-state rotation estimate,analytic and exact certificate,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.011,Distance-layer depolarization bound,analytic and exact certificate,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.012,Explicit positive finite-sector rational gap,analytic and exact certificate,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.013,Exact star minimum,analytic and exact certificate,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.014,All-spin-two and pair spectral intervals,analytic and exact certificate,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.015,Exact geometry and illustrative nonflat spectrum,analytic and exact certificate,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.016,Vanishing ground-projected pair generators,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.017,Defect-amplitude perturbative bound,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.018,Excitation-sector continuation criterion,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
-G3B.019,Quaternion covariance and spin spectral equivalence,analytic and exact certificate,finite second-order excitation blocks; no relative energy ordering,CAL.524;FM.34;G3A.009–012;GAU3.001–004
-G3B.020,Two symmetry classes of one-pair spin spectra,analytic and exact certificate,finite second-order excitation blocks; no relative energy ordering,CAL.524;FM.34;G3A.009–012;GAU3.001–004
