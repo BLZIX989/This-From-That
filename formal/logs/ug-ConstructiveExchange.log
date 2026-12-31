@@ -1,0 +1,7 @@
+invariant-governance/ConstructiveExchange.lean:26:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.ConstructiveExchange.J_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.ConstructiveExchange.J_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.ConstructiveExchange.J_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.ConstructiveExchange.energy_interval_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.ConstructiveExchange.largest_counts' does not depend on any axioms

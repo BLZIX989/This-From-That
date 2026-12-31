@@ -2,6 +2,8 @@
 
 **TFT-GRSM checkpoint — December 30, 2026.** This is a dependency and obstruction program, not a claim that general relativity and the Standard Model have already been derived from FM.18. The desired outcome is the common low-energy GR + SM effective dynamics, with its field content, global structure, parameters and errors computed from one specified microscopic model. A nonperturbative ultraviolet completion is a stronger, separate goal.
 
+**New strategy:** [TFT-UG-001](../invariant-governance/README.md) starts from the independent empirical reference and meets this constructive bridge map at the physical source-response interface. The 26 nodes retain their historical proof statuses.
+
 ## How to read it
 
 - [Conditional reconstruction and new mathematical bridges](conditional-reconstruction.md): explicit variations, gauge/fermion algebra, electroweak symmetry breaking, running, stress exchange and finite joint source identities.

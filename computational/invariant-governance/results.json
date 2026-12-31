@@ -1,0 +1,25 @@
+{
+  "scope": "Exact reference benchmarks only; no FM.18 physical identification",
+  "normalized_residual": "1350/9409",
+  "strict_residuals_approach_zero": [
+    "6/49",
+    "110/12321",
+    "10100/102030201",
+    "1001000/1002003002001"
+  ],
+  "matching_ratios": [
+    "1",
+    "1"
+  ],
+  "nonmatching_ratios": [
+    "1",
+    "4"
+  ],
+  "hypercharges": [
+    "1/6",
+    "-2/3",
+    "1/3",
+    "-1/2",
+    "1"
+  ]
+}
