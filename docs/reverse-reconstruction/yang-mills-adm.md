@@ -104,7 +104,13 @@ Q^{ij}=\frac{g^2}{2s}\langle E^i,E^j\rangle
 This follows by differentiating $s$ and both inverse spatial metrics in the magnetic term. No metric derivatives occur. In the gravitational variation, $\delta H_g[N]/\delta\pi^{ij}=NP_{ij}$ with $P_{ij}=4\kappa(\pi_{ij}-h_{ij}\pi/2)/s$. Thus the mixed gravity–matter contribution is $\int(-NP_{ij}MQ^{ij}+NQ^{ij}MP_{ij})=0$ without imposing constraints. Combining with REV.39 gives $\{H[N],H[M]\}=C[W]$, not generally $D[W]$ off shell.
 
 Independently, covariant metric variation of the spacetime action gives
-$T_{\mu\nu}=g^{-2}(\langle F_{\mu\rho},F_\nu{}^\rho\rangle-g_{\mu\nu}\langle F_{\rho\sigma},F^{\rho\sigma}\rangle/4)$.
+
+```math
+T_{\mu\nu}=g^{-2}\left(\langle F_{\mu\rho},F_\nu{}^\rho\rangle
+-\tfrac14g_{\mu\nu}\langle F_{\rho\sigma},F^{\rho\sigma}\rangle\right).
+\tag{P1-YM.04d}
+```
+
 Using $f_i=n^\mu F_{\mu i}$ gives $sT_{nn}=\mathcal E+\mathcal B$, $sT_{ni}=\langle E^j,F_{ij}\rangle$, and $Q^{ij}=-sT^{ij}_{\rm spatial}/2$. These relations use the same action and canonical field map, not independently inserted gravitational couplings. The trace vanishes classically in four dimensions; the quantum trace anomaly is not included here. Lapse and shift variation imposes the Einstein–Yang–Mills normal and tangential constraints:
 $R^{(3)}+K^2-K_{ij}K^{ij}=2\Lambda+2\kappa T_{nn}$ and
 $D_j K^j{}_i-D_iK=\kappa T_{ni}$, with spatial Levi-Civita derivative on geometric indices. Full Einstein equations follow from REV.34 with this variational stress tensor, not from Gauss law alone.
@@ -127,7 +133,7 @@ The curvature definition implies $F(X,Y)=X(\alpha_Y)-Y(\alpha_X)-\alpha_{[X,Y]}+
 \tag{P1-YM.05}
 ```
 
-The Gauss terms cannot be dropped before restriction to the constraint surface: the covariant deformation algebra is not the ordinary spatial Lie algebra off shell. The exact SU(2) controls integrate polynomial fields on a cube with non-diagonal positive metric, supported smearings, and nonzero Gauss, curvature and bracket contractions. They independently evaluate both sides from canonical derivatives, including the metric contribution in the mixed shift–lapse bracket. These are explicit witnesses, not general manifold formalization. The classical analytical algebra is first-class on the stipulated smooth differentiable domain; at a regular independent constraint point the local configuration count is two gravitational plus $2\dim G$ gauge degrees, excluding singular/global modes. The quantum constraint anomaly and continuum realization are separate.
+The Gauss terms cannot be dropped before restriction to the constraint surface: the covariant deformation algebra is not the ordinary spatial Lie algebra off shell. The exact SU(2) controls integrate polynomial fields on a cube with non-diagonal positive metric, smearings vanishing on every face, and nonzero Gauss, curvature and bracket contractions. They independently evaluate both sides from canonical derivatives, including the metric contribution in the mixed shift–lapse bracket. These are explicit matter-sector witnesses, including metric variation, not a replay of the full gravitational Hamiltonian on a spatial boundary or general manifold formalization. The classical analytical algebra is first-class on the stipulated smooth differentiable domain; at a regular independent constraint point the local configuration count is two gravitational plus $2\dim G$ gauge degrees, excluding singular/global modes. The quantum constraint anomaly and continuum realization are separate.
 
 ## P1-YM.06 — Regional flux and differentiability
 

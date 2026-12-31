@@ -1,0 +1,2548 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  11pt,
+  letterpaper,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+  \setmonofont[]{DejaVu Sans Mono}
+  \setmathfont[]{Latin Modern Math}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[top=0.9in,bottom=0.9in,left=0.8in,right=0.8in]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small This From That}
+\fancyhead[R]{\small REV.01--49 + P1-ADM + P1-YM}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+\allowdisplaybreaks[1]
+\setlength{\emergencystretch}{2em}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={This From That},
+  pdfauthor={Keith Blaze},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{This From That}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{Established Physical Foundations and Reverse Reconstruction}
+\author{Keith Blaze}
+\date{December 2026 --- working proof series, REV.01--49 and P1-ADM/P1-YM supplements}
+
+\begin{document}
+\maketitle
+
+{
+\hypersetup{linkcolor=}
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+This cumulative working manuscript assembles the four repository
+reference-derivation checkpoints and their Phase I extension in
+dependency order, preserving their identifiers and argument text. It is
+a reconstruction of established classical and tree-level reference
+equations from their specified physical actions and mathematical
+assumptions, not a derivation of those actions or parameters from the
+microscopic TFT Hamiltonian. The repository proof register and exact
+source/verification manifests specify which algebraic consequences have
+been kernel-checked; REV.41--49 add actual functional calculus, local
+connection and manifold-bracket theorems, with the remaining global and
+functional obligations explicitly open. Verification evolves in the
+repository; consult the exact SHA-256 evidence rather than relying on
+the date of this manuscript. The original forward program and its
+negative results remain open.
+
+\section{TFT-REV-001 reference kernel
+derivations}\label{tft-rev-001-reference-kernel-derivations}
+
+\subsection{Definitions and
+assumptions}\label{definitions-and-assumptions}
+
+Use real Minkowski coordinates with metric
+\(\eta=\operatorname{diag}(-1,1,1,1)\), natural units \(c=\hbar=1\),
+covector k and Fourier derivative \(\partial\to ik\). These are
+reference conventions, not outputs of TFT. Assume a flat source-free
+background with zero effective cosmological constant for the graviton
+calculation, linear Maxwell theory, the two-derivative Einstein--Hilbert
+action with positive reduced Planck mass M, and a free relativistic
+scalar and Dirac principal operator. Interacting Yang--Mills reduces to
+the Maxwell principal symbol per generator about a trivial connection;
+this does not establish non-Abelian interactions or physical colored
+asymptotic states. Lower-order mass, background curvature, gauge-fixing,
+interaction and quantum corrections are excluded from the
+principal-symbol analysis. A common physical metric at the reference
+level is an input from the respective established continuum frameworks.
+
+Let \(q=k^T\eta k\), a be a covariant vector, h a covariant symmetric
+tensor, \(u=h\eta k\) and \(\tau=\operatorname{tr}(\eta h)\). Indices on
+solutions, sources and contractions are raised with η. The following
+numbered results are in a new branch-local namespace, not replacements
+for existing canonical equations.
+
+\subsection{REV.01 --- Maxwell variation and Ward
+identity}\label{rev.01-maxwell-variation-and-ward-identity}
+
+Starting with the action \(-F_{\mu\nu}F^{\mu\nu}/4\), the quadratic
+Fourier symbol (suppressing complex conjugate pairing at −k) is
+represented by L = −(k aᵀ − a kᵀ)²\_contracted/4. Expand the contraction
+to obtain −(q aᵀηa − (kᵀηa)²)/2. Vary a and remove the invertible −η
+factor to obtain
+
+\[
+P_1(k)a=q a-k(k^T\eta a).
+\tag{REV.01}
+\]
+
+Both \(P_1(k)k=0\) and \(k^T\eta P_1(k)a=0\) follow by cancellation
+using q. Thus gauge directions are annihilated and the source must
+satisfy its Ward constraint. This derivation applies to the specified
+Maxwell action, not arbitrary gauge-compatible actions.
+
+\subsection{REV.02 --- Linearized Einstein variation and Ward
+identity}\label{rev.02-linearized-einstein-variation-and-ward-identity}
+
+Vary the Levi-Civita connection of η+h:
+\(\delta\Gamma^\rho_{\mu\nu}=\tfrac12\eta^{\rho\sigma}(\partial_\mu h_{\sigma\nu}+\partial_\nu h_{\sigma\mu}-\partial_\sigma h_{\mu\nu})\).
+In a flat background
+\(\delta R_{\mu\nu}=\partial_\rho\delta\Gamma^\rho_{\mu\nu}-\partial_\nu\delta\Gamma^\rho_{\mu\rho}\);
+subtract \(\eta_{\mu\nu}\delta R/2\). Twice the linearized Einstein
+tensor in Fourier convention has the symbol
+
+\[
+P_2(k)h=q h-ku^T-uk^T+kk^T\tau
++\eta(k^T\eta h\eta k-q\tau).
+\tag{REV.02}
+\]
+
+The quadratic Einstein--Hilbert action after removing boundary terms is
+proportional to the Fierz--Pauli quadratic form −q tr(ηhηh)/2 + uᵀηu −
+(kᵀηhηk)τ + qτ²/2. Its variation with respect to a symmetric h yields
+−ηP₂η; off-diagonal coordinates carry a factor of two. This fixes the
+sign and confirms the independent variation. Under h → h+kξᵀ+ξkᵀ, u
+changes by k(ξᵀηk)+qξ, τ changes by 2ξᵀηk and the scalar kᵀηhηk changes
+by 2qξᵀηk. Substitution cancels every term. Likewise contraction with
+kᵀη cancels term by term. These are the linearized diffeomorphism and
+contracted Bianchi identities and necessitate a conserved tensor source.
+
+\subsection{REV.03 --- Unique reference gauge
+slices}\label{rev.03-unique-reference-gauge-slices}
+
+At nonzero spatial momentum rotate coordinates so k=(−t,0,0,z)ᵀ with z≠0
+and q=z²−t². Maxwell gauge fixing uses λ=−a₃/z to set a₃=0. If two
+gauge-related representatives obey this condition their λ difference is
+zero.
+
+For Einstein gauge fixing use ξ₃=−h₃₃/(2z) and ξμ=−(h₃μ+kμξ₃)/z for μ≠3.
+Then h₃μ=0 in the new representative. Any residual transformation
+satisfies 2zξ₃=0 and then zξμ=0, hence is zero. This is a gauge slice
+for these Fourier modes, not a global spacetime gauge construction.
+
+\subsection{REV.04 --- Maxwell physical kernel
+theorem}\label{rev.04-maxwell-physical-kernel-theorem}
+
+Write the representative as (A,B,C,0)ᵀ. Direct substitution gives
+P₁a=(z²A,qB,qC,−tzA)ᵀ. The kernel condition is equivalent to A=0, qB=0,
+qC=0 since z≠0. Therefore for q=0 the gauge quotient has dimension two
+and for q≠0 it has dimension zero. All nonzero spatial directions are
+covered by spatial rotations. For k=(−t,0,0,0) with t≠0, temporal gauge
+sets a₀=0 and P₁ restricts to multiplication by −t² on spatial
+components, so there is no quotient kernel there either. Zero covector
+is excluded.
+
+\subsection{REV.05 --- Einstein physical kernel
+theorem}\label{rev.05-einstein-physical-kernel-theorem}
+
+Write h in its unique slice with h₀₀=A, h₀₁=B, h₀₂=C, h₁₁=D, h₁₂=E,
+h₂₂=F, and h₃μ=0. Independent equations include
+
+\[
+\begin{aligned}
+z^2(D+F)&=0,&z^2B&=0,&z^2C&=0,\\
+z^2A-qF&=0,&qE&=0,&z^2A-qD&=0.
+\end{aligned}
+\tag{REV.05}
+\]
+
+The remaining equations are multiples of those already listed:
+P₀₃=−tz(D+F), P₁₃=−tzB, P₂₃=−tzC, P₃₃=t²(D+F). From z≠0, B=C=0 and F=−D;
+summing the two diagonal equations gives 2z²A=0, then qD=qE=0.
+Conversely these conditions annihilate every equation. Thus for q=0
+there are exactly two independent transverse traceless polarizations: D(
+e₁e₁ᵀ − e₂e₂ᵀ ) and E(e₁e₂ᵀ + e₂e₁ᵀ). Off cone the quotient is trivial.
+If the nonzero covector is purely temporal, temporal gauge removes h₀μ
+and the spatial equations require hᵢⱼ=δᵢⱼ tr(h\_spatial); tracing gives
+tr=3tr and hence h=0. No characteristic kernel exists at a nonzero
+timelike covector. The proof concerns vacuum linearized theory, not the
+Hamiltonian constraints of full nonlinear gravity.
+
+\subsection{REV.06 --- Scalar and Dirac principal
+symbols}\label{rev.06-scalar-and-dirac-principal-symbols}
+
+Vary the scalar action −(∂φ)²/2−m²φ²/2 to obtain the Klein--Gordon
+operator, whose principal characteristic condition is q=0; its massive
+finite-frequency dispersion is not the massless cone. For a Dirac
+principal operator \(D(k)=\Gamma^\mu k_\mu\) with
+\(\{\Gamma^\mu,\Gamma^\nu\}=2\eta^{\mu\nu}\mathbf1\), symmetrizing gives
+\(D(k)^2=q\mathbf{1}\). For q≠0 D is invertible. On a nonzero null k
+choose l with k·l≠0. Since D(k)²=0, im D(k)⊆ker D(k). For v in the
+kernel, D(k)D(l)v=2(k·l)v, proving the reverse inclusion. In four
+complex Dirac dimensions rank and nullity therefore equal two. This is a
+principal-symbol result; it does not identify chiral matter
+representations, mass or couplings. For finite masses compare the full
+Dirac pole, not merely this characteristic identity.
+
+\subsection{REV.07 --- Physical inertia and
+residue}\label{rev.07-physical-inertia-and-residue}
+
+For scalar and transverse Maxwell variables with canonical normalization
+the physical quadratic Lagrangian has inertia I=1 and gradient matrix
+C=I in natural units. For the Einstein--Hilbert action (M²/2)∫√−g R, the
+transverse traceless tensor Lagrangian is M²/8 times {[}dot hᵢⱼ dot hᵢⱼ
+− ∂ₖhᵢⱼ∂ₖhᵢⱼ{]}. In the above unnormalized plus/cross coordinates, sum
+over i,j yields twice the norm D²+E², so I\_TT=(M²/2)1₂ and C\_TT=I\_TT.
+This convention follows from the second variation; rescaling the field
+rescales inertia and sources together. For a positive I and a positive
+definite spatial metric with common cone, C\^{}\{ij\}=I c\_*²
+g\^{}\{ij\}, so
+
+\[
+I^{-1/2}C^{ij}I^{-1/2}=c_*^2g^{ij}\mathbf1 .
+\tag{REV.07}
+\]
+
+For a canonically conjugate source and a free quadratic bosonic
+propagator \([I((\omega+i0)^2-|\mathbf{k}|^2)]^{-1}\), the residue in
+the variable ω² is \(I^{-1}\); at a positive simple ω pole it is
+\(I^{-1}/(2|\mathbf{k}|)\). These are different normalizations. A
+microscopic response must carry its own source overlaps; field
+normalization alone cannot be inferred from pole positions. Fermionic
+first-order time derivatives cannot be assigned the bosonic inertia
+formula without a separately justified reduction.
+
+\subsection{REV.08 --- Nonselection
+counterexample}\label{rev.08-nonselection-counterexample}
+
+Two independent local stable scalar fields in a preferred frame with
+kinetic coefficients 1 and gradient coefficients 1 and 4 have positive
+Hamiltonians and distinct squared propagation speeds 1 and 4. Energy
+positivity and translation invariance alone do not imply REV.07 across
+all sectors. This is not a counterexample to a theory that assumes a
+single Lorentz group acting with a common metric; it identifies the
+additional assumption that must emerge microscopically. Nonselection of
+the common cone by positivity is a mathematical obstruction to the
+inference, not evidence nature forbids a single law. Sharing a cone also
+does not equate interactions, masses or coupling strengths.
+
+\subsection{REV.09 --- First spectral interface: positive inverse
+response}\label{rev.09-first-spectral-interface-positive-inverse-response}
+
+For a fixed Hermitian bosonic probe, stationary ground state and the
+connected response, assume a positive measure on ω≥Δ\textgreater0 and
+integrability of ∫2/ω dμ. Use a Euclidean frequency convention
+
+\[
+\chi_E(x)=\int\frac{2\omega}{\omega^2+x}\,d\mu(\omega),
+\qquad x=\nu^2.
+\tag{REV.09a}
+\]
+
+Then \(S_0=\int(2/\omega)\,d\mu\) and \(S_1=\int(2/\omega^3)\,d\mu\).
+The gap gives S₁≤S₀/Δ², and dominated convergence gives
+\(\chi_E(x)=S_0-xS_1+O(x^2)\) for x near zero (the next integral is
+bounded by S₀/Δ⁴). If S₀\textgreater0, inversion gives
+
+\[
+\chi_E(x)^{-1}=S_0^{-1}+x\frac{S_1}{S_0^2}+O(x^2).
+\tag{REV.09b}
+\]
+
+The inverse slope is strictly positive when S₁\textgreater0. For
+matrix-valued response, assuming nonzero finite-dimensional physical
+source space, S₀ positive definite and finite moments, the inverse slope
+is \(S_0^{-1}S_1S_0^{-1}\) by differentiating the inverse; this is
+positive semidefinite and positive definite if S₁ is. Consequently a
+microscopic connected spectral response offers a well-defined candidate
+inverse kernel. Different contact terms, projection and source
+conventions may change its coefficients. A finite gapped response Taylor
+expansion is not the expansion of a gapless continuum pole; the order of
+limits and uniform bounds must be proved, and massless poles require
+separate extraction. This is a conditional bridge, not a microscopic
+determination of I or C.
+
+\subsection{Earliest common interface}\label{earliest-common-interface}
+
+Fix the existing microscopic constrained Hamiltonian H\_h, its actual
+vacuum Ω\_h, gauge-neutral source map O\_\{s,h\}, physical quotient,
+refinement maps and energy/time/length units before looking at the
+resulting coefficients. Derive the spectral measures or matrix response
+with the existing G3CM.008--012 and BRIDGE-014 hypotheses, identify
+isolated poles with positive source weight, independently extract
+low-momentum inverse-kernel coefficients, and compare to REV.01--07. A
+pole's tensor rank and Ward identity must match independently of its
+normalized dispersion. Require uniform errors and limits; do not insert
+a consensus flow that forces the desired answer. If different sectors
+retain different cones under an admissible refinement, that is a
+legitimate negative result. Only a quantitative, calibrated surviving
+mismatch or prediction tied to an operational observable could support a
+physical test.
+
+\subsection{Sources}\label{sources}
+
+Particle Data Group, 2024 review
+\href{https://pdg.lbl.gov/2024/reviews/rpp2024-rev-standard-model.pdf}{Electroweak
+Model and Constraints on New Physics}, for the reference electroweak
+theory and its calibrated inputs. J. F. Donoghue,
+\href{https://arxiv.org/abs/gr-qc/9405057}{General Relativity as an
+Effective Field Theory: The Leading Quantum Corrections}, for the domain
+of low-energy gravitational effective theory. CODATA 2022,
+\href{https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf}{Recommended
+Values of the Fundamental Physical Constants}, for the frozen numerical
+reference values in the input register. The algebra above is derived
+explicitly rather than attributed to a new published theorem. All
+reference model assumptions remain separate from TFT microscopic
+postulates.
+
+\subsection{Inherited formal
+interfaces}\label{inherited-formal-interfaces}
+
+The merged
+\texttt{formal/lean-4.19/invariant-governance/ReferencePrincipal.lean}
+independently establishes Maxwell gauge nullity, complete non-null
+Maxwell pure gauge kernel, wave support, and the Clifford square
+identity. \texttt{ReverseGRSM.lean} supplies Ward factorization, scalar
+Ward converse, conditional soft coupling, anomaly arithmetic and neutral
+mass matrix results. \texttt{SpectralMatching.lean} supplies finite
+positive weighted spectral moment implications;
+\texttt{MatrixMatching.lean} and \texttt{Dispersion.lean} supply
+existing matching criteria. REV extends the reference work with a full
+explicit axial-slice reduction, a directly varied Einstein symbol,
+physical source normalization and conditional analytic spectral
+interface. The independently replayed scalar-algebra lemmas are local
+coordinate bridges and not asserted as ten distinct new scientific
+theorems. The UG files are not copied or modified. The verifier checks
+independent .lean sources; importing a separately checked UG file into
+REV would require a shared compiled module organization, which is
+intentionally not introduced here.
+
+\clearpage
+
+\section{TFT-REV-002 --- Full chiral and stress vertices: reference
+reconstruction}\label{tft-rev-002-full-chiral-and-stress-vertices-reference-reconstruction}
+
+December 31, 2026. Continuation of TFT-REV-001 at commit
+\texttt{11cf76a1d7}\allowbreak \texttt{4a3fc9b0a3}\allowbreak \texttt{24ed887623}\allowbreak \texttt{04981471de}. Research checkpoint;
+not a microscopic derivation or an experimentally complete SM+GR theory.
+
+\subsection{Assumptions and order}\label{assumptions-and-order}
+
+Use REV.01--09, the canonical invariant-governance baseline, and the
+established reference gauge algebra as inputs. The mathematical order
+here is representation space → invariant tensors → anomaly coefficients
+→ charge constraints → global kernel → covariant derivative → reference
+interaction and metric-source vertices → Ward checks → microscopic
+matching obligations. The Lie algebra, representation multiplets, number
+of observed families, locality, single Lorentz metric, kinetic terms and
+dynamical field content are \textbf{reference physical inputs}, not
+consequences of REV.09. No microscopic coupling is fitted. Natural units
+ℏ=c=1; metric η=diag(−1,1,1,1); hypercharge convention Q=T₃+Y, integer
+compact U(1) weight y=6Y, no GUT-rescaled g₁. All coefficients below are
+exact. The anomaly formulas are the standard perturbative triangle
+coefficients up to nonzero common normalization; the index/descent
+theorem, anomaly cancellation for arbitrary global bundles and quantized
+interacting correlation functions are separate obligations. We retain
+the UG ReverseGRSM algebra and derive stronger conditional implications,
+without changing any of its declarations.
+
+\subsection{REV.10 --- Representation and anomaly
+register}\label{rev.10-representation-and-anomaly-register}
+
+Use all left-handed Weyl fermions in one minimal generation;
+right-handed physical particles are represented by their left-handed
+conjugates.
+
+\begin{longtable}[]{@{}lllrrr@{}}
+\toprule\noalign{}
+Field & SU(3) & SU(2) & dimension & Y & y \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Q & 3 & 2 & 6 & 1/6 & 1 \\
+uᶜ & anti-3 & 1 & 3 & −2/3 & −4 \\
+dᶜ & anti-3 & 1 & 3 & 1/3 & 2 \\
+L & 1 & 2 & 2 & −1/2 & −3 \\
+eᶜ & 1 & 1 & 1 & 1 & 6 \\
+H (complex scalar) & 1 & 2 & 2 & 1/2 & 3 \\
+\end{longtable}
+
+There are 15 Weyl components per minimal generation, not 15 Dirac
+fields. Write the independent \emph{continuous} hypercharges as
+q,u,d,l,e and Higgs hypercharge h. With trace normalization
+Tr(TᵃTᵇ)=δᵃᵇ/2 in the defining representation, the SU(3) cubic
+coefficient is 2−1−1=0: complex conjugation reverses the cubic trace and
+preserves the quadratic trace. In the SU(2) fundamental the symmetric
+cubic trace is zero by \{σᵃ,σᵇ\}=2δᵃᵇ I. Mixed products with only one
+nonabelian generator vanish by tracelessness. Scalar multiplets do not
+enter chiral triangle anomalies. The remaining anomaly equations are
+
+\[
+\begin{aligned}
+A_{33Y}&=2q+u+d=0,\\
+A_{22Y}&=3q+l=0,\\
+A_{\mathrm{grav}^2Y}&=6q+3u+3d+2l+e=0,\\
+A_{YYY}&=6q^3+3u^3+3d^3+2l^3+e^3=0.
+\end{aligned}\tag{REV.10}
+\]
+
+Each integer in the sums counts the untraced color or weak components.
+Substitution of y=(1,−4,2,−3,6) makes each sum exactly zero; multiplying
+charges by 6 does not affect vanishing. For conventional spin spacetime
+and the SU(2) doublet/singlet representation set the usual Witten
+global-anomaly parity is even: 3+1=4 doublets. The standard
+global-anomaly theorem is invoked, not proved from the residue
+arithmetic. Repetition of a complete family preserves these tests; they
+do not select the observed number of families. Other global forms and
+non-spin structures require separate checks.
+
+\subsection{REV.11 --- Conditional charge reconstruction without
+assuming Higgs
+hypercharge}\label{rev.11-conditional-charge-reconstruction-without-assuming-higgs-hypercharge}
+
+A color singlet can contract a 3 with an anti-3; the weak doublets
+contract via the invariant alternating tensor or the Hermitian pairing.
+The three nonzero Yukawa \emph{types} QHuᶜ, QH†dᶜ, LH†eᶜ (suppressing
+the weak contractions and spinor indices) require
+
+\[
+q+h+u=0,\qquad q-h+d=0,\qquad l-h+e=0.\tag{REV.11a}
+\]
+
+Thus u=−q−h, d=−q+h and e=h−l. The weak mixed anomaly gives l=−3q.
+Substituting into the mixed gravitational coefficient yields l+h=0.
+Hence
+
+\[
+\boxed{(q,u,d,l,e,h)=q(1,-4,2,-3,6,3).}\tag{REV.11b}
+\]
+
+The remaining two anomaly coefficients vanish identically on this line
+(2−4+2=0 and 6−192+24−54+216=0). Conversely all charges on this line
+obey the specified Yukawa and anomaly equations. This is stronger than
+imposing h=3q by convention: under the stated matter and interaction
+assumptions it is implied. The all-zero charge solution is included; a
+nontrivial compact U(1) action and its normalization are additional
+input. Choosing h=1/2 gives q=1/6, but no electric coupling or absolute
+normalization is dynamically selected by this equation. UG ReverseGRSM
+already proves the anomaly-only nonzero-q branches; without the Yukawa
+assumptions, q=0 allows arbitrary u=−d with l=e=0. Thus anomaly freedom
+alone does not give the one-line theorem.
+
+\subsection{REV.12 --- Sterile neutrino changes the solution
+space}\label{rev.12-sterile-neutrino-changes-the-solution-space}
+
+Extend the representation set by nᶜ, an SU(3)×SU(2) singlet of initially
+undetermined hypercharge n.~Suppose that the additional Yukawa type LHnᶜ
+is present, so l+h+n=0. The same mixed weak condition now yields
+
+\[
+\boxed{(q,u,d,l,e,n,h)=(q,-q-h,-q+h,-3q,3q+h,3q-h,h).}\tag{REV.12a}
+\]
+
+Both the mixed gravitational and cubic coefficients include n, and both
+vanish identically for every q,h in this two-dimensional real solution
+space. For example, the cubic quark terms give −18qh², while the lepton
+terms including n give +18qh². In the same left-handed convention,
+define the reference vectors Y\_SM=(1/6,−2/3,1/3,−1/2,1,0,1/2) and
+B−L=(1/3,−1/3,−1/3,−1,1,1,0). Then
+
+\[
+Y=2hY_{\mathrm{SM}}+(3q-h)(B-L).\tag{REV.12b}
+\]
+
+This is an exact statement about infinitesimal charges, not about the
+lattice of characters of a compact U(1). A compact group requires
+commensurate charges in one normalization; it does not remove all
+alternatives. If an invariant bare Majorana bilinear nᶜnᶜ is further
+required, 2n=0 implies h=3q, restoring the minimal line with n=0. A
+sterile state and its Yukawa/Majorana interactions are \emph{not} being
+asserted as measured properties or added to the TFT action. This is a
+nonuniqueness control: matter assumptions and allowed interactions are
+indispensable in a reverse deduction of charges.
+
+\subsection{REV.13 --- Global gauge-group
+alternatives}\label{rev.13-global-gauge-group-alternatives}
+
+For the minimal normalized table, let ω₃=exp(2πi/3). A transformation
+acting trivially must have its SU(3) and SU(2) factors in the centers:
+triviality on the color anti-triplet dᶜ and on the Higgs doublet implies
+each respective defining-representation matrix is a scalar. Triviality
+on eᶜ then implies the U(1) phase has sixth power one. Write a∈Z₃, b∈Z₂,
+r∈Z₆ for an element (ω₃ᵃI₃,(−1)ᵇI₂,exp(2πir/6)). On triality t, weak
+doublet parity w and integer U(1) weight y its phase is
+exp{[}2πi(2at+3bw+ry)/6{]}. The table imposes
+
+\[
+2a+3b+r\equiv 0,\quad 4a+2r\equiv 0,\quad
+3b+3r\equiv 0\pmod 6.\tag{REV.13a}
+\]
+
+The second equation implies a≡r mod 3; the third implies b≡r mod 2;
+these suffice for the first and every table entry. Therefore the common
+kernel is exactly ⟨(ω₃ I₃,−I₂,exp(iπ/3))⟩\(\cong\)Z₆. The finite
+enumeration and the Lean theorem independently verify all 36 candidate
+triples. The subgroups of this cyclic group have orders 1,2,3,6. Within
+connected compact global forms obtained by central quotient of the
+specified product at this charge normalization, each acts consistently
+on these local multiplets:
+
+\[
+G_\Gamma=\frac{SU(3)\times SU(2)\times U(1)}{\Gamma},
+\qquad \Gamma\le\mathbb Z_6.\tag{REV.13b}
+\]
+
+The fully faithful action on the displayed local fields has quotient Z₆,
+but local field transformations do not fix the spectrum of allowed line
+operators, principal bundles or topological sectors. These are
+physically distinguishable global definitions, not four unrelated Lie
+algebras. No global-form selection by microscopic TFT is claimed.
+
+\subsection{REV.14 --- Construct covariant transport and local
+interactions}\label{rev.14-construct-covariant-transport-and-local-interactions}
+
+Choose Hermitian generators Tᵃ; Pauli/2 for SU(2), Gell-Mann/2 for
+SU(3). For a conjugate representation use −Tᵃ*; for singlets use zero.
+Exact matrix multiplication verifies Hermiticity, tracelessness,
+normalization, closure and the conjugate representation. For the
+defining bases the commutator coefficients are fᵃᵇᶜ=−2i
+Tr({[}Tᵃ,Tᵇ{]}Tᶜ).
+
+\[
+\mathcal A_\mu=g_sG_\mu^AT_c^A+gW_\mu^aT_w^a+g'B_\mu Y,
+\quad D_\mu=\partial_\mu-i\mathcal A_\mu,
+\quad \mathcal F_{\mu\nu}=i[D_\mu,D_\nu].
+\tag{REV.14a}
+\]
+
+For a field Φ→UΦ, covariance D'Φ'=UDΦ fixes the inhomogeneous connection
+law \(\mathcal A'_\mu=U\mathcal A_\mu U^{-1}-i(\partial_\mu U)U^{-1}\).
+For U=1+iΩ to first order, δA=∂Ω+i{[}Ω,A{]}; the exact symbolic doublet
+test varies both Φ and its derivative. Curvature follows by applying the
+commutator to a test field: ∂μAν−∂νAμ−i{[}Aμ,Aν{]}. The independent
+direct-product factors commute. For each nonabelian factor using
+canonically normalized components Fᵃ=∂Aᵃ−∂Aᵃ+g fᵃᵇᶜ AᵇAᶜ, set F=F₀+gC.
+The conventional kinetic density −FᵃFᵃ/4 fixes the cubic and quartic
+terms −g F₀·C/2 and −g² C·C/4. These are derived from curvature and the
+reference action, not from the gauge algebra alone. The Abelian factor
+has no such pure-gauge cubic/quartic term.
+
+For scalar Φ the minimally coupled density −(DΦ)†DΦ expands (Lorentz
+indices contracted with η):
+
+\[
+-\partial\Phi^\dagger\partial\Phi
++i(\partial\Phi)^\dagger\mathcal A\Phi
+-i\Phi^\dagger\mathcal A\partial\Phi
+-\Phi^\dagger\mathcal A^2\Phi .\tag{REV.14b}
+\]
+
+In a fixed component, the two-gauge-field Hessian is −gₐg\_b
+Φ†\{Tₐ,T\_b\}Φ (and the full contracted version carries the spacetime
+metric). This is the scalar seagull/contact term, which is missed by
+using first currents alone. The Weyl kinetic density is first order, so
+it yields a single gauge insertion gₐ times the generator and a Weyl
+spin matrix; conjugate reps give the correct opposite charges. In
+four-component notation the vertex is gₐ γ\^{}μ(Tₐ,L P\_L+Tₐ,R P\_R)
+with projectors P\_L,R=(1∓γ⁵)/2, after assembling the appropriate Weyl
+fields. The exact certificate tests projectors and their Clifford
+intertwining. The absence of a fermion two-gauge seagull in the minimal
+first-order kinetic term does not remove other interaction or metric
+contact terms.
+
+\subsection{REV.15 --- Electroweak chiral
+vertices}\label{rev.15-electroweak-chiral-vertices}
+
+Given the reference Higgs doublet, take a nonzero neutral vacuum v/√2
+and g,g'\textgreater0. The mass term from its covariant kinetic density
+gives the neutral block
+\(\frac{v^2}{4}\begin{pmatrix}g^2&-gg'\\-gg'&g'^2\end{pmatrix}\); its
+zero/massive eigenvectors are already Lean-checked in UG ReverseGRSM.
+Define \(s_W=g'/\sqrt{g^2+g'^2}\), \(c_W=g/\sqrt{g^2+g'^2}\),
+\(e_{\rm EM}=gs_W=g'c_W\). The orthogonal fields are W³=s\_W A+c\_W Z
+and B=c\_W A−s\_W Z. Direct substitution gives
+
+\[
+gW^3T_3+g'BY=e_{\rm EM} A Q+
+\frac{g}{c_W}Z(T_3-s_W^2Q),\qquad Q=T_3+Y.\tag{REV.15a}
+\]
+
+With W±=(W¹∓iW²)/√2, T±=T¹±iT², the charged current is g(W⁺T⁺+W⁻T⁻)/√2.
+It acts on left doublets and not on right singlets. Physical
+right-handed fields have the opposite charge of the conjugate Weyl table
+entry. For up, down and charged lepton, the Yukawa charge relations with
+h=1/2 imply equal photon charges of the two chiralities. The Z
+coefficients differ because T₃ does.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.14}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.10}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.10}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.10}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.28}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.28}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Physical field
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Q
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+T₃,L
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+T₃,R
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Z coeff. L (units g/c\_W)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Z coeff. R (units g/c\_W)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+u & 2/3 & 1/2 & 0 & 1/2−(2/3)s\_W² & −(2/3)s\_W² \\
+d & −1/3 & −1/2 & 0 & −1/2+(1/3)s\_W² & (1/3)s\_W² \\
+ν & 0 & 1/2 & absent & 1/2 & absent \\
+e & −1 & −1/2 & 0 & −1/2+s\_W² & s\_W² \\
+\end{longtable}
+
+Hence vectorlike U(1)\_EM and chiral weak exchange coexist without
+equalizing the sectors. The color vertex is g\_s
+γ\textsuperscript{μT\_c}A on both physical quark chiralities, absent for
+leptons. Standard generation mixing inserts the mismatch of unitary
+up/down flavor rotations in the charged current; no value of this matrix
+has been calculated. Charged and neutral tree masses obey m\_W²=g²v²/4
+and m\_Z²=(g²+g'²)v²/4 with photon mass zero. Couplings, v, Yukawa
+matrices and mixing remain calibrated inputs; exact electroweak
+parameter and radiative reconstruction is the next phase. These formulas
+are reference interaction operators, not TFT predictions.
+
+\subsection{REV.16 --- Scalar gauge Ward and source
+normalization}\label{rev.16-scalar-gauge-ward-and-source-normalization}
+
+Let p,p' be contravariant Fourier momenta, k=p'−p, P=p'+p; contraction
+uses η. Set a=p², b=p'², d=p·p'. The minimally coupled scalar
+one-current vertex with the overall conventional i factor stripped is
+J\^{}μ=e\_EM P\^{}μ, with inverse scalar kinetic polynomial a+m² (the
+common overall propagator sign is a source convention). Then
+
+\[
+k_\mu J^\mu=e_{\rm EM}(p'^2-p^2)
+=e_{\rm EM}[(p'^2+m^2)-(p^2+m^2)].\tag{REV.16}
+\]
+
+It is zero between equal-mass shell states. Off-shell conservation is
+\textbf{not} k·J=0; the difference of inverse propagators is required. A
+matrix-valued nonabelian source requires the representation generator
+and full gauge identities, not just the scalar equality. This is a tree
+identity, not a derivation of the renormalized quantum Slavnov--Taylor
+identities.
+
+\subsection{REV.17 --- Metric source and scalar stress
+Ward}\label{rev.17-metric-source-and-scalar-stress-ward}
+
+Define stress by T\_\{μν\}=−2(−g)\^{}(−1/2) δS\_m/δg\^{}\{μν\}. With
+g=η+κ\_g h, inverse metric variation −κ\_g h\^{}\{μν\}, the first metric
+response of the matter action is
+\(\frac{\kappa_g}{2}\int h_{\mu\nu}T^{\mu\nu}\). If the
+Einstein--Hilbert term uses 1/(16πG), canonical linear-graviton
+normalization is κ\_g=√(32πG). This numerical strength is inherited from
+the reference action, not predicted.
+
+For a minimally coupled real scalar
+\(S=-\tfrac12\int\sqrt{-g}(g^{\mu\nu}\partial_\mu\phi\partial_\nu\phi+m^2\phi^2)\),
+use \(\delta\sqrt{-g}=-\tfrac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}\).
+The Hilbert tensor is
+\(\partial_\mu\phi\partial_\nu\phi-\tfrac12g_{\mu\nu}[(\partial\phi)^2+m^2\phi^2]\).
+Fourier differentiation with respect to two scalar modes (one incoming,
+one outgoing) yields the stripped insertion
+
+\[
+V_0^{\mu\nu}(p',p)=p'^\mu p^\nu+p^\mu p'^\nu-
+\eta^{\mu\nu}(p'\cdot p+m^2).\tag{REV.17a}
+\]
+
+Contract with k using k·p'=b−d, k·p=d−a. The two momentum coefficients
+reduce independently to b+m² and −(a+m²), so
+
+\[
+\boxed{k_\mu V_0^{\mu\nu}=(p'^2+m^2)p^\nu-(p^2+m^2)p'^\nu.}\tag{REV.17b}
+\]
+
+On shell p²=p'²=−m² this vanishes; at equal momenta the insertion is
+2p\textsuperscript{μp}ν. The tensor equation, not just its scalar
+coefficient proxy, has been checked with finite four-component sums in
+Lean.
+
+\subsection{REV.18 --- Fermionic stress and
+current}\label{rev.18-fermionic-stress-and-current}
+
+Keep η=−+++; for this massive Dirac calculation choose γ with
+\{γ\textsuperscript{μ,γ}ν\}=−2η\^{}\{μν\}; this is obtained from the
+REV.06 massless Clifford convention by multiplying generators by −i.
+Define slash(p)=−γ\^{}μ η\_\{μν\}p\^{}ν so that slash(p)²=−p² and
+S⁻¹(p)=slash(p)−m has mass shell p²=−m². This fixes the usual
+positive-energy spinor convention with plane wave
+exp(iη\_\{μν\}p\textsuperscript{μx}ν). Exact 4×4 matrices verify the
+relation and projectors.
+
+The electromagnetic tree vertex obeys −k\_μe\_EM
+γ\^{}μ=e\_EM{[}S⁻¹(p')−S⁻¹(p){]}. In a reference minimally coupled Dirac
+action the symmetrized derivative in the tetrad/Belinfante stress has
+on-shell expression −i
+barψ(γ\textsuperscript{μ↔D}ν+γ\textsuperscript{ν↔D}μ)ψ/4 in this Fourier
+convention; terms proportional to the Dirac equations are omitted only
+for external on-shell legs. Its stripped derivative insertion is
+
+\[
+V_{1/2}^{\mu\nu}=\tfrac14(\gamma^\mu P^\nu+\gamma^\nu P^\mu),\qquad
+k_\mu V_{1/2}^{\mu\nu}=
+\tfrac14[-\operatorname{slash}(k)P^\nu+\gamma^\nu(b-a)].
+\tag{REV.18}
+\]
+
+Between external bar u(p') and u(p) the first term vanishes since the
+two Dirac equations give the same mass; the second vanishes by equal
+virtuality. For the standard free normalization bar
+uγ\textsuperscript{μu=2p}μ, forward insertion gives
+2p\textsuperscript{μp}ν. The exact Clifford contraction is not a proof
+of the full off-shell tetrad variation, spin connection, gauge-fixed
+ghost identities, or an interacting quantum graviton vertex. Those
+require EOM/contact/spin terms and a separate renormalized treatment.
+
+\subsection{REV.19 --- Gauge field stress and
+current}\label{rev.19-gauge-field-stress-and-current}
+
+From −√(−g) F\_\{μν\}F\^{}\{μν\}/4, varying the two inverse metrics and
+volume gives
+T\textsuperscript{\{μν\}=F}\{μρ\}F\^{}ν\{\}\_\{ρ\}−g\^{}\{μν\}F²/4. For
+a color-neutral leading-order gauge-field mode, with contravariant
+column vectors p,a and p',a' let F=p aᵀ−a pᵀ, G=p'a'ᵀ−a'p'ᵀ. The cross
+term, as a matrix with both indices up, is
+
+\[
+V_1=F\eta G^{\mathsf T}+G\eta F^{\mathsf T}
+-\tfrac12\eta\operatorname{tr}(\eta F\eta G^{\mathsf T}).
+\tag{REV.19a}
+\]
+
+The trace vanishes in four dimensions. Let E\_F=pᵀηF and E\_G=p'ᵀηG (the
+Fourier Maxwell equations). Expansion, or applying the algebraic Bianchi
+identity to each wedge, gives the exact polynomial identity
+
+\[
+\boxed{k^{\mathsf T}\eta V_1=E_G\eta F^{\mathsf T}-E_F\eta G^{\mathsf T}.}\tag{REV.19b}
+\]
+
+The cross Ward follows when both Maxwell equations hold. The linearized
+free Yang--Mills tensor has the same per-color structure; nonlinear
+field strengths supply further interaction insertions. Pure-gauge shifts
+a→a+λp leave F unchanged and likewise for G. At equal momenta with p²=0
+and p·a=0, for a'=a and a²=1 this is 2ppᵀ. The Ward constraints on the
+total interacting stress are not conservation of every component in
+isolation: matter can exchange energy and momentum with gauge fields.
+Diffeomorphism invariance of the common action implies total on-shell
+covariant conservation (after integrating by parts); the full
+interacting local identities must retain exchange and Euler--Lagrange
+terms.
+
+\subsection{REV.20 --- Conserved stress is not uniquely determined by
+Ward
+identities}\label{rev.20-conserved-stress-is-not-uniquely-determined-by-ward-identities}
+
+The generally covariant coupling −ξ∫√(−g) R φ²/2 vanishes in the flat
+background but changes the metric derivative by the flat improvement
+ξ(η\textsuperscript{\{μν\}□−∂}μ∂\^{}ν)φ². For a Fourier insertion at k,
+absorb the external scalar normalization into its coefficient, obtaining
+
+\[
+\Delta V^{\mu\nu}=\xi(k^\mu k^\nu-\eta^{\mu\nu}k^2),\qquad
+k_\mu\Delta V^{\mu\nu}=0.\tag{REV.20a}
+\]
+
+The latter is an identity without using a mass shell. For k=(0,1,0,0)
+its 00 component equals ξ, so ξ=0 and ξ=1 give different conserved
+stress vertices. Exact symbolic and Lean four-component tests prove
+transversality and the witness. The improvement is invisible in the
+forward limit and in contraction with a transverse traceless
+polarization, yet changes generic off-shell metric response. Thus even
+common cones, correct free poles and stress conservation cannot select
+the metric source functional or its curvature coupling. This does not
+add a ξ term to the original microscopic action; it specifies a family
+of admissible reference stress couplings that a microscopic
+reconstruction must distinguish.
+
+\subsection{Matching gate: separate gauge and stress
+insertions}\label{matching-gate-separate-gauge-and-stress-insertions}
+
+Let a source-dependent effective action Γ\_micro{[}Φ,A,g{]} be obtained
+from the original Hamiltonian, constrained physical state, and source
+map with declared scaling. At a suitable reference background, the mixed
+derivatives
+
+\[
+\left.\frac{\delta^3\Gamma_{\rm micro}}{\delta A_\mu^a\delta\Phi\delta\bar\Phi}\right|_0,
+\qquad
+\left.\frac{\delta^3\Gamma_{\rm micro}}{\delta g_{\mu\nu}\delta\Phi\delta\bar\Phi}\right|_0
+\tag{REV.20b}
+\]
+
+must reproduce the sector-specific vertices above after physical
+projection, pole/residue extraction and normalization. Species for which
+Φ is real or bosonic use the corresponding conjugate/real variation.
+Four-point contact vertices (e.g.~scalar seagull, metric--gauge
+contacts) have their own identities. The metric insertion is defined via
+common variation, not by equating an internal gauge generator with
+stress. A calibrated G or a chosen source redefinition is not a
+derivation of universal metric coupling. REV.09 provides a candidate
+two-point inverse kernel; it does not fix these three-point derivatives
+or their improvements. Establish uniform continuum limits before
+identifying these kernels with interacting physical fields.
+
+\subsection{Verification and limits}\label{verification-and-limits}
+
+The companion certificate reproduces exact charge and central
+arithmetic, generator identities, classical gauge covariance and contact
+terms, electroweak vertex matrices and scalar, spinor, gauge and
+improvement Ward contractions. The Lean source formalizes the linear and
+cubic charge equations, exact finite center kernel, vertex coefficient
+algebra and explicit four-component stress and improvement identities.
+It is not claimed to formalize the full field-space variational
+calculus, topological/global anomalies, quantum chiral fermion measure,
+interacting BRST, Yang--Mills quantum field theory, or a nonperturbative
+continuum limit. These are separate dependency nodes. No new physical
+parameter is calculated from microscopic invariants; the derived ratios
+are conditional reference consequences. No GCI advancement.
+
+\subsection{References and
+conventions}\label{references-and-conventions}
+
+\begin{itemize}
+\tightlist
+\item
+  Particle Data Group, J. Erler and A. Freitas,
+  \href{https://pdg.lbl.gov/2024/reviews/rpp2024-rev-standard-model.pdf}{Electroweak
+  Model and Constraints on New Physics (2024)}, reference multiplets,
+  couplings and electroweak structure.
+\item
+  D. Tong, \href{https://arxiv.org/abs/1705.01853}{Line Operators in the
+  Standard Model}, JHEP 07 (2017) 104, global quotient and line-operator
+  alternatives.
+\item
+  E. Witten, \href{https://doi.org/10.1016/0370-2693(82)90728-6}{An
+  SU(2) anomaly}, Phys. Lett. B 117 (1982) 324--328, parity restriction
+  on conventional SU(2) doublets.
+\item
+  J. F. Donoghue, \href{https://arxiv.org/abs/gr-qc/9405057}{General
+  Relativity as an Effective Field Theory: The Leading Quantum
+  Corrections}, reference gravitational EFT regime (not a UV-complete
+  construction).
+\item
+  TFT-REV-001 reference kernels and merged UG ReverseGRSM,
+  ReferencePrincipal, SpectralMatching and MatrixMatching: inherited
+  conditional mathematical interfaces and explicit limitations.
+\end{itemize}
+
+\clearpage
+
+\section{TFT-REV-003 --- Electroweak breaking, mass matrices and
+flavor}\label{tft-rev-003-electroweak-breaking-mass-matrices-and-flavor}
+
+The reference action is a physical input, not the TFT microscopic
+action. Use natural units, signature \((-+++)\), \(Q=T_3+Y\),
+\(T_a=\sigma_a/2\), \(Y_H=1/2\), positive \(g,g'\), three observed
+families, and the minimal renormalizable Higgs doublet. We use the
+convention \(V=-\mu^2 H^\dagger H+\lambda(H^\dagger H)^2\), with
+\(\lambda>0\); in discussing branches the signed coefficient \(\mu^2\)
+may be nonpositive. The scalar kinetic term is
+\(-(D_\mu H)^\dagger D^\mu H\). All mass formulas are tree-level, in a
+fixed field normalization. Quantum renormalization, pole-mass
+conversion, calibrated values, vacuum expectation values in other
+schemes and microscopic selection are not proved here.
+
+\subsection{REV.21 --- Potential and vacuum
+theorem}\label{rev.21-potential-and-vacuum-theorem}
+
+Local gauge invariance permits the scalar invariant
+\(X=H^\dagger H\geq0\). With only one commuting doublet the
+antisymmetric invariant \(H^T i\sigma_2H\) is zero. A gauge-invariant,
+nonderivative, renormalizable potential (up to an additive constant) is
+\(V(X)=-\mu^2 X+\lambda X^2\). This is a classification in the stated
+field/degree class, not a derivation of its coefficients. For
+\(\lambda>0\), complete the square:
+
+\[
+V(X)=\lambda\left(X-\frac{\mu^2}{2\lambda}\right)^2-\frac{\mu^4}{4\lambda}.
+\tag{REV.21}
+\]
+
+For \(\mu^2>0\) the unique minimum in \(X\) is
+\(X_0=\mu^2/(2\lambda)=v^2/2\), with \(v^2=\mu^2/\lambda\). For
+\(\mu^2\leq0\) both terms of the uncompleted potential are nonnegative
+at \(X\geq0\), and equality requires \(X=0\); the origin is the unique
+minimum. For \(\lambda=0\) boundedness and flat directions must be
+treated separately, and \(\lambda<0\) gives an unbounded potential in
+this class. Thus symmetry allowance does not imply the broken phase. The
+two allowed positive-quartic branches are a first dynamical nonselection
+example.
+
+\subsection{REV.22 --- Scalar Hessian and radial
+vertices}\label{rev.22-scalar-hessian-and-radial-vertices}
+
+Write \(H=(\pi_1+i\pi_2,\,v+h+i\pi_3)^T/\sqrt2\). The kinetic term gives
+four real canonical scalar coordinates. Then
+\(X=(v^2+2vh+h^2+\sum_a\pi_a^2)/2\), and using REV.21,
+
+\[
+V=-\frac{\lambda v^4}{4}
++\lambda\left(vh+\frac{h^2+\pi_1^2+\pi_2^2+\pi_3^2}{2}\right)^2 .
+\tag{REV.22a}
+\]
+
+The first derivatives at the origin vanish. The Hessian is
+\(\operatorname{diag}(0,0,0,2\lambda v^2)\) in
+\((\pi_1,\pi_2,\pi_3,h)\). Restricting to the radial direction gives
+\(V=V_0+\lambda v^2 h^2+\lambda v h^3+\lambda h^4/4\). Therefore
+\(m_h^2=2\lambda v^2\), \(V'''(0)=6\lambda v\) and
+\(V''''(0)=6\lambda\); action interaction signs are the negatives of the
+potential terms. The three zero eigenvectors are tangent to the
+reference gauge orbit. In the gauged theory they are gauge-dependent
+coordinates of massive vectors, not three physical massless Goldstone
+particles.
+
+\subsection{REV.23 --- Stabilizer and
+orbit}\label{rev.23-stabilizer-and-orbit}
+
+For every doublet \(H\ne0\), construct the special-unitary matrix with
+second column \(H/\sqrt{H^\dagger H}\) and first column
+\((\overline H_2,-\overline H_1)^T/\sqrt{H^\dagger H}\). Its columns are
+orthonormal with determinant one; its adjoint rotates \(H\) to
+\((0,\sqrt X)^T\). For \(H_0=(0,v/\sqrt2)^T\), a Hermitian infinitesimal
+generator \(a_1T_1+a_2T_2+a_3T_3+bY_H\) annihilates \(H_0\) exactly when
+\(a_1=a_2=0\) and \(a_3=b\). Thus its Lie-algebra stabilizer is
+
+\[
+\mathfrak h_{\rm vac}=\mathbb R(T_3+Y_H),\qquad
+\dim_{\mathbb R}\mathcal O_{H_0}=4-1=3 .
+\tag{REV.23}
+\]
+
+This is a local stabilizer statement; the allowed global quotients
+remain those of REV.13.
+
+\subsection{REV.24 --- Full gauge mass
+Hessian}\label{rev.24-full-gauge-mass-hessian}
+
+In the reference covariant derivative
+\(D_\mu=\partial_\mu-i(gT_aW_\mu^a+g'Y_H B_\mu)\), apply the connection
+to the constant \(H_0\):
+
+\[
+(gT_aW_\mu^a+g'Y_HB_\mu)H_0
+=\frac{v}{2\sqrt2}
+\begin{pmatrix}g(W_\mu^1-iW_\mu^2)\\-gW_\mu^3+g'B_\mu\end{pmatrix}.
+\]
+
+The mass term in the Lagrangian is the negative of its
+Lorentz-contracted squared norm. Writing it as \(-A_\mu^TM^2 A^\mu/2\)
+for real \(A=(W^1,W^2,W^3,B)\) yields
+
+\[
+M^2=\frac{v^2}{4}
+\begin{pmatrix}
+g^2&0&0&0\\0&g^2&0&0\\
+0&0&g^2&-gg'\\0&0&-gg'&g'^2
+\end{pmatrix}.
+\tag{REV.24}
+\]
+
+The neutral block is the outer product of \((g,-g')\) with itself times
+\(v^2/4\); its rank is one. The independent null direction is
+\((g',g)\), with orthogonal massive direction \((g,-g')\). With
+\(W^\pm=(W^1\mp iW^2)/\sqrt2\), \(m_W^2=g^2v^2/4\);
+\(m_Z^2=(g^2+g'^2)v^2/4\) and \(m_A^2=0\). For positive couplings and
+\(v>0\), the full real block has rank three. These are mass parameters
+in the classical quadratic reference action, not a measured microscopic
+spectrum.
+
+\subsection{REV.25 --- Neutral rotation, electric coupling and tree
+rho}\label{rev.25-neutral-rotation-electric-coupling-and-tree-rho}
+
+Let \(d=\sqrt{g^2+g'^2}\), \(c_W=g/d\), \(s_W=g'/d\). Normalize the
+orthogonal eigenvectors by defining \(Z=c_W W^3-s_WB\),
+\(A=s_WW^3+c_WB\). Substitution into \(gT_3W^3+g'YB\) gives
+
+\[
+gT_3W^3+g'YB=eQA+d(T_3-s_W^2Q)Z,\qquad e=\frac{gg'}{d}.
+\tag{REV.25a}
+\]
+
+Electric coupling is vectorlike for the reconstructed charges of REV.11;
+the axial neutral coupling remains distinct. With
+\(m_Z^2 c_W^2=g^2v^2/4\),
+
+\[
+\rho_{\rm tree}=\frac{m_W^2}{m_Z^2 c_W^2}=1 .
+\tag{REV.25b}
+\]
+
+The equality belongs to the one-doublet tree reference. Extra scalar
+representations or loop corrections can change it. Neither \(e\) nor the
+weak angle is fixed by charge ratios.
+
+\subsection{REV.26 --- Higgs-vector
+interactions}\label{rev.26-higgs-vector-interactions}
+
+In unitary gauge replace \(v\) by \(v+h\) in the vector mass term. Hence
+
+\[
+\mathcal L_{\rm mass+int}
+=-m_W^2(1+h/v)^2 W_\mu^+W^{-\mu}
+-\tfrac12m_Z^2(1+h/v)^2 Z_\mu Z^\mu .
+\tag{REV.26}
+\]
+
+Expanding gives coefficient \(2m_W^2/v\) in the \(hW^+W^-\) interaction
+and \(m_Z^2/v\) in \(hZZ\), with negative Lagrangian signs; functional
+differentiation of the two identical Z fields produces \(2m_Z^2/v\). The
+corresponding two-Higgs coefficients are \(m_W^2/v^2\) and
+\(m_Z^2/(2v^2)\) before factorials. This mass-vertex relation is an
+additional fourth-derivative source test, not simply the common-cone
+relation.
+
+\subsection{REV.27 --- Yukawa masses and
+diagonalization}\label{rev.27-yukawa-masses-and-diagonalization}
+
+Under the representation conditions of REV.11, the three-generation
+Yukawa Lagrangian is
+
+\[
+{\cal L}_Y=-\bar Q_L\widetilde H Y_u u_R-\bar Q_L H Y_d d_R
+-\bar L_L H Y_e e_R+\mathrm{h.c.},\qquad
+\widetilde H=i\sigma_2H^* .
+\tag{REV.27a}
+\]
+
+Choose \(H=(0,(v+h)/\sqrt2)^T\). Then \(M_f=vY_f/\sqrt2\) and the radial
+Higgs coupling is \(M_f/v\). For a complex square matrix \(Y\),
+diagonalize the positive Hermitian \(Y^\dagger Y\) by an orthonormal
+eigenbasis \(V\) with eigenvalues \(s_i^2\ge0\) (finite-dimensional
+spectral theorem). For \(s_i>0\), define \(u_i=Yv_i/s_i\): the inner
+product of two such vectors is \(\delta_{ij}\). Complete their span by
+an orthonormal basis of the orthogonal complement of the image; the zero
+singular eigenvectors are precisely the kernel of \(Y\). The resulting
+unitary \(U\) satisfies \(U^\dagger YV=\operatorname{diag}(s_i)\),
+including rank-deficient cases. With \(f_L=U f_L^{m}\),
+\(f_R=V f_R^{m}\),
+
+\[
+U^\dagger M_fV=\operatorname{diag}(m_i),\qquad
+m_i=\frac{vs_i}{\sqrt2}\ge0,\qquad
+U^\dagger(M_f/v)V=\frac{\operatorname{diag}(m_i)}{v}.
+\tag{REV.27b}
+\]
+
+The finite spectral theorem and orthonormal completion are imported
+mathematics; the factorization implications are proved in Lean. A
+complex exact three-by-three example is independently constructed and
+checked. No Yukawa singular value is thereby predicted.
+
+\subsection{REV.28 --- Flavor mixing and absence of tree-level neutral
+flavor
+change}\label{rev.28-flavor-mixing-and-absence-of-tree-level-neutral-flavor-change}
+
+The charged current contains \(\bar u_L\gamma^\mu d_LW^+_\mu\) (overall
+\(g/\sqrt2\)). In mass coordinates it becomes
+\(\bar u_L^m\gamma^\mu V_{\rm CKM}d_L^m W^+_\mu\), where
+
+\[
+V_{\rm CKM}=U_u^\dagger U_d,\qquad
+V_{\rm CKM}V_{\rm CKM}^\dagger=V_{\rm CKM}^\dagger V_{\rm CKM}=\mathbf1.
+\tag{REV.28}
+\]
+
+The identities follow by inserting \(U_dU_d^\dagger=\mathbf1\) or
+\(U_uU_u^\dagger=\mathbf1\). Neutral gauge generators are proportional
+to the identity in each fixed flavor/charge sector, so
+\(U_f^\dagger(q\mathbf1)U_f=q\mathbf1\), and REV.27 simultaneously
+diagonalizes the Higgs coupling. This proves absence of tree-level
+neutral flavor-changing couplings in this reference class, not absence
+of loop-induced transitions. The minimal renormalizable model has no
+right-handed neutrino mass term; a neutrino extension is a separate
+reference input, not an inferred fourth Yukawa sector.
+
+\subsection{REV.29 --- Invariant phase and
+nonselection}\label{rev.29-invariant-phase-and-nonselection}
+
+A generic \(n\times n\) unitary matrix has \(n^2\) real parameters:
+\(n(n-1)/2\) angles and \(n(n+1)/2\) phases. With nondegenerate quark
+masses, independent up/down mass-state rephasings remove \(2n-1\) phases
+because simultaneous common phase is inert. This leaves \(n(n-1)/2\)
+angles and \((n-1)(n-2)/2\) physical phases; for \(n=3\), three angles
+and one phase. Degeneracies permit further rotations so this count is
+generic, not global. Invariance follows directly for the quartet
+
+\[
+J=\operatorname{Im}(V_{11}V_{22}V_{12}^*V_{21}^*).
+\tag{REV.29}
+\]
+
+The row and column phases cancel in pairs. A product of three unitary
+plane rotations with \((c_{12},s_{12})=(3/5,4/5)\),
+\((c_{23},s_{23})=(5/13,12/13)\), \((c_{13},s_{13})=(12/13,5/13)\) and
+phase \(\delta=\pi/2\) gives the exact nonzero witness
+\(J=20736/371293\). This is not an empirical fit. Choosing identity
+flavor rotation gives \(J=0\) with the same gauge and scalar terms.
+Likewise arbitrary distinct positive Yukawa singular values can be
+rescaled without changing gauge symmetry or hypercharge ratios. These
+are explicit nonselection countermodels: symmetry, anomaly cancellation
+and a common cone do not determine flavor parameters.
+
+\subsection{REV.30 --- Low-energy matching and independent
+inputs}\label{rev.30-low-energy-matching-and-independent-inputs}
+
+At external momenta small relative to \(m_W\), neglect the W kinetic
+operator to leading order. In mostly-plus convention its mass and
+current terms are
+\(-m_W^2W^+_\mu W^{-\mu}-(g/\sqrt2)(W^+_\mu J^{-\mu}+W^-_\mu J^{+\mu})\)
+up to current sign convention. Stationarity gives
+\(W^\pm=-gJ^\pm/(\sqrt2m_W^2)\). Substitution gives
+\(+g^2 J^+_\mu J^{-\mu}/(2m_W^2)\) in this signature; equivalently the
+sign flips with metric convention. With chiral currents defined using
+\(P_L=(1-\gamma_5)/2\), converting each current to the conventional
+\((1-\gamma_5)\) current divides the coefficient by four:
+
+\[
+\frac{G_F}{\sqrt2}=\frac{g^2}{8m_W^2}=\frac{1}{2v^2},
+\qquad v=(\sqrt2G_F)^{-1/2}.
+\tag{REV.30}
+\]
+
+The physical Fermi constant is an independently measured input and its
+equality to this expression receives electroweak radiative corrections
+in a specified scheme. No numerical calibration or precision rule is
+invented. A future TFT source calculation must independently recover the
+scalar potential, projected mass matrices, normalized current and Higgs
+vertices, flavor invariants and the dimensionful conversion. Matching
+only the quadratic reference kernel is insufficient.
+
+Reference: Particle Data Group, Electroweak Model and Constraints on New
+Physics (2024),
+https://pdg.lbl.gov/2024/reviews/rpp2024-rev-standard-model.pdf.
+Convention differences (including the quartic normalization) are
+explicitly fixed above.
+
+\clearpage
+
+\section{TFT-REV-004 --- Nonlinear Einstein variation, boundaries and
+constraints}\label{tft-rev-004-nonlinear-einstein-variation-boundaries-and-constraints}
+
+\begin{sloppypar}
+The reference theory assumes a smooth four-dimensional oriented,
+time-oriented Lorentzian manifold, metric signature \((-+++)\), the
+torsion-free metric-compatible connection, differentiable variations and
+a fixed positive \(\kappa=8\pi G\) in natural units. The curvature
+convention is
+\(R^\rho{}_{\sigma\mu\nu}=\partial_\mu\Gamma^\rho_{\nu\sigma}-\partial_\nu\Gamma^\rho_{\mu\sigma}+\Gamma^\rho_{\mu\lambda}\Gamma^\lambda_{\nu\sigma}-\Gamma^\rho_{\nu\lambda}\Gamma^\lambda_{\mu\sigma}\);
+\(R_{\sigma\nu}=R^\rho{}_{\sigma\rho\nu}\). Smooth non-null boundaries
+with fixed induced metric are considered. Corners, null boundaries,
+asymptotic charges and quantum geometry are separate obligations. The
+Einstein--Hilbert action and allowable boundary data are reference
+physical inputs. For the ADM constraint algebra use pure gravity with
+constant \(\Lambda\), smooth compact spatial slices without boundary or
+compactly supported smearings, a spacelike foliation, positive lapse and
+regular constraints. Matter contributions are indicated but their
+canonical algebra requires separate model-specific proof.
+\end{sloppypar}
+
+\subsection{REV.31 --- Inverse metric and measure
+variations}\label{rev.31-inverse-metric-and-measure-variations}
+
+Let \(h_{\mu\nu}=\delta g_{\mu\nu}\) be symmetric. Vary
+\(g^{\mu\alpha}g_{\alpha\nu}=\delta^\mu_\nu\) to get
+\((\delta g^{-1})g+g^{-1}\delta g=0\). Multiply by \(g^{-1}\) to obtain
+\(\delta g^{\mu\nu}=-g^{\mu\alpha}g^{\nu\beta}h_{\alpha\beta}=-h^{\mu\nu}\).
+Multilinearity of the determinant in its columns yields the sum of
+determinants with one varied column. The cofactor identity for an
+invertible matrix makes the sum
+\(\delta\det g=(\det g)\operatorname{tr}(g^{-1}h)\). Since \(\det g<0\)
+on a Lorentz chart, the derivative of its positive volume factor is
+
+\[
+\boxed{\delta\sqrt{-g}=\tfrac12\sqrt{-g}\,g^{\mu\nu}h_{\mu\nu}
+=-\tfrac12\sqrt{-g}\,g_{\mu\nu}\delta g^{\mu\nu}.}
+\tag{REV.31}
+\]
+
+Here \(h=g^{\mu\nu}h_{\mu\nu}\) denotes the trace when no indices are
+displayed. These formulas hold locally for nondegenerate metrics;
+crossing a degeneracy is not covered.
+
+\subsection{REV.32 --- Levi-Civita connection and its true tensor
+variation}\label{rev.32-levi-civita-connection-and-its-true-tensor-variation}
+
+Metric compatibility gives
+\(\partial_\mu g_{\nu\rho}=\Gamma^\sigma_{\mu\nu}g_{\sigma\rho}+\Gamma^\sigma_{\mu\rho}g_{\nu\sigma}\).
+Add the two cyclic equations and subtract the third, use torsion-free
+lower-index symmetry and multiply by \(g^{-1}\):
+
+\[
+\Gamma^\rho_{\mu\nu}=\tfrac12 g^{\rho\sigma}
+(\partial_\mu g_{\sigma\nu}+\partial_\nu g_{\sigma\mu}-\partial_\sigma g_{\mu\nu}).
+\tag{REV.32a}
+\]
+
+This also proves uniqueness. The connection variation is tensorial: the
+inhomogeneous coordinate-transform term is independent of the metric
+variation. Vary \(\nabla_\mu g_{\nu\sigma}=0\), giving
+\(\nabla_\mu h_{\nu\sigma}=\delta\Gamma^\lambda_{\mu\nu}g_{\lambda\sigma}+\delta\Gamma^\lambda_{\mu\sigma}g_{\nu\lambda}\).
+Repeat the preceding permutation argument:
+
+\[
+\boxed{\delta\Gamma^\rho_{\mu\nu}=\tfrac12 g^{\rho\sigma}
+(\nabla_\mu h_{\sigma\nu}+\nabla_\nu h_{\sigma\mu}-\nabla_\sigma h_{\mu\nu}).}
+\tag{REV.32b}
+\]
+
+No flat-background approximation occurred. The symbolic certificate
+independently compares this formula against a direct variation of the
+nonlinear connection for an arbitrary FLRW scale factor with arbitrary
+time lapse.
+
+\subsection{REV.33 --- Palatini identity and scalar-curvature
+variation}\label{rev.33-palatini-identity-and-scalar-curvature-variation}
+
+Differentiate the defining Riemann tensor, keeping both
+connection-product derivatives. The result is
+\(\partial_\mu\delta\Gamma^\rho_{\nu\sigma}-\partial_\nu\delta\Gamma^\rho_{\mu\sigma}+\delta\Gamma^\rho_{\mu\lambda}\Gamma^\lambda_{\nu\sigma}+\Gamma^\rho_{\mu\lambda}\delta\Gamma^\lambda_{\nu\sigma}-(\mu\leftrightarrow\nu)\),
+where the antisymmetrization of the product terms is meant. These are
+exactly the terms in the covariant curl of the connection variation: the
+extra lower \(\mu,\nu\) terms cancel by torsion-free symmetry. Hence
+
+\[
+\delta R^\rho{}_{\sigma\mu\nu}
+=\nabla_\mu\delta\Gamma^\rho_{\nu\sigma}-\nabla_\nu\delta\Gamma^\rho_{\mu\sigma},\quad
+\delta R_{\mu\nu}=\nabla_\rho\delta\Gamma^\rho_{\nu\mu}-\nabla_\nu\delta\Gamma^\rho_{\rho\mu}.
+\tag{REV.33a}
+\]
+
+Contracting with \(g^{\mu\nu}\) and using \(\nabla g=0\),
+\(g^{\mu\nu}\delta\Gamma^\rho_{\mu\nu}=\nabla_\mu h^{\rho\mu}-\tfrac12\nabla^\rho h\)
+and \(\delta\Gamma^\rho_{\rho\mu}=\tfrac12\nabla_\mu h\). Thus
+
+\[
+\delta R=-R^{\mu\nu}h_{\mu\nu}+\nabla_\rho v^\rho,\qquad
+v^\rho=\nabla_\nu h^{\rho\nu}-\nabla^\rho h.
+\tag{REV.33b}
+\]
+
+Both the inverse variation and curvature variation are needed. Dropping
+the divergence without specifying a boundary problem would not be
+legitimate.
+
+\subsection{REV.34 --- Einstein equation and contracted Bianchi
+identity}\label{rev.34-einstein-equation-and-contracted-bianchi-identity}
+
+Take \(S_{\rm EH}=(2\kappa)^{-1}\int_M\sqrt{-g}(R-2\Lambda)d^4x\).
+Combine REV.31 and REV.33. For compactly supported \(h\), no surface
+term remains. Define
+\(T_{\mu\nu}=-2(\sqrt{-g})^{-1}\delta S_m/\delta g^{\mu\nu}\) for the
+specified covariant matter action. Thus
+\(\delta S_m=\tfrac12\int\sqrt{-g}T^{\mu\nu}h_{\mu\nu}\) and
+
+\[
+\delta(S_{\rm EH}+S_m)=\frac1{2\kappa}
+\int\sqrt{-g}\,(-G^{\mu\nu}-\Lambda g^{\mu\nu}+\kappa T^{\mu\nu})h_{\mu\nu}.
+\]
+
+Arbitrary compactly supported symmetric variations give, by the
+fundamental lemma of the calculus of variations,
+
+\[
+G_{\mu\nu}+\Lambda g_{\mu\nu}=\kappa T_{\mu\nu},
+\qquad R=4\Lambda-\kappa T,\qquad
+R_{\mu\nu}=\kappa(T_{\mu\nu}-\tfrac12g_{\mu\nu}T)+\Lambda g_{\mu\nu}.
+\tag{REV.34a}
+\]
+
+The algebraic Riemann symmetries follow from the torsion-free
+commutator, metric compatibility and the cyclic sum (in normal
+coordinates the first Bianchi identity follows by cancellation of second
+derivatives of the metric; tensoriality extends it to all charts). The
+differential Bianchi identity follows from the Jacobi identity of the
+covariant derivative commutators; equivalently in normal coordinates the
+cyclic sum of covariant derivatives of \(R^\rho{}_{\sigma\mu\nu}\)
+reduces to cancelling third derivatives. Contract it using the Riemann
+pair symmetries and \(\nabla g=0\), yielding
+\(\nabla^\mu R_{\mu\nu}=\tfrac12\nabla_\nu R\). Consequently
+
+\[
+\nabla^\mu G_{\mu\nu}=0,\qquad \nabla^\mu T_{\mu\nu}=0
+\tag{REV.34b}
+\]
+
+on the Einstein equations with constant \(\Lambda,\kappa\). An
+independent matter identity holds on the matter equations: a compactly
+supported diffeomorphism has
+\(\delta g_{\mu\nu}=2\nabla_{(\mu}\xi_{\nu)}\); diffeomorphism
+invariance and integration by parts give
+\(-\int\sqrt{-g}\xi_\nu\nabla_\mu T^{\mu\nu}=0\). Conservation applies
+to the total stress; individual interacting components can exchange it.
+It does not select the conserved improvement coefficient of REV.20. The
+analytic general argument uses smooth geometry; Lean checks the trace
+and contracted algebra, while exact computations test the tensor
+identities on FLRW and verify Ricci-flat but nonzero tidal curvature in
+a Schwarzschild patch.
+
+\subsection{REV.35 --- Dirichlet boundary variation and
+Gibbons--Hawking--York
+term}\label{rev.35-dirichlet-boundary-variation-and-gibbonshawkingyork-term}
+
+For outward unit normal \(n\), set \(\epsilon=n^\mu n_\mu=\pm1\),
+induced metric \(\gamma_{\mu\nu}=g_{\mu\nu}-\epsilon n_\mu n_\nu\), and
+\(K=\gamma^{\mu\nu}\nabla_\mu n_\nu\). The divergence theorem gives the
+EH surface variation
+\((2\kappa)^{-1}\int_{\partial M}\epsilon\sqrt{|\gamma|}n_\rho v^\rho\).
+Use a Gaussian normal collar
+\(ds^2=\epsilon\,ds_{\perp}^2+\gamma_{ab}dy^ady^b\) with
+\(n=\partial_{s_\perp}\), and boundary-adapted variations with fixed
+collar coordinate and \(\delta g_{\perp\perp}=\delta g_{\perp a}=0\).
+Fix the induced metric \(\delta\gamma_{ab}=0\) at the boundary, but
+permit its normal derivative to vary. At the boundary
+\(n_\rho v^\rho=-\gamma^{ab}\partial_\perp\delta\gamma_{ab}\); the
+unvaried metric factors and tangential derivatives of the zero boundary
+variation cancel. As \(K_{ab}=\tfrac12\partial_\perp\gamma_{ab}\), the
+variation of \(K\) is
+\(+\tfrac12\gamma^{ab}\partial_\perp\delta\gamma_{ab}\). Therefore the
+action
+
+\[
+S_{\rm GHY}=\frac1{\kappa}\int_{\partial M}d^3y\,\epsilon\sqrt{|\gamma|}K
+\tag{REV.35}
+\]
+
+cancels precisely the normal-derivative term. This collar computation
+establishes the cancellation in a boundary-adapted gauge; the standard
+coordinate-independent Dirichlet variation follows by covariance and the
+freedom to choose a Gaussian collar. It requires a smooth non-null
+boundary and fixed induced metric, not arbitrary boundary data.
+Additional corner or null-boundary terms must be reconstructed
+separately.
+
+\subsection{REV.36 --- Foliation and curvature
+split}\label{rev.36-foliation-and-curvature-split}
+
+Let the metric be \(ds^2=-N^2dt^2+\gamma_{ij}(dx^i+N^idt)(dx^j+N^jdt)\),
+with \(N>0\). Block determinant gives \(\sqrt{-g}=N\sqrt\gamma\), and
+the unit future normal is \(n=N^{-1}(\partial_t-N^i\partial_i)\). The
+spatial projection of \(\nabla n\) defines
+\(K_{ij}=\frac1{2N}(\dot\gamma_{ij}-D_iN_j-D_jN_i)\), with \(D\) the
+induced Levi-Civita derivative. For tangent vectors \(X,Y\), projection
+gives \(\nabla_XY=D_XY+K(X,Y)n\) and \(\nabla_Xn=K(X,\cdot)^\sharp\).
+Insert this in the curvature commutator: the projected tangent terms
+yield the Gauss relation
+\(R^{(4)}_{ijkl}=R^{(3)}_{ijkl}+K_{ik}K_{jl}-K_{il}K_{jk}\). The normal
+term yields the Codazzi relation, equivalently the momentum projection
+\(G_{\mu\nu}n^\mu\gamma^\nu_i=D_jK^j_i-D_iK\) in this convention.
+Contracting the Gauss relation gives the spatial curvature sum
+\(R^{(3)}+K^2-K_{ij}K^{ij}\).
+
+Set \(a^\mu=n^\nu\nabla_\nu n^\mu\). From \(\nabla_\mu n^\mu=K\),
+commuting derivatives in \(n^\nu\nabla_\nu\nabla_\mu n^\mu\) and
+applying the product rule gives
+\(R_{\mu\nu}n^\mu n^\nu=-n^\mu\nabla_\mu K-K_{ij}K^{ij}+\nabla_\mu a^\mu\);
+the last term is the acceleration divergence. The spacetime scalar
+curvature is spatial contraction minus twice this normal contraction. As
+\(\nabla_\mu(n^\mu K)=n^\mu\nabla_\mu K+K^2\), it follows that
+
+\[
+R^{(4)}=R^{(3)}+K_{ij}K^{ij}-K^2+2\nabla_\mu(n^\mu K-a^\mu).
+\tag{REV.36a}
+\]
+
+For closed spatial slices, the temporal divergence cancels the GHY
+contribution at initial and final hypersurfaces with their outward
+normal signs. The remaining action is
+
+\[
+S_{\rm ADM}=\frac1{2\kappa}\int dt\,d^3x\,N\sqrt\gamma
+(R^{(3)}+K_{ij}K^{ij}-K^2-2\Lambda).
+\tag{REV.36b}
+\]
+
+A nonclosed spatial slice needs its own spatial boundary action. The
+independent certificate tests the curvature split for arbitrary lapse
+FLRW and three independently evolving Bianchi I scale factors.
+
+\subsection{REV.37 --- Canonical momentum and Legendre
+transform}\label{rev.37-canonical-momentum-and-legendre-transform}
+
+Holding \(N,N^i,\gamma\) fixed,
+\(\partial K_{ab}/\partial\dot\gamma_{ij}=\delta^i_{(a}\delta^j_{b)}/(2N)\).
+Hence the density conjugate to \(\gamma_{ij}\) and its inverse relation
+in three spatial dimensions are
+
+\[
+\pi^{ij}=\frac{\sqrt\gamma}{2\kappa}(K^{ij}-K\gamma^{ij}),\quad
+\pi=-\frac{\sqrt\gamma}{\kappa}K,\quad
+K^{ij}=\frac{2\kappa}{\sqrt\gamma}(\pi^{ij}-\tfrac12\pi\gamma^{ij}).
+\tag{REV.37a}
+\]
+
+The trace-reversal map is invertible in three dimensions. Use
+\(\dot\gamma_{ij}=2NK_{ij}+D_iN_j+D_jN_i\) in
+\(\pi^{ij}\dot\gamma_{ij}-\mathcal L\). Integration by parts on the
+shift term (covariant derivative of a weight-one density) produces the
+Hamiltonian
+
+\[
+H_{\rm bulk}[N,\mathbf N]=\int d^3x\,(N\mathcal H+N^i\mathcal H_i),
+\tag{REV.37b}
+\]
+
+\[
+\mathcal H=\frac{2\kappa}{\sqrt\gamma}(\pi_{ij}\pi^{ij}-\tfrac12\pi^2)
+-\frac{\sqrt\gamma}{2\kappa}(R^{(3)}-2\Lambda),\qquad
+\mathcal H_i=-2D_j\pi^j{}_i .
+\tag{REV.37c}
+\]
+
+There are no lapse or shift time derivatives. Their conjugate momenta
+vanish as primary constraints if these variables are retained in phase
+space.
+
+\subsection{REV.38 --- Hamiltonian and momentum
+constraints}\label{rev.38-hamiltonian-and-momentum-constraints}
+
+Vary the lapse and shift independently in the canonical action
+\(\int(\pi^{ij}\dot\gamma_{ij}-N\mathcal H-N^i\mathcal H_i)\); for
+vacuum \(\mathcal H=\mathcal H_i=0\). Substituting REV.37 gives
+\(R^{(3)}+K^2-K_{ij}K^{ij}=2\Lambda\), \(D_jK^j{}_i-D_iK=0\). These
+equal the normal-normal and normal-tangent projections of the Einstein
+equations by REV.36. With minimally coupled matter, the geometric
+projection equations instead read
+
+\[
+R^{(3)}+K^2-K_{ij}K^{ij}=2\Lambda+2\kappa T_{nn},\qquad
+D_jK^j{}_i-D_iK=\kappa T_{ni}.
+\tag{REV.38}
+\]
+
+For a flat FLRW slice \(K^i_j=H_{\!F}\delta^i_j\),
+\(H_{\!F}=\dot a/(Na)\), so \(3H_{\!F}^2=\Lambda+\kappa T_{nn}\). This
+is independently verified in the vacuum lapse variation. Scalar density
+weights, boundary conditions and signs are fixed here; the numerical
+cosmological evolution has not been calibrated.
+
+\subsection{REV.39 --- Classical vacuum hypersurface-deformation
+algebra}\label{rev.39-classical-vacuum-hypersurface-deformation-algebra}
+
+Let \(H[N]=\int N\mathcal H\),
+\(D[X]=\int X^i\mathcal H_i=\int\pi^{ij}\mathcal L_X\gamma_{ij}\) with
+supported smearings. Use the canonical bracket
+\(\{F,G\}=\int(\delta F/\delta\gamma_{ij}\,\delta G/\delta\pi^{ij}-\delta F/\delta\pi^{ij}\,\delta G/\delta\gamma_{ij})\).
+Variation of \(D[X]\) in \(\pi\) gives the Lie derivative of \(\gamma\);
+integration by parts in the \(\gamma\) variation gives the Lie
+derivative of the contravariant weight-one \(\pi\) in its Hamiltonian
+flow. Thus \(D\) generates spatial diffeomorphisms. The Lie derivative
+commutator and the transformation of \(\mathcal H\) as scalar density
+yield \(\{D[X],D[Y]\}=D[[X,Y]]\), \(\{D[X],H[N]\}=H[\mathcal L_X N]\),
+with the stated bracket order.
+
+For the remaining bracket, terms in \(\delta H[N]/\delta\gamma_{ij}\)
+containing no derivatives of the lapse cancel under antisymmetrization
+in \(N,M\). Vary the curvature using REV.33 in the three-dimensional
+spatial metric and integrate by parts twice. The derivative-of-lapse
+contribution and the momentum derivative are
+
+\[
+\frac{\delta H[N]}{\delta\gamma_{ij}}\Big|_{DN}
+=-\frac{\sqrt\gamma}{2\kappa}(D^iD^jN-\gamma^{ij}D^2N),\qquad
+\frac{\delta H[M]}{\delta\pi^{ij}}=\frac{4\kappa M}{\sqrt\gamma}
+(\pi_{ij}-\tfrac12\pi\gamma_{ij}).
+\]
+
+Their contraction simplifies to \(-2M\pi^{ij}D_iD_jN\): in three
+dimensions the trace terms cancel exactly. Antisymmetrizing gives
+\(2\int\pi^{ij}(N D_iD_jM-M D_iD_jN)\). Integrating by parts and using
+the symmetry of \(\pi\) cancels the terms bilinear in first derivatives.
+Hence
+
+\[
+\boxed{
+\{H[N],H[M]\}=
+D[\gamma^{ij}(N D_jM-M D_jN)] .
+}
+\tag{REV.39}
+\]
+
+Together with the two spatial brackets this is the classical vacuum
+hypersurface-deformation algebra under the stated support and regularity
+assumptions. The metric-dependent structure function \(\gamma^{ij}\) is
+essential; it is not a fixed Lie algebra of four commuting generators.
+The exact certificate checks the trace contraction and an independent
+polynomial smearing integration-by-parts witness. Lean verifies the
+corresponding finite algebraic identities, not the unrestricted
+functional-Poisson proof. Inclusion of interacting matter, boundary
+charges or a quantum regulator requires a separate closure proof.
+
+\subsection{REV.40 --- Conditional degrees of freedom and microscopic
+acceptance
+gate}\label{rev.40-conditional-degrees-of-freedom-and-microscopic-acceptance-gate}
+
+On a regular region of vacuum phase space the symmetric \(\gamma_{ij}\)
+has six components and six conjugate momenta. Four independent
+first-class constraints remove four constraint directions and four gauge
+directions, leaving \(12-2(4)=4\) phase dimensions per spatial point, or
+two configuration degrees of freedom. Equivalently, retaining lapse and
+shift adds eight phase variables and four primary first-class
+constraints, leaving the same count. This count invokes regular
+first-class symplectic reduction; singular configurations, global modes,
+nontrivial boundaries and quantum constraints can require separate
+treatment. The two local radiative polarizations agree with REV.05,
+without proving a graviton exists microscopically.
+
+The reverse target now includes the nonlinear metric variation,
+Dirichlet action, normal and tangential constraints and
+structure-function closure, not merely a flat TT Hessian. No finite
+projected source map has been identified with these continuum operators.
+To make that identification, isolate the original constrained
+microscopic Hamiltonian, state, metric/lapse/shift source variations and
+their connected responses and prove sewing/refinement limits and the
+appropriate constraint bracket convergence. Positive pole weight, a
+common cone and transversality alone do not imply this nonlinear
+reconstruction. Newton's constant, the cosmological constant and allowed
+covariant higher-curvature terms remain independent physical input or
+effective parameters unless derived. No GCI advancement is asserted.
+
+References: Arnowitt, Deser and Misner, The Dynamics of General
+Relativity (1962; reprint arXiv:gr-qc/0405109),
+https://arxiv.org/abs/gr-qc/0405109; Arnowitt, Deser and Misner,
+Dynamical Structure and Definition of Energy in General Relativity,
+Phys. Rev.~116 (1959) 1322, https://doi.org/10.1103/PhysRev.116.1322.
+The variation and constraint derivations above are supplied explicitly
+under the fixed conventions.
+
+\clearpage
+
+\section{TFT-REV-001--004 --- Phase I functional and geometric
+extension}\label{tft-rev-001004-phase-i-functional-and-geometric-extension}
+
+December 2026. Continuation of REV.01--40, not a new microscopic action.
+The reference theories remain independent of TFT's microscopic model.
+Throughout, an exact result means a mathematical implication of stated
+hypotheses; it does not mean that the hypotheses or physical parameter
+inputs have been derived.
+
+\subsection{REV.41 --- Fréchet variation of a quadratic
+action}\label{rev.41-fruxe9chet-variation-of-a-quadratic-action}
+
+Let \(E\) be a real inner-product space, and \(K:E\to E\) a bounded
+linear self-adjoint map. Define \(S(x)=\langle x,Kx\rangle/2\). Direct
+expansion gives
+
+\[
+S(x+h)-S(x)-\langle Kx,h\rangle
+=\tfrac12\langle h,Kh\rangle,\qquad
+|\langle h,Kh\rangle|\le\|K\|\|h\|^2.
+\]
+
+Dividing the residual by \(\|h\|\) proves the Fréchet derivative, not
+merely a directional derivative:
+
+\[
+\boxed{DS[x](h)=\langle Kx,h\rangle,\qquad DS[x]=0\iff Kx=0.}
+\]
+
+For necessity evaluate the zero functional at \(h=Kx\). The Hessian is
+the bounded bilinear form induced by \(K\). The Lean theorems use the
+actual continuous-linear-map derivative on an arbitrary real
+inner-product space; they do not prove differentiability of an unbounded
+kinetic operator without its domains.
+
+\subsection{REV.42 --- Integrated action and first
+variation}\label{rev.42-integrated-action-and-first-variation}
+
+For continuous profiles on a compact interval and a real constant \(w\),
+let
+
+\[
+S[q,p]=\int_a^b\frac{p^2-wq^2}{2}\,dt.
+\]
+
+For variations \(h,k\) and real parameter \(\epsilon\), expand the
+integrand and use linearity of the interval integral:
+
+\[
+\begin{aligned}
+S[q+\epsilon h,p+\epsilon k]&=S[q,p]+\epsilon J+\epsilon^2S[h,k],\\
+J&=\int_a^b(pk-wqh)\,dt.
+\end{aligned}
+\]
+
+The remainder is an exact polynomial, so the actual parameter derivative
+at zero is \(J\). This is proved in Lean for arbitrary continuous real
+profiles, using the Mathlib interval integral; the exact computational
+certificate independently uses polynomial profiles. No coercivity or
+quantum assertion follows.
+
+\subsection{REV.43 --- Integration by parts and actual path
+stationarity}\label{rev.43-integration-by-parts-and-actual-path-stationarity}
+
+Assume \(p=q'\) and \(k=h'\), with continuous \(q,p,p',h,h'\) and
+derivatives on the integration interval. Integration by parts gives
+
+\[
+\boxed{\delta S=[q'h]_a^b-\int_a^b(q''+wq)h\,dt.}
+\]
+
+When \(h(a)=h(b)=0\), any solution of \(q''+wq=0\) makes the first
+variation vanish. Lean verifies the integration by parts, the
+sufficiency implication and the derivative of the action evaluated on
+the \emph{actual differentiated path} \(q+\epsilon h\). In the
+analytical converse for all smooth compactly supported \(h\) in an
+interval with \(a<b\), continuity and a nonnegative bump supported where
+a nonzero residual has one sign contradict the vanishing integral. This
+converse is not yet kernel-formalized here. Multi-dimensional
+test-function spaces, boundaries, and distributional field equations
+require separate results.
+
+The same analytical pattern defines the field variation for
+\(\mathcal L(\phi,\partial\phi)\) on a flat domain, with compact support
+away from the boundary:
+
+\[
+\delta S=\int d^4x\,
+\left(\frac{\partial\mathcal L}{\partial\phi}
+-\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi)}\right)\delta\phi .
+\]
+
+This continuum generalization is analytical only; the one-dimensional
+certificate is not its formal proof.
+
+\subsection{REV.44 --- Actual mixed derivatives and local Abelian gauge
+curvature}\label{rev.44-actual-mixed-derivatives-and-local-abelian-gauge-curvature}
+
+For a \(C^2\) scalar or normed-vector-valued function \(f\) on a real
+normed space, Mathlib's symmetry of the second Fréchet derivative gives
+\(D^2 f(x)[u,v]=D^2 f(x)[v,u]\). For a differentiable local one-form
+\(A\), define
+
+\[
+(dA)_x(u,v)=DA(x)[u](v)-DA(x)[v](u).
+\]
+
+Replacing \(A\) by \(A+D\lambda\) changes curvature by the difference of
+mixed derivatives of \(\lambda\); hence \(d(A+D\lambda)=dA\). Lean uses
+actual Fréchet differentiation, not an assumed equality of symbols. This
+supplies the local gauge identity underlying Maxwell propagation; the
+global exterior derivative, cohomology and Maxwell action on arbitrary
+bundles remain separate obligations.
+
+\subsection{REV.45 --- Non-Abelian local covariant
+derivative}\label{rev.45-non-abelian-local-covariant-derivative}
+
+Let \(R\) be a real normed algebra, \(A\) a differentiable one-form
+valued in \(R\), and \(\psi\) a \(C^2\) \(R\)-valued field. Normalize
+the connection so that \(\nabla_u\psi=D\psi[u]+A(u)\psi\). Use constant
+chart vectors \(u,v\). Expanding with the product rule gives
+
+\[
+\begin{aligned}
+\relax[\nabla_u,\nabla_v]\psi
+&=\{DA[u](v)-DA[v](u)\\
+&\quad +A(u)A(v)-A(v)A(u)\}\psi,\\
+F(u,v)&=(dA)(u,v)+[A(u),A(v)].
+\end{aligned}
+\]
+
+Terms with one derivative of \(\psi\) cancel, and the two-derivative
+terms cancel by REV.44. This is kernel-checked using actual
+differentiable functions into a potentially noncommutative algebra. The
+convention absorbs the representation and gauge coupling into \(A\); no
+physical coupling is inferred. It is not a formal construction of the SM
+principal bundle or spinor module. In arbitrary frames the curvature
+definition also subtracts \(\nabla_{[u,v]}\).
+
+\subsection{REV.46 --- Differentiating inverse fields and the volume
+factor}\label{rev.46-differentiating-inverse-fields-and-the-volume-factor}
+
+For a differentiable field \(g\) of invertible elements of a real normed
+algebra with the geometric-series inverse theorem, the inverse
+derivative is
+
+\[
+\boxed{D(g^{-1})[h]=-g^{-1}(Dg[h])g^{-1}.}
+\]
+
+The algebraic identity follows by differentiating \(gg^{-1}=1\); actual
+inverse differentiability and composition are kernel-checked. In a
+nondegenerate finite matrix chart this gives the inverse metric
+variation. For determinant, multilinearity yields
+\(D\det(g)[h]=\det(g)\operatorname{tr}(g^{-1}h)\), and on a Lorentzian
+chart with \(\det g<0\), the scalar chain rule gives
+
+\[
+\delta\sqrt{-\det g}=\tfrac12\sqrt{-\det g}\,g^{\mu\nu}\delta g_{\mu\nu}
+=-\tfrac12\sqrt{-\det g}\,g_{\mu\nu}\delta g^{\mu\nu}.
+\]
+
+The determinant and volume identities are analytical here; finite
+symbolic controls for inverses and determinants are separate from the
+Lean inverse theorem. The global density, orientation and volume
+functional have not been constructed.
+
+\subsection{REV.47 --- Local metric connection and
+curvature}\label{rev.47-local-metric-connection-and-curvature}
+
+For a differentiable field of symmetric continuous bilinear forms \(g\),
+set \(B(u,v,w)=Dg[u](v,w)\) in constant chart directions.
+Differentiating symmetry proves \(B(u,v,w)=B(u,w,v)\). Metric
+compatibility and torsion-freeness respectively require
+\(C(u,v,w)+C(u,w,v)=B(u,v,w)\) and \(C(u,v,w)=C(v,u,w)\) for the lowered
+connection coefficients. Adding the first identity with its two cyclic
+permutations and subtracting the third yields
+
+\[
+\boxed{C(u,v,w)=\tfrac12\{B(u,v,w)+B(v,u,w)-B(w,u,v)\}.}
+\]
+
+Lean proves that this formula satisfies both identities and is unique.
+Nondegeneracy makes raising the last covector index unique if a solution
+exists; finite-dimensional nondegenerate linear algebra supplies
+existence analytically. This is the coordinate Koszul formula, not yet a
+global tangent-bundle connection construction.
+
+For a differentiable symmetric connection field \(\Gamma\), in constant
+chart directions,
+
+\[
+\begin{aligned}
+R(u,v)w={}&D\Gamma[u](v,w)-D\Gamma[v](u,w)\\
+&+\Gamma(u,\Gamma(v,w))-\Gamma(v,\Gamma(u,w)),\\
+R(u,v)w+R(v,w)u+R(w,u)v={}&0 .
+\end{aligned}
+\]
+
+The cyclic first Bianchi identity follows by cancelling the derivative
+and quadratic terms using symmetry (including the differentiated
+symmetry); it is proved with actual Fréchet derivative in Lean. This is
+stronger than a collection of matrix witnesses but does not certify
+global metric connection existence, curvature pair symmetry, the second
+Bianchi identity or the contracted Bianchi identity for general Lorentz
+manifolds.
+
+Independent exact four-dimensional controls: the nondegenerate Rindler
+chart \(g=\operatorname{diag}(-(1+x)^2,1,1,1)\) for \(x\ne-1\) has zero
+curvature; \(g=\operatorname{diag}(-e^{2x},1,1,1)\) has nonzero Riemann
+tensor and scalar curvature \(R=-2\) in the reference convention. Both
+pass all component metric compatibility, torsion, first Bianchi and
+contracted Bianchi checks. These controls demonstrate that connection
+coefficients alone are not a curvature invariant.
+
+\subsection{REV.48 --- Smooth-manifold shift
+algebra}\label{rev.48-smooth-manifold-shift-algebra}
+
+For smooth-enough tangent vector fields \(U,V,W\) on a manifold (the
+source specifies the model with corners, regularity and complete model
+space), the geometric Lie bracket satisfies
+
+\[
+[U,[V,W]]=[[U,V],W]+[V,[U,W]].
+\]
+
+This uses the actual Mathlib manifold bracket and its Leibniz/Jacobi
+theorem, not a finite Lie-algebra surrogate. In charts it represents the
+algebra of shifts; the ADM constraint-functional Poisson bracket, the
+field-dependent inverse-metric structure function and boundary
+differentiability still require formal construction. It would be
+circular to assume the desired Hamiltonian bracket as a hypothesis and
+report its verification.
+
+\subsection{REV.49 --- Physical reference inventory and numerical
+certification}\label{rev.49-physical-reference-inventory-and-numerical-certification}
+
+The archived PyR@TE SM model independently specifies three families of
+\(Q_L\), \(u_R\), \(d_R\), \(L_L\), \(e_R\) and one complex Higgs
+doublet under \(SU(3)_c\times SU(2)_L\times U(1)_Y\). It includes
+GUT-normalized hypercharge \(g_1=\sqrt{5/3}\,g'\). This is imported
+reference content, not a derivation of the gauge group or generation
+number. The standard one-loop formula for Weyl fermions and complex
+scalars is
+
+\[
+b_a=-\tfrac{11}{3}C_2(G_a)
++\tfrac23\sum_f T_a(R_f)+\tfrac13\sum_s T_a(R_s).
+\]
+
+With spectator multiplicities, the normalized fermionic sums are
+\((6,6,6)\); the scalar sums are \((3/10,1/2,0)\); and the adjoint
+Casimirs are \((0,2,3)\). Inserting them gives
+
+\[
+(b_1,b_2,b_3)=\left(\tfrac{41}{10},-\tfrac{19}{6},-7\right),\qquad
+\beta_{g_a}^{(1)}=\frac{b_ag_a^3}{16\pi^2}.
+\]
+
+The index formula is imported established perturbative physics; deriving
+it with regularization, counterterms and loop integrals belongs to Phase
+II. The arithmetic is kernel-checked. The exact script reads the user's
+existing root archive \texttt{pyrate-master.zip}, checks its SHA-256,
+validates the model and extracts the three gauge functions from the
+archived generated Python export. The six one-/two-loop coefficient
+evaluations are executed in binary64 and independently in exact rational
+arithmetic at identical binary64 inputs; every observed error is at most
+eight ulps (maximum less than 1.36 ulps on the recorded inputs). The
+exact decimal benchmark inputs are separately evaluated as rationals.
+Generated functions omit the loop denominators; these numbers are
+coefficient evaluations, not evolved couplings or measured inputs. This
+is a finite numerical certificate, not a universal floating-point error
+theorem. Fresh generation was attempted but blocked by unavailable
+\texttt{h5py}; only the archived output is replayed.
+
+For the tree-level relation of REV.30 use the independently measured
+Fermi constant (PDG 2024 electroweak review)
+\(G_F=1.1663788(6)\times10^{-5}\,\mathrm{GeV}^{-2}\). Then
+
+\[
+v=(\sqrt2 G_F)^{-1/2},\qquad 2 G_F^2 v^4=1.
+\]
+
+Treating the printed central value as an exact rational, the positive
+root lies within
+
+\[
+\begin{aligned}
+246.219640239262063459&\le v/\mathrm{GeV}\\
+&<246.219640239262063460 .
+\end{aligned}
+\]
+
+The polynomial inequalities at these rational endpoints are
+kernel-checked; positivity and monotonicity of the fourth power justify
+the enclosure. Varying the measured input by its quoted standard
+uncertainty yields the conditional enclosing interval
+\([246.219576910038681116,\,246.219703568534311852]\) GeV. The latter is
+not a guaranteed confidence bound; the extra digits of the central
+calculation do not represent physical measurement accuracy. Tree
+matching is not a radiatively corrected scheme-independent determination
+of the Higgs vacuum expectation value.
+
+References:
+\href{https://pdg.lbl.gov/2024/reviews/rpp2024-rev-standard-model.pdf}{PDG
+2024 electroweak review}; \href{https://arxiv.org/abs/2007.12700}{PyR@TE
+3, arXiv:2007.12700}. For preexisting field conventions and reference
+vertices see REV.01--40.
+
+\subsection{Verification boundary}\label{verification-boundary}
+
+The new source contains actual functional and manifold-level mathematics
+alongside exact arithmetic. The source-bound kernel report and exact
+benchmark JSON specify the scope; the separate closure register
+enumerates remaining acceptance gates. No new microscopic interaction,
+GCI milestone, or physical parameter determination is claimed.
+
+\clearpage
+\section{Phase I supplement --- Einstein--scalar ADM closure and
+boundary
+differentiability}\label{phase-i-supplement-einsteinscalar-adm-closure-and-boundary-differentiability}
+
+This independent supplement extends REV.37--39, which established the
+vacuum ADM bracket under explicit support conditions. The labels
+P1-ADM.01--05 are provisional, supplemental proof identifiers, not new
+REV checkpoint numbers; the unpushed chart-transition, differential
+Bianchi, multidimensional test-separation and PyR@TE regeneration work
+of another session is not reconstructed or credited here. Base is merged
+PR 35, commit a0f79cabfaba653869f3c3dc55a714cdaf7a5b10. The attached
+PyR@TE archive matches the already registered SHA-256; fresh generation
+is deliberately not duplicated. No inference of microscopic emergence,
+Phase I closure or new GCI status follows.
+
+\subsection{P1-ADM.01 --- Canonical scalar matter and gravitational
+stress}\label{p1-adm.01-canonical-scalar-matter-and-gravitational-stress}
+
+Let a smooth time-oriented Lorentzian spacetime have signature
+\((-+++)\) and a spacelike foliation with positive lapse \(N\), shift
+\(X^i\), positive spatial metric \(h_{ij}\) and \(s=\sqrt{\det h}\). Use
+natural units and \(\kappa=8\pi G\), the curvature conventions of
+REV.31--40 and the reference minimally coupled real scalar action with
+smooth potential \(V\):
+
+\[
+S_m=-\int_M\sqrt{-g}\left(\tfrac12g^{\mu\nu}\partial_\mu\phi\partial_\nu\phi+V(\phi)\right)d^4x.
+\tag{P1-ADM.01a}
+\]
+
+Assume closed spatial slices or smooth compactly supported variations
+and smearings until P1-ADM.05, where a spatial boundary is treated
+explicitly. The metric block inverse follows by multiplying the block
+matrices, with \(g^{00}=-N^{-2}\), \(g^{0i}=X^i/N^2\),
+\(g^{ij}=h^{ij}-X^iX^j/N^2\) and \(\sqrt{-g}=Ns\). Consequently
+\(u=n^\mu\partial_\mu\phi=(\dot\phi-X^i\partial_i\phi)/N\) and
+\(g^{\mu\nu}\partial_\mu\phi\partial_\nu\phi=-u^2+h^{ij}\phi_i\phi_j\)
+where \(\phi_i=\partial_i\phi\). The Lagrangian density becomes
+\(Ns(u^2/2-h^{ij}\phi_i\phi_j/2-V)\). Differentiating in \(\dot\phi\)
+yields the weight-one density \(p=su\). The momentum relation is
+invertible for positive \(s,N\). Substitute \(\dot\phi=Np/s+X^i\phi_i\)
+into \(p\dot\phi-\mathcal L_m\):
+
+\[
+\boxed{\begin{aligned}
+H_m[N]&=\int_\Sigma N\left(\frac{p^2}{2s}
+ +\frac{s}{2}h^{ij}\phi_i\phi_j+sV(\phi)\right)d^3x,\\
+D_m[X]&=\int_\Sigma pX^i\phi_i\,d^3x.
+\end{aligned}}
+\tag{P1-ADM.01b}
+\]
+
+Independent inverse-metric variation of the action, with
+\(\delta\sqrt{-g}=-\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}/2\), gives
+\(T_{\mu\nu}=\partial_\mu\phi\partial_\nu\phi-g_{\mu\nu}(g^{\rho\sigma}\partial_\rho\phi\partial_\sigma\phi/2+V)\).
+Project along \(n\) and spatial tangent \(e_i\) to obtain
+\(T_{nn}=u^2/2+h^{ij}\phi_i\phi_j/2+V\) and \(T_{ni}=u\phi_i\). Thus
+\(\mathcal H_m=sT_{nn}\) and \(\mathcal D_{m,i}=sT_{ni}\). These
+relations are derived from one specified matter action, not inserted
+separately. With the conventions of REV.37 the total constraints yield
+\(R^{(3)}+K^2-K_{ij}K^{ij}=2\Lambda+2\kappa T_{nn}\) and
+\(D_jK^j{}_i-D_iK=\kappa T_{ni}\) on constraint solutions. The scalar
+mass and potential are reference inputs, not microscopic outputs.
+
+\subsection{P1-ADM.02 --- Functional derivatives with the boundary trace
+retained}\label{p1-adm.02-functional-derivatives-with-the-boundary-trace-retained}
+
+Keep the lapse and canonical metric fixed for the matter variation.
+Write \(\delta\phi=\eta\), \(\delta p=r\), \(\delta h_{ij}=k_{ij}\), and
+\(k=h^{ij}k_{ij}\). Differentiate the integrand using \(\delta s=sk/2\)
+and \(\delta h^{ij}=-h^{ia}h^{jb}k_{ab}\). With \(\phi^i=h^{ij}\phi_j\),
+integration by parts of the gradient term gives
+
+\[
+\begin{aligned}
+\delta H_m[N]={}&\int_\Sigma\left[
+  \frac{Np}{s}r+\{NsV'(\phi)-\partial_i(Ns\phi^i)\}\eta
+  +N Q^{ij}k_{ij}\right]d^3x\\
+&+\int_{\partial\Sigma}N\sqrt{\sigma}\,\nu_i\phi^i\eta\,d^2y,\\
+Q^{ij}={}&-\frac{p^2}{4s}h^{ij}
+ +\frac{s}{4}h^{ij}\phi^a\phi_a
+ -\frac{s}{2}\phi^i\phi^j+\frac{s}{2}h^{ij}V .
+\end{aligned}
+\tag{P1-ADM.02}
+\]
+
+Here \(\nu\) is the outward spatial unit normal and \(\sigma\) the
+determinant of the induced two-metric. For compact \(\Sigma\) and smooth
+data, differentiation of a smooth one-parameter variation follows from
+uniform control on the integrands (work in sufficiently high \(C^k\)
+norms). The equality specifies the ordinary bulk variational derivatives
+only if the last term vanishes or is cancelled by a differentiable
+surface functional. The \(p\) and metric derivatives are ultralocal in
+the lapse; in particular the minimally coupled scalar Hamiltonian
+contains no spatial derivatives of the metric.
+
+The kernel-checked companion is deliberately stated on actual interval
+field profiles, rather than pretending that Mathlib currently supplies
+the entire ADM symplectic phase space. For continuous weights \(A,B,C\)
+and smooth fields \(q,p\), define
+
+\[
+H[q,p]=\tfrac12\int_a^b(Ap^2+B(q')^2+Cq^2)\,dx.
+\]
+
+For actual affine path variations \(q+t\eta,p+tr\), the exact quadratic
+expansion gives the derivative at \(t=0\). Integrating by parts with
+\((Bq')'=F\) proves \(\delta H=\int(Apr+(Cq-F)\eta)+[Bq'\eta]_a^b\).
+This is the polynomial-potential, weighted interval restriction of the
+preceding formula; the unrestricted smooth-potential three-dimensional
+statement is analytical.
+
+\subsection{P1-ADM.03 --- Off-shell matter and mixed normal
+brackets}\label{p1-adm.03-off-shell-matter-and-mixed-normal-brackets}
+
+Use the canonical convention
+\(\{F,G\}_m=\int(\delta F/\delta\phi\,\delta G/\delta p-\delta F/\delta p\,\delta G/\delta\phi)\).
+Fix the spatial metric in this matter bracket. Substitute P1-ADM.02 with
+the surface term absent. The potential cancels without using the
+equations of motion. Applying the product rule to the remaining
+divergence yields
+
+\[
+\begin{aligned}
+\{H_m[N],H_m[M]\}_m
+&=\int_\Sigma\frac{p}{s}\left[
+ N\partial_i(Ms\phi^i)-M\partial_i(Ns\phi^i)\right]d^3x\\
+&=\int_\Sigma p\phi_i h^{ij}(N\partial_j M-M\partial_j N)d^3x\\
+&=D_m[h^{-1}(N\,dM-M\,dN)].
+\end{aligned}
+\tag{P1-ADM.03a}
+\]
+
+In particular neither a flat metric nor a constant lapse is needed. The
+local and integrated one-dimensional flux cancellation is kernel-checked
+using the actual derivative of a product of field profiles. The exact
+three-dimensional certificate uses the non-diagonal positive metric
+\(h_{11}=1+x^2,h_{12}=h_{21}=x,h_{22}=h_{33}=1\) with unit determinant,
+\(\phi=x^2+yz+xy+z\), \(p=1+x-y+z^2\), \(N=x(1-x)y(1-y)z(1-z)\) and
+\(M=N(1+x+2y+z)\) on the unit cube. Both lapses vanish on every face.
+Independent calculation of the two integrated sides gives the nonzero
+exact witness \(529/3175200\), without imposing a constraint or using a
+fitted parameter.
+
+The full bracket also contains a gravitational canonical part. Let
+\(H_g\) be REV.37 and write \(\delta H_g[N]/\delta\pi^{ij}=N P_{ij}\)
+with \(P_{ij}=4\kappa(\pi_{ij}-\frac12\pi h_{ij})/s\). Since \(H_m\) is
+independent of \(\pi\), the mixed contribution to the antisymmetrized
+pair is
+
+\[
+\{H_g[N],H_m[M]\}_g+\{H_m[N],H_g[M]\}_g
+=\int_\Sigma(-NP_{ij}MQ^{ij}+NQ^{ij}MP_{ij})d^3x=0.
+\tag{P1-ADM.03b}
+\]
+
+This is an off-shell cancellation and does not follow from matching
+light cones alone. A nonminimal curvature coupling can introduce metric
+derivative terms and scalar--metric kinetic mixing; the argument must
+not be transferred to such a theory without a new Legendre transform.
+
+\subsection{P1-ADM.04 --- Total generators and
+closure}\label{p1-adm.04-total-generators-and-closure}
+
+With the same canonical bracket on both metric and scalar pairs, define
+\(D[X]=D_g[X]+D_m[X]\), \(H[N]=H_g[N]+H_m[N]\). The scalar shift
+variation is
+\(\delta D_m[X]=\int X^i\phi_i\,\delta p-\partial_i(pX^i)\delta\phi\) up
+to the surface term. Hamiltonian flow yields
+\(\{\phi,D_m[X]\}=X^i\phi_i\) and \(\{p,D_m[X]\}=\partial_i(pX^i)\), the
+correct Lie derivative of a weight-one density.
+
+For the scalar shift bracket, integrate by parts once, using vanishing
+surface terms: \(\{D_m[X],D_m[Y]\}_m=\int p[X,Y]^i\phi_i\). The mixed
+shift--shift brackets vanish because the matter shift is independent of
+the metric pair and the gravitational shift independent of the matter
+pair. For the shift--lapse bracket, note that \(\mathcal H_m\) is a
+scalar density under the simultaneous transformation of metric, scalar
+and scalar momentum. The metric portion of \(D_g\) must be included:
+transforming the scalar fields while leaving \(h\) fixed would not
+establish covariance. Diffeomorphism variation of the integrand at fixed
+lapse gives
+\(\int N\partial_i(X^i\mathcal H_m)=-\int (\mathcal L_XN)\mathcal H_m\).
+With the stated Poisson order this yields
+\(\{D[X],H_m[N]\}=H_m[\mathcal L_XN]\). Combine with REV.39 and
+P1-ADM.03:
+
+\[
+\boxed{\begin{aligned}
+\{D[X],D[Y]\}&=D[[X,Y]],\\
+\{D[X],H[N]\}&=H[\mathcal L_XN],\\
+\{H[N],H[M]\}&=D[h^{-1}(N\,dM-M\,dN)] .
+\end{aligned}}
+\tag{P1-ADM.04}
+\]
+
+This is the coupled Einstein--minimal-real-scalar classical algebra on
+the common differentiable domain, for fixed smooth smearings, closed
+slices or supported variations, and the inherited vacuum REV.39 result.
+The formula holds off shell; first-class closure on the constraint
+surface follows. The inverse metric is a field-dependent structure
+function rather than a constant Lie-algebra coefficient. At a regular
+point, adding the scalar canonical pair to REV.40 adds one physical
+configuration degree of freedom; three configuration degrees of freedom
+remain per point (two gravitational, one scalar), assuming independent
+first-class constraints and no other degeneracies. This is not a kernel
+formalization of infinite-dimensional symplectic reduction or a proof of
+quantum anomaly freedom.
+
+\subsection{P1-ADM.05 --- Spatial boundary differentiability
+obstruction}\label{p1-adm.05-spatial-boundary-differentiability-obstruction}
+
+The relevant differentiability condition is possession of a bulk
+canonical variational derivative on the allowed phase space, not mere
+existence of a directional derivative. For a scalar with arbitrary trace
+variations and nonzero boundary flux, the surface functional in
+P1-ADM.02 is not generally represented by a regular \(L^2\) bulk
+gradient. An explicit flat interval witness is \(q(x)=x\), \(N=B=1\),
+\(p=0\), \(V=0\) on \([0,1]\). Its bulk scalar gradient is zero, but
+\(\delta H[\eta]=\eta(1)-\eta(0)\). Set \(\eta_j=x^j\) for positive
+integers \(j\). Then \(\|\eta_j\|_{L^2}^2=1/(2j+1)\to0\) while the
+derivative is always one. If a bulk gradient \(g\in L^2\) represented
+the derivative, Cauchy--Schwarz would force
+\(|\langle g,\eta_j\rangle|\leq\|g\|_2\|\eta_j\|_2\to0\), a
+contradiction. This does not rule out a derivative in a stronger Sobolev
+space with continuous trace, or an extended phase space with boundary
+variables. Dirichlet scalar variations, zero normal flux, supported
+lapses, or correctly constructed surface functionals are different
+consistent boundary choices.
+
+For the spatial Einstein Hamiltonian curvature term
+\(H_R[N]=-(2\kappa)^{-1}\int_\Sigma NsR^{(3)}\), take a covariant metric
+variation \(k_{ij}\) and use REV.33 for the spatial Riemannian metric.
+The two integrations by parts can be written as an explicit identity
+with no assumption of zero boundary trace:
+
+\[
+\begin{aligned}
+\delta H_R[N]={}&-\frac1{2\kappa}\int_\Sigma s\big[
+ -N G^{ij}_{(3)}+D^iD^jN-h^{ij}D^2N\big]k_{ij}\,d^3x
+-\frac{1}{2\kappa}\int_{\partial\Sigma}\sqrt\sigma\,\mathcal B_N\,d^2y,\\
+\mathcal B_N={}&N\nu_i(D_jk^{ij}-D^ik)
+ -\nu_j(D_iN)k^{ij}+\nu^iD_iN\,k .
+\end{aligned}
+\tag{P1-ADM.05a}
+\]
+
+Here \(k^{ij}=h^{ia}h^{jb}k_{ab}\), not \(\delta h^{ij}\). To see the
+signs, start from \(N D_i(D_jk^{ij}-D^ik)\). Move the first derivative
+to the lapse, producing \(N\nu_i(D_jk^{ij}-D^ik)\); integrate the
+remaining two terms by parts separately to produce the displayed Hessian
+and the two other boundary terms. The curvature and kinetic terms of the
+Hamiltonian not containing metric derivatives do not supply another term
+with normal derivatives of the variation.
+
+Even fixing the induced spatial boundary metric does not remove those
+normal derivatives. On \(\Sigma=[0,1]\times T^2\) with unit coordinate
+torus area, take \(h=dx^2+a(x)^2dy^2+dz^2\), \(a=1+t w(x)\),
+\(w=x(1-x)\), \(N=1+x\). The induced face metrics are unchanged because
+\(w(0)=w(1)=0\). Direct Christoffel calculation gives
+\(R^{(3)}=-2a''/a\), \(s=a\) near \(t=0\), and the outward spatial mean
+curvature is \(k_{\partial}=\nu^x a'/a\). Hence
+
+\[
+\begin{aligned}
+H_R[N]&=\kappa^{-1}\int_0^1 N a''\,dx,\\
+H_{\partial}[N]&=-\kappa^{-1}[Na']_0^1,\\
+\left.\frac{dH_R}{dt}\right|_0&=-3/\kappa,
+\qquad
+\left.\frac{dH_{\partial}}{dt}\right|_0=3/\kappa .
+\end{aligned}
+\tag{P1-ADM.05b}
+\]
+
+The combined variation vanishes for this supported Dirichlet
+perturbation with linear lapse. The bulk-only Hamiltonian is not
+stationary even though its ordinary bulk derivative vanishes at the flat
+metric for this lapse. This gives an explicit spatial boundary
+obstruction, distinct from the spacetime FLRW boundary control of the
+other session. The sign corresponds to the outward spatial normal and
+\(H_R\) as defined above. The familiar spatial surface term is
+\(-\kappa^{-1}\int_{\partial\Sigma}N\sqrt\sigma\,k_{\partial}\), up to
+boundary-reference terms. The witness proves cancellation on this
+specified family, not a general boundary-charge algebra. The full
+differentiability problem depends on lapse, shift, allowed metric and
+momentum boundary data, corner and asymptotic conditions; these remain
+open.
+
+\subsection{Verification boundary and future
+reconciliation}\label{p1-adm-verification-boundary}
+
+The analytical results use the specified minimally coupled action and
+standard smooth differential geometry, the established vacuum ADM result
+REV.39 and differentiability/support hypotheses. The exact SymPy
+certificate independently checks 55 expressions and witnesses; it is not
+the proof of the universal analytical identities. The Lean companion
+states the actual weighted interval path derivative, weak variation with
+endpoint flux, actual lapse-product and integrated bracket cancellation,
+and supporting algebraic identities. Its exact verification status and
+source dependencies belong to the repository verification record. It
+does not formalize full global Lorentz metric existence, coordinate
+gluing, the complete EH/GHY manifold functional or ADM symplectic
+reduction.
+
+The next non-overlapping task after recovery of the other session is to
+reconcile its precise theorem identifiers and evidence, then extend to
+Yang--Mills or chiral matter, including the Gauss constraint,
+metric-current terms and gauge-covariant spatial generators. No measured
+value, graviton pole, nonminimal coupling selection or microscopic
+calibration is obtained here.
+
+Reference for the canonical Einstein--scalar constraints and
+differentiable surface-generator condition: the Hamiltonian formalism
+discussion in the Max Planck repository,
+https://pure.mpg.de/rest/items/item\_2243054/component/file\_2243053/content
+(section 5.1); see also Giulini, Canonical General Relativity,
+https://saalburg.aei.mpg.de/wp-content/uploads/sites/25/2017/03/giulini.pdf
+(section 4). The mathematical derivations above are explicit and use
+REV.31--39 conventions.
+
+\clearpage
+\section{Phase I supplement --- Einstein--Yang--Mills Gauss and
+deformation
+algebra}\label{phase-i-supplement-einsteinyangmills-gauss-and-deformation-algebra}
+
+This independent investigation P1-YM.01--06 extends REV.37--39 and the
+merged P1-ADM.01--05. It preserves the provisional identifiers and does
+not replace the earlier chart/Bianchi or PyR@TE work. The newly supplied
+repository notes \href{Gauss\%27s\%20Law.pdf}{Gauss's Law} and
+\href{TFT_Gauge_Modular_Gravity.pdf}{Geometry from Gauge-Invariant
+Quantum Information} distinguish boundary matching from the independent
+hypotheses required for modular gravity. Here the reference theory is
+classical Einstein--Yang--Mills, not the TFT microscopic Hamiltonian. No
+modular equilibrium, entropy area law, continuum emergence or Newton
+constant is derived.
+
+Assume a smooth Lorentzian metric of signature \((-+++)\), a spacelike
+foliation, positive lapse, spatial Riemannian metric \(h_{ij}\),
+\(s=\sqrt{\det h}\), and a compact gauge group with invariant positive
+Lie-algebra inner product \(\langle\cdot,\cdot\rangle\). Use a smooth
+connection on a fixed principal bundle; local formulas glue for adjoint
+tensors. The canonical formulas for ordinary spatial generators use a
+chosen local trivialization (or global trivial bundle for the displayed
+ordinary Lie derivatives). Work on closed slices with smooth fixed
+smearings or compactly supported fields/variations in the relevant
+chart. General bundle automorphisms, boundaries and differentiability
+require explicitly stated domains. Coupling \(g>0\), \(\kappa=8\pi G\),
+and cosmological constant are reference parameters in natural units; do
+not insert them into TFT as derived quantities.
+
+\subsection{P1-YM.01 --- Action, Legendre transform and Gauss
+law}\label{p1-ym.01-action-legendre-transform-and-gauss-law}
+
+Take \(F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu+[A_\mu,A_\nu]\),
+\(D_\mu Z=\partial_\mu Z+[A_\mu,Z]\) and the action
+
+\[
+S_{\rm YM}=-\frac{1}{4g^2}\int_M\sqrt{-\det g_{\mu\nu}}\,
+ \langle F_{\mu\nu},F^{\mu\nu}\rangle\,d^4x .
+\tag{P1-YM.01a}
+\]
+
+The coupling is outside the curvature convention. Put
+\(n=N^{-1}(\partial_t-X^i\partial_i)\) and \(f_i=n^\mu F_{\mu i}\). In
+the ADM inverse metric
+\(F^2=F_{ij}F^{ij}-2h^{ij}\langle f_i,f_j\rangle\) with the color
+pairing implicit in the first term. Since \(F_{0i}=\dot A_i-D_i A_0\),
+one has \(\dot A_i=Nf_i+X^jF_{ji}+D_iA_0\). The canonical momentum
+density is \(E^i=s h^{ij}f_j/g^2\); \(A_0\) has no velocity and its
+conjugate momentum is zero. Inverting \(f_i=g^2h_{ij}E^j/s\) and
+subtracting the action density from \(\langle E^i,\dot A_i\rangle\)
+gives
+
+\[
+\begin{aligned}
+H_m[N]&=\int N\mathcal H_m\,d^3x,\
+\mathcal H_m&=\frac{g^2}{2s}h_{ij}\langle E^i,E^j\rangle
+ +\frac{s}{4g^2}\langle F_{ij},F^{ij}\rangle,\\
+C_m[X]&=\int X^i\langle E^j,F_{ij}\rangle\,d^3x,\\
+G[\lambda]&=\int\langle\lambda,D_i E^i\rangle\,d^3x .
+\end{aligned}
+\tag{P1-YM.01b}
+\]
+
+In \(D_iE^i=\partial_iE^i+[A_i,E^i]\), the spatial density weight
+eliminates the ordinary Christoffel divergence term. Invariance of the
+inner product yields \(\int\langle E^i,D_i A_0\rangle=-G[A_0]\) plus a
+boundary flux. The canonical Hamiltonian with no boundary is
+\(H_m[N]+C_m[X]-G[A_0]\). Independent \(A_0\) variation enforces
+\(D_iE^i=0\) (no charged matter). Adding gravity replaces \(H_m,C_m\) by
+total generators, but does not alter the pure Yang--Mills Gauss law.
+Charged matter would add its algebra-valued charge density.
+
+\subsection{P1-YM.02 --- Actual functional variations and gauge
+algebra}\label{p1-ym.02-actual-functional-variations-and-gauge-algebra}
+
+Use \(\{U,V\}=\int(\langle U_A,V_E\rangle-\langle U_E,V_A\rangle)\) plus
+the usual metric pair. For fixed \(\lambda\), the Gauss variation is
+
+\[
+\begin{aligned}
+\delta G[\lambda]
+={}&\int\big(\langle[E^i,\lambda],\delta A_i\rangle
+ -\langle D_i\lambda,\delta E^i\rangle\big)d^3x\\
+&+\int_{\partial\Sigma}\langle\lambda,\delta E^i\rangle d\Sigma_i .
+\end{aligned}
+\tag{P1-YM.02a}
+\]
+
+Here \(d\Sigma_i\) is the outward coordinate surface element for a
+vector density, independent of the metric. Thus
+\(\{A_i,G[\lambda]\}=-D_i\lambda\) and
+\(\{E^i,G[\lambda]\}=[\lambda,E^i]\) on the differentiable bulk domain.
+Vary \(F_{ij}\): \(\delta F_{ij}=D_i\delta A_j-D_j\delta A_i\). The
+commutator of two covariant derivatives is \([D_i,D_j]Z=[F_{ij},Z]\),
+which follows by expanding the product rule and Jacobi identity.
+Consequently the gauge variation is
+\(\delta_\lambda F_{ij}=[\lambda,F_{ij}]\); the variation of \(D_i E^i\)
+is \([\lambda,D_iE^i]\). Invariant pairing gives
+
+\[
+\boxed{\{G[\lambda],G[\mu]\}=G[[\lambda,\mu]],\qquad
+\{G[\lambda],H_m[N]\}=\{G[\lambda],C_m[X]\}=0.}
+\tag{P1-YM.02b}
+\]
+
+No equations of motion are needed for these identities. They are for
+fixed smearings; when a smearing is field-dependent its variation
+contributes to the Poisson bracket. The Lean kernels establish
+associative commutator Jacobi, the infinitesimal curvature cancellation,
+smooth local product derivatives and SU(2) invariant pairing. They do
+not encode the full infinite-dimensional functional derivatives.
+
+\subsection{P1-YM.03 --- Ordinary versus covariant spatial
+deformation}\label{p1-ym.03-ordinary-versus-covariant-spatial-deformation}
+
+For a fixed vector field \(X\), define
+\(D_m[X]=\int\langle E^i,\mathcal L_XA_i\rangle\). The connection
+identity follows by expanding
+\(X^j F_{ji}+D_i(X^j A_j)=X^j\partial_jA_i+(\partial_i X^j)A_j\): the
+connection commutators cancel exactly. Thus
+
+\[
+\mathcal L_X A=i_X F+D(X^i A_i),\qquad
+\boxed{D_m[X]=C_m[X]-G[X^iA_i].}
+\tag{P1-YM.03a}
+\]
+
+The equality assumes the integrated boundary term vanishes. \(D_m\)
+produces the ordinary Lie derivative on \(A_i\) and the contravariant
+weight-one \(E^i\), via integration by parts. It is not gauge invariant
+off the Gauss surface. \(C_m\) instead gives
+\(\{A_i,C_m[X]\}=X^jF_{ji}\) and \(\{E^j,C_m[X]\}=D_i(X^iE^j-X^jE^i)\).
+To obtain the latter, vary \(C_m\) in \(A\): antisymmetry yields
+\(\int\langle X^iE^j-X^jE^i,D_i\delta A_j\rangle\), then integrate by
+parts.
+
+For total gravity and gauge generators, set \(D=D_g+D_m\),
+\(C=D_g+C_m=D+G[\alpha_X]\) with \(\alpha_X=X^iA_i\), and \(H=H_g+H_m\).
+\(D\) transforms all canonical fields by ordinary spatial Lie
+derivatives. In particular,
+\(\{D[X],G[\lambda]\}=G[\mathcal L_X\lambda]\),
+\(\{D[X],D[Y]\}=D[[X,Y]]\) and \(\{D[X],H[N]\}=H[\mathcal L_XN]\): the
+latter two follow from the Lie-derivative commutator and scalar-density
+transformation respectively, integrating by parts with support. The
+covariant generator has \(\{G[\lambda],C[X]\}=0\). The two types
+generate the same transformation on gauge-invariant observables after
+imposing Gauss, but are inequivalent as off-shell phase-space functions.
+
+\subsection{P1-YM.04 --- Normal-normal bracket and gravitational
+backreaction}\label{p1-ym.04-normal-normal-bracket-and-gravitational-backreaction}
+
+At fixed metric the Hamiltonian derivatives follow from the inverse
+Legendre relation and the covariant curl variation:
+
+\[
+\begin{aligned}
+\frac{\delta H_m[N]}{\delta E^j}&=\frac{Ng^2}{s} h_{ji}E^i,\\
+\frac{\delta H_m[N]}{\delta A_j}&=-D_i\left(\frac{Ns}{g^2}F^{ij}\right).
+\end{aligned}
+\tag{P1-YM.04a}
+\]
+
+Integration by parts requires no surface variation or appropriate
+surface compensation. Substitute into the normal bracket, and expand the
+derivative of both lapse-weighted curvatures. Terms with \(NM\) cancel
+by antisymmetry; the remaining terms give
+
+\[
+\begin{aligned}
+\{H_m[N],H_m[M]\}_m
+&=\int (N\partial_i M-M\partial_iN)
+ h_{jk}\langle E^k,F^{ij}\rangle\,d^3x\\
+&= C_m[W],\
+W^i&=h^{ij}(N\partial_jM-M\partial_jN).
+\end{aligned}
+\tag{P1-YM.04b}
+\]
+
+The metric derivative at fixed canonical \(A,E\) is \(N Q^{ij}\), where
+\(\mathcal E\) and \(\mathcal B\) denote the separate electric and
+magnetic densities in P1-YM.01b:
+
+\[
+Q^{ij}=\frac{g^2}{2s}\langle E^i,E^j\rangle
++\frac{h^{ij}}2(-\mathcal E+\mathcal B)
+-\frac{s}{2g^2}\langle F^i{}_k,F^{jk}\rangle .
+\tag{P1-YM.04c}
+\]
+
+This follows by differentiating \(s\) and both inverse spatial metrics
+in the magnetic term. No metric derivatives occur. In the gravitational
+variation, \(\delta H_g[N]/\delta\pi^{ij}=NP_{ij}\) with
+\(P_{ij}=4\kappa(\pi_{ij}-h_{ij}\pi/2)/s\). Thus the mixed
+gravity--matter contribution is
+\(\int(-NP_{ij}MQ^{ij}+NQ^{ij}MP_{ij})=0\) without imposing constraints.
+Combining with REV.39 gives \(\{H[N],H[M]\}=C[W]\), not generally
+\(D[W]\) off shell.
+
+Independently, covariant metric variation of the spacetime action gives
+
+\[
+T_{\mu\nu}=g^{-2}\left(\langle F_{\mu\rho},F_\nu{}^\rho\rangle
+-\tfrac14g_{\mu\nu}\langle F_{\rho\sigma},F^{\rho\sigma}\rangle\right).
+\tag{P1-YM.04d}
+\]
+
+Using \(f_i=n^\mu F_{\mu i}\) gives \(sT_{nn}=\mathcal E+\mathcal B\),
+\(sT_{ni}=\langle E^j,F_{ij}\rangle\), and
+\(Q^{ij}=-sT^{ij}_{\rm spatial}/2\). These relations use the same action
+and canonical field map, not independently inserted gravitational
+couplings. The trace vanishes classically in four dimensions; the
+quantum trace anomaly is not included here. Lapse and shift variation
+imposes the Einstein--Yang--Mills normal and tangential constraints:
+\(R^{(3)}+K^2-K_{ij}K^{ij}=2\Lambda+2\kappa T_{nn}\) and
+\(D_j K^j{}_i-D_iK=\kappa T_{ni}\), with spatial Levi-Civita derivative
+on geometric indices. Full Einstein equations follow from REV.34 with
+this variational stress tensor, not from Gauss law alone.
+
+\subsection{P1-YM.05 --- Off-shell curvature correction and coupled
+algebra}\label{p1-ym.05-off-shell-curvature-correction-and-coupled-algebra}
+
+Field-dependent smearing is the decisive distinction. Denote
+\(F(X,Y)=X^iY^jF_{ij}\) and \(\alpha_X=X^iA_i\). Expanding
+\(C[X]=D[X]+G[\alpha_X]\) in the Poisson bracket yields two cross terms,
+each \(G[\alpha_{[X,Y]}]\). For example
+\(\{D[X],G[\alpha_Y]\}=G[\mathcal L_X\alpha_Y-i_Y\mathcal L_XA]=G[\alpha_{[X,Y]}]\).
+The field-dependent Gauss--Gauss bracket has smearing
+\([\alpha_X,\alpha_Y]-i_X D\alpha_Y+i_Y D\alpha_X
+=-X(\alpha_Y)+Y(\alpha_X)-[\alpha_X,\alpha_Y]\). The curvature
+definition implies
+\(F(X,Y)=X(\alpha_Y)-Y(\alpha_X)-\alpha_{[X,Y]}+[\alpha_X,\alpha_Y]\).
+Hence the extra Gauss term is negative in the chosen convention
+\(G=+\int\lambda D_iE^i\). Similarly,
+\(\{G[\alpha_X],H[N]\}=G[X^i\{A_i,H[N]\}]=G[Ng^2 X^i h_{ij}E^j/s]\). The
+bracket of fixed gauge smearing with \(H\) is zero. Together,
+
+\[
+\boxed{\begin{aligned}
+\{C[X],C[Y]\}&=C[[X,Y]]-G[F(X,Y)],\\
+\{C[X],H[N]\}&=H[\mathcal L_XN]+G[Ng^2X^ih_{ij}E^j/s],\\
+\{H[N],H[M]\}&=C[W],\\
+\{G[\lambda],C[X]\}&=\{G[\lambda],H[N]\}=0,\\
+\{G[\lambda],G[\mu]\}&=G[[\lambda,\mu]].
+\end{aligned}}
+\tag{P1-YM.05}
+\]
+
+The Gauss terms cannot be dropped before restriction to the constraint
+surface: the covariant deformation algebra is not the ordinary spatial
+Lie algebra off shell. The exact SU(2) controls integrate polynomial
+fields on a cube with non-diagonal positive metric, smearings vanishing
+on every face, and nonzero Gauss, curvature and bracket contractions.
+They independently evaluate both sides from canonical derivatives,
+including the metric contribution in the mixed shift--lapse bracket.
+These are explicit matter-sector witnesses, including metric variation,
+not a replay of the full gravitational Hamiltonian on a spatial boundary
+or general manifold formalization. The classical analytical algebra is
+first-class on the stipulated smooth differentiable domain; at a regular
+independent constraint point the local configuration count is two
+gravitational plus \(2\dim G\) gauge degrees, excluding singular/global
+modes. The quantum constraint anomaly and continuum realization are
+separate.
+
+\subsection{P1-YM.06 --- Regional flux and
+differentiability}\label{p1-ym.06-regional-flux-and-differentiability}
+
+For a subregion, the surface variation in P1-YM.02a shows that Gauss
+generators require boundary conditions or a differentiable surface term.
+If the smearing is fixed and the electric flux varies freely, the
+improved generator
+\(\widetilde G[\lambda]=G[\lambda]-\int_{\partial\Sigma}\langle\lambda,E^i\rangle d\Sigma_i\)
+has the displayed bulk derivative; on \(G=0\) its value is a surface
+charge rather than necessarily zero. Whether boundary transformations
+are gauge redundancies or physical symmetries depends on the chosen
+boundary data and phase space. The magnetic variation of \(H\) adds the
+surface term
+\(\int (Ns/g^2)\langle F^{ij},\delta A_j\rangle d\Sigma_i\). The
+covariant shift adds
+\(\int\langle X^iE^j-X^jE^i,\delta A_j\rangle d\Sigma_i\). These terms
+do not establish the full boundary charge algebra; they give its
+differentiability obligations. Gravitational surface terms from P1-ADM
+remain necessary as appropriate.
+
+If \(D_iE^i=0\), then for arbitrary adjoint smearing \(\lambda\) the
+invariant integration identity is
+\(\int_{\partial\Sigma}\langle\lambda,E^i\rangle d\Sigma_i
+=\int_\Sigma\langle D_i\lambda,E^i\rangle d^3x\). A covariantly constant
+\(\lambda\) makes the right side zero; such smearings need not span the
+Lie algebra on a nonflat connection. Thus arbitrary non-Abelian flux
+components at separated points cannot be simply summed without parallel
+transport. This is aligned with the new TFT gauge-modular note:
+representation matching across a regulated cut is not by itself a proof
+of nonzero entanglement, area scaling or modular equilibrium. The
+continuum canonical constraint also does not specify the microscopic
+regional algebra. The supplied notes remain unchanged, and their
+conditional entanglement hypotheses remain independent.
+
+\subsection{Scope}\label{p1-ym-scope}
+
+P1-YM.01--06 establish a classical reference interface from a specified
+Yang--Mills action, including structure functions and gauge terms
+independent of empirical coefficient fitting. The Lean declarations are
+local derivative, curvature-jet, algebra and finite SU(2) pairing
+kernels. The exact computational tests are independent concrete
+three-dimensional witnesses. Neither is a kernel proof of the general
+infinite-dimensional Poisson algebra, global bundle formalization,
+quantum anomalies or microscopic spectral derivation. Phase I remains
+open. No GCI advancement or master roadmap registration.
+
+\end{document}
