@@ -135,6 +135,9 @@ jobs:
       - name: Replay REV-004 exact nonlinear gravity certificate
         run: python computational/rev-004/certificate.py --check computational/rev-004/results.json
 
+      - name: Replay Phase I functional and geometric certificates
+        run: python computational/rev-phase1/certificate.py --archive pyrate-master.zip --check computational/rev-phase1/results.json
+
   rev_003_004_lean:
     needs: integrity
     runs-on: ubuntu-latest

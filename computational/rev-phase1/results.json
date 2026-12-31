@@ -1,0 +1,137 @@
+{
+  "assertions": 38,
+  "checkpoint": "TFT-REV-001\u2013004 Phase I functional/geometric supplement",
+  "checks": {
+    "PyRATE archive SHA256": true,
+    "REV.41 quadratic Hessian": true,
+    "REV.41 quadratic directional first derivative": true,
+    "REV.42 actual parameter derivative": true,
+    "REV.42 exact interval variation": true,
+    "REV.43 fixed-endpoint integration by parts": true,
+    "REV.43 stationary free path": true,
+    "REV.44 abelian shifted curvature": true,
+    "REV.45 nonabelian commutator": true,
+    "REV.46 determinant derivative": true,
+    "REV.46 inverse derivative": true,
+    "REV.47 Rindler vanishing Riemann": true,
+    "REV.47 curved chart nonzero Riemann": true,
+    "REV.47 curved product contracted Bianchi": true,
+    "REV.47 curved product first Bianchi": true,
+    "REV.47 curved product metric compatible": true,
+    "REV.47 curved product scalar curvature": true,
+    "REV.47 curved product torsion zero": true,
+    "REV.47 flat Rindler contracted Bianchi": true,
+    "REV.47 flat Rindler first Bianchi": true,
+    "REV.47 flat Rindler metric compatible": true,
+    "REV.47 flat Rindler scalar curvature": true,
+    "REV.47 flat Rindler torsion zero": true,
+    "archive GUT normalization": true,
+    "archive SM Higgs doublet": true,
+    "archive SM fermion content": true,
+    "archive representation one-loop b": true,
+    "archive three gauge functions": true,
+    "beta_g1 archive exact one-loop coefficient": true,
+    "beta_g1 loop 1 exact binary64 error <= 8 ulp": true,
+    "beta_g1 loop 2 exact binary64 error <= 8 ulp": true,
+    "beta_g2 archive exact one-loop coefficient": true,
+    "beta_g2 loop 1 exact binary64 error <= 8 ulp": true,
+    "beta_g2 loop 2 exact binary64 error <= 8 ulp": true,
+    "beta_g3 archive exact one-loop coefficient": true,
+    "beta_g3 loop 1 exact binary64 error <= 8 ulp": true,
+    "beta_g3 loop 2 exact binary64 error <= 8 ulp": true,
+    "certified fourth-root brackets": true
+  },
+  "metrics": {
+    "Rindler_chart": {
+      "nonzero_Riemann": 0,
+      "scalar": "0"
+    },
+    "curved_product": {
+      "nonzero_Riemann": 4,
+      "scalar": "-2"
+    }
+  },
+  "pyrate": {
+    "archive_commit_comment": "04b219c2016f3fc4f2371d72607edc26a7e06364",
+    "archive_sha256": "57a5f2dedec455ed8e217ddc343a2193ea711a02d7a4f8426d0f95ade8f7fbb0",
+    "benchmark_inputs": {
+      "g1": "23/50",
+      "g2": "13/20",
+      "g3": "61/50",
+      "yb": "3/125",
+      "yt": "93/100",
+      "ytau": "51/5000"
+    },
+    "export_sha256": "e8aa8033419596ddd6ab0182e798e05fd890c4b96bb4cb70fc6c007e50927767",
+    "gauge_export": {
+      "beta_g1": {
+        "1": {
+          "absolute_error_decimal_inputs": "32653/1407374883553280000000",
+          "binary64": "0.3990776",
+          "error_ulps_exact": "4396977171822472608280999544561657/3245185536584267267831560205762560",
+          "exact_binary_input_value": "23330102632883488737813531416443424181950866857977/58460065493236116728147393308651320786237301719040",
+          "exact_decimal_inputs": "498847/1250000"
+        },
+        "2": {
+          "absolute_error_decimal_inputs": "2496713879/27487790694400000000000000",
+          "binary64": "1.32474918366384",
+          "error_ulps_exact": "156670006914957180917529878892534767640042813432174801024766629156643/1347997333357531989733350754350981533681857221127028624055180512460800",
+          "exact_binary_input_value": "8042340715953659944630937397480377741450106366933919072915096325903492973301729367843/6070840288205403346623318458823496583257521372037936003911913780434075891266276556800",
+          "exact_decimal_inputs": "8279682397899/6250000000000"
+        }
+      },
+      "beta_g2": {
+        "1": {
+          "absolute_error_decimal_inputs": "23/3377699720527872000",
+          "binary64": "-0.8696458333333333",
+          "error_ulps_exact": "120301732162459278957462228303173/162259276829213363391578010288128",
+          "exact_binary_input_value": "-1270988809314664307640643140735944455676879437125/1461501637330902918203684832716283019655932542976",
+          "exact_decimal_inputs": "-41743/48000"
+        },
+        "2": {
+          "absolute_error_decimal_inputs": "6557597/10307921510400000000000",
+          "binary64": "5.277621677174167",
+          "error_ulps_exact": "8991486415239613090929515100462547077448472216918105623853058376203/26959946667150639794667015087019630673637144422540572481103610249216",
+          "exact_binary_input_value": "160197991518475521056615327183774877189458579775931028740533716682617576232403713525/30354201441027016733116592294117482916287606860189680019559568902170379456331382784",
+          "exact_decimal_inputs": "6333146012609/1200000000000"
+        }
+      },
+      "beta_g3": {
+        "1": {
+          "absolute_error_decimal_inputs": "1031/4398046511104000000",
+          "binary64": "-12.710936",
+          "error_ulps_exact": "97487645148866996051243547346709/162259276829213363391578010288128",
+          "exact_binary_input_value": "-1161065861000519787394154150282344315112050800875/91343852333181432387730302044767688728495783936",
+          "exact_decimal_inputs": "-1588867/125000"
+        },
+        "2": {
+          "absolute_error_decimal_inputs": "114542569/17179869184000000000000",
+          "binary64": "-69.538520180016",
+          "error_ulps_exact": "854668236042227418635514486703560905491822271769621226562504284043/13479973333575319897333507543509815336818572211270286240551805124608",
+          "exact_binary_input_value": "-65962070295472741266109277394631774074741189974081961502880308150113754761639569525/948568795032094272909893509191171341133987714380927500611236528192824358010355712",
+          "exact_decimal_inputs": "-4346157511251/62500000000"
+        }
+      }
+    },
+    "one_loop_b": [
+      "41/10",
+      "-19/6",
+      "-7"
+    ],
+    "scope": "archived generated gauge functions, not fresh generation; coefficients exclude the loop denominators"
+  },
+  "sympy": "1.14.0",
+  "tree_reference": {
+    "GF_GeV^-2": "2915947/250000000000",
+    "quoted_standard_uncertainty": "3/500000000000",
+    "scope": "tree-level matching and exact rational bracketing; the \u00b11 sigma input interval is not a deterministic confidence bound",
+    "v_central_exact_input_GeV": [
+      "246.219640239262063459",
+      "246.219640239262063460"
+    ],
+    "v_conditional_GF_plus_minus_one_sigma_GeV": [
+      "246.219576910038681116",
+      "246.219703568534311852"
+    ]
+  }
+}

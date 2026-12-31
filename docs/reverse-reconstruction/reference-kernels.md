@@ -2,24 +2,24 @@
 
 ## Definitions and assumptions
 
-Use real Minkowski coordinates with metric η = diag(−1,1,1,1), natural units c = ℏ = 1, covector k and Fourier derivative ∂ → ik. These are reference conventions, not outputs of TFT. Assume a flat source-free background with zero effective cosmological constant for the graviton calculation, linear Maxwell theory, the two-derivative Einstein–Hilbert action with positive reduced Planck mass M, and a free relativistic scalar and Dirac principal operator. Interacting Yang–Mills reduces to the Maxwell principal symbol per generator about a trivial connection; this does not establish non-Abelian interactions or physical colored asymptotic states. Lower-order mass, background curvature, gauge-fixing, interaction and quantum corrections are excluded from the principal-symbol analysis. A common physical metric at the reference level is an input from the respective established continuum frameworks.
+Use real Minkowski coordinates with metric $\eta=\operatorname{diag}(-1,1,1,1)$, natural units $c=\hbar=1$, covector k and Fourier derivative $\partial\to ik$. These are reference conventions, not outputs of TFT. Assume a flat source-free background with zero effective cosmological constant for the graviton calculation, linear Maxwell theory, the two-derivative Einstein–Hilbert action with positive reduced Planck mass M, and a free relativistic scalar and Dirac principal operator. Interacting Yang–Mills reduces to the Maxwell principal symbol per generator about a trivial connection; this does not establish non-Abelian interactions or physical colored asymptotic states. Lower-order mass, background curvature, gauge-fixing, interaction and quantum corrections are excluded from the principal-symbol analysis. A common physical metric at the reference level is an input from the respective established continuum frameworks.
 
-Let q = kᵀηk, a be a covariant vector, h a covariant symmetric tensor, u = hηk and τ = tr(ηh). Indices on solutions, sources and contractions are raised with η. The following numbered results are in a new branch-local namespace, not replacements for existing canonical equations.
+Let $q=k^T\eta k$, a be a covariant vector, h a covariant symmetric tensor, $u=h\eta k$ and $\tau=\operatorname{tr}(\eta h)$. Indices on solutions, sources and contractions are raised with η. The following numbered results are in a new branch-local namespace, not replacements for existing canonical equations.
 
 ### REV.01 — Maxwell variation and Ward identity
 
-Starting with the action −FμνF^μν/4, the quadratic Fourier symbol (suppressing complex conjugate pairing at −k) is represented by L = −(k aᵀ − a kᵀ)²_contracted/4. Expand the contraction to obtain −(q aᵀηa − (kᵀηa)²)/2. Vary a and remove the invertible −η factor to obtain
+Starting with the action $-F_{\mu\nu}F^{\mu\nu}/4$, the quadratic Fourier symbol (suppressing complex conjugate pairing at −k) is represented by L = −(k aᵀ − a kᵀ)²_contracted/4. Expand the contraction to obtain −(q aᵀηa − (kᵀηa)²)/2. Vary a and remove the invertible −η factor to obtain
 
 ```math
 P_1(k)a=q a-k(k^T\eta a).
 \tag{REV.01}
 ```
 
-Both P₁(k)k = 0 and kᵀηP₁(k)a = 0 follow by cancellation using q. Thus gauge directions are annihilated and the source must satisfy its Ward constraint. This derivation applies to the specified Maxwell action, not arbitrary gauge-compatible actions.
+Both $P_1(k)k=0$ and $k^T\eta P_1(k)a=0$ follow by cancellation using q. Thus gauge directions are annihilated and the source must satisfy its Ward constraint. This derivation applies to the specified Maxwell action, not arbitrary gauge-compatible actions.
 
 ### REV.02 — Linearized Einstein variation and Ward identity
 
-Vary the Levi-Civita connection of η+h: δΓ^ρ_μν = η^ρσ(∂μ hσν+∂ν hσμ−∂σ hμν)/2. In a flat background δRμν = ∂ρδΓ^ρ_μν−∂νδΓ^ρ_μρ; subtract ημνδR/2. Twice the linearized Einstein tensor in Fourier convention has the symbol
+Vary the Levi-Civita connection of η+h: $\delta\Gamma^\rho_{\mu\nu}=\tfrac12\eta^{\rho\sigma}(\partial_\mu h_{\sigma\nu}+\partial_\nu h_{\sigma\mu}-\partial_\sigma h_{\mu\nu})$. In a flat background $\delta R_{\mu\nu}=\partial_\rho\delta\Gamma^\rho_{\mu\nu}-\partial_\nu\delta\Gamma^\rho_{\mu\rho}$; subtract $\eta_{\mu\nu}\delta R/2$. Twice the linearized Einstein tensor in Fourier convention has the symbol
 
 ```math
 P_2(k)h=q h-ku^T-uk^T+kk^T\tau
@@ -55,7 +55,7 @@ The remaining equations are multiples of those already listed: P₀₃=−tz(D+F
 
 ### REV.06 — Scalar and Dirac principal symbols
 
-Vary the scalar action −(∂φ)²/2−m²φ²/2 to obtain the Klein–Gordon operator, whose principal characteristic condition is q=0; its massive finite-frequency dispersion is not the massless cone. For a Dirac principal operator D(k)=Γ^μkμ with {Γ^μ,Γ^ν}=2η^μν1, symmetrizing gives D(k)²=q1. For q≠0 D is invertible. On a nonzero null k choose l with k·l≠0. Since D(k)²=0, im D(k)⊆ker D(k). For v in the kernel, D(k)D(l)v=2(k·l)v, proving the reverse inclusion. In four complex Dirac dimensions rank and nullity therefore equal two. This is a principal-symbol result; it does not identify chiral matter representations, mass or couplings. For finite masses compare the full Dirac pole, not merely this characteristic identity.
+Vary the scalar action −(∂φ)²/2−m²φ²/2 to obtain the Klein–Gordon operator, whose principal characteristic condition is q=0; its massive finite-frequency dispersion is not the massless cone. For a Dirac principal operator $D(k)=\Gamma^\mu k_\mu$ with $\{\Gamma^\mu,\Gamma^\nu\}=2\eta^{\mu\nu}\mathbf1$, symmetrizing gives $D(k)^2=q\mathbf{1}$. For q≠0 D is invertible. On a nonzero null k choose l with k·l≠0. Since D(k)²=0, im D(k)⊆ker D(k). For v in the kernel, D(k)D(l)v=2(k·l)v, proving the reverse inclusion. In four complex Dirac dimensions rank and nullity therefore equal two. This is a principal-symbol result; it does not identify chiral matter representations, mass or couplings. For finite masses compare the full Dirac pole, not merely this characteristic identity.
 
 ### REV.07 — Physical inertia and residue
 
@@ -66,7 +66,7 @@ I^{-1/2}C^{ij}I^{-1/2}=c_*^2g^{ij}\mathbf1 .
 \tag{REV.07}
 ```
 
-For a canonically conjugate source and a free quadratic bosonic propagator [I((ω+i0)²−|k|²)]^{-1}, the residue in the variable ω² is I^{-1}; at a positive simple ω pole it is I^{-1}/(2|k|). These are different normalizations. A microscopic response must carry its own source overlaps; field normalization alone cannot be inferred from pole positions. Fermionic first-order time derivatives cannot be assigned the bosonic inertia formula without a separately justified reduction.
+For a canonically conjugate source and a free quadratic bosonic propagator $[I((\omega+i0)^2-|\mathbf{k}|^2)]^{-1}$, the residue in the variable ω² is $I^{-1}$; at a positive simple ω pole it is $I^{-1}/(2|\mathbf{k}|)$. These are different normalizations. A microscopic response must carry its own source overlaps; field normalization alone cannot be inferred from pole positions. Fermionic first-order time derivatives cannot be assigned the bosonic inertia formula without a separately justified reduction.
 
 ### REV.08 — Nonselection counterexample
 
@@ -82,14 +82,14 @@ For a fixed Hermitian bosonic probe, stationary ground state and the connected r
 \tag{REV.09a}
 ```
 
-Then S₀=∫(2/ω)dμ and S₁=∫(2/ω³)dμ. The gap gives S₁≤S₀/Δ², and dominated convergence gives χ_E(x)=S₀−xS₁+O(x²) for x near zero (the next integral is bounded by S₀/Δ⁴). If S₀>0, inversion gives
+Then $S_0=\int(2/\omega)\,d\mu$ and $S_1=\int(2/\omega^3)\,d\mu$. The gap gives S₁≤S₀/Δ², and dominated convergence gives $\chi_E(x)=S_0-xS_1+O(x^2)$ for x near zero (the next integral is bounded by S₀/Δ⁴). If S₀>0, inversion gives
 
 ```math
 \chi_E(x)^{-1}=S_0^{-1}+x\frac{S_1}{S_0^2}+O(x^2).
 \tag{REV.09b}
 ```
 
-The inverse slope is strictly positive when S₁>0. For matrix-valued response, assuming nonzero finite-dimensional physical source space, S₀ positive definite and finite moments, the inverse slope is S₀⁻¹S₁S₀⁻¹ by differentiating the inverse; this is positive semidefinite and positive definite if S₁ is. Consequently a microscopic connected spectral response offers a well-defined candidate inverse kernel. Different contact terms, projection and source conventions may change its coefficients. A finite gapped response Taylor expansion is not the expansion of a gapless continuum pole; the order of limits and uniform bounds must be proved, and massless poles require separate extraction. This is a conditional bridge, not a microscopic determination of I or C.
+The inverse slope is strictly positive when S₁>0. For matrix-valued response, assuming nonzero finite-dimensional physical source space, S₀ positive definite and finite moments, the inverse slope is $S_0^{-1}S_1S_0^{-1}$ by differentiating the inverse; this is positive semidefinite and positive definite if S₁ is. Consequently a microscopic connected spectral response offers a well-defined candidate inverse kernel. Different contact terms, projection and source conventions may change its coefficients. A finite gapped response Taylor expansion is not the expansion of a gapless continuum pole; the order of limits and uniform bounds must be proved, and massless poles require separate extraction. This is a conditional bridge, not a microscopic determination of I or C.
 
 ## Earliest common interface
 

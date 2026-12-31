@@ -2,7 +2,11 @@
 
 December 2026. Research checkpoints, not a completed theory of fundamental physics.
 
-## Current checkpoints — TFT-REV-003 and TFT-REV-004
+## Current checkpoint — Phase I functional and geometric extension (REV.41–49)
+
+[New functional and geometric derivations](phase1-functional-geometry.md) extend the reference framework using actual Fréchet derivatives, integrated action variation, local gauge curvature and Koszul/first Bianchi identities, and the smooth-manifold shift bracket. The [closure register](phase1-closure-register.md) keeps unfinished continuum obligations explicit. The new numerical certificates replay the supplied PyR@TE archive's gauge functions against exact rationals and verify a conditional tree-level scale enclosure; full fresh RGE generation is blocked by a missing dependency. The additional user-provided h5py archive is preserved; its local offline build failed at the missing Cython dependency, as recorded in the generation log. The 23 new Lean theorem reports and 38 checks passed locally; CI replay is configured, not yet asserted green. The cumulative [31-page LaTeX PDF](../../manuscripts/reverse-reconstruction/TFT_REV_001_049_Working_Proofs.pdf) and [editable source](../../manuscripts/reverse-reconstruction/TFT_REV_001_049_Working_Proofs.tex) preserve REV.01–49. Cumulative totals: 49 numbered results, 177 computational checks and 87 kernel-verified declarations. Phase I remains open.
+
+## Prior checkpoints — TFT-REV-003 and TFT-REV-004
 
 PR 33 was merged at `2acf7892af420d17e4333789d0169faaee8ba897`. The continuation branch preserves that baseline, adding [electroweak breaking, mass matrices and flavor](electroweak-flavor.md) (REV.21–30) and [nonlinear Einstein variation, boundaries and constraints](nonlinear-gravity.md) (REV.31–40). The tree-level SM reference fixes conditional mass and vertex relations but not the independent physical couplings, Higgs potential or flavor parameters. The classical vacuum ADM bracket has metric-dependent structure functions; its analytical derivation is not represented as a machine formalization of continuum functional calculus.
 
