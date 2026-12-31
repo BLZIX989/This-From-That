@@ -1,0 +1,266 @@
+{
+  "Hubbard": {
+    "Hubbard_compact_dimension": 96,
+    "Hubbard_gauge_intersection_dimension": 24,
+    "leakage_rank": 2208,
+    "one_body_complex_dimension": 2304,
+    "pair_space_dimension": 24,
+    "two_fermion_dimension": 1128
+  },
+  "checkpoint": "TFT-GAUGE-001",
+  "collective": {
+    "coaxial_figure_eight": {
+      "edges": 6,
+      "nontrivial_nullity": 1,
+      "rank_mod_101": 119,
+      "rational_rank": 119,
+      "traceless_variables": 120,
+      "vertices": 5
+    },
+    "flat_edge": {
+      "edges": 1,
+      "nontrivial_nullity": 3,
+      "rank_mod_101": 45,
+      "rational_rank": 45,
+      "traceless_variables": 48,
+      "vertices": 2
+    },
+    "flat_triangle": {
+      "edges": 3,
+      "nontrivial_nullity": 3,
+      "rank_mod_101": 69,
+      "rational_rank": 69,
+      "traceless_variables": 72,
+      "vertices": 3
+    },
+    "one_halfturn_triangle": {
+      "edges": 3,
+      "nontrivial_nullity": 1,
+      "rank_mod_101": 71,
+      "rational_rank": 71,
+      "traceless_variables": 72,
+      "vertices": 3
+    },
+    "orthogonal_figure_eight": {
+      "edges": 6,
+      "nontrivial_nullity": 0,
+      "rank_mod_101": 120,
+      "rational_rank": 120,
+      "traceless_variables": 120,
+      "vertices": 5
+    }
+  },
+  "geometry": {
+    "SO3_holonomy_centralizer_candidate_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "SO3_holonomy_centralizer_order": 4,
+    "SO3_holonomy_group_order": 4,
+    "SU2_holonomy_group_order": 8,
+    "archived_BRIDGE_008_exact_reproduced": true,
+    "base_SO3_holonomy_order": 24,
+    "base_SU2_holonomy_order": 48,
+    "base_distinct_fundamental_flag_labels": 24,
+    "base_fundamental_loops_checked": 601,
+    "collective_spin_product_nontrivial_connected_dimension": 0,
+    "connection_laplacian_rank": 10800,
+    "distance_histogram": {
+      "0": 1,
+      "1": 4,
+      "2": 12,
+      "3": 36,
+      "4": 108,
+      "5": 215,
+      "6": 364,
+      "7": 460,
+      "8": 466,
+      "9": 458,
+      "10": 426,
+      "11": 384,
+      "12": 312,
+      "13": 216,
+      "14": 108,
+      "15": 27,
+      "16": 3
+    },
+    "eliminated_halfturns": {},
+    "fundamental_loop_rotation_class_counts": {
+      "0": 1446,
+      "1": 715,
+      "2": 685,
+      "3": 755
+    },
+    "fundamental_loops_checked": 3601,
+    "geometry": {
+      "cross_Zphi": [
+        [
+          78176338,
+          126491972
+        ],
+        [
+          -126491972,
+          -204668310
+        ],
+        [
+          204668310,
+          331160282
+        ]
+      ],
+      "cycles_tested": 5,
+      "dot_Zphi": [
+        0,
+        0
+      ],
+      "exact_assertions": 10813,
+      "geometry_rows": [
+        {
+          "N": 600,
+          "bipartition": [
+            1800,
+            1800
+          ],
+          "edges": 7200,
+          "lift_nodes": 3600
+        }
+      ],
+      "root": 0,
+      "witnesses": [
+        {
+          "length": 10,
+          "lift_walk": [
+            0,
+            6,
+            18,
+            12,
+            25,
+            1,
+            45,
+            213,
+            121,
+            900,
+            0
+          ],
+          "quaternion_Zphi": [
+            [
+              0,
+              0
+            ],
+            [
+              -4181,
+              -6765
+            ],
+            [
+              -6765,
+              -10946
+            ],
+            [
+              -2584,
+              -4181
+            ]
+          ]
+        },
+        {
+          "length": 10,
+          "lift_walk": [
+            0,
+            6,
+            870,
+            843,
+            902,
+            2,
+            26,
+            62,
+            50,
+            44,
+            0
+          ],
+          "quaternion_Zphi": [
+            [
+              0,
+              0
+            ],
+            [
+              6765,
+              10946
+            ],
+            [
+              -2584,
+              -4181
+            ],
+            [
+              -4181,
+              -6765
+            ]
+          ]
+        }
+      ]
+    },
+    "joint_flag_spin_cycle_counts": [
+      [
+        1446,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        715,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        755
+      ],
+      [
+        0,
+        0,
+        685,
+        0
+      ]
+    ],
+    "joint_flag_spin_image": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "joint_flag_spin_image_order": 4,
+    "lower_bound_lambda_min": "1/99796",
+    "max_distance": 16,
+    "max_witness_edge_multiplicity": 2,
+    "microscopic_connected_symmetry_dimension": 1,
+    "normalized_spinor_commutator_trace": -1,
+    "spin2_normalized_commutator_squared_ratio_over_J_squared_lower_bound": "1/24949",
+    "sum_distances": 31898
+  },
+  "seed": {
+    "S4_matrices": 24,
+    "cocycle_triples": 64,
+    "continuous_closure_dimensions": [
+      3,
+      8
+    ],
+    "group_products": 576,
+    "left_S4_commutant_dimension": 96,
+    "left_V4_commutant_dimension": 576,
+    "twisted_complex_dimension": 4
+  }
+}

@@ -1,3 +1,5 @@
+> **Post-merge reconciliation:** Both original checkpoints are preserved below. The first uses G2.001–016 ([register](equation-register.csv), [normalized replay](../../computational/gauge-002-normalized/README.md)); the second uses GAU2.001–012 ([register](transfer-equation-register.csv), [transfer replay](../../computational/gauge-002/README.md)). Their source files were separated after overlapping merges concatenated the executable certificates. Historic statuses in each text are as of its checkpoint.
+
 # TFT-GAUGE-002 — Fourth-order neutral multiplicity transfer and pair-cover selection
 
 2026-12-30. Extends merged GAUGE-001 (GAU.026–029, PR #21) without changing FM.18, FM.34–35, CAL.524, MS.09, or GRSM statuses. New identifiers G2.001–016. Companion GAH register reconciles the independent joint holonomy work originally proposed in PR #22. Exact finite symbolic coefficient and geometric tests, no Lean proof or physical identification.
@@ -104,7 +106,10 @@ The immediate next calculation is the full fourth-order kernel projected onto ac
 
 GUT-GCI-001: advances microscopic conditional selection and transport; no physical calibration, higher milestone or verified SM prediction. V1–V2 analytic, V4 exact execution; no new Lean V3. No GRSM status change. Original canonical equations preserved.
 
-Reproduce from repository root: python computational/gauge-002/certificate.py --check computational/gauge-002/results.json (Python 3.11, SymPy 1.14.0). The small-sector calculations use exact rational and symbolic operations, not full 600-cell Fock diagonalization. Pair-cover calculation uses archived exact projectivities.
+Reproduce from repository root: python computational/gauge-002-normalized/certificate.py --check computational/gauge-002-normalized/results.json (Python 3.11, SymPy 1.14.0). The small-sector calculations use exact rational and symbolic operations, not full 600-cell Fock diagonalization. Pair-cover calculation uses archived exact projectivities.
+
+---
+
 # TFT-GAUGE-002 — Fourth-order collective transfer and the fixed-sector obstruction
 
 Research checkpoint, December 30, 2026. Baseline: the merged TFT-GAUGE-001 collective-symmetry checkpoint, main commit `ea6b172e5e3fdb71cea39b50af9c20340eba4241`. The [GAUGE-001 paired matrix units](../gauge-001/README.md), FM.05–19, FM.34–35 and MS.09 remain unchanged. The additional supplied projectivity/holonomy report (SHA-256 `7b5ef03ba613a240ba4b7abcf8f30846ab3b0c6d26f74ef422b9a3019665c749`) corresponds to separate open PR #22 at the time of this checkpoint; it is comparative evidence, not merged or superseded here. Its provisional GAU labels conflict with the merged GAU.001–029 namespace. We use new local identifiers GAU2.001–012 and do not equate the two numbering schemes. No new interaction, spin frame rule, particle representation or fitted parameter enters this calculation.

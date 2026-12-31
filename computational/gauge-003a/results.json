@@ -1,0 +1,1409 @@
+{
+  "arithmetic": "integer walks, exact rational recurrence, polynomial CRT, rational real-root isolation",
+  "checkpoint": "TFT-GAUGE-003A",
+  "components": [
+    {
+      "holonomy_order": 2,
+      "kinetic_ground_modes": 2,
+      "nodes": 1800,
+      "return_walk_counts_0_to_10": [
+        1,
+        0,
+        4,
+        0,
+        28,
+        4,
+        232,
+        84,
+        2092,
+        1320,
+        20116
+      ],
+      "root_pair": [
+        0,
+        1
+      ],
+      "scalar_distinct_eigenvalues": 64,
+      "vertex_transitive": true
+    },
+    {
+      "holonomy_order": 2,
+      "kinetic_ground_modes": 2,
+      "nodes": 1800,
+      "return_walk_counts_0_to_10": [
+        1,
+        0,
+        4,
+        0,
+        28,
+        4,
+        232,
+        84,
+        2092,
+        1320,
+        20116
+      ],
+      "root_pair": [
+        0,
+        2
+      ],
+      "scalar_distinct_eigenvalues": 64,
+      "vertex_transitive": true
+    },
+    {
+      "holonomy_order": 1,
+      "kinetic_ground_modes": 3,
+      "nodes": 3600,
+      "return_walk_counts_0_to_10": [
+        1,
+        0,
+        4,
+        0,
+        28,
+        0,
+        232,
+        0,
+        2092,
+        0,
+        20116
+      ],
+      "root_pair": [
+        0,
+        3
+      ],
+      "scalar_distinct_eigenvalues": 83,
+      "vertex_transitive": true
+    },
+    {
+      "holonomy_order": 2,
+      "kinetic_ground_modes": 2,
+      "nodes": 1800,
+      "return_walk_counts_0_to_10": [
+        1,
+        0,
+        4,
+        0,
+        28,
+        4,
+        232,
+        84,
+        2092,
+        1320,
+        20116
+      ],
+      "root_pair": [
+        0,
+        5
+      ],
+      "scalar_distinct_eigenvalues": 64,
+      "vertex_transitive": true
+    }
+  ],
+  "full_charpoly_factors": [
+    {
+      "monic_coefficients": [
+        1,
+        -4
+      ],
+      "multiplicity_per_root": 9
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2
+      ],
+      "multiplicity_per_root": 198
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1
+      ],
+      "multiplicity_per_root": 888
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0
+      ],
+      "multiplicity_per_root": 270
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1
+      ],
+      "multiplicity_per_root": 792
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2
+      ],
+      "multiplicity_per_root": 222
+    },
+    {
+      "monic_coefficients": [
+        1,
+        4
+      ],
+      "multiplicity_per_root": 6
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -5,
+        5
+      ],
+      "multiplicity_per_root": 81
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -3,
+        -1
+      ],
+      "multiplicity_per_root": 144
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -3,
+        1
+      ],
+      "multiplicity_per_root": 540
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2,
+        -4
+      ],
+      "multiplicity_per_root": 135
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2,
+        -2
+      ],
+      "multiplicity_per_root": 375
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2,
+        -1
+      ],
+      "multiplicity_per_root": 288
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -11
+      ],
+      "multiplicity_per_root": 36
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -5
+      ],
+      "multiplicity_per_root": 96
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -1
+      ],
+      "multiplicity_per_root": 216
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -6
+      ],
+      "multiplicity_per_root": 270
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -5
+      ],
+      "multiplicity_per_root": 360
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -2
+      ],
+      "multiplicity_per_root": 900
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -11
+      ],
+      "multiplicity_per_root": 24
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -5
+      ],
+      "multiplicity_per_root": 144
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -1
+      ],
+      "multiplicity_per_root": 144
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2,
+        -4
+      ],
+      "multiplicity_per_root": 135
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2,
+        -2
+      ],
+      "multiplicity_per_root": 375
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2,
+        -1
+      ],
+      "multiplicity_per_root": 432
+    },
+    {
+      "monic_coefficients": [
+        1,
+        3,
+        -1
+      ],
+      "multiplicity_per_root": 96
+    },
+    {
+      "monic_coefficients": [
+        1,
+        3,
+        1
+      ],
+      "multiplicity_per_root": 630
+    },
+    {
+      "monic_coefficients": [
+        1,
+        5,
+        5
+      ],
+      "multiplicity_per_root": 54
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -4,
+        2,
+        2
+      ],
+      "multiplicity_per_root": 540
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -7,
+        4
+      ],
+      "multiplicity_per_root": 225
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -7,
+        8
+      ],
+      "multiplicity_per_root": 324
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -7,
+        -8
+      ],
+      "multiplicity_per_root": 216
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -7,
+        -4
+      ],
+      "multiplicity_per_root": 150
+    },
+    {
+      "monic_coefficients": [
+        1,
+        4,
+        2,
+        -2
+      ],
+      "multiplicity_per_root": 540
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -11,
+        0,
+        13
+      ],
+      "multiplicity_per_root": 600
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -11,
+        0,
+        19
+      ],
+      "multiplicity_per_root": 240
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -9,
+        0,
+        13
+      ],
+      "multiplicity_per_root": 720
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -6,
+        0,
+        4
+      ],
+      "multiplicity_per_root": 360
+    }
+  ],
+  "full_distinct_eigenvalues": 83,
+  "kinetic": {
+    "gap_over_a4_Gamma": "(7-3*sqrt(5))/2",
+    "ground_energy_over_a4_Gamma": "-4",
+    "ground_modes": 9,
+    "next_level_multiplicity": 36,
+    "selection_gap": "0",
+    "signed_sector_gap_over_a4_Gamma": "3-sqrt(5)"
+  },
+  "matrix_dimension": 27000,
+  "microscopic_embedding": {
+    "embedded_Gram": "identity on fixed coherent highest-weight basis",
+    "normalized_H2_leakage_lower_bound_over_J_ex": "1/100",
+    "rank": 27000,
+    "scope": "one chosen spin quantization axis at each orbit; embedding not invariant under transported exchange",
+    "spin_witness_lengths": [
+      10,
+      10
+    ],
+    "uniform_max_squared_edge_axis_defect_lower_bound": "1/50"
+  },
+  "nonzero_entries": 108000,
+  "ordinary_1800_charpoly_factors": [
+    {
+      "monic_coefficients": [
+        1,
+        -4
+      ],
+      "multiplicity_per_root": 1
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2
+      ],
+      "multiplicity_per_root": 10
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1
+      ],
+      "multiplicity_per_root": 72
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0
+      ],
+      "multiplicity_per_root": 18
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1
+      ],
+      "multiplicity_per_root": 40
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2
+      ],
+      "multiplicity_per_root": 18
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -5,
+        5
+      ],
+      "multiplicity_per_root": 9
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -3,
+        -1
+      ],
+      "multiplicity_per_root": 16
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -3,
+        1
+      ],
+      "multiplicity_per_root": 24
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2,
+        -4
+      ],
+      "multiplicity_per_root": 9
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2,
+        -2
+      ],
+      "multiplicity_per_root": 25
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -11
+      ],
+      "multiplicity_per_root": 4
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -1
+      ],
+      "multiplicity_per_root": 24
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -6
+      ],
+      "multiplicity_per_root": 18
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -5
+      ],
+      "multiplicity_per_root": 24
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -2
+      ],
+      "multiplicity_per_root": 60
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -5
+      ],
+      "multiplicity_per_root": 16
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2,
+        -4
+      ],
+      "multiplicity_per_root": 9
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2,
+        -2
+      ],
+      "multiplicity_per_root": 25
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2,
+        -1
+      ],
+      "multiplicity_per_root": 48
+    },
+    {
+      "monic_coefficients": [
+        1,
+        3,
+        1
+      ],
+      "multiplicity_per_root": 54
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -4,
+        2,
+        2
+      ],
+      "multiplicity_per_root": 36
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -7,
+        4
+      ],
+      "multiplicity_per_root": 25
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -7,
+        8
+      ],
+      "multiplicity_per_root": 36
+    },
+    {
+      "monic_coefficients": [
+        1,
+        4,
+        2,
+        -2
+      ],
+      "multiplicity_per_root": 36
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -11,
+        0,
+        13
+      ],
+      "multiplicity_per_root": 40
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -11,
+        0,
+        19
+      ],
+      "multiplicity_per_root": 16
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -9,
+        0,
+        13
+      ],
+      "multiplicity_per_root": 48
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -6,
+        0,
+        4
+      ],
+      "multiplicity_per_root": 24
+    }
+  ],
+  "ordinary_3600_charpoly_factors": [
+    {
+      "monic_coefficients": [
+        1,
+        -4
+      ],
+      "multiplicity_per_root": 1
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2
+      ],
+      "multiplicity_per_root": 28
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1
+      ],
+      "multiplicity_per_root": 112
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0
+      ],
+      "multiplicity_per_root": 36
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1
+      ],
+      "multiplicity_per_root": 112
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2
+      ],
+      "multiplicity_per_root": 28
+    },
+    {
+      "monic_coefficients": [
+        1,
+        4
+      ],
+      "multiplicity_per_root": 1
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -5,
+        5
+      ],
+      "multiplicity_per_root": 9
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -3,
+        -1
+      ],
+      "multiplicity_per_root": 16
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -3,
+        1
+      ],
+      "multiplicity_per_root": 78
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2,
+        -4
+      ],
+      "multiplicity_per_root": 18
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2,
+        -2
+      ],
+      "multiplicity_per_root": 50
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -2,
+        -1
+      ],
+      "multiplicity_per_root": 48
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -11
+      ],
+      "multiplicity_per_root": 4
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -5
+      ],
+      "multiplicity_per_root": 16
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -1
+      ],
+      "multiplicity_per_root": 24
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -6
+      ],
+      "multiplicity_per_root": 36
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -5
+      ],
+      "multiplicity_per_root": 48
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -2
+      ],
+      "multiplicity_per_root": 120
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -11
+      ],
+      "multiplicity_per_root": 4
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -5
+      ],
+      "multiplicity_per_root": 16
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -1
+      ],
+      "multiplicity_per_root": 24
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2,
+        -4
+      ],
+      "multiplicity_per_root": 18
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2,
+        -2
+      ],
+      "multiplicity_per_root": 50
+    },
+    {
+      "monic_coefficients": [
+        1,
+        2,
+        -1
+      ],
+      "multiplicity_per_root": 48
+    },
+    {
+      "monic_coefficients": [
+        1,
+        3,
+        -1
+      ],
+      "multiplicity_per_root": 16
+    },
+    {
+      "monic_coefficients": [
+        1,
+        3,
+        1
+      ],
+      "multiplicity_per_root": 78
+    },
+    {
+      "monic_coefficients": [
+        1,
+        5,
+        5
+      ],
+      "multiplicity_per_root": 9
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -4,
+        2,
+        2
+      ],
+      "multiplicity_per_root": 72
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -7,
+        4
+      ],
+      "multiplicity_per_root": 25
+    },
+    {
+      "monic_coefficients": [
+        1,
+        -1,
+        -7,
+        8
+      ],
+      "multiplicity_per_root": 36
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -7,
+        -8
+      ],
+      "multiplicity_per_root": 36
+    },
+    {
+      "monic_coefficients": [
+        1,
+        1,
+        -7,
+        -4
+      ],
+      "multiplicity_per_root": 25
+    },
+    {
+      "monic_coefficients": [
+        1,
+        4,
+        2,
+        -2
+      ],
+      "multiplicity_per_root": 72
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -11,
+        0,
+        13
+      ],
+      "multiplicity_per_root": 80
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -11,
+        0,
+        19
+      ],
+      "multiplicity_per_root": 32
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -9,
+        0,
+        13
+      ],
+      "multiplicity_per_root": 96
+    },
+    {
+      "monic_coefficients": [
+        1,
+        0,
+        -6,
+        0,
+        4
+      ],
+      "multiplicity_per_root": 48
+    }
+  ],
+  "pair_vertices": 9000,
+  "spectrum_intervals": [
+    {
+      "lower": "-4",
+      "multiplicity": 6,
+      "upper": "-4"
+    },
+    {
+      "lower": "-2798475/726103",
+      "multiplicity": 24,
+      "upper": "-10785608/2798475"
+    },
+    {
+      "lower": "-3010349/832040",
+      "multiplicity": 54,
+      "upper": "-4870847/1346269"
+    },
+    {
+      "lower": "-6640564/2010601",
+      "multiplicity": 96,
+      "upper": "-5097243/1543321"
+    },
+    {
+      "lower": "-7049156/2178309",
+      "multiplicity": 135,
+      "upper": "-5702887/1762289"
+    },
+    {
+      "lower": "-2452157/773530",
+      "multiplicity": 540,
+      "upper": "-10083167/3180723"
+    },
+    {
+      "lower": "-5139914/1654313",
+      "multiplicity": 600,
+      "upper": "-2304517/741723"
+    },
+    {
+      "lower": "-2569423/863502",
+      "multiplicity": 240,
+      "upper": "-3847005/1292857"
+    },
+    {
+      "lower": "-13290954/4543259",
+      "multiplicity": 150,
+      "upper": "-13083091/4472205"
+    },
+    {
+      "lower": "-2072372/726103",
+      "multiplicity": 36,
+      "upper": "-7987133/2798475"
+    },
+    {
+      "lower": "-3883449/1391275",
+      "multiplicity": 144,
+      "upper": "-3072926/1100899"
+    },
+    {
+      "lower": "-5757961/2107560",
+      "multiplicity": 375,
+      "upper": "-4215120/1542841"
+    },
+    {
+      "lower": "-3038956/1127045",
+      "multiplicity": 324,
+      "upper": "-2604435/965896"
+    },
+    {
+      "lower": "-7893502/2943251",
+      "multiplicity": 720,
+      "upper": "-8388071/3127661"
+    },
+    {
+      "lower": "-2178309/832040",
+      "multiplicity": 630,
+      "upper": "-3524578/1346269"
+    },
+    {
+      "lower": "-3051251/1211680",
+      "multiplicity": 216,
+      "upper": "-3353664/1331771"
+    },
+    {
+      "lower": "-4139631/1670990",
+      "multiplicity": 225,
+      "upper": "-3639679/1469181"
+    },
+    {
+      "lower": "-4656965/1901198",
+      "multiplicity": 270,
+      "upper": "-2093258/854569"
+    },
+    {
+      "lower": "-3880899/1607521",
+      "multiplicity": 432,
+      "upper": "-2744210/1136689"
+    },
+    {
+      "lower": "-7406495/3236757",
+      "multiplicity": 360,
+      "upper": "-1016322/444149"
+    },
+    {
+      "lower": "-4870847/2178309",
+      "multiplicity": 360,
+      "upper": "-3940598/1762289"
+    },
+    {
+      "lower": "-2",
+      "multiplicity": 222,
+      "upper": "-2"
+    },
+    {
+      "lower": "-2492174/1391275",
+      "multiplicity": 96,
+      "upper": "-1972027/1100899"
+    },
+    {
+      "lower": "-1346269/832040",
+      "multiplicity": 144,
+      "upper": "-2178309/1346269"
+    },
+    {
+      "lower": "-5214219/3559465",
+      "multiplicity": 240,
+      "upper": "-434294/296469"
+    },
+    {
+      "lower": "-2273378/1607521",
+      "multiplicity": 900,
+      "upper": "-1607521/1136689"
+    },
+    {
+      "lower": "-1860498/1346269",
+      "multiplicity": 54,
+      "upper": "-1149851/832040"
+    },
+    {
+      "lower": "-3492163/2597558",
+      "multiplicity": 720,
+      "upper": "-2920183/2172105"
+    },
+    {
+      "lower": "-398072/303615",
+      "multiplicity": 540,
+      "upper": "-7625289/5815913"
+    },
+    {
+      "lower": "-2692538/2178309",
+      "multiplicity": 135,
+      "upper": "-2178309/1762289"
+    },
+    {
+      "lower": "-3332271/2828287",
+      "multiplicity": 216,
+      "upper": "-552758/469157"
+    },
+    {
+      "lower": "-1545509/1331797",
+      "multiplicity": 600,
+      "upper": "-997770/859799"
+    },
+    {
+      "lower": "-1",
+      "multiplicity": 792,
+      "upper": "-1"
+    },
+    {
+      "lower": "-444149/508161",
+      "multiplicity": 360,
+      "upper": "-2920322/3341207"
+    },
+    {
+      "lower": "-1542841/2107560",
+      "multiplicity": 375,
+      "upper": "-1129438/1542841"
+    },
+    {
+      "lower": "-514229/832040",
+      "multiplicity": 216,
+      "upper": "-832040/1346269"
+    },
+    {
+      "lower": "-1514092/2743271",
+      "multiplicity": 150,
+      "upper": "-1628029/2949705"
+    },
+    {
+      "lower": "-2308790/4798041",
+      "multiplicity": 540,
+      "upper": "-2334979/4852466"
+    },
+    {
+      "lower": "-665857/1607521",
+      "multiplicity": 288,
+      "upper": "-470832/1136689"
+    },
+    {
+      "lower": "-514229/1346269",
+      "multiplicity": 630,
+      "upper": "-317811/832040"
+    },
+    {
+      "lower": "-608761/2010601",
+      "multiplicity": 144,
+      "upper": "-467280/1543321"
+    },
+    {
+      "lower": "0",
+      "multiplicity": 270,
+      "upper": "0"
+    },
+    {
+      "lower": "467280/1543321",
+      "multiplicity": 96,
+      "upper": "608761/2010601"
+    },
+    {
+      "lower": "317811/832040",
+      "multiplicity": 540,
+      "upper": "514229/1346269"
+    },
+    {
+      "lower": "470832/1136689",
+      "multiplicity": 432,
+      "upper": "665857/1607521"
+    },
+    {
+      "lower": "2334979/4852466",
+      "multiplicity": 540,
+      "upper": "2308790/4798041"
+    },
+    {
+      "lower": "1628029/2949705",
+      "multiplicity": 225,
+      "upper": "1514092/2743271"
+    },
+    {
+      "lower": "832040/1346269",
+      "multiplicity": 144,
+      "upper": "514229/832040"
+    },
+    {
+      "lower": "1129438/1542841",
+      "multiplicity": 375,
+      "upper": "1542841/2107560"
+    },
+    {
+      "lower": "2920322/3341207",
+      "multiplicity": 360,
+      "upper": "444149/508161"
+    },
+    {
+      "lower": "1",
+      "multiplicity": 888,
+      "upper": "1"
+    },
+    {
+      "lower": "997770/859799",
+      "multiplicity": 600,
+      "upper": "1545509/1331797"
+    },
+    {
+      "lower": "552758/469157",
+      "multiplicity": 324,
+      "upper": "3332271/2828287"
+    },
+    {
+      "lower": "2178309/1762289",
+      "multiplicity": 135,
+      "upper": "2692538/2178309"
+    },
+    {
+      "lower": "7625289/5815913",
+      "multiplicity": 540,
+      "upper": "398072/303615"
+    },
+    {
+      "lower": "2920183/2172105",
+      "multiplicity": 720,
+      "upper": "3492163/2597558"
+    },
+    {
+      "lower": "1149851/832040",
+      "multiplicity": 81,
+      "upper": "1860498/1346269"
+    },
+    {
+      "lower": "1607521/1136689",
+      "multiplicity": 900,
+      "upper": "2273378/1607521"
+    },
+    {
+      "lower": "434294/296469",
+      "multiplicity": 240,
+      "upper": "5214219/3559465"
+    },
+    {
+      "lower": "2178309/1346269",
+      "multiplicity": 216,
+      "upper": "1346269/832040"
+    },
+    {
+      "lower": "1972027/1100899",
+      "multiplicity": 144,
+      "upper": "2492174/1391275"
+    },
+    {
+      "lower": "2",
+      "multiplicity": 198,
+      "upper": "2"
+    },
+    {
+      "lower": "3940598/1762289",
+      "multiplicity": 360,
+      "upper": "4870847/2178309"
+    },
+    {
+      "lower": "1016322/444149",
+      "multiplicity": 360,
+      "upper": "7406495/3236757"
+    },
+    {
+      "lower": "2744210/1136689",
+      "multiplicity": 288,
+      "upper": "3880899/1607521"
+    },
+    {
+      "lower": "2093258/854569",
+      "multiplicity": 270,
+      "upper": "4656965/1901198"
+    },
+    {
+      "lower": "3639679/1469181",
+      "multiplicity": 150,
+      "upper": "4139631/1670990"
+    },
+    {
+      "lower": "3353664/1331771",
+      "multiplicity": 324,
+      "upper": "3051251/1211680"
+    },
+    {
+      "lower": "3524578/1346269",
+      "multiplicity": 540,
+      "upper": "2178309/832040"
+    },
+    {
+      "lower": "8388071/3127661",
+      "multiplicity": 720,
+      "upper": "7893502/2943251"
+    },
+    {
+      "lower": "2604435/965896",
+      "multiplicity": 216,
+      "upper": "3038956/1127045"
+    },
+    {
+      "lower": "4215120/1542841",
+      "multiplicity": 375,
+      "upper": "5757961/2107560"
+    },
+    {
+      "lower": "3072926/1100899",
+      "multiplicity": 96,
+      "upper": "3883449/1391275"
+    },
+    {
+      "lower": "7987133/2798475",
+      "multiplicity": 24,
+      "upper": "2072372/726103"
+    },
+    {
+      "lower": "13083091/4472205",
+      "multiplicity": 225,
+      "upper": "13290954/4543259"
+    },
+    {
+      "lower": "3847005/1292857",
+      "multiplicity": 240,
+      "upper": "2569423/863502"
+    },
+    {
+      "lower": "2304517/741723",
+      "multiplicity": 600,
+      "upper": "5139914/1654313"
+    },
+    {
+      "lower": "10083167/3180723",
+      "multiplicity": 540,
+      "upper": "2452157/773530"
+    },
+    {
+      "lower": "5702887/1762289",
+      "multiplicity": 135,
+      "upper": "7049156/2178309"
+    },
+    {
+      "lower": "5097243/1543321",
+      "multiplicity": 144,
+      "upper": "6640564/2010601"
+    },
+    {
+      "lower": "4870847/1346269",
+      "multiplicity": 81,
+      "upper": "3010349/832040"
+    },
+    {
+      "lower": "10785608/2798475",
+      "multiplicity": 36,
+      "upper": "2798475/726103"
+    },
+    {
+      "lower": "4",
+      "multiplicity": 9,
+      "upper": "4"
+    }
+  ],
+  "verified_graph_automorphism_generators": 4
+}
