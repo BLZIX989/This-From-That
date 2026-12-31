@@ -72,7 +72,11 @@ theorem hamiltonian_path_deriv (a b : ℝ)
     unfold hamiltonian
     apply intervalIntegral.integral_congr
     intro x hx
-    rw [((hdq x hx).add ((hdh x hx).const_mul t)).deriv]
+    have hhx := ((hdq x hx).add ((hdh x hx).const_mul t)).deriv
+    change density (A x) (B x) (C x) (q x+t*h x)
+      (deriv (fun y => q y+t*h y) x) (p x+t*r x) =
+      density (A x) (B x) (C x) (q x+t*h x) (d x+t*k x) (p x+t*r x)
+    rw [hhx]
   rw [he]
   convert ((hasDerivAt_const (0 : ℝ) (hamiltonian a b A B C q d p)).add
     ((hasDerivAt_id (0 : ℝ)).mul_const (firstVariation a b A B C q d p h k r))).add
