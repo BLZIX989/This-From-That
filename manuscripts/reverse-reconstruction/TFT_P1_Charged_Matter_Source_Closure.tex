@@ -1,0 +1,130 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,hyperref}
+\setlength{\emergencystretch}{2em}
+\newcommand{\dd}{\mathrm d}
+\title{This From That\\Phase I: Chiral Spin Geometry and Coupled Matter Sources}
+\author{Keith Blaze --- working proof supplement}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This supplement joins the reconciled geometric results REV.50--58, P1-ADM, P1-YM, P1-CH and RTR-EW-001 at the classical charged matter source interface. It derives tensor-product bundle transport, chiral Yukawa invariance, gauge and stress Ward identities, and the charged-scalar contribution to the constrained ADM system. The full gravitational and fermionic symplectic reduction and unrestricted global graded brackets remain open.
+\end{abstract}
+
+\section{P1-CM.01: Spin and gauge bundle transport}
+Use signature $(-+++)$ and the P1-CH opposite Clifford sign $\{\gamma^a,\gamma^b\}=-2\eta^{ab}$. Let $M$ be a smooth oriented and time-oriented Lorentzian four-manifold with a chosen ordinary spin structure, which requires $w_2(TM)=0$; no global tetrad is assumed. Also choose a smooth principal internal gauge bundle $P_G$ with connection and a unitary representation $R$. These are reference inputs, not microscopic outputs. On trivializing overlaps take spin and gauge cocycles $s_{ij}$ and $u_{ij}$; define the associated matter bundle by gluing $(x,\psi_j)\mapsto (x,(S(s_{ij})\otimes R(u_{ij}))\psi_j)$. Since each family satisfies the cocycle condition, the tensor-product transition functions satisfy it too. This constructs the bundle from actual given cocycles. Existence of those principal bundles and global connection regularity is assumed, not deduced from a metric alone. Generalized spin-gauge lifts and global quotient choices remain separate.
+
+Each local tetrad satisfies $g_{\mu\nu}=\eta_{ab}e^a{}_\mu e^b{}_\nu$. The Levi-Civita postulate gives
+\[
+\omega_\mu{}^a{}_b=e^a{}_\rho(\partial_\mu e_b{}^\rho+\Gamma^\rho_{\mu\lambda}e_b{}^\lambda).
+\]
+Metric compatibility implies antisymmetry of the lowered frame indices. In the inherited Clifford convention $S^{ab}=-[\gamma^a,\gamma^b]/4$, so $\Omega_\mu=\omega_{\mu ab}S^{ab}/2$. Use the local combination
+\begin{equation}
+D_\mu=\partial_\mu+\Omega_\mu\otimes 1+1\otimes A_\mu^{(R)}.
+\tag{P1-CM.01a}
+\end{equation}
+If $U=S(s)\otimes R(u)$ is an overlap transformation, $C'_\mu=UC_\mu U^{-1}-(\partial_\mu U)U^{-1}$ for $C=\Omega\otimes1+1\otimes A$. Expanding $D'_\mu(U\psi)$ and using $U^{-1}U=1$ cancels the derivative of $U$, hence $D'\psi'=UD\psi$. The commutator therefore defines a bundle endomorphism-valued two-form. Expand it:
+\begin{equation}
+\boxed{[D_\mu,D_\nu]=\tfrac12 R_{\mu\nu ab}S^{ab}\otimes1
++1\otimes F_{\mu\nu}^{(R)}.}
+\tag{P1-CM.01b}
+\end{equation}
+The mixed commutators vanish because the two actions occupy distinct tensor factors, not because either curvature vanishes. The local Clifford principal symbol squares to $-g^{\mu\nu}k_\mu k_\nu\mathbf1$ with our gamma convention (multiplication by $i$ restores the positive sign). It identifies the same null cone without identifying representations. As in P1-CH, the two chirality projectors commute with the even spin transport and the internal action on each Weyl bundle. The certificate uses nonflat, noncommuting connections in both factors and a nonconstant invertible transition. It also demonstrates that a common cone does not imply a single connection.
+
+\section{P1-CM.02: Chiral multiplets and interaction action}
+Take the minimal SM left/right convention: $Q_L:(3,2)_{1/6}$, $u_R:(3,1)_{2/3}$, $d_R:(3,1)_{-1/3}$, $L_L:(1,2)_{-1/2}$, $e_R:(1,1)_{-1}$, $H:(1,2)_{1/2}$. Each fermion field is tensored with a three-dimensional flavor space with trivial gauge action. These are specified physical representation inputs. An optional $\nu_R:(1,1)_0$ is not part of the minimal matter content. Take the reference matter action
+\begin{align}
+S_m=\int e\bigg[&\sum_{\psi_R,\psi_L}\frac i2
+(\bar\psi\gamma^\mu D_\mu\psi-(D_\mu\bar\psi)\gamma^\mu\psi)\nonumber\\
+&-(D_\mu H)^\dagger D^\mu H-V(H^\dagger H)-\mathcal U_Y\bigg]\dd^4x.
+\tag{P1-CM.02a}
+\end{align}
+Each Weyl field is restricted to its own chiral bundle; the barred field is independent for variation. Here $e=\sqrt{-g}$ and
+\[
+\mathcal U_Y=\bar Q_LY_dHd_R+\bar Q_LY_u\widetilde H u_R+
+\bar L_LY_eHe_R+\mathrm{h.c.},\qquad \widetilde H=i\sigma_2 H^*.
+\]
+For the singlet extension one may add $\bar L_LY_\nu\widetilde H\nu_R+\mathrm{h.c.}$ and a gauge-invariant Majorana bilinear $\frac12\nu_R^T C M_R\nu_R+\mathrm{h.c.}$ with symmetric flavor matrix $M_R$. No values of the flavor matrices or gauge couplings are derived. Left and right are not identified. Under $SU(2)$, $\epsilon=i\sigma_2$ obeys $\epsilon U^*=U\epsilon$ (verify directly from $U=\left(\begin{smallmatrix}a&b\\-\bar b&\bar a\end{smallmatrix}\right)$); hence $\widetilde H$ has the same doublet action and opposite hypercharge. Color indices contract by the invariant pairing; flavor matrices commute with the gauge action. In units of $6Y$, the down, up, charged lepton and optional neutrino charge sums are respectively $-1+3-2$, $-1-3+4$, $3+3-6$ and $3-3+0$, all zero. For an intertwiner $H$ between right and left fibers, $\delta H=\lambda_L H-H\lambda_R$, expansion of
+\[
+\delta(\bar\psi_L H\psi_R)=
+-\bar\psi_L\lambda_LH\psi_R+
+\bar\psi_L(\lambda_LH-H\lambda_R)\psi_R+
+\bar\psi_LH\lambda_R\psi_R=0
+\]
+proves invariance with the ordered odd factors retained. A bare up quark mass instead has charge $-1+4\ne0$. Treating all fermionic components as commuting scalar variables is not licensed by these coefficient checks.
+
+Independent variation of $\bar\psi_L$ integrates the second kinetic term by parts using $D\gamma=0$, giving $i\gamma^\mu D_\mu\psi_L-\partial_{\bar\psi_L}\mathcal U_Y=0$; the appropriate opposite chirality output is understood. The right equation and conjugate equations are obtained with their own ordered odd variations. For the scalar, with $H,H^\dagger$ independent in the complex variation, integrate by parts in the kinetic term:
+\begin{equation}
+D_\mu D^\mu H-\frac{\partial V}{\partial H^\dagger}
+-\frac{\partial \mathcal U_Y}{\partial H^\dagger}=0.
+\tag{P1-CM.02b}
+\end{equation}
+The derivative of the $\widetilde H$ terms includes $\epsilon$ and conjugation. The sign corresponds to mostly-plus signature, unlike the mostly-minus convention used in some scalar notes. Substitution of $H_0=(0,v/\sqrt2)^T$ gives $M_f=vY_f/\sqrt2$ for Dirac terms; the Majorana block is independent. The reference is not a fundamental Higgs equation for TFT.
+
+\section{P1-CM.03: Independent sources and local Noether identity}
+Use $D=\partial+A$, anti-Hermitian $A$, with curvature $F=\dd A+A\wedge A$. Define $J_a^\mu=e^{-1}\delta S_m/\delta A_\mu^a$, $T_{\mu\nu}=-2e^{-1}\delta S_m/\delta g^{\mu\nu}$ using a fixed invariant Lie algebra pairing, and choose the torsion-free spin connection before variation. Independent internal variation gives
+\begin{equation}
+J_a^\mu=\sum_f i\bar\psi_f\gamma^\mu T_a^{(R_f)}\psi_f
+-2\operatorname{Re}[(D^\mu H)^\dagger T_a^{(H)}H].
+\tag{P1-CM.03a}
+\end{equation}
+The scalar metric variation uses $\delta e=-e g_{\mu\nu}\delta g^{\mu\nu}/2$ and $\delta[(DH)^\dagger DH]=(D_{(\mu}H)^\dagger D_{\nu)}H\,\delta g^{\mu\nu}$. Therefore
+\[
+T_{H,\mu\nu}=2\operatorname{Re}[(D_\mu H)^\dagger D_\nu H]+g_{\mu\nu}\mathcal L_H.
+\]
+For the fermions the symmetric tetrad variation cancels the connection variation by the totally antisymmetric spin tensor in P1-CH.05; $T_f^{\mu\nu}=g^{\mu\nu}\mathcal L_f-\frac i4\sum_f\bar\psi_f(\gamma^\mu\overleftrightarrow D^\nu+\gamma^\nu\overleftrightarrow D^\mu)\psi_f$. The Yukawa potential adds $-g_{\mu\nu}\mathcal U_Y$, counted once. Independent-connection torsion and its spin source change the variational problem.
+
+Define $\mathcal E(\delta\Psi)$ to be the ordered Euler--Lagrange pairing, divided by $e$, over all matter fields (including adjoints). This definition incorporates Grassmann signs rather than swapping odd factors. On a compact support or closed slice, $\delta S_m=\int e[\mathcal E(\delta\Psi)+J_a^\mu\delta A_\mu^a+\frac12 T^{\mu\nu}\delta g_{\mu\nu}]$ after integration by parts. Gauge transformations $\delta_\lambda\Psi=\rho(\lambda)\Psi$ and conjugate variations, $\delta A=-D\lambda$, give
+\begin{equation}
+0=\int e\,[\mathcal E(\delta_\lambda\Psi)+\langle D_\mu J^\mu,\lambda\rangle].
+\tag{P1-CM.03b}
+\end{equation}
+Invariance of the Lie-algebra pairing and integration by parts yield this sign. Test-function separation (REV.57) implies the local off-shell Noether identity, and on all matter equations $D_\mu J^\mu=0$. Individual chiral/flavor currents need not be separately conserved by Yukawa interactions. Gauge anomaly cancellation at the quantum level is a different proof.
+
+\section{P1-CM.04: Force exchange and Bianchi compatibility}
+For an infinitesimal diffeomorphism generated by compactly supported $X$, combine its Lie derivative of the connection with a gauge transformation of parameter $X^\mu A_\mu$, so that $\delta_X A_\mu=X^\nu F_{\nu\mu}$. This follows by direct expansion of $\mathcal L_X A_\mu-D_\mu(X^\nu A_\nu)$. The metric varies by $2\nabla_{(\mu}X_{\nu)}$. Spinors transform by the lifted infinitesimal frame/diffeomorphism variation (on a local spin frame one may use a Kosmann lift plus local Lorentz compensation); its detailed Euler term drops only on all matter equations, and local Lorentz invariance ensures no independent antisymmetric tetrad source remains in the torsion-free metric variation. Integration by parts on the stress term gives
+\[
+0=\int e\,[\mathcal E(\delta_X\Psi)+X^\nu(F_{\nu\mu}^a J_a^\mu-\nabla_\mu T^\mu{}_\nu)] .
+\]
+On shell, local test separation implies
+\begin{equation}
+\boxed{\nabla_\mu T_m^\mu{}_\nu=F_{\nu\mu}^a J_a^\mu.}
+\tag{P1-CM.04a}
+\end{equation}
+For a real representation scalar, $\delta_X\phi=X^\nu D_\nu\phi$ gives the explicit off-shell addition $\mathcal E(D_\nu\phi)$. The exact certificate independently differentiates a charged two-component field on the nonflat metric $\operatorname{diag}(1,(x^2+2)^2)$ with nontrivial connection and verifies both off-shell identities, including nonzero force and nonzero divergence of the charge. This is a Riemannian spatial chart witness (the algebraic identities are signature-independent), not a full Lorentzian spin simulation.
+
+For $\mathcal L_{YM}=-\langle F_{\mu\nu},F^{\mu\nu}\rangle/(4g_{YM}^2)$, variation uses $\delta F=D\delta A-D\delta A$ with index antisymmetry, yielding $D_\mu F^{\mu\nu}/g_{YM}^2=-J^\nu$. Metric variation yields $T_{YM,\mu\nu}=g_{YM}^{-2}(\langle F_{\mu\rho},F_\nu{}^\rho\rangle-\frac14g_{\mu\nu}\langle F,F\rangle)$. Differentiate, use the invariant pairing and cyclic gauge Bianchi identity: the derivative of the second factor in the first term is $+\frac14\nabla_\nu\langle F,F\rangle$, canceling the trace derivative. Thus $\nabla_\mu T_{YM}^\mu{}_\nu=g_{YM}^{-2}\langle D_\mu F^{\mu\rho},F_{\nu\rho}\rangle=-F_{\nu\mu}^aJ_a^\mu$. Therefore
+\begin{equation}
+\boxed{\nabla_\mu(T_m+T_{YM})^\mu{}_\nu=0.}
+\tag{P1-CM.04b}
+\end{equation}
+This is the necessary classical source consistency of REV.54 with constant cosmological constant; it does not derive Einstein's equation or the continuum source from TFT.
+
+\section{P1-CM.05: Charged scalar canonical generators}
+Write the four real Higgs coordinates $q$ in a real orthogonal representation with $T_a^T=-T_a$; $H=(q_1+iq_2,q_3+iq_4)^T/\sqrt2$. In the reference ADM chart $s=\sqrt h$, lapse $N>0$, shift $X^i$ and $p=sD_nq$ where $ND_nq=\dot q+A_0q-X^iD_iq$. The scalar normal and covariant spatial densities are
+\begin{equation}
+\mathcal H_H=\frac{p^Tp}{2s}+s\left(\frac12h^{ij}(D_iq)^TD_jq+V\right),\qquad
+\mathcal D_i^H=p^TD_iq .
+\tag{P1-CM.05a}
+\end{equation}
+Legendre transformation produces the multiplier $-p^TA_0q$; hence $G_H[\lambda]=\int p^T\lambda q$ with $\{q,G_H\}=\lambda q$, $\{p,G_H\}=-\lambda^Tp$. Direct contraction yields $\{G_H[\lambda],G_H[\mu]\}=G_H[[\lambda,\mu]]$. Combining P1-YM and P1-CH in the assumed split chart gives
+\[
+G_{tot}[\lambda]=\int \langle\lambda,D_i E^i\rangle+p^T\lambda q+i\bar\chi T_\lambda\chi .
+\]
+The ordinary spatial scalar generator differs from the covariant one by $G_H[X^iA_i]$ (covariant minus ordinary). For fixed smearing and supported variations,
+\[
+\frac{\delta H_H[N]}{\delta p}=Np/s,\qquad
+\frac{\delta H_H[N]}{\delta q}=-D_i(Ns h^{ij}D_jq)+Ns\,\partial_q V.
+\]
+The scalar Legendre bracket under $\{q,p\}=\delta$ yields
+\[
+\{H_H[N],H_H[M]\}=\int p^TD_iq\,h^{ij}(N\partial_j M-M\partial_jN).
+\]
+Terms proportional to $NM$ cancel, including the potential and derivatives of $s,h,A$; only smearing derivatives survive. The cross normal bracket with YM is ultralocal in the electric momentum and scalar's algebraic $A_i$ dependence, hence the antisymmetrized $NM$ terms cancel. Mixed gravitational terms cancel in the same way for the metric dependence of this minimal scalar density and the ADM momentum derivative. This extends the bosonic normal bracket to the charged Higgs reference. It does not include the spin-connection dependence of the fermionic momentum or the full reduced fermionic bracket. Yukawa terms' variation and all frame constraints must be included before claiming total closure.
+
+For a region with boundary, variation of $\int\langle\lambda,D_iE^i\rangle$ gives $\int_{\partial\Sigma}\langle\lambda,\delta E^i\rangle n_i$ with density flux. Fixed $\lambda$ and free electric trace require the compensating negative flux generator or boundary conditions. The charge densities contain no spatial derivatives and add no Gauss flux. Fermionic kinetic spatial boundary variations and scalar derivative boundary terms still require separate admissible boundary data; no unrestricted boundary charge algebra is claimed.
+
+\section{P1-CM.06: Verification scope}
+The associated bundle was constructed from supplied cocycles, not proven to exist for any metric. Explicit representation, spin structure, coupling, potential and flavor matrices remain independent reference inputs. The exact certificate checks 32 named identities/witnesses (matrix equalities count as one) with SymPy 1.14.0, including off-shell curved-chart stress and current checks. Lean states local noncommutative identities, flux product differentiability and scalar canonical kernels, not the general global functional equations or topology. Phase I remains open. No new GCI milestone, microscopic Higgs or fermion identification, or quantum anomaly closure is asserted.
+\end{document}

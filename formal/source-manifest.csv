@@ -49,3 +49,4 @@ formal/lean-4.19/rev-p1-ym/YangMillsConstraints.lean,e87018497bc7eeea4421887e5a9
 formal/lean-4.19/rev-p1-chiral/ChiralConstraints.lean,512d471db2c0f5c73c3721638624b4a93cc4e9ad22c43c59d4804be18627b7dc,archived-check,formal/logs/rev-p1-chiral-constraints.log
 formal/lean-4.19/rtr-ew-001/CollectiveScalar.lean,901a325f7630adc5984d0d122da32ba952e85a96e93cf934c870e5a7a3f0b9cc,archived-check,formal/logs/rtr-ew-001-collective-scalar.log
 formal/lean-4.19/rev-geometry-rebuild/GeometryRebuild.lean,df0a1755481ecb5bb9a7d63f54dc83e781c1ee6177cdf77fe3c2e1d6bbe78a69,archived-check,formal/logs/rev-geometry-rebuild.log
+formal/lean-4.19/rev-p1-matter/ChargedMatter.lean,8ad3f0f58baf336bac1cc9a65ff719bae4f1a870ecfc094b40cd98b21c35f87d,archived-check,formal/logs/rev-p1-matter-charged-matter.log

@@ -1,0 +1,12 @@
+rev-p1-matter/ChargedMatter.lean:57:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+'TFT.PhaseI.ChargedMatter.combined_curvature' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.ChargedMatter.transition_derivative' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.ChargedMatter.yukawa_intertwiner' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.ChargedMatter.covariant_product' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.ChargedMatter.curvature_force' depends on axioms: [propext]
+'TFT.PhaseI.ChargedMatter.flux_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.ChargedMatter.charged_lapse_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.ChargedMatter.normal_normal_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.ChargedMatter.sm_yukawa_weights' does not depend on any axioms
+'TFT.PhaseI.ChargedMatter.force_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.ChargedMatter.charge_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
