@@ -74,6 +74,16 @@ P1-CH.03,graded primary constraints and Dirac bracket,derived conditional,Grassm
 P1-CH.04,charged Gauss and rotational moment maps,derived conditional,finite exterior charge and triad brackets,,split chart and fixed smearings; full functional algebra open
 P1-CH.05,fermion stress and independent connection source,derived conditional,nonzero spin-current and stress witness,TFT.PhaseI.Chiral.spin_current_antisymmetric;TFT.PhaseI.Chiral.spin_current_repeated,torsion-free and independent connection not equivalent
 P1-CH.06,remaining coupled closure gate,open,,,global graded closure and quantum anomalies unresolved
+EW.01,convex two-state response and Catalan hierarchy,inherited conditional,computational/rtr-ew-001/results.json,,see original EW manuscript
+EW.02,restricted collective Hessian and interaction extraction,inherited conditional,computational/rtr-ew-001/results.json,,restricted reference not full Legendre transform
+EW.03,broken radial vertex obstruction,inherited conditional,computational/rtr-ew-001/results.json,,conditional constant normalization
+EW.04,linear kinetic normalization,inherited conditional,computational/rtr-ew-001/results.json,,physical doublet open
+EW.05,local rotation reduction and scalar constraint,inherited conditional,computational/rtr-ew-001/results.json,,full coupled chart open
+EW.06,physical acceptance gates,inherited open,,,no GCI advancement
+EW.07,full ground branch interaction curvature and homogeneity,derived conditional,computational/rtr-ew-002/results.json,TFT.InteractionCurvature.inverse_response_derivative;TFT.InteractionCurvature.hopping_sign;TFT.InteractionCurvature.curvature_sum,simple ground and invertible source assumptions
+EW.08,frozen atomic source and virtual charge susceptibility,derived conditional,computational/rtr-ew-002/results.json,TFT.InteractionCurvature.atomic_frozen_no_inverse;TFT.InteractionCurvature.electric_weight_split;TFT.InteractionCurvature.source_coefficient_positive;TFT.InteractionCurvature.laplacian_form;TFT.InteractionCurvature.laplacian_nonnegative;TFT.InteractionCurvature.uniform_source_null,four-flag diagonal exchange witness
+EW.09,full-branch projected numerical extraction,numerical diagnostic,computational/rtr-ew-002/results.json,,Ritz and linear solve residuals; not interval certified
+EW.10,restricted source family and representation gate,open,,,Higgs identification open
 P1-CM.01,combined spin and gauge associated bundle,derived conditional,nonflat tensor connection and overlap,TFT.PhaseI.ChargedMatter.combined_curvature;TFT.PhaseI.ChargedMatter.transition_derivative;TFT.PhaseI.ChargedMatter.curvature_force,bundle existence assumed; local algebra scope
 P1-CM.02,chiral Yukawa action and invariant pairing,derived conditional,hypercharge and flavor intertwiners,TFT.PhaseI.ChargedMatter.yukawa_intertwiner;TFT.PhaseI.ChargedMatter.sm_yukawa_weights;TFT.PhaseI.ChargedMatter.covariant_product,reference representations and couplings
 P1-CM.03,independent gauge and metric variation,derived conditional,off-shell curved charged current,TFT.PhaseI.ChargedMatter.flux_derivative,classical Noether identity analytical
