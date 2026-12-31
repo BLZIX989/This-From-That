@@ -1,0 +1,93 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Tr}{\operatorname{Tr}}
+\title{\textsc{This From That}\\Universal Causal Geometry and Gravitational Response}
+\author{Research working manuscript}
+\date{31 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We reconstruct the equations proposed in two research notes on microscopic gauge invariance, shared causal cones, chiral transport, modular equilibrium and gravitational waves. Exact operator identities are distinguished from conditional continuum and renormalization-group statements. A positive entropy Hessian supplies a microscopic fluctuation diagnostic, but does not alone establish a propagating spin-two mode.
+\end{abstract}
+\section{Microscopic admissibility}
+On an oriented graph let $B$ be the vertex-edge incidence matrix and let $s_p$ be the oriented boundary of a plaquette. In dimensionless electric-flux units,
+\begin{equation} G_v=\sum_e B_{ve}E_e-Q_v,\qquad G_v|\Psi\rangle=0.\end{equation}
+Summing over a region $R$ cancels interior edges pairwise, giving
+\begin{equation}(\Phi_{\partial R}-Q_R)|\Psi\rangle=0.\end{equation}
+For a plaquette operator satisfying $[E_e,U_p]=s_{pe}U_p$ and commuting with matter charges, the chain identity $Bs_p=0$ implies
+\begin{equation}[G_v,U_p]=(Bs_p)_vU_p=0,\qquad \partial_1\partial_2=0.\end{equation}
+Thus plaquettes can change electric flux while preserving admissibility. For non-Abelian groups, closed holonomy traces are invariant under conjugation at the base vertex; regional boundary representations match with their duals in the singlet sector. Neither result forces entanglement or a continuum limit.
+\section{Causal dispersion}
+Assume physical sectors have quadratic principal symbols $Q_s^{\mu\nu}k_\mu k_\nu$. Choose a common frame and a consistent positive-scale normalization $\widehat Q_s$. For fixed positive weights summing to one define
+\begin{equation}R(Q;h)=\sum_s w_s\|\widehat Q_s(h)-Q\|_F^2.\end{equation}
+\begin{theorem}The unconstrained minimizer is $Q_*=\sum_s w_s\widehat Q_s$, with residual
+\begin{equation}\boxed{R_{\rm cone}^{\min}=\frac12\sum_{s,r}w_sw_r\|\widehat Q_s-\widehat Q_r\|_F^2.}\end{equation}
+\end{theorem}
+\begin{proof}Expand the squared norms about $Q_*$; the cross term vanishes because the weighted deviations sum to zero. The remaining constant is $\sum_s w_s\|\widehat Q_s\|^2-\|Q_*\|^2$, which equals the pairwise expression.\end{proof}
+If the normalized tensors converge and the residual vanishes, they share a limit. If that limit is nondegenerate Lorentzian, it defines a common characteristic cone $g^{\mu\nu}k_\mu k_\nu=0$. The residual is frame-dependent as a numerical diagnostic; its zero set is invariant under common invertible frame changes. The minimizer need not itself be Lorentzian away from the limit.
+\section{Conditional infrared selection}
+In an isotropic regime set $q_s=c_s^2/c_0^2$ and $\tau=\ln(\mu_0/\mu)$. Postulate, rather than derive microscopically, the symmetric response flow
+\begin{equation}\dot q_s=-\sum_r W_{sr}(q_s-q_r),\qquad W_{sr}=W_{rs}\geq0.\end{equation}
+Let $L$ be the weighted graph Laplacian and $\bar q=N^{-1}\sum_s q_s$. Then $\dot{\mathbf q}=-L\mathbf q$, $L\mathbf1=0$, and $\bar q$ is constant.
+\begin{theorem}For locally integrable response weights, the variance $R=N^{-1}\|\mathbf q-\bar q\mathbf1\|^2$ obeys
+\begin{equation}\boxed{R(\tau)\leq R(0)\exp\left[-2\int_0^\tau\lambda_2(L(u))\,du\right].}\end{equation}
+\end{theorem}
+\begin{proof}The Laplacian quadratic form is $\mathbf q^TL\mathbf q=\sum_{s<r}W_{sr}(q_s-q_r)^2$. Hence $\dot R=-2\mathbf q^TL\mathbf q/N\leq-2\lambda_2 R$. Integrate the differential inequality.\end{proof}
+Divergence of the integrated gap suffices for consensus. Positive initial velocities remain positive by the maximum principle. For the three-sector example,
+\[L=\begin{pmatrix}1&-1&0\\-1&2&-1\\0&-1&1\end{pmatrix},\quad \mathbf q(0)=(0.8,1,1.2)^T.\]
+The eigenvalues are $0,1,3$, and $\mathbf q(\tau)=(1-0.2e^{-\tau},1,1+0.2e^{-\tau})^T$, giving $R=(0.08/3)e^{-2\tau}$. This is an exact example, not a microscopic beta-function calculation. A link between lattice refinement $h\to0$ and infrared flow must also be established.
+\section{Chiral transport}
+Assume an oriented four-dimensional Lorentzian spin geometry with tetrad $e_a^\mu$. Set $\gamma^\mu=e_a^\mu\gamma^a$, so
+\begin{equation}\{\gamma^\mu,\gamma^\nu\}=2g^{\mu\nu}I.\end{equation}
+For $P_{L/R}=(I\mp\gamma_5)/2$, anticommutation of $\gamma_5$ with each gamma matrix gives
+\begin{equation}\gamma^\mu P_L=P_R\gamma^\mu,\qquad \gamma^\mu P_R=P_L\gamma^\mu.\end{equation}
+For a chirality-preserving internal connection and the spin connection,
+\[D_\mu=\partial_\mu+\tfrac14\omega_{\mu ab}\gamma^{ab}+A_\mu,\qquad [D_\mu,P_{L/R}]=0.\]
+Indeed the spin generators contain even Clifford products and commute with $\gamma_5$. The Dirac principal symbol satisfies
+\begin{equation}(\gamma^\mu k_\mu)^2=g^{\mu\nu}k_\mu k_\nu I.\end{equation}
+Both Weyl sectors therefore have the same characteristic cone under these assumptions. This does not select their representations or multiplicities. For example the naive lattice Weyl Hamiltonian $H(k)=(\hbar c_*/h)\sum_i\sigma_i\sin(hk_i)$ has $E^2=(\hbar c_*/h)^2\sum_i\sin^2(hk_i)$ and eight nodes on the Brillouin torus. A microscopic chiral construction must address doubling and anomalies.
+\section{Modular equilibrium and gravitational coupling}
+Use dimensionless entropy and a faithful reference state $\rho_0$. For $K=-\ln\rho_0$ and trace-preserving variations,
+\begin{equation}\delta S=-\Tr(\delta\rho\ln\rho_0)=\delta\langle K\rangle.\end{equation}
+For a conformal vacuum ball of radius $\ell$, in a local orthonormal frame with $x^0=c_*t$, the leading uniform energy-density response is
+\begin{align}\delta S_{\rm IR}&=\frac{2\pi}{\hbar c_*}\int_{r<\ell}\frac{\ell^2-r^2}{2\ell}\delta T_{00}\,d^3x\\&=\frac{8\pi^2\ell^4}{15\hbar c_*}\delta T_{00}.\end{align}
+The integral follows from $4\pi\int_0^\ell r^2(\ell^2-r^2)/(2\ell)\,dr=4\pi\ell^4/15$. For a small geodesic ball in a locally time-symmetric slice, the curvature corrections to volume and area at fixed radius are $V=(4\pi/3)\ell^3(1-{}^{(3)}R\ell^2/30)$ and $A=4\pi\ell^2(1-{}^{(3)}R\ell^2/18)$ to leading order. Holding volume fixed requires $\delta\ell=\ell^3\delta{}^{(3)}R/90$. Thus
+\begin{equation}\delta A|_V=-\frac{2\pi\ell^4}{15}\delta{}^{(3)}R=-\frac{4\pi\ell^4}{15}\delta G_{00},\end{equation}
+using the Gauss constraint at a point with vanishing extrinsic curvature.
+Postulate a universal positive area-entropy density $\eta$ and local vacuum equilibrium $\eta\delta A|_V+\delta S_{\rm IR}=0$. Substitution gives
+\begin{equation}\delta G_{00}=\frac{2\pi}{\hbar c_*\eta}\delta T_{00}.\end{equation}
+Imposing the corresponding relation in all timelike directions, with the appropriate local reference curvature and stress conservation, yields the conditional semiclassical equation
+\begin{equation}\boxed{G_{\mu\nu}+\Lambda g_{\mu\nu}=\frac{2\pi}{\hbar c_*\eta}\langle T_{\mu\nu}\rangle.}\end{equation}
+A tensor whose contraction with every timelike vector vanishes is zero by polynomial uniqueness; an undetermined scalar metric term is fixed to a constant by the contracted Bianchi identity and conservation. The nonlinear statement requires local equilibrium throughout spacetime, not just a variation about one fixed vacuum. Comparing with $8\pi G_N/c_*^4$ gives
+\begin{equation}\boxed{G_N=\frac{c_*^3}{4\hbar\eta}.}\end{equation}
+\section{Second-order microscopic response}
+For a finite-dimensional faithful state path $\rho(\epsilon)=\rho_0+\epsilon X+\epsilon^2Y/2+O(\epsilon^3)$, the derivative of the matrix logarithm is
+\[D\log(\rho_0)[X]=\int_0^\infty(\rho_0+sI)^{-1}X(\rho_0+sI)^{-1}\,ds.\]
+Differentiating the entropy first variation yields
+\begin{align}\delta^2 S&=\Tr(YK)-\mathcal F_{\rho_0}(X),\\\mathcal F_{\rho_0}(X)&=\int_0^\infty\Tr[X(\rho_0+sI)^{-1}X(\rho_0+sI)^{-1}]\,ds\geq0.\end{align}
+Positivity follows by writing the integrand as the squared Hilbert--Schmidt norm of $(\rho_0+sI)^{-1/2}X(\rho_0+sI)^{-1/2}$. Thus, for constant $\eta$,
+\begin{equation}\boxed{\delta^2S_{\rm tot}=\eta\delta^2 A|_V+\delta^2\langle K\rangle-\mathcal F_{\rho_0}(X).}\end{equation}
+At a stable entropy maximum this is nonpositive along admissible paths. Equality requires an additional flat-direction or constant-entropy condition. The static Hessian does not fix a real-time kinetic term, its sign, or a spin-two pole.
+\section{Linearized gravitational dynamics}
+Assume the effective Einstein equation and expand about Minkowski spacetime with zero background cosmological constant, $g_{\mu\nu}=\eta^{(0)}_{\mu\nu}+h_{\mu\nu}$, signature $(-,+,+,+)$. To first order,
+\begin{align}\Gamma^\rho_{\mu\nu}&=\tfrac12(\partial_\mu h^\rho_\nu+\partial_\nu h^\rho_\mu-\partial^\rho h_{\mu\nu}),\\R^{(1)}_{\mu\nu}&=\tfrac12(\partial_\rho\partial_\mu h^\rho_\nu+\partial_\rho\partial_\nu h^\rho_\mu-\Box h_{\mu\nu}-\partial_\mu\partial_\nu h).
+\end{align}
+Define $\bar h_{\mu\nu}=h_{\mu\nu}-\eta^{(0)}_{\mu\nu}h/2$. In harmonic gauge $\partial^\mu\bar h_{\mu\nu}=0$, substitution into $G^{(1)}_{\mu\nu}=R^{(1)}_{\mu\nu}-\eta^{(0)}_{\mu\nu}R^{(1)}/2$ gives $G^{(1)}_{\mu\nu}=-\Box\bar h_{\mu\nu}/2$. Therefore
+\begin{equation}\boxed{\Box\bar h_{\mu\nu}=-\frac{16\pi G_N}{c_*^4}T_{\mu\nu}=-\frac{4\pi}{\hbar c_*\eta}T_{\mu\nu}.}\end{equation}
+In vacuum, plane waves satisfy $\omega^2=c_*^2|\mathbf k|^2$. Residual harmonic gauge freedom and the vacuum constraints leave two transverse-traceless polarizations in four dimensions. This is a consequence of the assumed Einstein dynamics, not a direct derivation from the entropy Hessian.
+\section{Quantitative target and research dependencies}
+With $c_*=299792458\,\mathrm{m/s}$, $\hbar=1.054571817\times10^{-34}\,\mathrm{J\,s}$ and $G_N=6.67430\times10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$,
+\begin{equation}\eta_{\rm target}=\frac{c_*^3}{4\hbar G_N}\simeq9.57\times10^{68}\,\mathrm{m^{-2}},\qquad \eta_{\rm target}\ell_P^2=\tfrac14.\end{equation}
+This is a calibrated target, not a prediction. The necessary microscopic research outputs are a causal response beta function, an anomaly-consistent chiral operator, a universal renormalized area coefficient, and a real-time tensor response with a massless spin-two pole. None follows from Gauss constraints alone.
+\begin{center}\begin{tabular}{p{.46\linewidth}p{.43\linewidth}}\toprule Result & Status\\\midrule Gauge compatibility and variance identity & Exact under stated definitions\\Infrared convergence & Conditional response-flow theorem\\Chiral characteristic cone & Conditional Clifford reconstruction\\Modular first law and entropy Hessian & Exact for faithful finite states\\Einstein equation and wave equation & Conditional continuum reconstruction\\Microscopic values and spin-two response & Open\\\bottomrule\end{tabular}\end{center}
+\section*{References and provenance}
+The starting equations are from the supplied notes \emph{No Name 2.pdf} and \emph{No Name 3.pdf}. The response-flow ansatz is an illustrative mathematical construction. No Lean verification is claimed.
+\begin{thebibliography}{9}
+\bibitem{jac} T. Jacobson, Entanglement Equilibrium and the Einstein Equation, Phys. Rev. Lett. 116, 201101 (2016).
+\bibitem{cas} H. Casini, M. Huerta and R. C. Myers, Towards a derivation of holographic entanglement entropy, JHEP 05, 036 (2011).
+\bibitem{nn} H. B. Nielsen and M. Ninomiya, Absence of neutrinos on a lattice, Nucl. Phys. B 185, 20--40 (1981).
+\bibitem{rg} M. M. Anber and J. F. Donoghue, The emergence of a universal limiting speed, Phys. Rev. D 83, 105027 (2011).
+\end{thebibliography}
+\end{document}
