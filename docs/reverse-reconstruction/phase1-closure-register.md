@@ -42,3 +42,8 @@ New evidence: actual weighted interval scalar path derivative and weak boundary 
 ## Chiral tetrad supplement (draft PR 38)
 
 [P1-CH.01–06](chiral-tetrad-adm.md) extends the verified Yang–Mills predecessor by local tetrad and spin-lift identities, chiral projectors, Grassmann primary constraints and Dirac reduction, charged Gauss and spatial frame moment maps in a split chart, and fermionic stress and spin-current variations. The 279 exact controls and 15 kernel-checked local declarations extend the cumulative counts to 614 and 123, respectively; 49 canonical result IDs and 17 provisional supplement IDs. The global spin structure, full coupled graded functional algebra, independent-connection reduction, boundary charges and quantum anomalies remain open. The choice of torsion-free versus independent connection is a physical reference-action input. No new GCI milestone or Phase I closure is asserted. See [verification](verification-p1-chiral.md).
+
+
+## Forward scalar bridge supplement (draft PR 39)
+
+[TFT-RTR-EW-001](rtr-ew-001.md) derives a conditional collective Hessian criterion, radial self-interaction obstruction and local split-chart rotation/normal-deformation interface. Forty new exact controls and 12 kernel-checked local algebra declarations; no full graded constraint closure, continuum Higgs identification or microscopic selection. The canonical REV IDs and prior Phase I closure obligations are unchanged.
