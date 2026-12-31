@@ -1,0 +1,594 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{calc}
+\usepackage{amsmath,amssymb,mathtools,booktabs,longtable,array,xcolor,hyperref, microtype}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black}
+
+\setlength{\emergencystretch}{2em}
+\title{\textsc{This From That}\\[8pt]\Large Constrained Relational Transport as a Common Microscopic Origin\\[5pt]\large The Relational Transport Response Hypothesis}
+\author{Keith Blaze}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This white paper formulates a candidate common microscopic origin for geometry, gauge structure and matter: the quantum response of interacting matter to constrained relational transport. Gauge-projected electronic hopping with quaternionic transport generates virtual exchange and holonomy-sensitive spectral responses. The proposed reconstruction uses a joint matrix-valued spectral measure, dynamical response kernels and independently specified general relativity and Standard Model benchmarks. Finite mathematical results are distinguished from physical identification, and the BRIDGE-012--013 obstruction to inferring quantum gap closure from geometric softness is retained. The hypothesis is conditional and falsifiable; neither a graviton nor the Standard Model spectrum has been derived from the original microscopic dynamics.
+\end{abstract}
+\tableofcontents
+\newpage
+\section{Scope and central hypothesis}
+The common microscopic origin proposed here is the quantum response of matter to constrained relational transport, with geometry and gauge structure arising as different collective responses of that same dynamics. Under an appropriate collective dynamical limit, some responses may become internal gauge fields, while others may define a shared propagation geometry and gravitational degrees of freedom. The working designation TFT-RTR-001 is provisional pending reconciliation with the canonical registry. The 600-cell geometry, three color-like multiplicities and collective spin-two sector are not identified with physical spacetime, color or gravitons by assumption.
+\begin{equation}
+\boxed{\begin{gathered}
+\text{Gauge-constrained fermionic transport}\\
++\ \text{nontrivial relational holonomy}\\
+\Downarrow\\
+\text{Interaction-induced collective spectral response}\\
+\Downarrow\\
+\text{Candidate shared origin of geometry, gauge and matter}
+\end{gathered}}
+\end{equation}
+\section{Evidence and limitations}
+The following register preserves the supplied repository evidence and its stated limitations. These are reported research results, not independently replayed certificates in this white paper. The source identifiers are retained without renumbering.
+\begin{longtable}{@{}p{.19\linewidth}p{.40\linewidth}p{.33\linewidth}@{}}
+\toprule Evidence & What it supports & What it does not establish\\\midrule\endhead
+FM.18 and FM.19 & Exact finite quantum dynamics preserving the gauge-physical sector & Continuous Standard Model gauge symmetry\\\addlinespace
+FM.34--35 & Interaction-induced virtual exchange from original hopping & Relativistic field dynamics\\\addlinespace
+CAL.524 / BRIDGE-007--008 & Nonflat transported exchange and holonomy-dependent responses & Dynamical spacetime metric\\\addlinespace
+GAUGE-003B & Strict maximal-spin ground-sector selection in the specified second-order model & Physical Standard Model particle spectrum\\\addlinespace
+GAUGE-003C-M & Exact transport-sensitive tenth-order spectral distinction and accessible neutral excitation measures & Identified gluons or gauge bosons\\\addlinespace
+COSMO-024--028 & Metric-source tomography, induced response and explicit geometric obstructions & Gapless graviton or Einstein constraints\\\bottomrule
+\end{longtable}
+The strict ground-sector selection is not evidence that the candidate color triplet is physically selected. The original second-order model instead supplies a negative selection result. Likewise, finite metric-source tomography is a kinematic reconstruction and does not supply independent gravitational phase-space variables. The evidence motivates a joint response investigation, not a claim of completed emergence.
+\section{Independent scientific
+precedents}\label{independent-scientific-precedents}
+
+The published literature contains several closely related mechanisms,
+although none of the papers identified establishes the complete
+microscopic hypothesis proposed here.
+
+The first is interaction-induced exchange in strongly correlated
+electronic systems. In the conventional Hubbard model, microscopic
+electronic hopping and local interaction energies produce effective spin
+interactions through virtual transitions. The resulting collective
+dynamics can possess properties that are not immediately apparent in the
+original hopping Hamiltonian. This is a well-established physical
+mechanism and provides a direct conceptual precedent for FM.34--35.
+
+The second is emergent gauge structure. In their 2005 paper
+\emph{String-net condensation: A physical mechanism for topological
+phases}, Michael Levin and Xiao-Gang Wen demonstrated how particular
+quantum many-body systems can support emergent gauge bosons and
+fermions. Their work establishes that physically distinct particle
+sectors can arise from a common microscopic quantum system.
+
+The third is induced gravity. Andrei Sakharov proposed that
+gravitational dynamics could arise through quantum fluctuations rather
+than being independently fundamental. Matt Visser's 2002 review,
+\emph{Sakharov's Induced Gravity: A Modern Perspective}, examines this
+proposal and its relationship to the emergence of continuum elasticity
+and hydrodynamics from microscopic systems.
+
+The fourth is emergent gravitational radiation. Zheng-Cheng Gu and Wen
+investigated quantum lattice models supporting collective helicity-two
+excitations. Their 2012 paper established cubic dispersion in one model
+under a controlled approximation and argued for linear dispersion in
+another. The protection of these excitations was associated with
+emergent linearized diffeomorphism symmetry.
+
+What distinguishes the proposed TFT investigation is its attempt to
+connect these mechanisms through the original gauge-constrained
+electronic transport architecture. Whether that particular combination
+constitutes a novel physical mechanism requires further literature
+comparison and mathematical verification.
+
+\section{The common microscopic
+architecture}\label{the-common-microscopic-architecture}
+
+The research can be organized around the original microscopic
+transporter,
+
+\begin{equation}
+\boxed{ K_{yx} = \underbrace{a_{yx}}_{\text{Hopping amplitude}} \underbrace{V_{yx}}_{\text{Spin transport}} \otimes \underbrace{L_{q_{yx}}}_{\text{Quaternionic action}}. }
+\end{equation}
+
+The corresponding microscopic Hamiltonian can be represented
+schematically as
+
+\begin{equation}
+\boxed{ H_{\mathrm{micro}} = \underbrace{H_{\mathrm{local}}}_{\text{Local interactions}} + \underbrace{H_{\mathrm{hop}}[K]}_{\text{Relational transport}} }
+\end{equation}
+
+with
+
+\begin{equation}
+H_{\mathrm{hop}}[K] = -\sum_{\langle x,y\rangle} \left( c_y^\dagger K_{yx}c_x +\mathrm{h.c.} \right).
+\end{equation}
+
+The physical projection imposes the original microscopic constraints.
+
+\begin{equation}
+\boxed{ \mathcal H_{\mathrm{phys}} = P_{\mathrm{phys}}\mathcal H_{\mathrm{kin}}. }
+\end{equation}
+
+Where the microscopic Hamiltonian preserves the physical sector,
+
+\begin{equation}
+[H_{\mathrm{micro}},P_{\mathrm{phys}}]=0,
+\end{equation}
+
+the physical evolution is consistently defined by
+
+\begin{equation}
+U_{\mathrm{phys}}(t) = \left. e^{-itH_{\mathrm{micro}}/\hbar} \right|_{\mathcal H_{\mathrm{phys}}}.
+\end{equation}
+
+This establishes the mathematical starting point without identifying the
+microscopic constraints with the continuous gauge symmetries of the
+Standard Model.
+
+\section{From microscopic hopping to collective
+exchange}\label{from-microscopic-hopping-to-collective-exchange}
+
+Let \(P\) denote an isolated, degenerate low-energy sector of an
+unperturbed Hamiltonian \(H_0\), with energy \(E_0\), and let \(Q=I-P\).
+Writing the hopping interaction as \(T\), the second-order effective
+Hamiltonian takes the form
+
+\begin{equation}
+\boxed{ \begin{aligned} H_{\mathrm{eff}}^{(2)} ={}& \underbrace{E_0P}_{\text{Unperturbed sector}} + \underbrace{PTP}_{\text{Direct transport}}\\ &- \underbrace{ PTQ \left[Q(H_0-E_0)Q\right]^{-1} QTP }_{\text{Virtual exchange}}. \end{aligned} }
+\end{equation}
+
+This expression requires an invertible excited-sector energy denominator
+and appropriate perturbative control.
+
+The importance of the second-order term is that the effective
+interaction is generated by the original microscopic hopping rather than
+introduced as an independent force.
+
+For suitable transported spin systems, the resulting interaction can
+take a form resembling
+
+\begin{equation}
+\boxed{ H_{\mathrm{exchange}} = \sum_{\langle x,y\rangle} J_{xy} \mathbf S_y\cdot R_{yx}\mathbf S_x +\cdots, }
+\end{equation}
+
+where \(R_{yx}\) represents the induced rotational transport.
+
+The nontrivial holonomy prevents the transport from necessarily being
+removed through a globally consistent choice of local frames.
+
+\begin{equation}
+\boxed{ \mathcal W_\gamma = R_{x_0x_{n-1}}\cdots R_{x_2x_1}R_{x_1x_0}. }
+\end{equation}
+
+Under local frame transformations, the closed-loop transporter
+transforms by conjugation. Its conjugacy class therefore contains
+frame-independent information.
+
+This provides a mathematical mechanism through which relational
+transport can influence collective quantum dynamics.
+
+\section{The central response
+functional}\label{the-central-response-functional}
+
+The next investigation is organized around a single generating
+functional for the physical quantum response.
+
+Let \(\xi^A\) represent admissible microscopic transport deformations,
+interaction variations or relational source parameters. These parameters
+must be derived from or explicitly connected to the original microscopic
+variables.
+
+Define
+
+\begin{equation}
+\boxed{ Z_\beta[\xi] = \operatorname{Tr}_{\mathcal H_{\mathrm{phys}}} e^{-\beta H_{\mathrm{micro}}[\xi]}. }
+\end{equation}
+
+The corresponding free-energy functional is
+
+\begin{equation}
+\mathcal F_\beta[\xi] = -\frac1\beta\ln Z_\beta[\xi].
+\end{equation}
+
+At zero temperature, for a finite system,
+
+\begin{equation}
+\boxed{ \lim_{\beta\to\infty} \mathcal F_\beta[\xi] = E_0[\xi]. }
+\end{equation}
+
+The first derivatives determine the generalized microscopic forces.
+
+\begin{equation}
+\frac{\partial E_0}{\partial\xi^A} = \langle0|Q_A|0\rangle, \qquad Q_A=\frac{\partial H}{\partial\xi^A}.
+\end{equation}
+
+For a twice continuously differentiable Hamiltonian on a fixed physical
+space with a nondegenerate isolated ground state, the second derivatives
+determine the static collective response.
+
+\begin{equation}
+\boxed{ \begin{aligned} \mathcal K_{AB}(0) ={}& \underbrace{ \left\langle0\left| \frac{\partial^2H} {\partial\xi^A\partial\xi^B} \right|0\right\rangle }_{\text{Direct stiffness}} \\ &- \underbrace{ 2\operatorname{Re} \sum_{n>0} \frac{ \langle0|Q_A|n\rangle \langle n|Q_B|0\rangle }{E_n-E_0} }_{\text{Induced quantum response}}. \end{aligned} }
+\end{equation}
+
+This is where the common-origin hypothesis becomes mathematically
+testable. Different collective responses could arise from different
+directions in the same microscopic deformation space.
+
+However, a static source Hessian is not automatically a dynamical field
+action. Establishing the latter requires independent collective
+coordinates, their physical phase space and the corresponding
+frequency-dependent dynamics.
+
+\section{A common spectral origin}\label{a-common-spectral-origin}
+
+The microscopic response can be expressed through a matrix-valued
+spectral measure,
+
+\begin{equation}
+\boxed{ d\mu_{AB}(E) = \sum_{n>0} \langle0|Q_A|n\rangle \langle n|Q_B|0\rangle \delta(E-\Delta_n)\,dE, }
+\end{equation}
+
+where
+
+\begin{equation}
+\Delta_n=E_n-E_0.
+\end{equation}
+
+For any complex vector \(v\),
+
+\begin{equation}
+\boxed{ v^\dagger d\boldsymbol\mu(E)v = \sum_{n>0} \left| \sum_Bv_B\langle n|Q_B|0\rangle \right|^2 \delta(E-\Delta_n)\,dE \geq0. }
+\end{equation}
+
+This establishes positivity of the matrix-valued spectral measure.
+
+The symmetric Euclidean susceptibility for Hermitian sources can then be
+expressed as
+
+\begin{equation}
+\boxed{ \chi^{(s)}_{AB}(i\omega) = 2\int_0^\infty \frac{ E\,\operatorname{Re}d\mu_{AB}(E) }{ E^2+\hbar^2\omega^2 }. }
+\end{equation}
+
+The full response may additionally contain antisymmetric
+frequency-dependent contributions associated with the collective
+symplectic structure.
+
+This formulation provides a common mathematical foundation for the
+existing Spectral Positivity Governance, geometric response and
+gauge-selection investigations.
+
+The important hypothesis is that physically distinct sectors can be
+identified within this common response architecture.
+
+\section{The collective response
+matrix}\label{the-collective-response-matrix}
+
+Suppose the microscopic deformation space admits independently justified
+directions corresponding to candidate geometric, gauge and matter
+variables.
+
+The resulting response matrix would have the schematic block structure
+
+\begin{equation}
+\boxed{ \mathbb K= \begin{pmatrix} K_{gg}&K_{gA}&K_{g\phi}\\ K_{Ag}&K_{AA}&K_{A\phi}\\ K_{\phi g}&K_{\phi A}&K_{\phi\phi} \end{pmatrix}. }
+\end{equation}
+
+The diagonal blocks describe the responses within the candidate sectors.
+The off-diagonal blocks describe their mixed linear responses around the
+selected background.
+
+This is potentially more informative than deriving three unrelated
+effective actions. The same microscopic system would determine both the
+individual sector responses and their possible interactions.
+
+Nevertheless, not every physical interaction appears in the quadratic
+response matrix. For example, gravitational coupling to two gauge-field
+fluctuations can first appear through a cubic vertex.
+
+The higher functional derivatives must therefore also be investigated.
+
+\begin{equation}
+\boxed{ \Gamma^{(n)}_{A_1\cdots A_n} = \left. \frac{\delta^n\Gamma} {\delta\xi^{A_1}\cdots\delta\xi^{A_n}} \right|_{\xi=\xi_0}. }
+\end{equation}
+
+The full correspondence problem becomes the reconstruction of a
+hierarchy of physical response functions and interaction vertices, not
+merely the identification of individual eigenvalues.
+
+\section{What each collective sector must
+produce}\label{what-each-collective-sector-must-produce}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2566}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2566}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4867}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Candidate response
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Required continuum structure
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Decisive physical test
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Internal vector response & Yang--Mills gauge field & Gauge covariance
+and correct physical correlators \\
+Geometric tensor response & Dynamical metric & Two massless tensor
+polarizations with positive residue \\
+Fermionic excitation response & Chiral matter & Correct representations,
+statistics and dispersion \\
+Scalar response & Higgs sector & Stable effective potential and correct
+interactions \\
+Mixed geometric response & Gravitational matter coupling & Universal
+coupling to physical stress-energy \\
+Mixed internal response & Gauge-matter interaction & Correct charges and
+Ward identities \\
+Scale-dependent response & Renormalized field theory &
+Regulator-independent physical predictions \\
+\end{longtable}
+
+The fermionic sector requires fermionic operators and, in a generating functional, Grassmann sources; a matrix of Hermitian bosonic source responses alone cannot establish a chiral fermion propagator. The response sectors must be identified through their actual
+transformation properties and dynamics. Naming a microscopic deformation
+a metric or a gauge field cannot establish its physical identity.
+
+\section{The role of holonomy}\label{the-role-of-holonomy}
+
+Nontrivial holonomy may be one of the most useful microscopic
+discriminators in the entire investigation.
+
+Consider a continuous family of admissible microscopic transport
+configurations \(K(\theta)\). The parameter \(\theta\) controls a
+frame-independent holonomy deformation while preserving the original
+local interaction structure wherever possible.
+
+Define
+
+\begin{equation}
+\boxed{ \mathcal K_{AB}(\theta) = \left. \frac{\partial^2E_0(\xi,\theta)} {\partial\xi^A\partial\xi^B} \right|_{\xi=0}. }
+\end{equation}
+
+The difference
+
+\begin{equation}
+\boxed{ \Delta\mathcal K_{AB} = \underbrace{\mathcal K_{AB}(\theta)} _{\text{Nontrivial transport}} - \underbrace{\mathcal K_{AB}(0)} _{\text{Reference transport}} }
+\end{equation}
+
+would measure the contribution of the chosen holonomy deformation to the
+collective response.
+
+This comparison requires careful controls. Changing the holonomy must
+not inadvertently change the graph, local energy scales, source
+normalization or unrelated interaction strengths.
+
+The existing GAUGE-003C-M spectral distinction is particularly relevant
+because it demonstrates sensitivity to transport in exact spectral
+moments. It does not establish that this sensitivity produces the
+correct low-energy particle spectrum.
+
+The next question is whether the holonomy-sensitive distinction survives
+in the physically relevant infrared response.
+
+\section{The infrared selection
+problem}\label{the-infrared-selection-problem}
+
+The tenth-order spectral distinction in GAUGE-003C-M establishes a
+difference between specified finite spectral distributions.
+
+For the specified normalized trace moments (not vacuum-source moments),
+the recorded result is
+
+\begin{equation}
+\boxed{ m_{10}^{(T)}-m_{10}^{(C)} = \frac{9911582720}{3}. }
+\end{equation}
+
+However, positive-order spectral moments can be strongly influenced by
+higher-energy states. A distinction at the tenth moment does not
+necessarily determine the lowest excitation energies or the response
+near zero frequency.
+
+For the common-origin hypothesis, inverse-energy moments are especially
+relevant.
+
+\begin{equation}
+\boxed{ I_{-r}^{(A)} = \int_{(0,\infty)} E^{-r}\,d\mu_A(E). }
+\end{equation}
+
+The first inverse moment governs the static susceptibility.
+
+\begin{equation}
+\chi_A(0)=2I_{-1}^{(A)}.
+\end{equation}
+
+The third inverse moment contributes to the low-frequency expansion of
+the symmetric response, provided the first, third and fifth inverse
+moments exist.
+
+\begin{equation}
+\chi_A(i\omega) = 2I_{-1}^{(A)} - 2\hbar^2\omega^2I_{-3}^{(A)} + O(\omega^4).
+\end{equation}
+
+This suggests a particularly productive next investigation: determine
+whether the already-established transport-sensitive spectral
+distinctions generate distinct infrared response coefficients.
+
+That would connect GAUGE-003C directly with the geometric inertia and
+spectral response calculations in COSMO-025--029.
+
+\section{The geometric softness
+obstruction}\label{the-geometric-softness-obstruction}
+
+The proposed common-origin mechanism must remain consistent with
+BRIDGE-012--013.
+
+The existing conditional inequality,
+
+\begin{equation}
+\boxed{ \chi_N(0) \leq \frac{ 2J_{\mathrm{ex}}s^2\lambda_N^\perp }{ \Delta_N^2 }, }
+\end{equation}
+
+demonstrates that geometric softness can coexist with disappearing
+quantum response when the source spectral threshold remains uniformly
+positive.
+
+Consequently, the common microscopic origin cannot simply be identified
+with a universal softening of every sector.
+
+Instead, the theory would need to demonstrate the simultaneous emergence
+of physically different spectral behaviors.
+
+\begin{equation}
+\boxed{ \begin{gathered} \underbrace{\omega_{\mathrm{TT}}(\mathbf k) \sim c_*|\mathbf k|} _{\text{Massless gravitational sector}} \\[6pt] \underbrace{\Delta_{\mathrm{massive}}>0} _{\text{Massive physical excitation sectors}} \\[6pt] \underbrace{Z_{\mathrm{physical}}>0} _{\text{Surviving normalized physical response}}. \end{gathered} }
+\end{equation}
+
+The gauge sector would additionally need to distinguish massless
+electromagnetic behavior, massive weak excitations and the confined
+physical spectrum of quantum chromodynamics.
+
+This is where unity without degeneracy becomes a concrete physical
+research objective rather than merely a philosophical interpretation.
+
+\section{A proposed microscopic emergence
+theorem}\label{a-proposed-microscopic-emergence-theorem}
+
+The long-term conditional correspondence specification is as follows.
+
+Let a family of gauge-constrained microscopic fermionic systems possess
+compatible relational transport, controlled locality,
+interaction-induced collective dynamics and positive physical spectral
+measures.
+
+Suppose independently derived collective variables admit a common
+Lorentzian propagation geometry, the required internal gauge
+representations, nonanomalous constraint structures and controlled
+continuum limits. Suppose further that their normalized physical
+correlation functions and interaction vertices converge to those of the
+independently constructed gravitational and Standard Model effective
+theory.
+
+Under those conditions, the microscopic family would realize general
+relativity and the Standard Model as distinct but coupled collective
+sectors of a common quantum dynamics.
+
+The proposed effective action would satisfy
+
+\begin{equation}
+\boxed{ \begin{aligned} \Gamma_{\mathrm{micro}}^{\mathrm{ren}} \longrightarrow{}& \underbrace{\Gamma_{\mathrm{GR}}[g]} _{\text{Geometric sector}} \\ &+ \underbrace{\Gamma_{\mathrm{SM}}[g,A,\psi,H]} _{\text{Gauge and matter sectors}} \\ &+ \underbrace{\Gamma_{\mathrm{corrections}}} _{\text{Controlled effective corrections}}. \end{aligned} }
+\end{equation}
+
+This is presently a theorem specification, not a proved emergence
+theorem. Its assumptions identify the physical properties that the
+microscopic research must establish.
+
+\section{The next decisive
+investigation}\label{the-next-decisive-investigation}
+
+The proposed research phase is designated provisionally as TFT-RTR-001
+--- Common Microscopic Origin Through Relational Transport Response.
+
+Its objective would be to construct the complete joint spectral response
+matrix directly from the original gauge-projected electronic
+Hamiltonian, preserving its nontrivial quaternionic transport and
+interaction structure.
+
+The first calculation should establish which admissible microscopic
+deformations produce independent response directions and which are
+redundant local frame transformations. The second should calculate their
+static and dynamical response matrices, including mixed terms and the
+collective symplectic structure. The third should determine the
+transformation properties, excitation thresholds and physical spectral
+residues of the resulting modes.
+
+Only after those calculations should the response sectors be compared
+with independently constructed gravitational and Standard Model
+benchmarks.
+
+\begin{equation}
+\boxed{ \begin{gathered} H_{\mathrm{micro}}[K] \\ \Downarrow\\ \underbrace{\{Q_A\}} _{\text{Microscopically derived sources}} \\ \Downarrow\\ \underbrace{d\boldsymbol\mu_{AB}(E)} _{\text{Joint spectral measure}} \\ \Downarrow\\ \underbrace{\mathbb K_{AB}(\omega,\mathbf k)} _{\text{Collective response}} \\ \Downarrow\\ \underbrace{\text{Physical mode selection}} _{\text{Symmetries, poles and constraints}} \\ \Downarrow\\ \underbrace{\Gamma_{\mathrm{effective}}} _{\text{Independent GR and SM comparison}}. \end{gathered} }
+\end{equation}
+
+\section{Foundational literature}\label{foundational-literature}
+
+The closest independent research identified in the literature search
+includes Wen's \href{https://doi.org/10.1103/PhysRevD.68.065003}{Quantum
+Order From String-Net Condensations and the Origin of Light and Massless
+Fermions}, published in 2003, and Levin and Wen's
+\href{https://doi.org/10.1103/PhysRevB.71.045110}{String-Net
+Condensation: A Physical Mechanism for Topological Phases}, published in
+2005.
+
+Visser's \href{https://arxiv.org/abs/gr-qc/0204062}{Sakharov's Induced
+Gravity: A Modern Perspective} provides the closest conceptual
+comparison for gravity arising through quantum fluctuations.
+
+Gu and Wen's \href{https://arxiv.org/abs/0907.1203}{Emergence of
+Helicity ±2 Modes (Gravitons) From Qubit Models} provides a particularly
+relevant benchmark for collective tensor dynamics and emergent
+gravitational symmetry.
+
+These publications establish the scientific precedents for individual
+components of the proposed mechanism. They do not establish the complete
+TFT reconstruction.
+
+
+\section{Analytical controls and falsification}
+\subsection{Resolvent derivation of the static response}
+For a normalized isolated ground state, choose the local phase so that $\langle0|\partial_A0\rangle=0$. Differentiating the eigenvalue equation and projecting onto the orthogonal complement gives
+\begin{equation}
+|\partial_A0\rangle=-R Q_A|0\rangle,\qquad R=(H-E_0)^{-1}_{\perp}.
+\end{equation}
+Differentiating the first derivative of the energy then gives the contact term minus $2\operatorname{Re}\langle0|Q_A R Q_B|0\rangle$, recovering the static Hessian above. This derivation assumes a fixed physical Hilbert space; if the projector depends on the source, a justified identification of its ranges and the corresponding derivative terms are required.
+\subsection{Controlled inverse-moment remainder}
+For a positive diagonal source measure with finite inverse moments through order five, the exact identity
+\begin{equation}
+\frac{E}{E^2+x^2}=\frac1E-\frac{x^2}{E^3}+\frac{x^4}{E^3(E^2+x^2)}
+\end{equation}
+with $x=\hbar\omega$ implies
+\begin{equation}
+0\leq\chi(i\omega)-2I_{-1}+2x^2I_{-3}\leq2x^4I_{-5}.
+\end{equation}
+This bound justifies the low-frequency expansion but does not imply uniformity as a spectral threshold tends to zero. Trace moments and vacuum-source moments must be computed separately; a difference in the former does not imply a difference in the latter.
+\subsection{Independent matching and rejection criteria}
+For an independently normalized observable $O$ and an independent discrete benchmark $O_{\rm bench}$, the triangle inequality gives
+\begin{equation}
+\begin{aligned}
+|O_{\rm TFT}-O_{\rm target}|\leq{}&|O_{\rm TFT}-O_{\rm bench}|\\&+|O_{\rm bench}-O_{\rm target}|.
+\end{aligned}
+\end{equation}
+Both errors must vanish in a justified thermodynamic and refinement limit. The first calculation should preserve the original Hamiltonian and compare admissible holonomy deformations with a matched reference. A pure frame transformation must leave physical observables invariant. The physical source space must be identified before rank, inertia or pole calculations are interpreted. A source Hessian is not itself a one-particle-irreducible effective action; a dynamical construction and, where appropriate, a Legendre transform are required.
+A gravitational candidate fails the proposed correspondence if its normalized tensor response remains gapped, its residue vanishes, or its constraint algebra fails to approach the gravitational target. A gauge candidate fails if the physical low-energy representations are absent or the Ward identities are violated. A finite-volume success cannot override a failed volume-uniform estimate. These rejection criteria apply to the specified reconstruction, not to every possible microscopic model.
+The formal verification campaign should register the resolvent identity, matrix positivity, inverse-moment remainder and finite-dimensional covariance as distinct proof obligations. Numerical work should preserve exact source provenance, record normalization and test finite-size errors. No kernel verification or new numerical replay is reported here.
+
+\section{Conclusion}\label{conclusion}
+
+The most defensible formulation of This From That at its present stage
+is a microscopic research program investigating whether constrained
+relational transport and its interaction-induced quantum response can
+generate the distinct physical sectors observed in nature.
+
+The original transport dynamics supplies the candidate common origin.
+Spectral response supplies the mechanism through which collective
+behavior can be calculated. Dynamical selection determines which
+structures survive. Continuum reconstruction determines whether those
+structures become physical fields, and independent experimental
+correspondence determines whether the resulting theory describes nature.
+
+The proposed response architecture and research identifier are new
+specifications. The repository evidence is reported from the supplied
+research record; no new repository audit, joint response calculation,
+Lean verification or exhaustive novelty review is asserted.
+
+The central hypothesis can nevertheless be stated precisely:
+
+\begin{equation}
+\boxed{ \begin{gathered} \underbrace{\text{One constrained microscopic dynamics}} _{\text{Common origin}} \\[6pt] \Downarrow\\[6pt] \underbrace{\text{Distinct collective quantum responses}} _{\text{Physical differentiation}} \\[6pt] \Downarrow\\[6pt] \underbrace{\text{Coupled geometry, gauge fields and matter}} _{\text{Candidate physical unification}} \end{gathered} }
+\end{equation}
+
+The next breakthrough would be demonstrating that two physically
+distinct continuum sectors arise from this same microscopic response
+functional, with their properties derived rather than imposed.
+
+\end{document}

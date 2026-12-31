@@ -1,0 +1,186 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,longtable,array,xcolor,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\SM}{\mathrm{SM}}
+\newcommand{\TT}{\mathrm{TT}}
+\newcommand{\TFT}{\mathrm{TFT}}
+\title{\textsc{This From That}\\[8pt]\Large Bidirectional Reconstruction and Physical Equivalence\\[5pt]\large General Relativity, the Standard Model and Microscopic Correspondence}
+\author{Keith Blaze}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We formulate a reverse reconstruction program in which established general relativity (GR) and the Standard Model (SM) are constructed independently of the This From That (TFT) microscopic architecture. Discrete reference systems and explicit physical matching conditions separate structural resemblance from dynamical realization, continuum equivalence and empirical validation. A correspondence register specifies the proofs required for each sector. In particular, the BRIDGE-012--013 spectral-decoupling inequality is retained as an obstruction to identifying geometric softness with quantum gap closure. This manuscript consolidates the research discussion into a conditional specification, derives selected benchmark identities and identifies unresolved obligations. It does not assert a completed microscopic reconstruction or a new quantum gravity theory.
+\end{abstract}
+\tableofcontents
+\newpage
+\section{Method and logical independence}
+The proposed working designation TFT-PC-001 is provisional pending reconciliation with the canonical registry. The central change is to construct the physical target before attempting to identify its microscopic origin. The target is not an assumption about the microscopic Hamiltonian. It is an independently specified standard against which that Hamiltonian can fail.
+\begin{equation}
+\boxed{\begin{aligned}
+\mathfrak M_h&\longrightarrow\underbrace{\Gamma_{\TFT,h}}_{\text{Microscopic reconstruction}},\\
+\mathrm{GR}+\mathrm{SM}&\longrightarrow\underbrace{\Gamma_{\mathrm{target}}}_{\text{Independent physical target}}.
+\end{aligned}}
+\end{equation}
+The microscopic tuple comprises the complex, kinematic Hilbert space, transporters, observable algebra, Hamiltonian and state. Its refinement must preserve the defining relational rules, not merely subdivide the underlying geometry. The benchmark discretization is independently chosen to approximate known physics. The reconstruction map must not encode the desired answer by definition. Matching parameters used as inputs must be distinguished from held-out predictions.
+\section{Independent construction of general relativity}
+We use signature $(-,+,+,+)$ and natural units $\hbar=c=1$ unless stated otherwise. Spacetime is a four-dimensional Lorentzian manifold $(\mathcal M,g)$. The torsion-free metric-compatible connection and curvature are
+\begin{align}
+\Gamma^\rho_{\mu\nu}&=\tfrac12g^{\rho\sigma}(\partial_\mu g_{\nu\sigma}+\partial_\nu g_{\mu\sigma}-\partial_\sigma g_{\mu\nu}),\\
+R^\rho{}_{\sigma\mu\nu}&=\partial_\mu\Gamma^\rho_{\nu\sigma}-\partial_\nu\Gamma^\rho_{\mu\sigma}+\Gamma^\rho_{\mu\lambda}\Gamma^\lambda_{\nu\sigma}-\Gamma^\rho_{\nu\lambda}\Gamma^\lambda_{\mu\sigma},\\
+R_{\mu\nu}&=R^\rho{}_{\mu\rho\nu},\qquad R=g^{\mu\nu}R_{\mu\nu}.
+\end{align}
+The Einstein--Hilbert action, supplemented by the appropriate boundary term, is
+\begin{equation}S_g=\frac1{16\pi G}\int\sqrt{-g}(R-2\Lambda)\,\dd^4x+S_{\partial}.\end{equation}
+The identities $\delta\sqrt{-g}=-\tfrac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}$ and $\delta R=R_{\mu\nu}\delta g^{\mu\nu}+g^{\mu\nu}\delta R_{\mu\nu}$ give a bulk variation plus a boundary divergence. With the boundary variation canceled and $T_{\mu\nu}=-2(\sqrt{-g})^{-1}\delta S_m/\delta g^{\mu\nu}$, stationarity gives
+\begin{equation}\boxed{\underbrace{G_{\mu\nu}+\Lambda g_{\mu\nu}}_{\text{Geometry}}=\underbrace{8\pi G T_{\mu\nu}}_{\text{Matter response}}.}\end{equation}
+The contracted Bianchi identity $\nabla^\mu G_{\mu\nu}=0$ implies $\nabla^\mu T_{\mu\nu}=0$ on solutions. Lovelock's theorem restricts natural divergence-free symmetric metric tensors of the appropriate second-order class in four dimensions to the Einstein tensor and metric term \cite{lovelock}. This is conditional uniqueness, not a derivation of the metric or of $G$ and $\Lambda$.
+\subsection{Hamiltonian constraints and tensor radiation}
+In the ADM decomposition, $\dd s^2=-N^2\dd t^2+q_{ij}(\dd x^i+N^i\dd t)(\dd x^j+N^j\dd t)$. With $\pi^{ij}$ the momentum conjugate to $q_{ij}$, the vacuum constraints are
+\begin{align}
+\mathcal H&=\frac{16\pi G}{\sqrt q}(\pi_{ij}\pi^{ij}-\tfrac12\pi^2)-\frac{\sqrt q}{16\pi G}({}^{(3)}R-2\Lambda),\\
+\mathcal D_i&=-2q_{ij}\nabla_k\pi^{jk}.
+\end{align}
+For compatible smearing and boundary conditions the hypersurface-deformation brackets are
+\begin{align}
+\{D[\mathbf N],D[\mathbf M]\}&=D[[\mathbf N,\mathbf M]],\\
+\{D[\mathbf N],H[M]\}&=H[\mathcal L_{\mathbf N}M],\\
+\{H[N],H[M]\}&=D[q^{ij}(N\partial_jM-M\partial_jN)].
+\end{align}
+The structure functions depend on the metric. A generic closed Lie algebra is therefore not enough. Four independent first-class constraints remove eight of the twelve phase-space variables per spatial point, leaving $(12-8)/2=2$ configuration degrees of freedom under the usual regularity assumptions.
+Around flat vacuum spacetime the transverse-traceless quadratic action is
+\begin{equation}S^{(2)}_{\TT}=\frac1{64\pi G}\int\dd^4x\,[\dot h_{ij}^{\TT}\dot h_{ij}^{\TT}-\partial_kh_{ij}^{\TT}\partial_kh_{ij}^{\TT}].\end{equation}
+Its variation gives $\ddot h_{ij}^{\TT}-\nabla^2h_{ij}^{\TT}=0$, with $\omega^2=|\mathbf k|^2$. The two polarizations are helicities $\pm2$ upon linearized quantization. Gravitational waves are observed; individual gravitons are not. A microscopic theory must recover the physical tensor projector, positive kinetic normalization and constraint structure, not merely a vanishing eigenvalue. Weinberg's soft-graviton argument constrains universal coupling under scattering and Lorentz-invariance hypotheses \cite{weinberg}; Weinberg--Witten restrictions must also be addressed where their hypotheses apply \cite{ww}.
+\subsection{Classical solutions and empirical targets}
+The Schwarzschild exterior has $g_{tt}=-(1-2GM/r)$ and $g_{rr}=(1-2GM/r)^{-1}$; the Kerr solution describes rotating vacuum black holes. Homogeneous isotropic geometry yields
+\begin{align}H^2&=\frac{8\pi G}{3}\rho-\frac{k}{a^2}+\frac\Lambda3,\\ \ddot a/a&=-\frac{4\pi G}{3}(\rho+3p)+\frac\Lambda3.\end{align}
+These equations are target consequences, not evidence of microscopic emergence. Redshift, light deflection, orbital precession, binary pulsars and gravitational radiation supply independent empirical requirements \cite{will,ligo}.
+\section{Independent construction of the Standard Model}
+The local gauge algebra is $\mathfrak{su}(3)_C\oplus\mathfrak{su}(2)_L\oplus\mathfrak u(1)_Y$. The global gauge group may involve a quotient of the product by a subgroup of its common central kernel. The Lie algebra does not determine that global choice. With $Q=T_3+Y$, one generation in left-handed Weyl notation is
+\begin{equation}\mathcal R=(\mathbf3,\mathbf2)_{1/6}\oplus(\bar{\mathbf3},\mathbf1)_{-2/3}\oplus(\bar{\mathbf3},\mathbf1)_{1/3}\oplus(\mathbf1,\mathbf2)_{-1/2}\oplus(\mathbf1,\mathbf1)_1.\end{equation}
+There are three observed generations, eight gluons, the photon, charged and neutral weak bosons and the Higgs scalar. The minimal renormalizable model does not accommodate observed neutrino masses. Its conventional 19 parameters comprise three gauge couplings, two Higgs parameters, nine charged fermion masses, four quark mixing parameters and the strong CP angle. These are inputs rather than predictions of gauge symmetry \cite{pdg}.
+\subsection{Gauge curvature and running}
+For Hermitian generators with $\Tr(T^aT^b)=\delta^{ab}/2$,
+\begin{align}D_\mu&=\partial_\mu-igA_\mu,\\ F_{\mu\nu}&=\partial_\mu A_\nu-\partial_\nu A_\mu-ig[A_\mu,A_\nu],\\ [D_\mu,D_\nu]&=-igF_{\mu\nu}.
+\end{align}
+The gauge action is $-\tfrac14\int F^a_{\mu\nu}F^{a\mu\nu}\dd^4x$. QCD adds quark kinetic and mass terms. Its one-loop beta function is
+\begin{equation}\mu\frac{\dd g_s}{\dd\mu}=-\frac{g_s^3}{16\pi^2}(11-2n_f/3)+O(g_s^5).\end{equation}
+This establishes perturbative asymptotic freedom for the physical flavor counts. Low-energy QCD requires nonperturbative methods. The rigorous four-dimensional pure Yang--Mills existence and mass-gap problem remains distinct from numerical lattice evidence.
+\subsection{Higgs and fermion interactions}
+The Higgs doublet has hypercharge $1/2$ and potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. For $\mu^2,\lambda>0$, minimizing with respect to $H^\dagger H$ gives $v^2=\mu^2/\lambda$ in a gauge with $H_0=(0,v)^T/\sqrt2$. Expanding the scalar kinetic term and potential gives the tree-level relations
+\begin{align}m_W&=gv/2,&m_Z&=v\sqrt{g^2+g'^2}/2,&m_\gamma&=0,\\m_H&=\sqrt{2\lambda}v,& e&=g\sin\theta_W=g'\cos\theta_W.
+\end{align}
+The neutral fields mix as $A=B\cos\theta_W+W^3\sin\theta_W$ and $Z=-B\sin\theta_W+W^3\cos\theta_W$. The Yukawa Lagrangian is
+\begin{equation}\mathcal L_Y=-\bar Q_LY_dHd_R-\bar Q_LY_u\widetilde H u_R-\bar L_LY_eHe_R+\mathrm{h.c.}\end{equation}
+The resulting mass matrices are $M_f=vY_f/\sqrt2$. Pole masses require radiative matching. An independently predicted Higgs mass cannot be obtained by fitting the quartic to that same mass.
+\subsection{Anomaly cancellation}
+The mixed gravitational-hypercharge and cubic hypercharge sums per generation are
+\begin{align}
+\sum Y&=6/6-3(2/3)+3/3-2/2+1=0,\\
+\sum Y^3&=6(1/6)^3+3(-2/3)^3+3(1/3)^3+2(-1/2)^3+1=0.
+\end{align}
+The $SU(3)^2U(1)$ coefficient is proportional to $2(1/6)-2/3+1/3=0$; the $SU(2)^2U(1)$ coefficient to $3(1/6)-1/2=0$. The cubic color anomaly cancels between two triplets and two antitriplets. There are four weak doublets per generation, avoiding the conventional $SU(2)$ global anomaly. These exact checks do not select the representations dynamically or settle every global anomaly for arbitrary global gauge groups.
+\section{Combined physical target and quantum effective theory}
+With the chosen signature the combined classical action has the schematic form
+\begin{equation}\boxed{\begin{aligned}S_{\mathrm{target}}=\int\sqrt{-g}\,\dd^4x\Big[&\underbrace{\frac{R-2\Lambda}{16\pi G}}_{\text{Gravity}}-\underbrace{\tfrac14\sum_A F^A_{\mu\nu}F^{A\mu\nu}}_{\text{Gauge}}\\&+\mathcal L_{\mathrm{fermion}}-\underbrace{(D_\mu H)^\dagger D^\mu H}_{\text{Scalar kinetic term}}-V(H)+\mathcal L_Y\Big]+S_\partial.\end{aligned}}\end{equation}
+The fermion term uses a tetrad and compatible spin connection, with a consistent Clifford convention and Hermitian kinetic action. The covariant derivative has separate spin and internal connections,
+\begin{equation}D_\mu=\partial_\mu+\tfrac14\omega_{\mu ab}\gamma^{ab}-i\sum_Ag_A A_\mu^AT_A.\end{equation}
+This is structural unity without identification of the distinct connections. It does not exclude conventional grand unification. The low-energy quantum effective action includes loops, nonlocal contributions and local higher-dimension operators, including curvature-squared terms and nonminimal Higgs-curvature coupling. Coefficients depend on matching conventions and operator redundancies. In four dimensions the Gauss--Bonnet combination relates curvature-squared terms. Gravity is a useful low-energy quantum effective field theory, not a demonstrated ultraviolet completion \cite{donoghue}.
+\section{Independent discrete benchmarks}
+\subsection{Regge geometry}
+For a Euclidean piecewise-flat four-dimensional geometry, $\epsilon_b=2\pi-\sum_{\sigma\supset b}\theta_{\sigma b}$ at a triangular hinge $b$. The discretization of the curvature integral is $2\sum_b A_b\epsilon_b$. The corresponding Einstein--Hilbert functional is
+\begin{equation}S_R=\frac1{8\pi G}\sum_b A_b\epsilon_b-\frac\Lambda{8\pi G}\sum_\sigma V_\sigma.\end{equation}
+Lorentzian hinges require signature-appropriate angle and action conventions. Curvature-measure convergence under controlled Riemannian approximations is established in Cheeger, M\"uller and Schrader \cite{cms}; it does not automatically establish Lorentzian dynamics. The required tests are $S_h\to S$, $\delta S_h\to\delta S$ and $\delta^2 S_h\to\delta^2 S$ in suitable topologies. Mesh regularity, shared-edge consistency, boundary conditions and stability of stationary solutions are independent obligations.
+\subsection{Wilson gauge theory}
+For smooth gauge fields and consistently oriented links, $U_{x+h\hat\mu,x}=I+ighA_\mu(x)+O(h^2)$. The exact link transformation $U_{yx}\mapsto G_yU_{yx}G_x^{-1}$ implies
+\begin{equation}A'_\mu=GA_\mu G^{-1}-\frac{i}{g}(\partial_\mu G)G^{-1}.\end{equation}
+Taylor expansion of the ordered plaquette product gives $U_p=\exp(igh^2F_{\mu\nu}+O(h^3))$ for the matching orientation. Tracelessness and unitarity eliminate the linear real trace contribution, so
+\begin{equation}1-\frac1N\operatorname{ReTr}U_p=\frac{g^2h^4}{2N}\Tr F_{\mu\nu}^2+O(h^5).\end{equation}
+With $\beta=2N/g^2$ and one plaquette per unordered direction pair, the Wilson action converges classically to $\tfrac14\int F^a_{\mu\nu}F^a_{\mu\nu}\dd^4x$ under smoothness and Riemann-sum hypotheses \cite{wilson}. This does not prove quantum continuum existence.
+\subsection{Lattice chirality}
+The Ginsparg--Wilson relation and Hermiticity condition are
+\begin{equation}\gamma_5D+D\gamma_5=hD\gamma_5D,\qquad D^\dagger=\gamma_5D\gamma_5.\end{equation}
+Multiplication by $\gamma_5$ gives $D+D^\dagger=hD^\dagger D$. Thus $\widehat\gamma_5=\gamma_5(1-hD)$ satisfies
+\begin{equation}\widehat\gamma_5^2=(1-hD^\dagger)(1-hD)=I.\end{equation}
+It is Hermitian and defines projectors $(I\pm\widehat\gamma_5)/2$. The proposed dimensionless defect is $h\|\gamma_5D+D\gamma_5-hD\gamma_5D\|$. Its vanishing is not sufficient for locality, correct index, gauge-invariant measure or absence of mirror modes. L\"uscher's exact lattice symmetry and anomaly-free Abelian construction provide independent benchmarks \cite{luscher,abelian}.
+\section{Microscopic response and tested obstructions}
+For a smooth finite-dimensional Hamiltonian with isolated simple ground state, differentiation of the eigenvalue equation and projection orthogonal to the ground state gives
+\begin{equation}\boxed{\partial_i\partial_j E_0=\underbrace{\langle H_{ij}\rangle_0}_{\text{Direct stiffness}}-\underbrace{2\operatorname{Re}\sum_{n>0}\frac{\langle0|H_i|n\rangle\langle n|H_j|0\rangle}{E_n-E_0}}_{\text{Spectral backreaction}}.}\end{equation}
+Indeed, in a parallel-transport phase convention $|\partial_j0\rangle=-\sum_{n>0}|n\rangle\langle n|H_j|0\rangle/(E_n-E_0)$; differentiation of the Hellmann--Feynman identity gives the formula. Degenerate ground spaces require a separate projector treatment.
+The gravitational target is a physical inverse kernel $K_{\TT}=-Z_t\omega^2+Z_s|\mathbf k|^2+o(\omega^2+|\mathbf k|^2)$ with $Z_t,Z_s>0$, two tensor polarizations and $c_*^2=Z_s/Z_t$. A static cancellation alone is insufficient. The original Hamiltonian must supply the symplectic structure, constraints and normalization without fitting the stiffness.
+\subsection{BRIDGE-012--013: softness is not gap closure}
+The reported exact transverse connection-Laplacian eigenvalue for the half-turn chain is
+\begin{equation}\lambda_N^\perp=4\sin^2(\pi/(2N))=\pi^2/N^2+O(N^{-4}).\end{equation}
+For the specified bondwise collinear transported source, positive connected spectral measure and fixed exchange normalization, the reported BRIDGE-013 estimate is
+\begin{equation}\Delta_N g_N\le M_{1,N}\le J_{\mathrm{ex}}s^2\lambda_N^\perp,\end{equation}
+where $g_N$ is the total connected spectral weight and $\Delta_N$ the source threshold. Since $\chi_N(i\xi)=2\int E/(E^2+\hbar^2\xi^2)\,\dd\nu_N(E)$, positivity and support above $\Delta_N>0$ imply
+\begin{equation}\chi_N(i\xi)\le 2g_N/\Delta_N\le 2J_{\mathrm{ex}}s^2\lambda_N^\perp/\Delta_N^2.\end{equation}
+If $\inf_N\Delta_N\ge\Delta_*>0$, the elementary bound $\sin x\le x$ gives
+\begin{equation}\boxed{0\le\chi_N(0)\le\frac{2\pi^2J_{\mathrm{ex}}s^2}{\Delta_*^2N^2}.}\end{equation}
+This is a conditional decoupling theorem, not a proof of a uniform quantum gap for the chain. A persistent unrenormalized variance is incompatible with a uniform positive source threshold under these hypotheses. For a rescaled source $Z_NQ_N$, persistent response under a uniform gap requires $Z_N^2\lambda_N^\perp$ not to vanish; this is necessary, not sufficient. The graviton target is a massless pole with positive surviving residue in a fixed physical propagator normalization, not merely a soft geometric eigenvalue. The momentum dependence of the raw massless spectral measure must not be confused with the pole residue.
+\subsection{Other reported TFT obstructions}
+GAUGE-003A reports a ninefold kinetic ground obstruction in the reduced pair-cover model. GAUGE-003B reports that paired candidate color generators annihilate the selected ground projector in the specified second-order spin-inclusive model. Neither establishes physical color. COSMO-026 reports that a uniformly gapped fixed-regulator physical sector excludes a zero-energy pole of a normalized connected composite in that sector. This does not rule out a distinct sector or a different continuum scaling. BRIDGE-014 retains the unresolved volume-uniform many-body certification problem. These statuses are inherited from the research discussion, not freshly verified against the repository.
+\section{Spectral positivity and quantum reconstruction}
+For a positive measure on positive energies with finite inverse moments, $m_j=\int E^{-j}\dd\nu(E)$, Cauchy--Schwarz applied to $E^{-(j-1)/2}$ and $E^{-(j+1)/2}$ yields $m_j^2\le m_{j-1}m_{j+1}$. More generally the moment matrix is positive because $\sum_{ij}\bar c_i c_jm_{i+j}=\int|\sum_i c_i E^{-i}|^2\dd\nu\ge0$. Equality in the log-convexity inequality for a nonzero measure requires support at a single positive energy. These are conditional spectral restrictions, not a complete quantum field theory. Euclidean reconstruction requires suitable regularity, covariance, reflection positivity, symmetry and clustering conditions \cite{os1,os2}. In particular $\langle(\Theta F)^*F\rangle_E\ge0$ for positive-time observables (with reflection and conjugation conventions fixed) is a stronger field-level requirement than positivity of one response measure.
+\section{Physical correspondence and proof register}
+\small
+\begin{longtable}{p{.18\textwidth}p{.19\textwidth}p{.19\textwidth}p{.33\textwidth}}
+\toprule TFT structure & Established physics & Present correspondence & Required proof\\\midrule\endhead
+Microscopic transporters & Gauge connections & Structural & Continuum connection, gauge covariance and physical group selection.\\
+Closed-loop holonomy & Yang--Mills curvature & Structural & Controlled small-loop limit and normalized kinetic action.\\
+Spin-permutation fibers & Chiral matter & Candidate; obstruction & Physical chiral representations, anomaly cancellation, no unwanted mirrors.\\
+Simplicial geometry & Regge calculus & Partial & Regge-to-Einstein convergence of action, variations and constraints.\\
+Spectral response & Quantum susceptibility & Conditional & Normalized correlators, excitation energies and surviving residues.\\
+Variational dynamics & Coupled actions & Structural & Original microscopic action generating all coupled sectors.\\
+Geometric Hessian & Gravitational propagator & Candidate; obstruction & Two massless tensor modes, positive residues and constraint closure.\\
+Spectral positivity & Positive quantum measures & Conditional & Positive causal local continuum reconstruction.\\
+Interface constraints & Gauge and gravity constraints & Partial & Nonanomalous physical constraint algebra.\\
+Scale-dependent dynamics & Renormalization group & Conditional & Running couplings, thresholds and regulator independence.\\
+Geometric softness & Massless excitations & Tested obstruction & Quantum gap closure with surviving normalized pole weight; preserve BRIDGE-012--013.\\
+Distinct spectral sectors & Particle sectors & Conditional & Physical quantum numbers, masses, dispersion and interactions.\\\bottomrule
+\end{longtable}
+\begin{longtable}{p{.25\textwidth}p{.25\textwidth}p{.42\textwidth}}
+\toprule Additional obligation & Target & Acceptance condition\\\midrule\endhead
+Refinement & Continuum theory & Compatible maps preserving original microscopic rules.\\
+Local interactions & Local quantum theory & Volume-uniform stability and locality estimates.\\
+Vacuum selection & Higgs sector & Derived potential and physical vacuum.\\
+Fermion interactions & Yukawa sector & Derived mass and mixing matrices.\\
+Directional geometry & Lorentzian spacetime & Common limiting light cone and Lorentz covariance.\\
+Matter--geometry interface & Equivalence principle & Universal gravitational coupling and mixed Ward identities.\\
+Normalization & Physical constants & Independently predicted dimensionless quantity.\\
+Observation & Experiment & Held-out prediction with uncertainties and falsification criterion.\\\bottomrule
+\end{longtable}
+\normalsize
+\section{Master matching criterion}
+Let $O$ be a gauge-invariant observable or a suitably defined physical vertex with common renormalization and normalization $s_O>0$. For benchmark $B$, microscopic $M$ and target $T$, the triangle inequality gives
+\begin{equation}\boxed{|M-T|\le\underbrace{|M-B|}_{\text{Microscopic matching error}}+\underbrace{|B-T|}_{\text{Discretization error}}.}\end{equation}
+Consequently, if both errors tend to zero in a justified common limit, $M\to T$. This is an elementary conditional theorem, not evidence that either error has been controlled for TFT. Define $\varepsilon_O(h,L)=|O_{\TFT}(h,L)-O_{\mathrm{target}}|/s_O$. The proposed target is
+\begin{equation}\lim_{h\to0}\lim_{L\to\infty}\varepsilon_O(h,L)=0\quad(O\in\mathcal O).\end{equation}
+The order of thermodynamic, vacuum and refinement limits must be justified; a joint limit may be needed. Effective actions are compared modulo permitted field redefinitions, boundary terms, gauge choices and common renormalization conventions. Convergence of action values does not imply derivative convergence: $f_n(x)=\sin(nx)/n$ converges uniformly to zero but $f_n'(0)=1$. Thus physical vertices and correlators require separate control. A finite observable set establishes only scoped correspondence, not full equivalence. Full equivalence requires a sufficiently separating class and compatible state and observable maps.
+\section{Locality and research execution}
+The extensive perturbation restriction reported in FM.33 must not be replaced by a volume-independent claim without proof. For bounded-degree nearest-neighbor interactions $\Phi$, a candidate interaction norm is $\|\Phi\|_\mu=\sup_x\sum_{X\ni x}|X|e^{\mu\operatorname{diam}X}\|\Phi(X)\|$. If degree is bounded by $d_*$ and each bond term by $|a|v_*$, then $\|\Phi\|_\mu\le2e^\mu d_*v_*|a|$ for unit edge length. This elementary bound does not imply spectral stability in a degenerate atomic ground space. Connected expansions, applicability of stability theorems and local excitation protection must be proved separately from global band isolation.
+The execution sequence begins with independent GR and SM constructions, then discrete gravitational and gauge benchmarks, followed by microscopic locality, gravitational matching, gauge and matter matching, mixed effective vertices, quantitative parameter reconstruction and held-out empirical validation. Each stage should register assumptions, exact equation identifiers, analytical proofs, computational certificates and formalizable Lean obligations. Existing negative results must remain visible. Kernel checking should use the canonical Lean version and reject unfinished proofs and unauthorized axioms. A mathematical verification certificate is not a physical validation certificate.
+\section{Conclusion and scope}
+Established mathematics supplies the target, not the microscopic origin. The proposed program uses independently constructed physical theories to constrain the original Hamiltonian without circular reasoning. Its strongest immediate tests are the tensor and constraint benchmark, volume-uniform locality and the chiral representation benchmark. Success in one sector closes a scoped obligation; failure identifies an obstruction. The present document consolidates the conversation and includes selected analytical derivations, not a complete textbook construction, a fresh repository audit, new Lean verification or an exhaustive literature review. The proposed identifier and matching conventions require canonical reconciliation. No claim of a completed grand unified theory, continuum Yang--Mills construction or independently verified physical constant is made.
+\begin{thebibliography}{99}
+\bibitem{lovelock} D. Lovelock, The Einstein tensor and its generalizations, J. Math. Phys. 12, 498 (1971).
+\bibitem{weinberg} S. Weinberg, Photons and gravitons in S-matrix theory, Phys. Rev. 135, B1049 (1964).
+\bibitem{ww} S. Weinberg and E. Witten, Limits on massless particles, Phys. Lett. B 96, 59 (1980).
+\bibitem{will} C. M. Will, The confrontation between general relativity and experiment, Living Rev. Relativ. 17, 4 (2014).
+\bibitem{ligo} B. P. Abbott et al., Observation of gravitational waves from a binary black hole merger, Phys. Rev. Lett. 116, 061102 (2016).
+\bibitem{pdg} Particle Data Group, Review of Particle Physics, \url{https://pdg.lbl.gov/}.
+\bibitem{donoghue} J. F. Donoghue, General relativity as an effective field theory: The leading quantum corrections, Phys. Rev. D 50, 3874 (1994).
+\bibitem{cms} J. Cheeger, W. M\"uller and R. Schrader, On the curvature of piecewise flat spaces, Commun. Math. Phys. 92, 405 (1984).
+\bibitem{wilson} K. G. Wilson, Confinement of quarks, Phys. Rev. D 10, 2445 (1974).
+\bibitem{luscher} M. L\"uscher, Exact chiral symmetry on the lattice and the Ginsparg--Wilson relation, Phys. Lett. B 428, 342 (1998).
+\bibitem{abelian} M. L\"uscher, Abelian chiral gauge theories on the lattice with exact gauge invariance, Nucl. Phys. B 549, 295 (1999).
+\bibitem{os1} K. Osterwalder and R. Schrader, Axioms for Euclidean Green's functions, Commun. Math. Phys. 31, 83 (1973).
+\bibitem{os2} K. Osterwalder and R. Schrader, Axioms for Euclidean Green's functions II, Commun. Math. Phys. 42, 281 (1975).
+\bibitem{gu} Z.-C. Gu and X.-G. Wen, Emergence of helicity $\pm2$ modes (gravitons) from qubit models, Nucl. Phys. B 863, 90 (2012).
+\bibitem{wald} R. M. Wald, General Relativity (University of Chicago Press, 1984).
+\bibitem{tft} K. Blaze, This From That research repository, \url{https://github.com/BLZIX989/This-From-That}. Historical discussion reference; no fresh repository verification for this manuscript.
+\end{thebibliography}
+\end{document}
