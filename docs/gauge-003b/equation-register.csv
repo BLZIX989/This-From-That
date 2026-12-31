@@ -1,4 +1,18 @@
 id,subject,verification,scope,canonical_anchors
+G3B.001,spin-inclusive spectral projector factorization,analytic,each fixed spin assignment and local neutral character,FM.34;GAU.026–029
+G3B.002,exact spin raising channel,analytic and symbolic 15 by 3 isometry,spin one to spin two variational comparison,FM.34
+G3B.003,maximal spin ground energy ordering,analytic,all original atomic spin assignments; no uniqueness,MS.09
+G3B.004,local response and spectral width,analytic and exact bond spectra,paired block; width 71960,FM.34;G3A.012
+G3B.005,two-site reset variational inequality,analytic and exact bond spectrum,triangle-free orbit graph,FM.34
+G3B.006,commutator strict response bound,analytic and rational arithmetic,arbitrary rotated links in isolated pair sector,G3B.004–005
+G3B.007,strict pair ground separation,analytic and exact witness constant,all 9000 paired positions; gap at least J/20724481,GRSM.B11
+G3B.008,spin pair equivalence classes,analytic and exact geometric maps,5400 and 3600 blocks; at most two operator types,G3A.001;CAL.524
+G3B.009,sector energy enclosures,analytic and exact matching,ground bounds not actual eigenvalues,FM.34
+G3B.010,second and third trace moments,analytic and exact bond traces,centered K; no cross-pair splitting,FM.34
+G3B.011,full ground Feshbach comparison,analytic norm bound,triangle-free finite model and x less than one,FM.32–35
+G3B.012,vanishing paired ground-state weight,analytic and rational numerical bound,normalized atomic ground component as a tends to zero,GRSM.B11
+G3B.013,excited-sector selection frontier,scope assessment,physical color remains open,SEL-001;BRIDGE-014;GRSM.B11
+id,subject,verification,scope,canonical_anchors
 G3B.001,Spin-inclusive original H2 and Casimir blocks,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
 G3B.002,Neutral multiplicity formula,analytic and exact certificate,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017
 G3B.003,Physical block factorization,analytic,finite second-order spin-inclusive block; not physical QCD,FM.34–35;EX.03;CAL.524;GAU.026–029;GAU2.009–012;G3A.009–012;GAU3.014–017

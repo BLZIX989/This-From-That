@@ -1,0 +1,39 @@
+name: GAUGE-003B exact spin comparison
+on:
+  push:
+    paths:
+      - 'computational/gauge-003b/**'
+      - 'computational/bridge-003/**'
+      - 'docs/gauge-003b/**'
+      - '.github/workflows/gauge-003b.yml'
+  pull_request:
+    paths:
+      - 'computational/gauge-003b/**'
+      - 'computational/bridge-003/**'
+      - 'docs/gauge-003b/**'
+      - '.github/workflows/gauge-003b.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install sympy==1.14.0
+      - name: Verify scoped provenance
+        run: |
+          python - <<'PY'
+          import csv, hashlib
+          from pathlib import Path
+          with Path("computational/gauge-003b/provenance.csv").open() as f:
+              for row in csv.DictReader(f):
+                  p = Path(row["path"])
+                  assert p.read_bytes() == Path(row["archive_member"]).read_bytes()
+                  assert hashlib.sha256(p.read_bytes()).hexdigest() == row["sha256"]
+          PY
+      - name: Replay exact spin comparison
+        run: python computational/gauge-003b/certificate.py --check computational/gauge-003b/results.json
