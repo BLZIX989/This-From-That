@@ -1,0 +1,599 @@
+{
+  "U_equals_kappa_equals_one": {
+    "E2_coefficient": "-5/2",
+    "E4_antibonding": "191/48",
+    "E4_bonding": "-329/48",
+    "splitting_coefficient": "65/6"
+  },
+  "arithmetic": "exact rational CAR and symbolic U,kappa",
+  "atomic_dimension": 10,
+  "checkpoint": "TFT-GAUGE-002",
+  "color_block_dimension": 6,
+  "diagonal_M3_commutes_fourth_order": true,
+  "folded_norm_coefficient": "(4*U**2 + 2*U*k + k**2)/(U**2*(U + k)**2)",
+  "fourth_diagonal": "(-32*U**4 - 32*U**3*k - 14*U**2*k**2 + 6*U*k**3 + 3*k**4)/(2*U**2*k*(U + k)**3*(2*U + k))",
+  "fourth_transfer": "-(4*U + k)*(4*U**2 + 7*U*k + 2*k**2)/(U**2*k*(U + k)**2*(2*U + k))",
+  "gauge_fixed_ambient_dimension": 4096,
+  "local_commutator_witness": "-(4*U + k)*(4*U**2 + 7*U*k + 2*k**2)/(U**2*k*(U + k)**2*(2*U + k))",
+  "one_orbit_CAR_basis_checked": 64,
+  "original_link_ambient_dimension": 16384,
+  "original_link_checks": [
+    {
+      "U": "1",
+      "fourth_diagonal": "-23/16",
+      "fourth_transfer": "-65/12",
+      "kappa": "1",
+      "original_h_matrix_entries_each": 100,
+      "second_order_m2": "5/2"
+    },
+    {
+      "U": "2",
+      "fourth_diagonal": "-1217/21000",
+      "fourth_transfer": "-209/525",
+      "kappa": "3",
+      "original_h_matrix_entries_each": 100,
+      "second_order_m2": "11/10"
+    },
+    {
+      "U": "3/2",
+      "fourth_diagonal": "-52864/24167",
+      "fourth_transfer": "-24320/5577",
+      "kappa": "2/3",
+      "original_h_matrix_entries_each": 100,
+      "second_order_m2": "80/39"
+    }
+  ],
+  "pair_transport": {
+    "components": [
+      {
+        "edges": 3600,
+        "fundamental_cycles": 1801,
+        "holonomy": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "holonomy_order": 2,
+        "nodes": 1800,
+        "parallel_color_traceless_lie_dimension": 4,
+        "parallel_color_unitary_commutant_dimension": 5,
+        "root_pair": [
+          0,
+          1
+        ]
+      },
+      {
+        "edges": 3600,
+        "fundamental_cycles": 1801,
+        "holonomy": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        "holonomy_order": 2,
+        "nodes": 1800,
+        "parallel_color_traceless_lie_dimension": 4,
+        "parallel_color_unitary_commutant_dimension": 5,
+        "root_pair": [
+          0,
+          2
+        ]
+      },
+      {
+        "edges": 7200,
+        "fundamental_cycles": 3601,
+        "holonomy": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        "holonomy_order": 1,
+        "nodes": 3600,
+        "parallel_color_traceless_lie_dimension": 8,
+        "parallel_color_unitary_commutant_dimension": 9,
+        "root_pair": [
+          0,
+          3
+        ]
+      },
+      {
+        "edges": 3600,
+        "fundamental_cycles": 1801,
+        "holonomy": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "holonomy_order": 2,
+        "nodes": 1800,
+        "parallel_color_traceless_lie_dimension": 4,
+        "parallel_color_unitary_commutant_dimension": 5,
+        "root_pair": [
+          0,
+          5
+        ]
+      }
+    ],
+    "edges": 18000,
+    "fundamental_cycles": 9004,
+    "group_pair_products_checked": 8640,
+    "nodes": 9000,
+    "scope": "signed multiplicity coefficient transport; not the full fourth-order Hamiltonian or an isolated spectral band"
+  },
+  "physical_dimension": 1024,
+  "second_order": "-(4*U + k)/(U*(U + k))",
+  "transfer_channel_weights_(first_e,middle_defects,middle_e,last_e)": {
+    "(0, 0, 1, 0)": "1/2",
+    "(0, 0, 1, 1)": "3/2",
+    "(0, 2, 0, 1)": "1",
+    "(0, 2, 1, 0)": "1/2",
+    "(0, 2, 1, 1)": "5/2",
+    "(1, 0, 1, 0)": "3/2",
+    "(1, 0, 1, 1)": "9/2",
+    "(1, 2, 0, 0)": "1",
+    "(1, 2, 0, 1)": "2",
+    "(1, 2, 1, 0)": "5/2",
+    "(1, 2, 1, 1)": "13/2"
+  }
+  "benchmarks": [
+    {
+      "U": 1,
+      "atomic_spin_dimension": 64,
+      "denominator_L": 6,
+      "energy_derivative_coefficient": [
+        [
+          "-7/4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-7/4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-7/4"
+        ]
+      ],
+      "energy_derivative_leakage_squared": [
+        "0",
+        "0",
+        "0"
+      ],
+      "fourth_order": [
+        [
+          "-93/16",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-93/16",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-93/16"
+        ]
+      ],
+      "fourth_order_pair_transfer": [
+        [
+          "-65/12",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-65/12",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-65/12"
+        ]
+      ],
+      "gauss_invariance_tests": 54,
+      "kappa": 1,
+      "kinematic_fourier_dimension": 16384,
+      "leakage_squared_f4": [
+        "4225/144",
+        "4225/144",
+        "4225/144"
+      ],
+      "output_support_sizes": [
+        32,
+        32,
+        32
+      ],
+      "second_order": [
+        [
+          "-5/2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-5/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-5/2"
+        ]
+      ],
+      "second_order_leakage_squared": [
+        "0",
+        "0",
+        "0"
+      ],
+      "third_order_zero": true
+    },
+    {
+      "U": 2,
+      "atomic_spin_dimension": 64,
+      "denominator_L": 60,
+      "energy_derivative_coefficient": [
+        [
+          "-7/12",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-7/12",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-7/12"
+        ]
+      ],
+      "energy_derivative_leakage_squared": [
+        "0",
+        "0",
+        "0"
+      ],
+      "fourth_order": [
+        [
+          "-877/540",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-877/540",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-877/540"
+        ]
+      ],
+      "fourth_order_pair_transfer": [
+        [
+          "-8/5",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-8/5",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-8/5"
+        ]
+      ],
+      "gauss_invariance_tests": 54,
+      "kappa": 1,
+      "kinematic_fourier_dimension": 16384,
+      "leakage_squared_f4": [
+        "64/25",
+        "64/25",
+        "64/25"
+      ],
+      "output_support_sizes": [
+        32,
+        32,
+        32
+      ],
+      "second_order": [
+        [
+          "-3/2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-3/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-3/2"
+        ]
+      ],
+      "second_order_leakage_squared": [
+        "0",
+        "0",
+        "0"
+      ],
+      "third_order_zero": true
+    },
+    {
+      "U": 1,
+      "atomic_spin_dimension": 64,
+      "denominator_L": 12,
+      "energy_derivative_coefficient": [
+        [
+          "-4/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-4/3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-4/3"
+        ]
+      ],
+      "energy_derivative_leakage_squared": [
+        "0",
+        "0",
+        "0"
+      ],
+      "fourth_order": [
+        [
+          "-151/54",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-151/54",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-151/54"
+        ]
+      ],
+      "fourth_order_pair_transfer": [
+        [
+          "-13/6",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-13/6",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-13/6"
+        ]
+      ],
+      "gauss_invariance_tests": 54,
+      "kappa": 2,
+      "kinematic_fourier_dimension": 16384,
+      "leakage_squared_f4": [
+        "169/36",
+        "169/36",
+        "169/36"
+      ],
+      "output_support_sizes": [
+        32,
+        32,
+        32
+      ],
+      "second_order": [
+        [
+          "-2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-2"
+        ]
+      ],
+      "second_order_leakage_squared": [
+        "0",
+        "0",
+        "0"
+      ],
+      "third_order_zero": true
+    }
+  ],
+  "offdiagonal_character_weights_zero": true,
+  "scope": "one canonical FM.17 link in adapted frames; two active orbit pairs, four polarized spectator pairs; E=0 Feshbach coefficients; full graph transfer follows from separate support theorem",
+  "transfer_sign": "strictly negative for all U,kappa>0",
+  "transfer_symbolic_weights": [
+    {
+      "first_electric": 0,
+      "last_electric": 0,
+      "middle_doublons": 0,
+      "middle_electric": 1,
+      "weight": "1/2"
+    },
+    {
+      "first_electric": 0,
+      "last_electric": 0,
+      "middle_doublons": 2,
+      "middle_electric": 1,
+      "weight": "1/2"
+    },
+    {
+      "first_electric": 0,
+      "last_electric": 1,
+      "middle_doublons": 0,
+      "middle_electric": 1,
+      "weight": "3/2"
+    },
+    {
+      "first_electric": 0,
+      "last_electric": 1,
+      "middle_doublons": 2,
+      "middle_electric": 0,
+      "weight": "1"
+    },
+    {
+      "first_electric": 0,
+      "last_electric": 1,
+      "middle_doublons": 2,
+      "middle_electric": 1,
+      "weight": "5/2"
+    },
+    {
+      "first_electric": 1,
+      "last_electric": 0,
+      "middle_doublons": 0,
+      "middle_electric": 1,
+      "weight": "3/2"
+    },
+    {
+      "first_electric": 1,
+      "last_electric": 0,
+      "middle_doublons": 2,
+      "middle_electric": 0,
+      "weight": "1"
+    },
+    {
+      "first_electric": 1,
+      "last_electric": 0,
+      "middle_doublons": 2,
+      "middle_electric": 1,
+      "weight": "5/2"
+    },
+    {
+      "first_electric": 1,
+      "last_electric": 1,
+      "middle_doublons": 0,
+      "middle_electric": 1,
+      "weight": "9/2"
+    },
+    {
+      "first_electric": 1,
+      "last_electric": 1,
+      "middle_doublons": 2,
+      "middle_electric": 0,
+      "weight": "2"
+    },
+    {
+      "first_electric": 1,
+      "last_electric": 1,
+      "middle_doublons": 2,
+      "middle_electric": 1,
+      "weight": "13/2"
+    }
+  ]
+}

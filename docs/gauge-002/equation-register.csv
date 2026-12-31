@@ -1,0 +1,30 @@
+id,subject,verification,scope,canonical_anchors
+G2.001,exact hole-down basis,analytic and 64 CAR columns,one edge two active orbits,FM.08;FM.15–18
+G2.002,gauge-fixed isometry,analytic and original h tests,physical diagonal invariant space,FM.09–12;FM.14
+G2.003,defect-electric resolvent,analytic and symbolic,zero atomic channel excluded,FM.34–35
+G2.004,ten state atomic basis,analytic and exact enumeration,matched highest weight states,GAU.028–029
+G2.005,Feshbach expansion,analytic,finite band,FM.35
+G2.006,normalized fourth operator,analytic and symbolic,folded anticommutator retained,FM.35
+G2.007,second order scalar block,exact symbolic,six atomic color states,FM.34;EX.03
+G2.008,fourth diagonal coefficient,exact symbolic and original h,isolated edge,FM.35
+G2.009,negative fourth transfer,exact symbolic and original h,all U and kappa positive,FM.35
+G2.010,local commutator obstruction,analytic and exact,undressed paired generators,GAU.029
+G2.011,diagonal multiplicity symmetry,analytic and exact H4,isolated two-orbit edge,GAU.029
+G2.012,position splitting and dressing obstruction,analytic and exact,isolated degenerate H2 block,FM.35
+G2.013,full graph matrix-element locality,analytic,four hop witness not full effective spectrum,FM.17–18;FM.35
+G2.014,signed pair transport,analytic and exact,edge transfer coefficient color factor,FM.16;CAL.524
+G2.015,pair cover decomposition,analytic and exact,9000 vertices and 9004 loops,GAH.022
+G2.016,parallel color centralizers,analytic and exact,transport only not physical gauge symmetry,GRSM.B11
+id,subject,evidence,canonical_dependencies,disposition
+GAU2.001,exact Feshbach expression,analytic FM.35,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.002,convergent coefficient expansion,analytic,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.003,second third fourth order reduced coefficients,analytic,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.004,finite resolvent tail estimate,analytic,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.005,one-bond active carrier dimension,exact combinatorics,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.006,normalized neutral source and destination states,exact checked,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.007,denominator-resolved fourth-order transfer weights,exact symbolic path sums,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.008,transfer all positive U kappa and E below atomic gap,analytic with exact symbolic certificate,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.009,closed rational zero-energy transfer,exact checked,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.010,full-graph fourth-order support noncancellation,analytic support proof,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.011,fixed-pair leakage and commutator lower bound,analytic with exact witness,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement
+GAU2.012,nonzero exact Feshbach transfer for small hopping,analytic finite bound,FM.05–19; FM.32–35; MS.09; GAU.026–029; GRSM.B11,new scoped identifier; no historical replacement

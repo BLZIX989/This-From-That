@@ -77,3 +77,12 @@ jobs:
 
       - name: Rerun GAUGE-001 exact joint holonomy and symmetry certificates
         run: python computational/gauge-001/certificate.py --check computational/gauge-001/results.json
+      - name: Rerun GAUGE-001 algebra and original holonomy certificate
+        run: python computational/gauge-001/certificate.py --check computational/gauge-001/results.json
+
+      - name: Rerun GAUGE-HOLONOMY-001 joint projectivity and spin certificates
+        run: python computational/gauge-holonomy/certificate.py --check computational/gauge-holonomy/results.json
+
+      - name: Rerun GAUGE-002 exact fourth-order pair transfer and color transport
+      - name: Rerun GAUGE-002 exact collective transfer certificate
+        run: python computational/gauge-002/certificate.py --check computational/gauge-002/results.json
