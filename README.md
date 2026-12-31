@@ -16,6 +16,7 @@
 
 | Resource | What it contains |
 | --- | --- |
+| [REV.01–40 running proof manuscript](manuscripts/reverse-reconstruction/TFT_REV_001_004_Working_Proofs.pdf) | Cumulative formatted reference derivations, source and SHA-256 evidence ledger |
 | [REV-003 — electroweak breaking and flavor](docs/reverse-reconstruction/electroweak-flavor.md) | Classical/tree mass, vacuum, Higgs vertices and flavor nonselection |
 | [REV-004 — nonlinear GR and ADM constraints](docs/reverse-reconstruction/nonlinear-gravity.md) | Metric variation, GHY, ADM Hamiltonian and classical vacuum bracket |
 | [REV-002 — full chiral and stress vertices](docs/reverse-reconstruction/chiral-stress-vertices.md) | Conditional hypercharge reconstruction, central kernel, chiral and stress insertions, 45 exact checks and 18 verified Lean declarations |

@@ -18,6 +18,8 @@ jobs:
           python-version: '3.11'
       - name: Verify archival provenance
         run: python scripts/check_repository.py
+      - name: Verify cumulative reverse-reconstruction SHA-256 ledger
+        run: sha256sum -c docs/reverse-reconstruction/SHA256SUMS
 
   lean:
     needs: integrity
