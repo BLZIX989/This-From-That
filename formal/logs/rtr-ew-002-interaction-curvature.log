@@ -1,0 +1,11 @@
+ewstage/formal/lean-4.19/rtr-ew-002/InteractionCurvature.lean:35:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.InteractionCurvature.inverse_response_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.InteractionCurvature.hopping_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.InteractionCurvature.electric_weight_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.InteractionCurvature.source_coefficient_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.InteractionCurvature.laplacian_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.InteractionCurvature.laplacian_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.InteractionCurvature.uniform_source_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.InteractionCurvature.curvature_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.InteractionCurvature.atomic_frozen_no_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]

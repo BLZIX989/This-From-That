@@ -1,0 +1,40 @@
+{
+  "count": 25,
+  "checks": {
+    "torsion_free_spatial_time": true,
+    "torsion_free_time_spatial": true,
+    "metric_compatibility": true,
+    "metric_velocity": true,
+    "momentum_pullback": true,
+    "frame_moment": true,
+    "vertical_metric_zero": true,
+    "vertical_fermion_cancellation": true,
+    "vertical_connection": true,
+    "sylvester": true,
+    "shift_symmetric": true,
+    "pullback_shift_X": true,
+    "pullback_shift_Y": true,
+    "nonzero_anisotropic_shift": true,
+    "isotropic_shift": true,
+    "shifted_ADM_kinetic": true,
+    "section_curvature": true,
+    "curvature_skew": true,
+    "nonflat_section": true,
+    "spin_lift_antihermitian": true,
+    "spin_lift_homomorphism": true,
+    "spin_lift_curvature": true,
+    "graded_bilinear_bracket": true,
+    "mechanical_momentum_curvature_bracket": true,
+    "half_density_kinetic": true
+  },
+  "coframe": "Matrix([[2, 0, 0], [0, 3, 0], [0, 0, 5]])",
+  "momentum_shift": "Matrix([[0, -1/60, 3/70], [-1/60, 0, -1/40], [3/70, -1/40, 0]])",
+  "connection_curvature": "Matrix([[0, 133/1800, -47/300], [-133/1800, 0, -19/60], [47/300, 19/60, 0]])",
+  "fermion_curvature_polynomial": {
+    "5": "-133/3600",
+    "6": "19/120 - 47*I/600",
+    "9": "19/120 + 47*I/600",
+    "10": "133/3600"
+  },
+  "scope": "finite exact witnesses; local time-gauge torsion-free velocity reduction analytical; no full functional normal bracket"
+}

@@ -1,0 +1,16 @@
+cmstage/formal/lean-4.19/rev-p1-symplectic/SpinReduction.lean:48:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.PhaseI.SpinReduction.skew_comm_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.SpinReduction.nonflat_matrix_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.SpinReduction.curvature_decomposition' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.SpinReduction.connection_curvature' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.SpinReduction.comm_representation' depends on axioms: [propext, Quot.sound]
+'TFT.PhaseI.SpinReduction.velocity_frame_change' depends on axioms: [propext]
+'TFT.PhaseI.SpinReduction.half_density_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.SpinReduction.frame_moment_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.SpinReduction.sylvester_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.SpinReduction.sylvester_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.SpinReduction.diagonal_shift_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.SpinReduction.nonzero_anisotropic_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.SpinReduction.canonical_oneform_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.PhaseI.SpinReduction.momentum_bracket_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]

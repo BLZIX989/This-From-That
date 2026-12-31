@@ -208,3 +208,10 @@ computational/rev-geometry-rebuild/verification.log,repository-root,computationa
 computational/rev-p1-matter/certificate.py,repository-root,computational/rev-p1-matter/certificate.py,c3dc7bad854344049123e46d47467d9aa6935bdef2dff5f8b07838fd83fb48ba
 computational/rev-p1-matter/results.json,repository-root,computational/rev-p1-matter/results.json,a05df438eede19b5cceded31579b50357a21abd00e49c59a074aa3013635140b
 computational/rev-p1-matter/verification.log,repository-root,computational/rev-p1-matter/verification.log,a05df438eede19b5cceded31579b50357a21abd00e49c59a074aa3013635140b
+computational/rtr-ew-002/certificate.py,repository-root,computational/rtr-ew-002/certificate.py,ab7e4fccf277de096ec775cd80b7bd102cd0f1f29d83ca10920491ce8df9705c
+computational/rtr-ew-002/requirements.txt,repository-root,computational/rtr-ew-002/requirements.txt,f7308e5b60ea62603b458da5fadbb55614b46fbb4d083200fa2cc9843085ceef
+computational/rtr-ew-002/results.json,repository-root,computational/rtr-ew-002/results.json,0907e96e5eb6ead38c436bd37ff83f0aefb331ef9fcaf3d3335231282aae5765
+computational/rtr-ew-002/verification.log,repository-root,computational/rtr-ew-002/verification.log,646655908e8237fe9cebf8cc8a6807a92813e5d3d851b76914d402c511a5d80c
+computational/rev-p1-symplectic/certificate.py,repository-root,computational/rev-p1-symplectic/certificate.py,4aae3788b27fd29a66be25c8e333d0e6df2b7797510ff49b6370af3a55006567
+computational/rev-p1-symplectic/results.json,repository-root,computational/rev-p1-symplectic/results.json,0df9b71ee34d755bbe0d83b654f1725da977f3bef2fd8db41d6105edd7a307d0
+computational/rev-p1-symplectic/verification.log,repository-root,computational/rev-p1-symplectic/verification.log,faa5e2a37d7da8df9e86ffddf86088565a7de07a707da1ba5323c6d1e544a60c
