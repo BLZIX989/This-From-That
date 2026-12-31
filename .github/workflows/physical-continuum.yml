@@ -1,0 +1,40 @@
+name: Physical continuum validation
+on:
+  push:
+    paths:
+      - 'computational/physical-continuum/**'
+      - 'computational/cosmo-027/**'
+      - '.github/workflows/physical-continuum.yml'
+  pull_request:
+    paths:
+      - 'computational/physical-continuum/**'
+      - 'computational/cosmo-027/**'
+      - '.github/workflows/physical-continuum.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r computational/physical-continuum/requirements.txt
+      - name: Rerun physical benchmarks
+        run: |
+          python computational/physical-continuum/string_benchmark.py --output "$RUNNER_TEMP/pcv"
+          python computational/physical-continuum/spin_two.py --sizes 4 6 8 10 --output "$RUNNER_TEMP/pcv"
+          python computational/physical-continuum/analyze_scaling.py --output "$RUNNER_TEMP/pcv"
+          python computational/physical-continuum/verify_results.py "$RUNNER_TEMP/pcv"
+          python computational/cosmo-027/check_phase_space.py --output "$RUNNER_TEMP/pcv/phase_space.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: independently-rerun-physical-continuum
+          path: ${{ runner.temp }}/pcv

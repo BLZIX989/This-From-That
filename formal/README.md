@@ -1,6 +1,6 @@
 # Formal verification
 
-This collection exposes **21 historical Lean source versions** recovered from the existing repository (35 historical archive source occurrences), plus one new BRIDGE-009–013 formalization candidate and seven freshly checked COSMO/BRIDGE sources (29 total distinct versions, 43 archive source occurrences). Source bytes are preserved exactly; duplicate bytes have one organized location. Both versions of `TFT_Core_Proofs.lean` are kept separately.
+This collection exposes **21 historical Lean source versions** recovered from the existing repository (35 historical archive source occurrences), plus one new BRIDGE-009–013 formalization candidate and nine freshly checked COSMO/BRIDGE sources and one merged Polyakov module (32 total distinct versions, 46 direct source occurrences). Source bytes are preserved exactly; duplicate bytes have one organized location. Both versions of `TFT_Core_Proofs.lean` are kept separately.
 
 | Source group | Files | Status | Evidence |
 | --- | ---: | --- | --- |
@@ -18,6 +18,9 @@ This collection exposes **21 historical Lean source versions** recovered from th
 | [BRIDGE-014 core](lean-4.19/bridge-014/) | 1 | Fresh check (2026-12-30) | [8 tensor and constraint declarations](logs/bridge-014-core.log) |
 | [COSMO-025](lean-4.19/cosmo-025/) | 1 | Fresh check (2026-12-30) | [24 exact induced-response declarations](logs/cosmo-025.log) |
 | [COSMO-026](lean-4.19/cosmo-026/) | 1 | Fresh check (2026-12-30; Std only) | [26 constraint and discrete algebra statements](logs/cosmo-026.log) |
+| [Polyakov](lean-4.19/polyakov/) | 1 | Merged check | [11 reports](logs/polyakov-worldsheet.log) |
+| [COSMO-027](lean-4.19/cosmo-027/) | 1 | Fresh check (Lean 4.19.0, Std) | [17 statements](logs/cosmo-027.log) |
+| [COSMO-028](lean-4.19/cosmo-028/) | 1 | Fresh check (Lean 4.19.0 Std) | [10 reports](logs/cosmo-028.log) |
 | [Finite canonical and exchange drafts](lean-4.19/drafts/) | 2 | Not verified in their supplied archives | Not included in default verification |
 | [Separate Lean companion](companion/) | 4 | Archived, unverified here | Original toolchain/configuration preserved |
 
@@ -38,7 +41,7 @@ lake exe cache get
 bash verify.sh
 ```
 
-The script checks each of the 22 previously or freshly checked source versions and the new BRIDGE-009–013 pending-check candidate independently (so overlapping declaration names do not collide). It rejects failed compilation, admitted-proof diagnostics, unexpected axiom dependencies or missing dependency reports for explicit `#print axioms` commands. Standard reported dependencies allowed are `propext`, `Classical.choice` and `Quot.sound`. The script writes fresh logs under a temporary directory by default (or a path supplied in `TFT_LOG_DIR`); archived logs remain untouched.
+The script checks each of the 25 previously or freshly checked source versions and the new BRIDGE-009–013 pending-check candidate independently (so overlapping declaration names do not collide). It rejects failed compilation, admitted-proof diagnostics, unexpected axiom dependencies or missing dependency reports for explicit `#print axioms` commands. Standard reported dependencies allowed are `propext`, `Classical.choice` and `Quot.sound`. The script writes fresh logs under a temporary directory by default (or a path supplied in `TFT_LOG_DIR`); archived logs remain untouched.
 
 The default target attempts the new BRIDGE-009–013 source and validates its explicit axiom reports, but does not attempt the two historical drafts. Its pending-check status is not a claim of successful fresh verification. To examine them independently, run `lake env lean drafts/TFT_Finite_Canonical_Draft.lean` or `lake env lean drafts/TFT_Constructive_Exchange_Draft.lean`. Do not interpret a successful compilation of a sublemma as a full proof of the corresponding physical claim.
 
@@ -57,3 +60,5 @@ COSMO-023 freshly verifies the finite-sum moment split, conditional many-source 
 COSMO-025 checks the leading channel-weight and inverse spectral moment arithmetic, static and inertial coefficient identities, scalar Euclidean kernel increment/remainder, trace cancellation and spatial Fourier factors. The operator analytic perturbation, representation theory, and quantum metric dynamics are not kernel-formalized.
 
 COSMO-026 checks discrete dimension tables, conditional finite spectral support, constraint and axial-displacement algebra, and a cleared Regge Hessian identity. The analytic spectral theorem, Dirac/ADM brackets and tetrahedral differentiation remain outside the kernel scope. It was freshly checked with Lean 4.19.0 and Std only.
+
+COSMO-027 formalizes cleared axial residual and Ward arithmetic, scalar pure-frame cancellation, two-dimensional trace obstruction, refinement scaling arithmetic and finite N=4 spin energy enumeration. The analytic phase-space arguments and numerical solver remain outside its scope.

@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\begin{document}
+\begin{center}
+{\large\textsc{This From That --- Discrete--Continuum Research}}\\[6pt]
+{\LARGE\bfseries TFT-COSMO-028 / FD-001B}\\[5pt]
+{\Large Microscopic Collective Phase Space and Spectral Closure}\\[7pt]
+Keith Blaze $\mid$ December 30, 2026
+\end{center}
+\hrule
+\paragraph{Abstract.} We reconcile FD-001/001A with COSMO-027 and derive an exact canonical Hamiltonian on the two-state projective state space. A general physical-observable construction then yields a nondegenerate two-dimensional variational tangent plane whenever its positive energy-weighted moment is nonzero. A separate spectral closure criterion distinguishes such a plane from a true single-mode excitation. In the preserved four-flag projected electronic comparison, both hopping and occupation imbalance have nonzero symplectic brackets but fail exact one-mode closure. No geometric length/source identification or gravitational pole is assumed.
+
+\section{Reconciliation and scope}
+FD-001 supplies conditional continuum tree vertices; FD.001--010 define connected generating functions and commuting-source Legendre vertex identities on an invertible source subspace. FD.011--018 realize a single illustrative transition with exact static potential and inverse susceptibility. The supplied PDF exactly matches its archived ZIP member; the supplied symbolic certificate reruns successfully. The archive is retained unchanged. COSMO-027 established that the fixed FM.18 graph has no independent edge-length momentum and that an externally driven spin frame can exhibit nonzero induced inertia while exactly isospectral.
+
+The next necessary task is not to insert an Einstein action but to construct a physical collective phase space from the quantum state. We use FD's exact two-level model first, and then the existing four-flag comparison on its physical projected Hilbert space. The full 48-mode FM.18 and its relational length operator are not replaced by this comparison. FD's diagrams remain conditional tree or response diagrams, not computed scattering amplitudes.
+
+\section{CV.49: exact two-state collective phase space}
+Set $\hbar=1$, $H=\Delta(I-\sigma_z)/2$, $Q=g\sigma_x$, with $\Delta,g>0$. For pure normalized states modulo phase, let $x,y,z$ be the Pauli expectation values, with $x^2+y^2+z^2=1$. Quantum expectation brackets obey $\{\langle A\rangle,\langle B\rangle\}=\langle[A,B]\rangle/i$, so $\{x,y\}=2z$, $\{y,z\}=2x$, $\{z,x\}=2y$. Hamilton's equations are exact:
+\[
+\dot x=\Delta y,\qquad \dot y=-\Delta x,\qquad \dot z=0.
+\]
+On a local chart away from $|x|=1$ set $y=\sqrt{1-x^2}\sin\vartheta$, $z=\sqrt{1-x^2}\cos\vartheta$. Then $\{x,\vartheta\}=2$; define $q=g x$ and $p=\vartheta/(2g)$, $\{q,p\}=1$. The microscopic expectation of the unchanged Hamiltonian becomes
+\[
+\boxed{\mathcal H(q,p)=\frac{\Delta}{2}
+  \left[1-\sqrt{1-q^2/g^2}\cos(2gp)\right].}
+\]
+This is an exact local canonical reparametrization of the two-state pure quantum system, not an appended oscillator.
+\newpage
+At $p=0$ the Hamiltonian equals the FD.014 Legendre potential:
+\[
+V(q)=\frac{\Delta}{2}\left(1-\sqrt{1-q^2/g^2}\right).
+\]
+Indeed minimization over the conjugate angle at fixed $q$ yields that same energy. Near the vacuum $(q,p)=(0,0)$,
+\begin{align*}
+\mathcal H={}&\frac{\Delta q^2}{4g^2}+\Delta g^2p^2
++\frac{\Delta q^4}{16g^4}-\frac{\Delta}{2}q^2p^2
+-\frac{\Delta g^4}{3}p^4+O\big((|q|+|p|)^6\big),\\
+M={}&(2\Delta g^2)^{-1},\qquad C=\Delta/(2g^2),\qquad C/M=\Delta^2 .
+\end{align*}
+The quadratic kernel of $q$ is $M\omega_E^2+C$, agreeing exactly with FD.018. The nonlinearity of the canonical Hamiltonian does not in this special one-transition case imply nonlinear $q$ evolution: $\ddot q=-\Delta^2 q$ exactly. Static higher vertices alone are not on-shell scattering amplitudes.
+
+\section{CV.50: construct a physical symplectic pair}
+Let $H$ be a finite self-adjoint physical Hamiltonian, with simple ground $|0\rangle$, energy $E_0$, $K=H-E_0$. Let $Q=Q^\dagger$ preserve the physical Hilbert space and define
+\[
+v=(Q-\langle Q\rangle)|0\rangle,\qquad P=i[H,Q],\qquad
+m_j=\langle v,K^j v\rangle .
+\]
+Inverse moments refer to the orthogonal positive-energy complement. Then $P|0\rangle=iKv$, and
+\[
+\boxed{\{\langle Q\rangle,\langle P\rangle\}_0
+=\langle[Q,P]\rangle_0/i=2m_1.}
+\]
+If $m_1>0$, this is a physical nondegenerate bracket at the vacuum. The two-parameter family
+$|\psi(\alpha,\beta)\rangle=e^{-i\beta P}e^{-i\alpha Q}|0\rangle$
+has projected tangent vectors $-iv$ and $Kv$. For the projective convention $\Omega_{\alpha\beta}=2\,\mathrm{Im}\langle\partial_\alpha\psi|\partial_\beta\psi\rangle$ the local form is $2m_1\,d\alpha\wedge d\beta$. The physical expectation bracket has the sign stated above (equivalently, inversion uses the Hamiltonian-vector convention). Up to first order, $\delta q=\delta\langle Q\rangle=2m_1\beta$, $\delta\langle P\rangle=-2m_1\alpha$. Hence the local canonical coordinate $p=\delta\langle P\rangle/(2m_1)$ is $-\alpha$ at linear order.
+
+The energy expansion, by the ground eigenvalue equation, is
+\[
+E-E_0=m_1\alpha^2+m_3\beta^2+O((|\alpha|+|\beta|)^3).
+\]
+The cross term vanishes as $\langle v,K^2v\rangle$ is real. Both generators preserve the physical subspace, so the tangent vectors are physical, not arbitrary unconstrained geometric coordinates.
+\newpage
+\section{CV.51: variational dynamics versus exact spectral closure}
+Restricting the quantum variational action to this tangent plane gives
+\[
+H_{\rm red}=m_1p^2+\frac{m_3}{4m_1^2}q^2,\quad
+\boxed{M_{\rm red}=\frac1{2m_1},\quad
+C_{\rm red}=\frac{m_3}{2m_1^2},\quad
+\omega_{\rm red}^2=\frac{m_3}{m_1}.}
+\]
+These are an induced variational mass and stiffness in the units of the chosen observable, not gravity. In particular Cauchy--Schwarz on the positive spectrum gives
+$m_1^2\le m_3m_{-1}$ and thus
+\[
+ C_{\rm red}\ge (2m_{-1})^{-1}=\chi_Q(0)^{-1}.
+\]
+The reduced static stiffness generally differs from FD's exact inverse susceptibility. There is a sharper closure test: the exact connected excitation evolves as $e^{-itK}v$. For a positive spectral measure $\mu$ of $v$, a single positive transition of energy $\omega$ exists exactly iff
+\[
+\boxed{K^2v=\omega^2v \iff
+R^2=m_4-2\omega^2m_2+\omega^4m_0=0}
+\]
+for fixed $\omega>0$ (assuming $v\ne0$ and no vacuum weight). Equivalently a nonzero positive measure is single-line iff $m_0m_2-m_1^2=0$, by equality in Cauchy--Schwarz. A positive defect rules out exact single-mode closure, even though the tangent pair is physical and symplectic. The linearized manifold is then not invariant under the full dynamics. Additional physical directions are needed, e.g. the complex Krylov span of $v,Kv,\ldots$, and their spectral projections.
+
+The FD two-state model has $m_j=g^2\Delta^j$. Both defects vanish and its frequency is exactly $\Delta$. The variational and inverse-response Hamiltonians coincide quadratically. This is why its microscopic dynamics can be represented by one canonical pair.
+
+\section{CV.52: new projected electronic calculation}
+We use unchanged definitions from the archived four-flag two-cell $V_4$ gauge-fixed model: half filling, $U=\kappa=1$, hopping $a=0.3$, physical dimension 3270. $Q=T$ is the physical hopping operator (not a length), and $Q_n=(n_y-n_x)/2$ is the physical occupation imbalance (not a length). Both preserve the projected physical space. Ground Ritz energy is $-0.6406440261$, ground residual $2.41\times10^{-15}$; these are numerical outcomes.
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Quantity & Hopping & Imbalance\\\midrule
+$2m_1$ (physical bracket) & 33.3348443 & 1.4220973\\
+$M_{\rm red}$ & .0299986 & .7031868\\
+$C_{\rm red}$ & .1230336 & 1.8572936\\
+$\chi^{-1}(0)$ & .0564565 & 1.4869685\\
+$\omega_{\rm red}$ & 2.0251684 & 1.6251930\\
+$m_0m_2-m_1^2$ & 56.9837519 & .0289840\\
+$R/\|K^2v\|$ & .7368306 & .4701202\\\bottomrule
+\end{tabular}
+\end{center}
+Both pairs are physical at the vacuum, but neither closes. Inverse solves have residuals below $1.2\times10^{-11}$. Lanczos quadrature nodes and weights are recorded separately as approximate spectral diagnostics, not rigorous poles or interval bounds. No new geometric term enters $H$.
+\newpage
+\section{Next obligation and verification}
+\begin{tabular}{p{.23\linewidth}p{.71\linewidth}}\toprule
+Subtask & Acceptance criterion\\\midrule
+CV.49--51 & Exact illustrative phase space, general conditional bracket and spectral closure criterion: analytic, with exact algebraic checks.\\
+CV.52 & Numerical projected comparison: nonzero bracket and closure defects for two physical observables; no metric identification.\\
+COSMO-029 & Derive the actual gauge-invariant relational length/Gram observables or graph-state variables from original FM.18; calculate the joint expectation map and its commutator/energy-moment matrices.\\
+S8 & Determine physical rank of the symplectic form after constraints, invariant collective subspace, and nonlinear Ward identities.\\
+S9 & Establish positive-residue two-polarization gapless long-wavelength sector, uniform limits and common matter coupling.\\\bottomrule
+\end{tabular}
+
+A genuine emergent geometry must provide its observable dictionary and invariant dynamics from the common microscopic model. For a joint family $Q_A$, the natural next matrices are
+\[
+\Omega_{AB}=\langle[Q_A,Q_B]\rangle/i,\quad
+F_{AB}=\langle[Q_A,[H,Q_B]]\rangle,\quad
+G_{AB}=\operatorname{Re}\langle Q_AQ_B\rangle_c.
+\]
+The first tests physical bracket rank; the second is the energy-weighted response; the last measures source independence. One must enlarge the collective tangent family to include partners where required, calculate constraint null spaces rather than assume them, and demonstrate invariance or a controlled error. A positive spectral response alone cannot select geometry or the number of tensor modes.
+
+\paragraph{Formal scope.} Ten statements in \texttt{CollectivePhase.lean} were checked with Lean 4.19.0 (Std only), covering nonzero brackets, cleared oscillator frequency, single-line moments, two-line moment defect identity and distinct-line closure obstruction. The full projective symplectic geometry, analytic spectral theorem and electronic eigensolver are not kernel-formalized. Numerical results are explicitly labeled. The supplied FD-001 source verification is separate from these new calculations.
+
+\paragraph{Dependencies.} FM.18, FM.22; COSMO-022--027 (CV.38--48); FD.001--018 from supplied TFT-FD-001/001A (Dec. 30, 2026). The preserved FD archive identifies its own conditional continuum vertex sources. This supplement derives from finite quantum mechanics alone and does not claim a microscopic GR+SM correspondence.
+\end{document}

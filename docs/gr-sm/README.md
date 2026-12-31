@@ -99,3 +99,5 @@ The [original complete bridge campaign](../../reproducibility/grsm-complete-brid
 ## TFT-BRIDGE-009–013: Source-resolved spectral survival
 
 The [reconciled continuation](bridge-009-013-spectral-decoupling.md) records the precision correction, exact signed-cycle geometric floor, collinear-source first-moment bound, conditional variance and susceptibility suppression, and necessary response-normalization criterion. The [local proof lineage](../../computational/bridge-009-013/proof_lineage.csv) does not alter the 26 GRSM acceptance gates or original identifiers. The [Lean formalization](../../formal/lean-4.19/bridge-009-013/SpectralDecoupling.lean) is pending fresh kernel verification. BRIDGE-014 is the next finite-size and sector certification target.
+
+[Reconciliation of the supplied 19-page GR–SM reconstruction](reconstruction-manuscript-reconciliation.md) records the current equation routing, preserves original bytes, and separates PCV-001/002 controls from COSMO-027 microscopic phase-space work.

@@ -1,0 +1,176 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\tr}{\operatorname{tr}}
+\begin{document}
+\begin{center}
+{\large\textsc{This From That --- Discrete--Continuum Research}}\\[7pt]
+{\LARGE\bfseries TFT-COSMO-027 / PCV-001--002}\\[4pt]
+{\Large Geometric Phase Space and Physical Continuum Benchmarks}\\[7pt]
+Keith Blaze $\mid$ December 30, 2026
+\end{center}
+\hrule
+\paragraph{Abstract.} We reconcile the supplied 19-page GR--SM reconstruction with the canonical equation register and COSMO-022--026. A fixed-length string test realizes second-order convergence in SI units. Periodic spin-two spectra through $N=10$ establish finite-model checks but not a controlled thermodynamic extrapolation. An exact axial shared-edge pullback and an electronic response illustrate why source completeness and induced inertia do not supply independent geometric phase space. No experimental data or gravitational action is inferred.
+\section{Reconstruction baseline and acceptance logic}
+The supplied manuscript is preserved verbatim, including compiled PDF, editable source and narrative. Its endpoint is a target, not a proven implication:
+\[
+\mathfrak M_h\longrightarrow\Gamma_h^{\rm phys}
+\xrightarrow{h\to0}\Gamma_{\rm GR+SM}.
+\]
+The active main snapshot is \texttt{b2462be6925d25d2}, including COSMO-026 and the merged Polyakov worldsheet benchmark. The archived FM.18 system is the fixed relational complex, residual-$V_4$ link Hilbert space and fermionic flag Fock space; COSMO-022--026 instead examine a continuous SU(2) candidate regulator. The spin-two chain and conventional string are distinct controls, not identifications with either model.
+
+The supplied manuscript's reference GRSM-B011 for Einstein variation is not the current repository routing: GRSM.B09 is conditional Einstein--Hilbert recovery and B10 is physical coefficient matching; B11 is connected compact gauge-algebra reconstruction. The narrative's historical 45-node map is distinct from the active 26 acceptance-test register. Heat-kernel expansion assumes suitable Euclidean Dirac geometry; chiral, anomaly and Higgs relations assume a representation and normalization. No unique three-color or generation selection, measured coupling derivation, or Lorentzian continuum theorem follows. The scalar kinetic sign agrees with the declared mostly-plus signature. The variable-weight propagation form is a source architecture rather than a dynamical metric; the Master Relational Lagrangian remains proposed.
+
+\paragraph{Separation of tests.} PCV-001 verifies continuum normalization for a known action. PCV-002 verifies finite quantum spectra and exposes size uncertainty. COSMO-027 tests the microscopic source-to-phase-space bridge. Empirical agreement, microscopic emergence, and mathematical identity are not interchangeable.
+\newpage
+\section{PCV-001: fixed physical length string}
+Declare $L=1\,\mathrm{m}$, $T=100\,\mathrm{N}$, $\mu=0.01\,\mathrm{kg/m}$ as illustrative inputs, not observations. For $a=L/N$, fixed endpoints, and $N-1$ interior coordinates $u_j$,
+\[
+L_N=\frac{\mu a}{2}\sum_{j=1}^{N-1}\dot u_j^2
+-\frac{T}{2a}\sum_{j=0}^{N-1}(u_{j+1}-u_j)^2.
+\]
+Thus $p_j=\mu a\dot u_j$ and $\dot p_j=(T/a)(u_{j+1}-2u_j+u_{j-1})$. Testing the discrete tridiagonal eigenproblem independently of sine eigenfunctions gives
+\[
+f_{m,N}=\frac{c}{\pi a}\sin\frac{m\pi}{2N},\qquad
+f_{m,\infty}=\frac{mc}{2L},\qquad c=\sqrt{T/\mu}.
+\]
+For $x=m\pi/(2N)$ and $0<x\le\pi/2$, alternating sine bounds imply
+\[
+\boxed{0\le1-\frac{\sin x}{x}\le\frac{x^2}{6},\quad
+0\le \left(1-\frac{\sin x}{x}\right)-\left(\frac{x^2}{6}-\frac{x^4}{120}\right)\le\frac{x^6}{5040}.}
+\]
+The predicted fundamental limit is 50 Hz and the relative error has an a priori $N^{-2}$ coefficient $\pi^2/24$. No frequency is fitted.
+\begin{center}\begin{tabular}{rrr}\toprule
+Intervals & Matrix frequency (Hz) & Relative error\\\midrule
+8 & 49.679342557 & $6.413149\times10^{-3}$\\
+16 & 49.919719652 & $1.605607\times10^{-3}$\\
+32 & 49.979922657 & $4.015469\times10^{-4}$\\
+64 & 49.994980211 & $1.003958\times10^{-4}$\\
+128 & 49.998745024 & $2.509951\times10^{-5}$\\
+256 & 49.999686254 & $6.274914\times10^{-6}$\\
+512 & 49.999921563 & $1.568731\times10^{-6}$\\\bottomrule
+\end{tabular}\end{center}
+Three modes and seven refinements pass analytic matrix and rate checks. Final fundamental convergence order: 1.999998. The deviation at 512 intervals is $7.84365\times10^{-5}$ Hz, numerical discretization error rather than measurement uncertainty.
+
+\paragraph{Empirical intake.} For uncorrelated standard uncertainties, the predicted frequency error is\[u_f/f=\sqrt{(u_L/L)^2+(u_T/2T)^2+(u_\mu/2\mu)^2}.\] Divide the measured-minus-predicted residual by the combined prediction, measurement and independently estimated model uncertainties. Measure length, tension and density separately, not from that resonance; assess endpoint, stretching, damping and bending-stiffness corrections. A blank template and evaluation program are provided. No measured row was supplied; experimental comparison is open.
+\newpage
+\section{PCV-002: periodic isotropic spin-two spectrum}
+Set $H_N/J=\sum_{j=0}^{N-1}\mathbf S_j\cdot\mathbf S_{j+1}$, $\mathbf S_j^2=6$, periodic even $N$, no twist or additive offset. Because $H$ commutes with total spin, every energy multiplet has integer $S$ and an $M=0$ vector. Thus the exact distinct energies are all represented in $M=0$; the twisted model need not share this property.
+
+Construct sectors directly using base-five spin labels, diagonal $S^zS^z$ and raising/lowering entries. The ground- and excited-state squared raising norms $\|S^+_{\rm tot}\psi\|^2$ are approximately 0 and 2, and the raised excitation has unit overlap in magnitude with the computed $M=1$ ground state. These are numerical singlet/triplet checks. Ritz residuals bound distance to some Hermitian eigenvalue; they do not independently certify energy ordering or gap enclosures.
+\begin{center}\begin{tabular}{rrrr}\toprule
+$N$ & $\dim M=0$ & $\Delta_N/J$ & $\Delta_{M=1}/J$\\\midrule
+4 & 85 & 1.000000000 & 1.000000000\\
+6 & 1,751 & .697294541 & .697294541\\
+8 & 38,165 & .545569280 & .545569280\\
+10 & 856,945 & .453224774 & .453224774\\\bottomrule
+\end{tabular}\end{center}
+At $N=4$ the ring is a complete bipartite interaction of two sublattices. $H_4/J=(\mathbf S_A+\mathbf S_B)^2/2-\mathbf S_A^2/2-\mathbf S_B^2/2$, $S_A,S_B\in\{0,1,2,3,4\}$. Exact enumeration of 625 states gives a unique ground $-20J$ and first triplet $-19J$: $\Delta_4=J$.
+
+The DMRG result is $\Delta_\infty/J=0.0891623(9)$ (Ueda and Kusakabe, 2011); Schollwoeck et al. (1996) report $\xi=49(1)$ sites. These are theoretical numerical references, not physical measurements. Our largest $N/\xi\approx0.204$ and $\Delta_{10}/\Delta_{\rm ref}\approx5.08$. Finite-size fits remain sensitive:
+\begin{center}\begin{tabular}{lrr}\toprule
+Empirical model & Intercept $/J$ & $N=10$ holdout error $/J$\\\midrule
+$A+B/N$ & .0897270 & .0015754\\
+$A+B/N^2$ & .3813269 & .0545697\\
+$A+B/N+C/N^2$ & .0837609 & .0011901\\
+$\sqrt{A^2+B/N^2}$ & .2398812 & .0108145\\\bottomrule
+\end{tabular}\end{center}
+These unselected fits are diagnostics. A close intercept does not certify a gap: the asymptotic regime is not sampled. At fixed spacing, $N\to\infty$ is thermodynamic, not continuum refinement. Next: larger tensor-network calculations with truncation and variational/residual control, uniform spectral bounds and independent physical energy/length scale.
+\newpage
+\section{CV.45: FM.18 and the phase-space obstruction}
+The canonical Hamiltonian $H(a)=H_E+H_U+aT$, $H_{\rm phys}=H|_{\operatorname{im}\Pi}$ acts on the finite residual-$V_4$ gauge and fermionic Fock space. The graph, permutations, spin transporters and scalar couplings are prescribed in the reference model. FM.22 uses the state as its variational variable:
+\[
+S=\int dt\,\Big[\tfrac{i\hbar}{2}(\langle\psi,\dot\psi\rangle-\langle\dot\psi,\psi\rangle)
+-\langle\psi,H_{\rm phys}\psi\rangle\Big].
+\]
+Its projective-state symplectic form is not zero. But no independent edge-length coordinate occurs. Adding a label $s_e=\ell_e^2$ with all original data fixed gives $\partial_{s_e}H=0$ and $p_{s_e}=0$. If $H$ is explicitly sourced by $s_e$ with fixed quantum domain/projector, the first-order action still has no $\dot s_e$ term. Promoting labels by hand gives primary $p_{s_e}=0$ and, without geometric terms, secondary $\langle\partial_{s_e}H\rangle=0$. This conditional variational construction is not necessarily first class. Pulling back the quantum symplectic form along an actual state manifold could produce collective dynamics, but the manifold and physical constraints must be derived.
+
+Exact independent canonical operators cannot satisfy $[\hat s,\hat p]=i\hbar I$ in a finite-dimensional nonzero Hilbert space: $\tr[A,B]=0$ contradicts $i\hbar\dim\mathcal H$. This does not exclude approximate collective canonical variables or scaling limits.
+
+For an isolated nondegenerate ground state $|0(s)\rangle$ and $Q_e=\partial_e H$, differentiation yields $\langle n|\partial_e0\rangle=-\langle n|Q_e|0\rangle/\Delta_n$. With connection $\mathcal A_e=-i\langle0|\partial_e0\rangle$ the curvature is
+\[
+\Omega_{ef}=2\operatorname{Im}\sum_{n>0}
+\frac{\langle0|Q_e|n\rangle\langle n|Q_f|0\rangle}{\Delta_n^2}.
+\]
+On a real nondegenerate chart with real $H,Q_e$, this vanishes. The symmetric Euclidean inertia (natural time units) instead is
+\[
+I_{ef}=2\operatorname{Re}\sum_{n>0}
+\frac{\langle0|Q_e|n\rangle\langle n|Q_f|0\rangle}{\Delta_n^3}.
+\]
+Positivity of $I$ does not imply a nondegenerate geometric symplectic form. This expansion assumes a gap and slow sources, not on-shell poles outside that regime. In the fixed-regulator gapped COSMO-022 sector, relabeling observables cannot generate a gapless pole (CV.38).
+\newpage
+\section{CV.46--47: intrinsic edge-source pullback}
+For compatible Freudenthal geometry (CV.43), choose axial phase $z=e^{iq_z}$, $A=(1+z)/2$, squared-length variation order $x,y,z,xy,xz,yz,xyz$. The midpoint metric assignment $s=B h$ gives
+\[
+B=\begin{pmatrix}
+1&0&0&0&0&0\\
+0&1&0&0&0&0\\
+0&0&A&0&0&0\\
+1&1&0&2&0&0\\
+A&0&A&0&2A&0\\
+0&A&A&0&0&2A\\
+A&A&A&2A&2A&2A
+\end{pmatrix},\quad
+h=(h_{xx},h_{yy},h_{zz},h_{xy},h_{xz},h_{yz})^T.
+\]
+For $A\ne0$, take $P=(B_{1:6})^{-1}(I_6\;0)$ where $B_{1:6}$ is the first six rows. Then $PB=I$, and the missing seventh coordinate is
+\[
+r=s_{xyz}-s_{xz}-s_{yz}-A s_{xy}+A(s_x+s_y)+s_z.
+\]
+The chart $[B\ e_7]$ has determinant $8A^3$, rank seven, and inverse $s\mapsto(Ps,r)$. At Nyquist $z=-1$, $B$ has rank three. The residual has no dynamics specified by the six-source gauge kernel, not evidence of a physical zero mode.
+
+For the linearized vertex displacement map $D\xi=2(z-1)(0,0,\xi_z,0,\xi_x+\xi_z,\xi_y+\xi_z,\xi_x+\xi_y+\xi_z)^T$, $r(D\xi)=0$, and
+\[
+PD\xi=\frac{z-1}{A}(0,0,2\xi_z,0,\xi_x,\xi_y)^T.
+\]
+Pulling back COSMO-025 as $P^*K_E P$ leaves its spatial Ward failure intact. At $q_z=\pi/2$, $|(z-1)/A|^2=4$ and for a unit $x$ displacement
+\[
+\boxed{C_D=16\gamma-\frac{3463}{1248}\gamma^2,\qquad I_D=\frac{97853}{22778496}\gamma^2.}
+\]
+Both are nonzero at sufficiently small positive $\gamma$ in the leading truncated finite-volume model. Coordinate reconstruction alone cannot make this kernel a diffeomorphism-invariant metric theory. This is an axial source pullback, not an all-momentum or nonlinear constraint theorem. CV.44's spatial curvature benchmark remains distinct from microscopic dynamics.
+\newpage
+\section{CV.48: pure frame response versus autonomous geometry}
+On a tree, prescribed spin transporters can be transformed to identity by local spin rotations. On a single oriented edge $x\to y$, $S_{xy}=R$ is related to $S_{xy}=I$ by the fermionic spin rotation $V_y(R)$ on the target vertex. Hubbard occupation and electric energy are invariant; $V_4$ acts trivially on spin. Thus
+\[
+H(R)=V_y(R)H(I)V_y(R)^*,\qquad [P_{\rm phys},V_y(R)]=0.
+\]
+This proves static isospectrality and zero static force and Hessian for that frame family. On cycles nontrivial spin holonomy may survive. For $V(\theta)=e^{i\theta G}$, $Q=i[G,H]$ and $\langle n|Q|0\rangle=-i\Delta_n\langle n|G|0\rangle$. The direct contact is $-\langle[G,[G,H]]\rangle=2\sum_n\Delta_n|G_{n0}|^2$. Consequently
+\[
+\boxed{C=2\sum_n\Delta_n |G_{n0}|^2-2\sum_n\Delta_n |G_{n0}|^2=0,\quad
+I=2\sum_n\frac{|G_{n0}|^2}{\Delta_n}.}
+\]
+Positive externally driven inertia is possible even for an isospectral family. A covariant time-dependent frame transformation must also transform the temporal connection (the time-derivative unitary term). This source-only driven protocol computes no new propagating variable.
+
+\paragraph{New projected calculation.} Reuse unchanged archived two-cell gauge-fixed, half-filled V4 projection with four flags per cell (not full 48-mode-per-cell FM.18). Take $U=\kappa=1$, $a=0.3$ in its energy units; physical dimension 3270. Ground energy $-0.6406440261$, low gap Ritz estimate $0.1288477706$. Solve inverse spectral moments with CG on $H-E_0+|0\rangle\langle0|$, centering each source.
+\begin{center}\begin{tabular}{lrr}\toprule
+Response coefficient & amplitude $a$ & spin angle $\theta$\\\midrule
+Direct contact & 0 & .3555243313\\
+Static susceptibility & 17.7127654981 & .3555243313\\
+Static Hessian & $-17.7127654981$ & $-3.8\times10^{-15}$\\
+Induced inertia & 41.5637957334 & 20.4763969589\\\bottomrule
+\end{tabular}\end{center}
+Inverse solve residuals are below $3\times10^{-11}$; independent centered finite difference in $a$ at step $10^{-3}$ gives $-17.71269883$. Numerical, not interval bounds. In $\hbar=1$ units amplitude inertia has units energy$^{-3}$ and angle inertia energy$^{-1}$. Hopping law $a(\ell)$ is not supplied; geometric forces or masses require that map and its contact derivatives. Nothing adds a term to FM.18.
+\newpage
+\section{Target program and verification}
+\begin{tabular}{p{.23\linewidth}p{.71\linewidth}}\toprule
+Track & Next acceptance test\\\midrule
+PCV-001 & Receive independently measured string data; compare with no resonance fit.\\
+PCV-002 / BRIDGE-014 & Long chains with controlled truncation and symmetry-resolved edge enclosure; independently establish material scale.\\
+S7 (open) & Match original FM.18 and proposed metric/transfer family, or document failure. Obtain genuine shared-edge operators.\\
+S8a/S8 (partial) & Derive admissible collective state manifold and symplectic pullback; missing body-diagonal source, all-momentum response and physical constraints.\\
+S9 (open) & Ward closure, two tensor poles, positive residues, common cone and universal stress coupling; controlled continuum and coefficient matching.\\\bottomrule
+\end{tabular}
+
+The next obligation, COSMO-028, is a microscopic relational-coordinate and source dictionary from actual spin holonomy, graph switching and shared transport, not a phenomenological curvature term. Establish whether its variational phase space survives constraints. A phase-space reduction must precede identification of a tensor propagator. The independently computed spatial Regge Hessian is an acceptance benchmark, not a substitute for the derivation.
+
+\paragraph{Formal and computational scope.} The Lean 4.19.0 Std module has 17 checked statements covering cleared axial residual/coordinate identities, Ward arithmetic, static frame cancellation, two-dimensional trace obstruction, scaling arithmetic and exact $N=4$ finite doubled energy enumeration. Analytic spectral theorem, general trace, spin representation decomposition, Berry curvature, eigensolver and continuum proof remain outside kernel scope. Exact symbolic and floating-point tests are separate. The workflow regenerates results in a temporary directory; local runs do not presume remote CI success. The original reconstruction PDF is preserved, not replaced by this supplement.
+\section*{References}
+\begin{enumerate}
+\item TFT canonical register FM.01--22 and GRSM.B01--26; COSMO-022--026 and BRIDGE-009--014; repository snapshot \texttt{b2462be6925d25d2}.
+\item Ueda and Kusakabe, \emph{Phys. Rev. B} 84, 054446 (2011), \url{https://doi.org/10.1103/PhysRevB.84.054446}.
+\item Schollwoeck, Golinelli and Jolicoeur, \emph{Phys. Rev. B} 54, 4038 (1996), \url{https://doi.org/10.1103/PhysRevB.54.4038}.
+\item Lehman College PHY141 standing-wave laboratory protocol, \href{https://www.lehman.edu/faculty/kabat/PHY141.pdf}{PHY141 manual}. Procedure only; no measurements used.
+\end{enumerate}
+\end{document}

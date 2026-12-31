@@ -1,0 +1,55 @@
+{
+  "axial": {
+    "chart_det": "(z + 1)**3",
+    "nyquist_rank": 3,
+    "generic_rank": 6,
+    "quotient_dim": 4,
+    "axial_residual": [
+      "z/2 + 1/2",
+      "z/2 + 1/2",
+      "1",
+      "-z/2 - 1/2",
+      "-1",
+      "-1",
+      "1"
+    ],
+    "gauge_pullback": "Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 2*(z - 1)/(z/2 + 1/2)], [0, 0, 0], [(z - 1)/(z/2 + 1/2), 0, 0], [0, (z - 1)/(z/2 + 1/2), 0]])",
+    "q_pi_over_2_factor": "4",
+    "Ward_C1": "16",
+    "Ward_C2": "-3463/1248",
+    "Ward_I2": "97853/22778496"
+  },
+  "projected_response": {
+    "model": "archived four-flag V4-gauge-fixed two-cell half-filled comparison, not full 48-mode FM.18",
+    "U": 1,
+    "kappa": 1,
+    "hopping": 0.3,
+    "dimension": 3270,
+    "ground_energy": -0.6406440261115568,
+    "gap_ritz": 0.12884777059572183,
+    "ground_residual": 2.408462221194164e-15,
+    "amplitude": {
+      "variance": 10.687032290700504,
+      "chi": 17.712765498088817,
+      "inertia": 41.563795733435576,
+      "solve_residuals": [
+        1.1397413712366066e-11,
+        2.4315611963579367e-11
+      ],
+      "first_derivative": -4.740324417228233,
+      "static_hessian": -17.712765498088817,
+      "finite_difference_hessian": -17.71269882744342
+    },
+    "spin_frame": {
+      "variance": 0.03560569593133336,
+      "chi": 0.35552433129211936,
+      "inertia": 20.476396958923978,
+      "solve_residuals": [
+        2.9942126425667855e-13,
+        1.534547464874232e-12
+      ],
+      "direct_contact": 0.3555243312921156,
+      "static_hessian": -3.774758283725532e-15
+    }
+  }
+}
