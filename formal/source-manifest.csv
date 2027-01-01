@@ -106,7 +106,7 @@ formal/companion/TFT/YangMills/UniformGapTransfer.lean,8c85bdb4c749c066adf2a06c2
 formal/lean-4.19/millennium/BSD.lean,7ff56e73e8028a212169415f1446f774fa1bb6b42b63e40ca9a5652d348f55c4,pending-check,
 formal/lean-4.19/millennium/Complexity.lean,d0141c41aac1c2f51d4f9662b1621155b88552b9cb6fd69615985ce881814a80,pending-check,
 formal/lean-4.19/millennium/Hodge.lean,be8c7209fd7059afc7b796b446da5afc0faa91dc93dad4cffb0f3fc0cbe3a9ff,pending-check,
-formal/lean-4.19/millennium/LSR.lean,07f0dc744f271f17ceb2405970498a15364a252ddd722e53996f3281e0b7e545,pending-check,
+formal/lean-4.19/millennium/LSR.lean,93303818dc3389540a22296514b26eeead02c1eaf65735226ee26f9ecd4c7f35,pending-check,
 formal/lean-4.19/millennium/NavierStokes.lean,7540a69623b111083cc3b67ccac0b8f1f2aeed9a61726a8ea04f4356f74c0850,pending-check,
 formal/lean-4.19/millennium/Poincare.lean,d96d967b24d3f010edb6047548f0dea5ad6d003d648ad05b3db47a610c3454e0,pending-check,
 formal/lean-4.19/millennium/Riemann.lean,b2b4e44c6ba271d879ac1cf5f6a2c9e41284e15c3fed648234bc7684b3ab17e1,pending-check,
