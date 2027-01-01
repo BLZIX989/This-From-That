@@ -7,3 +7,7 @@ The forward priority remains to establish whether nontrivial SO(3) transport hol
 Historical next-target headings are preserved as checkpoint records. No continuum or physical identification is asserted.
 
 REV-003/004 now independently reconstruct tree-level electroweak mass/flavor relations (REV.21–30) and classical nonlinear metric variation and vacuum ADM closure (REV.31–40). The forward task is to identify a microscopic physical source dictionary and recover the same mass/vertex, boundary and constraint relations under controlled refinement. The original forward obligations remain open; quantum consistency and renormalized empirical matching are separate gates.
+
+## Spectral–Legendre reconciliation (December 31, 2026)
+
+[SLR-A01 and SLR-263–266 reconciliation](spectral-legendre/reconciliation-2026-12-31.md) preserves the 262-row archival register and adds a scoped [supplement](spectral-legendre/register-supplement.csv), exact conditional filtering/survival arguments, corrections to the moment inequalities, and finite replay evidence. The newer [SLR-608–610D branch of results](../reproducibility/slr-610/README.md) is retained and reconciled without confusing fixed scaled and fixed unscaled energy windows. The original electronic source's normalized static and equal-time moment bounds, uniform spectral survival and reference matching remain open. The research purpose is explanation of the origin and distinctions of interactions, not merger of the four forces.

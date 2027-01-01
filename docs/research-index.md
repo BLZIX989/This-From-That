@@ -187,3 +187,7 @@ Exact duplicate loose files are represented once, except original experiment-loc
 - [TFT-GAUGE-003C-M — collective spectral distinction and response probes](gauge-003c-moments/README.md), [G3CM.001–014](gauge-003c-moments/equation-register.csv), [certificate](../computational/gauge-003c-moments/README.md). First pair trace spectrum difference exactly at order ten, normalized moment difference 9911582720/3; positive color-diagonal excitation response and equal class centroids. Relative lowest excitation energies and physical gauge selection remain open.
 
 Merged repairs PRs #29 and #30 collided again. Canonical gauge-003b restores PR #27 as required by the independent GAUGE-003C certificate; PR #27 also remains at gauge-003b-pair-bound, and PR #28 remains at gauge-003b-maximal. Both C investigations and original certificate/result bytes preserved. Central and dedicated workflows replay all variants without duplicated steps. GRSM.B11 remains OPEN; SEL-001/BRIDGE-014 remains the controlling frontier; no GCI milestone changes.
+
+## Spectral–Legendre reconstruction
+
+[SLR-A01 and SLR-263–266 reconciliation](spectral-legendre/reconciliation-2026-12-31.md) · [Supplementary equation register](spectral-legendre/register-supplement.csv) · [Replay and numerical data](../computational/slr-chat-reconciliation/README.md) · [SLR-608–610D](../reproducibility/slr-610/README.md). Reference theory, exact conditional filter bounds, finite benchmarks and unresolved microscopic estimates are distinguished.
