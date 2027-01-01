@@ -1,0 +1,570 @@
+                                      This From That
+                                  Millennium Research Codex
+ Reconciliation of constrained operators, spectral reconstruction, geometric evolution and
+                                   mathematical closure
+
+                                        TFT Research Program
+
+                                             1 January 2027
+
+
+                                                 Abstract
+         We consolidate five research outlines: Yang–Mills existence and mass gap, Navier–Stokes reg-
+      ularity, P versus NP, the Riemann hypothesis, and the Poincaré conjecture. The first four remain
+      open; the fifth supplies an established proof benchmark. We distinguish standard theorems, el-
+      ementary derivations, conditional closure statements, computational evidence and unproved
+      microscopic identifications. The common methodology is constrained global reconstruction, not
+      a claim that these problems are equivalent. The manuscript is a reconciled research outline
+      rather than a transcript or a new solution of a Millennium Problem.
+
+
+Contents
+1 Master architecture and evidence policy                                                                 3
+
+2 TFT–YM: Yang–Mills existence and mass gap                                                               3
+  2.1 Target and obligation matrix . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          3
+  2.2 Gauge and spectral codex . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          3
+  2.3 Conditional continuum closure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           4
+
+3 TFT–NS: Navier–Stokes regularity                                                                        4
+  3.1 Energy, vorticity and spectral transfer . . . . . . . . . . . . . . . . . . . . . . . . . .         4
+
+4 TFT–PNP: computational separation                                                                       5
+  4.1 Constraint spectra and partition functions . . . . . . . . . . . . . . . . . . . . . . . .          5
+  4.2 Closure and barriers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        6
+
+5 TFT–RH: arithmetic spectral reality                                                                     6
+  5.1 Spectral and positivity filters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       6
+
+6 TFT–PC: Poincaré and geometric reconstruction                                                          7
+  6.1 Topology and curvature . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          7
+  6.2 Ricci flow and exact spherical benchmark . . . . . . . . . . . . . . . . . . . . . . . .            7
+  6.3 Perelman functionals and rigidity . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         8
+  6.4 Singularity control, surgery and closure . . . . . . . . . . . . . . . . . . . . . . . . .          8
+  6.5 Spectral geometry and discrete bridge . . . . . . . . . . . . . . . . . . . . . . . . . .           9
+
+
+
+                                                     1
+7 Reconciliation with original TFT results    9
+
+8 Unified obligation and execution matrix    10
+
+9 Scope, corrections and verification        11
+
+
+
+
+                                        2
+1        Master architecture and evidence policy
+The organizing chain is microscopic configurations → admissible transformations → relational inter-
+actions → constrained operators → connected spectral responses → effective dynamics. The reverse
+direction starts with the exact target theorem and identifies necessary hypotheses. Perelman’s proof
+motivates additional stages: monotonic control, nondegeneration, singularity classification and re-
+construction. These stages are not universally necessary for every problem.
+
+    Matrix                  Obligations, hypotheses and dependencies
+    Codex                   Equations and proofs with stable identifiers
+    Cipher                  Evidence classification
+    Filter                  Counterexamples, invalid implications and missing hypotheses
+    Closure                 Exact target theorem and discharged premises
+
+The status cipher is P (analytical proof), L (machine-checked Lean proof), E (exact computation),
+N (numerical evidence), C (conditional), O (open), X (obstruction), I (identification), R (established
+literature theorem awaiting independent reconstruction). No new L or E certificates are claimed in
+this manuscript. Identifiers below retain selected prior labels; ranges are summarized rather than
+exhaustively transcribed.
+
+
+2        TFT–YM: Yang–Mills existence and mass gap
+2.1      Target and obligation matrix
+For each compact simple gauge group G, construct a nontrivial four-dimensional quantum Yang–
+Mills theory satisfying appropriate axioms of relativistic quantum field theory, with a positive
+physical mass gap. The construction must control the ultraviolet and infinite-volume limits, locality,
+positivity, covariance, vacuum and nontriviality. A finite lattice Hamiltonian is not the target
+continuum theory.
+
+    ID                   Obligation                                                     Status
+    YM.001–005           Group, gauge dynamics, physical Hilbert space, self-           R/C
+                         adjoint generator, vacuum
+    YM.006–013           Euclidean measure, reflection positivity, continuum, co-       O
+                         variance, locality, UV/IR control
+    YM.014–016           Nontriviality, uniform physical gap, reconstruction            O
+
+
+2.2      Gauge and spectral codex
+The standard benchmark is F = dA + A ∧ A and SE = (4g 2 )−1              a F a d4 x. On a finite graph
+                                                                    R
+                                                                        Fµν µν
+the pure gauge space is L2 (GE ) and the physical projection is
+                                               Z
+                                       Pphys =     U (h) dh.
+                                                 GV
+
+Normalized Haar invariance gives P 2 = P = P ∗ ; a gauge-invariant Hamiltonian commutes with
+this projection (in the spectral sense for unbounded operators). These are standard benchmarks,
+not derived TFT dynamics. For a vacuum-subtracted generator K = H − E0 , a positive gap means
+
+
+                                                  3
+K ≥ ∆(I − P0 ) as a quadratic-form inequality. For a nonzero probe ψ ⊥ Ω, its positive spectral
+measure gives
+                       Z
+               Cψ (t) = e−tE/ℏ dµψ (E),       eψ = −ℏ lim t−1 log[Cψ (t)/Cψ (0)].
+                                                            t→∞
+
+Here eψ = inf supp µψ : the upper bound follows from support, and any interval [eψ , eψ + ϵ] has
+positive measure, giving the reverse exponential bound. Likewise, when inverse moments are finite
+and the measure has no atom at zero, (M−n /M0 )−1/n → eψ , by the Lp norm limit applied to 1/E.
+A dense family of probes detects the full vacuum-orthogonal spectral edge.          [YM.025–029]
+
+
+2.3   Conditional continuum closure
+Theorem 2.1 (Uniform Euclidean gap transfer; YM.035). Assume renormalized probe norms and
+connected Euclidean correlations converge to an Osterwalder–Schrader reconstructed theory, the
+limiting probe span is dense in the vacuum-orthogonal space, and all regulated probe correlations
+obey Ch (t) ≤ e−t∆∗ /ℏ ∥ψh ∥2 with ∆∗ > 0 independent of the regulator. Then the limiting generator
+has gap at least ∆∗ on that space.
+
+Proof. Pass to the limit in the inequality. If a probe had positive spectral weight w below ∆∗ − ϵ,
+then wetϵ/ℏ ≤ ∥ψ∥2 for all t, a contradiction. Density and boundedness of the spectral projection
+exclude that interval for the full space. Take the union over positive ϵ.
+
+    For relativistic lattice units, ∆phys = ℏc∆/a;
+                                              b    a dimensionless gap closing linearly in a can yield
+a finite physical gap. Reflection positivity and convergence of two-point functions alone do not
+construct a nontrivial local QFT. For a positive block operator with invertible positive diagonal
+blocks, put q = ∥A−1/2 BD−1/2 ∥2 . Then
+
+                                      A − BD−1 B ∗ ≥ (1 − q)A.
+                                                                                       P
+If
+Q a justified iterative  bound multiplies factors 1 − qk , with qk ≤ q∗ < 1 and          qk ≤ M , then
+   (1 − qk ) ≥ e−M/(1−q∗ ) . This follows by integrating 1/(1 − x) on [0, qk ]. A Schur bound at zero is
+not automatically a bound on the full excitation spectrum; eliminated sectors and energy-dependent
+resolvents require control.                                                                 [YM.037–040]
+
+
+3     TFT–NS: Navier–Stokes regularity
+On R3 or the periodic three-torus, with viscosity ν > 0, smooth divergence-free data and the
+appropriate Clay data/forcing conditions,
+
+                          ∂t u + (u · ∇)u = −∇p + ν∆u + f,             ∇ · u = 0.
+
+The existence route uses zero forcing; the official breakdown alternatives allow specified admissible
+forcing. The target is global smoothness or a valid counterexample. The Leray projection is
+P = I − ∇∆−1 div (zero Fourier mode treated separately), and A = −P ∆.                    [NS.017–021]
+
+
+3.1   Energy, vorticity and spectral transfer
+Integration by parts yields
+                                     1d
+                                          ∥u∥22 + ν∥∇u∥22 = ⟨u, f ⟩.
+                                     2 dt
+
+                                                   4
+For ω = ∇ × u and S = (∇u + ∇uT )/2, in the unforced case,
+                                                                              Z
+                                                     1d
+                  ∂t ω + u · ∇ω = Sω + ν∆ω,               ∥ω∥22 + ν∥∇ω∥22 =        ω T Sω.
+                                                     2 dt
+
+The stretching term has no fixed sign. Standard interpolation bounds it by ν∥∇ω∥22 /2 + Cν −3 ∥ω∥62 ,
+which is insufficient for global control. Fixed-energy concentration uλ (x) = λ3/2 u(λx) shows why
+energy alone cannot bound gradients.                 [NS.022–035] On the torus, the Fourier equation is
+                                                         X
+                                 b˙ k = −ν|k|2 u
+                                 u             bk − iPk       up · q)b
+                                                             (b      uq .
+                                                        p+q=k
+
+              uk |2 /2, the nonlinear transfers satisfy Tk = 0, but weighted sums need not vanish.
+                                                       P
+Writing EkP= |b
+For Ms =    |k|2s Ek (with appropriate zero-mode convention),
+                                                       X
+                                    Ṁs = −2νMs+1 +      |k|2s Tk .
+
+For the high-frequency energy, Ė>K + 2νK 2 E>K ≤ ΠK , where ΠK =
+                                                                            P
+                                                                              |k|>K Tk . The exact
+integrating-factor bound controls the tail if the flux is controlled.       [NS.036–044] The scaling
+uλ (x, t) = λu(λx, λ2 t) makes L3 and Ḣ 1/2 critical on R3 . Standard continuation criteria include
+bounded H 1 , the Serrin classes and the critical L∞    3
+                                                    t Lx endpoint.
+
+Theorem 3.1 (Conditional regularity; NS.049). If the stretching production is bounded by
+θν∥∇ω∥22 + g(t)∥ω∥22 , with θ < 1 and g ≥ 0 integrable on every finite interval independently of the
+unknown maximal lifespan, then an unforced smooth solution continues globally.
+                                                                              Rt
+Proof. The enstrophy identity and Gronwall yield ∥ω(t)∥22 ≤ ∥ω(0)∥22 e2 0 g . Together with energy
+and incompressibility this bounds H 1 , so the standard continuation theorem applies.
+
+    The universal stretching estimate remains open.           A proposed dyadic diagnostic is
+                       2
+qj = [Tj ]+ /(ν∥∇uj ∥2 ) for nonzero denominator. Uniform weighted transfer estimates, not
+finite shell observations, are required. Finite Galerkin existence does not imply uniform regu-
+larity. A blowup proof must establish actual failure of continuation, not divergence of an upper
+comparison bound.
+
+
+4     TFT–PNP: computational separation
+Define P = k DTIME(nk ) and NP = k NTIME(nk ), equivalently polynomial-time verification
+           S                          S
+of polynomial-length witnesses. Polynomial many-one reductions give SAT ∈ P ⇐⇒ P = NP.
+[PNP.018–025]
+
+
+4.1    Constraint spectra and partition functions
+For a CNF formula Φ with clauses Ca , define the diagonal operator
+                              X                           X
+                    HΦ (x) =     (1 − Ca (x)),      H
+                                                    bΦ =     HΦ (x)|x⟩⟨x|.
+                                    a                            x
+
+Then min Spec H b Φ = 0 iff Φ is satisfiable. Its distinct energy levels are integers, yet deciding whether
+                                                                                                Q
+zero occurs is NP-complete. The local violation projections ha commute, and PSAT = a (I − ha )
+
+
+                                                    5
+has rank equal to the number of satisfying
+                                        P assignments.                                     [PNP.028–
+032,055–057] The partition function Z =     −βH   (x)
+                                         xe           tends to the number of satisfying assignments
+                                                Φ
+
+as β → ∞. For β = n log 2 + log 4, satisfiable instances have Z ≥ 1 and unsatisfiable P instances
+have Z ≤ 1/4. Equivalently use the exact rational weight q = 2−(n+2) and Z = x q HΦ (x) . A
+deterministic polynomial-time additive approximation with error strictly below 3/8 would decide
+SAT. No such general algorithm is supplied.                                            [PNP.033–035]
+
+Proposition 4.1 (Spectral information loss; PNP.043). For N = 2n , n ≥ 1, the operators Hs =
+I − |s⟩⟨s| have identical spectra but distinct kernels for distinct basis labels s.
+
+Proof. Each is an orthogonal projection with eigenvalue zero of multiplicity one and eigenvalue one
+of multiplicity N − 1. Its kernel is the span of the corresponding basis vector.
+
+   Thus spectral invariants alone cannot recover the marked label. This is not an unrestricted
+computational lower bound: an explicit input representation may reveal the label directly.
+
+4.2   Closure and barriers
+A correct uniform deterministic polynomial-time SAT algorithm implies P = NP by composing
+reductions. Conversely, a superpolynomial unrestricted Boolean circuit lower bound for a language
+in NP implies separation because P ⊆ P/poly. Restricted circuit, proof-system and black-box
+bounds do not suffice. Relativization, natural proofs (under cryptographic hypotheses), and alge-
+brization delimit particular proof methods. Bounded-treewidth SAT is tractable with a supplied
+decomposition of width O(log n), but large treewidth is not a universal lower bound. Quantum
+speedups do not settle classical P versus NP.                                        [PNP.036–054]
+
+
+5     TFT–RH: arithmetic spectral reality
+For ℜs > 1,                                X             Y
+                                  ζ(s) =         n−s =    (1 − p−s )−1 .
+                                           n≥1            p
+
+The meromorphic continuation has a simple pole at s = 1. Define
+
+                     ξ(s) = 21 s(s − 1)π −s/2 Γ(s/2)ζ(s),        Ξ(z) = ξ(1/2 + iz).
+
+The entire function ξ satisfies ξ(s) = ξ(1 − s) and conjugation symmetry. Its zeros are precisely the
+nontrivial zeta zeros with multiplicities. The trivial zeros of ζ are negative even integers; nontrivial
+zeros lie in 0 < ℜs < 1. RH is equivalent to all zeros of Ξ being real. Symmetry alone permits
+off-line quartets and does not prove RH.
+
+5.1   Spectral and positivity filters
+A Hilbert–Pólya construction would require a genuinely self-adjoint operator with a rigorously
+established spectral correspondence to all nontrivial zeros, including multiplicities and exclusion of
+extraneous zeros. Random-matrix statistics, finite zero checks, and an operator constructed from
+already assumed real zeros do not discharge this obligation. For the Li coefficients
+
+                                         1     dn  n−1          
+                               λn =                s    log ξ(s)       ,
+                                      (n − 1)! dsn                 s=1
+
+
+
+                                                     6
+Li’s criterion states RH iff λn ≥ 0 for all positive integers n. Weil’s explicit-formula positivity
+criterion gives another equivalent route with its specified test-function class. Neither criterion
+supplies the missing universal positivity proof. For a positive measure with moments mj = xj dµ,
+                                                                                           R
+
+the Hankel matrices satisfy
+                                                                           2
+                                  k
+                                  X                       k
+                                                        Z X
+                                         ci mi+j cj =              cj xj       dµ ≥ 0.
+                                 i,j=0                       j=0
+
+This is a rigorous shared SPG identity, but a positive measure representing the required arithmetic
+data must be constructed independently. The de Bruijn–Newman heat deformation supplies a
+further research route; its threshold Λ is known to satisfy Λ ≥ 0, and RH is equivalent to Λ ≤ 0.
+Finite numerical verification is not a universal proof.
+
+
+6      TFT–PC: Poincaré and geometric reconstruction
+6.1    Topology and curvature
+The solved theorem is: every closed connected simply connected topological three-manifold is
+homeomorphic to S 3 . In dimension three a smooth realization is available. Homology alone is
+insufficient: the Poincaré homology sphere has the homology of S 3 but nontrivial binary icosahedral
+fundamental group.                 [PC.001–024] The Levi-Civita connection and scalar curvature are
+
+                          Γkij = 21 g kℓ (∂i gjℓ + ∂j giℓ − ∂ℓ gij ),           R = g ij Rij .
+
+In dimension three, with the standard positive-sphere curvature convention,
+
+                               Rijkl = gik Rjl − gil Rjk − gjk Ril + gjl Rik
+                                           − R2 (gik gjl − gil gjk ).
+
+The Riemann tensor has d2 (d2 − 1)/12 independent components; in dimension three all six are
+determined by Ricci, whereas in dimension four ten Weyl components remain independent. [PC.025–
+030]
+
+
+6.2    Ricci flow and exact spherical benchmark
+Hamilton’s equation is ∂t g = −2 Ric. Short-time existence holds on closed smooth manifolds; the
+DeTurck modification adds LW g with W k = g ij (Γkij − Γ̄kij ) to obtain a strictly parabolic system.
+Scalar curvature and volume evolve as
+
+                              ∂t R = ∆R + 2| Ric |2 ,              ∂t dV = −R dV.
+
+For g(t) = r(t)2 gS d , substitution gives r2 = r02 − 2(d − 1)t. In dimension three,
+
+                       Text = r02 /4,     R = 6/(r02 − 4t),          V = 2π 2 (r02 − 4t)3/2 .
+                                                                                                 2/d
+Hence RV 2/3 = 6(2π 2 )2/3 and R3 V 2 = 864π 4 . More generally RV 2/d = d(d − 1)ωd for round
+spheres, with ωd = 2π (d+1)/2 /Γ((d + 1)/2). These are exact homothetic invariants, not arbitrary-
+flow conservation
+             R    laws. [PC.031–044] The normalized flow ∂t g = −2 Ric +(2/d)R̄g preserves volume
+since V̇ = − R + R̄V = 0. Round spheres are stationary under this normalization. Scale collapse
+is not shape instability.                                                              [PC.045–049]
+
+
+                                                         7
+6.3    Perelman functionals and rigidity
+           e−f dV = 1, define
+       R
+With
+                            Z
+                       F = (R + |∇f |2 )e−f dV,          λ(g) = inf Spec(−4∆ + R).
+
+The second identity follows by setting u = e−f /2 in the normalized variational problem. Under
+Ricci flow and ∂t f = −∆f + |∇f |2 − R,
+                                      Z
+                               Ḟ = 2 | Ric +∇2 f |2 e−f dV ≥ 0.
+
+With u = (4πτ )−d/2 e−f normalized, τ̇ = −1 and f˙ = −∆f + |∇f |2 − R + d/(2τ ),
+                                  Z
+                            W = [τ (R + |∇f |2 ) + f − d]u dV,
+                                      Z
+                                                      g 2
+                            Ẇ = 2τ      Ric +∇2 f −      u dV ≥ 0.
+                                                     2τ
+Equality characterizes the gradient shrinking soliton equation at that time. These are established
+geometric identities, not physical thermodynamic identifications.                      [PC.051–059]
+
+Proposition 6.1 (Monotonic rigidity; PC.060–062). If Ė = |D|2 w dV with continuous D, strictly
+                                                             R
+
+positive continuous w, then Ė ≥ 0, with equality iff D = 0 everywhere.
+
+Proof. A nonzero value of D yields a neighborhood of positive integral by continuity. Integration
+in time also bounds accumulated squared defect by the functional increment. This does not imply
+convergence without additional hypotheses.
+
+6.4    Singularity control, surgery and closure
+Hamilton–Ivey pinching controls negative curvature relative to large positive curvature. Perelman’s
+noncollapsing theorem, under its parabolic curvature and scale hypotheses, gives Vol B(p, r) ≥ κrd .
+For curvature scales Qk → ∞, the rescaled flows gk (s) = Qk g(tk + s/Qk ) normalize curvature
+at the selected point. Compactness requires further local curvature estimates and noncollapsing.
+Canonical neighborhoods classify high-curvature regions into controlled necks, caps and compact
+models. Surgery cuts along spherical necks and caps boundaries; topology changes are tracked
+rather than assumed absent.                                                                 [PC.050,063–067]
+Van Kampen gives π1 (M1 #M2 ) ∼       π
+                                   = 1 1 (M  ) ∗ π 1 (M 2 ). Each factor injects into the free product, so
+triviality of the product forces triviality of every factor. [PC.068–070] Perelman’s finite-extinction
+theorem applies to closed orientable three-manifolds with finite fundamental group. An illustrative
+extinction inequality A′ ≤ −c + aA/(t + b), c, b > 0, 0 ≤ a < 1, gives
+                                                          c
+                         (t + b)−a A(t) ≤ b−a A(0) −         [(t + b)1−a − b1−a ].
+                                                         1−a
+A nonnegative quantity cannot satisfy this forever. This is an illustrative ODE, not the proof of
+the required geometric min-max estimate.                                              [PC.071–072]
+
+Theorem 6.2 (Final topological closure; PC.073–074). Using the established Ricci-flow-with-
+surgery and finite-extinction theorems, a closed simply connected three-manifold is homeomorphic
+to S 3 .
+
+                                                     8
+Proof. The manifold is orientable and the applicable flow becomes extinct. The surgery recon-
+struction theorem gives a connected sum of spherical space forms S 3 /Γi and S 2 × S 1 factors. Their
+fundamental groups are respectively Γi and Z. The free product is trivial, hence every Γi is trivial
+and no S 2 × S 1 factor occurs. Since S 3 #S 3 ∼
+                                               = S 3 , the result follows.
+
+    This reconstructs the final implication, not the full analytical proof. Geometrization additionally
+classifies pieces using eight model geometries: spherical, Euclidean, hyperbolic, S 2 × R, H2 × R,
+Nil, Sol and SL^ 2 (R).
+
+
+6.5   Spectral geometry and discrete bridge
+On a round S 3 of radius r, −∆ has eigenvalues ℓ(ℓ + 2)/r2 with multiplicity (ℓ + 1)2 . Thus
+L = −4∆ + R has eigenvalues [4ℓ(ℓ + 2) + 6]/r2 and normalized ratios 1 + 2ℓ(ℓ + 2)/3. All diverge
+under shrinking flow while ratios remain fixed.                                       [PC.075–079]
+
+                        Mode     Laplacian (r = 1)     Perelman       Multiplicity
+                             0                     0           6                   1
+                             1                     3          18                   4
+                             2                     8          38                   9
+                             3                    15          66                  16
+                             4                    24         102                  25
+                             5                    35         146                  36
+
+
+                                                   5-cell   16-cell    600-cell
+                           Vertices                     5        8         120
+                           Edges                       10       24         720
+                           Triangles                   10       32        1200
+                           Tetrahedra                   5       16         600
+                           Euler characteristic         0        0           0
+                           Edge incidence               3        4           5
+
+All three boundary complexes triangulate S 3 . Poincaré cannot select one over another. In a
+         P regular tetrahedral realization, ϵe = 2π − re arccos(1/3) and integrated scalar curva-
+piecewise-flat
+ture is 2 e ℓe ϵe . These are not spherical tetrahedral or archived transporter curvatures. [PC.080–085]
+Einstein’s Lorentzian equations Rµν − Rgµν /2 + Λgµν = 8πGTµν /c4 differ from parabolic Ricci flow.
+An initial Riemannian Einstein metric Ric(g0 ) = κg0 evolves homothetically as g(t) = (1 − 2κt)g0
+while the factor is positive.                           [PC.086–087] A proposed discrete benchmark is
+Lh = 4Ah + Rh , with a specified positive discrete Laplacian and curvature operator. Fixed-index
+spectral convergence to −4∆ + R and its time-dependent version are open until the discretization
+and uniform estimates are supplied.                                                         [PC.089–092]
+
+
+7     Reconciliation with original TFT results
+The prior CAL geometry-selection results distinguish topological admissibility from energetic se-
+lection. In the specified atomic residual-V4 model with centered Hubbard U > 0, electric κ > 0,
+
+
+
+
+                                                   9
+zero hopping and µ = 0, the archived partition expression is
+               X                     T                     1−b
+      ZG = dN
+            0      z |suppλ| r|supp(δ λ)| , z = e−βκ , r =        ,    b = 4096−1 tanh12 (βU/4).
+                 E
+                                                           1 + 3b
+               λ∈V4
+
+The archived results report a seam penalty in a low nonzero temperature regime but also a prefer-
+ence for shorter triangular cycles, so girth five is not derived by that mechanism. Hopping favors
+the 600-cell over the 5-cell at sixth moment, but the leading square-cycle comparison
+                                                                                 √      favors the
+16-cell. The reported tenth-moment directional derivative is −58800 − 24000 5, with negative
+curvature-matching ratio in the specified regime. These inherited results are not independently
+rerun here. Original action terms must remain separate from proposed geometric additions.
+
+    Family            Inheritance                               Unresolved bridge
+    GEO/REL           Incidence, refinement, transforma-        Geometric convergence and admis-
+                      tions                                     sibility
+    DYN/CAL           Constrained evolution, response           Derive effective geometric law
+    SPG/SLR           Spectral measures and separation          Uniform physical spectrum and
+                                                                probe density
+    BRIDGE/RG         Limits and multiscale control             Nondegeneration and continuum
+                                                                dynamics
+    Lean              Finite identities and certificates        General analytical formalization
+
+
+8     Unified obligation and execution matrix
+
+ Codex          Target                          Principal next step                 Status
+ YM             Nontrivial QFT and posi-        Uniform multiscale mixing and       Open
+                tive gap                        OS construction
+ NS             Global regularity or break-     Exact triadic transfer and criti-   Open
+                down                            cal bounds
+ PNP            Polynomial SAT or univer-       Constraint spectra, representa-     Open
+                sal lower bound                 tion and resource bounds
+ RH             All nontrivial zeros on crit-   Arithmetic positivity and com-      Open
+                ical line                       plete spectral correspondence
+ PC             Simply connected closed 3-      Reconstruct spectral evolution      Solved classically
+                manifold is S 3                 and discrete bridge
+
+    Each research family should maintain an obligation matrix, derivation codex, dependency
+graph, hypothesis registry, obstruction registry, formal companion and reproducibility archive.
+Proposed paths are research/YM, research/NS, research/PNP, research/RH, research/PC, and
+research/Shared; Lean modules belong under formal/companion/TFT/, with reproducibility
+packages under reproducibility/. No repository mutation is implied. The recommended first
+benchmark is PC–002: exact round-sphere spectral evolution, discrete operators on the three
+regular triangulations, refinement estimates and monotonicity tests. In parallel, YM requires
+physical gap transfer and continuum construction; NS requires nonlinear transfer control; PNP re-
+quires resource-sensitive reconstruction; RH requires universal arithmetic positivity. No numerical
+priority is a probability of solving a problem.
+
+                                                   10
+9    Scope, corrections and verification
+This manuscript consolidates the five outlines from the available conversation context. The RH
+portion is reconstructed from the available topic and summary rather than a verbatim recovery of
+its earlier full response. Selected equation identifiers are retained; no exhaustive equation registry
+or original transcript is claimed. We distinguish finite extinction from arbitrary volume decrease,
+topological surgery from topology preservation, geometric entropy from physical entropy, and spec-
+tral information loss from complexity lower bounds. For Clay recognition, the official rules concern
+publication in a qualifying outlet, elapsed time and general acceptance; a conventional journal sub-
+mission is not the only historical route, as Perelman’s recognition illustrates. No new simulation,
+Lean verification, repository audit or independent reproduction of the deep cited theorems was
+performed. The four open problems remain open.
+
+
+References
+ [1] Clay Mathematics Institute, Millennium Prize Problems, https://www.claymath.org/
+     millennium-problems/.
+
+ [2] A. Jaffe and E. Witten, Quantum Yang–Mills Theory, Clay problem description.
+
+ [3] K. Osterwalder and R. Schrader, Axioms for Euclidean Green’s functions, 1973, 1975.
+
+ [4] C. Fefferman, Existence and Smoothness of the Navier–Stokes Equation, Clay problem de-
+     scription.
+
+ [5] L. Escauriaza, G. Seregin and V. Sverak, L3,∞ -solutions of Navier–Stokes equations and back-
+     ward uniqueness, 2003.
+
+ [6] S. Cook, The Complexity of Theorem-Proving Procedures, 1971.
+
+ [7] T. Baker, J. Gill and R. Solovay, Relativizations of the P=?NP Question, 1975; A. Razborov
+     and S. Rudich, Natural Proofs, 1997; S. Aaronson and A. Wigderson, Algebrization, 2009.
+
+ [8] B. Riemann, Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse, 1859.
+
+ [9] X.-J. Li, The positivity of a sequence of numbers and the Riemann hypothesis, 1997.
+
+[10] B. Rodgers and T. Tao, The de Bruijn–Newman constant is non-negative, 2020.
+
+[11] R. Hamilton, Three-manifolds with positive Ricci curvature, 1982.
+
+[12] G. Perelman, The entropy formula for the Ricci flow and its geometric applications, https:
+     //arxiv.org/abs/math/0211159.
+
+[13] G. Perelman, Ricci flow with surgery on three-manifolds, https://arxiv.org/abs/math/
+     0303109.
+
+[14] G. Perelman, Finite extinction time for the solutions to the Ricci flow on certain three-
+     manifolds, https://arxiv.org/abs/math/0307245.
+
+[15] B. Kleiner and J. Lott, Notes on Perelman’s papers, https://arxiv.org/abs/math/0605667.
+
+
+
+                                                 11
+[16] J. Morgan and G. Tian, Ricci Flow and the Poincaré Conjecture, https://arxiv.org/abs/
+     math/0607607.
+
+[17] T. Regge, General relativity without coordinates, 1961.
+
+
+
+
+                                               12
+

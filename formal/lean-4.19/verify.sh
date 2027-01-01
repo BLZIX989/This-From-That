@@ -4,6 +4,7 @@ cd "$(dirname "$0")"
 LOG_DIR="${TFT_LOG_DIR:-$(mktemp -d)}"
 mkdir -p "$LOG_DIR"
 LOG_DIR="$(cd "$LOG_DIR" && pwd)"
+python3 ../../reproducibility/MILL/replay.py | cmp - ../../reproducibility/MILL/results.json
 lake env lean --version
 python3 - "$LOG_DIR" <<'PY'
 import csv

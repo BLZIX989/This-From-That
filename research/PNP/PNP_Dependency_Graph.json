@@ -1,0 +1,155 @@
+{
+  "kind": "execution order, not theorem implication",
+  "nodes": [
+    {
+      "id": "PNP.001",
+      "obligation": "Formal computational model"
+    },
+    {
+      "id": "PNP.002",
+      "obligation": "Input encoding and resource accounting"
+    },
+    {
+      "id": "PNP.003",
+      "obligation": "Deterministic polynomial time"
+    },
+    {
+      "id": "PNP.004",
+      "obligation": "Polynomial witness verification"
+    },
+    {
+      "id": "PNP.005",
+      "obligation": "Inclusion \\\\(\\mathbf P\\subseteq\\mathbf{NP}\\\\)"
+    },
+    {
+      "id": "PNP.006",
+      "obligation": "Polynomial-time reductions"
+    },
+    {
+      "id": "PNP.007",
+      "obligation": "NP-completeness"
+    },
+    {
+      "id": "PNP.008",
+      "obligation": "Exact constraint representation"
+    },
+    {
+      "id": "PNP.009",
+      "obligation": "Computational search reconstruction"
+    },
+    {
+      "id": "PNP.010",
+      "obligation": "Universal polynomial SAT algorithm"
+    },
+    {
+      "id": "PNP.011",
+      "obligation": "Unrestricted computational lower bound"
+    },
+    {
+      "id": "PNP.012",
+      "obligation": "Circuit and machine correspondence"
+    },
+    {
+      "id": "PNP.013",
+      "obligation": "Relativization barrier"
+    },
+    {
+      "id": "PNP.014",
+      "obligation": "Natural proofs barrier"
+    },
+    {
+      "id": "PNP.015",
+      "obligation": "Algebrization barrier"
+    },
+    {
+      "id": "PNP.016",
+      "obligation": "Final equality or separation theorem"
+    },
+    {
+      "id": "PNP.017",
+      "obligation": "Formal verification and publication"
+    }
+  ],
+  "edges": [
+    {
+      "from": "PNP.001",
+      "to": "PNP.002",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.002",
+      "to": "PNP.003",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.003",
+      "to": "PNP.004",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.004",
+      "to": "PNP.005",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.005",
+      "to": "PNP.006",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.006",
+      "to": "PNP.007",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.007",
+      "to": "PNP.008",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.008",
+      "to": "PNP.009",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.009",
+      "to": "PNP.010",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.010",
+      "to": "PNP.011",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.011",
+      "to": "PNP.012",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.012",
+      "to": "PNP.013",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.013",
+      "to": "PNP.014",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.014",
+      "to": "PNP.015",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.015",
+      "to": "PNP.016",
+      "kind": "review sequence"
+    },
+    {
+      "from": "PNP.016",
+      "to": "PNP.017",
+      "kind": "review sequence"
+    }
+  ]
+}

@@ -1,0 +1,846 @@
+# **THIS FROM THAT**
+
+## **TFT–YM–001 | Yang–Mills Existence and Mass Gap Research Codex**
+
+**Research objective:** Construct a mathematically traceable pathway from the original *This From That* microscopic dynamics to a rigorous, nontrivial, four-dimensional quantum Yang–Mills theory with a strictly positive physical mass gap.
+
+The architecture should now operate bidirectionally. Instead of attempting to extrapolate our microscopic results into established physics, we work backward from the exact mathematical requirements of Yang–Mills theory while continuing forward from our proven spectral, geometric, gauge and Hamiltonian results.
+
+Where these two derivation chains meet, we establish an explicit mathematical bridge.
+
+Where they fail to meet, we identify a precise obstruction.
+
+This preserves our central research principle:
+
+> The deepest form of unification may not be the reduction of everything to one equation, but the discovery of what no physically admissible equation can violate.
+
+## **1. Master research architecture**
+
+The research should be organized as a **bidirectional constraint matrix**, with established mathematics and physics defining the destination, and TFT microscopic derivations defining the starting point.
+
+The architecture has five complementary functions.
+
+| Component   | Mathematical function                                                              |
+| ----------- | ---------------------------------------------------------------------------------- |
+| **Matrix**  | Maps every required theorem to its dependencies and existing TFT results.          |
+| **Codex**   | Maintains equations, proofs, identifiers and reproducibility records.              |
+| **Cipher**  | Encodes the logical status and provenance of each result.                          |
+| **Filter**  | Rejects inadmissible models, unjustified assumptions and invalid limit operations. |
+| **Closure** | Determines whether all necessary proof obligations have been discharged.           |
+
+This allows us to incorporate thousands of equations without confusing the accumulation of mathematical results with the completion of a physical proof.
+
+## **2. The proof-status cipher**
+
+Every equation and theorem in TFT should carry a mathematical classification.
+
+## **P**
+
+**Proven**
+
+Analytically established under explicit assumptions.
+
+## **L**
+
+**Lean verified**
+
+Machine-checked formal statement and proof.
+
+## **E**
+
+**Exact computation**
+
+Exact finite arithmetic or symbolic certificate.
+
+## **N**
+
+**Numerically supported**
+
+Computational evidence, not a general proof.
+
+## **C**
+
+**Conditional**
+
+Established only if outstanding hypotheses hold.
+
+## **O**
+
+**Open**
+
+A required mathematical result remains unresolved.
+
+## **X**
+
+**Obstruction**
+
+A counterexample or failure of a proposed mechanism.
+
+## **I**
+
+**Physical identification**
+
+Correspondence with an established physical observable.
+
+A result may carry multiple classifications. For example, an exact finite-dimensional theorem can be analytically proven, Lean verified and still lack physical identification.
+
+We must preserve the distinction:
+
+\\[ \boxed{ \text{Mathematical proof} \neq \text{Microscopic derivation} \neq \text{Physical identification} } \\]
+
+## **3. The Yang–Mills master obligation matrix**
+
+Let the proposed closure condition be
+
+\\[ \mathfrak Y(G)= \bigwedge\_{j=1}^{16}\mathcal O_j(G), \\]
+
+where each \\(\mathcal O_j\\) represents a required proof obligation.
+
+The ultimate objective is
+
+\\[ \boxed{ \forall G\in\mathsf{CSNA}, \quad \mathfrak Y(G) } \\]
+
+where \\(\mathsf{CSNA}\\) denotes the admissible compact simple non-Abelian gauge groups.
+
+| ID     | Required mathematical result                | TFT research connection       | Status            |
+| ------ | ------------------------------------------- | ----------------------------- | ----------------- |
+| YM.001 | General compact simple gauge group          | GAUGE, REL                    | C                 |
+| YM.002 | Gauge-invariant microscopic dynamics        | CAL, DYN                      | P/C               |
+| YM.003 | Physical Hilbert space                      | CAL, SLR                      | P — finite models |
+| YM.004 | Self-adjoint Hamiltonian                    | SLR, BRIDGE                   | P — finite models |
+| YM.005 | Unique physical vacuum                      | SLR, SPG                      | C                 |
+| YM.006 | Positive Euclidean measure or OS functional | BRIDGE, formal companion      | O                 |
+| YM.007 | Reflection positivity                       | Formal companion              | O                 |
+| YM.008 | Four-dimensional continuum limit            | GEO, REL, BRIDGE              | O                 |
+| YM.009 | Euclidean and Poincaré invariance           | BRIDGE                        | O                 |
+| YM.010 | Local gauge-invariant fields                | CAL, GAUGE                    | C/O               |
+| YM.011 | Einstein causality                          | BRIDGE                        | O                 |
+| YM.012 | UV renormalization control                  | RG, BRIDGE                    | O                 |
+| YM.013 | Infinite-volume convergence                 | SLR, SPG                      | O                 |
+| YM.014 | Nontrivial interacting continuum theory     | SLR, BRIDGE                   | O                 |
+| YM.015 | Strict positive continuum mass gap          | SPG, SLR                      | C/O               |
+| YM.016 | Wightman/OS reconstruction and closure      | Volume II, YM closure theorem | C                 |
+
+These classifications describe the scope of the recovered TFT results, not a claim that the corresponding Yang–Mills obligations have already been satisfied.
+
+The most important observation is that **our spectral work is directly relevant to YM.015, while the BRIDGE research addresses the mathematical machinery required to make YM.015 physically meaningful.**
+
+## **4. Synchronization with our existing research**
+
+I retrieved the current [Lean 4 formal verification companion](https://github.com/BLZIX989/This-From-That/blob/main/formal/companion/README.md?utm_source=chatgpt.com) directly from the repository and reconciled it with the recent SLR, SPG, CAL and BRIDGE investigations.
+
+There is already a substantial mathematical foundation for this direction. Crucially, Volume II contains a **Conditional 4D Yang–Mills Mass Gap Closure** theorem, identified by `thm:ym_closure`, under the physical hypothesis `hyp:ym`.
+
+Rather than starting over, we should work toward discharging its hypotheses.
+
+### **4.1 Research inheritance matrix**
+
+| Research family | Established contribution                                                   | Yang–Mills application           | Missing bridge                       |
+| --------------- | -------------------------------------------------------------------------- | -------------------------------- | ------------------------------------ |
+| TFT–GEO         | Discrete geometric configurations                                          | Microscopic spatial architecture | Four-dimensional continuum           |
+| TFT–REL         | Transporter subdivision and refinement                                     | Gauge-compatible refinement      | Original-law refinement              |
+| TFT–CAL         | Gauge projection, microscopic interactions and exact response coefficients | Physical-state construction      | General compact simple groups        |
+| TFT–DYN         | Relational evolution framework                                             | Gauge-preserving dynamics        | Dynamical consistency                |
+| TFT–SPG         | Positive spectral measures and spectral-edge reconstruction                | Mass-gap detection               | Uniform continuum control            |
+| TFT–SLR         | Spectral separation, response inequalities and survival bounds             | Nontrivial spectral sectors      | Thermodynamic persistence            |
+| TFT–BRIDGE      | Hamiltonian and continuum reconstruction framework                         | Relativistic QFT existence       | Constructive convergence             |
+| TFT–RG          | Running couplings and separation constraints                               | Renormalization                  | Nonperturbative RG control           |
+| Volume II       | Conditional Yang–Mills closure                                             | Final theorem architecture       | Discharge H1 and H2                  |
+| Lean companion  | Finite spectral inequalities and exact arithmetic                          | Formal verification              | Infinite-dimensional operator theory |
+
+### **4.2 Existing Lean verification**
+
+The repository currently identifies the following verified mathematical structures in its formal companion:
+
+\\[ f_t(x)=\frac{1}{(1+tx)(1+2tx)}. \\]
+
+The associated sharp Jensen lower bound is
+
+\\[ \boxed{ D(t)\geq \frac{t^2v}{(1+t\beta)(1+2t\beta)} } \\]
+
+under the stated positivity and moment assumptions.
+
+This establishes a finite spectral-response obstruction to an affine inverse-response fit.
+
+The formal companion explicitly excludes the following from its presently machine-checked scope: general self-adjoint spectral-edge reconstruction, Osterwalder–Schrader continuum reconstruction, uniform-gap transfer and the physical hypotheses of the conditional Yang–Mills theorem.
+
+The repository companion also currently pins Lean and Mathlib to version 4.37.1. That is distinct from our earlier 4.19.0 reproducibility environment and should be preserved as a separate toolchain configuration.
+
+## **5. The mathematical construction codex**
+
+We should assign each mathematical layer an explicit input, transformation, output and admissibility filter.
+
+### **Layer I — Universal gauge structure**
+
+For an arbitrary admissible compact simple gauge group \\(G\\), define
+
+\\[ \mathfrak g=\operatorname{Lie}(G), \\]
+
+\\[ A=A\_\mu^aT_a\\,dx^\mu, \\]
+
+\\[ \boxed{F=dA+A\wedge A.} \tag{YM.017} \\]
+
+In a convention where the coupling is factored out of the connection, the Euclidean Yang–Mills action is
+
+\\[ S\_{\mathrm{YM}}[A] = \frac{1}{4g^2} \int\_{\mathbb R^4} F\_{\mu\nu}^aF\_{\mu\nu}^a\\,d^4x. \tag{YM.018} \\]
+
+The microscopic gauge transformation must reproduce
+
+\\[ A\mapsto uAu^{-1}+u\\,du^{-1}, \\]
+
+\\[ F\mapsto uFu^{-1}. \\]
+
+| Filter             | Requirement                                                   |
+| ------------------ | ------------------------------------------------------------- |
+| Group universality | Construction is not restricted to \\(SU(2)\\) or \\(SU(3)\\). |
+| Gauge covariance   | Transporters transform consistently at their endpoints.       |
+| Gauge invariance   | Physical observables commute with gauge transformations.      |
+| Curvature          | Microscopic holonomy reproduces continuum curvature.          |
+| Locality           | Interactions have a controlled local continuum limit.         |
+
+**TFT connection:** REL, CAL and GAUGE.
+
+Our residual-\\(V_4\\) quotient and quaternion transporter constructions provide controlled examples, but they cannot by themselves establish universality for arbitrary \\(G\\).
+
+### **Layer II — Physical Hilbert space**
+
+For a finite oriented lattice or graph \\(\Gamma\\), introduce the pure-gauge kinematical space
+
+\\[ \mathcal H\_{\Gamma,G}^{\mathrm{kin}} = L^2(G^{E(\Gamma)},d\mu_H). \tag{YM.019} \\]
+
+Here \\(d\mu_H\\) is the product Haar measure.
+
+The gauge group acts locally through
+
+\\[ U\_{xy}\mapsto g_xU\_{xy}g_y^{-1}. \\]
+
+The physical projection is
+
+\\[ \boxed{ P\_{\mathrm{phys}} = \int\_{G^{V(\Gamma)}}R(g)\\,dg } \tag{YM.020} \\]
+
+and satisfies
+
+\\[ P\_{\mathrm{phys}}^2=P\_{\mathrm{phys}}, \qquad P\_{\mathrm{phys}}^\dagger=P\_{\mathrm{phys}}. \\]
+
+Consequently,
+
+\\[ \mathcal H\_{\Gamma,G}^{\mathrm{phys}} = \operatorname{Ran}P\_{\mathrm{phys}}. \tag{YM.021} \\]
+
+This is a general compact-group construction based on Haar invariance. It gives us an exact finite-regulator benchmark against which the original TFT gauge projection can be tested.
+
+The required microscopic dynamical condition is
+
+\\[ \boxed{ [H\_{\Gamma,G},P\_{\mathrm{phys}}]=0. } \tag{YM.022} \\]
+
+For an unbounded Hamiltonian, this must be understood with the appropriate domain or spectral-commutation conditions.
+
+**TFT connection:** CAL, DYN and SLR.
+
+### **Layer III — Hamiltonian and vacuum reconstruction**
+
+Define the vacuum-subtracted Hamiltonian
+
+\\[ K\_{a,L}=H\_{a,L}-E_0(a,L)I. \\]
+
+The required properties are
+
+\\[ K\_{a,L}=K\_{a,L}^\dagger, \qquad K\_{a,L}\succeq0, \\]
+
+\\[ K\_{a,L}\Omega\_{a,L}=0. \tag{YM.023} \\]
+
+The vacuum projection is
+
+\\[ P\_{0,a,L} = |\Omega\_{a,L}\rangle \langle\Omega\_{a,L}|. \\]
+
+The physical mass-gap problem can then be formulated as an operator inequality:
+
+\\[ \boxed{ K\_{a,L}\succeq \Delta\_{a,L}(I-P\_{0,a,L}). } \tag{YM.024} \\]
+
+This formulation is particularly useful for TFT because it connects directly to our existing work on positive operators, Schur complements, spectral inequalities and constrained Hamiltonians.
+
+The challenge is no longer simply finding a positive eigenvalue separation in a finite model. It is establishing that the separation persists in physical units as the regulator is removed.
+
+## **6. Spectral reconstruction: the strongest TFT connection**
+
+This is where the recent SLR and SPG investigations become particularly important.
+
+For a positive self-adjoint Hamiltonian \\(K\\), let
+
+\\[ \psi_O= \left(O-\langle\Omega,O\Omega\rangle I\right)\Omega \\]
+
+be a vacuum-subtracted physical probe.
+
+The spectral theorem gives the positive measure
+
+\\[ d\mu_O(E) = \langle\psi_O,P_K(dE)\psi_O\rangle. \tag{YM.025} \\]
+
+The connected Euclidean correlation function becomes
+
+\\[ \boxed{ C_O(\tau) = \int\_{[0,\infty)} e^{-\tau E/\hbar}\\,d\mu_O(E). } \tag{YM.026} \\]
+
+This provides three complementary methods for reconstructing the spectral edge.
+
+| Spectral filter  | Mathematical object        | Information recovered                      |
+| ---------------- | -------------------------- | ------------------------------------------ |
+| Euclidean time   | \\(C_O(\tau)\\)            | Long-time exponential decay                |
+| Inverse moments  | \\(M\_{-n}\\)              | Lowest accessible energies                 |
+| Resolvent        | \\((K+zI)^{-1}\\)          | Spectral support and analytic structure    |
+| Dense probes     | \\(\\{\psi\_{O_j}\\}\\)    | Completeness of spectral detection         |
+| Matrix response  | \\(\chi\_{ij}\\)           | Coupled physical excitation sectors        |
+| Schur complement | Effective inverse response | Influence of eliminated degrees of freedom |
+
+### **6.1 Exact spectral-edge reconstruction**
+
+For a nonzero probe with a finite positive spectral measure,
+
+\\[ \boxed{ E\_{\mathrm{edge}}(O) = -\hbar\lim\_{\tau\to\infty} \frac{1}{\tau} \log\frac{C_O(\tau)}{C_O(0)}. } \tag{YM.027} \\]
+
+The result is the infimum of the support of the probe's spectral measure.
+
+Alternatively, when the relevant inverse moments exist,
+
+\\[ M\_{-n}(O) = \int\_{(0,\infty)} E^{-n}\\,d\mu_O(E), \\]
+
+and the probe has no zero-energy component,
+
+\\[ \boxed{ E\_{\mathrm{edge}}(O) = \lim\_{n\to\infty} \left( \frac{M\_{-n}(O)}{M_0(O)} \right)^{-1/n}. } \tag{YM.028} \\]
+
+These equations provide a rigorous connection between our inverse-moment research and mass-gap reconstruction.
+
+However, an individual probe can miss an entire low-energy sector.
+
+If the linear span of the vacuum-subtracted probes is dense in the physical vacuum-orthogonal Hilbert space, then
+
+\\[ \boxed{ \Delta = \inf_j E\_{\mathrm{edge}}(O_j). } \tag{YM.029} \\]
+
+This is the mathematical reason our dense-probe SPG architecture matters.
+
+### **Interactive spectral filter**
+
+Illustrative two-energy spectral measure · dimensionless units
+
+Lowest energy
+
+1.00
+
+Low-energy probe weight
+
+5.0%
+
+Inverse-moment order n
+
+6
+
+Actual spectral edge
+
+# **1.0000**
+
+Inverse-moment estimate
+
+# **1.6463**
+
+Increasing the moment order makes the estimate converge toward the lowest accessible energy.
+
+The demonstration captures both the strength and limitation of our spectral methodology: inverse moments amplify low-energy information, but cannot recover information absent from the probe.
+
+## **7. Incorporating the latest TFT–SLR results**
+
+Our recent research through SLR.625 provides a useful collection of mathematical filters.
+
+| Identifier  | Recovered result                                           | Role in YM codex                      | Classification |
+| ----------- | ---------------------------------------------------------- | ------------------------------------- | -------------- |
+| SLR.158     | Spectral survival equivalence                              | Nontriviality                         | P              |
+| SLR.159     | Microscopic survival target                                | Continuum persistence                 | O              |
+| SLR.174     | Inverse-moment requirement                                 | Spectral control                      | C              |
+| SLR.175     | Characteristic-energy scaling insufficient for survival    | Reject false continuum identification | X              |
+| SLR.189     | Compton matching                                           | Physical mass identification          | O              |
+| SLR.218     | Finite attraction insufficient for infinite-volume binding | Reject false binding proofs           | X              |
+| SLR.236     | Linear-dispersion target                                   | Relativistic reconstruction           | O              |
+| SLR.253     | Matrix moment hypotheses                                   | Uniform response control              | C              |
+| SLR.255     | Inverse response norm bound                                | Operator stability                    | C              |
+| SLR.261–262 | Uniform electronic moment bounds                           | Microscopic estimates                 | O              |
+| SLR.595     | Finite-volume vector survival                              | Nontrivial excitation sector          | P — finite     |
+| SLR.612     | Size-uniform vector survival at specified cutoffs          | Partial uniformity                    | P — restricted |
+| SLR.613     | Positive paired spectral margins                           | Sector separation                     | N — finite     |
+
+### **Latest recovered paired margins**
+
+00.0850.170.2550.34N=4, ρ=9N=6, ρ=9N=4, ρ=64N=6, ρ=64
+
+These recovered SLR.613 values are encouraging evidence of finite-model spectral separation. They are not measurements of a four-dimensional Yang–Mills mass gap, and persistence remains unresolved.
+
+The six-site full spectral calculation involving a physical basis of 2,706,928 states was still pending in the recovered record.
+
+### **The matrix moment mechanism**
+
+The SLR.253 hypothesis takes the form
+
+\\[ M_1\succeq aA_NI, \qquad M_3\preceq bA_NI. \\]
+
+For a positive spectral response, matrix moment positivity gives
+
+\\[ \begin{pmatrix} M\_{-1}&M_1\\\ M_1&M_3 \end{pmatrix} \succeq0. \\]
+
+Under the stated invertibility conditions, the Schur complement implies
+
+\\[ M\_{-1} \succeq M_1M_3^{-1}M_1. \\]
+
+Therefore,
+
+\\[ \boxed{ M\_{-1}\succeq \frac{a^2}{b}A_NI. } \tag{YM.030} \\]
+
+This is a powerful response-survival mechanism. It prevents the appropriately normalized inverse response from collapsing under the assumed uniform bounds.
+
+But it does not exclude arbitrarily low-energy states. A separate uniform spectral lower bound is required.
+
+We should therefore maintain two independent proof tracks:
+
+\\[ \begin{aligned} \text{Track A:}&\quad \text{Nontrivial spectral survival},\\\ \text{Track B:}&\quad \text{Strict spectral exclusion near zero}. \end{aligned} \\]
+
+Both must survive the continuum limit.
+
+## **8. The ultraviolet and infrared filter**
+
+This is arguably the central mathematical challenge of the entire research program.
+
+Let
+
+\\[ a=\text{lattice spacing}, \qquad L=\text{physical system size}. \\]
+
+The continuum construction requires
+
+\\[ a\to0,\qquad L\to\infty. \\]
+
+For a dimensionless lattice Hamiltonian \\(\widehat H\_{a,L}\\), with relativistic temporal scaling, the corresponding physical energy gap is
+
+\\[ \Delta\_{\mathrm{phys}}(a,L) = \frac{\hbar c}{a} \widehat\Delta(a,L). \tag{YM.031} \\]
+
+This means that a closing dimensionless lattice gap is not necessarily a failure.
+
+For a finite positive physical mass,
+
+\\[ \widehat\Delta(a,L) \sim \frac{mc}{\hbar}a. \\]
+
+This reconciles directly with our previous BRIDGE research principle:
+
+**We do not need to prevent the gap from closing. We need to control what happens when it closes.**
+
+### **Continuum gap scaling**
+
+\\(\widehat\Delta(a)=a^p,\qquad \Delta\_{\mathrm{phys}}\propto a^{p-1}\\)
+
+Scaling exponent p
+
+## **1.00**
+
+0
+
+1
+
+2
+
+**Finite positive physical gap.** The lattice gap closes at the required linear rate.
+
+Illustrative power-law scaling with a fixed reference length and energy normalization.
+
+The necessary continuum filter is therefore not simply
+
+\\[ \widehat\Delta(a,L)>0, \\]
+
+but a physical-unit estimate such as
+
+\\[ \boxed{ \liminf\_{\substack{a\to0\\\L\to\infty}} \frac{\hbar c}{a} \widehat\Delta(a,L)>0. } \tag{YM.032} \\]
+
+Combined with appropriate convergence and nontriviality, this could transfer the mass-gap bound to the reconstructed continuum theory.
+
+## **9. The Osterwalder–Schrader reconstruction matrix**
+
+Instead of constructing interacting Minkowski quantum fields directly, the natural constructive route is to establish the corresponding Euclidean theory and reconstruct the physical Hilbert space.
+
+Let
+
+\\[ S_n(x_1,\ldots,x_n) = \langle O(x_1)\cdots O(x_n)\rangle_E \\]
+
+denote the Euclidean Schwinger functions of appropriate gauge-invariant fields.
+
+| ID     | OS requirement         | Mathematical condition                            | TFT target |
+| ------ | ---------------------- | ------------------------------------------------- | ---------- |
+| OS.0   | Regularity             | Controlled distributions and growth               | BRIDGE–UV  |
+| OS.1   | Euclidean invariance   | \\(E(4)\\) covariance                             | GEO–REL    |
+| OS.2   | Reflection positivity  | \\(\langle\Theta F\\,F\rangle_E\geq0\\)           | BRIDGE–RP  |
+| OS.3   | Permutation symmetry   | Symmetric bosonic Schwinger functions             | GAUGE–OS   |
+| OS.4   | Clustering             | Connected correlations vanish at large separation | SPG–IR     |
+| OS.5\* | Nontriviality          | Nonvanishing interacting physical correlations    | SLR–NT     |
+| OS.6\* | Exponential clustering | Uniform positive decay rate                       | SLR–MG     |
+
+\*OS.5 and OS.6 are proposed TFT extension identifiers, not standard Osterwalder–Schrader axiom numbers.
+
+### **Reflection positivity**
+
+For observables supported at positive Euclidean time,
+
+\\[ \boxed{ \langle\Theta F\\,F\rangle_E\geq0. } \tag{YM.033} \\]
+
+Define the sesquilinear form
+
+\\[ (F,G)\_{\mathrm{OS}} = \langle\Theta F\\,G\rangle_E. \\]
+
+Quotienting by its null space and completing produces
+
+\\[ \boxed{ \mathcal H\_{\mathrm{OS}} = \overline{\mathcal A\_+/\mathcal N}. } \tag{YM.034} \\]
+
+This is the constructive mechanism through which a physical quantum Hilbert space emerges from Euclidean correlation functions.
+
+With the requisite reconstruction hypotheses, Euclidean time translations induce a contraction semigroup,
+
+\\[ T(\tau)=e^{-\tau H/\hbar}. \\]
+
+The remaining reconstruction conditions recover the appropriate relativistic symmetry, local field structure and causality.
+
+The important distinction is that spectral reconstruction cannot replace OS reconstruction. It becomes a physical mass-gap proof only when the underlying continuum quantum theory exists.
+
+## **10. A conditional closure theorem we can prove**
+
+This gives us a precise mathematical theorem around which to organize the next research phase.
+
+**TFT–YM–035 — Uniform Euclidean spectral-gap transfer**
+
+Suppose a sequence of regulated physical theories satisfies:
+
+1. Each regulated Hamiltonian is positive and self-adjoint after vacuum subtraction.
+2. The regulated vacuum is unique.
+3. Renormalized connected Euclidean correlations converge pointwise for every positive Euclidean time and for a suitable complete probe algebra.
+4. The limiting Schwinger functions satisfy the necessary OS reconstruction conditions.
+5. A regulator-independent physical energy bound \\(\Delta\_\*>0\\) holds on the regulated vacuum-orthogonal spaces.
+6. The limiting probe vectors span a dense subspace of the reconstructed vacuum-orthogonal Hilbert space.
+
+Then the reconstructed continuum Hamiltonian satisfies
+
+\\[ \boxed{ H\succeq\Delta\_\*(I-P\_\Omega). } \\]
+
+### **Proof**
+
+For each regulated vacuum-subtracted probe \\(\psi\_{a,L}\\), the uniform gap gives
+
+\\[ \begin{aligned} C\_{a,L}(\tau) &= \langle\psi\_{a,L}, e^{-\tau H\_{a,L}/\hbar} \psi\_{a,L}\rangle\\\ &\leq e^{-\tau\Delta\_\*/\hbar} \\|\psi\_{a,L}\\|^2. \end{aligned} \\]
+
+Assuming convergence of the renormalized probe norms and correlation functions,
+
+\\[ C(\tau) \leq e^{-\tau\Delta\_\*/\hbar} \\|\psi\\|^2. \tag{YM.036} \\]
+
+By OS reconstruction and the spectral theorem,
+
+\\[ C(\tau)= \int\_{[0,\infty)} e^{-\tau E/\hbar}\\,d\mu\_\psi(E). \\]
+
+Suppose the measure has positive weight below \\(\Delta\_\*\\). There must exist some \\(\epsilon>0\\) such that
+
+\\[ w= \mu\_\psi([0,\Delta\_\*-\epsilon])>0. \\]
+
+Consequently,
+
+\\[ C(\tau) \geq w e^{-\tau(\Delta\_\*-\epsilon)/\hbar}. \\]
+
+Combining the upper and lower bounds yields
+
+\\[ w e^{\tau\epsilon/\hbar} \leq\\|\psi\\|^2. \\]
+
+This is impossible as \\(\tau\to\infty\\).
+
+Therefore,
+
+\\[ \mu\_\psi([0,\Delta\_\*))=0. \\]
+
+Since the probe vectors span a dense subspace of the vacuum-orthogonal Hilbert space, the corresponding spectral projection vanishes throughout that space.
+
+Hence,
+
+\\[ \boxed{ \operatorname{Spec}(H) \subseteq \\{0\\}\cup[\Delta\_\*,\infty). } \qquad\square \\]
+
+**Classification: P/C.** The implication is proven under the stated assumptions. The assumptions themselves have not yet been established for four-dimensional Yang–Mills theory.
+
+This theorem connects our spectral research to the final continuum objective without circularly assuming that the continuum theory already has a mass gap.
+
+## **11. Reopening the existing Volume II closure theorem**
+
+Our existing conditional Yang–Mills theorem relies on block-gap estimates of the form
+
+\\[ A_k\succeq m_kI, \\]
+
+\\[ D_k\succeq M_km_kI, \\]
+
+and a summability condition
+
+\\[ \boxed{ \sum_kq_k\leq M\_{\mathrm{IR}}<\infty, \qquad \sup_kq_k<1. } \\]
+
+These are particularly interesting because they suggest a multiscale Schur-complement strategy.
+
+Consider a positive block Hamiltonian
+
+\\[ H_k= \begin{pmatrix} A_k&B_k\\\ B_k^\dagger&D_k \end{pmatrix}. \\]
+
+For strictly positive diagonal blocks, define
+
+\\[ q_k= \left\\| A_k^{-1/2}B_kD_k^{-1/2} \right\\|^2. \\]
+
+Then
+
+\\[ B_kD_k^{-1}B_k^\dagger \preceq q_kA_k. \\]
+
+The Schur complement satisfies
+
+\\[ \boxed{ A_k-B_kD_k^{-1}B_k^\dagger \succeq(1-q_k)A_k. } \tag{YM.037} \\]
+
+If successive effective operators genuinely obey this multiplicative estimate, then
+
+\\[ m_n\geq m_0\prod\_{k=0}^{n-1}(1-q_k). \\]
+
+Writing \\(q\_\*=\sup_kq_k<1\\), we have
+
+\\[ \log(1-q_k) \geq-\frac{q_k}{1-q\_\*}. \\]
+
+Thus,
+
+\\[ \boxed{ m_n\geq m_0\exp\left( -\frac{M\_{\mathrm{IR}}}{1-q\_\*} \right)>0. } \tag{YM.038} \\]
+
+This is a rigorous algebraic mechanism for preserving a positive effective lower bound across arbitrarily many elimination stages.
+
+It does not automatically bound the full Hamiltonian spectrum: the relation between the effective Schur complements, eliminated sectors, energy-dependent resolvents and the physical Hamiltonian must also be controlled.
+
+That distinction defines a very specific research opportunity for TFT.
+
+### **Multiscale gap-retention filter**
+
+Illustrative summable mixing sequence: \\(q_k=q_0r^k\\)
+
+Initial mixing q₀
+
+0.25
+
+Mixing decay r
+
+0.60
+
+Elimination stages
+
+20
+
+Retained normalized bound
+
+# **50.5687%**
+
+Certified infinite-stage floor
+
+# **4.346e-1**
+
+The dashed line is the conservative analytical lower bound. The mixing sequence is illustrative, not derived from the Yang–Mills Hamiltonian.
+
+## **12. The master admissibility cipher**
+
+Every proposed microscopic theory should pass a sequence of independent mathematical filters.
+
+Define the obligation vector
+
+\\[ \mathbf C(\mathfrak M)= \begin{pmatrix} C\_{\mathrm{group}}\\\ C\_{\mathrm{gauge}}\\\ C\_{\mathrm{unitarity}}\\\ C\_{\mathrm{positivity}}\\\ C\_{\mathrm{locality}}\\\ C\_{\mathrm{dimension}}\\\ C\_{\mathrm{symmetry}}\\\ C\_{\mathrm{UV}}\\\ C\_{\mathrm{IR}}\\\ C\_{\mathrm{interaction}}\\\ C\_{\mathrm{gap}}\\\ C\_{\mathrm{reconstruction}} \end{pmatrix}. \\]
+
+Each component is a logical predicate, not an adjustable physical parameter.
+
+The admissible class is
+
+\\[ \boxed{ \mathfrak A\_{\mathrm{YM}} = \bigcap\_{j=1}^{12} \left\\{ \mathfrak M:C_j(\mathfrak M)=1 \right\\}. } \tag{YM.039} \\]
+
+The objective is to prove that this class contains a nontrivial quantum Yang–Mills theory for every required gauge group.
+
+### **Adversarial rejection matrix**
+
+| Proposed evidence                  | Why it is insufficient                            | Required corrective proof                |
+| ---------------------------------- | ------------------------------------------------- | ---------------------------------------- |
+| Finite positive gap                | May vanish with volume                            | Uniform physical gap                     |
+| Positive scalar/vector separation  | Other sectors may be gapless                      | Complete physical probes                 |
+| Nonzero susceptibility             | Does not exclude low-energy states                | Spectral support bound                   |
+| Gauge-invariant Hamiltonian        | Does not establish relativistic QFT               | Continuum reconstruction                 |
+| One-dimensional continuum          | Remains one-dimensional under ordinary refinement | Four-dimensional construction            |
+| Perturbative asymptotic freedom    | Does not prove nonperturbative existence          | Constructive RG control                  |
+| Reflection-positive lattice theory | Limit may be trivial or fail to exist             | Nontrivial OS convergence                |
+| Nonzero two-point function         | Free theories also have nonzero correlations      | Interacting continuum identification     |
+| Lean-verified finite theorem       | Does not establish physical hypotheses            | Formalize and discharge those hypotheses |
+| Conditional closure theorem        | May assume the unresolved central difficulty      | Derive every essential premise           |
+
+This matrix should be applied before promoting any TFT result to a physical theorem.
+
+## **13. Research dependency graph**
+
+## **14. Proposed repository codex**
+
+I would organize this as a dedicated research layer without replacing or duplicating our existing derivations.
+
+```plaintext
+This-From-That/
+│
+├── research/
+│   └── YM/
+│       ├── README.md
+│       ├── YM_Master_Obligation_Matrix.csv
+│       ├── YM_Derivation_Codex.csv
+│       ├── YM_Dependency_Graph.json
+│       ├── YM_Hypothesis_Registry.csv
+│       ├── YM_Obstruction_Registry.csv
+│       ├── YM_Spectral_Filters/
+│       ├── YM_Gauge_Reconstruction/
+│       ├── YM_OS_Reconstruction/
+│       ├── YM_Continuum_Limits/
+│       └── YM_Closure/
+│
+├── formal/
+│   └── companion/
+│       └── TFT/
+│           └── YangMills/
+│               ├── GaugeProjection.lean
+│               ├── SpectralEdge.lean
+│               ├── SchurGap.lean
+│               ├── UniformGapTransfer.lean
+│               └── Closure.lean
+│
+└── reproducibility/
+    └── YM/
+```
+
+Every entry in the codex should contain the following metadata.
+
+| Registry field         | Purpose                                 |
+| ---------------------- | --------------------------------------- |
+| Equation ID            | Permanent unique identifier             |
+| Source ID              | Original TFT derivation                 |
+| Mathematical statement | Exact theorem or equation               |
+| Hypotheses             | Explicit assumptions                    |
+| Dependencies           | Required preceding results              |
+| Proof status           | P, L, E, N, C, O, X or I                |
+| Regulator dependence   | Lattice spacing, volume and cutoff      |
+| Physical units         | Dimensional consistency                 |
+| Counterexamples        | Known failure conditions                |
+| Lean declaration       | Machine-verification reference          |
+| Reproducibility        | Script, data and certificate references |
+| Closure obligation     | Corresponding Yang–Mills requirement    |
+
+This would let us trace a single theorem backward through every mathematical dependency without having to duplicate equations from CAL, SLR, SPG or BRIDGE.
+
+## **15. Research execution hierarchy**
+
+| Priority | Investigation | Deliverable                                                         |
+| -------- | ------------- | ------------------------------------------------------------------- |
+| 1        | TFT–YM–001    | Master obligation matrix and dependency codex                       |
+| 2        | TFT–YM–002    | Universal compact-group gauge projection and Hamiltonian comparison |
+| 3        | TFT–YM–003    | General spectral-edge and dense-probe reconstruction                |
+| 4        | TFT–YM–004    | Multiscale Schur-complement gap estimates                           |
+| 5        | TFT–YM–005    | Microscopic derivation of summable mixing coefficients              |
+| 6        | TFT–YM–006    | Reflection-positive Euclidean construction                          |
+| 7        | TFT–YM–007    | Four-dimensional nonperturbative refinement                         |
+| 8        | TFT–YM–008    | Uniform physical-unit UV/IR bounds                                  |
+| 9        | TFT–YM–009    | Nontrivial interacting continuum reconstruction                     |
+| 10       | TFT–YM–010    | Final existence and mass-gap closure                                |
+| 11       | TFT–YM–011    | Independent verification and publication                            |
+
+The publication stage must remain separate from mathematical closure. A complete solution would need to satisfy the Clay Mathematics Institute's applicable publication, waiting-period and general-acceptance requirements.
+
+Also, a positive spectral gap establishes a positive lower threshold for physical excitations. Identifying that threshold with an isolated glueball particle requires additional spectral information.
+
+## **16. Current research dashboard**
+
+### **Yang–Mills research obligation tracker**
+
+# **3**
+
+Established
+
+# **1**
+
+Partial
+
+# **3**
+
+Conditional
+
+# **5**
+
+Open
+
+AllEstablishedConditionalOpen
+
+Universal gauge construction
+
+Partial
+
+Finite physical Hilbert space
+
+Established
+
+Finite spectral inequalities
+
+Established
+
+Finite Hamiltonian reconstruction
+
+Established
+
+Dense-probe spectral reconstruction
+
+Conditional
+
+Uniform-gap transfer theorem
+
+Conditional
+
+Multiscale gap retention
+
+Conditional
+
+Four-dimensional microscopic identification
+
+Open
+
+Nonperturbative UV control
+
+Open
+
+Infinite-volume persistence
+
+Open
+
+Nontrivial OS reconstruction
+
+Open
+
+Physical Yang–Mills mass gap
+
+Open
+
+Qualitative research classification. Established finite-model results do not count as completed continuum Yang–Mills obligations.
+
+## **17. The next mathematically necessary investigation**
+
+I recommend that we concentrate on the following specific problem:
+
+### **TFT–YM–002 — Microscopic Multiscale Spectral Stability**
+
+Starting from the original TFT Hamiltonian, determine whether a gauge-compatible multiscale decomposition exists such that
+
+\\[ H_k= \begin{pmatrix} A_k&B_k\\\ B_k^\dagger&D_k \end{pmatrix} \\]
+
+and derive, rather than assume,
+
+\\[ \boxed{ \sum\_{k=0}^{\infty} \left\\| A_k^{-1/2}B_kD_k^{-1/2} \right\\|^2 <\infty. } \tag{YM.040} \\]
+
+This should be investigated alongside physical-unit scaling and the relationship between the effective operators and the complete spectrum.
+
+If we can derive such control from the original microscopic interactions, we will have established a substantive part of the existing conditional closure architecture. If it fails, the failure will identify exactly which microscopic mechanism or refinement assumption prevents the construction.
+
+In parallel, we must develop the four-dimensional OS existence track. Neither track can substitute for the other.
+
+## **18. The unified research objective**
+
+The complete architecture can ultimately be expressed through the following chain:
+
+\\[ \boxed{ \begin{aligned} &\text{Microscopic configurations}\\\ &\Downarrow\\\ &\text{Gauge-compatible transformations}\\\ &\Downarrow\\\ &\text{Constrained physical operators}\\\ &\Downarrow\\\ &\text{Positive spectral responses}\\\ &\Downarrow\\\ &\text{Controlled multiscale refinement}\\\ &\Downarrow\\\ &\text{Nontrivial OS continuum theory}\\\ &\Downarrow\\\ &\text{Relativistic quantum fields}\\\ &\Downarrow\\\ &\text{Strictly positive physical mass gap}. \end{aligned} } \\]
+
+**Scope of this initial outline:** I introduced provisional YM identifiers, the codex classifications, the proposed repository structure and the new conditional gap-transfer formulation. I reconciled these with recovered research history and the current formal companion README, but did not perform a repository-wide audit, modify GitHub, run new microscopic simulations or machine-check the new theorem in Lean. The principal unresolved blockers remain four-dimensional nontrivial continuum existence and uniform physical spectral control.
+
+What makes this direction particularly valuable for *This From That* is that we now have a precise external mathematical objective against which our original research can be tested. We are no longer merely investigating whether microscopic structures resemble established physics. We are investigating whether those structures can satisfy the exact mathematical conditions required for physical existence.

@@ -1,0 +1,417 @@
+track,id,source,line,verbatim_occurrence,assessment
+YM,YM–001,Pasted text(20270101-064304).txt,3,## **TFT–YM–001 | Yang–Mills Existence and Mass Gap Research Codex**,source occurrence; proof status not inferred
+YM,YM.001,Pasted text(20270101-064304).txt,107,"| YM.001 | General compact simple gauge group          | GAUGE, REL                    | C                 |",source occurrence; proof status not inferred
+YM,YM.002,Pasted text(20270101-064304).txt,108,"| YM.002 | Gauge-invariant microscopic dynamics        | CAL, DYN                      | P/C               |",source occurrence; proof status not inferred
+YM,YM.003,Pasted text(20270101-064304).txt,109,"| YM.003 | Physical Hilbert space                      | CAL, SLR                      | P — finite models |",source occurrence; proof status not inferred
+YM,YM.004,Pasted text(20270101-064304).txt,110,"| YM.004 | Self-adjoint Hamiltonian                    | SLR, BRIDGE                   | P — finite models |",source occurrence; proof status not inferred
+YM,YM.005,Pasted text(20270101-064304).txt,111,"| YM.005 | Unique physical vacuum                      | SLR, SPG                      | C                 |",source occurrence; proof status not inferred
+YM,YM.006,Pasted text(20270101-064304).txt,112,"| YM.006 | Positive Euclidean measure or OS functional | BRIDGE, formal companion      | O                 |",source occurrence; proof status not inferred
+YM,YM.007,Pasted text(20270101-064304).txt,113,| YM.007 | Reflection positivity                       | Formal companion              | O                 |,source occurrence; proof status not inferred
+YM,YM.008,Pasted text(20270101-064304).txt,114,"| YM.008 | Four-dimensional continuum limit            | GEO, REL, BRIDGE              | O                 |",source occurrence; proof status not inferred
+YM,YM.009,Pasted text(20270101-064304).txt,115,| YM.009 | Euclidean and Poincaré invariance           | BRIDGE                        | O                 |,source occurrence; proof status not inferred
+YM,YM.010,Pasted text(20270101-064304).txt,116,"| YM.010 | Local gauge-invariant fields                | CAL, GAUGE                    | C/O               |",source occurrence; proof status not inferred
+YM,YM.011,Pasted text(20270101-064304).txt,117,| YM.011 | Einstein causality                          | BRIDGE                        | O                 |,source occurrence; proof status not inferred
+YM,YM.012,Pasted text(20270101-064304).txt,118,"| YM.012 | UV renormalization control                  | RG, BRIDGE                    | O                 |",source occurrence; proof status not inferred
+YM,YM.013,Pasted text(20270101-064304).txt,119,"| YM.013 | Infinite-volume convergence                 | SLR, SPG                      | O                 |",source occurrence; proof status not inferred
+YM,YM.014,Pasted text(20270101-064304).txt,120,"| YM.014 | Nontrivial interacting continuum theory     | SLR, BRIDGE                   | O                 |",source occurrence; proof status not inferred
+YM,YM.015,Pasted text(20270101-064304).txt,121,"| YM.015 | Strict positive continuum mass gap          | SPG, SLR                      | C/O               |",source occurrence; proof status not inferred
+YM,YM.016,Pasted text(20270101-064304).txt,122,"| YM.016 | Wightman/OS reconstruction and closure      | Volume II, YM closure theorem | C                 |",source occurrence; proof status not inferred
+YM,YM.015,Pasted text(20270101-064304).txt,126,"The most important observation is that **our spectral work is directly relevant to YM.015, while the BRIDGE research addresses the mathematical machinery required to make YM.015 physically meaningful.**",source occurrence; proof status not inferred
+YM,YM.015,Pasted text(20270101-064304).txt,126,"The most important observation is that **our spectral work is directly relevant to YM.015, while the BRIDGE research addresses the mathematical machinery required to make YM.015 physically meaningful.**",source occurrence; proof status not inferred
+YM,YM.017,Pasted text(20270101-064304).txt,181,\\[ \boxed{F=dA+A\wedge A.} \tag{YM.017} \\],source occurrence; proof status not inferred
+YM,YM.018,Pasted text(20270101-064304).txt,185,"\\[ S\_{\mathrm{YM}}[A] = \frac{1}{4g^2} \int\_{\mathbb R^4} F\_{\mu\nu}^aF\_{\mu\nu}^a\\,d^4x. \tag{YM.018} \\]",source occurrence; proof status not inferred
+YM,YM.019,Pasted text(20270101-064304).txt,209,"\\[ \mathcal H\_{\Gamma,G}^{\mathrm{kin}} = L^2(G^{E(\Gamma)},d\mu_H). \tag{YM.019} \\]",source occurrence; proof status not inferred
+YM,YM.020,Pasted text(20270101-064304).txt,219,"\\[ \boxed{ P\_{\mathrm{phys}} = \int\_{G^{V(\Gamma)}}R(g)\\,dg } \tag{YM.020} \\]",source occurrence; proof status not inferred
+YM,YM.021,Pasted text(20270101-064304).txt,227,"\\[ \mathcal H\_{\Gamma,G}^{\mathrm{phys}} = \operatorname{Ran}P\_{\mathrm{phys}}. \tag{YM.021} \\]",source occurrence; proof status not inferred
+YM,YM.022,Pasted text(20270101-064304).txt,233,"\\[ \boxed{ [H\_{\Gamma,G},P\_{\mathrm{phys}}]=0. } \tag{YM.022} \\]",source occurrence; proof status not inferred
+YM,YM.023,Pasted text(20270101-064304).txt,249,"\\[ K\_{a,L}\Omega\_{a,L}=0. \tag{YM.023} \\]",source occurrence; proof status not inferred
+YM,YM.024,Pasted text(20270101-064304).txt,257,"\\[ \boxed{ K\_{a,L}\succeq \Delta\_{a,L}(I-P\_{0,a,L}). } \tag{YM.024} \\]",source occurrence; proof status not inferred
+YM,YM.025,Pasted text(20270101-064304).txt,275,"\\[ d\mu_O(E) = \langle\psi_O,P_K(dE)\psi_O\rangle. \tag{YM.025} \\]",source occurrence; proof status not inferred
+YM,YM.026,Pasted text(20270101-064304).txt,279,"\\[ \boxed{ C_O(\tau) = \int\_{[0,\infty)} e^{-\tau E/\hbar}\\,d\mu_O(E). } \tag{YM.026} \\]",source occurrence; proof status not inferred
+YM,YM.027,Pasted text(20270101-064304).txt,296,\\[ \boxed{ E\_{\mathrm{edge}}(O) = -\hbar\lim\_{\tau\to\infty} \frac{1}{\tau} \log\frac{C_O(\tau)}{C_O(0)}. } \tag{YM.027} \\],source occurrence; proof status not inferred
+YM,YM.028,Pasted text(20270101-064304).txt,306,\\[ \boxed{ E\_{\mathrm{edge}}(O) = \lim\_{n\to\infty} \left( \frac{M\_{-n}(O)}{M_0(O)} \right)^{-1/n}. } \tag{YM.028} \\],source occurrence; proof status not inferred
+YM,YM.029,Pasted text(20270101-064304).txt,314,\\[ \boxed{ \Delta = \inf_j E\_{\mathrm{edge}}(O_j). } \tag{YM.029} \\],source occurrence; proof status not inferred
+YM,YM.030,Pasted text(20270101-064304).txt,390,\\[ \boxed{ M\_{-1}\succeq \frac{a^2}{b}A_NI. } \tag{YM.030} \\],source occurrence; proof status not inferred
+YM,YM.031,Pasted text(20270101-064304).txt,416,"\\[ \Delta\_{\mathrm{phys}}(a,L) = \frac{\hbar c}{a} \widehat\Delta(a,L). \tag{YM.031} \\]",source occurrence; proof status not inferred
+YM,YM.032,Pasted text(20270101-064304).txt,452,"\\[ \boxed{ \liminf\_{\substack{a\to0\\\L\to\infty}} \frac{\hbar c}{a} \widehat\Delta(a,L)>0. } \tag{YM.032} \\]",source occurrence; proof status not inferred
+YM,YM.033,Pasted text(20270101-064304).txt,482,"\\[ \boxed{ \langle\Theta F\\,F\rangle_E\geq0. } \tag{YM.033} \\]",source occurrence; proof status not inferred
+YM,YM.034,Pasted text(20270101-064304).txt,490,\\[ \boxed{ \mathcal H\_{\mathrm{OS}} = \overline{\mathcal A\_+/\mathcal N}. } \tag{YM.034} \\],source occurrence; proof status not inferred
+YM,YM–035,Pasted text(20270101-064304).txt,506,**TFT–YM–035 — Uniform Euclidean spectral-gap transfer**,source occurrence; proof status not inferred
+YM,YM.036,Pasted text(20270101-064304).txt,529,\\[ C(\tau) \leq e^{-\tau\Delta\_\*/\hbar} \\|\psi\\|^2. \tag{YM.036} \\],source occurrence; proof status not inferred
+YM,YM.037,Pasted text(20270101-064304).txt,591,\\[ \boxed{ A_k-B_kD_k^{-1}B_k^\dagger \succeq(1-q_k)A_k. } \tag{YM.037} \\],source occurrence; proof status not inferred
+YM,YM.038,Pasted text(20270101-064304).txt,603,\\[ \boxed{ m_n\geq m_0\exp\left( -\frac{M\_{\mathrm{IR}}}{1-q\_\*} \right)>0. } \tag{YM.038} \\],source occurrence; proof status not inferred
+YM,YM.039,Pasted text(20270101-064304).txt,649,\\[ \boxed{ \mathfrak A\_{\mathrm{YM}} = \bigcap\_{j=1}^{12} \left\\{ \mathfrak M:C_j(\mathfrak M)=1 \right\\}. } \tag{YM.039} \\],source occurrence; proof status not inferred
+YM,YM–001,Pasted text(20270101-064304).txt,730,| 1        | TFT–YM–001    | Master obligation matrix and dependency codex                       |,source occurrence; proof status not inferred
+YM,YM–002,Pasted text(20270101-064304).txt,731,| 2        | TFT–YM–002    | Universal compact-group gauge projection and Hamiltonian comparison |,source occurrence; proof status not inferred
+YM,YM–003,Pasted text(20270101-064304).txt,732,| 3        | TFT–YM–003    | General spectral-edge and dense-probe reconstruction                |,source occurrence; proof status not inferred
+YM,YM–004,Pasted text(20270101-064304).txt,733,| 4        | TFT–YM–004    | Multiscale Schur-complement gap estimates                           |,source occurrence; proof status not inferred
+YM,YM–005,Pasted text(20270101-064304).txt,734,| 5        | TFT–YM–005    | Microscopic derivation of summable mixing coefficients              |,source occurrence; proof status not inferred
+YM,YM–006,Pasted text(20270101-064304).txt,735,| 6        | TFT–YM–006    | Reflection-positive Euclidean construction                          |,source occurrence; proof status not inferred
+YM,YM–007,Pasted text(20270101-064304).txt,736,| 7        | TFT–YM–007    | Four-dimensional nonperturbative refinement                         |,source occurrence; proof status not inferred
+YM,YM–008,Pasted text(20270101-064304).txt,737,| 8        | TFT–YM–008    | Uniform physical-unit UV/IR bounds                                  |,source occurrence; proof status not inferred
+YM,YM–009,Pasted text(20270101-064304).txt,738,| 9        | TFT–YM–009    | Nontrivial interacting continuum reconstruction                     |,source occurrence; proof status not inferred
+YM,YM–010,Pasted text(20270101-064304).txt,739,| 10       | TFT–YM–010    | Final existence and mass-gap closure                                |,source occurrence; proof status not inferred
+YM,YM–011,Pasted text(20270101-064304).txt,740,| 11       | TFT–YM–011    | Independent verification and publication                            |,source occurrence; proof status not inferred
+YM,YM–002,Pasted text(20270101-064304).txt,822,### **TFT–YM–002 — Microscopic Multiscale Spectral Stability**,source occurrence; proof status not inferred
+YM,YM.040,Pasted text(20270101-064304).txt,830,\\[ \boxed{ \sum\_{k=0}^{\infty} \left\\| A_k^{-1/2}B_kD_k^{-1/2} \right\\|^2 <\infty. } \tag{YM.040} \\],source occurrence; proof status not inferred
+NS,NS–001,Pasted text (2)(20270101-064416).txt,3,## **TFT–NS–001 | Navier–Stokes Existence and Regularity Research Codex**,source occurrence; proof status not inferred
+NS,NS.001,Pasted text (2)(20270101-064416).txt,58,| NS.001 | Three-dimensional dynamical equations | Continuum dynamics          | P       |,source occurrence; proof status not inferred
+NS,NS.002,Pasted text (2)(20270101-064416).txt,59,| NS.002 | Admissible initial-data space         | BRIDGE                      | P       |,source occurrence; proof status not inferred
+NS,NS.003,Pasted text (2)(20270101-064416).txt,60,"| NS.003 | Incompressibility constraint          | CAL, constrained operators  | P       |",source occurrence; proof status not inferred
+NS,NS.004,Pasted text (2)(20270101-064416).txt,61,"| NS.004 | Pressure reconstruction               | REL, operator projection    | P       |",source occurrence; proof status not inferred
+NS,NS.005,Pasted text (2)(20270101-064416).txt,62,| NS.005 | Local smooth existence                | Established PDE theory      | P       |,source occurrence; proof status not inferred
+NS,NS.006,Pasted text (2)(20270101-064416).txt,63,| NS.006 | Kinetic energy inequality             | Positive operator structure | P       |,source occurrence; proof status not inferred
+NS,NS.007,Pasted text (2)(20270101-064416).txt,64,| NS.007 | Global weak existence                 | Functional analysis         | P       |,source occurrence; proof status not inferred
+NS,NS.008,Pasted text (2)(20270101-064416).txt,65,| NS.008 | Vorticity evolution                   | Nonlinear response          | P       |,source occurrence; proof status not inferred
+NS,NS.009,Pasted text (2)(20270101-064416).txt,66,| NS.009 | Vortex-stretching control             | Tensor response             | O       |,source occurrence; proof status not inferred
+NS,NS.010,Pasted text (2)(20270101-064416).txt,67,"| NS.010 | Spectral energy-transfer identities   | SPG, SLR                    | P       |",source occurrence; proof status not inferred
+NS,NS.011,Pasted text (2)(20270101-064416).txt,68,"| NS.011 | Scale-critical norm control           | RG, BRIDGE                  | O       |",source occurrence; proof status not inferred
+NS,NS.012,Pasted text (2)(20270101-064416).txt,69,"| NS.012 | Uniform ultraviolet estimates         | SLR, BRIDGE                 | O       |",source occurrence; proof status not inferred
+NS,NS.013,Pasted text (2)(20270101-064416).txt,70,| NS.013 | Strong continuum convergence          | BRIDGE                      | C/O     |,source occurrence; proof status not inferred
+NS,NS.014,Pasted text (2)(20270101-064416).txt,71,| NS.014 | Global smooth existence               | NS closure                  | O       |,source occurrence; proof status not inferred
+NS,NS.015,Pasted text (2)(20270101-064416).txt,72,| NS.015 | Admissible finite-time breakdown      | Obstruction registry        | O       |,source occurrence; proof status not inferred
+NS,NS.016,Pasted text (2)(20270101-064416).txt,73,"| NS.016 | Independent verification              | Lean, reproducibility       | Pending |",source occurrence; proof status not inferred
+NS,NS.017,Pasted text (2)(20270101-064416).txt,87,\\[ \boxed{ \partial_tu+(u\cdot\nabla)u =-\nabla p+\nu\Delta u+f } \tag{NS.017} \\],source occurrence; proof status not inferred
+NS,NS.018,Pasted text (2)(20270101-064416).txt,91,"\\[ \boxed{\nabla\cdot u=0,\qquad \nu>0.} \tag{NS.018} \\]",source occurrence; proof status not inferred
+NS,NS.019,Pasted text (2)(20270101-064416).txt,122,\\[ \boxed{ P\_\sigma = I-\nabla\Delta^{-1}\nabla\cdot. } \tag{NS.019} \\],source occurrence; proof status not inferred
+NS,NS.020,Pasted text (2)(20270101-064416).txt,130,\\[ \boxed{ P\_{ij}(k) = \delta\_{ij} - \frac{k_ik_j}{|k|^2}. } \tag{NS.020} \\],source occurrence; proof status not inferred
+NS,NS.021,Pasted text (2)(20270101-064416).txt,138,"\\[ \boxed{ \partial_tu+\nu Au+B(u,u)=P\_\sigma f, } \tag{NS.021} \\]",source occurrence; proof status not inferred
+NS,NS.022,Pasted text (2)(20270101-064416).txt,165,"\\[ E(t)=\frac12\int\_{\mathcal M}|u|^2\\,dx. \tag{NS.022} \\]",source occurrence; proof status not inferred
+NS,NS.023,Pasted text (2)(20270101-064416).txt,183,"\\[ \boxed{ \frac{dE}{dt} + \nu\\|\nabla u\\|\_2^2 = \langle u,f\rangle. } \tag{NS.023} \\]",source occurrence; proof status not inferred
+NS,NS.024,Pasted text (2)(20270101-064416).txt,187,"\\[ \boxed{ E(t)+ \nu\int_0^t\\|\nabla u(s)\\|\_2^2\\,ds =E(0). } \tag{NS.024} \\]",source occurrence; proof status not inferred
+NS,NS.025,Pasted text (2)(20270101-064416).txt,211,"\\[ \boxed{ \sup\_\lambda\\|u\_\lambda\\|\_2<\infty, \qquad \lim\_{\lambda\to\infty} \\|\nabla u\_\lambda\\|\_2=\infty. } \tag{NS.025} \\]",source occurrence; proof status not inferred
+NS,NS.026,Pasted text (2)(20270101-064416).txt,237,\\[ \boxed{\omega=\nabla\times u.} \tag{NS.026} \\],source occurrence; proof status not inferred
+NS,NS.027,Pasted text (2)(20270101-064416).txt,241,\\[ \boxed{ \partial_t\omega+(u\cdot\nabla)\omega = (\omega\cdot\nabla)u +\nu\Delta\omega +\nabla\times f. } \tag{NS.027} \\],source occurrence; proof status not inferred
+NS,NS.028,Pasted text (2)(20270101-064416).txt,249,\\[ S\_{ij} = \frac12(\partial_i u_j+\partial_j u_i). \tag{NS.028} \\],source occurrence; proof status not inferred
+NS,NS.029,Pasted text (2)(20270101-064416).txt,285,\\[ \boxed{ \omega^\top S\omega = \sum\_{i=1}^3\lambda_i\omega_i^2. } \tag{NS.029} \\],source occurrence; proof status not inferred
+NS,NS.030,Pasted text (2)(20270101-064416).txt,303,\\[ Z(t)=\frac12\\|\omega(t)\\|\_2^2. \tag{NS.030} \\],source occurrence; proof status not inferred
+NS,NS.031,Pasted text (2)(20270101-064416).txt,307,"\\[ \boxed{ \frac{dZ}{dt} + \nu\\|\nabla\omega\\|\_2^2 = \int\_{\mathcal M} \omega^\top S\omega\\,dx. } \tag{NS.031} \\]",source occurrence; proof status not inferred
+NS,NS.032,Pasted text (2)(20270101-064416).txt,329,"\\[ \boxed{ \mathcal P(t) \leq \theta\mathcal D(t) + g(t)Z(t), } \tag{NS.032} \\]",source occurrence; proof status not inferred
+NS,NS.033,Pasted text (2)(20270101-064416).txt,341,"\\[ \boxed{ Z(t) \leq Z(0)\exp\left(\int_0^t g(s)\\,ds\right). } \tag{NS.033} \\]",source occurrence; proof status not inferred
+NS,NS.034,Pasted text (2)(20270101-064416).txt,359,\\[ \boxed{ \dot Z\leq C\_\*\nu^{-3}Z^3. } \tag{NS.034} \\],source occurrence; proof status not inferred
+NS,NS.035,Pasted text (2)(20270101-064416).txt,369,\\[ z(t)= \frac{z_0}{\sqrt{1-2az_0^2t}}. \tag{NS.035} \\],source occurrence; proof status not inferred
+NS,NS.036,Pasted text (2)(20270101-064416).txt,405,\\[ \boxed{ \frac{d\widehat u_k}{dt} = -\nu|k|^2\widehat u_k -iP_k \sum\_{p+q=k} (\widehat u_p\cdot q)\widehat u_q +\widehat{P\_\sigma f}\_k. } \tag{NS.036} \\],source occurrence; proof status not inferred
+NS,NS.037,Pasted text (2)(20270101-064416).txt,409,\\[ \boxed{p+q=k.} \tag{NS.037} \\],source occurrence; proof status not inferred
+NS,NS.038,Pasted text (2)(20270101-064416).txt,419,"\\[ \boxed{ \dot E_k = -2\nu|k|^2E_k +T_k+F_k, } \tag{NS.038} \\]",source occurrence; proof status not inferred
+NS,NS.039,Pasted text (2)(20270101-064416).txt,425,\\[ \boxed{ \sum_kT_k=0. } \tag{NS.039} \\],source occurrence; proof status not inferred
+NS,NS.040,Pasted text (2)(20270101-064416).txt,441,\\[ \mathcal M_s(t) = \sum_k|k|^{2s}E_k(t). \tag{NS.040} \\],source occurrence; proof status not inferred
+NS,NS.041,Pasted text (2)(20270101-064416).txt,445,\\[ \boxed{ \frac{d\mathcal M_s}{dt} = -2\nu\mathcal M\_{s+1} + \sum_k|k|^{2s}(T_k+F_k). } \tag{NS.041} \\],source occurrence; proof status not inferred
+NS,NS.042,Pasted text (2)(20270101-064416).txt,509,"\\[ \boxed{ \frac{dE\_{>K}}{dt} + 2\nu \sum\_{|k|>K}|k|^2E_k = \Pi(K,t). } \tag{NS.042} \\]",source occurrence; proof status not inferred
+NS,NS.043,Pasted text (2)(20270101-064416).txt,517,"\\[ \boxed{ \frac{dE\_{>K}}{dt} + 2\nu K^2E\_{>K} \leq\Pi(K,t). } \tag{NS.043} \\]",source occurrence; proof status not inferred
+NS,NS.044,Pasted text (2)(20270101-064416).txt,521,"\\[ \boxed{ \begin{aligned} E\_{>K}(t) \leq{}& e^{-2\nu K^2t}E\_{>K}(0)\\\ &+ \int_0^t e^{-2\nu K^2(t-s)} \Pi(K,s)\\,ds. \end{aligned} } \tag{NS.044} \\]",source occurrence; proof status not inferred
+NS,NS.045,Pasted text (2)(20270101-064416).txt,533,"\\[ \boxed{ u\_\lambda(x,t) = \lambda u(\lambda x,\lambda^2t), } \tag{NS.045} \\]",source occurrence; proof status not inferred
+NS,NS.046,Pasted text (2)(20270101-064416).txt,571,\\[ \mathcal R\_\ell = \frac{U\_\ell\ell}{\nu}. \tag{NS.046} \\],source occurrence; proof status not inferred
+NS,NS.047,Pasted text (2)(20270101-064416).txt,581,\\[ \boxed{ \frac{\tau\_\nu}{\tau\_{\mathrm{NL}}} \sim\mathcal R\_\ell. } \tag{NS.047} \\],source occurrence; proof status not inferred
+NS,NS.048,Pasted text (2)(20270101-064416).txt,624,"\\[ \boxed{ \int_0^{T\_\*} \\|\omega(t)\\|\_\infty\\,dt=\infty. } \tag{NS.048} \\]",source occurrence; proof status not inferred
+NS,NS–049,Pasted text (2)(20270101-064416).txt,632,### **TFT–NS–049 — Uniform nonlinear production control**,source occurrence; proof status not inferred
+NS,NS.049,Pasted text (2)(20270101-064416).txt,642,"\\[ \int\omega^\top S\omega\\,dx \leq \theta\nu\\|\nabla\omega\\|\_2^2 + g(t)\\|\omega\\|\_2^2. \tag{NS.049} \\]",source occurrence; proof status not inferred
+NS,NS.050,Pasted text (2)(20270101-064416).txt,658,"\\[ \boxed{ \\|\omega(t)\\|\_2^2 \leq \\|\omega_0\\|\_2^2 \exp\left(2\int_0^t g(s)\\,ds\right). } \tag{NS.050} \\]",source occurrence; proof status not inferred
+NS,NS.051,Pasted text (2)(20270101-064416).txt,696,"\\[ \boxed{ \dot E_j+ \nu\\|\nabla u_j\\|\_2^2 = -\langle u_j,\Delta_j(u\cdot\nabla u)\rangle. } \tag{NS.051} \\]",source occurrence; proof status not inferred
+NS,NS.052,Pasted text (2)(20270101-064416).txt,704,\\[ \dot E_j+c\nu2^{2j}E_j \leq|\mathcal T_j|. \tag{NS.052} \\],source occurrence; proof status not inferred
+NS,NS.053,Pasted text (2)(20270101-064416).txt,720,"\\[ \boxed{ q_j(t) = \frac{[\mathcal T_j(t)]\_+} {\nu\\|\nabla u_j(t)\\|\_2^2}, } \tag{NS.053} \\]",source occurrence; proof status not inferred
+NS,NS.051,Pasted text (2)(20270101-064416).txt,722,"where \\([x]\_+=\max(x,0)\\), and \\(\mathcal T_j\\) denotes the signed nonlinear production in NS.051.",source occurrence; proof status not inferred
+NS,NS.054,Pasted text (2)(20270101-064416).txt,746,"\\[ \boxed{ \sum_j2^{2sj}\mathcal T_j \leq \theta\nu \sum_j2^{2sj}\\|\nabla u_j\\|\_2^2 + g_s(t)\sum_j2^{2sj}E_j, } \tag{NS.054} \\]",source occurrence; proof status not inferred
+NS,NS.055,Pasted text (2)(20270101-064416).txt,770,\\[ \boxed{ \sup_N\sup\_{0\leq t\leq T} \\|u_N(t)\\|\_{H^1}<\infty } \tag{NS.055} \\],source occurrence; proof status not inferred
+NS,NS.056,Pasted text (2)(20270101-064416).txt,792,"\\[ u(x,t) = (T\_\*-t)^{-1/2} U\left( \frac{x-x\_\*}{\sqrt{T\_\*-t}} \right), \tag{NS.056} \\]",source occurrence; proof status not inferred
+NS,NS.057,Pasted text (2)(20270101-064416).txt,798,"\\[ \boxed{ \frac12U + \frac12(y\cdot\nabla)U + (U\cdot\nabla)U = -\nabla P+\nu\Delta U, } \tag{NS.057} \\]",source occurrence; proof status not inferred
+NS,NS.058,Pasted text (2)(20270101-064416).txt,891,\\[ \boxed{ \mathfrak N\_{\mathrm{global}} = \bigwedge\_{j=1}^{10}C_j. } \tag{NS.058} \\],source occurrence; proof status not inferred
+NS,NS.025,Pasted text (2)(20270101-064416).txt,899,"| Energy is bounded, therefore smoothness persists                         | NS.025 disproves the required norm implication              |",source occurrence; proof status not inferred
+NS,NS–001,Pasted text (2)(20270101-064416).txt,965,| 1        | TFT–NS–001    | Master obligation matrix                |,source occurrence; proof status not inferred
+NS,NS–002,Pasted text (2)(20270101-064416).txt,966,| 2        | TFT–NS–002    | Exact Fourier triadic interaction codex |,source occurrence; proof status not inferred
+NS,NS–003,Pasted text (2)(20270101-064416).txt,967,| 3        | TFT–NS–003    | Strain–vorticity alignment analysis     |,source occurrence; proof status not inferred
+NS,NS–004,Pasted text (2)(20270101-064416).txt,968,| 4        | TFT–NS–004    | Spectral moment hierarchy               |,source occurrence; proof status not inferred
+NS,NS–005,Pasted text (2)(20270101-064416).txt,969,| 5        | TFT–NS–005    | Dyadic transfer inequalities            |,source occurrence; proof status not inferred
+NS,NS–006,Pasted text (2)(20270101-064416).txt,970,| 6        | TFT–NS–006    | Scale-dependent mixing coefficients     |,source occurrence; proof status not inferred
+NS,NS–007,Pasted text (2)(20270101-064416).txt,971,| 7        | TFT–NS–007    | Uniform Galerkin estimates              |,source occurrence; proof status not inferred
+NS,NS–008,Pasted text (2)(20270101-064416).txt,972,| 8        | TFT–NS–008    | Critical continuation bounds            |,source occurrence; proof status not inferred
+NS,NS–009,Pasted text (2)(20270101-064416).txt,973,| 9        | TFT–NS–009    | Adversarial concentration analysis      |,source occurrence; proof status not inferred
+NS,NS–010,Pasted text (2)(20270101-064416).txt,974,| 10       | TFT–NS–010    | Global regularity or breakdown closure  |,source occurrence; proof status not inferred
+NS,NS–011,Pasted text (2)(20270101-064416).txt,975,| 11       | TFT–NS–011    | Formal verification and publication     |,source occurrence; proof status not inferred
+NS,NS–002,Pasted text (2)(20270101-064416).txt,1072,### **TFT–NS–002 — Constrained Triadic Spectral Transfer and Geometric Depletion**,source occurrence; proof status not inferred
+NS,NS.059,Pasted text (2)(20270101-064416).txt,1076,"\\[ \boxed{ \mathcal B_k(u,u) = iP_k\sum\_{p+q=k} (\widehat u_p\cdot q)\widehat u_q. } \tag{NS.059} \\]",source occurrence; proof status not inferred
+PNP,PNP–001,Pasted text (3)(2).txt,3,## **TFT–PNP–001 | Computational Complexity and Algorithmic Separation Research Codex**,source occurrence; proof status not inferred
+PNP,PNP.001,Pasted text (3)(2).txt,62,"| PNP.001 | Formal computational model                    | DYN, formal systems             | P       |",source occurrence; proof status not inferred
+PNP,PNP.002,Pasted text (3)(2).txt,63,| PNP.002 | Input encoding and resource accounting        | Reproducibility                 | P       |,source occurrence; proof status not inferred
+PNP,PNP.003,Pasted text (3)(2).txt,64,| PNP.003 | Deterministic polynomial time                 | Computational dynamics          | P       |,source occurrence; proof status not inferred
+PNP,PNP.004,Pasted text (3)(2).txt,65,"| PNP.004 | Polynomial witness verification               | CAL, constraints                | P       |",source occurrence; proof status not inferred
+PNP,PNP.005,Pasted text (3)(2).txt,66,| PNP.005 | Inclusion \\(\mathbf P\subseteq\mathbf{NP}\\) | Logical implication             | P       |,source occurrence; proof status not inferred
+PNP,PNP.006,Pasted text (3)(2).txt,67,"| PNP.006 | Polynomial-time reductions                    | REL, structural transformations | P       |",source occurrence; proof status not inferred
+PNP,PNP.007,Pasted text (3)(2).txt,68,| PNP.007 | NP-completeness                               | Cook–Levin                      | P       |,source occurrence; proof status not inferred
+PNP,PNP.008,Pasted text (3)(2).txt,69,"| PNP.008 | Exact constraint representation               | CAL, spectral methods           | P       |",source occurrence; proof status not inferred
+PNP,PNP.009,Pasted text (3)(2).txt,70,"| PNP.009 | Computational search reconstruction           | SLR, BRIDGE                     | C       |",source occurrence; proof status not inferred
+PNP,PNP.010,Pasted text (3)(2).txt,71,| PNP.010 | Universal polynomial SAT algorithm            | Algorithmic closure             | O       |,source occurrence; proof status not inferred
+PNP,PNP.011,Pasted text (3)(2).txt,72,| PNP.011 | Unrestricted computational lower bound        | Complexity separation           | O       |,source occurrence; proof status not inferred
+PNP,PNP.012,Pasted text (3)(2).txt,73,| PNP.012 | Circuit and machine correspondence            | BRIDGE                          | P       |,source occurrence; proof status not inferred
+PNP,PNP.013,Pasted text (3)(2).txt,74,| PNP.013 | Relativization barrier                        | Obstruction registry            | P       |,source occurrence; proof status not inferred
+PNP,PNP.014,Pasted text (3)(2).txt,75,| PNP.014 | Natural proofs barrier                        | Obstruction registry            | P/C     |,source occurrence; proof status not inferred
+PNP,PNP.015,Pasted text (3)(2).txt,76,| PNP.015 | Algebrization barrier                         | Obstruction registry            | P       |,source occurrence; proof status not inferred
+PNP,PNP.016,Pasted text (3)(2).txt,77,| PNP.016 | Final equality or separation theorem          | PNP closure                     | O       |,source occurrence; proof status not inferred
+PNP,PNP.017,Pasted text (3)(2).txt,78,"| PNP.017 | Formal verification and publication           | Lean, external review           | Pending |",source occurrence; proof status not inferred
+PNP,PNP.018,Pasted text (3)(2).txt,102,"\\[ \chi_L(x)= \begin{cases} 1,&x\in L,\\\ 0,&x\notin L. \end{cases} \tag{PNP.018} \\]",source occurrence; proof status not inferred
+PNP,PNP.019,Pasted text (3)(2).txt,112,\\[ \boxed{ C\_{t+1}=\delta\_{\mathfrak M}(C_t). } \tag{PNP.019} \\],source occurrence; proof status not inferred
+PNP,PNP.020,Pasted text (3)(2).txt,122,\\[ \boxed{ \mathbf P= \bigcup\_{k\geq1}\operatorname{DTIME}(n^k). } \tag{PNP.020} \\],source occurrence; proof status not inferred
+PNP,PNP.021,Pasted text (3)(2).txt,140,\\[ \boxed{ \mathbf{NP} = \bigcup\_{k\geq1}\operatorname{NTIME}(n^k). } \tag{PNP.021} \\],source occurrence; proof status not inferred
+PNP,PNP.022,Pasted text (3)(2).txt,144,"\\[ \boxed{ x\in L \iff \exists w,\quad |w|\leq p(|x|),\quad V(x,w)=1, } \tag{PNP.022} \\]",source occurrence; proof status not inferred
+PNP,PNP.023,Pasted text (3)(2).txt,172,\\[ \boxed{\mathbf P\subseteq\mathbf{NP}.} \tag{PNP.023} \\],source occurrence; proof status not inferred
+PNP,PNP.024,Pasted text (3)(2).txt,192,\\[ \boxed{ x\in L_1 \iff r(x)\in L_2. } \tag{PNP.024} \\],source occurrence; proof status not inferred
+PNP,PNP.025,Pasted text (3)(2).txt,206,\\[ \boxed{ \mathrm{SAT}\in\mathbf P \iff \mathbf P=\mathbf{NP}. } \tag{PNP.025} \\],source occurrence; proof status not inferred
+PNP,PNP.026,Pasted text (3)(2).txt,220,"\\[ \Phi(x)= \bigwedge\_{a=1}^{m}C_a(x), \tag{PNP.026} \\]",source occurrence; proof status not inferred
+PNP,PNP.027,Pasted text (3)(2).txt,230,\\[ \boxed{ \Phi(x)=1 \iff C_a(x)=1\quad\forall a. } \tag{PNP.027} \\],source occurrence; proof status not inferred
+PNP,PNP.028,Pasted text (3)(2).txt,263,\\[ \boxed{ H\_\Phi(x)=\sum\_{a=1}^{m}h_a(x). } \tag{PNP.028} \\],source occurrence; proof status not inferred
+PNP,PNP.029,Pasted text (3)(2).txt,273,\\[ \boxed{ \Phi\text{ satisfiable} \iff \min_xH\_\Phi(x)=0. } \tag{PNP.029} \\],source occurrence; proof status not inferred
+PNP,PNP.030,Pasted text (3)(2).txt,281,"\\[ \widehat H\_\Phi = \sum\_{x\in\\{0,1\\}^n} H\_\Phi(x)|x\rangle\langle x|. \tag{PNP.030} \\]",source occurrence; proof status not inferred
+PNP,PNP.031,Pasted text (3)(2).txt,289,\\[ \boxed{ E_0(\widehat H\_\Phi)=0 \iff \Phi\in\mathrm{SAT}. } \tag{PNP.031} \\],source occurrence; proof status not inferred
+PNP,PNP.032,Pasted text (3)(2).txt,307,\\[ \boxed{ \text{Positive spectral separation} \not\Rightarrow \text{Efficient spectral reconstruction}. } \tag{PNP.032} \\],source occurrence; proof status not inferred
+PNP,PNP.033,Pasted text (3)(2).txt,361,\\[ \boxed{ Z\_\Phi(\beta) = \sum_xe^{-\beta H\_\Phi(x)}. } \tag{PNP.033} \\],source occurrence; proof status not inferred
+PNP,PNP.034,Pasted text (3)(2).txt,375,\\[ \boxed{ \lim\_{\beta\to\infty}Z\_\Phi(\beta) = \\#\mathrm{SAT}(\Phi). } \tag{PNP.034} \\],source occurrence; proof status not inferred
+PNP,PNP.035,Pasted text (3)(2).txt,397,"\\[ \boxed{ \begin{aligned} \Phi\text{ satisfiable} &\Rightarrow Z\_\Phi(\beta)\geq1,\\\ \Phi\text{ unsatisfiable} &\Rightarrow Z\_\Phi(\beta)\leq\frac14. \end{aligned} } \tag{PNP.035} \\]",source occurrence; proof status not inferred
+PNP,PNP.036,Pasted text (3)(2).txt,490,"\\[ \boxed{ \forall M\text{ deciding SAT}, \quad \forall k\geq1,\quad T_M(n)\notin O(n^k). } \tag{PNP.036} \\]",source occurrence; proof status not inferred
+PNP,PNP.037,Pasted text (3)(2).txt,534,\\[ \mathcal C_L(n) = \min\_{C_n} \operatorname{size}(C_n). \tag{PNP.037} \\],source occurrence; proof status not inferred
+PNP,PNP.038,Pasted text (3)(2).txt,538,"\\[ \boxed{ \mathbf{P/poly} = \left\\{ L:\exists k,\ \mathcal C_L(n)=O(n^k) \right\\}. } \tag{PNP.038} \\]",source occurrence; proof status not inferred
+PNP,PNP.039,Pasted text (3)(2).txt,542,\\[ \boxed{\mathbf P\subseteq\mathbf{P/poly}.} \tag{PNP.039} \\],source occurrence; proof status not inferred
+PNP,PNP.040,Pasted text (3)(2).txt,546,\\[ \boxed{ \mathbf{NP}\not\subseteq\mathbf{P/poly} \Rightarrow \mathbf P\neq\mathbf{NP}. } \tag{PNP.040} \\],source occurrence; proof status not inferred
+PNP,PNP.041,Pasted text (3)(2).txt,577,\\[ \boxed{ \mathbf P^B\neq\mathbf{NP}^B. } \tag{PNP.041} \\],source occurrence; proof status not inferred
+PNP,PNP.042,Pasted text (3)(2).txt,656,\\[ \boxed{ \text{Identical solution space} \not\Rightarrow \text{Identical computational complexity}. } \tag{PNP.042} \\],source occurrence; proof status not inferred
+PNP,PNP–043,Pasted text (3)(2).txt,674,### **TFT–PNP–043 — Spectral invariants do not determine witness reconstruction**,source occurrence; proof status not inferred
+PNP,PNP–044,Pasted text (3)(2).txt,746,### **TFT–PNP–044 — Constructive algorithmic closure**,source occurrence; proof status not inferred
+PNP,PNP–045,Pasted text (3)(2).txt,804,### **TFT–PNP–045 — Universal circuit lower-bound closure**,source occurrence; proof status not inferred
+PNP,PNP.045,Pasted text (3)(2).txt,812,"\\[ \boxed{ \forall k\geq1,\quad \mathcal C\_{L\_\*}(n)\notin O(n^k). } \tag{PNP.045} \\]",source occurrence; proof status not inferred
+PNP,PNP.046,Pasted text (3)(2).txt,862,"\\[ \operatorname{perm}(X) = \sum\_{\sigma\in S_n} \prod\_{i=1}^{n}X\_{i,\sigma(i)}. \tag{PNP.046} \\]",source occurrence; proof status not inferred
+PNP,PNP.047,Pasted text (3)(2).txt,866,"\\[ \det(X) = \sum\_{\sigma\in S_n} \operatorname{sgn}(\sigma) \prod\_{i=1}^{n}X\_{i,\sigma(i)}. \tag{PNP.047} \\]",source occurrence; proof status not inferred
+PNP,PNP.048,Pasted text (3)(2).txt,916,"\\[ \boxed{ \exists s\in\\{0,1\\}^{|S|}: \mathrm{SAT}(\Phi_A|\_s) \land \mathrm{SAT}(\Phi_B|\_s). } \tag{PNP.048} \\]",source occurrence; proof status not inferred
+PNP,PNP.049,Pasted text (3)(2).txt,932,"\\[ \boxed{ T(n,w)=2^{O(w)}\operatorname{poly}(n). } \tag{PNP.049} \\]",source occurrence; proof status not inferred
+PNP,PNP.050,Pasted text (3)(2).txt,972,\\[ \mathcal B_j=2^{w_j}. \tag{PNP.050} \\],source occurrence; proof status not inferred
+PNP,PNP.051,Pasted text (3)(2).txt,1002,\\[ \boxed{ \mathbf{NP}=\mathbf{coNP} \iff \text{a polynomially bounded propositional proof system exists}. } \tag{PNP.051} \\],source occurrence; proof status not inferred
+PNP,PNP.052,Pasted text (3)(2).txt,1027,\\[ \boxed{ \mathbf P\subseteq\mathbf{BPP} \subseteq\mathbf{BQP}. } \tag{PNP.052} \\],source occurrence; proof status not inferred
+PNP,PNP.053,Pasted text (3)(2).txt,1058,"\\[ \Delta\_{\min} = \inf\_{s\in[0,1]} \big(E_1(s)-E_0(s)\big). \tag{PNP.053} \\]",source occurrence; proof status not inferred
+PNP,PNP.054,Pasted text (3)(2).txt,1094,\\[ \boxed{ \mathfrak A\_{\mathrm{PNP}} = \bigcap\_{j=1}^{10} \\{\mathfrak M:C_j(\mathfrak M)=1\\}. } \tag{PNP.054} \\],source occurrence; proof status not inferred
+PNP,PNP–001,Pasted text (3)(2).txt,1172,| 1        | TFT–PNP–001   | Master obligation matrix                               |,source occurrence; proof status not inferred
+PNP,PNP–002,Pasted text (3)(2).txt,1173,| 2        | TFT–PNP–002   | Constraint Hamiltonian and exact spectral encoding     |,source occurrence; proof status not inferred
+PNP,PNP–003,Pasted text (3)(2).txt,1174,| 3        | TFT–PNP–003   | Spectral information-loss theorems                     |,source occurrence; proof status not inferred
+PNP,PNP–004,Pasted text (3)(2).txt,1175,| 4        | TFT–PNP–004   | Partition-function complexity and approximation bounds |,source occurrence; proof status not inferred
+PNP,PNP–005,Pasted text (3)(2).txt,1176,| 5        | TFT–PNP–005   | Constraint decomposition and separator complexity      |,source occurrence; proof status not inferred
+PNP,PNP–006,Pasted text (3)(2).txt,1177,| 6        | TFT–PNP–006   | Polynomial reductions and resource preservation        |,source occurrence; proof status not inferred
+PNP,PNP–007,Pasted text (3)(2).txt,1178,| 7        | TFT–PNP–007   | Restricted circuit and proof-system lower bounds       |,source occurrence; proof status not inferred
+PNP,PNP–008,Pasted text (3)(2).txt,1179,| 8        | TFT–PNP–008   | Algebraic and geometric invariants                     |,source occurrence; proof status not inferred
+PNP,PNP–009,Pasted text (3)(2).txt,1180,| 9        | TFT–PNP–009   | Proof-barrier compatibility analysis                   |,source occurrence; proof status not inferred
+PNP,PNP–010,Pasted text (3)(2).txt,1181,| 10       | TFT–PNP–010   | General-model algorithm or lower bound                 |,source occurrence; proof status not inferred
+PNP,PNP–011,Pasted text (3)(2).txt,1182,| 11       | TFT–PNP–011   | Formal closure and independent verification            |,source occurrence; proof status not inferred
+PNP,PNP–002,Pasted text (3)(2).txt,1277,"### **TFT–PNP–002 — Constraint Spectra, Information Loss and Computational Reconstruction**",source occurrence; proof status not inferred
+PNP,PNP.055,Pasted text (3)(2).txt,1281,"\\[ \boxed{ \widehat H\_\Phi = \sum\_{a=1}^{m}\widehat h_a, \qquad \widehat h_a^2=\widehat h_a. } \tag{PNP.055} \\]",source occurrence; proof status not inferred
+PNP,PNP.056,Pasted text (3)(2).txt,1291,\\[ \boxed{ P\_{\mathrm{SAT}} = \prod\_{a=1}^{m}(I-\widehat h_a). } \tag{PNP.056} \\],source occurrence; proof status not inferred
+PNP,PNP.057,Pasted text (3)(2).txt,1295,\\[ \boxed{ \operatorname{rank}P\_{\mathrm{SAT}} = \\#\mathrm{SAT}(\Phi). } \tag{PNP.057} \\],source occurrence; proof status not inferred
+RH,RH–001,Pasted text (4)(1).txt,3,## **TFT–RH–001 | Riemann Hypothesis and Arithmetic Spectral Reconstruction Research Codex**,source occurrence; proof status not inferred
+RH,RH.001,Pasted text (4)(1).txt,46,"\\[ \boxed{ \forall \rho\in\mathbb C,\quad \zeta(\rho)=0,\quad 0<\operatorname{Re}\rho<1 \implies \operatorname{Re}\rho=\frac12. } \tag{RH.001} \\]",source occurrence; proof status not inferred
+RH,RH.002,Pasted text (4)(1).txt,50,"\\[ \boxed{ \exists\rho:\quad \zeta(\rho)=0,\quad 0<\operatorname{Re}\rho<1,\quad \operatorname{Re}\rho\neq\frac12. } \tag{RH.002} \\]",source occurrence; proof status not inferred
+RH,RH.003,Pasted text (4)(1).txt,54,| RH.003 | Dirichlet series convergence          | Arithmetic codex                | P       |,source occurrence; proof status not inferred
+RH,RH.004,Pasted text (4)(1).txt,55,| RH.004 | Euler prime product                   | Arithmetic products             | P       |,source occurrence; proof status not inferred
+RH,RH.005,Pasted text (4)(1).txt,56,"| RH.005 | Meromorphic continuation              | BRIDGE, analytic reconstruction | P       |",source occurrence; proof status not inferred
+RH,RH.006,Pasted text (4)(1).txt,57,| RH.006 | Functional equation                   | Symmetry invariants             | P       |,source occurrence; proof status not inferred
+RH,RH.007,Pasted text (4)(1).txt,58,| RH.007 | Classification of trivial zeros       | Analytic structure              | P       |,source occurrence; proof status not inferred
+RH,RH.008,Pasted text (4)(1).txt,59,| RH.008 | Critical-strip confinement            | Zero-location theory            | P       |,source occurrence; proof status not inferred
+RH,RH.009,Pasted text (4)(1).txt,60,| RH.009 | Completed entire zeta function        | Spectral codex                  | P       |,source occurrence; proof status not inferred
+RH,RH.010,Pasted text (4)(1).txt,61,| RH.010 | Prime–zero explicit formulas          | Arithmetic spectral duality     | P       |,source occurrence; proof status not inferred
+RH,RH.011,Pasted text (4)(1).txt,62,| RH.011 | Zero-counting asymptotics             | Spectral density                | P       |,source occurrence; proof status not inferred
+RH,RH.012,Pasted text (4)(1).txt,63,"| RH.012 | Li positivity equivalence             | SPG, moment inequalities        | P       |",source occurrence; proof status not inferred
+RH,RH.013,Pasted text (4)(1).txt,64,| RH.013 | Weil positivity equivalence           | Positive operators              | P       |,source occurrence; proof status not inferred
+RH,RH.014,Pasted text (4)(1).txt,65,| RH.014 | Arithmetic moment representation      | SPG                             | C/O     |,source occurrence; proof status not inferred
+RH,RH.015,Pasted text (4)(1).txt,66,"| RH.015 | Self-adjoint spectral construction    | SLR, spectral reconstruction    | O       |",source occurrence; proof status not inferred
+RH,RH.016,Pasted text (4)(1).txt,67,| RH.016 | Complete zero–spectrum correspondence | BRIDGE                          | O       |,source occurrence; proof status not inferred
+RH,RH.017,Pasted text (4)(1).txt,68,| RH.017 | Universal critical-line confinement   | RH closure                      | O       |,source occurrence; proof status not inferred
+RH,RH.018,Pasted text (4)(1).txt,69,| RH.018 | Certified off-line counterexample     | Obstruction registry            | O       |,source occurrence; proof status not inferred
+RH,RH.019,Pasted text (4)(1).txt,70,"| RH.019 | Formal verification and publication   | Lean, reproducibility           | Pending |",source occurrence; proof status not inferred
+RH,RH.020,Pasted text (4)(1).txt,84,\\[ \boxed{ \zeta(s)=\sum\_{n=1}^{\infty}n^{-s}. } \tag{RH.020} \\],source occurrence; proof status not inferred
+RH,RH.021,Pasted text (4)(1).txt,88,\\[ \boxed{ \zeta(s)= \prod\_{p\ \mathrm{prime}} (1-p^{-s})^{-1}. } \tag{RH.021} \\],source occurrence; proof status not inferred
+RH,RH.022,Pasted text (4)(1).txt,96,\\[ \boxed{ \log\zeta(s) = \sum_p\sum\_{r=1}^{\infty} \frac{p^{-rs}}{r}. } \tag{RH.022} \\],source occurrence; proof status not inferred
+RH,RH.023,Pasted text (4)(1).txt,110,"\\[ \boxed{E\_{p,r}=r\log p.} \tag{RH.023} \\]",source occurrence; proof status not inferred
+RH,RH.024,Pasted text (4)(1).txt,133,"\\[ \boxed{ \operatorname{Tr} e^{-sH\_{\mathrm{arith}}} = \zeta(s), \qquad \operatorname{Re}s>1. } \tag{RH.024} \\]",source occurrence; proof status not inferred
+RH,RH.025,Pasted text (4)(1).txt,147,\\[ \boxed{ P\_\beta(n)=\frac{n^{-\beta}}{\zeta(\beta)}. } \tag{RH.025} \\],source occurrence; proof status not inferred
+RH,RH.026,Pasted text (4)(1).txt,155,\\[ \boxed{ \frac{d^2}{d\beta^2}\log\zeta(\beta) = \operatorname{Var}\_\beta(\log n)>0. } \tag{RH.026} \\],source occurrence; proof status not inferred
+RH,RH.027,Pasted text (4)(1).txt,195,\\[ \boxed{ Z(\beta)= \prod_p \sum\_{N_p=0}^{\infty} e^{-\beta N_p\log p}. } \tag{RH.027} \\],source occurrence; proof status not inferred
+RH,RH.028,Pasted text (4)(1).txt,203,\\[ \boxed{ \langle N_p\rangle\_\beta = \frac{1}{p^\beta-1}. } \tag{RH.028} \\],source occurrence; proof status not inferred
+RH,RH.029,Pasted text (4)(1).txt,217,"\\[ \boxed{ \Gamma(s)\zeta(s) = \int_0^\infty \frac{x^{s-1}}{e^x-1}\\,dx. } \tag{RH.029} \\]",source occurrence; proof status not inferred
+RH,RH.030,Pasted text (4)(1).txt,227,\\[ \boxed{ \vartheta(t) = t^{-1/2}\vartheta(1/t). } \tag{RH.030} \\],source occurrence; proof status not inferred
+RH,RH.031,Pasted text (4)(1).txt,239,\\[ \boxed{ \begin{aligned} \pi^{-s/2}\Gamma(s/2)\zeta(s) ={}&\frac{1}{s(s-1)}\\\ &+\frac12\int_1^\infty (\vartheta(t)-1) \left[ t^{s/2}+t^{(1-s)/2} \right]\frac{dt}{t}. \end{aligned} } \tag{RH.031} \\],source occurrence; proof status not inferred
+RH,RH.031,Pasted text (4)(1).txt,247,The symmetry of RH.031 gives,source occurrence; proof status not inferred
+RH,RH.032,Pasted text (4)(1).txt,249,\\[ \boxed{ \pi^{-s/2}\Gamma(s/2)\zeta(s) = \pi^{-(1-s)/2} \Gamma((1-s)/2)\zeta(1-s). } \tag{RH.032} \\],source occurrence; proof status not inferred
+RH,RH.033,Pasted text (4)(1).txt,253,\\[ \boxed{ \zeta(s)= 2^s\pi^{s-1} \sin\left(\frac{\pi s}{2}\right) \Gamma(1-s)\zeta(1-s). } \tag{RH.033} \\],source occurrence; proof status not inferred
+RH,RH.034,Pasted text (4)(1).txt,294,\\[ \boxed{ \xi(s)= \frac12s(s-1) \pi^{-s/2}\Gamma(s/2)\zeta(s). } \tag{RH.034} \\],source occurrence; proof status not inferred
+RH,RH.035,Pasted text (4)(1).txt,302,\\[ \boxed{\xi(s)=\xi(1-s)} \tag{RH.035} \\],source occurrence; proof status not inferred
+RH,RH.036,Pasted text (4)(1).txt,310,\\[ \boxed{ \Xi(z)=\xi\left(\frac12+iz\right). } \tag{RH.036} \\],source occurrence; proof status not inferred
+RH,RH.037,Pasted text (4)(1).txt,320,\\[ \boxed{ \mathrm{RH} \iff \text{every zero of }\Xi(z)\text{ is real}. } \tag{RH.037} \\],source occurrence; proof status not inferred
+RH,RH.038,Pasted text (4)(1).txt,332,"\\[ \boxed{ \rho,\quad \overline\rho,\quad 1-\rho,\quad 1-\overline\rho. } \tag{RH.038} \\]",source occurrence; proof status not inferred
+RH,RH.039,Pasted text (4)(1).txt,344,\\[ \boxed{ \text{Reflection symmetry} \not\Rightarrow \text{Critical-line confinement}. } \tag{RH.039} \\],source occurrence; proof status not inferred
+RH,RH.040,Pasted text (4)(1).txt,354,"\\[ \boxed{ \rho_n=\frac12+i\lambda_n, \qquad \lambda_n\in\operatorname{Spec}(L). } \tag{RH.040} \\]",source occurrence; proof status not inferred
+RH,RH–041,Pasted text (4)(1).txt,387,### **TFT–RH–041 — Self-adjoint zero reconstruction**,source occurrence; proof status not inferred
+RH,RH.041,Pasted text (4)(1).txt,391,\\[ \boxed{ \Xi(z)=0 \iff z\in\operatorname{Spec}\_p(L) } \tag{RH.041} \\],source occurrence; proof status not inferred
+RH,RH.042,Pasted text (4)(1).txt,459,\\[ \boxed{ D_L(z) = \prod\_{n=1}^{\infty} \left(1-\frac{z^2}{\lambda_n^2}\right). } \tag{RH.042} \\],source occurrence; proof status not inferred
+RH,RH.043,Pasted text (4)(1).txt,463,\\[ \boxed{ \frac{\Xi(z)}{\Xi(0)} = \det(I-z^2L^{-2}). } \tag{RH.043} \\],source occurrence; proof status not inferred
+RH,RH.044,Pasted text (4)(1).txt,485,\\[ \boxed{ N(T)= \frac{T}{2\pi}\log\frac{T}{2\pi} -\frac{T}{2\pi} +O(\log T). } \tag{RH.044} \\],source occurrence; proof status not inferred
+RH,RH.045,Pasted text (4)(1).txt,491,\\[ \boxed{ \overline d(T) = \frac{1}{2\pi} \log\frac{T}{2\pi}. } \tag{RH.045} \\],source occurrence; proof status not inferred
+RH,RH.046,Pasted text (4)(1).txt,495,\\[ \boxed{ \overline{\Delta T} = \frac{2\pi}{\log(T/2\pi)}. } \tag{RH.046} \\],source occurrence; proof status not inferred
+RH,RH.047,Pasted text (4)(1).txt,533,"\\[ \Lambda(n)= \begin{cases} \log p,&n=p^r,\quad r\geq1,\\\ 0,&\text{otherwise}. \end{cases} \tag{RH.047} \\]",source occurrence; proof status not inferred
+RH,RH.048,Pasted text (4)(1).txt,537,"\\[ \boxed{ -\frac{\zeta'(s)}{\zeta(s)} = \sum\_{n=1}^{\infty} \frac{\Lambda(n)}{n^s}, \qquad \operatorname{Re}s>1. } \tag{RH.048} \\]",source occurrence; proof status not inferred
+RH,RH.049,Pasted text (4)(1).txt,545,\\[ \boxed{ \psi(x) = x-\sum\_\rho\frac{x^\rho}{\rho} -\log(2\pi) -\frac12\log(1-x^{-2}). } \tag{RH.049} \\],source occurrence; proof status not inferred
+RH,RH.050,Pasted text (4)(1).txt,573,\\[ \boxed{ \psi(x)=x+O(\sqrt{x}\log^2x). } \tag{RH.050} \\],source occurrence; proof status not inferred
+RH,RH.051,Pasted text (4)(1).txt,587,\\[ \boxed{ \lambda_n = \frac{1}{(n-1)!} \left. \frac{d^n}{ds^n} \left[s^{n-1}\log\xi(s)\right] \right|\_{s=1}. } \tag{RH.051} \\],source occurrence; proof status not inferred
+RH,RH.052,Pasted text (4)(1).txt,591,"\\[ \boxed{ \lambda_n = \sum\_\rho \left[ 1-\left(1-\frac1\rho\right)^n \right], } \tag{RH.052} \\]",source occurrence; proof status not inferred
+RH,RH.053,Pasted text (4)(1).txt,597,\\[ \boxed{ \mathrm{RH} \iff \lambda_n\geq0 \quad\forall n\geq1. } \tag{RH.053} \\],source occurrence; proof status not inferred
+RH,RH.054,Pasted text (4)(1).txt,617,\\[ \boxed{ |w(\rho)|^2-1 = \frac{1-2\sigma}{\sigma^2+t^2}. } \tag{RH.054} \\],source occurrence; proof status not inferred
+RH,RH.055,Pasted text (4)(1).txt,621,\\[ \boxed{ \operatorname{Re}\rho=\frac12 \iff |w(\rho)|=1. } \tag{RH.055} \\],source occurrence; proof status not inferred
+RH,RH.056,Pasted text (4)(1).txt,675,\\[ \boxed{ Q(f)= \sum\_\rho \widehat f(z\_\rho) \overline{\widehat f(\overline{z\_\rho})}. } \tag{RH.056} \\],source occurrence; proof status not inferred
+RH,RH.057,Pasted text (4)(1).txt,681,\\[ \boxed{ \mathrm{RH} \iff Q(f)\geq0 \quad\forall f\in C_c^\infty(\mathbb R). } \tag{RH.057} \\],source occurrence; proof status not inferred
+RH,RH.058,Pasted text (4)(1).txt,725,\\[ \boxed{ M_m=\sum_j\gamma_j^{-2m}. } \tag{RH.058} \\],source occurrence; proof status not inferred
+RH,RH.059,Pasted text (4)(1).txt,729,\\[ \boxed{ M_m= -\frac{m}{(2m)!} \left. \frac{d^{2m}}{dz^{2m}}\log\Xi(z) \right|\_{z=0}. } \tag{RH.059} \\],source occurrence; proof status not inferred
+RH,RH.060,Pasted text (4)(1).txt,745,"\\[ \boxed{ M\_{m+1} = \int_0^\infty x^m\\,d\mu(x). } \tag{RH.060} \\]",source occurrence; proof status not inferred
+RH,RH.061,Pasted text (4)(1).txt,751,"\\[ \boxed{ \mathsf H_r= [M\_{i+j+1}]\_{i,j=0}^{r}\succeq0 } \tag{RH.061} \\]",source occurrence; proof status not inferred
+RH,RH.062,Pasted text (4)(1).txt,755,"\\[ \boxed{ \widetilde{\mathsf H}\_r= [M\_{i+j+2}]\_{i,j=0}^{r}\succeq0. } \tag{RH.062} \\]",source occurrence; proof status not inferred
+RH,RH.063,Pasted text (4)(1).txt,773,\\[ \boxed{ M_1M_3-M_2^2\geq0 } \tag{RH.063} \\],source occurrence; proof status not inferred
+RH,RH.059,Pasted text (4)(1).txt,781,The crucial research task is to establish the entire hierarchy directly from the unconditional derivatives in RH.059.,source occurrence; proof status not inferred
+RH,RH–064,Pasted text (4)(1).txt,785,### **TFT–RH–064 — Compact positive moment reconstruction**,source occurrence; proof status not inferred
+RH,RH.064,Pasted text (4)(1).txt,803,"\\[ \boxed{ M\_{m+1} = \int_0^R x^m\\,d\mu(x) \quad\forall m\geq0. } \tag{RH.064} \\]",source occurrence; proof status not inferred
+RH,RH.065,Pasted text (4)(1).txt,819,\\[ \boxed{ -\frac{F'(w)}{F(w)} = \int_0^R\frac{d\mu(x)}{1-wx}. } \tag{RH.065} \\],source occurrence; proof status not inferred
+RH,RH.037,Pasted text (4)(1).txt,841,"By RH.037, the Riemann Hypothesis holds.",source occurrence; proof status not inferred
+RH,RH.066,Pasted text (4)(1).txt,880,\\[ \boxed{ \lim\_{m\to\infty} \frac{M\_{m+1}}{M_m} = \gamma_1^{-2}. } \tag{RH.066} \\],source occurrence; proof status not inferred
+RH,RH.067,Pasted text (4)(1).txt,884,\\[ \boxed{ \gamma_1= \lim\_{m\to\infty} \sqrt{\frac{M_m}{M\_{m+1}}}. } \tag{RH.067} \\],source occurrence; proof status not inferred
+RH,RH.068,Pasted text (4)(1).txt,926,\\[ \boxed{ M_1=\frac12(\log\xi)''(\tfrac12). } \tag{RH.068} \\],source occurrence; proof status not inferred
+RH,RH.069,Pasted text (4)(1).txt,936,\\[ \boxed{ M_1= -4+\frac18\psi_1(\tfrac14) +\frac12 \left[ \frac{\zeta''(\tfrac12)}{\zeta(\tfrac12)} - \left( \frac{\zeta'(\tfrac12)}{\zeta(\tfrac12)} \right)^2 \right]. } \tag{RH.069} \\],source occurrence; proof status not inferred
+RH,RH.070,Pasted text (4)(1).txt,944,"\\[ \boxed{ \begin{aligned} M_1={}&-4+\frac{\pi^2}{8}+G\_{\mathrm{Cat}}\\\ &+\frac12 \left[ \frac{\zeta''(\tfrac12)}{\zeta(\tfrac12)} - \left( \frac{\zeta'(\tfrac12)}{\zeta(\tfrac12)} \right)^2 \right], \end{aligned} } \tag{RH.070} \\]",source occurrence; proof status not inferred
+RH,RH.071,Pasted text (4)(1).txt,956,"\\[ \boxed{ \Xi(z)= \int_0^\infty K(u)\cos(zu)\\,du, } \tag{RH.071} \\]",source occurrence; proof status not inferred
+RH,RH.072,Pasted text (4)(1).txt,960,\\[ K(u)= \sum\_{n=1}^{\infty} \left( 8\pi^2n^4e^{9u/2} -12\pi n^2e^{5u/2} \right) e^{-\pi n^2e^{2u}}. \tag{RH.072} \\],source occurrence; proof status not inferred
+RH,RH.073,Pasted text (4)(1).txt,968,\\[ \boxed{ K(u)\geq0 \not\Rightarrow \text{all zeros of its Fourier transform are real}. } \tag{RH.073} \\],source occurrence; proof status not inferred
+RH,RH.074,Pasted text (4)(1).txt,1010,\\[ \boxed{ \partial_tH_t = -\partial_z^2H_t. } \tag{RH.074} \\],source occurrence; proof status not inferred
+RH,RH.075,Pasted text (4)(1).txt,1016,\\[ \boxed{ H_t\text{ has only real zeros} \iff t\geq\Lambda\_{\mathrm{DN}}. } \tag{RH.075} \\],source occurrence; proof status not inferred
+RH,RH.076,Pasted text (4)(1).txt,1028,\\[ \boxed{ \mathrm{RH} \iff \Lambda\_{\mathrm{DN}}=0. } \tag{RH.076} \\],source occurrence; proof status not inferred
+RH,RH.077,Pasted text (4)(1).txt,1052,\\[ \boxed{ R_2(u) = 1-\left( \frac{\sin\pi u}{\pi u} \right)^2. } \tag{RH.077} \\],source occurrence; proof status not inferred
+RH,RH.078,Pasted text (4)(1).txt,1119,\\[ \boxed{ \mathfrak A\_{\mathrm{RH}} = \bigcap_j\\{\mathfrak M:C_j(\mathfrak M)=1\\}. } \tag{RH.078} \\],source occurrence; proof status not inferred
+RH,RH–001,Pasted text (4)(1).txt,1203,| 1        | TFT–RH–001    | Master obligation matrix                          |,source occurrence; proof status not inferred
+RH,RH–002,Pasted text (4)(1).txt,1204,| 2        | TFT–RH–002    | Arithmetic inverse-moment reconstruction          |,source occurrence; proof status not inferred
+RH,RH–003,Pasted text (4)(1).txt,1205,| 3        | TFT–RH–003    | Exact Xi derivative identities                    |,source occurrence; proof status not inferred
+RH,RH–004,Pasted text (4)(1).txt,1206,| 4        | TFT–RH–004    | Hankel and compact-support moment hierarchies     |,source occurrence; proof status not inferred
+RH,RH–005,Pasted text (4)(1).txt,1207,| 5        | TFT–RH–005    | Li coefficient positivity                         |,source occurrence; proof status not inferred
+RH,RH–006,Pasted text (4)(1).txt,1208,| 6        | TFT–RH–006    | Weil quadratic-form reconstruction                |,source occurrence; proof status not inferred
+RH,RH–007,Pasted text (4)(1).txt,1209,| 7        | TFT–RH–007    | Arithmetic trace and determinant identities       |,source occurrence; proof status not inferred
+RH,RH–008,Pasted text (4)(1).txt,1210,| 8        | TFT–RH–008    | Candidate self-adjoint operator                   |,source occurrence; proof status not inferred
+RH,RH–009,Pasted text (4)(1).txt,1211,| 9        | TFT–RH–009    | Entire-function and zero-dynamics analysis        |,source occurrence; proof status not inferred
+RH,RH–010,Pasted text (4)(1).txt,1212,| 10       | TFT–RH–010    | Universal positivity or complete spectral closure |,source occurrence; proof status not inferred
+RH,RH–011,Pasted text (4)(1).txt,1213,| 11       | TFT–RH–011    | Formal verification and publication               |,source occurrence; proof status not inferred
+RH,RH–002,Pasted text (4)(1).txt,1318,### **TFT–RH–002 — Arithmetic Inverse Moments and Positive Spectral Reconstruction**,source occurrence; proof status not inferred
+RH,RH.079,Pasted text (4)(1).txt,1343,"\\[ \boxed{ [M\_{i+j+1}]\_{i,j=0}^{r}\succeq0 \quad\forall r\geq0 } \tag{RH.079} \\]",source occurrence; proof status not inferred
+RH,RH.080,Pasted text (4)(1).txt,1347,"\\[ \boxed{ [M\_{i+j+2}]\_{i,j=0}^{r}\succeq0 \quad\forall r\geq0. } \tag{RH.080} \\]",source occurrence; proof status not inferred
+RH,RH–064,Pasted text (4)(1).txt,1351,"The Stieltjes moment theorem then provides a positive measure, and TFT–RH–064 supplies the conditional analytical closure.",source occurrence; proof status not inferred
+RH,RH–002,Pasted text (4)(1).txt,1423,"Of our four Millennium research pathways, I would prioritize **TFT–RH–002** for immediate integration with SPG. The inverse-moment and positive-measure machinery gives us a concrete mathematical starting point, with exact derivative formulas, executable tests, explicit falsification criteria and a clearly defined conditional closure theorem.",source occurrence; proof status not inferred
+PC,PC–001,Pasted text (5)(1).txt,3,"## **TFT–PC–001 | Poincaré Conjecture, Geometric Evolution and Topological Reconstruction Research Codex**",source occurrence; proof status not inferred
+PC,PC.001,Pasted text (5)(1).txt,49,"\\[ \boxed{ \begin{aligned} &\dim M=3,\qquad M\text{ closed},\\\ &\pi_1(M)=\\{e\\}\\\ &\hspace{10mm}\Longrightarrow M\cong\_{\mathrm{homeo}}S^3. \end{aligned} } \tag{PC.001} \\]",source occurrence; proof status not inferred
+PC,PC.002,Pasted text (5)(1).txt,57,| PC.002 | Closed 3-manifold definition              | GEO                            | P      |,source occurrence; proof status not inferred
+PC,PC.003,Pasted text (5)(1).txt,58,"| PC.003 | Fundamental group and simple connectivity | REL, topology                  | P      |",source occurrence; proof status not inferred
+PC,PC.004,Pasted text (5)(1).txt,59,"| PC.004 | Smooth Riemannian realization             | GEO, BRIDGE                    | P      |",source occurrence; proof status not inferred
+PC,PC.005,Pasted text (5)(1).txt,60,| PC.005 | Ricci flow evolution                      | DYN                            | P      |,source occurrence; proof status not inferred
+PC,PC.006,Pasted text (5)(1).txt,61,| PC.006 | Short-time existence                      | Evolution equations            | P      |,source occurrence; proof status not inferred
+PC,PC.007,Pasted text (5)(1).txt,62,"| PC.007 | Curvature evolution identities            | CAL, GEO                       | P      |",source occurrence; proof status not inferred
+PC,PC.008,Pasted text (5)(1).txt,63,| PC.008 | Hamilton–Ivey pinching                    | Curvature control              | P/R    |,source occurrence; proof status not inferred
+PC,PC.009,Pasted text (5)(1).txt,64,| PC.009 | Perelman entropy monotonicity             | Thermal and spectral codex     | P/R    |,source occurrence; proof status not inferred
+PC,PC.010,Pasted text (5)(1).txt,65,| PC.010 | No local collapsing                       | Multiscale stability           | P/R    |,source occurrence; proof status not inferred
+PC,PC.011,Pasted text (5)(1).txt,66,| PC.011 | Blow-up and singularity models            | BRIDGE                         | P/R    |,source occurrence; proof status not inferred
+PC,PC.012,Pasted text (5)(1).txt,67,| PC.012 | Canonical neighborhood theorem            | Local geometric reconstruction | P/R    |,source occurrence; proof status not inferred
+PC,PC.013,Pasted text (5)(1).txt,68,"| PC.013 | Ricci flow with surgery                   | REL, DYN                       | P/R    |",source occurrence; proof status not inferred
+PC,PC.014,Pasted text (5)(1).txt,69,| PC.014 | Topological bookkeeping                   | Constraint preservation        | P/R    |,source occurrence; proof status not inferred
+PC,PC.015,Pasted text (5)(1).txt,70,| PC.015 | Finite-time extinction                    | Global evolution               | P/R    |,source occurrence; proof status not inferred
+PC,PC.016,Pasted text (5)(1).txt,71,| PC.016 | Spherical topology classification         | Topological closure            | P      |,source occurrence; proof status not inferred
+PC,PC.017,Pasted text (5)(1).txt,72,| PC.017 | Poincaré conjecture                       | Millennium closure             | P      |,source occurrence; proof status not inferred
+PC,PC.018,Pasted text (5)(1).txt,73,| PC.018 | Independent TFT reconstruction            | Shared mathematical codex      | O      |,source occurrence; proof status not inferred
+PC,PC.019,Pasted text (5)(1).txt,74,| PC.019 | Comprehensive Lean formalization          | Formal companion               | O      |,source occurrence; proof status not inferred
+PC,PC.020,Pasted text (5)(1).txt,84,"\\[ \boxed{ \varphi_p:U_p\longrightarrow V_p\subseteq\mathbb R^3, } \tag{PC.020} \\]",source occurrence; proof status not inferred
+PC,PC.021,Pasted text (5)(1).txt,90,"\\[ \boxed{ M\text{ compact},\qquad \partial M=\varnothing. } \tag{PC.021} \\]",source occurrence; proof status not inferred
+PC,PC.022,Pasted text (5)(1).txt,106,"\\[ \boxed{ \exists F:D^2\longrightarrow M, \qquad F|\_{\partial D^2}=\gamma. } \tag{PC.022} \\]",source occurrence; proof status not inferred
+PC,PC.023,Pasted text (5)(1).txt,116,\\[ \boxed{ S^3= \left\\{ x\in\mathbb R^4: \sum\_{i=1}^{4}x_i^2=1 \right\\}. } \tag{PC.023} \\],source occurrence; proof status not inferred
+PC,PC.024,Pasted text (5)(1).txt,145,\\[ \boxed{ H\_\*(M;\mathbb Z)\cong H\_\*(S^3;\mathbb Z) \not\Rightarrow M\cong S^3. } \tag{PC.024} \\],source occurrence; proof status not inferred
+PC,PC.025,Pasted text (5)(1).txt,153,"\\[ \boxed{ ds^2=g\_{ij}(x)\\,dx^i dx^j. } \tag{PC.025} \\]",source occurrence; proof status not inferred
+PC,PC.026,Pasted text (5)(1).txt,163,\\[ \boxed{ \Gamma^k\_{ij} = \frac12g^{k\ell} \left( \partial_i g\_{j\ell} +\partial_j g\_{i\ell} -\partial\_\ell g\_{ij} \right). } \tag{PC.026} \\],source occurrence; proof status not inferred
+PC,PC.027,Pasted text (5)(1).txt,167,\\[ \boxed{ R^\ell{}\_{ijk} = \partial_j\Gamma^\ell\_{ki} -\partial_k\Gamma^\ell\_{ji} +\Gamma^\ell\_{jm}\Gamma^m\_{ki} -\Gamma^\ell\_{km}\Gamma^m\_{ji}. } \tag{PC.027} \\],source occurrence; proof status not inferred
+PC,PC.028,Pasted text (5)(1).txt,175,\\[ \boxed{R=g^{ij}R\_{ij}.} \tag{PC.028} \\],source occurrence; proof status not inferred
+PC,PC.029,Pasted text (5)(1).txt,183,\\[ \boxed{ \begin{aligned} R\_{ijkl} ={}&g\_{ik}R\_{jl}-g\_{il}R\_{jk}\\\ &-g\_{jk}R\_{il}+g\_{jl}R\_{ik}\\\ &-\frac R2 (g\_{ik}g\_{jl}-g\_{il}g\_{jk}). \end{aligned} } \tag{PC.029} \\],source occurrence; proof status not inferred
+PC,PC.030,Pasted text (5)(1).txt,196,\\[ \boxed{ N\_{\mathrm{Riem}}(d) = \frac{d^2(d^2-1)}{12}. } \tag{PC.030} \\],source occurrence; proof status not inferred
+PC,PC.031,Pasted text (5)(1).txt,208,\\[ \boxed{ \frac{\partial g\_{ij}}{\partial t} = -2R\_{ij}. } \tag{PC.031} \\],source occurrence; proof status not inferred
+PC,PC.032,Pasted text (5)(1).txt,224,"\\[ \boxed{ g_0\longmapsto g(t), \qquad 0\leq t\<T. } \tag{PC.032} \\]",source occurrence; proof status not inferred
+PC,PC.033,Pasted text (5)(1).txt,234,\\[ \boxed{ \partial_tg = -2\operatorname{Ric}(g) +\mathcal L_Wg. } \tag{PC.033} \\],source occurrence; proof status not inferred
+PC,PC.034,Pasted text (5)(1).txt,259,\\[ \boxed{ \partial_tR = \Delta R+2|\operatorname{Ric}|^2. } \tag{PC.034} \\],source occurrence; proof status not inferred
+PC,PC.035,Pasted text (5)(1).txt,263,\\[ \boxed{ \partial_t\operatorname{Rm} = \Delta\operatorname{Rm} + \operatorname{Rm}\*\operatorname{Rm}. } \tag{PC.035} \\],source occurrence; proof status not inferred
+PC,PC.036,Pasted text (5)(1).txt,309,\\[ \boxed{ \frac{d}{dt}r^2=-2(d-1). } \tag{PC.036} \\],source occurrence; proof status not inferred
+PC,PC.037,Pasted text (5)(1).txt,313,\\[ \boxed{ r(t)^2=r_0^2-2(d-1)t. } \tag{PC.037} \\],source occurrence; proof status not inferred
+PC,PC.038,Pasted text (5)(1).txt,317,\\[ \boxed{ r(t)=\sqrt{r_0^2-4t}. } \tag{PC.038} \\],source occurrence; proof status not inferred
+PC,PC.039,Pasted text (5)(1).txt,321,\\[ \boxed{ T\_{\mathrm{ext}}=\frac{r_0^2}{4}. } \tag{PC.039} \\],source occurrence; proof status not inferred
+PC,PC.040,Pasted text (5)(1).txt,325,\\[ \boxed{ R(t)=\frac{6}{r_0^2-4t} } \tag{PC.040} \\],source occurrence; proof status not inferred
+PC,PC.041,Pasted text (5)(1).txt,329,\\[ \boxed{ V(t)=2\pi^2(r_0^2-4t)^{3/2}. } \tag{PC.041} \\],source occurrence; proof status not inferred
+PC,PC.042,Pasted text (5)(1).txt,398,\\[ \boxed{ RV^{2/3} = 6(2\pi^2)^{2/3}. } \tag{PC.042} \\],source occurrence; proof status not inferred
+PC,PC.043,Pasted text (5)(1).txt,402,\\[ \boxed{ R^3V^2=864\pi^4. } \tag{PC.043} \\],source occurrence; proof status not inferred
+PC,PC.044,Pasted text (5)(1).txt,420,\\[ \boxed{ RV^{2/d} = d(d-1)\omega_d^{2/d}. } \tag{PC.044} \\],source occurrence; proof status not inferred
+PC,PC.045,Pasted text (5)(1).txt,432,"\\[ \boxed{ \partial_t dV_g=-R\\,dV_g. } \tag{PC.045} \\]",source occurrence; proof status not inferred
+PC,PC.046,Pasted text (5)(1).txt,436,"\\[ \boxed{ \frac{dV}{dt} = -\int_MR\\,dV_g. } \tag{PC.046} \\]",source occurrence; proof status not inferred
+PC,PC.047,Pasted text (5)(1).txt,444,"\\[ \boxed{ \partial_tg = -2\operatorname{Ric} +\frac2d\overline R\\,g. } \tag{PC.047} \\]",source occurrence; proof status not inferred
+PC,PC.048,Pasted text (5)(1).txt,448,\\[ \boxed{\frac{dV}{dt}=0.} \tag{PC.048} \\],source occurrence; proof status not inferred
+PC,PC.049,Pasted text (5)(1).txt,465,\\[ \boxed{ \text{Scale collapse} \neq \text{Shape instability}. } \tag{PC.049} \\],source occurrence; proof status not inferred
+PC,PC.050,Pasted text (5)(1).txt,493,\\[ \boxed{ \frac{\text{negative curvature magnitude}} {\text{large positive curvature scale}} \longrightarrow0. } \tag{PC.050} \\],source occurrence; proof status not inferred
+PC,PC.051,Pasted text (5)(1).txt,520,"\\[ \boxed{ \mathcal F(g,f) = \int_M (R+|\nabla f|^2)e^{-f}\\,dV_g, } \tag{PC.051} \\]",source occurrence; proof status not inferred
+PC,PC.052,Pasted text (5)(1).txt,528,"\\[ \boxed{ \frac{d\mathcal F}{dt} = 2\int_M |\operatorname{Ric}+\nabla^2f|^2 e^{-f}\\,dV_g \geq0. } \tag{PC.052} \\]",source occurrence; proof status not inferred
+PC,PC.053,Pasted text (5)(1).txt,550,\\[ \boxed{ \lambda(g)= \inf\_{\\|u\\|\_2=1} \int_M \left( 4|\nabla u|^2+Ru^2 \right)dV_g. } \tag{PC.053} \\],source occurrence; proof status not inferred
+PC,PC.054,Pasted text (5)(1).txt,554,\\[ \boxed{ L_g=-4\Delta_g+R_g. } \tag{PC.054} \\],source occurrence; proof status not inferred
+PC,PC.055,Pasted text (5)(1).txt,558,\\[ \boxed{ \lambda(g)=\inf\operatorname{Spec}(L_g). } \tag{PC.055} \\],source occurrence; proof status not inferred
+PC,PC.056,Pasted text (5)(1).txt,570,\\[ \boxed{ \lambda(g(t)) = \frac6{r_0^2-4t}. } \tag{PC.056} \\],source occurrence; proof status not inferred
+PC,PC.057,Pasted text (5)(1).txt,594,"\\[ \boxed{ \mathcal W(g,f,\tau) = \int_M \left[ \tau(R+|\nabla f|^2)+f-d \right]u\\,dV_g. } \tag{PC.057} \\]",source occurrence; proof status not inferred
+PC,PC.058,Pasted text (5)(1).txt,602,"\\[ \boxed{ \frac{d\mathcal W}{dt} = 2\tau\int_M \left| \operatorname{Ric} +\nabla^2f -\frac{g}{2\tau} \right|^2u\\,dV_g \geq0. } \tag{PC.058} \\]",source occurrence; proof status not inferred
+PC,PC.059,Pasted text (5)(1).txt,618,\\[ \boxed{ \operatorname{Ric} +\nabla^2f = \frac{g}{2\tau}. } \tag{PC.059} \\],source occurrence; proof status not inferred
+PC,PC.060,Pasted text (5)(1).txt,640,"\\[ \boxed{ \frac{d\mathcal E}{dt} = \int_M |\mathcal D(g)|^2w\\,dV_g, \qquad w>0. } \tag{PC.060} \\]",source occurrence; proof status not inferred
+PC,PC.061,Pasted text (5)(1).txt,648,\\[ \boxed{ \frac{d\mathcal E}{dt}=0 \iff \mathcal D(g)=0. } \tag{PC.061} \\],source occurrence; proof status not inferred
+PC,PC.062,Pasted text (5)(1).txt,678,"\\[ \boxed{ \mathcal E(t_1)-\mathcal E(t_0) = \int\_{t_0}^{t_1} \int_M|\mathcal D(g)|^2w\\,dV_g\\,dt. } \tag{PC.062} \\]",source occurrence; proof status not inferred
+PC,PC.063,Pasted text (5)(1).txt,698,"\\[ \boxed{ \operatorname{Vol}\_g(B(p,r)) \geq\kappa r^d, \qquad \kappa>0. } \tag{PC.063} \\]",source occurrence; proof status not inferred
+PC,PC.064,Pasted text (5)(1).txt,702,"\\[ \boxed{ \frac{\operatorname{Vol}\_g(B(p,r))}{r^3} \geq\kappa. } \tag{PC.064} \\]",source occurrence; proof status not inferred
+PC,PC.065,Pasted text (5)(1).txt,736,"\\[ \boxed{ g_k(s)= Q_k\\,g\left(t_k+\frac{s}{Q_k}\right). } \tag{PC.065} \\]",source occurrence; proof status not inferred
+PC,PC.066,Pasted text (5)(1).txt,740,"\\[ \boxed{ |\operatorname{Rm}(g_k)|(p_k,0)=1. } \tag{PC.066} \\]",source occurrence; proof status not inferred
+PC,PC.067,Pasted text (5)(1).txt,761,\\[ \boxed{ \text{Singular geometry} \longrightarrow \text{Rescaled geometry} \longrightarrow \text{Limiting model}. } \tag{PC.067} \\],source occurrence; proof status not inferred
+PC,PC.068,Pasted text (5)(1).txt,841,\\[ \boxed{ M=M_1\\#M_2. } \tag{PC.068} \\],source occurrence; proof status not inferred
+PC,PC.069,Pasted text (5)(1).txt,845,"\\[ \boxed{ \pi_1(M_1\\#M_2) \cong \pi_1(M_1)\*\pi_1(M_2), } \tag{PC.069} \\]",source occurrence; proof status not inferred
+PC,PC.070,Pasted text (5)(1).txt,863,\\[ \boxed{ \pi_1(M_i)=\\{e\\} \qquad\forall i. } \tag{PC.070} \\],source occurrence; proof status not inferred
+PC,PC.071,Pasted text (5)(1).txt,901,"\\[ \boxed{ \exists T\_{\mathrm{ext}}<\infty: M(t)=\varnothing \quad\text{for }t\geq T\_{\mathrm{ext}}, } \tag{PC.071} \\]",source occurrence; proof status not inferred
+PC,PC.072,Pasted text (5)(1).txt,939,\\[ \boxed{ \begin{aligned} (t+b)^{-a}A(t) \leq{}&b^{-a}A(0)\\\ &-\frac{c}{1-a} \left[(t+b)^{1-a}-b^{1-a}\right]. \end{aligned} } \tag{PC.072} \\],source occurrence; proof status not inferred
+PC,PC–073,Pasted text (5)(1).txt,949,### **TFT–PC–073 — Topological reconstruction from finite extinction**,source occurrence; proof status not inferred
+PC,PC.073,Pasted text (5)(1).txt,957,"\\[ \boxed{ M\cong \left(\mathop{\\#}\_{i=1}^{k}S^3/\Gamma_i\right) \\# \left(\mathop{\\#}\_{j=1}^{\ell} (S^2\times S^1)\right), } \tag{PC.073} \\]",source occurrence; proof status not inferred
+PC,PC.074,Pasted text (5)(1).txt,995,\\[ \boxed{M\cong S^3.} \tag{PC.074} \\],source occurrence; proof status not inferred
+PC,PC.075,Pasted text (5)(1).txt,1074,"\\[ \boxed{ \lambda\_\ell(-\Delta) = \frac{\ell(\ell+2)}{r^2}, \qquad \ell=0,1,2,\ldots } \tag{PC.075} \\]",source occurrence; proof status not inferred
+PC,PC.076,Pasted text (5)(1).txt,1078,\\[ \boxed{ m\_\ell=(\ell+1)^2. } \tag{PC.076} \\],source occurrence; proof status not inferred
+PC,PC.077,Pasted text (5)(1).txt,1086,\\[ \boxed{ \lambda\_\ell(L_g) = \frac{4\ell(\ell+2)+6}{r^2}. } \tag{PC.077} \\],source occurrence; proof status not inferred
+PC,PC.078,Pasted text (5)(1).txt,1107,\\[ \boxed{ \lambda\_\ell(t) = \frac{4\ell(\ell+2)+6}{r_0^2-4t}. } \tag{PC.078} \\],source occurrence; proof status not inferred
+PC,PC.079,Pasted text (5)(1).txt,1113,\\[ \boxed{ \frac{\lambda\_\ell(t)}{\lambda_0(t)} = 1+\frac23\ell(\ell+2). } \tag{PC.079} \\],source occurrence; proof status not inferred
+PC,PC.080,Pasted text (5)(1).txt,1163,"\\[ \boxed{ (f_0,f_1,f_2,f_3) = (120,720,1200,600). } \tag{PC.080} \\]",source occurrence; proof status not inferred
+PC,PC.081,Pasted text (5)(1).txt,1171,\\[ \boxed{ \chi=120-720+1200-600=0. } \tag{PC.081} \\],source occurrence; proof status not inferred
+PC,PC.082,Pasted text (5)(1).txt,1203,\\[ \boxed{ \text{Identical topology} \not\Rightarrow \text{Identical discrete geometry}. } \tag{PC.082} \\],source occurrence; proof status not inferred
+PC,PC.083,Pasted text (5)(1).txt,1234,"\\[ \boxed{ \epsilon_e = 2\pi-\sum\_{\sigma\supset e}\theta\_{\sigma,e}, } \tag{PC.083} \\]",source occurrence; proof status not inferred
+PC,PC.084,Pasted text (5)(1).txt,1244,\\[ \boxed{ \epsilon_e = 2\pi-r_e\arccos\left(\frac13\right). } \tag{PC.084} \\],source occurrence; proof status not inferred
+PC,PC.085,Pasted text (5)(1).txt,1268,"\\[ \boxed{ \int_MR\\,dV \\;\longleftrightarrow\\; 2\sum_e\ell_e\epsilon_e. } \tag{PC.085} \\]",source occurrence; proof status not inferred
+PC,PC.086,Pasted text (5)(1).txt,1295,\\[ \boxed{ R\_{\mu\nu} -\frac12Rg\_{\mu\nu} +\Lambda g\_{\mu\nu} = \frac{8\pi G}{c^4}T\_{\mu\nu}. } \tag{PC.086} \\],source occurrence; proof status not inferred
+PC,PC.087,Pasted text (5)(1).txt,1316,\\[ \boxed{ g(t)=(1-2\kappa t)g(0). } \tag{PC.087} \\],source occurrence; proof status not inferred
+PC,PC.088,Pasted text (5)(1).txt,1378,\\[ \boxed{ \mathfrak A\_{\mathrm{PC}} = \bigcap_j \\{\mathfrak M:C_j(\mathfrak M)=1\\}. } \tag{PC.088} \\],source occurrence; proof status not inferred
+PC,PC–001,Pasted text (5)(1).txt,1457,| 1        | TFT–PC–001    | Master obligation matrix                           |,source occurrence; proof status not inferred
+PC,PC–002,Pasted text (5)(1).txt,1458,| 2        | TFT–PC–002    | Exact spherical Ricci flow and spectral invariants |,source occurrence; proof status not inferred
+PC,PC–003,Pasted text (5)(1).txt,1459,| 3        | TFT–PC–003    | Three-dimensional curvature reconstruction         |,source occurrence; proof status not inferred
+PC,PC–004,Pasted text (5)(1).txt,1460,| 4        | TFT–PC–004    | Perelman spectral functionals                      |,source occurrence; proof status not inferred
+PC,PC–005,Pasted text (5)(1).txt,1461,| 5        | TFT–PC–005    | Entropy and monotonic rigidity                     |,source occurrence; proof status not inferred
+PC,PC–006,Pasted text (5)(1).txt,1462,| 6        | TFT–PC–006    | Noncollapsing and multiscale compactness           |,source occurrence; proof status not inferred
+PC,PC–007,Pasted text (5)(1).txt,1463,| 7        | TFT–PC–007    | Singularity classification                         |,source occurrence; proof status not inferred
+PC,PC–008,Pasted text (5)(1).txt,1464,| 8        | TFT–PC–008    | Surgery and topological bookkeeping                |,source occurrence; proof status not inferred
+PC,PC–009,Pasted text (5)(1).txt,1465,| 9        | TFT–PC–009    | Finite-extinction proof reconstruction             |,source occurrence; proof status not inferred
+PC,PC–010,Pasted text (5)(1).txt,1466,| 10       | TFT–PC–010    | Discrete geometric evolution and continuum bridge  |,source occurrence; proof status not inferred
+PC,PC–011,Pasted text (5)(1).txt,1467,| 11       | TFT–PC–011    | Formal verification and proof synthesis            |,source occurrence; proof status not inferred
+PC,PC–002,Pasted text (5)(1).txt,1596,### **TFT–PC–002 — Geometric Spectral Evolution and Monotonic Reconstruction**,source occurrence; proof status not inferred
+PC,PC.089,Pasted text (5)(1).txt,1600,\\[ \boxed{ L_g=-4\Delta_g+R_g. } \tag{PC.089} \\],source occurrence; proof status not inferred
+PC,PC.090,Pasted text (5)(1).txt,1610,"\\[ \boxed{ L_h=4A_h+\mathcal R_h, } \tag{PC.090} \\]",source occurrence; proof status not inferred
+PC,PC.091,Pasted text (5)(1).txt,1636,\\[ \boxed{ \lambda_j(L_h) \longrightarrow \lambda_j(-4\Delta_g+R_g) } \tag{PC.091} \\],source occurrence; proof status not inferred
+PC,PC.092,Pasted text (5)(1).txt,1642,\\[ \boxed{ \lambda_j(L_h(t)) \longrightarrow \lambda_j(L\_{g(t)}). } \tag{PC.092} \\],source occurrence; proof status not inferred
+HC,HC.001,authored extension,,Smooth projective complex variety and rational cohomology,planning only
+HC,HC.002,authored extension,,"Hodge decomposition and rational (p,p) classes",planning only
+HC,HC.003,authored extension,,Algebraic cycle class and comparison map,planning only
+HC,HC.004,authored extension,,Every rational Hodge class lies in rational cycle span,planning only
+BSD,BSD.001,authored extension,,Elliptic curve over Q and minimal model,planning only
+BSD,BSD.002,authored extension,,Local factors and analytic continuation,planning only
+BSD,BSD.003,authored extension,,Rank and arithmetic invariants,planning only
+BSD,BSD.004,authored extension,,Analytic order equals Mordell–Weil rank,planning only
+BSD,BSD.005,authored extension,,Leading coefficient formula under stated hypotheses,planning only

@@ -230,3 +230,7 @@ Cite the applicable manuscript, theorem identifier, exact repository commit and 
 ---
 
 **This From That** — Establish what follows from the rules; preserve what remains distinct; test the bridge between mathematics and physical reality.
+
+## Millennium reconstruction (research branch)
+
+See [TFT Millennium Reconstruction](research/MILL/README.md), [canonical LSR–MILL derivation](research/LSR-MILL/Canonical_Derivation.md), and the [proof-of-concept replay](reproducibility/MILL/README.md). The open prize theorems are not claimed solved. The seven Lean kernels and LSR arithmetic are pending fresh replay.

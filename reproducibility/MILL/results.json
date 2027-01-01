@@ -1,0 +1,205 @@
+{
+  "BSD": {
+    "curve": "y^2=x^3-x",
+    "local_counts": [
+      {
+        "N": 4,
+        "a_p": 0,
+        "p": 3
+      },
+      {
+        "N": 8,
+        "a_p": -2,
+        "p": 5
+      },
+      {
+        "N": 8,
+        "a_p": 0,
+        "p": 7
+      },
+      {
+        "N": 12,
+        "a_p": 0,
+        "p": 11
+      },
+      {
+        "N": 8,
+        "a_p": 6,
+        "p": 13
+      },
+      {
+        "N": 16,
+        "a_p": 2,
+        "p": 17
+      },
+      {
+        "N": 20,
+        "a_p": 0,
+        "p": 19
+      }
+    ],
+    "scope": "good-prime point counts, no analytic rank"
+  },
+  "HC": {
+    "scope": "rational homology of boundary complexes, not projective algebraic cycles",
+    "simplicial_complexes": {
+      "16-cell": {
+        "betti_Q": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "boundary_ranks_Q": [
+          7,
+          17,
+          15
+        ],
+        "f_vector": [
+          8,
+          24,
+          32,
+          16
+        ],
+        "oriented_top_cycle": true,
+        "signed_boundary_squared_zero": true
+      },
+      "5-cell": {
+        "betti_Q": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "boundary_ranks_Q": [
+          4,
+          6,
+          4
+        ],
+        "f_vector": [
+          5,
+          10,
+          10,
+          5
+        ],
+        "oriented_top_cycle": true,
+        "signed_boundary_squared_zero": true
+      },
+      "600-cell": {
+        "betti_Q": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "boundary_ranks_Q": [
+          119,
+          601,
+          599
+        ],
+        "f_vector": [
+          120,
+          720,
+          1200,
+          600
+        ],
+        "oriented_top_cycle": true,
+        "signed_boundary_squared_zero": true
+      }
+    }
+  },
+  "LSR": {
+    "checked_N": [
+      3,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "scope": "exact bound arithmetic, not original-law refinement",
+    "sector_scalar_counterexample": [
+      1,
+      4
+    ],
+    "signed_cycle_alpha": 4,
+    "uniform_scaled_lower_bound": "2/13"
+  },
+  "NS": {
+    "polarizations": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ]
+    ],
+    "six_transfer_terms": [
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1
+    ],
+    "sum": 0,
+    "wavevectors": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        -1,
+        0
+      ]
+    ]
+  },
+  "PC": {
+    "round_R3_V2_over_pi4": 864,
+    "same_boundary_complexes": "HC",
+    "scope": "exact sphere scaling, known boundary sphere topology not inferred from Betti numbers"
+  },
+  "PNP": {
+    "Z_sat": "121/100",
+    "Z_unsat": "11/50",
+    "energy_sat": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "energy_unsat": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "scope": "exact partition functions; enumeration not polynomial algorithm"
+  },
+  "RH": {
+    "scope": "positive finite measure, not zeta realization",
+    "two_atom_hankel_determinant": "1/6"
+  },
+  "YM": {
+    "idempotent": true,
+    "projector": "[[1/2,1/2],[1/2,1/2]]",
+    "scope": "finite Z2 example, not compact simple continuum"
+  }
+}

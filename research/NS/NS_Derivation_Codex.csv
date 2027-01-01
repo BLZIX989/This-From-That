@@ -1,0 +1,76 @@
+id,source,line,verbatim_occurrence,assessment
+NS–001,Pasted text (2)(20270101-064416).txt,3,## **TFT–NS–001 | Navier–Stokes Existence and Regularity Research Codex**,source occurrence; proof status not inferred
+NS.001,Pasted text (2)(20270101-064416).txt,58,| NS.001 | Three-dimensional dynamical equations | Continuum dynamics          | P       |,source occurrence; proof status not inferred
+NS.002,Pasted text (2)(20270101-064416).txt,59,| NS.002 | Admissible initial-data space         | BRIDGE                      | P       |,source occurrence; proof status not inferred
+NS.003,Pasted text (2)(20270101-064416).txt,60,"| NS.003 | Incompressibility constraint          | CAL, constrained operators  | P       |",source occurrence; proof status not inferred
+NS.004,Pasted text (2)(20270101-064416).txt,61,"| NS.004 | Pressure reconstruction               | REL, operator projection    | P       |",source occurrence; proof status not inferred
+NS.005,Pasted text (2)(20270101-064416).txt,62,| NS.005 | Local smooth existence                | Established PDE theory      | P       |,source occurrence; proof status not inferred
+NS.006,Pasted text (2)(20270101-064416).txt,63,| NS.006 | Kinetic energy inequality             | Positive operator structure | P       |,source occurrence; proof status not inferred
+NS.007,Pasted text (2)(20270101-064416).txt,64,| NS.007 | Global weak existence                 | Functional analysis         | P       |,source occurrence; proof status not inferred
+NS.008,Pasted text (2)(20270101-064416).txt,65,| NS.008 | Vorticity evolution                   | Nonlinear response          | P       |,source occurrence; proof status not inferred
+NS.009,Pasted text (2)(20270101-064416).txt,66,| NS.009 | Vortex-stretching control             | Tensor response             | O       |,source occurrence; proof status not inferred
+NS.010,Pasted text (2)(20270101-064416).txt,67,"| NS.010 | Spectral energy-transfer identities   | SPG, SLR                    | P       |",source occurrence; proof status not inferred
+NS.011,Pasted text (2)(20270101-064416).txt,68,"| NS.011 | Scale-critical norm control           | RG, BRIDGE                  | O       |",source occurrence; proof status not inferred
+NS.012,Pasted text (2)(20270101-064416).txt,69,"| NS.012 | Uniform ultraviolet estimates         | SLR, BRIDGE                 | O       |",source occurrence; proof status not inferred
+NS.013,Pasted text (2)(20270101-064416).txt,70,| NS.013 | Strong continuum convergence          | BRIDGE                      | C/O     |,source occurrence; proof status not inferred
+NS.014,Pasted text (2)(20270101-064416).txt,71,| NS.014 | Global smooth existence               | NS closure                  | O       |,source occurrence; proof status not inferred
+NS.015,Pasted text (2)(20270101-064416).txt,72,| NS.015 | Admissible finite-time breakdown      | Obstruction registry        | O       |,source occurrence; proof status not inferred
+NS.016,Pasted text (2)(20270101-064416).txt,73,"| NS.016 | Independent verification              | Lean, reproducibility       | Pending |",source occurrence; proof status not inferred
+NS.017,Pasted text (2)(20270101-064416).txt,87,\\[ \boxed{ \partial_tu+(u\cdot\nabla)u =-\nabla p+\nu\Delta u+f } \tag{NS.017} \\],source occurrence; proof status not inferred
+NS.018,Pasted text (2)(20270101-064416).txt,91,"\\[ \boxed{\nabla\cdot u=0,\qquad \nu>0.} \tag{NS.018} \\]",source occurrence; proof status not inferred
+NS.019,Pasted text (2)(20270101-064416).txt,122,\\[ \boxed{ P\_\sigma = I-\nabla\Delta^{-1}\nabla\cdot. } \tag{NS.019} \\],source occurrence; proof status not inferred
+NS.020,Pasted text (2)(20270101-064416).txt,130,\\[ \boxed{ P\_{ij}(k) = \delta\_{ij} - \frac{k_ik_j}{|k|^2}. } \tag{NS.020} \\],source occurrence; proof status not inferred
+NS.021,Pasted text (2)(20270101-064416).txt,138,"\\[ \boxed{ \partial_tu+\nu Au+B(u,u)=P\_\sigma f, } \tag{NS.021} \\]",source occurrence; proof status not inferred
+NS.022,Pasted text (2)(20270101-064416).txt,165,"\\[ E(t)=\frac12\int\_{\mathcal M}|u|^2\\,dx. \tag{NS.022} \\]",source occurrence; proof status not inferred
+NS.023,Pasted text (2)(20270101-064416).txt,183,"\\[ \boxed{ \frac{dE}{dt} + \nu\\|\nabla u\\|\_2^2 = \langle u,f\rangle. } \tag{NS.023} \\]",source occurrence; proof status not inferred
+NS.024,Pasted text (2)(20270101-064416).txt,187,"\\[ \boxed{ E(t)+ \nu\int_0^t\\|\nabla u(s)\\|\_2^2\\,ds =E(0). } \tag{NS.024} \\]",source occurrence; proof status not inferred
+NS.025,Pasted text (2)(20270101-064416).txt,211,"\\[ \boxed{ \sup\_\lambda\\|u\_\lambda\\|\_2<\infty, \qquad \lim\_{\lambda\to\infty} \\|\nabla u\_\lambda\\|\_2=\infty. } \tag{NS.025} \\]",source occurrence; proof status not inferred
+NS.026,Pasted text (2)(20270101-064416).txt,237,\\[ \boxed{\omega=\nabla\times u.} \tag{NS.026} \\],source occurrence; proof status not inferred
+NS.027,Pasted text (2)(20270101-064416).txt,241,\\[ \boxed{ \partial_t\omega+(u\cdot\nabla)\omega = (\omega\cdot\nabla)u +\nu\Delta\omega +\nabla\times f. } \tag{NS.027} \\],source occurrence; proof status not inferred
+NS.028,Pasted text (2)(20270101-064416).txt,249,\\[ S\_{ij} = \frac12(\partial_i u_j+\partial_j u_i). \tag{NS.028} \\],source occurrence; proof status not inferred
+NS.029,Pasted text (2)(20270101-064416).txt,285,\\[ \boxed{ \omega^\top S\omega = \sum\_{i=1}^3\lambda_i\omega_i^2. } \tag{NS.029} \\],source occurrence; proof status not inferred
+NS.030,Pasted text (2)(20270101-064416).txt,303,\\[ Z(t)=\frac12\\|\omega(t)\\|\_2^2. \tag{NS.030} \\],source occurrence; proof status not inferred
+NS.031,Pasted text (2)(20270101-064416).txt,307,"\\[ \boxed{ \frac{dZ}{dt} + \nu\\|\nabla\omega\\|\_2^2 = \int\_{\mathcal M} \omega^\top S\omega\\,dx. } \tag{NS.031} \\]",source occurrence; proof status not inferred
+NS.032,Pasted text (2)(20270101-064416).txt,329,"\\[ \boxed{ \mathcal P(t) \leq \theta\mathcal D(t) + g(t)Z(t), } \tag{NS.032} \\]",source occurrence; proof status not inferred
+NS.033,Pasted text (2)(20270101-064416).txt,341,"\\[ \boxed{ Z(t) \leq Z(0)\exp\left(\int_0^t g(s)\\,ds\right). } \tag{NS.033} \\]",source occurrence; proof status not inferred
+NS.034,Pasted text (2)(20270101-064416).txt,359,\\[ \boxed{ \dot Z\leq C\_\*\nu^{-3}Z^3. } \tag{NS.034} \\],source occurrence; proof status not inferred
+NS.035,Pasted text (2)(20270101-064416).txt,369,\\[ z(t)= \frac{z_0}{\sqrt{1-2az_0^2t}}. \tag{NS.035} \\],source occurrence; proof status not inferred
+NS.036,Pasted text (2)(20270101-064416).txt,405,\\[ \boxed{ \frac{d\widehat u_k}{dt} = -\nu|k|^2\widehat u_k -iP_k \sum\_{p+q=k} (\widehat u_p\cdot q)\widehat u_q +\widehat{P\_\sigma f}\_k. } \tag{NS.036} \\],source occurrence; proof status not inferred
+NS.037,Pasted text (2)(20270101-064416).txt,409,\\[ \boxed{p+q=k.} \tag{NS.037} \\],source occurrence; proof status not inferred
+NS.038,Pasted text (2)(20270101-064416).txt,419,"\\[ \boxed{ \dot E_k = -2\nu|k|^2E_k +T_k+F_k, } \tag{NS.038} \\]",source occurrence; proof status not inferred
+NS.039,Pasted text (2)(20270101-064416).txt,425,\\[ \boxed{ \sum_kT_k=0. } \tag{NS.039} \\],source occurrence; proof status not inferred
+NS.040,Pasted text (2)(20270101-064416).txt,441,\\[ \mathcal M_s(t) = \sum_k|k|^{2s}E_k(t). \tag{NS.040} \\],source occurrence; proof status not inferred
+NS.041,Pasted text (2)(20270101-064416).txt,445,\\[ \boxed{ \frac{d\mathcal M_s}{dt} = -2\nu\mathcal M\_{s+1} + \sum_k|k|^{2s}(T_k+F_k). } \tag{NS.041} \\],source occurrence; proof status not inferred
+NS.042,Pasted text (2)(20270101-064416).txt,509,"\\[ \boxed{ \frac{dE\_{>K}}{dt} + 2\nu \sum\_{|k|>K}|k|^2E_k = \Pi(K,t). } \tag{NS.042} \\]",source occurrence; proof status not inferred
+NS.043,Pasted text (2)(20270101-064416).txt,517,"\\[ \boxed{ \frac{dE\_{>K}}{dt} + 2\nu K^2E\_{>K} \leq\Pi(K,t). } \tag{NS.043} \\]",source occurrence; proof status not inferred
+NS.044,Pasted text (2)(20270101-064416).txt,521,"\\[ \boxed{ \begin{aligned} E\_{>K}(t) \leq{}& e^{-2\nu K^2t}E\_{>K}(0)\\\ &+ \int_0^t e^{-2\nu K^2(t-s)} \Pi(K,s)\\,ds. \end{aligned} } \tag{NS.044} \\]",source occurrence; proof status not inferred
+NS.045,Pasted text (2)(20270101-064416).txt,533,"\\[ \boxed{ u\_\lambda(x,t) = \lambda u(\lambda x,\lambda^2t), } \tag{NS.045} \\]",source occurrence; proof status not inferred
+NS.046,Pasted text (2)(20270101-064416).txt,571,\\[ \mathcal R\_\ell = \frac{U\_\ell\ell}{\nu}. \tag{NS.046} \\],source occurrence; proof status not inferred
+NS.047,Pasted text (2)(20270101-064416).txt,581,\\[ \boxed{ \frac{\tau\_\nu}{\tau\_{\mathrm{NL}}} \sim\mathcal R\_\ell. } \tag{NS.047} \\],source occurrence; proof status not inferred
+NS.048,Pasted text (2)(20270101-064416).txt,624,"\\[ \boxed{ \int_0^{T\_\*} \\|\omega(t)\\|\_\infty\\,dt=\infty. } \tag{NS.048} \\]",source occurrence; proof status not inferred
+NS–049,Pasted text (2)(20270101-064416).txt,632,### **TFT–NS–049 — Uniform nonlinear production control**,source occurrence; proof status not inferred
+NS.049,Pasted text (2)(20270101-064416).txt,642,"\\[ \int\omega^\top S\omega\\,dx \leq \theta\nu\\|\nabla\omega\\|\_2^2 + g(t)\\|\omega\\|\_2^2. \tag{NS.049} \\]",source occurrence; proof status not inferred
+NS.050,Pasted text (2)(20270101-064416).txt,658,"\\[ \boxed{ \\|\omega(t)\\|\_2^2 \leq \\|\omega_0\\|\_2^2 \exp\left(2\int_0^t g(s)\\,ds\right). } \tag{NS.050} \\]",source occurrence; proof status not inferred
+NS.051,Pasted text (2)(20270101-064416).txt,696,"\\[ \boxed{ \dot E_j+ \nu\\|\nabla u_j\\|\_2^2 = -\langle u_j,\Delta_j(u\cdot\nabla u)\rangle. } \tag{NS.051} \\]",source occurrence; proof status not inferred
+NS.052,Pasted text (2)(20270101-064416).txt,704,\\[ \dot E_j+c\nu2^{2j}E_j \leq|\mathcal T_j|. \tag{NS.052} \\],source occurrence; proof status not inferred
+NS.053,Pasted text (2)(20270101-064416).txt,720,"\\[ \boxed{ q_j(t) = \frac{[\mathcal T_j(t)]\_+} {\nu\\|\nabla u_j(t)\\|\_2^2}, } \tag{NS.053} \\]",source occurrence; proof status not inferred
+NS.051,Pasted text (2)(20270101-064416).txt,722,"where \\([x]\_+=\max(x,0)\\), and \\(\mathcal T_j\\) denotes the signed nonlinear production in NS.051.",source occurrence; proof status not inferred
+NS.054,Pasted text (2)(20270101-064416).txt,746,"\\[ \boxed{ \sum_j2^{2sj}\mathcal T_j \leq \theta\nu \sum_j2^{2sj}\\|\nabla u_j\\|\_2^2 + g_s(t)\sum_j2^{2sj}E_j, } \tag{NS.054} \\]",source occurrence; proof status not inferred
+NS.055,Pasted text (2)(20270101-064416).txt,770,\\[ \boxed{ \sup_N\sup\_{0\leq t\leq T} \\|u_N(t)\\|\_{H^1}<\infty } \tag{NS.055} \\],source occurrence; proof status not inferred
+NS.056,Pasted text (2)(20270101-064416).txt,792,"\\[ u(x,t) = (T\_\*-t)^{-1/2} U\left( \frac{x-x\_\*}{\sqrt{T\_\*-t}} \right), \tag{NS.056} \\]",source occurrence; proof status not inferred
+NS.057,Pasted text (2)(20270101-064416).txt,798,"\\[ \boxed{ \frac12U + \frac12(y\cdot\nabla)U + (U\cdot\nabla)U = -\nabla P+\nu\Delta U, } \tag{NS.057} \\]",source occurrence; proof status not inferred
+NS.058,Pasted text (2)(20270101-064416).txt,891,\\[ \boxed{ \mathfrak N\_{\mathrm{global}} = \bigwedge\_{j=1}^{10}C_j. } \tag{NS.058} \\],source occurrence; proof status not inferred
+NS.025,Pasted text (2)(20270101-064416).txt,899,"| Energy is bounded, therefore smoothness persists                         | NS.025 disproves the required norm implication              |",source occurrence; proof status not inferred
+NS–001,Pasted text (2)(20270101-064416).txt,965,| 1        | TFT–NS–001    | Master obligation matrix                |,source occurrence; proof status not inferred
+NS–002,Pasted text (2)(20270101-064416).txt,966,| 2        | TFT–NS–002    | Exact Fourier triadic interaction codex |,source occurrence; proof status not inferred
+NS–003,Pasted text (2)(20270101-064416).txt,967,| 3        | TFT–NS–003    | Strain–vorticity alignment analysis     |,source occurrence; proof status not inferred
+NS–004,Pasted text (2)(20270101-064416).txt,968,| 4        | TFT–NS–004    | Spectral moment hierarchy               |,source occurrence; proof status not inferred
+NS–005,Pasted text (2)(20270101-064416).txt,969,| 5        | TFT–NS–005    | Dyadic transfer inequalities            |,source occurrence; proof status not inferred
+NS–006,Pasted text (2)(20270101-064416).txt,970,| 6        | TFT–NS–006    | Scale-dependent mixing coefficients     |,source occurrence; proof status not inferred
+NS–007,Pasted text (2)(20270101-064416).txt,971,| 7        | TFT–NS–007    | Uniform Galerkin estimates              |,source occurrence; proof status not inferred
+NS–008,Pasted text (2)(20270101-064416).txt,972,| 8        | TFT–NS–008    | Critical continuation bounds            |,source occurrence; proof status not inferred
+NS–009,Pasted text (2)(20270101-064416).txt,973,| 9        | TFT–NS–009    | Adversarial concentration analysis      |,source occurrence; proof status not inferred
+NS–010,Pasted text (2)(20270101-064416).txt,974,| 10       | TFT–NS–010    | Global regularity or breakdown closure  |,source occurrence; proof status not inferred
+NS–011,Pasted text (2)(20270101-064416).txt,975,| 11       | TFT–NS–011    | Formal verification and publication     |,source occurrence; proof status not inferred
+NS–002,Pasted text (2)(20270101-064416).txt,1072,### **TFT–NS–002 — Constrained Triadic Spectral Transfer and Geometric Depletion**,source occurrence; proof status not inferred
+NS.059,Pasted text (2)(20270101-064416).txt,1076,"\\[ \boxed{ \mathcal B_k(u,u) = iP_k\sum\_{p+q=k} (\widehat u_p\cdot q)\widehat u_q. } \tag{NS.059} \\]",source occurrence; proof status not inferred

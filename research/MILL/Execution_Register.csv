@@ -1,0 +1,72 @@
+track,priority,proposed_investigation,deliverable,execution_predecessor_not_logical_dependency,source,line,current_status
+YM,1,TFT–YM–001,Master obligation matrix and dependency codex,source archive,Pasted text(20270101-064304).txt,730,scaffold created
+YM,2,TFT–YM–002,Universal compact-group gauge projection and Hamiltonian comparison,TFT–YM–001,Pasted text(20270101-064304).txt,731,open; scoped finite kernel may exist
+YM,3,TFT–YM–003,General spectral-edge and dense-probe reconstruction,TFT–YM–002,Pasted text(20270101-064304).txt,732,open; scoped finite kernel may exist
+YM,4,TFT–YM–004,Multiscale Schur-complement gap estimates,TFT–YM–003,Pasted text(20270101-064304).txt,733,open; scoped finite kernel may exist
+YM,5,TFT–YM–005,Microscopic derivation of summable mixing coefficients,TFT–YM–004,Pasted text(20270101-064304).txt,734,open; scoped finite kernel may exist
+YM,6,TFT–YM–006,Reflection-positive Euclidean construction,TFT–YM–005,Pasted text(20270101-064304).txt,735,open; scoped finite kernel may exist
+YM,7,TFT–YM–007,Four-dimensional nonperturbative refinement,TFT–YM–006,Pasted text(20270101-064304).txt,736,open; scoped finite kernel may exist
+YM,8,TFT–YM–008,Uniform physical-unit UV/IR bounds,TFT–YM–007,Pasted text(20270101-064304).txt,737,open; scoped finite kernel may exist
+YM,9,TFT–YM–009,Nontrivial interacting continuum reconstruction,TFT–YM–008,Pasted text(20270101-064304).txt,738,open; scoped finite kernel may exist
+YM,10,TFT–YM–010,Final existence and mass-gap closure,TFT–YM–009,Pasted text(20270101-064304).txt,739,open; scoped finite kernel may exist
+YM,11,TFT–YM–011,Independent verification and publication,TFT–YM–010,Pasted text(20270101-064304).txt,740,open; scoped finite kernel may exist
+NS,1,TFT–NS–001,Master obligation matrix,source archive,Pasted text (2)(20270101-064416).txt,965,scaffold created
+NS,2,TFT–NS–002,Exact Fourier triadic interaction codex,TFT–NS–001,Pasted text (2)(20270101-064416).txt,966,open; scoped finite kernel may exist
+NS,3,TFT–NS–003,Strain–vorticity alignment analysis,TFT–NS–002,Pasted text (2)(20270101-064416).txt,967,open; scoped finite kernel may exist
+NS,4,TFT–NS–004,Spectral moment hierarchy,TFT–NS–003,Pasted text (2)(20270101-064416).txt,968,open; scoped finite kernel may exist
+NS,5,TFT–NS–005,Dyadic transfer inequalities,TFT–NS–004,Pasted text (2)(20270101-064416).txt,969,open; scoped finite kernel may exist
+NS,6,TFT–NS–006,Scale-dependent mixing coefficients,TFT–NS–005,Pasted text (2)(20270101-064416).txt,970,open; scoped finite kernel may exist
+NS,7,TFT–NS–007,Uniform Galerkin estimates,TFT–NS–006,Pasted text (2)(20270101-064416).txt,971,open; scoped finite kernel may exist
+NS,8,TFT–NS–008,Critical continuation bounds,TFT–NS–007,Pasted text (2)(20270101-064416).txt,972,open; scoped finite kernel may exist
+NS,9,TFT–NS–009,Adversarial concentration analysis,TFT–NS–008,Pasted text (2)(20270101-064416).txt,973,open; scoped finite kernel may exist
+NS,10,TFT–NS–010,Global regularity or breakdown closure,TFT–NS–009,Pasted text (2)(20270101-064416).txt,974,open; scoped finite kernel may exist
+NS,11,TFT–NS–011,Formal verification and publication,TFT–NS–010,Pasted text (2)(20270101-064416).txt,975,open; scoped finite kernel may exist
+PNP,1,TFT–PNP–001,Master obligation matrix,source archive,Pasted text (3)(2).txt,1172,scaffold created
+PNP,2,TFT–PNP–002,Constraint Hamiltonian and exact spectral encoding,TFT–PNP–001,Pasted text (3)(2).txt,1173,open; scoped finite kernel may exist
+PNP,3,TFT–PNP–003,Spectral information-loss theorems,TFT–PNP–002,Pasted text (3)(2).txt,1174,open; scoped finite kernel may exist
+PNP,4,TFT–PNP–004,Partition-function complexity and approximation bounds,TFT–PNP–003,Pasted text (3)(2).txt,1175,open; scoped finite kernel may exist
+PNP,5,TFT–PNP–005,Constraint decomposition and separator complexity,TFT–PNP–004,Pasted text (3)(2).txt,1176,open; scoped finite kernel may exist
+PNP,6,TFT–PNP–006,Polynomial reductions and resource preservation,TFT–PNP–005,Pasted text (3)(2).txt,1177,open; scoped finite kernel may exist
+PNP,7,TFT–PNP–007,Restricted circuit and proof-system lower bounds,TFT–PNP–006,Pasted text (3)(2).txt,1178,open; scoped finite kernel may exist
+PNP,8,TFT–PNP–008,Algebraic and geometric invariants,TFT–PNP–007,Pasted text (3)(2).txt,1179,open; scoped finite kernel may exist
+PNP,9,TFT–PNP–009,Proof-barrier compatibility analysis,TFT–PNP–008,Pasted text (3)(2).txt,1180,open; scoped finite kernel may exist
+PNP,10,TFT–PNP–010,General-model algorithm or lower bound,TFT–PNP–009,Pasted text (3)(2).txt,1181,open; scoped finite kernel may exist
+PNP,11,TFT–PNP–011,Formal closure and independent verification,TFT–PNP–010,Pasted text (3)(2).txt,1182,open; scoped finite kernel may exist
+RH,1,TFT–RH–001,Master obligation matrix,source archive,Pasted text (4)(1).txt,1203,scaffold created
+RH,2,TFT–RH–002,Arithmetic inverse-moment reconstruction,TFT–RH–001,Pasted text (4)(1).txt,1204,open; scoped finite kernel may exist
+RH,3,TFT–RH–003,Exact Xi derivative identities,TFT–RH–002,Pasted text (4)(1).txt,1205,open; scoped finite kernel may exist
+RH,4,TFT–RH–004,Hankel and compact-support moment hierarchies,TFT–RH–003,Pasted text (4)(1).txt,1206,open; scoped finite kernel may exist
+RH,5,TFT–RH–005,Li coefficient positivity,TFT–RH–004,Pasted text (4)(1).txt,1207,open; scoped finite kernel may exist
+RH,6,TFT–RH–006,Weil quadratic-form reconstruction,TFT–RH–005,Pasted text (4)(1).txt,1208,open; scoped finite kernel may exist
+RH,7,TFT–RH–007,Arithmetic trace and determinant identities,TFT–RH–006,Pasted text (4)(1).txt,1209,open; scoped finite kernel may exist
+RH,8,TFT–RH–008,Candidate self-adjoint operator,TFT–RH–007,Pasted text (4)(1).txt,1210,open; scoped finite kernel may exist
+RH,9,TFT–RH–009,Entire-function and zero-dynamics analysis,TFT–RH–008,Pasted text (4)(1).txt,1211,open; scoped finite kernel may exist
+RH,10,TFT–RH–010,Universal positivity or complete spectral closure,TFT–RH–009,Pasted text (4)(1).txt,1212,open; scoped finite kernel may exist
+RH,11,TFT–RH–011,Formal verification and publication,TFT–RH–010,Pasted text (4)(1).txt,1213,open; scoped finite kernel may exist
+PC,1,TFT–PC–001,Master obligation matrix,source archive,Pasted text (5)(1).txt,1457,scaffold created
+PC,2,TFT–PC–002,Exact spherical Ricci flow and spectral invariants,TFT–PC–001,Pasted text (5)(1).txt,1458,open; scoped finite kernel may exist
+PC,3,TFT–PC–003,Three-dimensional curvature reconstruction,TFT–PC–002,Pasted text (5)(1).txt,1459,open; scoped finite kernel may exist
+PC,4,TFT–PC–004,Perelman spectral functionals,TFT–PC–003,Pasted text (5)(1).txt,1460,open; scoped finite kernel may exist
+PC,5,TFT–PC–005,Entropy and monotonic rigidity,TFT–PC–004,Pasted text (5)(1).txt,1461,open; scoped finite kernel may exist
+PC,6,TFT–PC–006,Noncollapsing and multiscale compactness,TFT–PC–005,Pasted text (5)(1).txt,1462,open; scoped finite kernel may exist
+PC,7,TFT–PC–007,Singularity classification,TFT–PC–006,Pasted text (5)(1).txt,1463,open; scoped finite kernel may exist
+PC,8,TFT–PC–008,Surgery and topological bookkeeping,TFT–PC–007,Pasted text (5)(1).txt,1464,open; scoped finite kernel may exist
+PC,9,TFT–PC–009,Finite-extinction proof reconstruction,TFT–PC–008,Pasted text (5)(1).txt,1465,open; scoped finite kernel may exist
+PC,10,TFT–PC–010,Discrete geometric evolution and continuum bridge,TFT–PC–009,Pasted text (5)(1).txt,1466,open; scoped finite kernel may exist
+PC,11,TFT–PC–011,Formal verification and proof synthesis,TFT–PC–010,Pasted text (5)(1).txt,1467,open; scoped finite kernel may exist
+HC,1,TFT–HC–001,Master obligation matrix,authored extension,authored extension,,scaffold created
+HC,2,TFT–HC–002,Signed chain complex and Hodge energy,TFT–HC–001,authored extension,,open
+HC,3,TFT–HC–003,Exact algebraic-cycle cases on projective spaces,TFT–HC–002,authored extension,,open
+HC,4,TFT–HC–004,Cycle class map and rational structures,TFT–HC–003,authored extension,,open
+HC,5,TFT–HC–005,"Hodge decomposition, comparison and positivity",TFT–HC–004,authored extension,,open
+HC,6,TFT–HC–006,Class-by-class algebraicity obstruction,TFT–HC–005,authored extension,,open
+HC,7,TFT–HC–007,General rational Hodge conjecture closure,TFT–HC–006,authored extension,,open
+HC,8,TFT–HC–008,Formal replay and independent review,TFT–HC–007,authored extension,,open
+BSD,1,TFT–BSD–001,Master obligation matrix,authored extension,authored extension,,scaffold created
+BSD,2,TFT–BSD–002,Good-prime point counts and local factors,TFT–BSD–001,authored extension,,open
+BSD,3,TFT–BSD–003,Minimal models and bad-prime factors,TFT–BSD–002,authored extension,,open
+BSD,4,TFT–BSD–004,Analytic continuation and functional equation,TFT–BSD–003,authored extension,,open
+BSD,5,TFT–BSD–005,Mordell–Weil rank and descent,TFT–BSD–004,authored extension,,open
+BSD,6,TFT–BSD–006,"Selmer, regulator, Sha and local arithmetic",TFT–BSD–005,authored extension,,open
+BSD,7,TFT–BSD–007,Rank equality and leading-term closure,TFT–BSD–006,authored extension,,open
+BSD,8,TFT–BSD–008,Formal replay and independent review,TFT–BSD–007,authored extension,,open

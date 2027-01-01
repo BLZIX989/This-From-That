@@ -1,0 +1,19 @@
+id,obligation,TFT_connection,source_status,source,line,assessment
+PC.002,Closed 3-manifold definition,GEO,P,Pasted text (5)(1).txt,57,inherited; not recertified
+PC.003,Fundamental group and simple connectivity,"REL, topology",P,Pasted text (5)(1).txt,58,inherited; not recertified
+PC.004,Smooth Riemannian realization,"GEO, BRIDGE",P,Pasted text (5)(1).txt,59,inherited; not recertified
+PC.005,Ricci flow evolution,DYN,P,Pasted text (5)(1).txt,60,inherited; not recertified
+PC.006,Short-time existence,Evolution equations,P,Pasted text (5)(1).txt,61,inherited; not recertified
+PC.007,Curvature evolution identities,"CAL, GEO",P,Pasted text (5)(1).txt,62,inherited; not recertified
+PC.008,Hamilton–Ivey pinching,Curvature control,P/R,Pasted text (5)(1).txt,63,inherited; not recertified
+PC.009,Perelman entropy monotonicity,Thermal and spectral codex,P/R,Pasted text (5)(1).txt,64,inherited; not recertified
+PC.010,No local collapsing,Multiscale stability,P/R,Pasted text (5)(1).txt,65,inherited; not recertified
+PC.011,Blow-up and singularity models,BRIDGE,P/R,Pasted text (5)(1).txt,66,inherited; not recertified
+PC.012,Canonical neighborhood theorem,Local geometric reconstruction,P/R,Pasted text (5)(1).txt,67,inherited; not recertified
+PC.013,Ricci flow with surgery,"REL, DYN",P/R,Pasted text (5)(1).txt,68,inherited; not recertified
+PC.014,Topological bookkeeping,Constraint preservation,P/R,Pasted text (5)(1).txt,69,inherited; not recertified
+PC.015,Finite-time extinction,Global evolution,P/R,Pasted text (5)(1).txt,70,inherited; not recertified
+PC.016,Spherical topology classification,Topological closure,P,Pasted text (5)(1).txt,71,inherited; not recertified
+PC.017,Poincaré conjecture,Millennium closure,P,Pasted text (5)(1).txt,72,inherited; not recertified
+PC.018,Independent TFT reconstruction,Shared mathematical codex,O,Pasted text (5)(1).txt,73,inherited; not recertified
+PC.019,Comprehensive Lean formalization,Formal companion,O,Pasted text (5)(1).txt,74,inherited; not recertified

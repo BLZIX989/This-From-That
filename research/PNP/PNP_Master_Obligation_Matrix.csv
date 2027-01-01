@@ -1,0 +1,18 @@
+id,obligation,TFT_connection,source_status,source,line,assessment
+PNP.001,Formal computational model,"DYN, formal systems",P,Pasted text (3)(2).txt,62,inherited; not recertified
+PNP.002,Input encoding and resource accounting,Reproducibility,P,Pasted text (3)(2).txt,63,inherited; not recertified
+PNP.003,Deterministic polynomial time,Computational dynamics,P,Pasted text (3)(2).txt,64,inherited; not recertified
+PNP.004,Polynomial witness verification,"CAL, constraints",P,Pasted text (3)(2).txt,65,inherited; not recertified
+PNP.005,Inclusion \\(\mathbf P\subseteq\mathbf{NP}\\),Logical implication,P,Pasted text (3)(2).txt,66,inherited; not recertified
+PNP.006,Polynomial-time reductions,"REL, structural transformations",P,Pasted text (3)(2).txt,67,inherited; not recertified
+PNP.007,NP-completeness,Cook–Levin,P,Pasted text (3)(2).txt,68,inherited; not recertified
+PNP.008,Exact constraint representation,"CAL, spectral methods",P,Pasted text (3)(2).txt,69,inherited; not recertified
+PNP.009,Computational search reconstruction,"SLR, BRIDGE",C,Pasted text (3)(2).txt,70,inherited; not recertified
+PNP.010,Universal polynomial SAT algorithm,Algorithmic closure,O,Pasted text (3)(2).txt,71,inherited; not recertified
+PNP.011,Unrestricted computational lower bound,Complexity separation,O,Pasted text (3)(2).txt,72,inherited; not recertified
+PNP.012,Circuit and machine correspondence,BRIDGE,P,Pasted text (3)(2).txt,73,inherited; not recertified
+PNP.013,Relativization barrier,Obstruction registry,P,Pasted text (3)(2).txt,74,inherited; not recertified
+PNP.014,Natural proofs barrier,Obstruction registry,P/C,Pasted text (3)(2).txt,75,inherited; not recertified
+PNP.015,Algebrization barrier,Obstruction registry,P,Pasted text (3)(2).txt,76,inherited; not recertified
+PNP.016,Final equality or separation theorem,PNP closure,O,Pasted text (3)(2).txt,77,inherited; not recertified
+PNP.017,Formal verification and publication,"Lean, external review",Pending,Pasted text (3)(2).txt,78,inherited; not recertified

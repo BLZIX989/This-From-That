@@ -1,0 +1,18 @@
+id,obligation,TFT_connection,source_status,source,line,assessment
+RH.003,Dirichlet series convergence,Arithmetic codex,P,Pasted text (4)(1).txt,54,inherited; not recertified
+RH.004,Euler prime product,Arithmetic products,P,Pasted text (4)(1).txt,55,inherited; not recertified
+RH.005,Meromorphic continuation,"BRIDGE, analytic reconstruction",P,Pasted text (4)(1).txt,56,inherited; not recertified
+RH.006,Functional equation,Symmetry invariants,P,Pasted text (4)(1).txt,57,inherited; not recertified
+RH.007,Classification of trivial zeros,Analytic structure,P,Pasted text (4)(1).txt,58,inherited; not recertified
+RH.008,Critical-strip confinement,Zero-location theory,P,Pasted text (4)(1).txt,59,inherited; not recertified
+RH.009,Completed entire zeta function,Spectral codex,P,Pasted text (4)(1).txt,60,inherited; not recertified
+RH.010,Prime–zero explicit formulas,Arithmetic spectral duality,P,Pasted text (4)(1).txt,61,inherited; not recertified
+RH.011,Zero-counting asymptotics,Spectral density,P,Pasted text (4)(1).txt,62,inherited; not recertified
+RH.012,Li positivity equivalence,"SPG, moment inequalities",P,Pasted text (4)(1).txt,63,inherited; not recertified
+RH.013,Weil positivity equivalence,Positive operators,P,Pasted text (4)(1).txt,64,inherited; not recertified
+RH.014,Arithmetic moment representation,SPG,C/O,Pasted text (4)(1).txt,65,inherited; not recertified
+RH.015,Self-adjoint spectral construction,"SLR, spectral reconstruction",O,Pasted text (4)(1).txt,66,inherited; not recertified
+RH.016,Complete zero–spectrum correspondence,BRIDGE,O,Pasted text (4)(1).txt,67,inherited; not recertified
+RH.017,Universal critical-line confinement,RH closure,O,Pasted text (4)(1).txt,68,inherited; not recertified
+RH.018,Certified off-line counterexample,Obstruction registry,O,Pasted text (4)(1).txt,69,inherited; not recertified
+RH.019,Formal verification and publication,"Lean, reproducibility",Pending,Pasted text (4)(1).txt,70,inherited; not recertified
