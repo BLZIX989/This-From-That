@@ -1,0 +1,187 @@
+{
+  "cases": {
+    "16-cell": {
+      "based_triangle_transpositions": 192,
+      "coarse_dual_edges": 32,
+      "coarse_f_vector": [
+        8,
+        24,
+        32,
+        16
+      ],
+      "external_flags_preserved": 32,
+      "fine_dual_edges": 128,
+      "fine_f_vector": [
+        24,
+        88,
+        128,
+        64
+      ],
+      "internal_edges": 96,
+      "roots_with_no_nonzero_parallel_charge": 64
+    },
+    "5-cell": {
+      "based_triangle_transpositions": 60,
+      "coarse_dual_edges": 10,
+      "coarse_f_vector": [
+        5,
+        10,
+        10,
+        5
+      ],
+      "external_flags_preserved": 10,
+      "fine_dual_edges": 40,
+      "fine_f_vector": [
+        10,
+        30,
+        40,
+        20
+      ],
+      "internal_edges": 30,
+      "roots_with_no_nonzero_parallel_charge": 20
+    },
+    "600-cell": {
+      "based_triangle_transpositions": 7200,
+      "coarse_dual_edges": 1200,
+      "coarse_f_vector": [
+        120,
+        720,
+        1200,
+        600
+      ],
+      "external_flags_preserved": 1200,
+      "fine_dual_edges": 4800,
+      "fine_f_vector": [
+        720,
+        3120,
+        4800,
+        2400
+      ],
+      "internal_edges": 3600,
+      "roots_with_no_nonzero_parallel_charge": 2400
+    }
+  },
+  "charge_sum_zero_spectrum": {
+    "1": 3,
+    "3": 2,
+    "5": 3
+  },
+  "conditional_16cell_circumcenter_spin_holonomy": [
+    {
+      "projective_quaternion_Zphi": [
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "triangle": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "projective_quaternion_Zphi": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "triangle": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "projective_quaternion_Zphi": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "triangle": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "projective_quaternion_Zphi": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "triangle": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "full_charge_laplacian_charpoly_coefficients": [
+    1,
+    -36,
+    576,
+    -5392,
+    32706,
+    -134448,
+    380456,
+    -737184,
+    953061,
+    -778940,
+    361200,
+    -72000,
+    0
+  ],
+  "scope": "one simultaneous abstract/radial 1-4 per original cell; exact Gram and barycentric checks, flags and local spectrum; circumcenter spin extension diagnostic only"
+}

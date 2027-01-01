@@ -1,0 +1,9 @@
+'TFT.REC.Refinement.positive_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Refinement.triangle_holonomy' does not depend on any axioms
+'TFT.REC.Refinement.sum_reflections' depends on axioms: [propext]
+'TFT.REC.Refinement.signed_reflection_blocks' depends on axioms: [propext]
+'TFT.REC.Refinement.no_nonzero_parallel_charge' depends on axioms: [propext]
+'TFT.REC.Refinement.reflection_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Refinement.reflection_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Refinement.internal_constant_block_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Refinement.retained_edge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
