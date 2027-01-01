@@ -1,0 +1,9 @@
+N,rho,sector,E_min,relative_to_ground,status
+4,9.0,0,-40.31819126721214,0.0,numerical_sector_minimum_not_probe_gap
+4,9.0,1,-33.92390354207695,6.394287725135193,numerical_sector_minimum_not_probe_gap
+4,9.0,2,-38.92728213196264,1.390909135249501,numerical_sector_minimum_not_probe_gap
+4,9.0,3,-33.92390354207697,6.394287725135172,numerical_sector_minimum_not_probe_gap
+4,64.0,0,-36.90093932842465,0.0,numerical_sector_minimum_not_probe_gap
+4,64.0,1,-31.611218461197993,5.289720867226656,numerical_sector_minimum_not_probe_gap
+4,64.0,2,-35.84060789134664,1.0603314370780055,numerical_sector_minimum_not_probe_gap
+4,64.0,3,-31.611218461198035,5.289720867226613,numerical_sector_minimum_not_probe_gap

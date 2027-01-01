@@ -1,0 +1,6 @@
+N,rho,Lambda_608,alpha_declared,fixed_lambda,fixed_cutoff,shrinking_window_separation_lower,fixed_window_separation_lower,status
+2,9.0,5.0,1.0,0.8333333333333334,3.3333333333333335,,,missing_scalar_or_vector; N2 scalar undefined for this probe
+4,9.0,5.0,1.0,0.8333333333333334,3.3333333333333335,0.017741041297045568,0.14955187924097732,conditional_positive
+6,9.0,5.0,1.0,0.8333333333333334,3.3333333333333335,0.08986496510153091,0.08986496510153097,conditional_positive
+2,64.0,5.0,1.0,0.8333333333333334,3.3333333333333335,,,missing_scalar_or_vector; N2 scalar undefined for this probe
+6,64.0,5.0,1.0,0.8333333333333334,3.3333333333333335,0.23799165241430126,0.23799165241430126,conditional_positive

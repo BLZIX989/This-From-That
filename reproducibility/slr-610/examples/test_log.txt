@@ -1,0 +1,18 @@
+test_archive (test_slr610.TestBounds.test_archive) ... ok
+test_bad_inputs (test_slr610.TestBounds.test_bad_inputs) ... ok
+test_distribution_bounds (test_slr610.TestBounds.test_distribution_bounds) ... ok
+test_obstruction (test_slr610.TestBounds.test_obstruction) ... ok
+test_recover_norm (test_slr610.TestBounds.test_recover_norm) ... ok
+test_source_normalization (test_slr610.TestBounds.test_source_normalization) ... ok
+test_uniform (test_slr610.TestBounds.test_uniform) ... ok
+test_all_columns_N2 (test_slr610.TestSource.test_all_columns_N2) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 14.482s
+
+OK
+{'N': 2, 'rho': 9.0, 'Lambda_608': 5.0, 'alpha_declared': 1.0, 'fixed_lambda': 0.8333333333333334, 'fixed_cutoff': 3.3333333333333335, 'shrinking_window_separation_lower': '', 'fixed_window_separation_lower': '', 'status': 'missing_scalar_or_vector; N2 scalar undefined for this probe'}
+{'N': 4, 'rho': 9.0, 'Lambda_608': 5.0, 'alpha_declared': 1.0, 'fixed_lambda': 0.8333333333333334, 'fixed_cutoff': 3.3333333333333335, 'shrinking_window_separation_lower': 0.017741041297045568, 'fixed_window_separation_lower': 0.14955187924097732, 'status': 'conditional_positive'}
+{'N': 6, 'rho': 9.0, 'Lambda_608': 5.0, 'alpha_declared': 1.0, 'fixed_lambda': 0.8333333333333334, 'fixed_cutoff': 3.3333333333333335, 'shrinking_window_separation_lower': 0.08986496510153091, 'fixed_window_separation_lower': 0.08986496510153097, 'status': 'conditional_positive'}
+{'N': 2, 'rho': 64.0, 'Lambda_608': 5.0, 'alpha_declared': 1.0, 'fixed_lambda': 0.8333333333333334, 'fixed_cutoff': 3.3333333333333335, 'shrinking_window_separation_lower': '', 'fixed_window_separation_lower': '', 'status': 'missing_scalar_or_vector; N2 scalar undefined for this probe'}
+{'N': 6, 'rho': 64.0, 'Lambda_608': 5.0, 'alpha_declared': 1.0, 'fixed_lambda': 0.8333333333333334, 'fixed_cutoff': 3.3333333333333335, 'shrinking_window_separation_lower': 0.23799165241430126, 'fixed_window_separation_lower': 0.23799165241430126, 'status': 'conditional_positive'}
