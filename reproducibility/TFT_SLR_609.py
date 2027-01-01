@@ -92,6 +92,6 @@ def main():
                 if tag=='weight': ax.axhline(0,color='gray',linewidth=.8)
                 ax.set(xlabel='1/N (thermodynamic limit at 0)',ylabel=tag,title=f'rho={rho:g}, Lambda={L:g}'); ax.legend(); fig.tight_layout(); fig.savefig(f'{prefix}_{rho:g}_{L:g}_{tag}.png',dpi=160); plt.close(fig)
     print('Conditional errors exclude ground-state identification and finite-size model error.')
-    print('J=alpha*N; fixed Lambda and cutoff therefore test extensive energy scaling, not fixed physical energy.')
+    print('J=alpha*N; fixed Lambda and cutoff select shrinking energy scales Lambda/J and C/J. See slr-610/PROOFS.md.')
     print('No extrapolation is a proof of persistence. Input alpha is user-declared, not recoverable from CSV.')
 if __name__=='__main__': main()

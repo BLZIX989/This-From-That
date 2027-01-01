@@ -1,0 +1,12 @@
+{
+  "N": 2,
+  "momentum_dimensions": [
+    50,
+    38
+  ],
+  "dimension": 88,
+  "scalar_operator_column_max_norm": 4.464076442473839e-16,
+  "vector_alias_column_max_error": 0.0,
+  "conclusion": "N=2 scalar absent; vector probes identical",
+  "proof": "Algebraic identity in PROOFS.md; floating-point all-column check"
+}

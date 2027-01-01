@@ -1,0 +1,3 @@
+N,rho,lambda_phys,cutoff_phys,resolvent_separation_lower,moment1_separation_lower,moment2_separation_lower,status
+2,9,0.8333333333333334,3.3333333333333335,,,,missing_or_undefined_channel
+2,64,0.8333333333333334,3.3333333333333335,,,,missing_or_undefined_channel

@@ -1,0 +1,16 @@
+{
+  "order": 2,
+  "A": 1.0,
+  "B": 0.1,
+  "cutoff": 2.7144176165949063,
+  "vector_lower": 0.8642791191702547,
+  "scalar_upper": 0.27144176165949063,
+  "delta": 0.592837357510764,
+  "raw_margin": 0.592837357510764,
+  "positive_under_hypotheses": true,
+  "unconditional_model_theorem": false,
+  "N0": 4,
+  "rho": 9.0,
+  "hypothesis_source": "hypothetical illustration only; not TFT-derived",
+  "status": "conditional theorem; uniform hypotheses NOT verified by code"
+}

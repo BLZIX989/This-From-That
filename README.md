@@ -79,6 +79,7 @@ To claim a common physical metric one must identify the operators and sources, e
 
 | Research axis | What has been established within its stated scope | What is not yet established |
 | :-- | :-- | :-- |
+| [**TFT-SLR-608–610D**](reproducibility/slr-610/) | Scalar and staggered vector weight bounds separate conditionally at a common energy cutoff for N = 4, 6 and ρ = 9, 64. [Derivations](reproducibility/slr-610/PROOFS.md) and [direct four-site results](reproducibility/slr-610/results/fixed_N4/fixed_separation.csv) | Uniform moment hypotheses, thermodynamic persistence and physical field identification remain open. |
 | **Finite foundations** | Cellular identities, finite gauge constraints, algebraic and spectral response results; explicit reproducibility packages | Unique physical state space or SM/GR emergence |
 | **Gauge and matter** | [GAUGE-001–003C](docs/gauge-003c/README.md) and [tenth-order trace distinction](docs/gauge-003c-moments/README.md); selection **and nonselection** theorems in specified sectors | Physical SU(3) identification, excitation-edge selection and universal gauge dynamics |
 | **Geometry and continuum** | [COSMO-019–028](docs/cosmo/README.md) and [BRIDGE](docs/gr-sm/README.md) provide controlled finite/regulated responses and documented obstructions | Autonomous first-class metric dynamics, universal coupling and continuum graviton |
