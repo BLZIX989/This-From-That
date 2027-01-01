@@ -1,0 +1,11 @@
+declaration,scope,status
+triangle_scalar_cancellation,scalar triangle numerator,archived-check
+triangle_axis_factor,scalar stereographic coefficient,archived-check
+central_square,scalar factor algebra,archived-check
+defect_norm,scalar defect algebra,archived-check
+face_count,scalar triangle incidence bound,archived-check
+face_floor,scalar sharper incidence bound,archived-check
+floor_strict,scalar strict coefficient comparison,archived-check
+side_criterion,scalar equilateral equality,archived-check
+center_scale,scalar affine center difference,archived-check
+shifted_reference,scalar reference subtraction,archived-check
