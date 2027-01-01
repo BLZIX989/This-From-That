@@ -1,0 +1,123 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002K: Ground-State Energy-Current Survival and Source Reconstruction}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\section{Canonical setting and conserved-energy-reference ambiguity}
+Use the unchanged FM.14--19 Hamiltonian $H=H_U+H_E+aT$ of the REC--002E closed, four-regular family in the physical half-filled sector $n=24N_m$. Here $a\ne0$ and $U,\kappa>0$ are fixed. Let $\Omega_m$ be any normalized ground vector of this sector, $K=H-E_0$, and $P_0$ the entire ground projector. Retain REC.002I.07--10's symmetric energy allocation $e_x$, with $H=\sum_x e_x$. Set $J^E_{xy}=i[e_x,e_y]/\hbar$ and
+\begin{equation}
+J^N_{xy}=\frac{ia}{\hbar}[n_x,T_{xy}]\quad (xy\in E_m),\qquad
+J^N_{xy}=0\quad(xy\notin E_m).
+\tag{REC.002K.01}
+\end{equation}
+The sign convention is outgoing: $\dot n_x=-\sum_yJ^N_{xy}$. Both currents are self-adjoint and antisymmetric. For every real constant $\lambda$ of energy dimension consider the local reference change
+\begin{equation}
+e_x^{(\lambda)}=e_x+\lambda(n_x-24),\qquad
+\sum_x e_x^{(\lambda)}=H\quad\text{on the half-filled sector}.
+\tag{REC.002K.02}
+\end{equation}
+This changes neither the original Hamiltonian on the sector nor its ground eigenspaces or dynamics. It is an explicit allocation comparison, not a new fitted interaction. Since numbers commute with all diagonal terms, $[n_x+n_y,T_{xy}]=0$, and each neighboring allocation contains $aT_{xy}/2$, direct expansion gives
+\begin{equation}
+\boxed{J^{E,(\lambda)}_{xy}=J^E_{xy}+\lambda J^N_{xy}.}
+\tag{REC.002K.03}
+\end{equation}
+For nonadjacent sites the cross commutators vanish. Thus a positive energy-current spectral signal alone does not determine an energy-reference-independent source; adding an arbitrary conserved-number contribution can import previously established number-current weight. The comparison is restricted to this uniform shift family, not all local redistributions or physical heat-current prescriptions.
+\section{Intensive edge number-current lower bound}
+Take $\mathcal P_m=\{xy:x<y,\ 1\le d_G(x,y)\le2\}$ with any fixed orientation. There are at most $8N_m$ pairs and $2N_m$ actual edges. For a positive-energy window $W$, define the per-cell real spectral Gram entries
+\begin{equation}
+G_{AB}(W)=\frac1{N_m}\sum_{p\in\mathcal P_m}
+\operatorname{Re}\langle P_K(W)J_p^A\Omega_m,P_K(W)J_p^B\Omega_m\rangle,
+\quad A,B\in\{E,N\}.
+\tag{REC.002K.04}
+\end{equation}
+These are unnormalized source intensities averaged over sites, not physical current per unit area or a unit-normalized excitation. Their units are inherited from the corresponding current operators. Write $M_j(A)$ for the per-cell summed $j$th moment of any current family $A$ and $M_j(A,B)$ for the corresponding real mixed moment. The matrices are positive semidefinite. REC.002J.03 proves a local number-divergence lower bound $d^2w/\hbar^2$ on the fixed window $W_0=[d,R]$. Since the degree is four, Cauchy--Schwarz and two incidences per edge imply
+\begin{equation}
+\frac1{N_m}\sum_x\nu_{\dot n_x}(W_0)
+\le\frac8{N_m}\sum_{p\in E_m}\nu_{J^N_p}(W_0),\qquad
+\boxed{G_{NN}(W_0)\ge \beta:=d^2w/(8\hbar^2)>0.}
+\tag{REC.002K.05}
+\end{equation}
+This is a positive lower bound for actual individual oriented edge number-current preparations averaged intensively, rather than merely their divergence. It is valid for every ground vector in the stated sector. It is not a directed flux expectation or a propagating pole.
+For the shifted currents, writing $G_{EE}^{(\lambda)}$ for their diagonal intensity,
+\begin{equation}
+\boxed{\tfrac12(G_{EE}^{(\lambda)}(W_0)+G_{EE}^{(-\lambda)}(W_0))
+=G_{EE}(W_0)+\lambda^2G_{NN}(W_0)\ge\lambda^2\beta.}
+\tag{REC.002K.06}
+\end{equation}
+For any nonzero fixed comparison $\lambda$, at least one sign has positive weight at each size; the sign need not be size-independent. This exact lower bound does not establish a lower bound for the unshifted current. It illustrates how choosing a reference after the fact could manufacture a nominal energy response from a number response without changing the Hamiltonian.
+\section{Shift-invariant energy-current residual}
+For any window $W\supset W_0$, set
+\begin{equation}
+\boxed{\mathcal R_m(W)=\inf_{\lambda\in\mathbb R}\frac1{N_m}
+\sum_{p\in\mathcal P_m}\nu_{J^E_p-\lambda J^N_p}(W)
+=G_{EE}(W)-\frac{G_{EN}(W)^2}{G_{NN}(W)}.}
+\tag{REC.002K.07}
+\end{equation}
+Indeed the quadratic is minimized at $\lambda_*=G_{EN}/G_{NN}$, with $G_{NN}\ge\beta$. Only the real cross entry is used because the currents and reference shift are self-adjoint and real. The residual is nonnegative by Gram positivity and unchanged by the reference shift (REC.002K.03), since it is a distance to the one-dimensional real subspace of number-current preparations. The optimizer is a diagnostic subtraction, not a selected microscopic energy reference or a derived physical chemical potential. A different window can have a different optimizer. In particular the residual detects spectral weight that cannot be generated by a single real multiple of the number-current family in this window; it does not remove more general local allocation or divergence-free-current ambiguities. Define the full first-moment counterpart
+\begin{equation}
+\boxed{\mathcal S_m=\inf_{\lambda\in\mathbb R}M_1(E-\lambda N)
+=M_1(E)-M_1(E,N)^2/M_1(N).}
+\tag{REC.002K.08}
+\end{equation}
+Here the number denominator is at least $d\beta$. This weighted residual is likewise invariant. The next section establishes an exact equivalence of the relevant positivity obligations, without assuming a numerical ground-state moment.
+\section{Uniform operator budgets and window criterion}
+Put $D=12U+2\kappa$, $A_0=96|a|$, $B_0=D+A_0$, $J_0=2A_0(2D+A_0)/\hbar$. The norm estimates in REC.002I.08--10 imply $\|J^E_p\|\le J_0$. For a single edge the one-body matrix of $i[n_x,T_{xy}]$ has eigenvalues $\pm1$ each with multiplicity 48 (unitary off-diagonal blocks differing by phases). Its fermionic second quantization has norm at most 48 in each link-coordinate fiber, hence $\|J^N_p\|\le j_0=48|a|/\hbar$. Each current has support in a radius-three ball anchored at its first endpoint, and the energies meeting that support have centers within radius four, at most $b_4=161$ terms. Therefore $\|[H,J_p^A]\|\le L\|J_p^A\|$ with $L=2b_4 B_0$, using the stated norm upper bounds when needed. The physical restriction cannot increase these norms. As $KJ\Omega=[H,J]\Omega$ and spectral projection cannot increase norm,
+\begin{equation}
+M_0(E)\le B_E=8J_0^2,\quad M_0(N)\le B_N=2j_0^2,\quad
+M_2(E)\le L^2B_E,\quad M_2(N)\le L^2B_N.
+\tag{REC.002K.09}
+\end{equation}
+If the window contains $W_0$, Cauchy--Schwarz bounds its optimal reference subtraction by
+\begin{equation}
+|\lambda_*(W)|\le\sqrt{B_E/\beta}=:\Lambda.
+\tag{REC.002K.10}
+\end{equation}
+For any $|\lambda|\le\Lambda$, triangle inequalities in the averaged spectral Hilbert space and its $K$-weighted counterpart give
+\begin{equation}
+M_0(E-\lambda N)\le B_*=(\sqrt{B_E}+\Lambda\sqrt{B_N})^2,\qquad
+M_2(E-\lambda N)\le L^2B_*.
+\tag{REC.002K.11}
+\end{equation}
+Suppose $\liminf_m\mathcal S_m>0$, so some $\gamma>0$ is a lower bound for every sufficiently large $m$. Choose fixed thresholds $\delta=\min(d,\gamma/(4B_*))$ and $R_*=\max(R,4L^2B_*/\gamma)$, enlarging the upper endpoint if necessary to ensure $\delta<R_*$. The window contains $W_0$, so its minimizer obeys (REC.002K.10). For that minimizer, split the first moment into energies below $\delta$, in the window, and above $R_*$. Positivity gives
+\begin{equation}
+\gamma\le M_1(E-\lambda_* N)
+\le \delta B_*+R_*\mathcal R_m([\delta,R_*])+L^2B_*/R_*,
+\quad
+\boxed{\mathcal R_m([\delta,R_*])\ge\gamma/(2R_*).}
+\tag{REC.002K.12}
+\end{equation}
+Conversely, a positive lower bound $r$ on $\mathcal R_m([\delta,R_*])$ implies $M_1(E-\lambda N)\ge\delta\mathcal R_m([\delta,R_*])\ge\delta r$ for every real $\lambda$, by retaining only the window. Taking the infimum yields the equivalence
+\begin{equation}
+\boxed{\liminf_m\mathcal S_m>0\ \Longleftrightarrow\ 
+\exists\,0<\delta<R_*<\infty:\ 
+\liminf_m\mathcal R_m([\delta,R_*])>0.}
+\tag{REC.002K.13}
+\end{equation}
+On the right the infimum definition in (REC.002K.07) is used even if the original interval does not contain $W_0$; enlarging to include it cannot decrease the infimum. This equivalence is a reduction of the ground-state finite-window proof obligation to an intensive first-moment Schur complement. Neither side is proved positive for the canonical energy-current family. A nonzero source operator need not have positive spectral weight on a true ground state.
+\section{A canonical number-shift-invariant two-link energy current}
+The terminal radial subdivision graph has $K_4$ clusters and one exterior edge at each fine vertex. Distinct parent tetrahedra in the conforming simplicial complex share at most one face, hence two distinct clusters have at most one exterior link between them. For every vertex $y$, let $z$ denote its exterior neighbor and let $x$ range over its three internal neighbors. Then $x,z$ are nonadjacent and their unique common neighbor is $y$. Indeed any other two-link path would require a second exterior link between those clusters (a path with two exterior links is impossible because each vertex has only one). Each unordered such pair is counted exactly once: its unique two-link path contains one internal and one exterior edge. Thus there are exactly $3N_m$ such pairs.
+In the link-coordinate representation, $T_{uv}=c_v^\dagger W_{uv}c_u+c_u^\dagger W_{uv}^\dagger c_v$. For the indicated $x,z$, no on-site or electric allocation terms contribute to $[e_x,e_z]$: their supports of that type are disjoint from the other allocation's terms except for matter at a shared midpoint, which occurs only in hoppings. The two-hop commutator is exactly the CAR one-body commutator in each link-coordinate fiber, with the two link multipliers commuting as coordinate operators. Hence
+\begin{equation}
+\boxed{J^E_{xz}=\frac{ia^2}{4\hbar}
+\big(c_x^\dagger W_{xy}^\dagger W_{yz}^\dagger c_z
+-c_z^\dagger W_{yz}W_{xy}c_x\big),\qquad J^N_{xz}=0.}
+\tag{REC.002K.14}
+\end{equation}
+It is invariant under the uniform number-reference shift and has operator norm at most $12|a|^2/\hbar$, by the one-body $pm1$ block and the factor $a^2/4$. There is a physical half-filled product trial state $u_{xz}$ with zero electric characters on all links and one spin occupied on each of 24 flag orbitals at each site: choose the spin at $z$ orthogonal to the product of the spin transports from $x$ to $z$ acting on the spin at $x$. Other sites can use any fixed unit spin. The product is gauge invariant, since at each site the local Klein action permutes the occupied 24 flags with even sign (12 transpositions) and the electric zero character is invariant. In every link-coordinate fiber the transporter product maps each occupied endpoint mode to an orthogonal unoccupied endpoint mode. The 24 forward and 24 reverse one-hop endpoint particle-hole states are orthogonal; their squared norm sum is 48. Averaging the constant norm over link coordinates gives exactly
+\begin{equation}
+\boxed{\|J^E_{xz}u_{xz}\|^2=3a^4/\hbar^2>0.}
+\tag{REC.002K.15}
+\end{equation}
+This is an operator-activity certificate on a valid physical trial state, not the true interacting ground state or a finite-positive-energy window lower bound. The trial state may depend on the selected pair. The current is a microscopic two-link exchange term derived from the original Hamiltonian; it does not prove macroscopic propagation. Since $J^N_{xz}=0$, its actual ground-state window mass would lower-bound the shift-invariant residual if a size-uniform intensive lower bound could be obtained:
+\begin{equation}
+\mathcal R_m(W)\ge N_m^{-1}\sum_{xz\text{ mixed path}}\nu_{J^E_{xz}}(W).
+\tag{REC.002K.16}
+\end{equation}
+This is a concrete target with no number-reference subtraction on the selected pairs.
+\section{Scope}
+New results: positive intensive edge number-current spectral weight, exact reference ambiguity and shift-invariant residual, uniform equivalence of the finite-window and weighted first-moment residual criteria, and explicit nonzero two-link energy-current operators on physical trial states. No ground-state lower bound for the unshifted or residual energy current, physical current area or time normalization, transport coefficient, propagation pole, common causal tensor or identified interaction is claimed. Replay checks the exact mixed-path geometry, identity-spin CAR trial calculation and rational Schur complement examples (not actual interacting spectra). Lean formalizes scoped arithmetic identities and inequalities, not the full operator theorems. Next: directly estimate the ground-state first moment of the unique mixed-path current or the residual (REC.002K.08), preserving all negative results.
+\end{document}

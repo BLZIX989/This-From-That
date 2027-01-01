@@ -1,0 +1,25 @@
+{
+  "lean_version": "4.19.0 (6caaee842e94)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lake_manifest_sha256": "a77b466c9d8cbd7b09b6685f4c02f06fe08d72a2919989ff4a9d0a4097a97af3",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "basis_commit": "c923d5af8b057d69d365c12f1cacb1d08607d705",
+  "predecessor_scoped_ci": {
+    "run_id": 53150663185,
+    "conclusion": "success"
+  },
+  "conclusion": "local success; fresh scoped CI pending",
+  "declarations": 8,
+  "sorryAx": false,
+  "lean_source_sha256": "0124c732fa596749ed4b76a4ac9573dfb0bfdc478c30eeb9191b7f2fba827f7c",
+  "axiom_log_sha256": "4a059dd9b656757b59033c7bcf0bb75395fba71483e8293c654e3cf532a54298",
+  "replay_sha256": "6ced1abd15fc663ccd28490c1087ed1ca40c2a13d4767971b718b3f6282164fa",
+  "results_sha256": "0f730679bf416335a5fef3aa4923008c5d6903485e686f64bd57d6de9dd2134d",
+  "exact_replay": "passed; repeat byte comparison",
+  "scope": "Scoped scalar algebra only; operator proofs analytical; no interacting numerical ground spectrum."
+}

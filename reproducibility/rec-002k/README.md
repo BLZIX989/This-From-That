@@ -1,0 +1,3 @@
+# REC-002K replay
+
+From repository root run `python reproducibility/rec-002k/replay.py | cmp - reproducibility/rec-002k/results.json`. The inherited exact mesh builder checks distinct clusters share at most one exterior link, the one-exterior-neighbor property, and every unique mixed internal/exterior two-link path. Identity-spin three-site fermionic trial checks test all 24 composed projectivities and 69 representative ordered transporter pairs. Rational toy spectral Gram examples verify the shift transformation and Schur residual invariance for several moments and references. These are exact structural/arithmetic checks, not true interacting ground-state spectra.
