@@ -231,3 +231,9 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002K: ground-state energy-current survival and physical source reconstruction](../research/REC/002K/README.md) — edge number-current lower bound, uniform energy-reference shift ambiguity, invariant Schur window criterion, and exact mixed-path energy current trial activity; scoped local Lean verification.
 
 - [TFT–REC–002L: mixed-path energy-current ground-state coercivity](../research/REC/002L/README.md) — exact hopping reconstruction, uniform positive ground-trace mixed-current positive-energy weight, conditional first-moment coercivity and soft-weight alternative; scoped local Lean verification.
+
+- [TFT–REC–002M: inverse-energy susceptibility and spectral softness classification](../research/REC/002M/README.md) — cutoff and fixed-regulator coercivity tests, joint softness classification, exact companion source decomposition and ground-cluster curvature; scoped local Lean verification.
+
+- [TFT–REC–002N: ground-state infrared source control and energetic coercivity](../research/REC/002N/README.md) — exact source-frame spectrum, conditional joint infrared criterion, collective local-source transport obstruction and SM/GR matching audit; scoped local Lean verification.
+
+- [TFT–REC–002O: physical clock, geometric scale and causal reconstruction](../research/REC/002O/README.md) — joint benchmark scale constraints, true ground-state UV escape, strong-Hubbard charge and smooth-response bounds, massless dispersion rejection and physical matching gates; scoped local Lean verification.

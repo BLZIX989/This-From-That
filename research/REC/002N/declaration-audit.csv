@@ -1,0 +1,8 @@
+declaration,scope,axioms,status
+TFT.REC.Infrared.block_polynomial,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Infrared.schur_complement,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Infrared.lower_root_bound,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Infrared.upper_root_bound,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Infrared.active_upper,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Infrared.active_lower,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Infrared.cutoff_margin,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified

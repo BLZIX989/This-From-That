@@ -1,0 +1,514 @@
+{
+  "clock_cases": [
+    {
+      "c_over_A": "1/100",
+      "electric": "1",
+      "hopping": "1",
+      "hubbard": "239923/100",
+      "illustrative_current_total_divided_by_A_squared": "239923/480000",
+      "illustrative_density_energy": "239923/4800",
+      "illustrative_density_mass": "48/239923",
+      "m": 1
+    },
+    {
+      "c_over_A": "1/16",
+      "electric": "1",
+      "hopping": "1",
+      "hubbard": "3065/8",
+      "illustrative_current_total_divided_by_A_squared": "3065/6144",
+      "illustrative_density_energy": "3065/384",
+      "illustrative_density_mass": "24/3065",
+      "m": 1
+    },
+    {
+      "c_over_A": "1/4",
+      "electric": "1",
+      "hopping": "1",
+      "hubbard": "379/4",
+      "illustrative_current_total_divided_by_A_squared": "379/768",
+      "illustrative_density_energy": "379/192",
+      "illustrative_density_mass": "48/379",
+      "m": 1
+    },
+    {
+      "c_over_A": "1",
+      "electric": "1",
+      "hopping": "1",
+      "hubbard": "85/4",
+      "illustrative_current_total_divided_by_A_squared": "85/192",
+      "illustrative_density_energy": "85/192",
+      "illustrative_density_mass": "192/85",
+      "m": 1
+    },
+    {
+      "c_over_A": "2",
+      "electric": "1",
+      "hopping": "1",
+      "hubbard": "29/4",
+      "illustrative_current_total_divided_by_A_squared": "29/96",
+      "illustrative_density_energy": "29/192",
+      "illustrative_density_mass": "384/29",
+      "m": 1
+    },
+    {
+      "c_over_A": "3",
+      "electric": "1",
+      "hopping": "1",
+      "hubbard": "5/4",
+      "illustrative_current_total_divided_by_A_squared": "5/64",
+      "illustrative_density_energy": "5/192",
+      "illustrative_density_mass": "576/5",
+      "m": 1
+    },
+    {
+      "c_over_A": "1",
+      "electric": "1",
+      "hopping": "1",
+      "hubbard": "85/4",
+      "illustrative_current_total_divided_by_A_squared": "85/192",
+      "illustrative_density_energy": "85/192",
+      "illustrative_density_mass": "192/85",
+      "m": 1
+    },
+    {
+      "c_over_A": "1/100",
+      "electric": "1",
+      "hopping": "4",
+      "hubbard": "959917/100",
+      "illustrative_current_total_divided_by_A_squared": "959917/1920000",
+      "illustrative_density_energy": "959917/4800",
+      "illustrative_density_mass": "192/959917",
+      "m": 2
+    },
+    {
+      "c_over_A": "1/16",
+      "electric": "1",
+      "hopping": "4",
+      "hubbard": "6139/4",
+      "illustrative_current_total_divided_by_A_squared": "6139/12288",
+      "illustrative_density_energy": "6139/192",
+      "illustrative_density_mass": "48/6139",
+      "m": 2
+    },
+    {
+      "c_over_A": "1/4",
+      "electric": "1",
+      "hopping": "4",
+      "hubbard": "1525/4",
+      "illustrative_current_total_divided_by_A_squared": "1525/3072",
+      "illustrative_density_energy": "1525/192",
+      "illustrative_density_mass": "192/1525",
+      "m": 2
+    },
+    {
+      "c_over_A": "1",
+      "electric": "1",
+      "hopping": "4",
+      "hubbard": "349/4",
+      "illustrative_current_total_divided_by_A_squared": "349/768",
+      "illustrative_density_energy": "349/192",
+      "illustrative_density_mass": "768/349",
+      "m": 2
+    },
+    {
+      "c_over_A": "2",
+      "electric": "1",
+      "hopping": "4",
+      "hubbard": "125/4",
+      "illustrative_current_total_divided_by_A_squared": "125/384",
+      "illustrative_density_energy": "125/192",
+      "illustrative_density_mass": "1536/125",
+      "m": 2
+    },
+    {
+      "c_over_A": "3",
+      "electric": "1",
+      "hopping": "4",
+      "hubbard": "29/4",
+      "illustrative_current_total_divided_by_A_squared": "29/256",
+      "illustrative_density_energy": "29/192",
+      "illustrative_density_mass": "2304/29",
+      "m": 2
+    },
+    {
+      "c_over_A": "1/2",
+      "electric": "1",
+      "hopping": "4",
+      "hubbard": "749/4",
+      "illustrative_current_total_divided_by_A_squared": "749/1536",
+      "illustrative_density_energy": "749/192",
+      "illustrative_density_mass": "384/749",
+      "m": 2
+    },
+    {
+      "c_over_A": "1/100",
+      "electric": "1",
+      "hopping": "16",
+      "hubbard": "3839893/100",
+      "illustrative_current_total_divided_by_A_squared": "3839893/7680000",
+      "illustrative_density_energy": "3839893/4800",
+      "illustrative_density_mass": "768/3839893",
+      "m": 4
+    },
+    {
+      "c_over_A": "1/16",
+      "electric": "1",
+      "hopping": "16",
+      "hubbard": "24565/4",
+      "illustrative_current_total_divided_by_A_squared": "24565/49152",
+      "illustrative_density_energy": "24565/192",
+      "illustrative_density_mass": "192/24565",
+      "m": 4
+    },
+    {
+      "c_over_A": "1/4",
+      "electric": "1",
+      "hopping": "16",
+      "hubbard": "6109/4",
+      "illustrative_current_total_divided_by_A_squared": "6109/12288",
+      "illustrative_density_energy": "6109/192",
+      "illustrative_density_mass": "768/6109",
+      "m": 4
+    },
+    {
+      "c_over_A": "1",
+      "electric": "1",
+      "hopping": "16",
+      "hubbard": "1405/4",
+      "illustrative_current_total_divided_by_A_squared": "1405/3072",
+      "illustrative_density_energy": "1405/192",
+      "illustrative_density_mass": "3072/1405",
+      "m": 4
+    },
+    {
+      "c_over_A": "2",
+      "electric": "1",
+      "hopping": "16",
+      "hubbard": "509/4",
+      "illustrative_current_total_divided_by_A_squared": "509/1536",
+      "illustrative_density_energy": "509/192",
+      "illustrative_density_mass": "6144/509",
+      "m": 4
+    },
+    {
+      "c_over_A": "3",
+      "electric": "1",
+      "hopping": "16",
+      "hubbard": "125/4",
+      "illustrative_current_total_divided_by_A_squared": "125/1024",
+      "illustrative_density_energy": "125/192",
+      "illustrative_density_mass": "9216/125",
+      "m": 4
+    },
+    {
+      "c_over_A": "1/4",
+      "electric": "1",
+      "hopping": "16",
+      "hubbard": "6109/4",
+      "illustrative_current_total_divided_by_A_squared": "6109/12288",
+      "illustrative_density_energy": "6109/192",
+      "illustrative_density_mass": "768/6109",
+      "m": 4
+    },
+    {
+      "c_over_A": "1/100",
+      "electric": "1",
+      "hopping": "64",
+      "hubbard": "15359797/100",
+      "illustrative_current_total_divided_by_A_squared": "15359797/30720000",
+      "illustrative_density_energy": "15359797/4800",
+      "illustrative_density_mass": "3072/15359797",
+      "m": 8
+    },
+    {
+      "c_over_A": "1/16",
+      "electric": "1",
+      "hopping": "64",
+      "hubbard": "98269/4",
+      "illustrative_current_total_divided_by_A_squared": "98269/196608",
+      "illustrative_density_energy": "98269/192",
+      "illustrative_density_mass": "768/98269",
+      "m": 8
+    },
+    {
+      "c_over_A": "1/4",
+      "electric": "1",
+      "hopping": "64",
+      "hubbard": "24445/4",
+      "illustrative_current_total_divided_by_A_squared": "24445/49152",
+      "illustrative_density_energy": "24445/192",
+      "illustrative_density_mass": "3072/24445",
+      "m": 8
+    },
+    {
+      "c_over_A": "1",
+      "electric": "1",
+      "hopping": "64",
+      "hubbard": "5629/4",
+      "illustrative_current_total_divided_by_A_squared": "5629/12288",
+      "illustrative_density_energy": "5629/192",
+      "illustrative_density_mass": "12288/5629",
+      "m": 8
+    },
+    {
+      "c_over_A": "2",
+      "electric": "1",
+      "hopping": "64",
+      "hubbard": "2045/4",
+      "illustrative_current_total_divided_by_A_squared": "2045/6144",
+      "illustrative_density_energy": "2045/192",
+      "illustrative_density_mass": "24576/2045",
+      "m": 8
+    },
+    {
+      "c_over_A": "3",
+      "electric": "1",
+      "hopping": "64",
+      "hubbard": "509/4",
+      "illustrative_current_total_divided_by_A_squared": "509/4096",
+      "illustrative_density_energy": "509/192",
+      "illustrative_density_mass": "36864/509",
+      "m": 8
+    },
+    {
+      "c_over_A": "1/8",
+      "electric": "1",
+      "hopping": "64",
+      "hubbard": "49085/4",
+      "illustrative_current_total_divided_by_A_squared": "49085/98304",
+      "illustrative_density_energy": "49085/192",
+      "illustrative_density_mass": "1536/49085",
+      "m": 8
+    },
+    {
+      "c_over_A": "1/100",
+      "electric": "1",
+      "hopping": "256",
+      "hubbard": "61439413/100",
+      "illustrative_current_total_divided_by_A_squared": "61439413/122880000",
+      "illustrative_density_energy": "61439413/4800",
+      "illustrative_density_mass": "12288/61439413",
+      "m": 16
+    },
+    {
+      "c_over_A": "1/16",
+      "electric": "1",
+      "hopping": "256",
+      "hubbard": "393085/4",
+      "illustrative_current_total_divided_by_A_squared": "393085/786432",
+      "illustrative_density_energy": "393085/192",
+      "illustrative_density_mass": "3072/393085",
+      "m": 16
+    },
+    {
+      "c_over_A": "1/4",
+      "electric": "1",
+      "hopping": "256",
+      "hubbard": "97789/4",
+      "illustrative_current_total_divided_by_A_squared": "97789/196608",
+      "illustrative_density_energy": "97789/192",
+      "illustrative_density_mass": "12288/97789",
+      "m": 16
+    },
+    {
+      "c_over_A": "1",
+      "electric": "1",
+      "hopping": "256",
+      "hubbard": "22525/4",
+      "illustrative_current_total_divided_by_A_squared": "22525/49152",
+      "illustrative_density_energy": "22525/192",
+      "illustrative_density_mass": "49152/22525",
+      "m": 16
+    },
+    {
+      "c_over_A": "2",
+      "electric": "1",
+      "hopping": "256",
+      "hubbard": "8189/4",
+      "illustrative_current_total_divided_by_A_squared": "8189/24576",
+      "illustrative_density_energy": "8189/192",
+      "illustrative_density_mass": "98304/8189",
+      "m": 16
+    },
+    {
+      "c_over_A": "3",
+      "electric": "1",
+      "hopping": "256",
+      "hubbard": "2045/4",
+      "illustrative_current_total_divided_by_A_squared": "2045/16384",
+      "illustrative_density_energy": "2045/192",
+      "illustrative_density_mass": "147456/2045",
+      "m": 16
+    },
+    {
+      "c_over_A": "1/16",
+      "electric": "1",
+      "hopping": "256",
+      "hubbard": "393085/4",
+      "illustrative_current_total_divided_by_A_squared": "393085/786432",
+      "illustrative_density_energy": "393085/192",
+      "illustrative_density_mass": "3072/393085",
+      "m": 16
+    },
+    {
+      "c_over_A": "1/100",
+      "electric": "1",
+      "hopping": "1024",
+      "hubbard": "245757877/100",
+      "illustrative_current_total_divided_by_A_squared": "245757877/491520000",
+      "illustrative_density_energy": "245757877/4800",
+      "illustrative_density_mass": "49152/245757877",
+      "m": 32
+    },
+    {
+      "c_over_A": "1/16",
+      "electric": "1",
+      "hopping": "1024",
+      "hubbard": "1572349/4",
+      "illustrative_current_total_divided_by_A_squared": "1572349/3145728",
+      "illustrative_density_energy": "1572349/192",
+      "illustrative_density_mass": "12288/1572349",
+      "m": 32
+    },
+    {
+      "c_over_A": "1/4",
+      "electric": "1",
+      "hopping": "1024",
+      "hubbard": "391165/4",
+      "illustrative_current_total_divided_by_A_squared": "391165/786432",
+      "illustrative_density_energy": "391165/192",
+      "illustrative_density_mass": "49152/391165",
+      "m": 32
+    },
+    {
+      "c_over_A": "1",
+      "electric": "1",
+      "hopping": "1024",
+      "hubbard": "90109/4",
+      "illustrative_current_total_divided_by_A_squared": "90109/196608",
+      "illustrative_density_energy": "90109/192",
+      "illustrative_density_mass": "196608/90109",
+      "m": 32
+    },
+    {
+      "c_over_A": "2",
+      "electric": "1",
+      "hopping": "1024",
+      "hubbard": "32765/4",
+      "illustrative_current_total_divided_by_A_squared": "32765/98304",
+      "illustrative_density_energy": "32765/192",
+      "illustrative_density_mass": "393216/32765",
+      "m": 32
+    },
+    {
+      "c_over_A": "3",
+      "electric": "1",
+      "hopping": "1024",
+      "hubbard": "8189/4",
+      "illustrative_current_total_divided_by_A_squared": "8189/65536",
+      "illustrative_density_energy": "8189/192",
+      "illustrative_density_mass": "589824/8189",
+      "m": 32
+    },
+    {
+      "c_over_A": "1/32",
+      "electric": "1",
+      "hopping": "1024",
+      "hubbard": "3145469/4",
+      "illustrative_current_total_divided_by_A_squared": "3145469/6291456",
+      "illustrative_density_energy": "3145469/192",
+      "illustrative_density_mass": "6144/3145469",
+      "m": 32
+    }
+  ],
+  "geometries": {
+    "16-cell/m=1": {
+      "cells": 64,
+      "defect_incidence_checks": 1,
+      "edges": 128
+    },
+    "16-cell/m=2": {
+      "cells": 512,
+      "defect_incidence_checks": 1,
+      "edges": 1024
+    },
+    "16-cell/m=4": {
+      "cells": 4096,
+      "defect_incidence_checks": 1,
+      "edges": 8192
+    },
+    "5-cell/m=1": {
+      "cells": 20,
+      "defect_incidence_checks": 1,
+      "edges": 40
+    },
+    "5-cell/m=2": {
+      "cells": 160,
+      "defect_incidence_checks": 1,
+      "edges": 320
+    },
+    "5-cell/m=3": {
+      "cells": 540,
+      "defect_incidence_checks": 1,
+      "edges": 1080
+    },
+    "5-cell/m=4": {
+      "cells": 1280,
+      "defect_incidence_checks": 1,
+      "edges": 2560
+    },
+    "5-cell/m=8": {
+      "cells": 10240,
+      "defect_incidence_checks": 1,
+      "edges": 20480
+    },
+    "600-cell/m=1": {
+      "cells": 2400,
+      "defect_incidence_checks": 1,
+      "edges": 4800
+    },
+    "600-cell/m=2": {
+      "cells": 19200,
+      "defect_incidence_checks": 1,
+      "edges": 38400
+    }
+  },
+  "homogeneous_scale_checks": [
+    "1/5",
+    "1",
+    "2",
+    "9"
+  ],
+  "occupation": {
+    "endpoint_count_pairs": 105625,
+    "hop_support_checks": 129024,
+    "nonzero_hop_checks": 32256,
+    "site_count_pairs": 325,
+    "spin_scope": "arbitrary matrix-entry support; no matrix amplitudes or full Fock solve"
+  },
+  "periodic": {
+    "corrector_equations": 72,
+    "determinant": "1/93312",
+    "exact_direction_checks": 6,
+    "periodic_cells": 24,
+    "periodic_edges": 48,
+    "quadratic_tensor": [
+      [
+        "1/36",
+        "1/72",
+        "1/72"
+      ],
+      [
+        "1/72",
+        "1/36",
+        "1/72"
+      ],
+      [
+        "1/72",
+        "1/72",
+        "1/36"
+      ]
+    ]
+  },
+  "scope": "Exact occupation support, defect incidence, rational illustrative moment algebra, exact affine corrector replay and homogeneous scaling. No interacting spectrum or physical normalization computed."
+}

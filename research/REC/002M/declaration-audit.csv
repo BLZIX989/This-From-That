@@ -1,0 +1,10 @@
+declaration,scope,axioms,status
+TFT.REC.Susceptibility.cutoff_coercivity,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Susceptibility.joint_soft_half,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Susceptibility.mass_from_overlap,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Susceptibility.regulator_coercivity,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Susceptibility.regulator_upper,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Susceptibility.source_decomposition,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Susceptibility.frame_upper,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Susceptibility.frame_sharp,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Susceptibility.mild_divergence_example,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified

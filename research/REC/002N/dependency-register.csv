@@ -1,0 +1,7 @@
+order,obligation,depends_on,status,evidence
+1,reconcile verified REC-M branch,FM.18; REC-M,unchanged; prior scoped CI success,source-map.csv
+2,source frame Gram and spectral formula,REC.002M.14; REC.002E,analytic and exact replay,REC.002N.01-07
+3,joint quantum-spatial filter criterion,REC.002M.04-06; REC.002N.02,conditional ground-trace coercivity; actual threshold open,REC.002N.08-11
+4,collective local-source propagation bound,REC.002H.13-18; REC.002E,analytic obstruction at fixed scale,REC.002N.12-14
+5,physical reference matching audit,GRSM.B01-B26; SLR-DIM-003,independent reference structures; no gates promoted,physical-matching-audit.md
+6,actual infrared threshold and physical scale law,REC.002N.10; REC.002N.14,open,no physical identification
