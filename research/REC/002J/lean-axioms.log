@@ -1,0 +1,15 @@
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002j/Normalization.lean:19:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002j/Normalization.lean:25:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002j/Normalization.lean:28:18: warning: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002j/Normalization.lean:29:31: warning: unused variable `hh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'TFT.REC.Normalization.current_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Normalization.positive_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Normalization.graph_ball_budget' depends on axioms: [propext]
+'TFT.REC.Normalization.first_moment_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Normalization.derivative_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Normalization.total_current_from_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Normalization.necessary_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
