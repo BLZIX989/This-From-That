@@ -27,3 +27,5 @@ From this directory with NumPy and SciPy:
     python local_gauge.py
 
 The ring run reuses the merged integer ground witnesses and constructs both trials afresh; its floats need not be bit-identical on every BLAS. The tests check exact local algebra, rational envelope and constant-trial identities and the stored optimization diagnostics. Ten Lean declarations were freshly kernel-checked: scalar deficits, finite brackets, one-dimensional normal equations, constant lower witness and paired arithmetic. The operator locality and compactness proofs are analytical, not kernel-verified. No new custom axioms were introduced.
+
+[SLR-615](../slr-615/) proves strict scalar finite-size positivity and lowers the uniform absolute upper bound to 548. The scalar uniform positive floor remains open; the next target uses local ground-state stability rather than energy and sign constraints alone.

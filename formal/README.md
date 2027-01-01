@@ -115,3 +115,7 @@ The historical selection was 26 source versions; the current manifest selects 35
 ## TFT-SLR-614
 
 [LocalWitness.lean](lean-4.19/slr-614/LocalWitness.lean) adds ten [checked scalar and finite-spectral declarations](logs/slr614.log), with no custom axioms or admissions. Local operator counting and compactness/minimax are analytical in the [proof manuscript](../reproducibility/slr-614/proofs.pdf); no microscopic all-size contrast is asserted.
+
+## TFT-SLR-615
+
+[ScalarFloor.lean](lean-4.19/slr-615/ScalarFloor.lean) adds ten [checked scalar and finite-sum components](logs/slr615.log). The gauge/Marshall construction and compactness argument are analytical; the exact patch and interval results have integer rational replay. No uniform positive scalar lower bound has been formalized or proved.

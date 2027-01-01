@@ -111,13 +111,28 @@ for suffix,title,eq,status,note,links in [
                 "reproducibility/slr-614/proofs.tex","new derivation"]
     if links: LINKS[k]=links
 
-ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"] + ["613"] + ["613"+x for x in "ABCDEFGH"] + ["614"] + ["614"+x for x in "ABCDEF"]
+for suffix,title,eq,status,note,links in [
+    ("","Uniform scalar first-moment normalization",r"\liminf_N M_{1,s,N}>0","Open microscopic target","Finite positivity proven; uniform floor not established.",""),
+    ("A","Exact local scalar sum rule and norm ceiling",r"M_{1,s,N}=\langle C\rangle_N,\quad0\le M_{1,s,N}\le548","Proven analytical with exact matrix certificate","11 nested-commutator terms on four sites, fixed exchange units.","patch_row_arithmetic"),
+    ("B","Finite scalar positivity from Marshall witness",r"Dg_N\ge\gamma_N g_N,\quad M_{1,s,N}\ge\Delta_N\gamma_N^2|\langle g_N,\Omega_N\rangle|^2/N>0","Proven finite analytical","Even N>=8 and N=4. No uniform gap or overlap floor.","positive_componentwise_overlap dimer_pattern_floor finite_gap_floor"),
+    ("C","Translation-consistent local relaxation obstruction",r"\langle C\rangle=0,\quad\langle\bar X\rangle=-89291179314419940763/10104800350669040251","Exact rational relaxation counterexample","Marshall-positive cyclic spin marginal; no singlet, stability or infinite consistency assertion.","patch_counterexample translation_relaxation_energy"),
+    ("D","Exact four-site scalar first moment intervals",r"48.223386726\le M_{1,s,4}(9)\le48.223388121,\quad43.449020902\le M_{1,s,4}(64)\le43.449031325","Exact rational finite intervals","Includes ground vector uncertainty; no asymptotic claim.","ground_transfer finite_intervals_positive"),
+    ("E","Local cross witness for scalar floor",r"|c_{s,b,N}|^2\le M_{1,b,N}M_{1,s,N}\le A_bM_{1,s,N}","Proven conditional criterion","A uniform nonzero cross expectation closes the scalar floor. Zero moment forces all fixed cross expectations to vanish.","cross_floor absolute_cross_floor"),
+    ("F","Local ground-state stability hierarchy",r"G_{ij}=\langle B_i^\dagger[H,B_j]\rangle\succeq0,\quad\beta_r=\min_{\Gamma_r}\operatorname{Tr}(\Gamma_r C)","Analytical hierarchy; positive level open","A finite positive level suffices; compactness equivalent to no zero state in the hierarchy.",""),
+]:
+    k="615"+suffix
+    entries[k]=["TFT-SLR-"+k,"Scalar normalization",title,eq,status,note,
+                "reproducibility/slr-615/proofs.tex","new derivation"]
+    if links: LINKS[k]=links
+
+ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"] + ["613"] + ["613"+x for x in "ABCDEFGH"] + ["614"] + ["614"+x for x in "ABCDEF"] + ["615"] + ["615"+x for x in "ABCDEF"]
 assert set(LINKS) <= entries.keys() <= set(ids)
 lean = (ROOT/"formal/lean-4.19/slr/SLR.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr/Microscopic.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr/Paired.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr-613/PairedResponse.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr-614/LocalWitness.lean").read_text()
+lean += "\n" + (ROOT/"formal/lean-4.19/slr-615/ScalarFloor.lean").read_text()
 names = set(re.findall(r"^theorem (\w+)", lean, re.M))
 assert all(set(v.split()) <= names for v in LINKS.values())
 with (HERE/"registry.csv").open("w", newline="", encoding="utf8") as stream:
