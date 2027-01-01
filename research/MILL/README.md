@@ -3,6 +3,8 @@ This branch preserves the main-branch research, uses the six supplied documents 
 
 - [First canonical derivation](../LSR-MILL/Canonical_Derivation.md)
 - [Execution hierarchy](Execution_Plan.md)
+- [71-investigation execution register](Execution_Register.csv)
+- [Construction-specific acceptance criteria](Derivation_Acceptance_Matrix.md)
 - [Full source archive and index](sources/README.md)
 - [Problem matrix](Master_Matrix.csv)
 - [Certificate replay](../../formal/lean-4.19/millennium/README.md)
