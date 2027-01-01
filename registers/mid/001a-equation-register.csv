@@ -5,17 +5,17 @@ MID.001A.03,mu_ij(W)=Tr(rho X_i P_K(W) X_j); G=Re mu,MID.001A.01–02,ground-sup
 MID.001A.04,F=int E dG=Σ w_e b_e b_e^T; w_e=-a<T_e>/2,FM.18; MID.001A.03,actual ground support,analytic
 MID.001A.05,0<=F<=32|a|I; Tr F=-a<T>,MID.001A.04,degree four and block norm eight,analytic
 MID.001A.06,E0<=-Nc; c=(sqrt(D²+192a²)-D)/4; -a<T>>=Nc,REC.002G.03–07,"fixed U,kappa>0 and a!=0",prior theorem reused
-MID.001A.07,Tr P_lambda F P_lambda=d_lambda(-a<T>)/6; average>=c/6,MID.001A.02; MID.001A.04–06,any actual ground-supported state,analytic; scalar Lean pending
+MID.001A.07,Tr P_lambda F P_lambda=d_lambda(-a<T>)/6; average>=c/6,MID.001A.02; MID.001A.04–06,any actual ground-supported state,analytic; scoped scalar Lean archived
 MID.001A.08,M0<=96; M1>=c0; M2<=6144a²,MID.001A.07,cell-local orthonormal isotypic bases,analytic
-MID.001A.09,"delta=c0/(4M0); R=4M2/c0; W=[delta,R]",MID.001A.08,fixed couplings,analytic; scalar Lean pending
+MID.001A.09,"delta=c0/(4M0); R=4M2/c0; W=[delta,R]",MID.001A.08,fixed couplings,analytic; scoped scalar Lean archived
 MID.001A.10,Tr P F(W) P>=Nd c0/2; average G(W)>=c0/(2R),MID.001A.08–09,positive spectral window,analytic
-MID.001A.11,rank above c0/(4R)>=Nd c/(768|a|),MID.001A.05; MID.001A.10,"compressed source Gram, not particle count",analytic; scalar Lean pending
+MID.001A.11,rank above c0/(4R)>=Nd c/(768|a|),MID.001A.05; MID.001A.10,"compressed source Gram, not particle count",analytic; scoped scalar Lean archived
 MID.001A.12,"H(theta,phi)=H_U+H_E+aΣ(e^{i theta}B+h.c.)+Σ phi n",FM.18; MID.001A.01,"external probes, zero-source canonical model",analytic
 MID.001A.13,"H(theta+D chi,phi)=U_chi H(theta,phi) U_chi^dagger",MID.001A.12,external source change of frame,analytic; finite replay
 MID.001A.14,V=i a(B-B†); C=-aT; dot n=-D^T V/hbar,MID.001A.12–13,exact zero-source continuity,analytic
 MID.001A.15,D^T grad_theta F_beta=0; K_theta_theta D=K_phi_theta D=0,MID.001A.13,finite beta on physical number sector,analytic
 MID.001A.16,"K_theta_theta=diag<C>-beta Cov_KM(V,V)",MID.001A.15,finite beta Duhamel Hessian,analytic
 MID.001A.17,"(L-I)(L-3I)(L-5I)Pstd=0; traces 16,48,192",REC.002E; REC.002F; MID.001A.02,terminal 24-vertex internal lift; identity spin,exact replay
-MID.001A.18,det(zI-L)=z(z-1)^6(z-2)^3(z-3)^4(z-4)^3(z-5)^6(z-6),MID.001A.17,internal cluster only,exact replay; scalar Lean pending
+MID.001A.18,det(zI-L)=z(z-1)^6(z-2)^3(z-3)^4(z-4)^3(z-5)^6(z-6),MID.001A.17,internal cluster only,exact replay; scoped scalar Lean archived
 MID.001A.19,L_m|sgn>=2I; L_m|std>=I,MID.001A.17–18,identity-spin neutral one-fermion; exterior edges PSD,analytic
 MID.001A.20,P_{A_m L_m}(W)P_relative=0 eventually,MID.001A.19; REC.002S,A_m h_m²→D0>0; bounded W; comparator only,analytic

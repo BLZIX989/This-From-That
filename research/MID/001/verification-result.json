@@ -5,11 +5,14 @@
   "equations_registered": 20,
   "finite_exact_replay": "passed locally",
   "lean_declarations_staged": 10,
-  "lean_kernel_status": "initial remote failure in rank_constant; tactic completion repaired, rerun pending",
+  "lean_kernel_status": "10 declarations compiled and audited without sorryAx after repair",
   "all_size_proofs": "analytical; not fully mechanized",
   "ground_state_diagonalization": false,
   "compiled_pdf": false,
   "physical_identification": false,
   "initial_scoped_run": 53195993959,
-  "initial_aggregate_run": 53195993645
+  "initial_aggregate_run": 53195993645,
+  "successful_scoped_pull_request_run": 53198160328,
+  "successful_scoped_push_run": 53198155993,
+  "verified_source_commit": "f7c9284682738db88f3e73aabdf2cd19812dcf93"
 }

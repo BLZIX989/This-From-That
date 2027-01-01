@@ -15,3 +15,5 @@ Physical identification, dimension selection, actual collective separated respon
 The finite matrix and algebra replay passed locally. The all-size arguments are analytical. Scoped Lean algebra is staged for remote compilation; no local Lean execution or compiled PDF is asserted.
 
 Initial remote scoped run [53195993959](https://github.com/BLZIX989/This-From-That/actions/runs/53195993959) compiled nine declarations but left a scalar side goal in rank_constant; aggregate Lean failed on the same source. The tactic completion is repaired here; fresh verification is pending. No full theorem or initial kernel pass is asserted.
+
+Repaired source commit `f7c9284682738db88f3e73aabdf2cd19812dcf93` passed scoped [pull-request run 53198160328](https://github.com/BLZIX989/This-From-That/actions/runs/53198160328) and push run 53198155993. All ten scalar declarations were kernel-reported without sorryAx; see lean-axioms.log. The full analytical theorems remain unmechanized.
