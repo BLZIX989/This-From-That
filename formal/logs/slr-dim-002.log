@@ -1,0 +1,7 @@
+'TFT.SLRDIM001.product_heat_log_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLRDIM001.dimer_floor_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLRDIM001.vector_floor_from_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLRDIM001.vector_ceiling_from_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLRDIM001.three_dimensional_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLRDIM001.radius_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLRDIM001.radius_sixty_four' depends on axioms: [propext, Classical.choice, Quot.sound]

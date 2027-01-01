@@ -124,8 +124,20 @@ for suffix,title,eq,status,note,links in [
     entries[k]=["TFT-SLR-"+k,"Scalar normalization",title,eq,status,note,
                 "reproducibility/slr-615/proofs.tex","new derivation"]
     if links: LINKS[k]=links
+for suffix,title,eq,status,note,links in [
+    ("","Dimensional extension",r"C_N\mapsto C_N^{\square d}","Explicit model-family extension","Dimension is chosen, not emergent. SLR-616 remains independent.",""),
+    ("A","Product Laplacian and diffusion",r"\lambda_h(\mathbf k)=4h^{-2}\sum_i\sin^2(hk_i/2),\quad d_s^{(d)}=d\,d_s^{(1)}","Exact analytical identity","Spatial spectral dimension tends to d in a continuum diffusion window; finite volume IR tends to zero.","product_heat_log_derivative"),
+    ("B","Higher-dimensional four-flag exchange",r"H=\sum_{e}(X_e+\rho(1-P_e)),\quad \chi(x)=(-1)^{\sum_i x_i}","Explicit microscopic extension","Fixed exchange units, even torus; directional scalar bond. Not the original electronic refinement.",""),
+    ("C","Uniform vector first moment in three dimensions",r"164364/10201\le M_{1,v}\le64/3","Proven analytical","Marshall symmetry, site dimer trial, local exchange ceiling.","dimer_floor_three vector_floor_from_energy vector_ceiling_from_energy"),
+    ("D","Connected moment envelope in d spatial dimensions",r"M_m\le16b^2\ell(\ell+m)(16+\rho)^{m-1}\prod_{r=0}^{m-1}[(2d-1)(\ell+r)+1]","Proven analytical","Odd m, connected bare probe, fixed exchange units; 3D M3v and scalar M1 ceilings, loose vector survival radii.","three_dimensional_counts radius_nine radius_sixty_four"),
+    ("E","Lorentzian reference versus microscopic emergence",r"I\ddot\phi+C L_h\phi=0,\quad\omega^2=(C/I)\lambda_h","Conditional reference dispersion","Speed supplied, not derived; common microscopic cone and physical refinement open.",""),
+]:
+    k="DIM-002"+suffix
+    entries[k]=["TFT-SLR-"+k,"Dimensional extension",title,eq,status,note,
+                "reproducibility/slr-dim-002/README.md","new derivation"]
+    if links: LINKS[k]=links
 
-ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"] + ["613"] + ["613"+x for x in "ABCDEFGH"] + ["614"] + ["614"+x for x in "ABCDEF"] + ["615"] + ["615"+x for x in "ABCDEF"]
+ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"] + ["613"] + ["613"+x for x in "ABCDEFGH"] + ["614"] + ["614"+x for x in "ABCDEF"] + ["615"] + ["615"+x for x in "ABCDEF"] + ["DIM-002"] + ["DIM-002"+x for x in "ABCDE"]
 assert set(LINKS) <= entries.keys() <= set(ids)
 lean = (ROOT/"formal/lean-4.19/slr/SLR.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr/Microscopic.lean").read_text()
@@ -133,6 +145,7 @@ lean += "\n" + (ROOT/"formal/lean-4.19/slr/Paired.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr-613/PairedResponse.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr-614/LocalWitness.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr-615/ScalarFloor.lean").read_text()
+lean += "\n" + (ROOT/"formal/lean-4.19/slr-dim-002/Dimensional.lean").read_text()
 names = set(re.findall(r"^theorem (\w+)", lean, re.M))
 assert all(set(v.split()) <= names for v in LINKS.values())
 with (HERE/"registry.csv").open("w", newline="", encoding="utf8") as stream:

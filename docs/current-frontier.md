@@ -23,3 +23,5 @@ The subsequently merged numbered SLR register and paired-probe comparison are al
 [SLR-614](../reproducibility/slr-614/) gives fixed-exchange-unit uniform absolute odd-moment ceilings and a conditional uniform polynomial completeness theorem. The next obligation is uniform scalar M1 positivity and finite-patch ground-state witness inequalities for the unchanged shared Hamiltonian; all-size paired separation is open.
 
 [SLR-615](../reproducibility/slr-615/) proves finite scalar positivity for even N>=8 and a uniform absolute scalar ceiling 548 with exact finite N=4 intervals. Rational local relaxation states satisfy energy/sign and finite spin translation constraints with zero scalar moment. Next: exclude a zero scalar moment via microscopic local ground-state stability or a nonvanishing local cross witness; paired separation remains open.
+
+[SLR-DIM-002](../reproducibility/slr-dim-002/) extends the four-flag model to even Cartesian tori, derives a fixed-exchange 3D vector floor; the scalar floor, paired separation, dimensional selection and physical shared-cone reconstruction remain open. SLR-616 is retained.

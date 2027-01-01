@@ -203,3 +203,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 [SLR-614](../reproducibility/slr-614/) develops size-uniform local Krylov witnesses, ten Lean components and a numerical degree reduction without asserting the limiting paired margin.
 
 [SLR-615](../reproducibility/slr-615/) advances scalar normalization through the local exact sum rule, Marshall positivity, rational relaxation counterexamples and the conditional stability hierarchy.
+
+[SLR-DIM-002](../reproducibility/slr-dim-002/) supplements DIM-001 with fixed-exchange microscopic moment bounds and a continuum heat-trace crosscheck.
