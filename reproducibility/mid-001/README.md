@@ -1,0 +1,2 @@
+# MID–001A exact replay
+Run `python reproducibility/mid-001/replay.py | cmp - reproducibility/mid-001/results.json` from the repository root. Only the Python standard library is required. This constructs the internal six-coset lift from permutations, checks right invariance, scaled isotypic projectors, incidence traces, annihilating polynomials, exact moments and multiplicities, plus finite phase and spin covariance. It does not compute an interacting ground state, a continuum limit, or a fitted physical spectrum. The rational moment-window example checks algebra only.

@@ -1,0 +1,8 @@
+order,obligation,depends_on,status,evidence
+1,reconcile REC-R draft head,FM.14-19; REC-R,prior scoped CI success; stacked on unmerged R; original unchanged,source-map.csv
+2,actual spatial Gram and extensive UV rank,REC.002R.23-24; REC.002J.09,analytical within wedge; exact geometry replay,REC.002S.01-08
+3,full-frame and projection scale compatibility,REC.002S.01-08; REC.002N.12,analytical conditional no-go for stated source families,REC.002S.09-15
+4,smooth normalized conserved-density bounds,REC.002I.03; REC.002J.08; REC.002Q.04,analytic obstruction at bounded microscopic velocity coefficient,REC.002S.16-17
+5,scalar periodic reference band and strong evolution convergence,REC.002F.13-16; REC.002O.03,analytic under candidate scale; exact periodic replay,REC.002S.18-26
+6,scalar separated amplitude transfer and no finite cone,REC.002S.24-26,proved for affine scalar comparator only,REC.002S.27-28
+7,physical matching,SLR-DIM-003; independent SM/GR,open; no interacting separated response or clock derivation,physical-matching-gates.md

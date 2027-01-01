@@ -1,0 +1,22 @@
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002s/SpatialScale.lean:9:5: warning: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002s/SpatialScale.lean:30:27: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002s/SpatialScale.lean:60:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002s/SpatialScale.lean:60:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'TFT.REC.SpatialScale.window_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.extensive_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.rank_removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.trace_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.uniform_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.soft_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.normalized_mass_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.affine_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.affine_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.phase_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.cell_radius_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.gap_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SpatialScale.weak_wedge_band_constants' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+order,obligation,depends_on,status,evidence
+1,Reconcile exact REC-S head and original FM,FM.14-19; REC-S; REC-P,stack on actual open head; predecessor scoped CI success,source-map.csv
+2,Energy filters and continuity transfer,REC-P; REC-S; REC.002T.01-07,analytical exact transfer; contact and physical normalization open,REC.002T.01-07
+3,High-scale band suppression and window equivalence,REC.002S.05-06; REC.002T.06-07,actual interacting conditional wedge; fixed-window positivity open,REC.002T.08-13
+4,Analytic-strip causal obstruction,REC.002T.01-02; REC.002T.14-15,analytical conditional no-go; not full mechanization,REC.002T.16
+5,Time-filtered locality and necessary scale,REC.002N.12; REC.002S.14; REC.002T.17,analytical within explicit support/polynomial hypotheses,REC.002T.18-20
+6,Abstract delayed positive spectral comparison,REC.002T.14-16,analytical mathematical comparator only,REC.002T.21-22
+7,"Physical source identification, clock and causal geometry",REC-R arbitrary ratios; REC-N; REC-Q; SLR-DIM-003,open; no actual selected fixed-window or separated interacting response,physical-matching-gates.md

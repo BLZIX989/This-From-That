@@ -1,0 +1,10 @@
+result,depends_on,scope
+MID.001C.01–03,CAL.524; FM.16; REC.002E.05; MID.001B.01,ambient reflection and orientation parity
+MID.001C.04–06,MID.001B.11–15; MID.001C.02–03,connected oriented terminal meshes with independent centers
+MID.001C.07–09,MID.001C.04–06,finite coercivity conditional on incompatible seam and positive cluster floor
+MID.001C.10,REC.002E; MID.001C.04–06,closed 16-cell m=1 and m=2 radial-affine CAL extension
+MID.001C.11–13,MID.001C.03; MID.001C.06; MID.001B.06,global local-unitary criterion and Kramers algebra
+MID.001C.14–16,REC.002F; MID.001C.11–13,certified actual neutral one-fermion finite relative spectrum
+MID.001C.17–18,MID.001A.02; MID.001C.16,local density preparation weights in true selected finite block
+MID.001C.19–21,REC.002G; REC.002N; MID.001C.14,actual neutral-block ground modulation and conditional survival
+physical matching,REC.002N; REC.002Q; REC.002R; REC.002T; MID.001A; MID.001B; MID.001C,open

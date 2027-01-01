@@ -1,0 +1,7 @@
+result,depends_on,scope
+MID.001A.01–03,FM.05–19; REC.002E; REC.002F,exact source symmetry and spectral representation
+MID.001A.04–08,FM.18; REC.002G.03–07,all fixed couplings in half-filled ground-supported states
+MID.001A.09–11,MID.001A.04–08,positive window and rank via spectral positivity
+MID.001A.12–16,FM.16–18; MID.001A.01; MID.001A.04,external gauge covariance and finite-temperature Ward identities
+MID.001A.17–20,REC.002E; REC.002F; REC.002S,identity-spin one-fermion comparator
+physical matching,REC.002N; REC.002Q; REC.002R; REC.002T; REV; MID.001A,open
