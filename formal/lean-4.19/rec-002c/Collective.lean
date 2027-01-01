@@ -30,16 +30,16 @@ def oldCells : List ℕ := [85,149,101,165,89,153,105,169,86,150,102,166,90,154,
 def newCells : List ℕ := [113,177,116,180,89,153,105,169,86,150,102,166,90,154,106,170]
 abbrev Edge := ℕ × ℕ
 def e (u v : ℕ) : Edge := (min u v, max u v)
-def universe : List Edge := (List.range 16).flatMap (fun u =>
+def edgeUniverse : List Edge := (List.range 16).flatMap (fun u =>
   ((List.range 16).filter (fun v => decide (u < v))).map (fun v => (u,v)))
-def dual (ts : List ℕ) : List Edge := universe.filter (fun p =>
+def dual (ts : List ℕ) : List Edge := edgeUniverse.filter (fun p =>
   (bits ((ts[p.1]!) &&& (ts[p.2]!))).length == 3)
 def admissible (E : List Edge) (a b c d : ℕ) : Bool :=
   ([a,b,c,d].eraseDups.length == 4) &&
   E.contains (e a b) && E.contains (e b c) && E.contains (e c d) &&
   !(E.contains (e a c)) && !(E.contains (e b d))
 def sw (E : List Edge) (a b c d : ℕ) : List Edge :=
-  universe.filter (fun p =>
+  edgeUniverse.filter (fun p =>
     ((E.contains p) && !(p == e a b) && !(p == e c d)) ||
     p == e a c || p == e b d)
 
