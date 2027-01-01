@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "source_commit": "2d4d36445582223e6361e195896f425d8fcb77af",
+  "run_id": 53106863636,
+  "job_id": 164451951089,
+  "job_url": "https://github.com/BLZIX989/This-From-That/actions/runs/53106863636/job/164451951089",
+  "job_conclusion": "success",
+  "lean_version": [
+    "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+    "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)"
+  ],
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "completion": "Verified 64 independent source versions and their explicit axiom reports.",
+  "checked_files": [
+    "Checking millennium/BSD.lean",
+    "Checking millennium/Complexity.lean",
+    "Checking millennium/Hodge.lean",
+    "Checking millennium/LSR.lean",
+    "Checking millennium/NavierStokes.lean",
+    "Checking millennium/Poincare.lean",
+    "Checking millennium/Riemann.lean",
+    "Checking millennium/YangMills.lean"
+  ],
+  "verified_declarations": [
+    {
+      "name": "TFT.Millennium.BSD.local_trace_reconstruction",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "source_sha256": "7ff56e73e8028a212169415f1446f774fa1bb6b42b63e40ca9a5652d348f55c4"
+    },
+    {
+      "name": "TFT.Millennium.BSD.local_euler_factor",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "source_sha256": "7ff56e73e8028a212169415f1446f774fa1bb6b42b63e40ca9a5652d348f55c4"
+    },
+    {
+      "name": "TFT.Millennium.Complexity.violation_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "d0141c41aac1c2f51d4f9662b1621155b88552b9cb6fd69615985ce881814a80"
+    },
+    {
+      "name": "TFT.Millennium.Complexity.distinct_partition_weights",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "d0141c41aac1c2f51d4f9662b1621155b88552b9cb6fd69615985ce881814a80"
+    },
+    {
+      "name": "TFT.Millennium.Hodge.boundary_squared",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "source_sha256": "be8c7209fd7059afc7b796b446da5afc0faa91dc93dad4cffb0f3fc0cbe3a9ff"
+    },
+    {
+      "name": "TFT.Millennium.Hodge.hodge_energy",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "be8c7209fd7059afc7b796b446da5afc0faa91dc93dad4cffb0f3fc0cbe3a9ff"
+    },
+    {
+      "name": "TFT.Millennium.LSR.two_term_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "93303818dc3389540a22296514b26eeead02c1eaf65735226ee26f9ecd4c7f35"
+    },
+    {
+      "name": "TFT.Millennium.LSR.three_term_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "93303818dc3389540a22296514b26eeead02c1eaf65735226ee26f9ecd4c7f35"
+    },
+    {
+      "name": "TFT.Millennium.LSR.uniform_transfer",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "93303818dc3389540a22296514b26eeead02c1eaf65735226ee26f9ecd4c7f35"
+    },
+    {
+      "name": "TFT.Millennium.LSR.sector_scalar_counterexample",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "93303818dc3389540a22296514b26eeead02c1eaf65735226ee26f9ecd4c7f35"
+    },
+    {
+      "name": "TFT.Millennium.NavierStokes.transfer_cancellation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "7540a69623b111083cc3b67ccac0b8f1f2aeed9a61726a8ea04f4356f74c0850"
+    },
+    {
+      "name": "TFT.Millennium.NavierStokes.dissipative_balance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "7540a69623b111083cc3b67ccac0b8f1f2aeed9a61726a8ea04f4356f74c0850"
+    },
+    {
+      "name": "TFT.Millennium.Poincare.round_scale_invariant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "d96d967b24d3f010edb6047548f0dea5ad6d003d648ad05b3db47a610c3454e0"
+    },
+    {
+      "name": "TFT.Millennium.Poincare.extinction_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "d96d967b24d3f010edb6047548f0dea5ad6d003d648ad05b3db47a610c3454e0"
+    },
+    {
+      "name": "TFT.Millennium.Riemann.hankel_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "b2b4e44c6ba271d879ac1cf5f6a2c9e41284e15c3fed648234bc7684b3ab17e1"
+    },
+    {
+      "name": "TFT.Millennium.Riemann.hankel_nonnegative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "b2b4e44c6ba271d879ac1cf5f6a2c9e41284e15c3fed648234bc7684b3ab17e1"
+    },
+    {
+      "name": "TFT.Millennium.Riemann.critical_line_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "b2b4e44c6ba271d879ac1cf5f6a2c9e41284e15c3fed648234bc7684b3ab17e1"
+    },
+    {
+      "name": "TFT.Millennium.YangMills.schur_completion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "5e3aa859c570c7e894ac4b5780ff633009e9c8ab23bcb0ec5beb6cbce5d38ca1"
+    },
+    {
+      "name": "TFT.Millennium.YangMills.schur_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source_sha256": "5e3aa859c570c7e894ac4b5780ff633009e9c8ab23bcb0ec5beb6cbce5d38ca1"
+    }
+  ],
+  "full_decoded_job_log_sha256": "afaac6ca2368984e110f3f93be7348a77f131f126db0a3ea88a08cc6558714da",
+  "input_manifest_sha256": "4c6c73aa1762c6fbff2a9eac4414bec6d1b880eca76f0a4dea8ac902191a062c",
+  "exact_replay_sha256": {
+    "reproducibility/MILL/replay.py": "2d6863d805c442b84fdb76c405403978b0ff4943cf93d26954ae8c1618603777",
+    "reproducibility/MILL/results.json": "2dfa269965dd8857e48df73aa7ee0d63aec0925a495fccdcddd3feb58e4f90d5"
+  },
+  "archived_log_sha256": {
+    "fresh-ci-excerpt.log": "7f5bcaeb95ad14792f827a13727c4015cd01b4ce6a57bbe43c411496eda316a7",
+    "lean-millennium-axioms.log": "886e2f31f5405a40b1e263a781e0d74d08d2a7e2e7cbfa2cde88c37a0c27fda5"
+  },
+  "scope": "All nineteen scoped Lean statements only; no unresolved Millennium theorem, no microscopic refinement or continuum construction."
+}

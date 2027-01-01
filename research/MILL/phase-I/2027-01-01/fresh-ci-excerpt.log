@@ -1,0 +1,33 @@
+2027-01-01T07:27:52.7160664Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T07:28:46.8593812Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T07:34:03.3763074Z Checking millennium/BSD.lean
+2027-01-01T07:34:06.1887118Z 'TFT.Millennium.BSD.local_trace_reconstruction' depends on axioms: [propext, Quot.sound]
+2027-01-01T07:34:06.1887629Z 'TFT.Millennium.BSD.local_euler_factor' depends on axioms: [propext, Quot.sound]
+2027-01-01T07:34:06.1887999Z Checking millennium/Complexity.lean
+2027-01-01T07:34:08.9857761Z millennium/Complexity.lean:7:59: warning: unused variable `hy`
+2027-01-01T07:34:08.9858820Z 'TFT.Millennium.Complexity.violation_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:08.9859795Z 'TFT.Millennium.Complexity.distinct_partition_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:08.9860206Z Checking millennium/Hodge.lean
+2027-01-01T07:34:11.8434769Z 'TFT.Millennium.Hodge.boundary_squared' depends on axioms: [propext, Quot.sound]
+2027-01-01T07:34:11.8435419Z 'TFT.Millennium.Hodge.hodge_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:11.8435847Z Checking millennium/LSR.lean
+2027-01-01T07:34:15.4212516Z millennium/LSR.lean:12:53: warning: unused variable `hC`
+2027-01-01T07:34:15.4213319Z 'TFT.Millennium.LSR.two_term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:15.4213838Z 'TFT.Millennium.LSR.three_term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:15.4214432Z 'TFT.Millennium.LSR.uniform_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:15.4214804Z 'TFT.Millennium.LSR.sector_scalar_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:15.4215098Z Checking millennium/NavierStokes.lean
+2027-01-01T07:34:18.4642308Z 'TFT.Millennium.NavierStokes.transfer_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:18.4643055Z 'TFT.Millennium.NavierStokes.dissipative_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:18.4643540Z Checking millennium/Poincare.lean
+2027-01-01T07:34:21.5475826Z millennium/Poincare.lean:9:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+2027-01-01T07:34:21.5476855Z 'TFT.Millennium.Poincare.round_scale_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:21.5477529Z 'TFT.Millennium.Poincare.extinction_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:21.5477987Z Checking millennium/Riemann.lean
+2027-01-01T07:34:24.6623573Z 'TFT.Millennium.Riemann.hankel_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:24.6624059Z 'TFT.Millennium.Riemann.hankel_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:24.6624451Z 'TFT.Millennium.Riemann.critical_line_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:24.6625542Z Checking millennium/YangMills.lean
+2027-01-01T07:34:27.6403644Z 'TFT.Millennium.YangMills.schur_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:27.6404356Z 'TFT.Millennium.YangMills.schur_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T07:34:27.6405240Z Verified 64 independent source versions and their explicit axiom reports.

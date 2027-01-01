@@ -13,3 +13,9 @@ The declaration audit identifies all nineteen actual statements and the eighteen
 - Older source snapshots are retained by Git commit; this input snapshot is content-addressed, not a claim of fresh success.
 
 Phase II starts with the original central-edge switch and quaternion transporters, full gauge projector, and an explicit refinement map or obstruction. No graph coercivity, uniform scalar floor, paired response, causal cone, continuum QFT, or unresolved Millennium theorem is certified by the current eight files.
+
+## Verified result
+
+Fresh source commit: `2d4d36445582223e6361e195896f425d8fcb77af`. GitHub Actions run 53106863636, job 164451951089: success. Verified 64 independent source versions and their explicit axiom reports. All eight Millennium source files and nineteen explicit axiom reports were checked. The actual per-declaration dependencies are in verification-result.json and lean-millennium-axioms.log; the timestamped compiler excerpt is in fresh-ci-excerpt.log. The old failure excerpt and candidate input manifest remain unchanged. The historical input hashes include the pre-promotion ledgers at the verified source commit; the current ledgers are refreshed only to link the archived reports. The source bytes, toolchain and dependency lock files are unchanged by promotion.
+
+From the repository root, run `python research/MILL/phase-I/2027-01-01/verify_evidence.py` to check source signatures, recorded hashes and report names. The actual proof replay still requires the pinned Lean environment. The finite Python replay was also reproduced byte-for-byte. The 47 newer companion sources and one unverified draft are outside this replay; no theorem closure or new physical identification is claimed.
