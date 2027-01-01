@@ -1,0 +1,3 @@
+# MID–001B exact replay
+
+Run `python reproducibility/mid-001b/replay.py | cmp - reproducibility/mid-001b/results.json` from the repository root. Standard library only. Exact rational inverse-stereographic centers realize equilateral, non-equilateral, collinear and antipodal-root-pair diagnostics. The replay checks all oriented triangle products with exact squared norms, flag involutions, root-axis and chord formulas, normal anticommutation and real adjoint intertwiner nullities using Fraction elimination. The rational comparison of the sharper floor is checked. These are small diagnostic geometric examples; no full refined mesh, original regular finite spectrum or interacting ground state is computed here.

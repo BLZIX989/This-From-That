@@ -1,0 +1,54 @@
+{
+  "certificate": "MID.001A exact finite algebra",
+  "cluster_edges": 36,
+  "cluster_vertices": 24,
+  "eigenvalues": {
+    "sign": {
+      "2": 3,
+      "6": 1
+    },
+    "standard": {
+      "1": 6,
+      "3": 4,
+      "5": 6
+    },
+    "trivial": {
+      "0": 1,
+      "4": 3
+    }
+  },
+  "incidence_fraction_checks": 108,
+  "phase_covariance_checks": 144,
+  "polynomial_certificate": true,
+  "projector_first_second_moments": [
+    [
+      4,
+      12,
+      48
+    ],
+    [
+      4,
+      12,
+      48
+    ],
+    [
+      16,
+      48,
+      192
+    ]
+  ],
+  "projector_ranks": [
+    4,
+    4,
+    16
+  ],
+  "quotient_product_checks": 576,
+  "rational_window_example": {
+    "R": "442368",
+    "delta": "1/6912",
+    "rank_fraction": "1/2304"
+  },
+  "right_symmetry_checks": 3456,
+  "scope": "exact internal finite matrix and algebra only; no interacting diagonalization",
+  "standard_spin_invariant_checks": 54
+}

@@ -1,0 +1,162 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--MID--001A: Microscopic Sector Selection and a Common Source Dictionary}
+\author{Keith Blaze --- TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+The unchanged FM.18 Hamiltonian has an exact global right flag symmetry whose action on gauge-invariant orbit densities factors through $S_4/V_4\simeq S_3$. We prove an extensive positive-energy spectral source-rank lower bound in each of its three real isotypic sectors in the actual half-filled interacting ground state, at every fixed nonzero hopping and positive Hubbard and electric couplings on the REC--002E meshes. A common microscopic density and link-source dictionary satisfies exact longitudinal Ward identities, including the contact term. In the distinct identity-spin neutral one-fermion benchmark, terminal cluster spectra give uniform relative-sector floors, so the scalar quadratic clock scaling removes both nontrivial isotypes from bounded-energy windows. These are necessary selection tests, not physical particle identifications. Spin transport, interacting transport and intrinsic dimension remain unresolved.
+\end{abstract}
+
+\section{Unchanged microscopic model and an exact global symmetry}
+Use the canonical FM.05--19 and the REC--002E closed family with $N=N_m$ fine cells, degree four and terminal $K_4$ splits of each intermediate tetrahedron. The single-site flag-spin space has 48 modes, with left $V_4$ gauge action and edge transporter given by left flag multiplication $hp_{xy}$ tensored with the prescribed unitary spin transport. The Hamiltonian is $H=H_U+H_E+aT$, with $a\ne0$, $U,\kappa>0$ fixed as in REC--002G. No independent sector couplings are added. In the half-filled physical number sector $n=24N$, put $K=H-E_0$ and let $\rho$ be any ground-supported density matrix unless specifically stated otherwise.
+
+The six left Klein orbits of flags are the quotient $Q=S_4/V_4\simeq S_3$. Define
+\begin{equation}
+X_{xq}=n_{xq}-4,\qquad
+n_{xq}=\sum_{f\in q,\,s=1,2}n_{xfs},\qquad 0\le n_{xq}\le8 .
+\tag{MID.001A.01}
+\end{equation}
+All $n_{xq}$ preserve the physical subspace: their sums are invariant under the local Klein action and commute with electric transformations. The global right flag action $R_r|f,s\rangle=|fr^{-1},s\rangle$ on every site commutes with each left flag multiplier, permutes the on-site Hubbard terms, and acts trivially on the electric coordinates. Its fermionic second quantization therefore commutes with the gauge projector, number and $H$. On the orbit-density source space it acts by the right regular representation of $Q$ (with the corresponding action on labels); the group-induced permutation is unitary. This is a discrete global symmetry, not the continuous internal gauge group of the Standard Model.
+
+For the six-dimensional real source fiber, write $s_q=\operatorname{sgn}(q)$, $J=\mathbf1\mathbf1^{\mathsf T}$. The three mutually orthogonal isotypic projectors and their ranks are
+\begin{equation}
+P_0=J/6,\quad P_{\rm sgn}=ss^{\mathsf T}/6,\quad
+P_{\rm std}=I-P_0-P_{\rm sgn},\qquad
+(d_0,d_{\rm sgn},d_{\rm std})=(1,1,4).
+\tag{MID.001A.02}
+\end{equation}
+Extend each to all cells as a block diagonal matrix. The standard two-dimensional irreducible representation occurs twice in one regular fiber. In particular $(P_\lambda)_{qq}=d_\lambda/6$.
+For $i=(x,q)$, the complex positive semidefinite spectral Gram measure is
+\begin{equation}
+\mu_{ij}(W)=\operatorname{Tr}(\rho X_i P_K(W)X_j),\qquad
+G(W)=\operatorname{Re}\mu(W).
+\tag{MID.001A.03}
+\end{equation}
+With the invariant normalized full-ground-projector ensemble (or any invariant ground ensemble) the right action commutes with $\mu(W)$ for every Borel window. Indeed, invariance of the trace and covariance of the sources give this equality directly. By Schur's lemma its complexification has blocks $I_{\dim\lambda}\otimes M_\lambda(W)$ and the cross spectral measures between inequivalent isotypes vanish; the same holds for their ground-state retarded cross response, by spectral integration. The assertion of block diagonality is not made for a general symmetry-breaking pure ground vector. The scalar density operators themselves all commute at equal time; neither dimensions nor this block decomposition imply a non-Abelian generator algebra, distinct mass poles or particle counts.
+
+\section{Actual ground-state first-moment partition}
+Orient each physical link once and lift it to six edges $(x,q)\to(y,\bar p_{xy}q)$. In that component let $B_e$ be the gauge-covariant hopping monomial summed over the eight modes, and $T_e=B_e+B_e^\dagger$. Let $b_e$ denote target minus source incidence as a real column. The original hopping is $T=\sum_e T_e$. At fixed link coordinates the block transporter is unitary. The Hermitian one-particle matrices for $T_e$ and $i(B_e-B_e^\dagger)$ have eight eigenvalues $+1$ and eight $-1$, all others zero; second quantization bounds both operator norms by eight. The bound extends to the entire direct sum of link-coordinate fibers and physical restriction. Gauge covariance holds orbit by orbit because left Klein action never changes the coset. The CAR give $[n_i,B_e]=(b_e)_iB_e$ and both on-site and electric terms commute with $n_i$. Consequently
+\begin{equation}
+ F:=\int E\,dG(E)=\tfrac12\langle[X_i,[H,X_j]]\rangle_{ij}
+ =\sum_e w_e b_e b_e^{\mathsf T},\qquad w_e=-\tfrac a2\langle T_e\rangle.
+\tag{MID.001A.04}
+\end{equation}
+The double commutator equals the real Gram by ground support, including degeneracy. Individual $w_e$ can have either sign; $F\succeq0$ follows from spectral positivity, not an assumed ferromagnetic weight. Each orbit vertex has degree four, $|w_e|\le4|a|$, and Gershgorin (or the incidence quadratic form) gives
+\begin{equation}
+0\preceq F\preceq B I,\quad B=32|a|,\qquad
+\operatorname{Tr}F=-a\langle T\rangle.
+\tag{MID.001A.05}
+\end{equation}
+REC--002G.03--07 constructs a physical half-filled variational state on the perfect matching of terminal clusters for arbitrary prescribed unitary spin transports. With $D=U+3\kappa/4$, its established energy estimate is
+\begin{equation}
+E_0\le-Nc,\quad c=\frac{\sqrt{D^2+192a^2}-D}{4}>0,\qquad -a\langle T\rangle\ge Nc.
+\tag{MID.001A.06}
+\end{equation}
+The last step uses $H_U+H_E\succeq0$ only. In each incidence vector the two endpoints belong to different cells, so $\|P_\lambda b_e\|^2=2d_\lambda/6$. For every ground-supported $\rho$ (without symmetry averaging) we have
+\begin{equation}
+\boxed{\operatorname{Tr}(P_\lambda FP_\lambda)
+=\frac{d_\lambda}{6}(-a\langle T\rangle),\qquad
+\frac{\operatorname{Tr}(P_\lambda FP_\lambda)}{Nd_\lambda}\ge c_0:=c/6.}
+\tag{MID.001A.07}
+\end{equation}
+The exact aggregate fractions are $1/6,1/6,4/6$. These are first-moment fractions of a particular microscopic observable family, not fractions of energy in physical forces. They do not require a new numerical ground-state approximation.
+
+\section{Extensive finite-energy source rank}
+An orthonormal basis of the real range of $P_\lambda$ can be chosen independently inside each cell. For each real unit vector $v$ in one cell, $X(v)=\sum_q v_q X_{xq}$ obeys $\|X(v)\|\le4\sqrt6$. Each orbit has four incident links and $\|B_e-B_e^\dagger\|\le8$. Hence $\|[H,X(v)]\|\le32\sqrt6|a|$. With $L_\lambda=Nd_\lambda$ and averaging its positive-energy diagonal measures over that basis, ground support gives
+\begin{equation}
+\overline M_0\le M_0:=96,\quad
+\overline M_1\ge c_0,\quad \overline M_2\le M_2:=6144a^2.
+\tag{MID.001A.08}
+\end{equation}
+Define the size-independent energy window
+\begin{equation}
+\delta=c_0/(4M_0),\quad R=4M_2/c_0,\quad W=[\delta,R].
+\tag{MID.001A.09}
+\end{equation}
+Cauchy--Schwarz implies $c_0^2\le M_0M_2$, hence $0<\delta<R$. The first moments outside the window are at most $\delta M_0+M_2/R=c_0/2$ on average. Write $F(W)=\int_W E\,dG(E)$. Thus
+\begin{equation}
+\operatorname{Tr}(P_\lambda F(W)P_\lambda)\ge L_\lambda c_0/2,\qquad
+L_\lambda^{-1}\operatorname{Tr}(P_\lambda G(W)P_\lambda)\ge c_0/(2R).
+\tag{MID.001A.10}
+\end{equation}
+The compression to the range of $P_\lambda$ has eigenvalues between zero and $B$. If $k$ eigenvalues of $F(W)$ compressed to that range are at least $c_0/4$, the trace is at most $kB+L_\lambda c_0/4$. Also $F(W)\preceq R G(W)$. Min--max therefore yields
+\begin{equation}
+\boxed{
+\#\{j:\lambda_j(P_\lambda G(W)P_\lambda)\ge c_0/(4R)\}
+\ge\frac{L_\lambda c_0}{4B}=\frac{Nd_\lambda c}{768|a|}.}
+\tag{MID.001A.11}
+\end{equation}
+Here eigenvalues are taken on the compressed range, not on the full Hilbert space. This proves size-extensive source directions with nonvanishing mass in every isotype at fixed microscopic couplings, for every true half-filled ground state. It extends the REC--002G total-density survival result and differs from the mixed-path-current REC--002R coupling wedge. The averaged positive measures are uniformly tight by the second moment; this is not operator-norm tightness of arbitrary coherent combinations, and does not constrain the clock-scaled diverging-hopping regime. This does not count energy eigenstates, distinct particles or propagating fields. At fixed hopping REC--002H/S locality still precludes separated local physical response in finite time under the stated coordinates and scaling.
+
+\section{One common source dictionary and exact Ward identities}
+Introduce external real scalar potentials $\phi_i$ and lifted-edge phases $\theta_e$ in the same physical Hamiltonian:
+\begin{equation}
+H(\theta,\phi)=H_U+H_E+a\sum_e(e^{i\theta_e}B_e+e^{-i\theta_e}B_e^\dagger)+\sum_i\phi_i n_i .
+\tag{MID.001A.12}
+\end{equation}
+At zero sources this is the original Hamiltonian, not a replacement. Write $D_b$ for the incidence matrix with rows $b_e^{\mathsf T}$ and $U_\chi=\exp(i\sum_i\chi_i n_i)$. CAR covariance gives
+\begin{equation}
+H(\theta+D_b\chi,\phi)=U_\chi H(\theta,\phi)U_\chi^\dagger .
+\tag{MID.001A.13}
+\end{equation}
+For a differentiable time-dependent $\chi$, transformation of a Schr\"odinger solution by $U_\chi$ gives the simultaneous substitution $\phi\mapsto\phi-\hbar\dot\chi$. This is covariance of external probes under a unitary change of frame, not an additional dynamical gauge field. Define the derivatives at zero
+\begin{equation}
+V_e=i a(B_e-B_e^\dagger),\quad C_e=-aT_e,\quad
+\dot n=-D_b^{\mathsf T} V/\hbar .
+\tag{MID.001A.14}
+\end{equation}
+Thus density and flux vertices are obtained from a single source family and satisfy exact continuity. The sources commute with the physical gauge projector and preserve total number.
+
+At finite $\beta>0$ define $\mathcal F_\beta=-\beta^{-1}\log\operatorname{Tr}_{\rm phys,n}e^{-\beta H(\theta,\phi)}$. Trace covariance under $U_\chi$ implies invariant free energy for longitudinal phases. Differentiation in this finite-dimensional space proves
+\begin{equation}
+D_b^{\mathsf T}\nabla_\theta\mathcal F_\beta=0,\quad
+K_{\theta\theta}D_b=0,\quad K_{\phi\theta}D_b=0,
+\tag{MID.001A.15}
+\end{equation}
+where $K$ are the indicated Hessian blocks (unrelated to the shifted Hamiltonian notation in earlier sections). Direct differentiation of the exponential by the Duhamel integral at zero sources gives
+\begin{equation}
+(K_{\theta\theta})_{ee'}=\delta_{ee'}\langle C_e\rangle_\beta
+-\beta\operatorname{Cov}_{\rm KM,\beta}(V_e,V_{e'}),
+\tag{MID.001A.16}
+\end{equation}
+where the covariance is $\int_0^1\operatorname{Tr}(\rho_\beta^{1-u}\Delta V_e\rho_\beta^u\Delta V_{e'})\,du$ with centered vertices. In particular the contact term is required for exact longitudinal cancellation. This dictionary does not define a zero-temperature Hessian at a nondifferentiable degenerate level; nor does it identify stress sources, actual gauge representations, a transverse propagating pole or continuum coupling constants.
+
+\section{Exact geometric selection in the neutral one-fermion comparator}
+Independently, use the exact REC--002F neutral zero-electric-flux reducing block with identity spin and negative hopping. Relative to its neutral-block bottom its shifted hopping at clock-scaled magnitude $A_m>0$ is $A_m L_m$, the counting Laplacian of the six-cover (times spin identity). In each REC--002E terminal $K_4$, label the four children by $i=0,1,2,3$. The intrinsic internal transport is the transposition $(ij)$ under the inherited frames. The internal 24-vertex six-cover identifies with $S_4$ by the unique $g$ with $g(0)=i$ and quotient $q(g)=q$; uniqueness follows from the free transitive Klein action on the four positions. Edge transport $g\mapsto(ij)g$ for $j\ne i$ is equivalently $g\mapsto g(0k)$, $k=1,2,3$. Let $L_{\rm int}$ be this degree-three star Cayley Laplacian. Its right-quotient fiber projectors are those of (MID.001A.02). On the trivial and sign isotypes it reduces respectively to $4I_4-J_4$ and $2I_4+J_4$, since all three internal transpositions have odd sign. In the standard isotypic range, exact integer multiplication of the 24 by 24 incidence-derived matrix yields
+\begin{equation}
+(L_{\rm int}-I)(L_{\rm int}-3I)(L_{\rm int}-5I)P_{\rm std}=0,\quad
+\operatorname{Tr}P_{\rm std}=16,\quad
+\operatorname{Tr}L_{\rm int}P_{\rm std}=48,\quad
+\operatorname{Tr}L_{\rm int}^2P_{\rm std}=192.
+\tag{MID.001A.17}
+\end{equation}
+The deterministic stdlib replay independently constructs these matrices from permutations and verifies every entry, with no fitted spectrum. Symmetric diagonalization and the three trace equations determine the respective multiplicities of $1,3,5$ to be $6,4,6$. Thus
+\begin{equation}
+\det(zI-L_{\rm int})=z(z-1)^6(z-2)^3(z-3)^4(z-4)^3(z-5)^6(z-6).
+\tag{MID.001A.18}
+\end{equation}
+The trivial block has eigenvalues zero and four (multiplicities one and three); the sign block has two and six (multiplicities three and one). Exterior edges add positive semidefinite incidence squares and preserve the global right action. Terminal blocks cover every fine cell; hence independently of the number of clusters,
+\begin{equation}
+\boxed{L_m|_{\rm sgn}\succeq2I,\qquad L_m|_{\rm std}\succeq I.}
+\tag{MID.001A.19}
+\end{equation}
+These bounds concern the one-fermion six-cover, not the REC--002E real charge Laplacian or the interacting many-body energy spectrum. If the scalar benchmark uses the candidate common quadratic scaling $A_m h_m^2\to D_0>0$, then $A_m\to\infty$ and for every fixed bounded $W\subset[0,\infty)$,
+\begin{equation}
+P_{A_m L_m}(W)P_{\rm sgn}=P_{A_m L_m}(W)P_{\rm std}=0\qquad\text{eventually.}
+\tag{MID.001A.20}
+\end{equation}
+This exclusion contrasts with the trivial smooth scalar sector in the periodic affine REC--002S theorem. It does not derive scale selection; the comparator is nonrelativistic, and the clock condition and frame hypotheses are specified rather than deduced. The interacting first-moment theorem above does not contradict (MID.001A.20): the states, operators, scaling and particle sectors differ.
+
+\section{Why intrinsic spin selection and dimension remain necessary}
+The same cluster with general unitary spin transport defines a positive connection Laplacian on the isotype fiber, with internal edge action $\rho_\lambda(\overline{(ij)})\otimes S_{ij}$ (with multiplicity on the standard block). Vanishing sum of edge squares is equivalent to parallel sections, which are determined by the simultaneous fixed vectors of based loop holonomies: extend from a chosen root along a spanning tree and enforce all remaining edge equations. The sign-block local gap is not geometry-only: the diagnostic assignment $S_{ij}=-I_2$ on internal edges cancels sign, giving constant parallel sections. Likewise take $S_{ij}=\rho_{\rm std}(\overline{(ij)})$ in a real orthonormal two-dimensional standard representation. The tensor invariant $\sum_{a=1}^2 e_a\otimes e_a$ is fixed by every orthogonal $R\otimes R$; on each standard multiplicity it gives an internal parallel section. These are allowed diagnostic unitary assignments, not an intrinsic spin law, and imply no global zero mode since exterior constraints remain. The identity-spin floors cannot be promoted to arbitrary spin transport solely from the geometry.
+
+The spatial dimension three in this proof is an input of the REC--002E tetrahedral construction. It is not derived as a selected physical dimension. Real sector selection further requires irreducible physical operators, their symmetry and transformation laws, conserved sources and contact terms, uniform tightness and positive spectral residue with nonzero separated response under a single derived clock and geometry. Neither the pole structure nor a common normalized principal symbol is established. The physical gauge group, chirality, generations, universal stress coupling and observable parameters remain unassigned. MID--001A supplies a necessary microscopic test and limited common dictionary, not a proof of the uniqueness or necessity of the observed forces. REC--002N infrared control, REC--002Q signed cross criterion, arbitrary-coupling REC--002R mixed-current survival and REC--002T actual separated response remain parallel open obligations.
+
+\section{Evidence boundary}
+All-size ground-state, covariance and selection arguments are analytical. The exact internal matrix certificate, including its lower-floor consequence, is reproducible by integer operations; the scoped Lean file certifies scalar algebra only. There is no full interacting numerical diagonalization, proved full continuum action, physical identification, or claimed upgrade of GCI beyond its existing provisional status.
+\end{document}

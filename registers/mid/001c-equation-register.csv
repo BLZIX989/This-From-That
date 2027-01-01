@@ -1,0 +1,22 @@
+identifier,formula,dependencies,hypotheses,evidence
+MID.001C.01,q_yx=bar p_y(p_x-p_y)/d; F_yx=I-2 dd^T/|d|²,CAL.524; MID.001B.01,distinct unit quaternion centers,analytic
+MID.001C.02,F_yx(p_x v)=-p_y q_yx v bar q_yx,MID.001C.01,imaginary v,analytic
+MID.001C.03,sgn(pi_yx)=-eta_y eta_x,REC.002E.05,oriented tetrahedral geometry,analytic; exact replay
+MID.001C.04,N_C dot p_i=1; w_i=N_C-p_i; |w_i|²=|N_C|²-1,MID.001B.11–15; MID.001C.02,independent centers,analytic; exact intervals
+MID.001C.05,"tau=<w_hat_y,F_yx w_hat_x>; s²=1-tau²",MID.001C.04,exterior seam,analytic; exact intervals
+MID.001C.06,global kernel dim=1 iff all |tau|=1 and cycle sign product 1; else 0,MID.001C.05,connected oriented graph,analytic
+MID.001C.07,E_seam=Σ(|a_C|²+|a_D|²-2tau Re(a_D* a_C)); ||z||²=4Σ|a_C|²,MID.001C.05–06,compressed exterior identity,analytic
+MID.001C.08,gamma=[8M(mu^-1+D)]^-1,MID.001C.07,one defective seam; finite cluster graph,analytic
+MID.001C.09,"L_sgn,Ad>=[delta^-1+(1+2/delta)/gamma]^-1 I",MID.001C.08,positive cluster floor; exterior matching,analytic
+MID.001C.10,dim ker m1=1; m2=0,MID.001C.06; REC.002E,16-cell radial-affine center extension,exact interval replay; analytic gluing
+MID.001C.11,L_sgn unitarily equivalent to 4I+B_triv,MID.001C.03,orientable closed degree four,analytic
+MID.001C.12,spin-only vertex-unitary anticommutes B iff global sign-adjoint direction,MID.001C.06; MID.001C.11,connected graph with odd triangle,analytic
+MID.001C.13,even complex eigenvalue multiplicity per real flag irrep,MID.001B.01; MID.001C.11,quaternion spinor antiunitary J²=-1,analytic
+MID.001C.14,K_m=A_m(L_m-(4-max beta)I); sector inf=A_m(max beta-beta_lambda),REC.002F; MID.001C.11,true neutral-block band minimum negative hopping,analytic
+MID.001C.15,"m1 top [3.352,3.355] all; m2 triv/sign [3.401,3.405], std [3.413,3.418]",MID.001C.14,closed 16-cell m1/m2 reference,certified rational intervals
+MID.001C.16,ground m2 standard; K_triv+sgn>=A2/125,MID.001C.15,actual m2 neutral one-fermion; no uniform limit,analytic; scoped scalar Lean archived
+MID.001C.17,sum_xq ||P_lambda D_xq psi||²=d_lambda/6,MID.001A.02,unit neutral one-fermion state,analytic
+MID.001C.18,"cross spectral weights at [A2/125,8A2]=1/6 each",MID.001C.16–17,actual m2 selected block ground,analytic
+MID.001C.19,"moment=A Σ(df)² Re<psi_y,W psi_x><=2A max|df|²",MID.001C.14,actual neutral CAL block ground,analytic
+MID.001C.20,"nu([R,infty))<=2A C_h² L_f² h²/R",MID.001C.19,smooth modulation; candidate quadratic scale,analytic
+MID.001C.21,"nu([delta,R])>=b/2 if positive projected norm b and bounded inverse/first moments",MID.001C.20; REC.002N,conditional off-ground moment bounds,analytic; scoped scalar Lean archived
