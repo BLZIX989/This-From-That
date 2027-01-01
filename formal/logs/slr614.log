@@ -1,0 +1,12 @@
+slr-614/LocalWitness.lean:67:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.SLR614.lower_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR614.upper_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR614.pointwise_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR614.finite_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR614.lower_normal_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR614.upper_normal_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR614.constant_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR614.paired_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR614.paired_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR614.equal_energy_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

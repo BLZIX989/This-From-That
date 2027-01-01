@@ -1,0 +1,104 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.82in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\ad}{\operatorname{ad}}
+\title{TFT-SLR-614: Size-uniform local Krylov witnesses}
+\author{This From That --- Research verification companion}
+\date{December 2026}
+\begin{document}
+\maketitle
+\noindent\textbf{Scope.} The unchanged SLR-608 four-flag periodic Hamiltonian in the exchange units of SLR-612--613 is used throughout. This is not the original electronic signed-Fock refinement theorem, nor a physical continuum identification. We establish an absolute, all-size local moment envelope, separate optimization of paired witnesses and a conditional uniform-polynomial completeness theorem. Positive all-size paired contrast remains open.
+
+\section*{614A. Exact variational optimization}
+Let $K=H-E_0\succeq0$, let $f$ be the connected probe vector and assume $M_1>0$. Write $d\nu=E\,d\mu/M_1$, $y=E^2$, $t=z^2>0$, $a=y+t$, $h=1/a$ and $F=\int h\,d\nu$. For real polynomials $P(y)$, choose the trial $P(K^2)f$ and the energy-weighted residual penalty of SLR-613. The exact normalized lower and upper functionals are
+\begin{align}
+ L(P)&=\int(2P-aP^2)\,d\nu,& F-L(P)&=\int a(P-h)^2\,d\nu,\\
+ U(P)&=L(P)+t^{-1}\int(1-aP)^2\,d\nu
+ =t^{-1}\int(1-2yP+yaP^2)\,d\nu,&
+ U(P)-F&=t^{-1}\int ya(P-h)^2\,d\nu.
+\end{align}
+These follow by completing squares; no approximation enters. With $p_i=y^i$ for $0\le i\le d$, define
+\begin{align}
+ G^v_{ij}&=\int a p_i p_j\,d\nu_v,& b_i^v&=\int p_i\,d\nu_v,\\
+ G^s_{ij}&=\int ya p_i p_j\,d\nu_s,& b_i^s&=\int y p_i\,d\nu_s .
+\end{align}
+Choose $c_v,c_s$ solving $G^a c_a=b^a$. For a null vector of either Gram matrix the associated polynomial vanishes in its weighted measure; hence it is orthogonal to the corresponding $b$. Solutions exist, and completing the quadratic gives
+\begin{equation}
+ L_v^*=(b^v)^T c_v,\qquad U_s^*=t^{-1}(1-(b^s)^T c_s).
+\end{equation}
+The first is nondecreasing and the second nonincreasing in degree. For degrees $d_v,d_s$, only odd moments through $4d_v+3,4d_s+5$ respectively are required, since $\int y^j d\nu=M_{2j+1}/M_1$. This optimizes the actual paired criterion rather than an unrelated linear-solve norm.
+
+\section*{614B. Locality before gauge fixing}
+Use the redundant local representation with four spin-$1/2$ flags per site and a $V_4$ link variable $g_x$ on each edge. Gauge transformations translate flag labels by $a_x$ and send $g_x$ to $g_x+a_x+a_{x+1}$. The physical subspace is invariant under this action. Fixing the links on a spanning path to the identity leaves the seam holonomy and residual simultaneous translations of flags, precisely the SLR-608 representation. The representative of each gauge orbit can be extended to the invariant space by normalized averaging; inner products and physical matrix elements are preserved. Thus local gauge-invariant operators may be bounded before gauge fixing. With $P_x$ the average over the four independent translations of link $x$, the Hamiltonian is
+\begin{equation}
+ H=\sum_x h_x,\quad h_x=X_x+\rho(1-P_x),\qquad
+ X_x=\sum_{f\in V_4}(4\mathbf s_{xf}\cdot\mathbf s_{x+1,f+g_x}-I).
+\end{equation}
+Each fixed link matches disjoint spin pairs; each summand has eigenvalues $-4,0$, so $-16I\le X_x\le0$. The electric contribution lies in $[0,\rho]$. Therefore each local commutator has norm bound $\|[h_x,B]\|\le(16+\rho)\|B\|$ by subtracting the midpoint of the spectral interval. Disjoint edges commute. For $d_{v,x}=S_x^z$ and $d_{s,x}=\mathbf S_x\cdot\mathbf S_{x+1}$ the site support lengths $\ell$ and norm bounds $b$ are $(1,2)$ and $(2,6)$, since $j_x\le2$. These bare probes commute with all $P_x$. The first commutator can thus use the sharper diameter 16. An independent integer two-site, one-link check verifies gauge invariance, the electric projector identity and $\prod_{j=0}^4(X+4jI)=0$. These tests supplement, not replace, the preceding operator argument.
+
+\section*{614C. Uniform factorial envelope}
+For either staggered Hermitian probe $O=N^{-1/2}\sum_x(-1)^x d_x$ on an even ring and odd $m\ge1$,
+\begin{equation}
+ 2M_{m,N}=\av{[O,\ad_H^m O]} .
+\end{equation}
+Indeed $\ad_H^m O\,\Omega=K^m O\Omega$, while the reversed expectation is $(-1)^m M_m$. Subtraction of the ground component does not affect positive moments. Expand the nested commutator from one initial density. After $r$ commutators its support is a contiguous interval of at most $\ell+r$ sites with internal links; only $\ell+r+1$ edges can intersect it. The number of nonzero edge sequences is at most $(\ell+m)!/\ell!$. The final density in the outer commutator has at most $2\ell+m-1$ overlapping placements. Wrapping around a finite ring can only reduce these upper counts. Each outer commutator has norm at most $2b^2 16(16+\rho)^{m-1}$; translation sum divided by $N$ and the factor $1/2$ give
+\begin{equation}
+\boxed{0\le M_{m,N}\le
+16 b^2(2\ell+m-1)\frac{(\ell+m)!}{\ell!}(16+\rho)^{m-1}.}
+\label{bound}
+\end{equation}
+This is an absolute all-size bound in fixed exchange units, not a bound after multiplying the Hamiltonian by a diverging $J_N$. If the ground state is translation invariant in expectation (as for the unique finite ground state in SLR-612), one anchored patch operator yields every odd moment:
+\begin{equation}
+ C_m=\tfrac12\sum_j(-1)^j[d_j,\ad_{H_{\rm patch}}^m d_0],\qquad M_{m,N}=\av{C_m}.
+\end{equation}
+For $N>2m+3\ell-2$ the patch can be embedded without wrap and is size independent: every chain extends at most $m$ sites in either direction plus the outer overlap. A single summand spans at most $m+2\ell-1$ sites. Ground-state expectations still depend on $N$.
+
+\section*{614D. Exponential tail and uniform polynomial completeness}
+Assume $M_1\ge a_*>0$ uniformly. Let $\Delta=16+\rho$, $\tau=1/(2\Delta)$. From $e^{\tau E}\le2\cosh(\tau E)$ and monotone convergence in the even expansion, (\ref{bound}) gives
+\begin{equation}
+ \int e^{\tau E}d\nu \le
+ \frac{32b^2}{\ell!a_*}\sum_{j=0}^{\infty}
+ \frac{(2j+2\ell)(2j+\ell+1)!}{(2j)!}4^{-j}<\infty .
+\end{equation}
+For exact summation use the even part at $x=1/2$ of
+$G(x)=(\ell+1)![(\ell+2)x/(1-x)^{\ell+3}+2\ell/(1-x)^{\ell+2}]$.
+The vector first-moment floor $1644/289$ is established by SLR-612; the scalar floor is not. The scalar exponential envelope therefore remains conditional.
+
+For either channel, given such an exponential envelope, all normalized measures lie in the weakly compact convex family $\mathcal C=\{\nu:\int e^{\tau E}d\nu\le C\}$ of probability measures on $[0,\infty)$. Tightness follows by Markov's inequality and closedness from lower semicontinuity. Integrals of continuous functions of polynomial growth are continuous on this family, by uniform exponential tail truncation. For each member, polynomials in $E^2$ are dense in $L^2$ of the measures $a\,d\nu$ and $E^2a\,d\nu$: extend the measures evenly to $\mathbb R$. A function orthogonal to all polynomials defines a finite signed or complex measure with an exponential moment at a smaller rate by Cauchy--Schwarz. Its Fourier transform extends analytically to a strip and all derivatives at zero vanish, so the identity theorem and uniqueness of the Fourier transform show the function vanishes almost everywhere. Symmetrization gives even polynomials, i.e. polynomials in $E^2$. The target $h$ lies in both spaces.
+
+For each fixed degree the optimal errors from (1)--(2) are infima of continuous functions of $\nu$, hence upper semicontinuous. They decrease pointwise to zero. The increasing open sets on which the error is less than $\epsilon$ cover the compact family, so a single finite degree suffices for every measure. This already establishes adaptive uniform convergence. In fact the convex minimax theorem applies separately at that degree to the squared error, continuous and affine in $\nu$ and continuous convex in the real coefficients. The measure family is compact and convex, the coefficient space convex. Thus supremum of the optimum equals infimum of the worst-case error. Choosing coefficients with error arbitrarily close to this infimum gives one common polynomial per channel, independent of $N$.
+
+Consequently, conditional on the scalar floor, positive uniform paired resolvent contrast is equivalent to positive uniform paired polynomial-witness contrast. The forward direction takes any eventual margin $\eta>0$ and each error at most $\eta/34$; the contrast loses at most $17\eta/34=\eta/2$. The reverse direction is the bracket. This is an existence theorem, not a rate or a proof of the underlying positive contrast.
+
+\section*{614E. Four-site optimized numerical investigation}
+The independently certified SLR-613E--H approximate ground vectors are reused without a new eigensolve. A twice reorthogonalized basis of $\operatorname{span}\{f,K^2 f,\ldots\}$ produces the two separate quadratic optimizers. Direct residual and small Gram objective agree within $2\cdot10^{-7}$. Values below are floating-point trial diagnostics, not rational certificates of these polynomial trials.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$\rho$ & $d_v$ & $d_s$ & paired excess & implied diagnostic difference\\
+\midrule
+9 & 10 & 10 & 0.02416519 & 0.01783022\\
+64 & 8 & 8 & 0.02925091 & 0.02158271\\
+9 & 6 & 10 & 0.01137563 & 0.00839347\\
+64 & 5 & 8 & 0.00553297 & 0.00408248\\
+\bottomrule
+\end{tabular}
+\end{center}
+The mixed choices minimize maximum degree and then total degree within the scanned spaces. They require vector/scalar odd moments through 27/45 and 23/37, respectively. The earlier exact full-response four-site intervals are unchanged; no extrapolation to large $N$ is made.
+
+\section*{614F. The actual uniform obstruction and next target}
+At $z=5/6$, SLR-612 gives $\int y\,d\nu_v\le A=289(868+384\rho)/1644$. A constant vector trial $P_v=(A+t)^{-1}$ and zero scalar trial prove the exact but negative lower estimate
+\begin{equation}
+ L_v-16U_s-36/425\ge (A+t)^{-1}-16/t-36/425 .
+\end{equation}
+The factorial ceilings alone cannot imply strict paired separation: the abstract identical measures $d\mu_v=d\mu_s=\tfrac32\delta_4$ obey the vector floor, third-moment bound and new absolute ceilings, but yield $F_v-16F_s-36/425<0$. This is a moment-information counterexample, not a microscopic ground-state counterexample.
+
+For fixed trial polynomials define the local Hermitian operators $T_v,T_s$ by substituting $y^j\mapsto C_{2j+1}$ in $2P_v-(y+t)P_v^2$ and $t^{-1}(1-2yP_s+y(y+t)P_s^2)$ respectively. The exact remaining sufficient target in the same microscopic state is
+\begin{equation}
+ \av{T_v-L C_{v,1}}\ge0,\qquad
+ \av{U C_{s,1}-T_s}\ge0,\qquad L-16U>36/425 .
+\end{equation}
+The first two inequalities must hold uniformly and both normalizations must be positive. A local positive-semidefinite or constrained ground-state certificate is one possible way to prove them; no such certificate is yet established. SLR-613's kernel bracket then gives a positive lower limit of $p_v(10/3)-p_s(10/3)$. The uniform scalar floor and a paired energy-sensitive local estimate are the next microscopic obligations. Lean verifies the scalar squares, finite brackets and contrast arithmetic only; the local counting and compactness arguments here are analytical.
+\end{document}
