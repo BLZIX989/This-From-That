@@ -1,5 +1,7 @@
 # SLR chat reconciliation — replay
 
+The original replay below predates the [SLR registry](../../registers/slr/), [Lean replay](../../formal/logs/slr.log) and [611 inverse-moment comparison](../../reproducibility/slr-611/). Those additions have separate checks.
+
 Run from this directory:
 
 ```sh

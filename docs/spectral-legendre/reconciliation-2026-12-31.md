@@ -1,5 +1,9 @@
 # Spectral–Legendre reconciliation — December 31, 2026
 
+## Subsequent update through 611
+
+See the [new crosswalk](../../registers/slr/), [proof supplement](proofs.pdf), [LaTeX](proofs.tex), [Lean reports](../../formal/logs/slr.log) and [matched-energy replay](../../reproducibility/slr-611/). The historical baseline below predates the recovery of additional tagged excerpts and the Lean replay. The improved finite bounds do not establish persistence.
+
 Baseline: main commit 9093dce68be6bbffa5085dfde01fbec825cd3493 (merged PR #48, SLR-610A–D). Initial audit was at f8f2e17086bebe88764a9f9a2c3ec3316ab82903 (SLR-609).
 Scope: SLR-A01 and SLR-263–266 from the December 31 chat, its finite benchmarks, and reconciliation with the newer repository SLR-608–610D results. The original 262-row extended registry is byte-identical to the supplied chat CSV (Git blob 26e49506b136f8bb44da53cac1ea47b5a86e97a0). It is retained unchanged. The supplementary register uses the four chat investigation IDs and A01, not the local 1–290 display-equation numbering, which is not canonical. No identifier is assigned to the undocumented intervening SLR-267–607 sequence.
 

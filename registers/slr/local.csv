@@ -1,0 +1,609 @@
+Local_series,Local_tag,Recovered_tex_lines,Source_fragment
+U01,1,2825-2830,"\boxed{\
+&#x20;\mathfrak M_h=\
+&#x20;(\mathcal C_h,\mathcal H_h,\
+&#x20;\mathcal U_h,\mathcal A_h,H_h,\rho_h)\
+&#x20;}\
+&#x20;\tag{1}"
+U01,2,2834-2840,"\boxed{\
+&#x20;H_h=\
+&#x20;\underbrace{H_{U,h}+H_{E,h}}*{\text{Auxiliary energy sectors}}
++
+\underbrace{t_hT_h}*{\text{Relational transport}}.\
+&#x20;}\
+&#x20;\tag{2}"
+U01,3,2855-2863,"\boxed{\
+&#x20;\begin{aligned}\
+&#x20;\chi_n&=\frac{K}{\pi v},\\4pt\
+&#x20;\mathcal D&=\frac{vK}{\pi},\\4pt\
+&#x20;v^2&=\frac{\mathcal D}{\chi_n},\\4pt\
+&#x20;K&=\pi\sqrt{\mathcal D\chi_n}.\
+&#x20;\end{aligned}\
+&#x20;}\
+&#x20;\tag{3}"
+U01,4,2874-2881,"# **\boxed{**
+
+**&#x2028;\chi_{\mathrm{IR}}(i\omega,k)**&#x20;
+
+\frac{\mathcal D k^2}\
+&#x20;{\omega^2+v^2k^2}.\
+&#x20;}\
+&#x20;\tag{4}"
+U01,5,2948-2953,"\boxed{\
+&#x20;H,G_x=0,\
+&#x20;\qquad\
+&#x20;\[H,Q_{\\mathrm{tot}}\]=0.\
+&#x20;}\
+&#x20;\tag{5}"
+U01,6,2958-2960,"U(t)\mathcal H_{\mathrm{phys}}\
+&#x20;\subseteq\mathcal H_{\mathrm{phys}}.\
+&#x20;\tag{6}"
+U01,7,2990-2998,"# **\boxed{**
+
+**&#x2028;F_P(z)**&#x20;
+
+## **P(H-z)P**
+
+PHQQ(H-z)Q^{-1}QHP.\
+&#x20;}\
+&#x20;\tag{7}"
+U01,8,3002-3005,"\boxed{\
+&#x20;P(H-z)^{-1}P=F_P(z)^{-1}.\
+&#x20;}\
+&#x20;\tag{8}"
+U01,9,3015-3022,"# **\boxed{**
+
+**&#x2028;H_{\mathrm{eff}}**&#x20;
+
+P e^S H e^{-S}P,\
+&#x20;\qquad S^\dagger=-S.\
+&#x20;}\
+&#x20;\tag{9}"
+U01,10,3044-3047,"# **H_{\mathrm{eff},N}**
+
+\sum_{X\subseteq\Lambda_N}\Phi_X.\
+&#x20;\tag{10}"
+U01,11,3051-3058,"\boxed{\
+&#x20;\sup_N\sup_{x\in\Lambda_N}\
+&#x20;\sum_{X\ni x}\
+&#x20;e^{\mu\operatorname{diam}(X)}\
+&#x20;\|\Phi_X\|\
+&#x20;<\infty.\
+&#x20;}\
+&#x20;\tag{11}"
+U01,12,3085-3092,"# **E_{\mathrm{pair}}(k)**
+
+E_{\mathrm{pair}}(0)\
+&#x20;+\
+&#x20;\frac{\hbar^2k^2}{2m_\*}\
+&#x20;+\
+&#x20;o(k^2).\
+&#x20;\tag{12}"
+U01,13,3101-3108,"# **\boxed{**
+
+**&#x2028;a_{\mathrm{pair}}**&#x20;
+
+\lim_{r\to\infty}\
+&#x20;\left(r-\frac{f(r)}{f’(r)}\right).\
+&#x20;}\
+&#x20;\tag{13}"
+U01,14,3117-3126,"# **\boxed{**
+
+**&#x2028;e(n)**&#x20;
+
+\frac{\pi^2\hbar^2}{6m_\*}n^3\
+&#x20;\left\[\
+&#x20;1+2a_{\\mathrm{pair}}n+o(n)\
+&#x20;\\right\].\
+&#x20;}\
+&#x20;\tag{14}"
+U01,15,3154-3159,"\boxed{\
+&#x20;\underbrace{e’’(n_0)}*{\text{Density restoring response}}
+\qquad
+\underbrace{\mathcal D}*{\text{Phase restoring response}}.\
+&#x20;}\
+&#x20;\tag{15}"
+U01,16,3167-3173,"# **\boxed{**
+
+**&#x2028;c_s^2**&#x20;
+
+\frac{\mathcal D\,e’’(n_0)}{\hbar^2}.\
+&#x20;}\
+&#x20;\tag{16}"
+U01,17,3178-3181,"\boxed{\
+&#x20;K=\pi\sqrt{\frac{\mathcal D}{e’’(n_0)}}.\
+&#x20;}\
+&#x20;\tag{17}"
+U01,18,3206-3209,"\varepsilon_n=E_n-E_0,\
+&#x20;\qquad\
+&#x20;w_n=|\langle n|O|0\rangle|^2.\
+&#x20;\tag{18}"
+U01,19,3217-3224,"# **\boxed{**
+
+**&#x2028;d\mu_O(E)**&#x20;
+
+\sum_{n>0}w_n\,\
+&#x20;\delta(E-\varepsilon_n)\,dE.\
+&#x20;}\
+&#x20;\tag{19}"
+U01,20,3228-3231,"\boxed{\
+&#x20;M_r=\int_0^\infty E^r\,d\mu_O(E).\
+&#x20;}\
+&#x20;\tag{20}"
+U01,21,3235-3236,"M_r^2\le M_{r-1}M_{r+1}\
+&#x20;\tag{21}"
+U01,22,3246-3253,"# **\boxed{**
+
+**&#x2028;\chi_O(i\omega)**&#x20;
+
+2\int_0^\infty\
+&#x20;\frac{E}{E^2+\omega^2}\,d\mu_O(E).\
+&#x20;}\
+&#x20;\tag{22}"
+U01,23,3257-3258,"d\nu(E)=\frac{E\,d\mu_O(E)}{M_1},\
+&#x20;\tag{23}"
+U01,24,3274-3280,"\boxed{\
+&#x20;\chi_O(i\omega)\
+&#x20;\ge\
+&#x20;\frac{2M_1}\
+&#x20;{\omega^2+M_3/M_1}.\
+&#x20;}\
+&#x20;\tag{24}"
+U01,25,3331-3342,"# **\boxed{**
+
+**&#x2028;\lim_{h_{\mathrm{RG}}\to-\infty}
+\left(
+g_{h_{\mathrm{RG}}},
+v_{h_{\mathrm{RG}}},
+K_{h_{\mathrm{RG}}}
+\right)**&#x20;
+
+(g_\*,v_\*,K_\*).\
+&#x20;}\
+&#x20;\tag{25}"
+U01,26,3346-3352,"\boxed{\
+&#x20;c_\*=\
+&#x20;\lim_{h\to0}\
+&#x20;\frac{J_hh}{\hbar}\
+&#x20;v_{\mathrm{lat},h}.\
+&#x20;}\
+&#x20;\tag{26}"
+U01,27,3373-3386,"# **\boxed{**
+
+**&#x2028;\mathcal Z_h**J,A&#x20;
+
+\operatorname{Tr}*{\mathcal H*{\mathrm{phys}}}\
+&#x20;\mathcal T_\tau\
+&#x20;\exp\left\[\
+&#x20;-\\int_0^\\beta\
+&#x20;\\left(\
+&#x20;H_h\[A\]-\sum_aJ_a(\tau)O_a\
+&#x20;\right)d\tau\
+&#x20;\right].\
+&#x20;}\
+&#x20;\tag{27}"
+U01,28,3390-3391,"W_hJ,A=\log\mathcal Z_hJ,A.\
+&#x20;\tag{28}"
+U01,29,3400-3409,"# **\boxed{**
+
+**&#x2028;\Gamma_h**\\phi,A&#x20;
+
+\sup_J\
+&#x20;\left(\
+&#x20;\langle J,\phi\rangle-W_hJ,A\
+&#x20;\right).\
+&#x20;}\
+&#x20;\tag{29}"
+U01,30,3417-3423,"# **\boxed{**
+
+**&#x2028;\Gamma_h^{(2)}**&#x20;
+
+\left(W_h^{(2)}\right)^{-1}.\
+&#x20;}\
+&#x20;\tag{30}"
+U01,31,3431-3447,"\boxed{\
+&#x20;\begin{aligned}\
+&#x20;W_h\
+&#x20;&\longrightarrow \text{Thermodynamics},\\\
+&#x20;\frac{\delta W_h}{\delta J}\
+&#x20;&\longrightarrow \text{Expectation values},\\\
+&#x20;\frac{\delta^2W_h}{\delta J^2}\
+&#x20;&\longrightarrow \text{Susceptibility},\\\
+&#x20;\frac{\delta W_h}{\delta A_\mu}\
+&#x20;&\longrightarrow \text{Conserved current},\\\
+&#x20;\frac{\delta^2W_h}{\delta A_\mu\delta A_\nu}\
+&#x20;&\longrightarrow \text{Transport response},\\\
+&#x20;\Gamma_h^{(2)}\
+&#x20;&\longrightarrow \text{Inverse propagator}.\
+&#x20;\end{aligned}\
+&#x20;}\
+&#x20;\tag{31}"
+U01,32,3497-3500,"# **d\boldsymbol\mu_s(E)**
+
+\left(d\mu_{ab,s}(E)\right)_{a,b}.\
+&#x20;\tag{32}"
+U01,33,3504-3509,"# **\boldsymbol\chi_s(i\omega,k)**
+
+2\int_0^\infty\
+&#x20;\frac{E}{E^2+\omega^2}\
+&#x20;\,d\boldsymbol\mu_s(E,k).\
+&#x20;\tag{33}"
+U01,34,3518-3530,"# **\boxed{**
+
+**&#x2028;\Gamma_s^{(2)}(\omega,\mathbf k)**&#x20;
+
+\underbrace{\mathsf M_s^2}*{\text{Mass response}}
++
+\underbrace{\omega^2\mathsf I_s}*{\text{Temporal response}}\
+&#x20;+\
+&#x20;\underbrace{k_i k_j\mathsf C_s^{ij}}_{\text{Spatial response}}\
+&#x20;+\
+&#x20;\mathsf R_s.\
+&#x20;}\
+&#x20;\tag{34}"
+U01,35,3534-3535,"\mathsf M_s^2=0\
+&#x20;\tag{35}"
+U01,36,3545-3553,"# **\boxed{**
+
+**&#x2028;\mathsf V_s^{ij}**&#x20;
+
+\mathsf I_s^{-1/2}\
+&#x20;\mathsf C_s^{ij}\
+&#x20;\mathsf I_s^{-1/2}.\
+&#x20;}\
+&#x20;\tag{36}"
+U01,37,3557-3563,"\boxed{\
+&#x20;\mathsf V_s^{ij}\
+&#x20;\longrightarrow\
+&#x20;c_\*^2g^{ij}\mathbf1_s\
+&#x20;\qquad\forall s.\
+&#x20;}\
+&#x20;\tag{37}"
+U01,38,3579-3586,"\boxed{\
+&#x20;d\mu_s\ne d\mu_{s’},\
+&#x20;\qquad\
+&#x20;\mathsf I_s\ne\mathsf I_{s’},\
+&#x20;\qquad\
+&#x20;\mathsf C_s\ne\mathsf C_{s’}.\
+&#x20;}\
+&#x20;\tag{38}"
+U01,39,3590-3600,"\boxed{\
+&#x20;\begin{aligned}\
+&#x20;\mathsf I_s^{-1/2}\mathsf C_s^{ij}\
+&#x20;\mathsf I_s^{-1/2}\
+&#x20;&\longrightarrow c_\*^2g^{ij}\mathbf1_s,\\4pt\
+&#x20;\mathsf I_{s’}^{-1/2}\mathsf C_{s’}^{ij}\
+&#x20;\mathsf I_{s’}^{-1/2}\
+&#x20;&\longrightarrow c_\*^2g^{ij}\mathbf1_{s’}.\
+&#x20;\end{aligned}\
+&#x20;}\
+&#x20;\tag{39}"
+U01,40,3778-3812,"# **\boxed{**
+
+**&#x2028;\begin{gathered}
+\underbrace{
+\mathfrak 
+M_h,\quad&#x2028;**&#x48;_h,G_&#x78;**=0,\quad&#x2028;**\[H_h,Q_{\\mathrm{tot}}\]**=0
+}{\text{Microscopic relational invariance}}
+\\**&#x36;p&#x74;**&#x2028;\Downarrow\\**&#x36;p&#x74;**&#x2028;\underbrace{
+H{\mathrm{eff},h},\quad
+F_{P,h}(z),\quad
+d\mu_{\mathrm{phys},h}
+}{\text{Controlled spectral reconstruction}}
+\\**&#x36;p&#x74;**&#x2028;\Downarrow\\**&#x36;p&#x74;**&#x2028;\underbrace{
+e’’(n_0)>0,\quad
+\mathcal D>0,\quad
+d\mu{\mathrm{phys}}\ge0
+}_{\text{Physical stability and response}}
+\\**&#x36;p&#x74;**&#x2028;\Downarrow\\**&#x36;p&#x74;**&#x2028;\underbrace{
+\Gamma_s^{(2)}**&#x20;
+
+\mathsf M_s^2+\
+&#x20;\omega^2\mathsf I_s+\
+&#x20;k_i k_j\mathsf C_s^{ij}\
+&#x20;+\mathsf R_s\
+&#x20;}*{\text{Effective continuum dynamics}}
+\\*&#x36;p&#x74;*&#x2028;\Downarrow\\*&#x36;p&#x74;*&#x2028;\underbrace{
+\mathsf I_s^{-1/2}
+\mathsf C_s^{ij}
+\mathsf I_s^{-1/2}
+\longrightarrow
+c*\*^2g^{ij}\mathbf1_s\
+&#x20;}_{\text{Universal causal reconstruction}}.\
+&#x20;\end{gathered}\
+&#x20;}\
+&#x20;\tag{40}"
+U01,41,3822-3833,"\boxed{\
+&#x20;\begin{aligned}\
+&#x20;\mathfrak I_1&=\text{Gauge invariance},\\\
+&#x20;\mathfrak I_2&=\text{Spectral equivalence},\\\
+&#x20;\mathfrak I_3&=\text{Locality},\\\
+&#x20;\mathfrak I_4&=\text{Thermodynamic stability},\\\
+&#x20;\mathfrak I_5&=\text{Conservation},\\\
+&#x20;\mathfrak I_6&=\text{Spectral positivity},\\\
+&#x20;\mathfrak I_7&=\text{Continuum universality}.\
+&#x20;\end{aligned}\
+&#x20;}\
+&#x20;\tag{41}"
+263-local,1,3874-3874,"\[ \boxed{ H_N|\Omega_N\rangle = E_{0,N}|\Omega_N\rangle } \tag{1} \]"
+263-local,2,3878-3878,"\[ \boxed{ K_N=H_N-E_{0,N}\mathbf1 \succeq0 } \tag{2} \]"
+263-local,3,3882-3882,"\[ J_N\propto N, \qquad h_N\propto N^{-1}, \qquad J_N\propto h_N^{-1}. \tag{3} \]"
+263-local,4,3886-3886,"\[ k_{\mathrm{phys}}=\frac{k_N}{h_N}, \qquad k_N=h_Nk_{\mathrm{phys}}. \tag{4} \]"
+263-local,5,3890-3890,\[ \lambda_N = 4\sin^2\left(\frac{k_N}{2}\right). \tag{5} \]
+263-local,6,3894-3894,\[ \lambda_N = h_N^2k_{\mathrm{phys}}^2 + O(h_N^4k_{\mathrm{phys}}^4). \tag{6} \]
+263-local,7,3898-3898,\[ \boxed{ A_N=J_Ns^2\lambda_N } \tag{7} \]
+263-local,8,3902-3902,\[ A_N=O(h_Nk_{\mathrm{phys}}^2). \tag{8} \]
+263-local,9,3906-3907,"\[ \boxed{ |f_N\rangle = \left( Q_N-\langle\Omega_N|Q_N|\Omega_N\rangle 
+\right)|\Omega_N\rangle } \tag{9} \]"
+263-local,10,3911-3911,\[ \boxed{ d\mu_N(E) = \langle f_N|P_{K_N}(dE)|f_N\rangle } \tag{10} \]
+263-local,11,3917-3917,"\[ \boxed{ M_{r,N} = \int_0^\infty E^r\,d\mu_N(E) } \tag{11} \]"
+263-local,12,3921-3921,"\[ M_{r,N} = \langle f_N|K_N^r|f_N\rangle. \tag{12} \]"
+263-local,13,3925-3925,"\[ M_{0,N}=\|f_N\|^2, \tag{13} \]"
+263-local,14,3927-3927,"\[ M_{1,N}=\langle f_N|K_N|f_N\rangle, \tag{14} \]"
+263-local,15,3929-3929,"\[ M_{3,N}=\langle f_N|K_N^3|f_N\rangle, \tag{15} \]"
+263-local,16,3931-3931,"\[ M_{1/2,N} = \langle f_N|K_N^{1/2}|f_N\rangle. \tag{16} \]"
+263-local,17,3938-3938,"\[ M_{r,N}=J_N^r m_{r,N}. \tag{17} \]"
+263-local,18,3942-3942,"\[ \boxed{ \frac{M_{3,N}}{M_{1,N}} = J_N^2\frac{m_{3,N}}{m_{1,N}} } \tag{18} \]"
+263-local,19,3946-3946,"\[ \boxed{ 0\<a \leq \frac{M_{1,N}}{A_N} \leq b<\infty. } \tag{19} \]"
+263-local,20,3950-3950,"\[ \boxed{ \sup_N \frac{M_{3,N}}{A_N}<\infty. } \tag{20} \]"
+263-local,21,3960-3961,"\[ \boxed{ \chi_N(i\omega) = 2\int_0^\infty \frac{E}{E^2+\hbar^2\omega^2} \,d\mu_N(E) } 
+\tag{21} \]"
+263-local,22,3965-3965,"\[ \boxed{ \chi_N(0)=2M_{-1,N}. } \tag{22} \]"
+263-local,23,3969-3969,\[ \widetilde\chi_N(i\omega) = \frac{\chi_N(i\omega)}{A_N}. \tag{23} \]
+263-local,24,3973-3973,"\[ \boxed{ d\nu_N(E) = \frac{E\,d\mu_N(E)}{M_{1,N}} } \tag{24} \]"
+263-local,25,3977-3977,\[ \int_0^\infty d\nu_N(E)=1. \tag{25} \]
+263-local,26,3981-3982,"\[ \boxed{ \widetilde\chi_N(i\omega) = \frac{2M_{1,N}}{A_N} \int_0^\infty \frac{d\nu_N(E)} 
+{E^2+\hbar^2\omega^2} } \tag{26} \]"
+263-local,27,3991-3991,"\[ \boxed{ f_\Lambda(E) = \frac{\Lambda^2}{E^2+\Lambda^2}, \qquad \Lambda>0. } \tag{27} \]"
+263-local,28,3995-3995,"\[ \boxed{ \operatorname{ad}_{H_N}(Q) = [H_N,Q] } \tag{28} \]"
+263-local,29,3999-3999,"\[ \boxed{ Q_{N,\Lambda} = f_\Lambda(\operatorname{ad}_{H_N})Q_N. } \tag{29} \]"
+263-local,30,4003-4004,"\[ \boxed{ Q_{N,\Lambda} = \Lambda^2 \left( \operatorname{ad}_{H_N}^2+\Lambda^2 
+\right)^{-1}Q_N. } \tag{30} \]"
+263-local,31,4008-4009,"\[ Q_N^\dagger=Q_N \quad\Longrightarrow\quad Q_{N,\Lambda}^\dagger=Q_{N,\Lambda}. \tag{31} 
+\]"
+263-local,32,4013-4013,"\[ UH_NU^\dagger=H_N, \qquad UQ_NU^\dagger=Q_N, \tag{32} \]"
+263-local,33,4017-4017,"\[ \boxed{ UQ_{N,\Lambda}U^\dagger = Q_{N,\Lambda}. } \tag{33} \]"
+263-local,34,4021-4021,"\[ \boxed{ H_{N,\Lambda}=H_N. } \tag{34} \]"
+263-local,35,4025-4025,"\[ |f_{N,\Lambda}\rangle = f_\Lambda(K_N)|f_N\rangle. \tag{35} \]"
+263-local,36,4029-4030,"\[ \boxed{ d\mu_{N,\Lambda}(E) = \frac{\Lambda^4} {(E^2+\Lambda^2)^2} d\mu_N(E). } \tag{36} 
+\]"
+263-local,37,4034-4035,"\[ \boxed{ M_{r,N}^{(\Lambda)} = \int_0^\infty \frac{E^r\Lambda^4} {(E^2+\Lambda^2)^2} 
+\,d\mu_N(E). } \tag{37} \]"
+263-local,38,4041-4042,"\[ M_{3,N}^{(\Lambda)} = \int_0^\infty E\, \frac{E^2\Lambda^4} {(E^2+\Lambda^2)^2} 
+\,d\mu_N(E). \tag{38} \]"
+263-local,39,4046-4046,\[ (E^2-\Lambda^2)^2\geq0. \tag{39} \]
+263-local,40,4050-4050,\[ (E^2+\Lambda^2)^2 \geq4E^2\Lambda^2. \tag{40} \]
+263-local,41,4054-4055,"\[ \boxed{ 0\leq \frac{E^2\Lambda^4} {(E^2+\Lambda^2)^2} \leq \frac{\Lambda^2}{4}. } 
+\tag{41} \]"
+263-local,42,4059-4059,\[ E=\Lambda. \tag{42} \]
+263-local,43,4063-4063,"\[ \boxed{ M_{3,N}^{(\Lambda)} \leq \frac{\Lambda^2}{4}M_{1,N}. } \tag{43} \]"
+263-local,44,4067-4067,"\[ M_{1,N}\leq bA_N, \tag{44} \]"
+263-local,45,4071-4071,"\[ \boxed{ M_{3,N}^{(\Lambda)} \leq \frac{b\Lambda^2}{4}A_N. } \tag{45} \]"
+263-local,46,4075-4076,"\[ \boxed{ \sup_N \frac{M_{3,N}^{(\Lambda)}} {J_Ns^2\lambda_N} \leq \frac{b\Lambda^2}{4} 
+<\infty. } \tag{46} \]"
+263-local,47,4085-4085,"\[ \boxed{ \Pi_N(R)=\mathbf1_{[0,R]}(K_N). } \tag{47} \]"
+263-local,48,4089-4089,\[ \boxed{ |u_N\rangle = K_N^{1/2}|f_N\rangle. } \tag{48} \]
+263-local,49,4093-4093,"\[ \boxed{ \|u_N\|^2=M_{1,N}. } \tag{49} \]"
+263-local,50,4097-4097,"\[ \boxed{ p_N(R) = \frac{ \int_0^R E\,d\mu_N(E) }{ M_{1,N} }. } \tag{50} \]"
+263-local,51,4101-4101,"\[ \boxed{ p_N(R) = \frac{\|\Pi_N(R)u_N\|^2} {\|u_N\|^2} = \nu_N([0,R]). } \tag{51} \]"
+263-local,52,4105-4105,\[ 0\leq p_N(R)\leq1. \tag{52} \]
+263-local,53,4109-4109,\[ \boxed{ \exists R<\infty: \qquad \liminf_{N\to\infty}p_N(R)>0. } \tag{53} \]
+263-local,54,4113-4113,"\[ \boxed{ \exists R<\infty,\ p_\*>0: \qquad \inf_Np_N(R)\geq p_\*. } \tag{54} \]"
+263-local,55,4122-4122,"\[ \boxed{ \langle w_N|w_N\rangle=1, \qquad \langle\Omega_N|w_N\rangle=0. } \tag{55} \]"
+263-local,56,4126-4126,\[ \boxed{ \langle w_N|K_N|w_N\rangle \leq E_\*<\infty. } \tag{56} \]
+263-local,57,4130-4130,"\[ \boxed{ \frac{ |\langle w_N|u_N\rangle|^2 }{ M_{1,N} } \geq q_\*^2>0. } \tag{57} \]"
+263-local,58,4134-4134,\[ \boxed{ \|(\mathbf1-\Pi_N(R))w_N\|^2 \leq \frac{E_\*}{R}. } \tag{58} \]
+263-local,59,4138-4139,"\[ \begin{aligned} \langle w_N|u_N\rangle ={}& \langle\Pi_N(R)w_N|\Pi_N(R)u_N\rangle\\ &+ 
+\langle(\mathbf1-\Pi_N(R))w_N| (\mathbf1-\Pi_N(R))u_N\rangle. \end{aligned} \tag{59} \]"
+263-local,60,4143-4144,"\[ \frac{|\langle w_N|u_N\rangle|} {\|u_N\|} \leq \sqrt{p_N(R)} + \sqrt{\frac{E_\*}{R}}. 
+\tag{60} \]"
+263-local,61,4148-4148,\[ q_\* \leq \sqrt{p_N(R)} + \sqrt{\frac{E_\*}{R}}. \tag{61} \]
+263-local,62,4152-4152,\[ \boxed{ p_N(R) \geq \left( q_\*-\sqrt{\frac{E_\*}{R}} \right)_+^2. } \tag{62} \]
+263-local,63,4156-4156,\[ \boxed{ R_\*=\frac{4E_\*}{q_\*^2}. } \tag{63} \]
+263-local,64,4160-4160,\[ \sqrt{\frac{E_\*}{R_\*}} = \frac{q_\*}{2}. \tag{64} \]
+263-local,65,4164-4164,\[ \boxed{ p_N(R_\*) \geq \frac{q_\*^2}{4}. } \tag{65} \]
+263-local,66,4168-4168,\[ \boxed{ p_\*=\frac{q_\*^2}{4}>0. } \tag{66} \]
+263-local,67,4178-4179,"\[ \boxed{ |w_N\rangle = \frac{ Q_N^{\mathrm{eff}}(k_N)|\Omega_N\rangle }{ 
+\|Q_N^{\mathrm{eff}}(k_N)|\Omega_N\rangle\| }. } \tag{67} \]"
+263-local,68,4185-4185,"\[ \boxed{ |w_N\rangle = \frac{|f_N\rangle}{\sqrt{M_{0,N}}}. } \tag{68} \]"
+263-local,69,4189-4189,"\[ \boxed{ \langle w_N|K_N|w_N\rangle = \frac{M_{1,N}}{M_{0,N}}. } \tag{69} \]"
+263-local,70,4193-4193,"\[ M_{1,N}^{\mathrm{phys}} \leq bJ_Ns^2\lambda_N. \tag{70} \]"
+263-local,71,4197-4197,\[ J_Ns^2\lambda_N = O(h_Nk_{\mathrm{phys}}^2). \tag{71} \]
+263-local,72,4201-4201,"\[ M_{0,N}^{\mathrm{phys}} = \chi_n O(h_N). \tag{72} \]"
+263-local,73,4206-4206,"\[ \boxed{ M_{0,N}^{\mathrm{phys}} \geq c_0h_N, \qquad c_0>0. } \tag{73} \]"
+263-local,74,4210-4211,"\[ \boxed{ \sup_N \frac{M_{1,N}^{\mathrm{phys}}} {M_{0,N}^{\mathrm{phys}}} \leq E_\*<\infty.
+ } \tag{74} \]"
+263-local,75,4215-4215,"\[ \langle w_N|u_N\rangle = \frac{M_{1/2,N}}{\sqrt{M_{0,N}}}. \tag{75} \]"
+263-local,76,4219-4220,"\[ \boxed{ q_N^2 = \frac{|\langle w_N|u_N\rangle|^2} {M_{1,N}} = \frac{M_{1/2,N}^2} 
+{M_{0,N}M_{1,N}}. } \tag{76} \]"
+263-local,77,4224-4224,"\[ M_{1/2,N}^2 \leq M_{0,N}M_{1,N}. \tag{77} \]"
+263-local,78,4228-4228,\[ 0\leq q_N^2\leq1. \tag{78} \]
+263-local,79,4232-4232,"\[ \boxed{ \inf_N \frac{M_{1/2,N}^2} {M_{0,N}M_{1,N}} \geq q_\*^2>0. } \tag{79} \]"
+263-local,80,4236-4236,"\[ d\mu_N(E)=Z_N\delta_{E_N}(dE), \qquad Z_N>0,\ E_N>0, \tag{80} \]"
+263-local,81,4240-4240,"\[ M_{r,N}=Z_NE_N^r. \tag{81} \]"
+263-local,82,4244-4244,"\[ \boxed{ \frac{M_{1,N}}{M_{0,N}}=E_N } \tag{82} \]"
+263-local,83,4248-4248,\[ \boxed{ q_N^2 = \frac{Z_N^2E_N}{Z_N^2E_N} =1. } \tag{83} \]
+263-local,84,4258-4259,"\[ M_{1,N}^{(\Lambda)} = \int_0^\infty \frac{E\Lambda^4} {(E^2+\Lambda^2)^2} \,d\mu_N(E). 
+\tag{84} \]"
+263-local,85,4263-4264,"\[ M_{1,N}^{(\Lambda)} \geq \int_0^R \frac{E\Lambda^4} {(E^2+\Lambda^2)^2} \,d\mu_N(E). 
+\tag{85} \]"
+263-local,86,4268-4268,\[ \frac{\Lambda^4}{(E^2+\Lambda^2)^2} \geq \frac{\Lambda^4}{(R^2+\Lambda^2)^2}. \tag{86} \]
+263-local,87,4272-4273,"\[ \boxed{ M_{1,N}^{(\Lambda)} \geq \left( \frac{\Lambda^2}{R^2+\Lambda^2} \right)^2 
+p_N(R)M_{1,N}. } \tag{87} \]"
+263-local,88,4277-4277,"\[ M_{1,N}\geq aA_N, \tag{88} \]"
+263-local,89,4281-4282,"\[ \boxed{ \frac{M_{1,N}^{(\Lambda)}}{A_N} \geq ap_N(R) \left( 
+\frac{\Lambda^2}{R^2+\Lambda^2} \right)^2. } \tag{89} \]"
+263-local,90,4286-4287,"\[ \boxed{ \inf_N \frac{M_{1,N}^{(\Lambda)}}{A_N} \geq \frac{aq_\*^2}{4} \left( 
+\frac{\Lambda^2}{R_\*^2+\Lambda^2} \right)^2 >0. } \tag{90} \]"
+263-local,91,4291-4292,"\[ \boxed{ \inf_N \frac{M_{1,N}^{(\Lambda)}}{A_N} \geq \frac{aq_\*^2}{4} \left( 
+\frac{\Lambda^2} {\Lambda^2+16E_\*^2/q_\*^4} \right)^2. } \tag{91} \]"
+263-local,92,4296-4296,"\[ M_{1,N}^{(\Lambda)} \leq M_{1,N}\leq bA_N. \tag{92} \]"
+263-local,93,4300-4301,"\[ \boxed{ 0< \frac{aq_\*^2}{4} \left( \frac{\Lambda^2}{R_\*^2+\Lambda^2} \right)^2 \leq 
+\frac{M_{1,N}^{(\Lambda)}}{A_N} \leq b. } \tag{93} \]"
+263-local,94,4305-4306,"\[ \boxed{ \frac{M_{3,N}^{(\Lambda)}} {M_{1,N}^{(\Lambda)}} \leq \frac{b\Lambda^2}{aq_\*^2} 
+\left( 1+\frac{R_\*^2}{\Lambda^2} \right)^2. } \tag{94} \]"
+263-local,95,4314-4315,"\[ \boxed{ \chi_{N,\Lambda}(i\omega) = 2\int_0^\infty \frac{E f_\Lambda(E)^2} 
+{E^2+\hbar^2\omega^2} \,d\mu_N(E). } \tag{95} \]"
+263-local,96,4319-4320,"\[ \begin{aligned} \chi_N(i\omega)-\chi_{N,\Lambda}(i\omega) = 2\int_0^\infty 
+\frac{E[1-f_\Lambda(E)^2]} {E^2+\hbar^2\omega^2} \,d\mu_N(E). \end{aligned} \tag{96} \]"
+263-local,97,4324-4324,\[ 1-f_\Lambda(E)^2 = \frac{E^2(E^2+2\Lambda^2)} {(E^2+\Lambda^2)^2}. \tag{97} \]
+263-local,98,4328-4328,\[ \boxed{ 0\leq 1-f_\Lambda(E)^2 \leq \frac{2E^2}{\Lambda^2}. } \tag{98} \]
+263-local,99,4332-4333,"\[ \begin{aligned} 0 &\leq \chi_N-\chi_{N,\Lambda}\\ &\leq \frac{4}{\Lambda^2} \int_0^\infty
+ \frac{E^3} {E^2+\hbar^2\omega^2} \,d\mu_N(E). \end{aligned} \tag{99} \]"
+263-local,100,4337-4337,"\[ \frac{E^3}{E^2+\hbar^2\omega^2} \leq E, \tag{100} \]"
+263-local,101,4341-4341,"\[ \boxed{ 0\leq \chi_N-\chi_{N,\Lambda} \leq \frac{4M_{1,N}}{\Lambda^2}. } \tag{101} \]"
+263-local,102,4345-4346,"\[ \boxed{ 0\leq \frac{\chi_N-\chi_{N,\Lambda}}{A_N} \leq \frac{4b}{\Lambda^2}. } \tag{102} 
+\]"
+263-local,103,4350-4351,"\[ \boxed{ \lim_{\Lambda\to\infty} \sup_N \frac{ |\chi_N(i\omega)-\chi_{N,\Lambda}(i\omega)|
+ }{A_N} =0. } \tag{103} \]"
+263-local,104,4356-4357,"\[ \boxed{ \lim_{\Lambda\to\infty} \sup_{N,\omega} \frac{ 
+|\chi_N(i\omega)-\chi_{N,\Lambda}(i\omega)| }{A_N} =0. } \tag{104} \]"
+263-local,105,4361-4362,"\[ \widetilde\chi_\Lambda(i\omega) = \lim_{N\to\infty} 
+\frac{\chi_{N,\Lambda}(i\omega)}{A_N}, \tag{105} \]"
+263-local,106,4366-4367,"\[ \boxed{ \lim_{N\to\infty} \frac{\chi_N(i\omega)}{A_N} = \lim_{\Lambda\to\infty} 
+\lim_{N\to\infty} \frac{\chi_{N,\Lambda}(i\omega)}{A_N}. } \tag{106} \]"
+263-local,107,4375-4379,"\[ \boxed{ \begin{aligned} S_{\mathrm{TFT}} =\int dt\,d^dx\sqrt g \Bigg[ &\underbrace{ \hbar
+ n(\partial_t\theta-A_0) }_{\text{Canonical phase–density coupling}}\\ &-\underbrace{ 
+\frac{(n-n_0)^2}{2\chi_0} }_{\text{Compressibility energy}}\\ &-\underbrace{ \frac{\mathcal 
+D_0}{2}g^{ij} (\partial_i\theta-A_i) (\partial_j\theta-A_j) }_{\text{Spatial stiffness}} 
+\Bigg]. \end{aligned} } \tag{107} \]"
+263-local,108,4383-4383,"\[ \boxed{ \chi_0>0, \qquad \mathcal D_0>0, \qquad g^{ij}\succ0. } \tag{108} \]"
+263-local,109,4387-4387,"\[ \theta\mapsto\theta+\alpha, \qquad A_\mu\mapsto A_\mu+\partial_\mu\alpha. \tag{109} \]"
+263-local,110,4391-4391,\[ D_\mu\theta=\partial_\mu\theta-A_\mu. \tag{110} \]
+263-local,111,4395-4395,"\[ S_{\mathrm{TFT}}[\theta+\alpha,A+d\alpha] = S_{\mathrm{TFT}}[\theta,A]. \tag{111} \]"
+263-local,112,4399-4399,\[ \hbar\partial_t n = \mathcal D_0\nabla_g^2\theta. \tag{112} \]
+263-local,113,4403-4403,\[ j^i = -\frac{\mathcal D_0}{\hbar} g^{ij}\partial_j\theta. \tag{113} \]
+263-local,114,4407-4407,\[ \boxed{ \partial_t n+\nabla_i j^i=0. } \tag{114} \]
+263-local,115,4411-4412,"\[ \boxed{ H_{\mathrm{TFT}} = \int d^dx\sqrt g \left[ \frac{(n-n_0)^2}{2\chi_0} + 
+\frac{\mathcal D_0}{2} |\nabla\theta|_g^2 \right] \geq0. } \tag{115} \]"
+263-local,116,4416-4416,\[ e(n)=\frac{(n-n_0)^2}{2\chi_0}. \tag{116} \]
+263-local,117,4420-4420,\[ \boxed{ e''(n)=\frac1{\chi_0}>0. } \tag{117} \]
+263-local,118,4424-4424,\[ \boxed{ \chi_n=\chi_0. } \tag{118} \]
+263-local,119,4428-4428,\[ E_0(\Phi)-E_0(0) = \frac{\mathcal D_0\Phi^2}{2L}. \tag{119} \]
+263-local,120,4432-4433,"\[ \boxed{ L\left. \frac{\partial^2E_0}{\partial\Phi^2} \right|_{\Phi=0} = \mathcal D_0>0. }
+ \tag{120} \]"
+263-local,121,4445-4445,\[ \boxed{ n-n_0 = \hbar\chi_0\partial_t\theta. } \tag{121} \]
+263-local,122,4449-4450,"\[ \boxed{ S_{\mathrm{eff}}[\theta] = \frac12 \int dt\,d^dx\sqrt g \left[ 
+\hbar^2\chi_0(\partial_t\theta)^2 - \mathcal D_0|\nabla\theta|_g^2 \right]. } \tag{122} \]"
+263-local,123,4454-4454,\[ \hbar^2\chi_0\partial_t^2\theta - \mathcal D_0\nabla_g^2\theta=0. \tag{123} \]
+263-local,124,4458-4458,"\[ I_0=\hbar^2\chi_0, \qquad C^{ij}=\mathcal D_0g^{ij}. \tag{124} \]"
+263-local,125,4462-4462,\[ \boxed{ c_\*^2 = \frac{\mathcal D_0}{\hbar^2\chi_0}. } \tag{125} \]
+263-local,126,4466-4466,\[ \boxed{ \omega^2=c_\*^2g^{ij}k_ik_j. } \tag{126} \]
+263-local,127,4470-4470,\[ |k|_g^2=g^{ij}k_ik_j. \tag{127} \]
+263-local,128,4474-4474,\[ \boxed{ E_k=\hbar c_\*|k|_g. } \tag{128} \]
+263-local,129,4480-4481,"\[ \boxed{ \chi_{nn}(i\omega,k) = \frac{ \mathcal D_0|k|_g^2 }{ \hbar^2\omega^2+ \mathcal 
+D_0\chi_0^{-1}|k|_g^2 }. } \tag{129} \]"
+263-local,130,4485-4486,"\[ \boxed{ \chi_{nn}(i\omega,k) = \frac{\mathcal D_0|k|_g^2} {\hbar^2\omega^2+E_k^2}. } 
+\tag{130} \]"
+263-local,131,4490-4490,\[ \boxed{ d\mu_k(E) = \frac{\mathcal D_0|k|_g^2}{2E_k} \delta_{E_k}(dE). } \tag{131} \]
+263-local,132,4494-4494,\[ \boxed{ Z_k = \frac{\mathcal D_0|k|_g^2}{2E_k}>0. } \tag{132} \]
+263-local,133,4498-4498,\[ \boxed{ M_r(k) = \frac{\mathcal D_0|k|_g^2}{2} E_k^{r-1}. } \tag{133} \]
+263-local,134,4502-4502,"\[ M_0(k) = \frac{\mathcal D_0|k|_g^2}{2E_k}, \tag{134} \]"
+263-local,135,4504-4504,"\[ M_{1/2}(k) = \frac{\mathcal D_0|k|_g^2}{2\sqrt{E_k}}, \tag{135} \]"
+263-local,136,4506-4506,"\[ M_1(k) = \frac{\mathcal D_0|k|_g^2}{2}, \tag{136} \]"
+263-local,137,4508-4508,"\[ M_3(k) = \frac{ \hbar^2c_\*^2\mathcal D_0|k|_g^4 }{2}, \tag{137} \]"
+263-local,138,4510-4510,"\[ M_{-1}(k)=\frac{\chi_0}{2}, \tag{138} \]"
+263-local,139,4512-4512,"\[ M_{-3}(k)=\frac{\chi_0}{2E_k^2}, \tag{139} \]"
+263-local,140,4514-4514,\[ M_{-5}(k)=\frac{\chi_0}{2E_k^4}. \tag{140} \]
+263-local,141,4518-4518,\[ \boxed{ \frac{M_3(k)}{M_1(k)} = E_k^2 = \hbar^2c_\*^2|k|_g^2. } \tag{141} \]
+263-local,142,4522-4522,\[ \boxed{ \frac{M_1(k)}{M_0(k)} = \hbar c_\*|k|_g. } \tag{142} \]
+263-local,143,4526-4526,\[ \boxed{ \frac{M_{1/2}(k)^2}{M_0(k)M_1(k)} =1. } \tag{143} \]
+263-local,144,4530-4530,"\[ \boxed{ p_k(R) = \begin{cases} 0,&R\<E_k,\\ 1,&R\geq E_k. \end{cases} } \tag{144} \]"
+263-local,145,4538-4538,\[ -\partial_{k_i}\partial_{k_j}M_{-1} = 2\hbar^2c_\*^2g^{ij}M_{-3}. \tag{145} \]
+263-local,146,4542-4542,\[ M_{-1}(k)=\frac{\chi_0}{2}. \tag{146} \]
+263-local,147,4546-4546,\[ -\partial_{k_i}\partial_{k_j}M_{-1}=0. \tag{147} \]
+263-local,148,4550-4550,\[ 2\hbar^2c_\*^2g^{ij}M_{-3} = \frac{\chi_0g^{ij}}{|k|_g^2}. \tag{148} \]
+263-local,149,4554-4555,"\[ \boxed{ -\partial_{k_i}\partial_{k_j}M_{-1} \neq 2\hbar^2c_\*^2g^{ij}M_{-3}. } \tag{149} 
+\]"
+263-local,150,4559-4560,"\[ \boxed{ \Gamma_{\theta}^{(2)}(i\omega,k) = \hbar^2\chi_0\omega^2 + \mathcal D_0|k|_g^2. }
+ \tag{150} \]"
+263-local,151,4564-4565,"\[ \boxed{ \Gamma_{nn}^{(2)}(i\omega,k) = \chi_0^{-1} + \frac{\hbar^2\omega^2} {\mathcal 
+D_0|k|_g^2}. } \tag{151} \]"
+263-local,152,4569-4570,"\[ \boxed{ \Gamma_{\theta}^{(2)} = \chi_0\mathcal D_0|k|_g^2 \Gamma_{nn}^{(2)}. } \tag{152} 
+\]"
+263-local,153,4580-4580,\[ D_h\theta_x = \frac{\theta_{x+h}-\theta_x}{h}. \tag{153} \]
+263-local,154,4584-4584,\[ \boxed{ \widehat k_h = \frac2h\sin\left(\frac{kh}{2}\right). } \tag{154} \]
+263-local,155,4588-4588,\[ \widehat k_h = k-\frac{k^3h^2}{24} +\frac{k^5h^4}{1920} +O(h^6). \tag{155} \]
+263-local,156,4592-4592,\[ \boxed{ E_h(k)=\hbar c_\*|\widehat k_h|. } \tag{156} \]
+263-local,157,4596-4596,\[ \boxed{ \frac{E_h(k)}{E(k)} = 1-\frac{k^2h^2}{24} +O(h^4). } \tag{157} \]
+263-local,158,4600-4601,"\[ \boxed{ \chi_h(i\omega,k) = \frac{\mathcal D_0\widehat k_h^2} {\hbar^2\omega^2+ 
+\hbar^2c_\*^2\widehat k_h^2}. } \tag{158} \]"
+263-local,159,4605-4605,\[ \lim_{h\to0}\widehat k_h=k. \tag{159} \]
+263-local,160,4609-4610,"\[ \boxed{ \lim_{h\to0}\chi_h(i\omega,k) = \frac{\mathcal D_0k^2} 
+{\hbar^2(\omega^2+c_\*^2k^2)}. } \tag{160} \]"
+263-local,161,4614-4614,\[ \boxed{ E_h(k)-E(k)=O(h^2). } \tag{161} \]
+263-local,162,4620-4620,"\[ \boxed{ W[J]=\frac12\langle J,\chi J\rangle. } \tag{162} \]"
+263-local,163,4624-4624,\[ \varphi=\frac{\delta W}{\delta J} =\chi J. \tag{163} \]
+263-local,164,4628-4629,"\[ \boxed{ \Gamma[\varphi] = \sup_J \left\{ \langle J,\varphi\rangle-W[J] \right\}. } 
+\tag{164} \]"
+263-local,165,4633-4633,"\[ \boxed{ \Gamma[\varphi] = \frac12\langle\varphi,\chi^{-1}\varphi\rangle. } \tag{165} \]"
+263-local,166,4637-4637,"\[ \boxed{ W^{(2)}=\chi, \qquad \Gamma^{(2)}=\chi^{-1}. } \tag{166} \]"
+263-local,167,4641-4641,\[ \boxed{ W^{(2)}\Gamma^{(2)}=\mathbf1 } \tag{167} \]
+263-local,168,4649-4649,\[ \boxed{ 0\preceq\chi_h\preceq\chi_0\mathbf1. } \tag{168} \]
+263-local,169,4653-4653,\[ \boxed{ \chi_h\xrightarrow{\mathrm{strong}}\chi. } \tag{169} \]
+263-local,170,4657-4657,\[ \chi_h^{1/2} \xrightarrow{\mathrm{strong}} \chi^{1/2}. \tag{170} \]
+263-local,171,4661-4661,"\[ J_h\rightharpoonup J, \tag{171} \]"
+263-local,172,4665-4665,\[ \boxed{ \liminf_{h\to0} \|\chi_h^{1/2}J_h\|^2 \geq \|\chi^{1/2}J\|^2. } \tag{172} \]
+263-local,173,4669-4669,\[ J_h=J. \tag{173} \]
+263-local,174,4673-4673,\[ \lim_{h\to0} \|\chi_h^{1/2}J\|^2 = \|\chi^{1/2}J\|^2. \tag{174} \]
+263-local,175,4677-4677,\[ \boxed{ W_h\xrightarrow{\mathrm{Mosco}}W. } \tag{175} \]
+263-local,176,4681-4681,\[ \boxed{ \Gamma_h=W_h^\* \xrightarrow{\mathrm{Mosco}} W^\*=\Gamma. } \tag{176} \]
+263-local,177,4690-4693,"\[ \boxed{ \begin{aligned} S=\int dt\,d^dx\sqrt g \Big[ &\hbar\mathbf n^{\mathsf 
+T}D_t\boldsymbol\theta\\ &-\frac12\delta\mathbf n^{\mathsf T} \mathbf C^{-1}\delta\mathbf 
+n\\ &-\frac12(D_i\boldsymbol\theta)^{\mathsf T} \mathbf Dg^{ij}(D_j\boldsymbol\theta) \Big].
+ \end{aligned} } \tag{177} \]"
+263-local,178,4697-4697,"\[ \mathbf C\succ0, \qquad \mathbf D\succ0. \tag{178} \]"
+263-local,179,4701-4701,\[ \boxed{ \mathbf I=\hbar^2\mathbf C. } \tag{179} \]
+263-local,180,4705-4705,\[ \boxed{ \mathbf D=\hbar^2c_\*^2\mathbf C. } \tag{180} \]
+263-local,181,4709-4709,\[ \mathbf D=c_\*^2\mathbf I. \tag{181} \]
+263-local,182,4713-4713,\[ \boxed{ \mathbf I^{-1/2} \mathbf D \mathbf I^{-1/2} = c_\*^2\mathbf1. } \tag{182} \]
+263-local,183,4717-4718,"\[ \boxed{ I_s^{-1/2} C_s^{ij} I_s^{-1/2} \longrightarrow c_\*^2g^{ij}\mathbf1_s, \qquad 
+\forall s. } \tag{183} \]"
+263-local,184,4722-4722,"\[ \boxed{ G^{\mu\nu} = \operatorname{diag} (1,-c_\*^2g^{ij}). } \tag{184} \]"
+263-local,185,4726-4728,"\[ \boxed{ S_{\mathrm{TFT}} = \frac12 \int dt\,d^dx\sqrt g\, 
+(\partial_\mu\boldsymbol\theta)^{\mathsf T} \mathbf I G^{\mu\nu} 
+(\partial_\nu\boldsymbol\theta), \qquad \mathbf I\succ0. } \tag{185} \]"
+263-local,186,4737-4738,"\[ \boxed{ \lim_{N\to\infty} \frac{\chi_N(i\omega,k)}{A_N} \overset{?}{=} 
+\widetilde\chi_{\mathrm{TFT}}(i\omega,k). } \tag{186} \]"
+263-local,187,4742-4743,"\[ \boxed{ \lim_{\Lambda\to\infty} \lim_{N\to\infty} \frac{\chi_{N,\Lambda}(i\omega,k)}{A_N}
+ \overset{?}{=} \widetilde\chi_{\mathrm{TFT}}(i\omega,k). } \tag{187} \]"
+263-local,188,4747-4748,"\[ \boxed{ \Gamma_{\mathrm{micro}}^{(2)} \overset{?}{\longrightarrow} 
+\Gamma_{\mathrm{TFT}}^{(2)}. } \tag{188} \]"
+263-local,189,4752-4753,"\[ \boxed{ \Gamma_{\mathrm{micro}} \overset{?}{\xrightarrow{\mathrm{Mosco}}} 
+\Gamma_{\mathrm{TFT}}. } \tag{189} \]"
+263-local,190,4764-4771,"\[ \boxed{ \begin{gathered} \underbrace{H_N,\ Q_N,\ |\Omega_N\rangle} _{\text{Original 
+microscopic architecture}} \\[5pt] \Downarrow\\[5pt] \underbrace{K_N,\ d\mu_N(E),\ M_{r,N}} 
+_{\text{Exact spectral reconstruction}} \\[5pt] \Downarrow\\[5pt] \underbrace{aA_N\leq 
+M_{1,N}\leq bA_N} _{\text{Microscopic first-moment control}} \\[5pt] \Downarrow\\[5pt] 
+\underbrace{Q_{N,\Lambda} =f_\Lambda(\operatorname{ad}_{H_N})Q_N} _{\text{Exact ultraviolet 
+filtering}} \\[5pt] \Downarrow\\[5pt] \underbrace{ M_{3,N}^{(\Lambda)} 
+\leq\frac{\Lambda^2}{4}M_{1,N} }_{\text{Ultraviolet moment control}} \end{gathered} } 
+\tag{190} \]"
+263-local,191,4775-4781,"\[ \boxed{ \begin{gathered} \underbrace{ \sup_N\frac{M_{1,N}}{M_{0,N}}<\infty 
+}_{\text{Bounded witness energy}} \\[5pt] + \\[5pt] \underbrace{ \inf_N 
+\frac{M_{1/2,N}^2}{M_{0,N}M_{1,N}}>0 }_{\text{Positive witness overlap}} \\[5pt] 
+\Downarrow\\[5pt] \underbrace{ p_N(R_\*)\geq\frac{q_\*^2}{4}>0 }_{\text{Finite-energy 
+spectral survival}} \\[5pt] \Downarrow\\[5pt] \underbrace{ 
+\inf_N\frac{M_{1,N}^{(\Lambda)}}{A_N}>0 }_{\text{Filtered first-moment survival}} 
+\end{gathered} } \tag{191} \]"
+263-local,192,4785-4791,"\[ \boxed{ \begin{gathered} \underbrace{ 0\<a_\Lambda \leq\frac{M_{1,N}^{(\Lambda)}}{A_N} 
+\leq b }_{\text{Spectral survival}} \\[5pt] + \\[5pt] \underbrace{ 
+\frac{M_{3,N}^{(\Lambda)}}{A_N} \leq\frac{b\Lambda^2}{4} }_{\text{Ultraviolet stability}} 
+\\[5pt] + \\[5pt] \underbrace{ \sup_N \frac{|\chi_N-\chi_{N,\Lambda}|}{A_N} 
+\leq\frac{4b}{\Lambda^2} }_{\text{Uniform filter removal}} \\[5pt] \Downarrow\\[5pt] 
+\underbrace{ \lim_{\Lambda\to\infty} \lim_{N\to\infty} \frac{\chi_{N,\Lambda}}{A_N} 
+}_{\text{Continuum spectral reconstruction}} \end{gathered} } \tag{192} \]"
+263-local,193,4795-4799,"\[ \boxed{ \begin{gathered} \underbrace{ \Gamma_{\mathrm{micro}}^{(2)} }_{\text{Bottom-up 
+reconstruction}} \\[5pt] \updownarrow\quad\text{Matching required} \\[5pt] \underbrace{ 
+\Gamma_{\mathrm{TFT}}^{(2)} }_{\text{Top-down construction}} \\[5pt] \Downarrow\\[5pt] 
+\underbrace{ I_s^{-1/2}C_s^{ij}I_s^{-1/2} \longrightarrow c_\*^2g^{ij}\mathbf1_s 
+}_{\text{Universal causal geometry}} \end{gathered} } \tag{193} \]"
+263-local,194,4806-4806,"\[ \boxed{ \mathcal E_N := \frac{M_{1,N}}{M_{0,N}}. } \tag{194} \]"
+263-local,195,4808-4808,"\[ \boxed{ \mathcal Q_N := \frac{M_{1/2,N}^2} {M_{0,N}M_{1,N}}. } \tag{195} \]"
+263-local,196,4812-4812,\[ \boxed{ \limsup_{N\to\infty}\mathcal E_N<\infty } \tag{196} \]
+263-local,197,4816-4816,\[ \boxed{ \liminf_{N\to\infty}\mathcal Q_N>0. } \tag{197} \]
+263-local,198,4820-4822,"\[ \boxed{ \begin{gathered} \limsup_{N\to\infty}\mathcal E_N<\infty, \\ 
+\liminf_{N\to\infty}\mathcal Q_N>0 \\[5pt] \Downarrow\\[5pt] \exists R<\infty: 
+\liminf_{N\to\infty} \frac{\int_0^R E\,d\mu_N(E)} {M_{1,N}}>0. \end{gathered} } \tag{198} \]"
+263-local,199,4826-4826,\[ \boxed{ \lim_{N\to\infty}\mathcal E_N(k) = \hbar c_\*|k|_g } \tag{199} \]
+263-local,200,4830-4830,\[ \boxed{ \lim_{N\to\infty}\mathcal Q_N(k)=1. } \tag{200} \]

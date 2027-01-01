@@ -1,0 +1,194 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\raggedbottom
+\begin{document}
+{\small THIS FROM THAT \hfill SPECTRAL--LEGENDRE RECONSTRUCTION}\\[8pt]
+{\LARGE\bfseries Fixed-energy separation without a gap}\\[4pt]
+{\large Proof supplement to TFT-SLR-A01 through TFT-SLR-611}
+\section{The comparison problem}
+Let $K=H-E_0\ge0$ on a finite physical sector. For each of the staggered vector and scalar probes $f$, define
+\[
+ d\mu=\langle f,P_K(dE)f\rangle,\quad M_r=\int_{E>0}E^r\,d\mu,\quad
+ d\nu=E\,d\mu/M_1,\qquad M_1>0.
+\]
+Write $p(c)=\nu([0,c])$, $F(\lambda)=\int h(E)d\nu$ with $h(E)=(E^2+\lambda^2)^{-1}$.
+We seek a lower bound on $D=p_v(c)-p_s(c)$ in Hamiltonian energy units.
+The two-site scalar bond terms cancel by distinct-site commutativity, so its probability is undefined. At this size both vector momentum indices equal one.
+
+\textbf{608--610B.} With $J=\alpha N>0$, taking the real part of $(E-i\Lambda/J)^{-1}$ gives
+\[
+ T=\int\frac{d\nu}{J^2E^2+\Lambda^2}=J^{-2}F(\Lambda/J).
+\]
+For a residual $r=f-(K-i\Lambda/J)x$, the inverse norm is at most $J/\Lambda$, giving $|T-\widetilde T|\le\|f\|\|r\|/(J\Lambda M_1)$ at fixed exact $K,f$. This does not cover errors in $E_0$ or $f$. Jensen's inequality gives $T\ge(J^2 M_3/M_1+\Lambda^2)^{-1}$.
+Put $B=\|f\|^2/M_1\ge\int E^{-1}d\nu$. A zero-energy component can make this inequality strict. Since $1_{E\le C/J}\le C/(JE)$ on $E>0$ and $(JE-\Lambda)^2\ge0$,
+\[
+ p(C/J)\le CB/J,\qquad T\le B/(2J\Lambda).
+\]
+Thus $B=o(N)$ obstructs survival in the shrinking window. This does not obstruct a fixed $c$.
+
+\begin{theorem}[610C and 611]
+Let $0\le g<c$ be a lower support bound for the vector. If $v\le F_v$, $F_s\le u$ and $a=h(c)$, then
+\[
+ D\ge\frac{v-a}{h(g)-a}-\frac{u}{a}.
+\]
+\end{theorem}
+\begin{proof}
+On the vector support $h\le a+(h(g)-a)1_{E\le c}$. On the scalar support $h\ge a1_{E\le c}$. Integrate and subtract. For $g=0$, $\lambda=5/6$, $c=10/3$, this gives $(425(v-16u)/36-1)/16$. A uniform excess $v-16u\ge36/425+d$ with $d>0$ therefore guarantees $D\ge425d/576$.
+\end{proof}
+\newpage
+\section{A second bound from the vector inverse moment}
+Set $c=4\lambda$ and $y=\lambda/E$. Then $\lambda^2h=y^2/(1+y^2)$ and $E\le c$ exactly when $y\ge1/4$. No positive lower support estimate is required.
+\begin{theorem}[Companion to 611]
+With $B_v\ge\int E^{-1}d\nu_v$ and the preceding response bounds,
+\[
+ \boxed{D\ge
+ \frac{\lambda^2v-1/17-(4/25)\lambda B_v}{12/25-1/17}
+ -17\lambda^2u.}
+\]
+\end{theorem}
+\begin{proof}
+The tangent at $y=2$ majorizes the entire nonnegative half-line since
+\[
+ \frac{12+4y}{25}-\frac{y^2}{1+y^2}=
+ \frac{(y-2)^2(4y+3)}{25(1+y^2)}\ge0.
+\]
+For $y<1/4$ the kernel is at most $1/17$. Combining the two estimates gives
+\[
+ \frac{y^2}{1+y^2}\le\frac1{17}
+ +\left(\frac{12}{25}-\frac1{17}\right)1_{y\ge1/4}+\frac4{25}y.
+\]
+Integrate against $\nu_v$, use $\int y\,d\nu_v\le\lambda B_v$, then subtract $p_s\le17\lambda^2u$. Lean's \texttt{finiteComparison} checks this step for finite weighted sums at $\lambda=5/6$.
+\end{proof}
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$N$ & $\rho$ & $B_v$ input & 611 with $g=0$ & Inverse moment\\
+\midrule
+4&9&0.645648&0.032990&0.059560\\
+6&9&0.903941&0.089865&0.211523\\
+4&64&0.914483&0.163007&0.281741\\
+6&64&1.262858&0.237992&0.443583\\
+\bottomrule
+\end{tabular}
+\end{center}
+The entries are rounded conditional lower bounds. Four-site norms are direct. Six-site norms use $\|f\|=\epsilon J\Lambda M_1/\|r\|$ from the recorded error formula with nonzero residual and declared $\alpha=1$. Rounding and ground identification are outside this calculation. At $(4,9)$ an independent 610 archive transform yields the stronger $0.149552$ at the same cutoff.
+
+\textbf{Uniform criterion.} Write $b=12/25-1/17$. If
+$\lambda^2v-(4/25)\lambda B_v-17b\lambda^2u\ge1/17+d$ for all sufficiently large even sizes with a common $d>0$, then $\liminf D\ge d/b$.
+The data do not establish this premise. For instance, continuing both channels with the same single excitation above $c$ gives $D=0$ at every larger size and preserves all four observed rows. This is a counterexample to inference from finite data alone, without imposing the microscopic Hamiltonian.
+\newpage
+\section{What would close the persistence argument?}
+\begin{theorem}[610D]
+Suppose for all sufficiently large even $N$ that $\int E^2d\nu_v\le A$ and $\int E^{-1}d\nu_s\le B_s$ with $B_s>0$. If $AB_s^2<4/27$, a common cutoff gives strict uniform separation.
+\end{theorem}
+\begin{proof}
+Bound the vector tail by $A/c^2$ and the scalar low band by $cB_s$. At $c=2/(3B_s)$,
+\[
+ D\ge 1-A/c^2-cB_s=1/3-9AB_s^2/4>0.
+\]
+This cutoff may differ from the value on page 2. The hypothesis uses the scalar inverse moment, whereas page 2 uses the vector inverse moment.
+\end{proof}
+\begin{theorem}[265--266]
+For one channel suppose $M_0\ge c_0 A_N$, $M_1\le b A_N$ and $M_{-1}\le C A_N$, with all constants and $A_N$ positive. Then
+\[
+ M_0\le\sqrt{bC}A_N,\qquad
+ p(R)\ge\frac{(c_0-b/R)_+^2}{Cb}\qquad(R>0).
+\]
+\end{theorem}
+\begin{proof}
+Cauchy--Schwarz gives $M_0^2\le M_{-1}M_1$. Above $R$ the mass of $\mu$ is at most $M_1/R$. Apply the same inequality to $(0,R]$ to get $(c_0-b/R)_+^2 A_N^2\le M_{-1}p(R)M_1$.
+\end{proof}
+\textbf{Schur reconstruction (470, 571, 578).}
+For self-adjoint diagonal blocks $A,B$ and lower block $V$, set $G=(B-zI)^{-1}$ and $S=A-zI-V^\dagger GV$. When both inverses exist, the block equations give
+\[
+ y=G(f_Q-Vx),\quad x=S^{-1}b_R(z),\quad b_R(z)=f_P-V^\dagger G f_Q .
+\]
+Substitute into $f_P^\dagger x+f_Q^\dagger y$ to obtain
+$b_R(\bar z)^\dagger S^{-1}b_R(z)+f_Q^\dagger G f_Q$ since $G(z)^\dagger=G(\bar z)$. At zero frequency use the ground-lifted invertible operator and multiply by two for static susceptibility. A degenerate ground space requires lifting the full kernel or restricting to its complement.
+
+\textbf{Stability (564--568).} Insert $\widetilde K-K$ between the two inverses. For positive lower spectral bounds $\delta,\widetilde\delta$, submultiplicativity gives the inverse difference bound in 565. Taking twice its quadratic form gives 566. With $R=\widetilde K-K$, sandwich $-\epsilon I\preceq K^{-1/2}RK^{-1/2}\preceq\epsilon I$ by $K^{1/2}$ to get 568.
+\newpage
+\appendix
+\section{Earlier proofs: physical subspace and source duality}
+Throughout, finite-dimensional Hamiltonians are self-adjoint. All spectral statements refer to the physical subspace, and all inverse moments exclude the full ground eigenspace. Write $L=H-E_0$, $P$ for the physical projector, $Q$ for the excited-space projector and $f=QPO\Omega$ for a connected probe. The labels in parentheses refer to the archived registry, not new canonical identifiers.
+\begin{theorem}[Gauge-compatible evolution; SLR.041--048]
+If $[H,P]=0$, the physical subspace is invariant under $e^{-itH/\hbar}$ and the restriction is unitary.
+\end{theorem}
+\begin{proof} Every power of $H$ commutes with $P$, hence so does its exponential. The restriction of the adjoint exponential is its inverse. The constraint projector for a finite group is $P=|G|^{-1}\sum_g U_g$; multiplication and inversion in the group give $P^2=P=P^\dagger$.\end{proof}
+\begin{theorem}[Thermal response and duality; SLR.029--040,107--111]
+For real linear sources $H(J)=H_0-\sum J_iO_i$, the functional $W=\beta^{-1}\log\operatorname{Tr}e^{-\beta H(J)}$ is convex. On a regular source sector where $\chi=W''$ is positive definite, its Legendre conjugate has Hessian $\Gamma''=\chi^{-1}$.
+\end{theorem}
+\begin{proof} Duhamel differentiation and cyclicity give $\partial_iW=\langle O_i\rangle$. For a real direction $u$, put $B=\sum u_i(O_i-\langle O_i\rangle)$. Then
+\[u^T\chi u=\beta\int_0^1\operatorname{Tr}(\rho^{1-s}B\rho^s B)\,ds\ge0,\]
+by diagonalizing $\rho$. In the commuting case this is $\beta\langle B^2\rangle$. Differentiating $\Gamma=J\cdot\Phi-W$ and $\Phi=W'(J)$ gives $d\Gamma=J\cdot d\Phi$ and the inverse Hessian. Differentiating $K\chi=1$ yields $dK=-K(d\chi)K$, hence
+\[\Gamma_{ijk}^{(3)}=-K_{ia}K_{jb}K_{kc}W_{abc}^{(3)}.\]
+In one dimension another differentiation gives $\Gamma''''=3(W''')^2/(W'')^5-W''''/(W'')^4$.\end{proof}
+\section{Spectral representation and inverse kernels}
+\begin{theorem}[Positive response; SLR.045--069]
+For a finite physical Hamiltonian with a unique ground state and Hermitian probes, the symmetric Euclidean response is
+\[d\mu_{ij}=\sum_{n>0}\overline{V_{ni}}V_{nj}\delta_{\Delta_n},\qquad \chi(i\omega)=2\int\frac{E\,d\mu_{\rm sym}(E)}{E^2+\hbar^2\omega^2}.\]
+For a scalar probe, $M_r=\langle f,L^rf\rangle$, $M_1=\tfrac12\langle[O,[H,O]]\rangle$, and $M_{-3}^2\le M_{-1}M_{-5}$.
+\end{theorem}
+\begin{proof} Insert the excited-state resolution of identity. The quadratic form of the measure is a sum of squared transition amplitudes, hence positive. Fourier transforming $e^{-E|\tau|/\hbar}$ with the response normalization gives the displayed kernel. Expanding the double commutator gives twice $\langle O(H-E_0)O\rangle$. Cauchy--Schwarz applied to $E^{-1/2}$ and $E^{-5/2}$ in $L^2(d\mu)$ proves the inequality, with equality for a nonzero measure precisely when supported at one energy.\end{proof}
+\begin{corollary}[Temporal positivity and dispersion]
+With $A=2M_{-1}$, $B=2\hbar^2M_{-3}$, $D=2\hbar^4M_{-5}$ and $K=A^{-1}$, the regular inverse response is
+\[\Gamma^{(2)}=K+\omega^2 KBK+\omega^4(KBKBK-KDK)+O(\omega^6).\]
+The temporal coefficient $I=KBK$ is positive semidefinite. In a scalar channel the fourth-order coefficient is $-\hbar^4(M_{-1}M_{-5}-M_{-3}^2)/(2M_{-1}^3)\le0$.
+\end{corollary}
+\begin{proof} Expand the spectral denominator for frequencies below the visible threshold and multiply the proposed inverse by $A-\omega^2 B+\omega^4D$. The coefficients cancel order by order. Positivity follows by congruence and the preceding inequality.\end{proof}
+If first momentum derivatives vanish, $C^{ij}=-K(\partial_i\partial_j M_{-1})K$. For $I>0$, quadratic real-frequency modes are eigenvalues of $I^{-1/2}(K+C^{ij}k_i k_j)I^{-1/2}$. This is a quadratic approximation, not an exact pole theorem. Universal causal matching requires $C^{ij}=c_*^2g^{ij}I$ in the limit, equivalently $-\partial_i\partial_jM_{-1}=2\hbar^2c_*^2g^{ij}M_{-3}$ under the regular expansion assumptions.
+\begin{theorem}[Infrared threshold; SLR.091--096]
+If $d\mu(E)/dE\sim AE^\alpha$ near zero, $A>0$, the infrared part of $M_{-(2n+1)}$ is finite exactly when $\alpha>2n$. For $0<\alpha<2$, with finite static response and ultraviolet control,
+\[\chi(0)-\chi(i\omega)\sim\frac{\pi A(\hbar|\omega|)^\alpha}{\sin(\pi\alpha/2)}.\]
+\end{theorem}
+\begin{proof} The inverse moment integrates $E^{\alpha-2n-1}$. Subtract the two response integrands and substitute $E=\hbar|\omega|x$; the limiting integral is $2A\int_0^\infty x^{\alpha-1}/(1+x^2)\,dx$. The beta integral evaluates it as stated. The part away from zero is $O(\omega^2)$ under the stated control. The scalar inverse difference follows by division by $\chi(0)\chi(i\omega)$.\end{proof}
+\section{Survival and ultraviolet control}
+\begin{theorem}[Finite-energy survival; SLR.150--163,263]
+Let $A_N>0$ and $0<a\le M_{1,N}/A_N\le b$. Define $d\nu_N=E\,d\mu_N/M_{1,N}$. At fixed $w=\hbar|\omega|>0$, $\liminf\chi_N(i\omega)/A_N>0$ if and only if some finite $R$ satisfies $\liminf\nu_N([0,R])>0$.
+\end{theorem}
+\begin{proof} Put $p_N=\nu_N([0,R])$. The normalized response is bounded below by $2ap_N/(R^2+w^2)$ and above by $2b[p_N/w^2+1/(R^2+w^2)]$. The first bound proves sufficiency. If the response is eventually at least $d>0$, choose $R$ so the second term is below $d/2$; the upper bound forces $p_N\ge dw^2/(4b)$.\end{proof}
+\begin{theorem}[Variational witness]
+Let $u=L^{1/2}f$, $\|u\|^2=M_1>0$. If $\|v\|=1$, $\langle v,Lv\rangle\le E_*$ and $|\langle v,u\rangle|/\|u\|\ge q>0$, then $p(R)\ge(q-\sqrt{E_*/R})_+^2$.
+\end{theorem}
+\begin{proof} Split the overlap by the spectral projection $\Pi=1_{[0,R]}(L)$. Markov's inequality bounds $\|(1-\Pi)v\|^2\le E_*/R$. Cauchy--Schwarz bounds the normalized overlap by $\sqrt{p(R)}+\sqrt{E_*/R}$. Taking $R=4E_*/q^2$ gives $p\ge q^2/4$ when $E_*>0$. The natural witness $v=f/\sqrt{M_0}$ has energy $M_1/M_0$ and squared overlap $M_{1/2}^2/(M_0M_1)$. Neither uniform bound follows solely from positivity.\end{proof}
+\begin{theorem}[Exact spectral filter; SLR.263]
+For $\Lambda>0$ set $F_\Lambda(E)=\Lambda^2/(E^2+\Lambda^2)$ and $O_\Lambda=F_\Lambda(\operatorname{ad}_H)O$. This preserves Hermiticity and gauge invariance when $H,O$ are gauge invariant. Moreover,
+\[d\mu_\Lambda=F_\Lambda^2d\mu,\qquad M_3^{(\Lambda)}\le\frac{\Lambda^2}{4}M_1.\]
+\end{theorem}
+\begin{proof} Matrix units in the energy basis diagonalize $\operatorname{ad}_H$ with eigenvalues $E_m-E_n$. The filter is real and even, and commutes with gauge conjugation. Ground transitions are multiplied by $F_\Lambda(E)$, proving the measure identity. The inequality follows from $(E^2-\Lambda^2)^2\ge0$, which gives $E^2F_\Lambda(E)^2\le\Lambda^2/4$.\end{proof}
+For $p(R)>0$, $M_1^{(\Lambda)}\ge F_\Lambda(R)^2p(R)M_1$. Also $1-F_\Lambda(E)^2\le 2E^2/\Lambda^2$, so the normalized susceptibility error is at most $4b/\Lambda^2$, uniformly in $N$ at nonzero frequency. This does not bound the unfiltered third moment.
+\begin{theorem}[Resolvent and Krylov bounds; SLR.166--170,251]
+For $B=L^2+\Lambda^2$, $\langle u,B^{-1}u\rangle=\sup_x(2\Re\langle u,x\rangle-\langle x,Bx\rangle)$. Restricting $x$ to the span of $L^{2i}u$ yields $b^*G^+b$ with $b_i=M_{2i+1}$ and $G_{ij}=M_{2i+2j+3}+\Lambda^2M_{2i+2j+1}$.
+\end{theorem}
+\begin{proof} Complete the square in the $B$-norm. On the finite trial space, the Gram nullspace is orthogonal to $b$, and maximizing the quadratic gives the pseudoinverse formula. The one-vector trial gives $\chi(i\omega)\ge2M_1^2/(M_3+\hbar^2\omega^2M_1)$. Nested trial spaces give monotone lower bounds.\end{proof}
+\section{Microscopic reduction and composite dynamics}
+The archived Hamiltonian is $H=H_U+H_E+tT$, with centered Hubbard term, electric support energy and gauge-dressed hopping (SLR.192--204). No independent curvature or magnetic term is inserted. The retained-electric exchange model and atomic neutral-band reduction are distinct approximations.
+\begin{theorem}[Exact Schur reduction]
+For orthogonal complementary projections $P,Q$, if $Q(H-z)Q$ is invertible on $Q\mathcal H$, the $P$ block of the resolvent, whenever defined, is the inverse of
+\[S(z)=P(H-z)P-PHQ[Q(H-z)Q]^{-1}QHP.\]
+\end{theorem}
+\begin{proof} Solve the $Q$ component of $(H-z)\psi=f$ with $Qf=0$ and substitute into the $P$ equation. This also reconstructs the eliminated component. The second-order exchange expression follows by expanding the eliminated resolvent about the atomic block, where the relevant denominators are $U$ and $U+\kappa$. Uniform control in refinement is not a consequence of this finite-size identity.\end{proof}
+\begin{theorem}[Path confinement and finite attraction; SLR.208--217]
+For $2m$ distinguishable identical nontrivial characters on an open path, the electric support length is $V_{2m}=\sum_{j=1}^m(x_{(2j)}-x_{(2j-1)})$, equal to the minimum total pair-matching distance. For the archived distinguishable four-carrier kinetic model with irreducible staggered hopping and $\rho>0$, $E_4<2E_2$ for $N\ge2$.
+\end{theorem}
+\begin{proof} Gauss law makes each cut electric exactly when an odd number of characters lies to its left. Adjacent ordered pairing crosses each odd cut once and each even cut zero times; every matching crosses each odd cut at least once. Thus $V_4\le |x_1-x_2|+|x_3-x_4|$. In the product of two pair ground states, the expectation of the four-carrier Hamiltonian is $2E_2-\rho\langle W\rangle$, with $W$ the nonnegative difference of the two potentials. Irreducibility and the nonpositive off-diagonal gauge give strictly positive ground amplitudes by Perron--Frobenius. At $x_1=x_3=1$, $x_2=x_4=2$, $W=2$, so the expectation of $W$ is strictly positive. Rayleigh--Ritz proves the result. Pairing two groups gives the analogous non-strict subadditivity.\end{proof}
+This does not prove infinite-volume binding or finite-density collapse. In the shared four-flag model, $(S_f^-)^2=0$ and commuting distinct flags imply $(\sum_f a_f S_f^-)^5=0$ by the pigeonhole principle. The positive occupation interaction $4Jn_xn_y$ does not alone prove sector repulsion. The archived perturbative slopes SLR.227--229 remain conditional on their degenerate perturbation calculation.
+\section{Ward identities and continuum benchmarks}
+\begin{theorem}[Current spectral identity; SLR.176--182]
+If $i[H/J,O]=\sqrt\lambda\,\mathcal J$, then for dimensionless excitation energies $\varepsilon_n>0$, $\varepsilon_n^2w_n=\lambda|\langle n,\mathcal J\Omega\rangle|^2$.
+\end{theorem}
+\begin{proof} Take the ground-to-excited matrix element of the commutator and square. Thus $d\mu=\lambda\varepsilon^{-2}d\sigma$. If $\sigma((0,x])\le Cx^{1+\eta}$ with $\eta>0$, integration by parts gives $\int_0^x\varepsilon^{-1}d\sigma\le C(1+1/\eta)x^\eta$. This is a sufficient obstruction to the low-energy current survival target.\end{proof}
+\begin{theorem}[Conditional collective action; SLR.230--236]
+Assume a homogeneous phase-density effective theory with positive stiffness $D$ and inverse compressibility $e''(n_0)>0$. Its quadratic action reduces to
+\[S_\theta=\frac12\int dt\,dx\left[\frac{\hbar^2}{e''(n_0)}\dot\theta^2-D(\partial_x\theta)^2\right],\qquad c_s^2=De''(n_0)/\hbar^2.\]
+\end{theorem}
+\begin{proof} In the density-phase action, complete the square in $\delta n$ or solve its algebraic equation $\delta n=-\hbar\dot\theta/e''$. The Euler--Lagrange equation for $\theta$ is the wave equation with the displayed speed.\end{proof}
+The reference action proves a conditional acoustic limit, not that the original matter-electric model is a Luttinger liquid. Neither a boundary twist nor a first-moment lower bound alone establishes a gapless pole. For a single pole with energy $E_h\sim Ah^d$, weight $w_h\sim Bh^b$ and probe normalization $r_h\sim Rh^{-z}$, the residue is $2r_h^2E_hw_h/\hbar^2$; it has a positive finite limit exactly when $2z=d+b$. This is an algebraic scaling criterion, not a microscopic existence proof.
+\section{Continuum inversion and outstanding obligations}
+If $A_h,A\succeq m1$ on a common Hilbert space, $A_h^{-1}-A^{-1}=A_h^{-1}(A-A_h)A^{-1}$ implies $\|A_h^{-1}-A^{-1}\|\le m^{-2}\|A_h-A\|$. Mosco convergence of proper lower-semicontinuous convex functionals on a Hilbert space is preserved by convex conjugacy (invoked standard theorem, not a new proof). Its microscopic hypotheses, common-space embeddings and renormalized source normalization must be established separately. The surviving response need not be a single pole, and a common causal speed across sectors and higher-vertex matching to SM+GR remain open.
+\end{document}
