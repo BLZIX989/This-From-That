@@ -1,0 +1,17 @@
+{
+  "parent": "3209bd6856e4ee642b694be8ba74edd8645b242d",
+  "parent_remote_scoped_and_aggregate_success": [
+    53210746316,
+    53210746297,
+    53210750092,
+    53210750073
+  ],
+  "finite_local_replay": "passed; six tested standard top ranks",
+  "tested_cells": 28224,
+  "directed_symmetry_checks": 677376,
+  "registered_equations": 22,
+  "lean_declarations": 13,
+  "lean_status": "pending remote scoped check",
+  "all_resolution_proofs": "analytical",
+  "compiled_pdf": false
+}

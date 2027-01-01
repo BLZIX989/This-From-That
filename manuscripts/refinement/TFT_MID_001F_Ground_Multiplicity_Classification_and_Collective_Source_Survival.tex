@@ -1,0 +1,173 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry,hyperref}
+\geometry{margin=1in}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\tag{MID.001F.#1}}
+\title{TFT--MID--001F: Ground Multiplicity Classification and Collective Source Survival}
+\author{Keith Blaze --- This From That: Unity Without Degeneracy}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the unchanged closed ordered regular 16-cell REC-E radial-affine CAL.524 reference family, cyclic coordinate symmetry and a Clifford algebra of sign-reflection symmetries are derived at every resolution. The standard one-copy adjacency is exactly four copies of a reduced Hermitian operator; the actual multiplicity problem is simplicity of its upper edge, not merely Kramers degeneracy. Certified finite signed-factor residuals establish simplicity of that reduced edge at the tested resolutions. The new spatial symmetry strengthens MID-E's atomic obstruction to collapse of macroscopic coordinate-source mass from divisibility by eight to divisibility by sixteen. A uniform positive lower bound follows at every sufficiently fine resolution with rank at most twelve. In particular rank eight cannot realize the previously remaining alternating-edge localization mechanism. Rank sixteen collapse would require exactly the eight signed alternating-edge midpoints. Neither eventual rank four nor unconditional source survival, finite positive-energy weight, fixed-distance response or a causal cone is established.
+\end{abstract}
+\section{Exact coordinate symmetries}
+Keep the original FM.14--19 Hamiltonian and the conditional geometry and CAL transporter of MID-C--E. Work in one standard flag copy, with Hermitian adjacency $B_m$ and $L_m=4I-B_m$. In integer barycentric coordinates $a_i\ge0$, $\sum a_i=m$, use $x=(a_0,a_0+a_1,a_0+a_1+a_2)$, $x_0=0$ and $x_1,x_2,x_3$ the three cumulative coordinates. The ordered Freudenthal simplices are precisely closures of the chambers cut by
+\begin{equation}
+ x_j-x_i\in\mathbb Z\quad(0\le i<j\le3),\qquad 0\le x_1\le x_2\le x_3\le m.
+ \id{01}
+\end{equation}
+Indeed away from these walls each coordinate has fixed integer floor, and its three fractional parts are strictly ordered. The closures are the unit Freudenthal tetrahedra restricted to the ordered chamber, whose boundary hyperplanes also belong to the arrangement. Every difference of cumulative coordinates is a consecutive coordinate sum along the cyclic order of $a$. A wrapped cyclic interval has sum $m$ minus the complementary consecutive sum. Thus cyclic shift $g:i\mapsto i+1\pmod4$ and reversal $h:i\mapsto-i\pmod4$ preserve the walls and their chambers; sign changes map coordinate-ordered coarse parents to other such parents. Shared lattice keys are determined by the signed coarse vertex and its integer weight, so these maps are globally consistent across parent faces. All terminal affine constructions commute with the corresponding ambient orthogonal maps and radial normalization.
+
+In the color frame of MID-D, the color of each lattice vertex is
+\begin{equation}
+ c(a)=3m-\sum_{i=0}^3 i a_i\pmod4,\qquad
+ c(ga)=c(a)-m,\quad c(ha)=6m-c(a)\pmod4 .
+ \id{02}
+\end{equation}
+The common color permutation $j$ induced by each map acts by conjugation on internal transpositions and shared-face projectivities: $\pi_{ky,kx}=j\pi_{yx}j^{-1}$. The representation matrix $\rho(j)$ implements the frame change. A proper ambient rotation $k$ of unit quaternions has the form $k(p)=u p v^{-1}$: multiply on the left by $\overline{k(1)}$ to fix $1$, then its restriction to the imaginary three-plane is an ordinary proper rotation, implemented by quaternion conjugation. CAL gives
+\begin{equation}
+ q_{ky,kx}=v q_{yx}v^{-1},\qquad
+ (V_k f)_{kx}=(\rho(j)\otimes v)f_x,\quad [V_k,B_m]=0.
+ \id{03}
+\end{equation}
+For every improper map, compose a proper map with quaternion conjugation $r$. MID.001D.05 gives a unitary $U$ covering $r$ that anticommutes with $B_m$, and MID.001D.26 gives the site-local unitary $T$ that also anticommutes. Their product commutes with $B_m$. Thus every element of
+\begin{equation}
+ G=(\mathbb Z_2)^4\rtimes D_4,\qquad |G|=128
+ \id{04}
+\end{equation}
+has a commuting unitary lift covering its spatial action on the standard operator. We need neither a faithful linear representation of $G$ nor a consistent phase choice for all lifts. The normalized spatial marginal of every spectral projector of $B_m$ is $G$-invariant. This does not assert that arbitrary coordinate permutations preserve the ordered refinement.
+
+\section{Clifford reduction and the exact remaining multiplicity question}
+Let $e_0=1,e_1=\mathbf i,e_2=\mathbf j,e_3=\mathbf k$. The single-coordinate reflection $g_i$ is
+\begin{equation}
+ g_i(p)=-e_i\bar p e_i .
+ \id{05}
+\end{equation}
+It preserves the color labels. By (03) and MID.001D.05 the unitary $(U_if)_{g_i x}=(I_F\otimes\bar e_i p_x)f_x$ anticommutes with $B_m$. Write $J_F$ for the quarter-turn in the real standard flag plane and $\eta_x$ for the sign of the determinant of the intermediate vertices in color order. Then $T_x=\eta_x J_F\otimes I$ is the site-local anticommuting operator of MID-D. As $\eta_{g_i x}=-\eta_x$, the commuting operators $S_i=TU_i$ satisfy
+\begin{equation}
+ (S_if)_{g_i x}=-\eta_x(J_F\otimes \bar e_i p_x)f_x,\qquad [S_i,B_m]=0.
+ \id{06}
+\end{equation}
+Multiplying these formulas and using $J_F^2=-I$ gives
+\begin{equation}
+ (S_iS_j f)_{g_i g_j x}=(I_F\otimes(-\bar e_i e_j))f_x,
+ \qquad S_iS_j+S_jS_i=-2\delta_{ij}I.
+ \id{07}
+\end{equation}
+These are four skew-unitary Clifford generators; their commutation is exact at all resolutions. Let $i$ without boldface denote the complex scalar and set
+\begin{equation}
+ Z_1=iS_0S_1,\qquad Z_2=iS_2S_3,\qquad
+ E_{ab}=\tfrac14(I+aZ_1)(I+bZ_2),\quad a,b\in\{1,-1\}.
+ \id{08}
+\end{equation}
+The $Z$'s are commuting Hermitian involutions commuting with $B_m$. The $E$'s are orthogonal and sum to identity. Left multiplication by $S_0$ exchanges the two $Z_1$ signs without changing $Z_2$; $S_2$ exchanges the $Z_2$ signs without changing $Z_1$. Hence the restrictions of $B_m$ to the four subspaces are mutually unitarily equivalent:
+\begin{equation}
+ B_m\simeq I_4\otimes B^{\rm red}_m,\qquad
+ r_m=4\dim_{\mathbb C}\ker(B^{\rm red}_m-\beta_m I).
+ \id{09}
+\end{equation}
+Here $\beta_m$ denotes the standard upper edge and $r_m$ its complex per-copy rank (the true reference ground eventually by MID-E). Each original terminal center lies strictly inside its coarse orthant: the terminal barycentric construction uses strictly positive coefficients of all intermediate vertices, and a nondegenerate intermediate tetrahedron has a vertex with each coordinate positive in magnitude. Thus every raw coordinate is nonzero. In the spin convention of MID-C the constant fiber actions of $Z_1,Z_2$ are $D_1=I_F\otimes\operatorname{diag}(1,-1)$ and $D_2=-D_1$; their spatial actions are $g_0g_1$ and $g_2g_3$ respectively. Select representatives $x$ with $p_0,p_2>0$ from the free order-four orbits. The isometry onto $E_{++}$ is
+\begin{equation}
+ (Qv)_{(g_0g_1)^a(g_2g_3)^b x}=\tfrac12 D_1^aD_2^b v_x,\qquad a,b\in\{0,1\}.
+ \id{10}
+\end{equation}
+Since $B_mQ=QB_m^{\rm red}$, its entries are obtained from the representative block rows alone:
+\begin{equation}
+ (B_m^{\rm red})_{x,y}=\sum_{a,b=0}^1 (B_m)_{x,(g_0g_1)^a(g_2g_3)^b y}D_1^aD_2^b,
+ \qquad \dim B_m^{\rm red}=64m^3.
+ \id{11}
+\end{equation}
+The original per-copy dimension is $256m^3$. The quaternionic antiunitary $\Theta$ of MID-C commutes with the real flag and left quaternion actions, hence with $S_i$ and $B_m$. Since $\Theta^2=-I$, it reverses both $Z$ signs. The antiunitary $S_0S_2\Theta$ preserves $E_{++}$ and squares to $+I$:
+\begin{equation}
+ (S_0S_2\Theta)^2=I,\qquad [S_0S_2\Theta,B_m]=0.
+ \id{12}
+\end{equation}
+The reduced operator admits a real form. This alone provides no positivity-improving semigroup or simplicity theorem. In particular one cannot apply Perron--Frobenius to arbitrary signed or complex transporting matrices.
+
+\section{Finite certified rank}
+The replay constructs the exact reduced block entries by directed quaternion interval arithmetic inherited from MID-D, rounding each real and imaginary component to integers over $S=10^7$. There are at most four incoming links and four fiber entries per link per row; even if quotient contributions coincide, the triangle inequality and Hermiticity of the rounded quotient give
+\begin{equation}
+ \|B^{\rm red}-B_{\mathbb Z}/S\|\le 32/S .
+ \id{13}
+\end{equation}
+At a rational $t$ below the candidate top and above all other proposed eigenvalues, a symmetric sparse factorization proposes an integer complex matrix $C$ and diagonal $J$ with entries $\pm1$, exactly one of them negative. For $T_0=10^6$ and permutation matrix $P$, replay verifies integer residual
+\begin{equation}
+ R=tT_0^2 I-(T_0^2/S)P B_{\mathbb Z}P^* - CJC^*,\qquad
+ \frac{\|R\|_\infty}{T_0^2}+\frac{32}{S}<\delta,\quad \delta=3/1000 .
+ \id{14}
+\end{equation}
+In the implementation $\|R\|_\infty$ is bounded by the maximum row sum of absolute real plus absolute imaginary parts. The factorization is not assumed correct: exact integer residuals are checked. Cauchy--Schwarz bounds the sum of absolute real or imaginary elementary products in each entry of the signed product by the largest squared row norm of $C$. Adding the target entry bound is checked to be strictly below $2^{53}$; binary64 sparse products then operate exactly on these integers. Row sums and Rayleigh scalar products use arbitrary-precision integers. The checked margin yields
+\begin{equation}
+ (t+\delta)I-P B^{\rm red}P^*\succcurlyeq T_0^{-2}CJC^*.
+ \id{15}
+\end{equation}
+On the kernel of the adjoint of the single negative column, the right side is positive semidefinite. The min--max principle therefore permits at most one eigenvalue of $B^{\rm red}$ strictly above $t+\delta$. An independent integer Rayleigh certificate gives $\beta_m>t+\delta$. Hence the top is simple:
+\begin{equation}
+ \#\{\lambda(B^{\rm red}_m)>t+\delta\}=1,\qquad r_m=4 .
+ \id{16}
+\end{equation}
+The verified reduced dimensions and strict thresholds are:
+\[
+\begin{array}{c|r|c|c}
+ m&\dim B_m^{\rm red}&t+\delta&r_m\\\hline
+ 1&64&3103/1000&4\\
+ 2&512&3383/1000&4\\
+ 3&1728&3415/1000&4\\
+ 4&4096&3427/1000&4\\
+ 5&8000&3431/1000&4\\
+ 6&13824&3433/1000&4
+\end{array}
+\]
+At $m=2,3,4,5$ the actual neutral ground is standard by MID-C/D, so its full complex rank including both copies is eight. At $m=1,6$ the present certificate concerns the standard upper edge only; no cross-isotype ordering at these resolutions is inferred from it.
+These are finite certificates only. Even a sequence of strictly positive finite gaps tending to zero supplies no eventual simplicity without an all-resolution argument.
+
+\section{Stronger macroscopic coherence theorem}
+Let $P_m$ be the standard top projector, $\mu_m(x)=\operatorname{tr}(P_m)_{xx}/r_m$ and $\pi_m(x,y)=\|(P_m)_{xy}\|_{\rm HS}^2/r_m$. Use the aggregate coordinate-source mass of MID-D/E:
+\begin{equation}
+ \mathcal W_m=\tfrac12\sum_{x,y}|p_x-p_y|^2\pi_m(x,y).
+ \id{17}
+\end{equation}
+Let $Z$ be the excluded coarse axes and four nonalternating coordinate-edge families of MID-E. Its ground cutoff theorem gives a fixed neighborhood of $Z$ of vanishing normalized marginal mass. MID-E's atomic theorem gives, whenever $r_m=r$ is constant and $\mathcal W_m\to0$, every limiting marginal $\mu$ atomic with nonzero weights of the form $2\ell/r$, and supported away from $Z$. By (04) the limit is also $G$-invariant.
+
+\begin{theorem}
+On such a collapse subsequence,
+\begin{equation}
+ 16\mid r.
+ \id{18}
+\end{equation}
+For $r=16$ every limiting marginal equals the uniform measure on the eight signed alternating-edge midpoints
+\begin{equation}
+ \mu=\tfrac18\sum_{\{i,j\}\in\{\{0,2\},\{1,3\}\}}\ \sum_{\sigma,\tau=\pm1}
+ \delta_{(\sigma e_i+\tau e_j)/\sqrt2}.
+ \id{19}
+\end{equation}
+\end{theorem}
+\begin{proof}
+A point of the support with $k\ge3$ nonzero coordinates has sign orbit of size $2^k$, divisible by eight. The full $G$ orbit is a union of sign orbits of equal size. A point with $k=2$ must have alternating support, and cyclic shift exchanges the two possible supports. Its sign orbit has size four; its full orbit has size eight or sixteen according as the two absolute magnitudes are equal or unequal (the square of the cyclic shift exchanges the magnitudes, and reversal adds no new patterns). Thus every orbit in the allowed region has size $8n$ and every atom in an orbit has equal weight $2\ell/r$. Summing orbit weights gives $r=16\sum n\ell$. For $r=16$, one orbit of size eight and $\ell=1$ is necessary. A point with three nonzero coordinates has a four-element orbit of its zero-coordinate position, so its $G$ orbit has size at least 32. Four nonzero coordinates already give at least sixteen. Consequently an orbit of size eight consists only of the equal-magnitude alternating-edge points. This proves both conclusions; it does not prove actual collapse or actual rank sixteen.
+\end{proof}
+In particular bounded ranks not divisible by sixteen force a positive liminf along the corresponding sequences; otherwise choose a constant-rank collapse subsequence. Thus the rank-eight localization mechanism of MID-E is excluded.
+
+\section{Uniform finite-size quantitative bound}
+Choose a compact set $K$ outside a fixed smaller excluded neighborhood with $\mu_m(K)\to1$. Every point of $K$ has at least eight distinct orbit points. For each point choose eight group elements and a small open ball about it such that the eight image balls are mutually separated by positive chord distance. Compactness supplies finitely many balls $U_1,\dots,U_L$ covering $K$ and a uniform minimum positive separation $d$. For all sufficiently large $m$, at least one ball $U$ has $\mu_m(U)\ge1/(2L)$. Its eight separated images $U_i$ have equal mass; write $b=\sum_i\mu_m(U_i)$. In particular $b\ge1/(2L)$ (a deliberately conservative bound). Let $A_i=P_m\mathbf1_{U_i}P_m$ compressed to the ground range. The quaternionic symmetry commutes with each compression, so every eigenvalue has even multiplicity. For $q=8$,
+\begin{equation}
+ \operatorname{tr} A_i=rb/q,\qquad
+ \sum_i\operatorname{tr} A_i^2\le r^2 b^2/(2q),\qquad
+ \operatorname{tr}(\sum_i A_i)^2\ge rb^2 .
+ \id{20}
+\end{equation}
+The first inequality follows from the even spectral multiplicities and nonnegative eigenvalues; the second from Cauchy--Schwarz in dimension $r=r_m$. For $i\ne j$, $\operatorname{tr}A_i A_j/r=\pi_m(U_i,U_j)\ge0$. Equation (17) yields
+\begin{equation}
+ \mathcal W_m\ge \tfrac12 d^2 b^2(1-r_m/16)_+ .
+ \id{21}
+\end{equation}
+Therefore at every sufficiently fine resolution with $r_m\le12$,
+\begin{equation}
+ \mathcal W_m\ge d^2/(32L^2)>0 .
+ \id{22}
+\end{equation}
+No numerical $d$ or $L$ is claimed. This bound uses the exact geometric selection and symmetry of the actual standard reference ground, not a freely chosen wavepacket or artificial source. Combined with MID-D it yields total positive-energy aggregate source weight and ultraviolet tightness under bounded $A_m/m^2$ in these ranks. It does not bound the infrared inverse moment, and therefore does not alone deliver a fixed strictly positive-energy spectral window, retarded propagation or a causal cone.
+
+\section{Remaining gates}
+The actual eventual rank-four conjecture is precisely eventual simplicity of the explicitly derived reduced upper edge, or can be bypassed for coherence by an eventual rank at most twelve theorem. For rank sixteen the only remaining collapse marginal is (19); higher or unbounded ranks require additional control. A uniform lower window bound requires the infrared obligation independently of coherence. REC-N infrared susceptibility, REC-Q signed spectral criterion, REC-R arbitrary-coupling extension and REC-T interacting source selection remain active in parallel. The one-fermion geometry is a specified extension of CAL, not a dynamically selected law. The original Hamiltonian is unchanged. No interacting half-filled result, particle identification, physical scale determination, universal causal principal symbol or GCI milestone upgrade is claimed. Lean declarations check scalar sublemmas; the full geometry, operator and spectral arguments are analytical and finite matrix certificates are replayed independently.
+\end{document}

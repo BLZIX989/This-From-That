@@ -1,0 +1,23 @@
+identifier,formula,dependencies,hypotheses,evidence
+MID.001F.01,cumulative-coordinate affine integer wall arrangement,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.02,cyclic and reversal color permutation,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.03,proper quaternion covariance and commuting lift,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.04,signed dihedral spatial group of order 128,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.05,single coordinate reflection quaternion formula,MID.001D; MID.001F.01–04,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.06,corrected sign-reflection commuting lift,MID.001D; MID.001F.01–04,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.07,four Clifford generators,MID.001D; MID.001F.01–04,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.08,commuting involutions and joint projectors,MID.001D; MID.001F.01–04,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.09,fourfold unitary reduction and exact rank formula,MID.001D; MID.001F.01–04,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.10,joint (++ ) orbit isometry,MID.001D; MID.001F.01–04,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.11,reduced block rows and dimension,MID.001D; MID.001F.01–04,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.12,reduced real structure,MID.001D; MID.001F.01–04,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.13,entry rounding operator norm bound,MID.001D.14–16; MID.001F.09–11,closed ordered radial-affine regular 16-cell CAL standard reference,analytic + exact finite replay
+MID.001F.14,signed integer factor residual with rational slack,MID.001D.14–16; MID.001F.09–11,closed ordered radial-affine regular 16-cell CAL standard reference,analytic + exact finite replay
+MID.001F.15,Loewner comparison,MID.001D.14–16; MID.001F.09–11,closed ordered radial-affine regular 16-cell CAL standard reference,analytic + exact finite replay
+MID.001F.16,one eigenvalue above certified threshold; rank four,MID.001D.14–16; MID.001F.09–11,closed ordered radial-affine regular 16-cell CAL standard reference,analytic + exact finite replay
+MID.001F.17,aggregate coordinate source mass,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.18,bounded rank collapse implies 16 divides r,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference; constant rank and collapse,analytic
+MID.001F.19,rank-16 collapse uniform midpoint measure,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference; constant rank and collapse,analytic
+MID.001F.20,even multiplicity compression trace estimates,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.21,separated eight orbit coherence inequality,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
+MID.001F.22,uniform rank <= 12 coherence lower bound,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference; fine rank <= 12,analytic
