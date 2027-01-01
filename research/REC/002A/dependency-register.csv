@@ -1,9 +1,9 @@
 order,obligation,logical_dependencies,status,evidence,not_claimed
 1,Recover original 2256-2258 switch law,Phase I evidence; archived cosmology and tensor criticality sources,recovered,source-map.csv,No new interaction
-2,Prove invariants under original move,1,analytical proof; exact replay; Lean pending,Switch.lean; manuscript,Not a scale refinement
-3,Derive triangle variation and trace identity,1;2,analytical proof; exact replay; scalar Lean pending,REC.002A.01-02,No sign fixed
-4,Construct explicit cross-orbit witness,1;2;3,exact replay passed; Lean pending,REC.002A.03,Not full matter-gauge operator
-5,Prove impossibility of exact unitary spatial intertwining,4,analytical proof; witness Lean pending,REC.002A.03-04,No obstruction asserted for larger-space refinement
+2,Prove invariants under original move,1,analytical proof; exact replay; Lean passed,Switch.lean; manuscript,Not a scale refinement
+3,Derive triangle variation and trace identity,1;2,analytical proof; exact replay; scalar Lean passed,REC.002A.01-02,No sign fixed
+4,Construct explicit cross-orbit witness,1;2;3,exact replay passed; Lean passed,REC.002A.03,Not full matter-gauge operator
+5,Prove impossibility of exact unitary spatial intertwining,4,analytical proof; witness Lean passed,REC.002A.03-04,No obstruction asserted for larger-space refinement
 6,Original tetrahedral lift and quaternion transport,2;5;FM.09-19,open REC-002B,archived bridge-008 and gauge-001,Need realization or obstruction
 7,Physical-state embedding,6,open REC-002C/D,REC.001,No physical projector claim
 8,Hamiltonian and resolvent defect,7,open REC-002E/F,REC.002-003,No continuum convergence claim

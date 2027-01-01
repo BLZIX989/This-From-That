@@ -1,0 +1,12 @@
+declaration,signature,axioms,scope
+TFT.REC.Switch.walk_transfer,"{V : Type*} {R S : V → V → Prop} (h : ∀ x y, R x y → Walk S x y) {x y : V} (p : Walk R x y) : Walk S x y",,Abstract walk relation substitution; any edge supplied with target walk.
+TFT.REC.Switch.edge_walk,{V : Type*} {R : V → V → Prop} {a b x y : V} (f : Walk R a b) (g : Walk R b a) (h : Edge a b x y) : Walk R x y,,Undirected relation insertion from both directed walks.
+TFT.REC.Switch.switch_reachability,{V : Type*} (R : V → V → Prop) (a b c d x y : V) : Walk (Old R a b c d) x y ↔ Walk (New R a b c d) x y,,Walk equivalence for arbitrary base relation and four designated vertices.
+TFT.REC.Switch.incidence_delta,(A B C D : ℤ) : (A+C)+(B+D)-(A+B)-(C+D)=0,propext;Quot.sound,Scalar degree-count cancellation.
+TFT.REC.Switch.exterior_triangle_delta,(A B C D : ℤ) : A*C+B*D-(A*B+C*D)=(A-D)*(C-B),propext;Quot.sound,"Scalar factorization, not general triangle-count summation."
+TFT.REC.Switch.witness_admissible,: oldEdge 0 2 = true ∧ oldEdge 2 6 = true ∧ oldEdge 6 3 = true ∧ oldEdge 0 6 = false ∧ oldEdge 2 3 = false,,"Five required present/absent edges for 0,2,6,3."
+TFT.REC.Switch.witness_degrees,": (List.range 7).map (degree oldEdge) = [4,4,4,4,4,4,4] ∧ (List.range 7).map (degree newEdge) = [4,4,4,4,4,4,4]",propext,Two exact degree lists on labels 0 through 6.
+TFT.REC.Switch.witness_inverse,: (List.range 7).map (fun x => (List.range 7).map (backEdge x)) = (List.range 7).map (fun x => (List.range 7).map (oldEdge x)),,Concrete adjacency table returns under inverse.
+TFT.REC.Switch.old_trace,: cubeTrace oldEdge = 742,propext;Classical.choice;Quot.sound,Concrete integer triple sum of Laplacian entries equals 742.
+TFT.REC.Switch.new_trace,: cubeTrace newEdge = 748,propext;Classical.choice;Quot.sound,Concrete integer triple sum of Laplacian entries equals 748.
+TFT.REC.Switch.witness_trace_obstruction,: cubeTrace oldEdge ≠ cubeTrace newEdge,propext;Classical.choice;Quot.sound,Two concrete cube traces unequal; trace invariance and norm bound are analytical.

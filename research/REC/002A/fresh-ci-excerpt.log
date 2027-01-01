@@ -1,0 +1,14 @@
+2027-01-01T08:05:04.6202347Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T08:06:02.3689907Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T08:06:06.3964721Z 'TFT.REC.Switch.walk_transfer' does not depend on any axioms
+2027-01-01T08:06:06.3980784Z 'TFT.REC.Switch.edge_walk' does not depend on any axioms
+2027-01-01T08:06:06.3981621Z 'TFT.REC.Switch.switch_reachability' does not depend on any axioms
+2027-01-01T08:06:06.3982524Z 'TFT.REC.Switch.incidence_delta' depends on axioms: [propext, Quot.sound]
+2027-01-01T08:06:06.3983531Z 'TFT.REC.Switch.exterior_triangle_delta' depends on axioms: [propext, Quot.sound]
+2027-01-01T08:06:06.3984468Z 'TFT.REC.Switch.witness_admissible' does not depend on any axioms
+2027-01-01T08:06:06.3985270Z 'TFT.REC.Switch.witness_degrees' depends on axioms: [propext]
+2027-01-01T08:06:06.3985994Z 'TFT.REC.Switch.witness_inverse' does not depend on any axioms
+2027-01-01T08:06:06.3986828Z 'TFT.REC.Switch.old_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T08:06:06.3987862Z 'TFT.REC.Switch.new_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T08:06:06.3989011Z 'TFT.REC.Switch.witness_trace_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T08:06:06.7749677Z Verified 11 scoped declarations and allowed axiom reports.

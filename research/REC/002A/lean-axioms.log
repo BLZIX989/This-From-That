@@ -1,0 +1,11 @@
+'TFT.REC.Switch.walk_transfer' does not depend on any axioms
+'TFT.REC.Switch.edge_walk' does not depend on any axioms
+'TFT.REC.Switch.switch_reachability' does not depend on any axioms
+'TFT.REC.Switch.incidence_delta' depends on axioms: [propext, Quot.sound]
+'TFT.REC.Switch.exterior_triangle_delta' depends on axioms: [propext, Quot.sound]
+'TFT.REC.Switch.witness_admissible' does not depend on any axioms
+'TFT.REC.Switch.witness_degrees' depends on axioms: [propext]
+'TFT.REC.Switch.witness_inverse' does not depend on any axioms
+'TFT.REC.Switch.old_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Switch.new_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Switch.witness_trace_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

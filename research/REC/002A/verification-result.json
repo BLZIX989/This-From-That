@@ -1,0 +1,106 @@
+{
+  "head_sha": "39cbea911567b477ccc8289acc3fb68461356d88",
+  "conclusion": "success",
+  "run_id": 53110669241,
+  "job_id": 164463658029,
+  "url": "https://github.com/BLZIX989/This-From-That/actions/runs/53110669241",
+  "lean_version": "4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "candidate_manifest_sha256": "65680de226eee910dd841387dfe50af2175426076007227eb8e478606cffda58",
+  "source_sha256": "fb6c0f3c6db653c2fe3bb2ae3179391f0eb829db743e149af7710217ecc00718",
+  "full_decoded_job_log_sha256": "bf872efc6d8dfbbbef108d0ba8e74e46caf8baf7cdfe625643f4b18ecd81fd8f",
+  "verified_declarations": [
+    {
+      "name": "TFT.REC.Switch.walk_transfer",
+      "signature": "{V : Type*} {R S : V \u2192 V \u2192 Prop} (h : \u2200 x y, R x y \u2192 Walk S x y) {x y : V} (p : Walk R x y) : Walk S x y",
+      "axioms": [],
+      "scope": "Abstract walk relation substitution; any edge supplied with target walk."
+    },
+    {
+      "name": "TFT.REC.Switch.edge_walk",
+      "signature": "{V : Type*} {R : V \u2192 V \u2192 Prop} {a b x y : V} (f : Walk R a b) (g : Walk R b a) (h : Edge a b x y) : Walk R x y",
+      "axioms": [],
+      "scope": "Undirected relation insertion from both directed walks."
+    },
+    {
+      "name": "TFT.REC.Switch.switch_reachability",
+      "signature": "{V : Type*} (R : V \u2192 V \u2192 Prop) (a b c d x y : V) : Walk (Old R a b c d) x y \u2194 Walk (New R a b c d) x y",
+      "axioms": [],
+      "scope": "Walk equivalence for arbitrary base relation and four designated vertices."
+    },
+    {
+      "name": "TFT.REC.Switch.incidence_delta",
+      "signature": "(A B C D : \u2124) : (A+C)+(B+D)-(A+B)-(C+D)=0",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "scope": "Scalar degree-count cancellation."
+    },
+    {
+      "name": "TFT.REC.Switch.exterior_triangle_delta",
+      "signature": "(A B C D : \u2124) : A*C+B*D-(A*B+C*D)=(A-D)*(C-B)",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "scope": "Scalar factorization, not general triangle-count summation."
+    },
+    {
+      "name": "TFT.REC.Switch.witness_admissible",
+      "signature": ": oldEdge 0 2 = true \u2227 oldEdge 2 6 = true \u2227 oldEdge 6 3 = true \u2227 oldEdge 0 6 = false \u2227 oldEdge 2 3 = false",
+      "axioms": [],
+      "scope": "Five required present/absent edges for 0,2,6,3."
+    },
+    {
+      "name": "TFT.REC.Switch.witness_degrees",
+      "signature": ": (List.range 7).map (degree oldEdge) = [4,4,4,4,4,4,4] \u2227 (List.range 7).map (degree newEdge) = [4,4,4,4,4,4,4]",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "Two exact degree lists on labels 0 through 6."
+    },
+    {
+      "name": "TFT.REC.Switch.witness_inverse",
+      "signature": ": (List.range 7).map (fun x => (List.range 7).map (backEdge x)) = (List.range 7).map (fun x => (List.range 7).map (oldEdge x))",
+      "axioms": [],
+      "scope": "Concrete adjacency table returns under inverse."
+    },
+    {
+      "name": "TFT.REC.Switch.old_trace",
+      "signature": ": cubeTrace oldEdge = 742",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "Concrete integer triple sum of Laplacian entries equals 742."
+    },
+    {
+      "name": "TFT.REC.Switch.new_trace",
+      "signature": ": cubeTrace newEdge = 748",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "Concrete integer triple sum of Laplacian entries equals 748."
+    },
+    {
+      "name": "TFT.REC.Switch.witness_trace_obstruction",
+      "signature": ": cubeTrace oldEdge \u2260 cubeTrace newEdge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "Two concrete cube traces unequal; trace invariance and norm bound are analytical."
+    }
+  ],
+  "exact_replay_sha256": "d20e126a8c41b080d7af05dfbcbb369dd55e141e263166e4b6018d2a7e178a64",
+  "archived_logs_sha256": {
+    "lean-axioms.log": "4fe2ab005d9d7c9062f4a5bb1e93596fd6def4f0206cd0192a41fcccaa893710",
+    "fresh-ci-excerpt.log": "d68de2729d3eb206fb9b8295546ec8555725ba06670954b29bfe46a8e4adc3bd"
+  },
+  "formal_scope": "general walk equivalence, scalar identities, finite witness including exact cubic-trace mismatch; general operator-norm bound remains analytical, not Lean formalized"
+}
