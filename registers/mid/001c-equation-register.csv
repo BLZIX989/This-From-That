@@ -14,9 +14,9 @@ MID.001C.12,spin-only vertex-unitary anticommutes B iff global sign-adjoint dire
 MID.001C.13,even complex eigenvalue multiplicity per real flag irrep,MID.001B.01; MID.001C.11,quaternion spinor antiunitary J²=-1,analytic
 MID.001C.14,K_m=A_m(L_m-(4-max beta)I); sector inf=A_m(max beta-beta_lambda),REC.002F; MID.001C.11,true neutral-block band minimum negative hopping,analytic
 MID.001C.15,"m1 top [3.352,3.355] all; m2 triv/sign [3.401,3.405], std [3.413,3.418]",MID.001C.14,closed 16-cell m1/m2 reference,certified rational intervals
-MID.001C.16,ground m2 standard; K_triv+sgn>=A2/125,MID.001C.15,actual m2 neutral one-fermion; no uniform limit,analytic; scalar Lean pending
+MID.001C.16,ground m2 standard; K_triv+sgn>=A2/125,MID.001C.15,actual m2 neutral one-fermion; no uniform limit,analytic; scoped scalar Lean archived
 MID.001C.17,sum_xq ||P_lambda D_xq psi||²=d_lambda/6,MID.001A.02,unit neutral one-fermion state,analytic
 MID.001C.18,"cross spectral weights at [A2/125,8A2]=1/6 each",MID.001C.16–17,actual m2 selected block ground,analytic
 MID.001C.19,"moment=A Σ(df)² Re<psi_y,W psi_x><=2A max|df|²",MID.001C.14,actual neutral CAL block ground,analytic
 MID.001C.20,"nu([R,infty))<=2A C_h² L_f² h²/R",MID.001C.19,smooth modulation; candidate quadratic scale,analytic
-MID.001C.21,"nu([delta,R])>=b/2 if positive projected norm b and bounded inverse/first moments",MID.001C.20; REC.002N,conditional off-ground moment bounds,analytic; scalar Lean pending
+MID.001C.21,"nu([delta,R])>=b/2 if positive projected norm b and bounded inverse/first moments",MID.001C.20; REC.002N,conditional off-ground moment bounds,analytic; scoped scalar Lean archived

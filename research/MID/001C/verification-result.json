@@ -12,12 +12,15 @@
   "certified_spectral_edge_enclosures": 6,
   "max_realified_dimension": 4096,
   "lean_declarations_staged": 12,
-  "lean_kernel_status": "initial remote parse error in scalar residual_margin; notation repaired, rerun pending",
+  "lean_kernel_status": "12 scalar declarations compiled and audited without sorryAx after notation repair",
   "all_size_proofs": "analytical; not fully mechanized",
   "interacting_ground_state_diagonalization": false,
   "compiled_pdf": false,
   "physical_identification": false,
   "initial_scoped_run": 53202531870,
-  "remote_finite_replay": "passed in initial scoped PR run",
-  "repository_integrity": "passed in job of PR run 53202531879"
+  "remote_finite_replay": "passed in initial and repaired scoped workflows",
+  "repository_integrity": "passed in job of PR run 53202531879",
+  "successful_scoped_pull_request_run": 53202864507,
+  "successful_scoped_push_run": 53202858333,
+  "verified_source_commit": "7d359e78bdd6444eb7a61b2b07666ec6fbed3f6e"
 }
