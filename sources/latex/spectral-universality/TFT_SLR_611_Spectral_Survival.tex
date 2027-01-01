@@ -1,0 +1,217 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\K}{\mathcal K}
+\newcommand{\pos}[1]{\left(#1\right)_+}
+\newcommand{\M}{M_{r,N}}
+\newcommand{\tagid}[1]{\tag{#1}}
+\title{\textbf{This From That}\\[4pt]TFT-SLR-611: Ultraviolet-Controlled Spectral Survival\\\large Canonical reconciliation of SLR-A01, 263--266 and 608--611}
+\author{Keith Blaze}
+\date{December 31, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A positive spectral measure governs the response of the unchanged microscopic Hamiltonian. We prove a response-preserving ultraviolet filter, a direct finite-energy survival criterion requiring only three moments, and an equivalent positive-frequency resolvent test. We distinguish exact mathematics from independent microscopic hypotheses, correct two reversed moment inequalities, and record numerical benchmarks in two finite models. Twenty-four new Lean 4.19 declarations check finite-sum and scalar statements; neither the original electronic continuum limit nor common causal geometry is certified by those declarations.
+\end{abstract}
+\section{Microscopic source and scaling}
+Retain the original operator data, rather than modifying the Hamiltonian to obtain a desired limit. Let the physical Hamiltonian and source have the specification
+\begin{align}
+H_N&=H_{\rm hop,N}+H_{U,N}+H_{E,N},&
+K_{yx}&=a_{yx}V_{yx}\otimes L_{q_{yx}},\tagid{611.1--2}\\
+H_N\Omega_N&=E_{0,N}\Omega_N,&
+\K_N&=H_N-E_{0,N}\mathbf1\succeq0.\tagid{611.3--4}
+\end{align}
+Remove the whole ground eigenspace using $P_{\perp,N}$; this is essential when there is degeneracy. For a Hermitian gauge-invariant source (or the real component of a Fourier source), define
+\begin{align}
+f_N&=P_{\perp,N}Q_N\Omega_N,&
+\dd\mu_N(E)&=\langle f_N,P_{\K_N}(\dd E)f_N\rangle,\tagid{611.5}\\
+M_{r,N}&=\int_{(0,\infty)}E^r\dd\mu_N(E)
+=\langle f_N,\K_N^rf_N\rangle.\tagid{611.6}
+\end{align}
+Inverse powers are understood on the positive excitation space, with the required domain and finite moments. The finite-dimensional formulas follow from spectral resolution; a general infinite-dimensional extension requires domain control. The static susceptibility is $2M_{-1,N}$ for this source.
+\begin{align}
+J_N&=\alpha N,\quad k_N=k_{\rm phys}/N,&
+\lambda_N&=4\sin^2(k_N/2),\tagid{611.8--9}\\
+A_N&=J_Ns^2\lambda_N
+=\alpha s^2 k_{\rm phys}^2/N+O(N^{-3}).\tagid{611.10--11}
+\end{align}
+Here $\alpha,s,k_{\rm phys}$ are fixed positive constants. The asymptotic expansion follows from $\sin x=x+O(x^3)$. A physical energy cutoff must remain fixed, not scale with $J_N$. The independent proposed bounds are
+\begin{equation}
+a A_N\le M_{1,N}\le bA_N,\qquad M_{0,N}\ge c_0A_N,
+\qquad M_{-1,N}\le C_{-1}A_N.\tagid{611.13}
+\end{equation}
+The constants must be uniform eventually along the same physical source and Hamiltonian family. They are not established for the full electronic refinement.
+\newpage
+\section{Exact ultraviolet filter (SLR-263)}
+For finite-dimensional $H_N$, define the even function $F_\Lambda$ and operator
+\begin{equation}
+F_\Lambda(E)=\frac{\Lambda^2}{E^2+\Lambda^2},\qquad
+Q_{N,\Lambda}=F_\Lambda(\operatorname{ad}_{H_N})Q_N,\quad \Lambda>0.
+\tagid{263.1}
+\end{equation}
+In an eigenbasis, $(\operatorname{ad}_H Q)_{ab}=(E_a-E_b)Q_{ab}$, so the matrix entries of $Q$ are multiplied by the real even factor $F_\Lambda(E_a-E_b)$. This preserves Hermiticity. A gauge action commuting with both $H$ and $Q$ commutes with the filtered source. The Hamiltonian is unchanged, and the projected excited vector is exactly $F_\Lambda(\K_N)f_N$. Hence
+\begin{equation}
+\dd\mu_{N,\Lambda}(E)=F_\Lambda(E)^2\dd\mu_N(E).
+\tagid{263.2}
+\end{equation}
+The polynomial inequality $(E^2-\Lambda^2)^2\ge0$ gives the sharp bound
+\begin{align}
+0\le E^2 F_\Lambda(E)^2&\le \frac{\Lambda^2}{4},\tagid{263.3}\\
+M_{3,N}^{(\Lambda)}&\le\frac{\Lambda^2}{4}M_{1,N}
+\le \frac{b\Lambda^2}{4}A_N.\tagid{263.4}
+\end{align}
+For $M_{1,N}>0$, define the energy-weighted probability measure and fraction
+\begin{equation}
+\dd\nu_N(E)=\frac{E\dd\mu_N(E)}{M_{1,N}},\qquad
+p_N(R)=\nu_N((0,R]).
+\tagid{611.14}
+\end{equation}
+Monotonicity of $F_\Lambda$ on nonnegative energies yields
+\begin{equation}
+M_{1,N}^{(\Lambda)}\ge F_\Lambda(R)^2 p_N(R) M_{1,N}.
+\tagid{263.5}
+\end{equation}
+This proves the filtered lower bound only if finite-energy source weight survives. The susceptibility and error are
+\begin{align}
+\chi_N(i\omega)&=2\int\frac{E\dd\mu_N(E)}{E^2+\hbar^2\omega^2},\tagid{263.6}\\
+1-F_\Lambda(E)^2&=\frac{E^2(E^2+2\Lambda^2)}{(E^2+\Lambda^2)^2}
+\le\frac{2E^2}{\Lambda^2},\tagid{263.7}\\
+0\le\frac{\chi_N-\chi_{N,\Lambda}}{A_N}
+&\le \frac{4M_{1,N}}{\Lambda^2 A_N}\le\frac{4b}{\Lambda^2}.
+\tagid{263.8}
+\end{align}
+The last step uses $E^2/(E^2+\hbar^2\omega^2)\le1$. It holds uniformly for real imaginary-frequency parameter $\omega$, including zero for a finite inverse moment. Under fixed-cutoff convergence this uniform approximation gives the unfiltered limit by a triangle inequality and completeness. Filtering does not prove spatial locality or the original unfiltered $M_3$ bound. Indeed, a vanishing high-energy mass can dominate $M_3$ even as it disappears from the susceptibility.
+\newpage
+\section{Direct survival theorem (SLR-266 and 611)}
+\textbf{Theorem.} For any positive measure on $(0,\infty)$ with $M_0,M_1,M_{-1}$ finite and strictly positive, for every $R>0$,
+\begin{equation}
+\boxed{p(R)\ge \frac{\pos{M_0-M_1/R}^2}{M_{-1}M_1}
+=\mathcal S\pos{1-\overline E/R}^2,}
+\quad
+\overline E=\frac{M_1}{M_0},\quad
+\mathcal S=\frac{M_0^2}{M_{-1}M_1}.
+\tagid{611.15--18}
+\end{equation}
+\textit{Proof.} On the upper tail $E>R$, $1\le E/R$, so its mass is at most $M_1/R$. The lower-tail mass is therefore at least $\pos{M_0-M_1/R}$. Cauchy--Schwarz on $(0,R]$ with factors $E^{-1/2}$ and $E^{1/2}$ gives
+\begin{equation}
+\left(\int_{(0,R]}\dd\mu\right)^2
+\le\left(\int_{(0,R]}E^{-1}\dd\mu\right)
+\left(\int_{(0,R]}E\dd\mu\right)
+\le M_{-1}M_1p(R).
+\end{equation}
+Divide by the positive product to obtain (611.15--18). The unrestricted Cauchy--Schwarz inequality also gives $0<\mathcal S\le1$. If $\overline E_N\le E_*$ and $\mathcal S_N\ge S_*>0$, choose $R=2E_*$ to obtain
+\begin{equation}
+\boxed{p_N(2E_*)\ge S_*/4>0.}\tagid{611.22}
+\end{equation}
+Under (611.13), $E_*=b/c_0$ and $S_*=c_0^2/(C_{-1}b)$, so $p_N(2b/c_0)\ge c_0^2/(4C_{-1}b)$. Inserting that estimate into (263.5) proves the conditional filtered floor
+\begin{equation}
+\frac{M_{1,N}^{(\Lambda)}}{A_N}\ge
+\frac{ac_0^2}{4C_{-1}b}
+\left(\frac{\Lambda^2}{\Lambda^2+4b^2/c_0^2}\right)^2.
+\end{equation}
+\section{Variational witness: valid but weaker cutoff}
+Let $u=\K^{1/2}f$, and let $w$ be a normalized excited witness with $\langle w,\K w\rangle\le E_*$ and $|\langle w,u\rangle|/\|u\|\ge q_*>0$. Orthogonal splitting at energy $R$ and Cauchy--Schwarz give
+\begin{equation}
+q_*\le\sqrt{p(R)}+\sqrt{E_*/R},\quad
+p(R)\ge\pos{q_*-\sqrt{E_*/R}}^2.
+\end{equation}
+For $w=f/\sqrt{M_0}$, the expectation is $\overline E$ and the squared overlap is $M_{1/2}^2/(M_0M_1)$. Jensen's inequality for the convex function $x^{-1/2}$ on the probability law $\dd\mu/M_0$, applied to $x=E^{-1}$, yields $M_{1/2}^2\ge M_0^3/M_{-1}$. Thus $q_*^2$ can be $S_*$ and the earlier witness cutoff is $4E_*/S_*$. The direct cutoff $2E_*$ is smaller. Neither proof assumes that an effective-sector witness automatically has overlap with the original electronic source.
+\newpage
+\section{Exact targets and invalid implications (SLR-264--265)}
+The required finite-momentum compressibility estimate is $2M_{-1,N}\le C_{\rm comp}s^2/J_N$. Dividing by $A_N$ gives
+\begin{equation}
+\limsup_N\frac{M_{-1,N}}{A_N}\le
+\frac{C_{\rm comp}}{2\alpha^2 k_{\rm phys}^2}<\infty .
+\end{equation}
+This is conditional on the uniform microscopic finite-momentum estimate, not just thermodynamic convexity at zero momentum. Neither absence of phase separation nor convexity alone proves the needed finite-size statement.
+
+Two inequalities in the earlier proposed closure had reversed signs. The exact inequalities are
+\begin{equation}
+M_0^2\le M_{-1}M_1,\qquad
+\Delta_1\le M_1/M_0\quad\Longrightarrow\quad
+M_0\le M_1/\Delta_1\quad(\Delta_1>0).
+\end{equation}
+They give upper, not lower, bounds on $M_0$. A finite-energy acoustic excitation can carry arbitrarily small source weight. Correct sufficient alternatives for the lower bound are an independent $M_{2,N}\le C_2 A_N$ (then $M_1^2\le M_0 M_2$), a bounded source mean energy $M_1/M_0\le E_*$, or an independently certified source pole residue $Z_N\ge z_*s^2\sqrt{\lambda_N}$. The first yields $M_0/A_N\ge a^2/C_2$; the second gives $a/E_*$; the last gives a limiting floor $z_*/(\alpha k_{\rm phys})$. The constant $a=2/3$ is scoped to the reduced matter-electric result, not the unreduced electronic model.
+
+\textbf{Counterexample.} Let $A_N=N^{-1}$ and $\dd\mu_N=N^{-2}\delta_N$. Then $M_1/A_N=1$, $M_0/A_N=N^{-1}\to0$, $M_{-1}/A_N=N^{-2}\to0$ and $p_N(R)=0$ eventually for each fixed finite $R$. Adding an atom of weight $N^{-3}$ at energy one introduces a low excitation while retaining all these limiting conclusions. Thus neither a first-moment floor nor the existence of a low-lying mode suffices. The third moment of the first counterexample is $N$ and the ratio $M_3/M_1=N^2$. The filter controls it, but cannot create missing finite-energy weight.
+\section{Equivalent positive-frequency target}
+For $z>0$ define $T_N(z)=\int(E^2+z^2)^{-1}\dd\nu_N$. On the low and high regions respectively,
+\begin{equation}
+\frac{p_N(R)}{R^2+z^2}\le T_N(z)
+\le\frac{p_N(R)}{z^2}+\frac{1-p_N(R)}{R^2+z^2}.
+\end{equation}
+Hence $\liminf_N T_N(z)>0$ for any one fixed $z>0$ is equivalent to survival for some finite $R$. For the reverse implication choose $R$ so that $(R^2+z^2)^{-1}<\delta/2$, where $T_N(z)\ge\delta>0$ eventually. The upper estimate implies $p_N(R)\ge z^2\delta/2$. With the two-sided first-moment normalization, this is also equivalent to a positive lower limit of normalized dynamic susceptibility. No negative-moment bound is needed for this alternative test. Compute $T_N(z)=\langle f_N,\K_N(\K_N^2+z^2)^{-1}f_N\rangle/M_{1,N}$ using linear solves or certified Krylov bounds.
+\newpage
+\section{Reference action and response matching (SLR-A01)}
+Consider the separate Gaussian phase--density reference theory with constant positive $\chi_0,\mathcal D_0$ and static positive spatial inverse metric $g^{ij}$:
+\begin{equation}
+S=\int\dd t\dd^dx\sqrt g\left[
+\hbar n(\partial_t\theta-A_0)-\frac{(n-n_0)^2}{2\chi_0}
+-\frac{\mathcal D_0}{2}g^{ij}(\partial_i\theta-A_i)(\partial_j\theta-A_j)
+\right].
+\end{equation}
+The simultaneous transformations $\theta\mapsto\theta+\alpha$ and $A_\mu\mapsto A_\mu+\partial_\mu\alpha$ leave the covariant derivatives invariant. Variation in $n$ gives $n-n_0=\hbar\chi_0(\partial_t\theta-A_0)$. Variation in $\theta$ gives $\hbar\partial_t n=\mathcal D_0\nabla_i D^i\theta$, where $D_i\theta=\partial_i\theta-A_i$; thus $j^i=-\mathcal D_0 D^i\theta/\hbar$ obeys continuity. In the zero-source action the quadratic energy is positive and the phase equation is $\hbar^2\chi_0\partial_t^2\theta-\mathcal D_0\Delta_g\theta=0$. Its wave speed is $c_*^2=\mathcal D_0/(\hbar^2\chi_0)$.
+
+For nonzero momentum in flat or constant metric, put $K_g=g^{ij}k_i k_j$ and $E_k=\hbar c_*\sqrt{K_g}$. Gaussian elimination yields
+\begin{equation}
+\chi_{nn}(i\omega,k)
+=\frac{\mathcal D_0K_g}{\hbar^2\omega^2+(\mathcal D_0/\chi_0)K_g}
+=\frac{\chi_0 E_k^2}{E_k^2+\hbar^2\omega^2}.
+\end{equation}
+Consequently $\dd\mu=(\chi_0 E_k/2)\delta_{E_k}$, and
+\begin{equation}
+M_{-1}=\chi_0/2,\quad M_0=\chi_0 E_k/2,\quad
+M_1=\chi_0 E_k^2/2,\quad \mathcal S=1 .
+\end{equation}
+The static density response is constant for $k\ne0$, not proportional to a massive propagator. Thus the prior source-independent identity $-\partial_i\partial_j M_{-1}=2\hbar^2c_*^2g^{ij}M_{-3}$ fails for this probe: the left side vanishes while the right side does not. The static zero-momentum ensemble and dynamic zero mode must be handled separately. The correct inverse density kernel is $\chi_0^{-1}+\hbar^2\omega^2/(\mathcal D_0 K_g)$. This is a reference correspondence, not a derivation from the electronic Hamiltonian.
+
+For positive scalar susceptibilities at a fixed nonzero momentum, pointwise convergence to a strictly positive value permits inversion. For operators embedded in a common Hilbert space, the stronger hypothesis $\|\chi_N-\chi\|\to0$ and a uniform coercivity floor on the same subspace imply $\|\chi_N^{-1}-\chi^{-1}\|\le\|\chi_N^{-1}\|\|\chi_N-\chi\|\|\chi^{-1}\|\to0$ by the resolvent identity. If uniform coercivity is absent, inverse quadratic forms require an independent form-convergence argument (including weak lower limit and recovery sequences); pointwise spectral convergence alone does not establish Mosco convergence. The cross-sector target remains
+\begin{equation}
+I_s^{-1/2}C_s^{ij}I_s^{-1/2}\longrightarrow c_*^2g^{ij}\mathbf1_s
+\qquad\text{for every physical sector }s.\tagid{611.23}
+\end{equation}
+It requires matching physical sources, residues and kernels, not simply matching a chosen reference velocity.
+\newpage
+\section{Numerical replay and proof status}
+SLR-608--610 established finite comparator distinctions; their fixed unscaled and exchange-scaled energy windows cannot be interchanged. Here the spin-two antiperiodic comparator uses $J_N=N$, $k_{\rm phys}=\pi$. Its finite numerical diagnostics show the need for further analysis, not proof of collapse or survival in the limit.
+\begin{center}
+\small
+\begin{tabular}{rrrrrr}
+\toprule
+$N$&$M_0/A_N$&$M_{-1}/A_N$&$\overline E$&$\mathcal S$&lower $p(30)$\\
+\midrule
+4&0.038709&0.003061&12.77165&0.990145&0.326545\\
+6&0.032905&0.002332&14.49355&0.973368&0.260052\\
+8&0.029565&0.001975&15.69350&0.953976&0.216951\\
+\bottomrule
+\end{tabular}
+\end{center}
+The full spin Hilbert dimension at eight sites is 390,625, with 38,165 states in the central magnetization sector. Symmetry relates negative and positive magnetization sectors; all nonnegative sector minima are recorded. Ground and inverse residuals are respectively below $3\times10^{-12}$ and $4\times10^{-12}$ in these runs. The lower-bound column is evaluated from moments, not a measured exact spectral CDF.
+
+A separate electronic calculation reuses BRIDGE-005's signed-Fock construction with one orbit per cell, a tree-gauge-fixed Klein-four link, identity spin transport and 3,270 physical half-filled states. For the staggered spin density, $U=\kappa=1$ and $J=t^2/U$:
+\begin{center}
+\small
+\begin{tabular}{rrrrr}
+\toprule
+$t$&$\overline E/J$&$\mathcal S$&$p(20J)$&lower $p(20J)$\\
+\midrule
+0.05&0.787271&0.802340&0.801896&0.740417\\
+0.10&0.810591&0.814213&0.812414&0.749551\\
+0.30&1.491685&0.963334&0.981543&0.824993\\
+\bottomrule
+\end{tabular}
+\end{center}
+This numerical spectral mass is significant in the selected finite model, but it is not a transporter-consistent refinement with $J_N\propto N$. Neither benchmark uses interval arithmetic. All code and full precision data are retained under \texttt{computational/slr-611/}.
+
+The chat companion retains 611 rows, including 313 numbered chat displays. Reconciliation with merged PRs 50 and 51 gives a combined index of 1,201 records, 892 populated, with 309 unresolved canonical assignments. Source aliases can duplicate equations; no missing assignment is invented. The row-level crosswalk separates historical claims from formal scope. The new module complements the merged 48-declaration SLR module. It has 24 kernel-checked declarations and explicit axiom reports using only propext, Classical.choice and Quot.sound. Its scope includes the finite direct-survival theorem, filter inequalities and sums, scalar cutoff implication, finite resolvent bounds and survival implication, fractional overlap algebra from two Cauchy--Schwarz premises, reference denominator algebra and the ultraviolet escape counterexample. No unproved custom axiom or admitted theorem is used. The analytical arguments here cover the broader statements under their specified hypotheses; the document does not certify general operator limits in Lean.
+
+\textbf{Next obligation.} Construct the genuine original electronic physical source under transporter-consistent refinement, fix the physical energy convention, and obtain uniform mean and coherence bounds or a uniformly positive normalized resolvent at fixed positive frequency. Then compare the response with the exact reference action, including a separate localization and cross-sector matching audit. The objective is to explain the origin and distinctions of physical interactions, not to merge the four forces.
+\end{document}

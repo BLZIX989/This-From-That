@@ -1,0 +1,26 @@
+TFT-SLR-608.E01|TFT-SLR-608|u=\Lambda/J_N,\quad x=(K-iuI)^{-1}f|Definition|Reduced Hamiltonian units
+TFT-SLR-608.E02|TFT-SLR-608|T_{608}=\Re\langle f,x\rangle/(J_N^2m_1)=F(\Lambda/J_N)/J_N^2|Exact identity|F(l)=integral dnu/(epsilon^2+l^2)
+TFT-SLR-609.E01|TFT-SLR-609|p_N(C)=\nu_N([0,C/J_N])|Definition|Fixed scaled window
+TFT-SLR-610A.E01|TFT-SLR-610A|q_{\rm stag}=N/2,\ q_{\rm long}=1|Definition|Integer lattice momenta
+TFT-SLR-610A.E02|TFT-SLR-610A|O_{\rm scalar,N=2}=(\mathbf S_0\cdot\mathbf S_1-\mathbf S_1\cdot\mathbf S_0)/\sqrt2=0|Analytical identity|Normalized scalar measure undefined at N=2
+TFT-SLR-610B.E01|TFT-SLR-610B|T_N\le1/(J_N^2g^2+\Lambda^2)|Conditional bound|Visible support epsilon>=g>0
+TFT-SLR-610B.E02|TFT-SLR-610B|B_N=\|f_N\|^2/m_{1,N}\ge\int_{\epsilon>0}\epsilon^{-1}d\nu_N|Analytical inequality|Equality for positive-energy source
+TFT-SLR-610B.E03|TFT-SLR-610B|p_N(C)\le CB_N/J_N,\ T_N\le B_N/(2J_N\Lambda)|Conditional bound|B_N=o(N) obstructs scaled finite-energy survival
+TFT-SLR-610B.E04|TFT-SLR-610B|\|f\|=eJ\Lambda m_1/r,\ B_N=(eJ\Lambda)^2m_1/r^2|Conditional diagnostic|Positive residual and conditional error
+TFT-SLR-610B.E05|TFT-SLR-610B|R=2J\Lambda T_N/B_N=\mathbb E_\eta[2y/(1+y^2)]\le1|Analytical reference|y=J epsilon/Lambda
+TFT-SLR-610B.E06|TFT-SLR-610B|1-R=\mathbb E_\eta[(y-1)^2/(1+y^2)]|Identity|Unweighted probe probability
+TFT-SLR-610B.E07|TFT-SLR-610B|\eta([\Lambda/(kJ),k\Lambda/J])\ge\max(0,1-(1-R_L)(1+k^2)/(k-1)^2)|Conditional bound|k>1
+TFT-SLR-610C.E01|TFT-SLR-610C|p/(c^2+\lambda^2)\le F(\lambda)\le p/\lambda^2+(1-p)/(c^2+\lambda^2)|Analytical bound|p=nu([0,c]) in unscaled units
+TFT-SLR-610C.E02|TFT-SLR-610C|p\ge\max(0,\lambda^2((c^2+\lambda^2)L-1)/c^2),\ p\le\min(1,(c^2+\lambda^2)U)|Conditional bound|F in [L,U]
+TFT-SLR-610C.E03|TFT-SLR-610C|F(u)\in J^2[T-e,T+e]\cap[0,1/u^2]|Conditional numerical|Ground error excluded
+TFT-SLR-610C.E04|TFT-SLR-610C|Y=(\epsilon^2+u^2)^{-1},\ h(Y)=Y/[1+(\lambda^2-u^2)Y]|Definition|Retargeting
+TFT-SLR-610C.E05|TFT-SLR-610C|(u^2/\lambda^2)F(u)\le F(\lambda)\le F(u)/[1+(\lambda^2-u^2)F(u)]|Conditional bound|lambda>=u; reverse for lambda<u
+TFT-SLR-610C.E06|TFT-SLR-610C|e_F\le\|f\|\|r\|/(\lambda m_1)|Conditional bound|Exact operator/probe assumptions
+TFT-SLR-610D.E01|TFT-SLR-610D|\mathbb E_v[\epsilon^r]\le A,\ \mathbb E_s[1/\epsilon]\le B|Open microscopic hypotheses|r=1 or 2
+TFT-SLR-610D.E02|TFT-SLR-610D|p_v-p_s\ge\max(0,1-A/c^r)-\min(1,cB)\ge1-A/c^r-cB|Conditional theorem|Uniform input needed
+TFT-SLR-610D.E03|TFT-SLR-610D|c_*=(r A/B)^{1/(r+1)}|Optimization identity|A,B>0
+TFT-SLR-610D.E04|TFT-SLR-610D|\delta_*=1-2\sqrt{AB}>0\iff AB<1/4|Conditional criterion|r=1
+TFT-SLR-610D.E05|TFT-SLR-610D|\delta_*=1-3(AB^2/4)^{1/3}>0\iff AB^2<4/27|Conditional criterion|r=2
+TFT-SLR-610D.E06|TFT-SLR-610D|\mathbb E_v[\epsilon]=\|K f_v\|^2/m_{1,v},\ \mathbb E_v[\epsilon^2]=\langle K f_v,K^2 f_v\rangle/m_{1,v}|Identity|Same positive spectral measure
+TFT-SLR-610D.E07|TFT-SLR-610D|\mathbb E_s[1/\epsilon]\le\|f_s\|^2/m_{1,s}|Inequality|Equality if no zero atom
+TFT-SLR-610D.E08|TFT-SLR-610D|p_v-p_s\ge[(425/36)L_v-(1700/9)U_s-1]/16|Conditional bound|lambda=5/6,c=10/3 unscaled
