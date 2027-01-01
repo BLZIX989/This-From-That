@@ -1,0 +1,8 @@
+order,obligation,depends_on,status,evidence
+1,REC-002A spatial obstruction,original switch,merged,research/REC/002A/README.md
+2,Recover original projectivity and quaternion law,archived BRIDGE-003 and BRIDGE-008,recovered,source-map.csv
+3,Frozen two-cell rigidity,REC.002B.01,proved analytically,manuscript
+4,Finite geometric obstruction,REC.002B.02,exact replay passed,results.json
+5,Abstract path comparison,REC.002B.03-05,analytical; Lean CI pending,Transport.lean
+6,Quaternion disagreement,REC.002B.06,exact replay passed; Lean scalar witness pending,results.json
+7,Collective geometry / physical projector / Hamiltonian,3-6,open,next obligation

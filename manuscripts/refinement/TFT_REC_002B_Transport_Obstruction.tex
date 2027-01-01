@@ -1,0 +1,95 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage[hypertexnames=false]{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\title{This From That --- TFT--REC--002B\\
+\large Frozen Tetrahedral Realization and Transport Obstruction}
+\author{TFT Research Program}\date{January 1, 2027}
+\begin{document}\maketitle
+\begin{abstract}
+We recover the original shared-face flag projectivity and archived quaternion law. We prove a two-cell rigidity theorem for a closed simplicial tetrahedral complex with fixed surroundings. Exhaustive exact replay finds no frozen-surroundings lift of any of the 288 admissible 16-cell or 10,800 admissible 600-cell switches. An abstract path-product comparison is reversible and gauge covariant, but differs projectively from every tested fixed-center chord extrapolation. This is an obstruction to a specific local realization, not a no-go theorem for collective geometry or the full physical Hamiltonian.
+\end{abstract}
+\section{Original microscopic ingredients}
+REC--002A separates the spatial Laplacian from the configuration switch Hamiltonian and proves a spatial spectral obstruction. Here the input is a closed simplicial pure tetrahedral complex: distinct four-element vertex sets, every triangular face incident to exactly two tetrahedra. Write $T_x$ for cell $x$. Dual edges require $|T_x\cap T_y|=3$.
+The archived \texttt{computational/bridge-003/twisted\_certificate.py} defines the projectivity $p_{xy}$ by fixing the three common vertices and pairing the remaining ones, expressed in local ordered flags. The residual $V_4$ automorphism is conjugation by this permutation. The archived BRIDGE--008 \texttt{holonomy\_axes.py} calculates regular-cell quaternion representatives with center sums $c_x$ of equal squared norm:
+\[
+q_{xy}\propto\overline{c_y}(c_x-c_y),\qquad
+W_{xy}=L(h_{xy})P(p_{xy})\otimes S_{xy}.
+\]
+The exact arithmetic uses $\mathbb Z[\phi]$, $\phi^2=\phi+1$. Real scaling is immaterial to its projective SO(3) diagnostic; a physical spin lift includes normalization and sign choices. A nonedge chord is not an original face transporter.
+
+\section{Two-cell rigidity}
+\begin{theorem}
+Remove distinct tetrahedra $A,D$ from a closed simplicial tetrahedral complex. Hold every other tetrahedron and its vertex labels fixed. Require a replacement by two tetrahedra with unchanged adjacency status between the removed labels. Then the unordered replacement pair must be $\{A,D\}$.
+\end{theorem}
+\begin{proof}
+Let $\partial_2 T$ be the set of four triangular faces of a tetrahedron (not a signed boundary chain). Since every face was incident to two cells, the exposed faces after removal are precisely
+\[
+\boxed{F=\partial_2 A\mathbin{\triangle}\partial_2 D.}
+\tag{REC.002B.01}
+\]
+Every exposed face must be filled once. No other face can attach to an unchanged cell, whose faces are already paired. If $|A\cap D|\le 2$, then $|F|=8$; each new cell has all four faces in $F$. Every vertex belongs to $A\cup D$. A candidate containing a vertex exclusive to $A$ and one exclusive to $D$ would have a triangular face containing both, not in $F$. Therefore it lies wholly inside one old tetrahedron, and equals it.
+
+If $|A\cap D|=3$, write $A=F_0\cup\{u\}$ and $D=F_0\cup\{v\}$ with $|F_0|=3$. The six exposed triangles contain one apex and two vertices of $F_0$. Each of the two new cells must have three exposed faces and a common internal face; its vertices are thus in $A\cup D$. A different four-set contains both apices and two vertices of $F_0$, and has only two exposed faces. Hence it cannot be a replacement. In both cases the only possibilities are the original cells, possibly relabeled.
+\end{proof}
+\section{Frozen switch obstruction}
+For the original switch $(ab,bc,cd)\leftrightarrow(ac,bc,bd)$, freeze all tetrahedra except $T_a,T_d$. The edge $ad$ is unchanged. By the theorem, keeping their labels cannot change the dual graph. Swapping the labels yields a new neighbor set at $a$ equal to $(N(d)\setminus\{a\})\cup(\{d\}\text{ if }ad\in E)$. It must equal $(N(a)\setminus\{b\})\cup\{c\}$. Therefore a necessary and sufficient condition within this frozen replacement class is that the proposed move equals the relabeling:
+\begin{equation}
+\boxed{G'=\tau_{ad}G.}\tag{REC.002B.02}
+\end{equation}
+Here $\tau_{ad}$ transposes two dual labels, not a new geometric interaction. The exact replay checks the neighbor-set condition per channel. The 5-cell dual is complete and has no admissible move. The 16-cell and 600-cell have no frozen lift. This conclusion allows other cells to change in future investigations; it does not exclude a nonlocal realization or a Pachner move with different cell count.
+
+\section{Reversible transport comparison}
+For group-valued directed links define $A=W_{ab}$, $B=W_{bc}$, $C=W_{cd}$ at fixed connection values. Traversal products act right to left. A comparison transport along the old two-edge paths is
+\begin{equation}
+\boxed{(W'_{ac},W'_{cb},W'_{bd})=(BA,B^{-1},CB).}
+\tag{REC.002B.03}
+\end{equation}
+This maps an ordered old path to an ordered new path with central edge reversed. Applying the same rule a second time gives
+$(B^{-1}BA,B,(CB)B^{-1})=(A,B,C)$.
+It preserves the endpoint path product:
+\begin{equation}
+(CB)B^{-1}(BA)=CBA.
+\tag{REC.002B.04}
+\end{equation}
+Under independently chosen vertex frame changes $W_{xy}\mapsto g_yW_{xy}g_x^{-1}$,
+\begin{equation}
+(g_cBg_b^{-1})(g_bAg_a^{-1})=g_c(BA)g_a^{-1}.
+\tag{REC.002B.05}
+\end{equation}
+The other new links transform by the same cancellation. Thus this is a reversible, gauge-covariant connection-level comparison. It is not a derived assignment of new tetrahedral geometry, flag projectivity or quantum link variables; it does not establish an intertwiner of gauge-projected Fock spaces or their Hamiltonians.
+
+\section{Exact quaternion diagnostic}
+With frozen original centers, compare $q^{\rm path}_{ac}=q_{bc}q_{ab}$ against the formal chord $q^{\rm chord}_{ac}=\overline{c_c}(c_a-c_c)$, and analogously for $bd$. For nonzero quaternions $p,q$ equality of projective rotations is equivalent to real proportionality:
+\begin{equation}
+\boxed{p_iq_j-p_jq_i=0\quad(0\le i<j\le3).}
+\tag{REC.002B.06}
+\end{equation}
+These minors are evaluated exactly in $\mathbb Z[\phi]$. In particular the 16-cell witness $(a,b,c,d)=(2,0,1,3)$ gives the representatives $i$ and $-1+k$ for the path and chord at $ac$, respectively. Their real lines differ. Both new chords are non-face-adjacencies, so this comparison is a falsification diagnostic, not a competing physical link assignment.
+\section{Reproducible results and scope}
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Geometry&Admissible moves&No frozen lift&Path/chord mismatches\\
+\midrule
+5-cell&0&0&0\\
+16-cell&288&288&576\\
+600-cell&10,800&10,800&21,600\\
+\bottomrule
+\end{tabular}
+\end{center}
+The replay imports the original exact tetrahedral geometry, projectivity and quaternion arithmetic, and uses the fixed ordered labeling in those tools. It enumerates ordered paths modulo reversal; every admissible move is tested for frozen relabel equivalence, both flag path products are inverted algebraically, and both new chord comparisons are checked. The 16-cell uses the integer signed-coordinate vertex model (all original center norms equal). The 600-cell uses the archived exact $\mathbb Z[\phi]$ coordinates. These counts are finite; neither a numerical spectral fit nor a continuum limit is claimed.
+
+The accompanying Lean 4.19 certificate proves group path inverse, endpoint product and covariance, checks all four finite local overlap types (mask representations on eight labels), and certifies the scalar nonproportionality witness. The abstract simplicial reduction, exhaustive polytope replay and identification of quaternion representatives are handled by the analytical proof and exact computation, not by Lean alone. Formal status requires pinned CI and its axiom reports.
+
+\section{Dependency decision}
+\begin{enumerate}
+\item REC--002A: original switch and spatial obstruction (established).
+\item REC--002B: frozen two-cell geometric realization obstruction and conditional path transport (analytical plus exact replay).
+\item Before REC--002C/D: determine whether a collective replacement of tetrahedra or a genuinely different scale-changing move preserves the original action's degrees of freedom. A bare graph switch is insufficient to define the physical projector on the new geometry. No new move is asserted to be generated by the original law.
+\end{enumerate}
+\textbf{Scope boundary.} The obstruction excludes the specified frozen-surroundings two-cell realization on the original regular examples. It does not prohibit changing more tetrahedra, relabeling the entire configuration, abstract face-glued non-simplicial complexes, or more general refinements. The group comparison preserves path products and covariance, not the electric/Hubbard/hopping spectrum. The physical-state map, scale-uniform Hamiltonian defect and continuum identification remain open.
+\end{document}

@@ -209,3 +209,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 ## Microscopic refinement (REC)
 
 - [TFT-REC-002A — original switch and spatial obstruction](../research/REC/002A/README.md) · [Equation register](../registers/rec/equation-register.csv).
+
+- [TFT–REC–002B: frozen tetrahedral lift obstruction](../research/REC/002B/README.md) — analytical and exact computational result; scoped Lean verification pending.
