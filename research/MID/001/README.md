@@ -13,3 +13,5 @@ Physical identification, dimension selection, actual collective separated respon
 [Manuscript](../../../manuscripts/refinement/TFT_MID_001_Microscopic_Physical_Sector_Selection.tex) · [Equation registry](../../../registers/mid/001a-equation-register.csv) · [Dependencies](dependency-register.csv) · [Physical matching gates](physical-matching-gates.md) · [Replay](../../../reproducibility/mid-001/replay.py) · [Results](../../../reproducibility/mid-001/results.json) · [Lean source](../../../formal/lean-4.19/mid-001/SectorSelection.lean) · [Verification](verification-result.json) · [Checksums](SHA256SUMS).
 
 The finite matrix and algebra replay passed locally. The all-size arguments are analytical. Scoped Lean algebra is staged for remote compilation; no local Lean execution or compiled PDF is asserted.
+
+Initial remote scoped run [53195993959](https://github.com/BLZIX989/This-From-That/actions/runs/53195993959) compiled nine declarations but left a scalar side goal in rank_constant; aggregate Lean failed on the same source. The tactic completion is repaired here; fresh verification is pending. No full theorem or initial kernel pass is asserted.

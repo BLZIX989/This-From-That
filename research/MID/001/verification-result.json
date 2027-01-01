@@ -5,9 +5,11 @@
   "equations_registered": 20,
   "finite_exact_replay": "passed locally",
   "lean_declarations_staged": 10,
-  "lean_kernel_status": "pending remote scoped workflow; no local Lean executable",
+  "lean_kernel_status": "initial remote failure in rank_constant; tactic completion repaired, rerun pending",
   "all_size_proofs": "analytical; not fully mechanized",
   "ground_state_diagonalization": false,
   "compiled_pdf": false,
-  "physical_identification": false
+  "physical_identification": false,
+  "initial_scoped_run": 53195993959,
+  "initial_aggregate_run": 53195993645
 }

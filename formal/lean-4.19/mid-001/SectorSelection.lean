@@ -25,6 +25,7 @@ theorem rank_constant (N d c a : ℝ) (ha : a ≠ 0) :
     N * d * (c / 6) / (4 * (32 * a)) = N * d * c / (768 * a) := by
   field_simp [ha]
   <;> ring
+  <;> simp
 
 theorem standard_multiplicities (x y z : ℝ)
     (h0 : x + y + z = 16) (h1 : x + 3*y + 5*z = 48)
