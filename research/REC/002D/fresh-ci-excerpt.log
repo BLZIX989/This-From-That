@@ -1,0 +1,12 @@
+2027-01-01T08:38:32.4000068Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T08:39:29.7651458Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T08:39:33.2462810Z 'TFT.REC.Refinement.positive_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T08:39:33.2463655Z 'TFT.REC.Refinement.triangle_holonomy' does not depend on any axioms
+2027-01-01T08:39:33.2463917Z 'TFT.REC.Refinement.sum_reflections' depends on axioms: [propext]
+2027-01-01T08:39:33.2464173Z 'TFT.REC.Refinement.signed_reflection_blocks' depends on axioms: [propext]
+2027-01-01T08:39:33.2464452Z 'TFT.REC.Refinement.no_nonzero_parallel_charge' depends on axioms: [propext]
+2027-01-01T08:39:33.2464766Z 'TFT.REC.Refinement.reflection_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T08:39:33.2465109Z 'TFT.REC.Refinement.reflection_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T08:39:33.2465749Z 'TFT.REC.Refinement.internal_constant_block_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T08:39:33.2466117Z 'TFT.REC.Refinement.retained_edge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T08:39:33.4438329Z Verified 9 scoped declarations and allowed axiom reports.

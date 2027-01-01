@@ -1,5 +1,5 @@
-\documentclass[11pt]{article}
-\usepackage[margin=.85in]{geometry}
+\documentclass[10pt]{article}
+\usepackage[margin=.8in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
@@ -80,7 +80,12 @@ The full twelve-dimensional real permutation space adds the scalar $K_4$ spectru
 \[
 \det(\lambda I-L)=\lambda(\lambda-1)^3(\lambda-3)^2(\lambda-4)^3(\lambda-5)^3.
 \]
-The bound is dimensionless and for a specific internal charge-connection graph, not the full electronic or Yang--Mills Hamiltonian. It is not a scale-uniform continuum estimate.
+A global finite-graph corollary follows when \emph{every} parent is subdivided once. In the same real charge sum-zero sector, internal cluster edges are disjoint and all exterior edge energies are nonnegative. Partitioning the total energy into those two contributions gives
+\begin{equation}
+\boxed{\mathcal E_{\rm fine}(f)\ge\sum_{\rm parents}\mathcal E_{\rm internal}(f)
+\ge\sum_{\rm children}\|f_i\|^2.}\tag{REC.002D.12}
+\end{equation}
+Thus the unweighted refined charge-connection Laplacian has a uniform lower bound of one, independent of the number of parents, for this complete subdivision operation. This is not a statement about the scalar graph Laplacian, electronic or Yang--Mills Hamiltonian, or the physical normalization. The bound does not provide a mesh-vanishing family or the requested physical continuum estimate.
 
 \section{Conditional quaternion diagnostic}
 The original equal-norm regular-center formula requires a prescription for irregular refined cells, not supplied by the original dynamics. For a canonical 16-cell parent $v_i=e_i$, the normalized spherical circumcenter of child $i$ is $c_i=C_i/2$ with $C_i$ equal to $(1,1,1,1)$ except entry $i$ is $-1$. Indeed $C_i\cdot b=C_i\cdot e_j=1$ for $j\ne i$, $\|C_i\|=2$. These are circumcenters, not necessarily inside the child. If the archived quaternion formula is extended to these circumcenters, the representative $q_{ij}\propto\overline C_j(C_i-C_j)$ produces a pure imaginary nonzero triangle product on all four triangles (e.g. $-\mathbf i+\mathbf k$ on $0,1,2$), a rotation by $\pi$ in projective $SO(3)$. This is a conditional diagnostic, not an asserted microscopic extension or spin-lift transport map.

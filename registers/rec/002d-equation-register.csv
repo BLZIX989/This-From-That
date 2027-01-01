@@ -10,3 +10,4 @@ REC.002D.08,s_ki s_jk s_ij=(j k),REC.002D.07,"distinct i,j,k",nonflat internal h
 REC.002D.09,"E(f)=sum_{i<j}||f_j-R_ij f_i||^2=<f,Lf>; L=3I-A",REC.002D.07,real residual charge permutation rep,local unweighted connection Laplacian,analytic; replay
 REC.002D.10,L_triv|U=3I; L_a|U=3I-2R_a,REC.002D.09,four-child Klein Fourier transform; U=sum-zero,local Fourier blocks,analytic; Lean reflection sums and inequalities
 REC.002D.11,"spec L|U^4=1^3,3^2,5^3; E(f)>=sum_i||f_i||^2",REC.002D.10,real sum-zero charge sector; internal edges only,dimensionless local spectral floor,analytic; exact integer characteristic polynomial; Lean scalar bounds
+REC.002D.12,E_fine(f)>=sum_parent E_internal(f)>=sum_children ||f_i||^2,REC.002D.11; edge energy additivity,all parents subdivided once; real sum-zero residual charge; unweighted edges,size-independent fine charge-graph lower bound,analytic disjoint-cluster sum
