@@ -1,0 +1,100 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{This From That --- TFT--REC--002C\\
+\large Collective Octahedral Lift, Minimal Switch Factorization and Transport Obstruction}
+\author{TFT Research Program}\date{January 1, 2027}
+\begin{document}\maketitle
+\begin{abstract}
+We construct an abstract boundary-preserving four-to-four tetrahedral replacement and identify its minimum dual-edge edit distance. On the original 16-cell, all 48 such flips admit a two-central-switch factorization for a minimum-cost labeling. Exact replay exhausts 1,152 labelings and 192 shortest factorizations. Every alternative diagonal is antipodal in the fixed 16-cell coordinates, so the new spherical tetrahedra are degenerate. Every shortest factorization also fails the boundary-fixed frame compatibility of the REC--002B path-product flag assignment, including on the induced residual $V_4$ automorphism. This distinguishes a topological lift from a microscopic physical lift.
+\end{abstract}
+
+\section{Construction and assumptions}
+Let $P=\{u,v\}$, $Q=\{x,x'\}$, $R=\{y,y'\}$ be three disjoint vertex pairs, regarded as zero-spheres when used in joins. Let $[P]$ be the edge on $P$. Consider a degree-four edge star with square link $Q*R$. Assume that the proposed edge on $Q$ is absent from the original complex and the closed star meets its complement exactly along its boundary. Set
+\begin{equation}
+\boxed{K_P=[P]*Q*R,\qquad K_Q=P*[Q]*R.}\tag{REC.002C.01}
+\end{equation}
+Each has four maximal tetrahedra: $P\cup\{q,r\}$ on the old side, $Q\cup\{p,r\}$ on the new side. Both have the identical octahedral boundary
+\begin{equation}
+\boxed{\partial K_P=\partial K_Q=P*Q*R.}\tag{REC.002C.02}
+\end{equation}
+For a constructive topological proof, realize the three pairs by $\pm e_1,\pm e_2,\pm e_3$ in an auxiliary $\mathbb R^3$, not the original spherical embedding. Their convex hull is the octahedron $|z_1|+|z_2|+|z_3|\le1$. The four tetrahedra along the first diagonal partition this octahedron by the signs of $z_2,z_3$; the analogous partition along the second diagonal has the same boundary. The resulting piecewise-linear replacement is a 3-ball glued along the same boundary. New simplices not on the boundary contain the new edge, which is absent outside, so no duplicate interior simplex is introduced. This uses an abstract topological construction, not a dynamical law for a physical geometry.
+
+\section{Minimum dual switch cost}
+\begin{theorem}
+Assume the eight exposed boundary faces attach to eight distinct exterior tetrahedra. For any assignment of the four new tetrahedra to the four old patch labels, at least four old dual edges are removed. Therefore no single original central-edge switch realizes this flip.
+\end{theorem}
+\begin{proof}
+Each old cell has two exterior faces; each new cell likewise has two. A common boundary face of an old $P\cup\{q,r\}$ and a new $Q\cup\{p,s\}$ is possible precisely when $s=r$, in which case the only possible triangle is $\{p,q,r\}$. Thus each label can retain at most one exterior adjacency. Because the eight exterior labels are distinct, the number of removed dual edges is at least $8-4=4$. Each original central-edge switch deletes exactly two edges, so at least two switches are necessary.
+\end{proof}
+\begin{equation}
+\boxed{|E(G)\setminus E(G')|\ge4,\qquad
+d_{\rm sw}(G,G')\ge2.}\tag{REC.002C.03}
+\end{equation}
+Here $d_{\rm sw}$ is the minimum number of admissible central-edge switches; infinity is allowed if no path exists.
+
+For the archived signed-coordinate 16-cell, take $P=(0,2)$ and $Q=(4,5)$, $R=(6,7)$. Label the old cells $0,1,2,3$ in the inherited binary order. The canonical assignment is
+\begin{center}
+\begin{tabular}{ccl}
+\toprule Label&Old cell&New cell\\\midrule
+0&$(0,2,4,6)$&$(0,4,5,6)$\\
+1&$(0,2,4,7)$&$(0,4,5,7)$\\
+2&$(0,2,5,6)$&$(2,4,5,6)$\\
+3&$(0,2,5,7)$&$(2,4,5,7)$\\\bottomrule
+\end{tabular}
+\end{center}
+With other labels fixed, both switches are admissible and the target is reached exactly:
+\begin{equation}
+\boxed{G\xrightarrow{(8,0,2,6)}G_1
+\xrightarrow{(9,1,3,7)}G'.}\tag{REC.002C.04}
+\end{equation}
+The deleted edges are $08,19,26,37$; the added edges are $06,17,28,39$ (two-digit notation denotes endpoint pairs). This achieves equality in (REC.002C.03). Intermediate graphs are only combinatorial; no intermediate geometric lift is asserted.
+
+\section{Fixed spherical embedding obstruction}
+The 16-cell vertices are $\pm e_j$ in $\mathbb R^4$, indexed $2j,2j+1$ with $j=0,1,2,3$. Every degree-four edge links two distinct coordinate axes, and the two candidate opposite diagonals in its square link each join antipodal vertices $w,-w$. Each replacement tetrahedron contains the pair; as four vectors in $\mathbb R^4$ its determinant vanishes:
+\begin{equation}
+\boxed{w+(-w)=0,\qquad \det[w,-w,a,b]=0.}\tag{REC.002C.05}
+\end{equation}
+The nondegenerate radial spherical tetrahedron construction therefore fails at these fixed coordinates. This is not an assertion about all possible deformations or affine 3-volumes in $\mathbb R^4$. In particular the auxiliary octahedron used in the PL proof is not the original embedding.
+
+\section{Boundary-fixed flag obstruction}
+Following REC--002B, compose directed group transporters along the old path for each switch. Independently, compute the actual flag projectivities on the new shared triangular faces, fixing common vertices and pairing the remaining vertices (archived BRIDGE--003). Let $p_{ij}$ be path-derived projectivity and $q_{ij}$ the projectivity in the new tetrahedral complex. Vertex frame changes $g_i$ satisfy the necessary and sufficient connection-level consistency condition
+\begin{equation}
+\boxed{q_{ij}=g_j p_{ij}g_i^{-1},\qquad
+g_j=q_{ij}g_i p_{ij}^{-1}.}\tag{REC.002C.06}
+\end{equation}
+With unchanged exterior flags set to identity, a connected graph determines all frames by propagation, and any contradictory requirement on a vertex disproves consistency.
+
+For the displayed witness, incoming boundary links $4\to0$ and $6\to0$ both carry identity path flags. The geometric flag on the first is $(1\ 2)$ (zero-based flags), while that on the second is the identity. Consequently
+\begin{equation}
+\boxed{g_0=(1\ 2),\qquad g_0=1,}\tag{REC.002C.07}
+\end{equation}
+which is impossible. Conjugation by $(1\ 2)$ also acts nontrivially on the three nonidentity $V_4$ elements, so the conflict survives the induced residual automorphism representation. This does not prove absence of every possible quantum-state map: it refutes this specific path-product assignment with fixed exterior frames.
+
+\section{Exact replay and dependency decision}
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Complex&Edges&Edge valence&4--4 candidates\\\midrule
+5-cell&10&3&0\\
+16-cell&24&4&48\\
+600-cell&720&5&0\\\bottomrule
+\end{tabular}
+\end{center}
+All 24 degree-four stars of the 16-cell have two missing diagonals. Exhausting 24 bijections for each of the 48 replacements yields the following deleted-edge costs:
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule Removed edges&4&6&8&10\\\midrule
+Labelings&96&288&672&96\\\bottomrule
+\end{tabular}
+\end{center}
+All 96 minimum-cost labelings admit two central-edge switches. All 192 shortest factorizations (modulo reversal of each path, both orders counted) fail boundary-fixed frame compatibility in $S_4$ and in its induced residual automorphism action. Completeness of the length-two search follows from the four edge deletions: each step must remove two edges scheduled for deletion and add two edges scheduled for addition, without undoing a previous change. All 48 flips are degenerate in the original fixed spherical coordinates. Edge valence counts exclude this specific degree-four-star procedure on the canonical 5-cell and 600-cell, not other types of collective replacement.
+
+The Lean 4.19 source certifies the canonical boundary identity/size and overlap test, the two explicit admissible switches and their endpoint graph, edge-deletion count, local flag contradiction and antipodal linear relation. General topology, the exhaustive polytope replay and the identification of flags are analytical or executable, not fully formalized in Lean.
+
+\textbf{Next dependency.} A law-derived geometrical deformation or scale-changing refinement must avoid antipodal collapse and supply compatible physical transport intrinsically. The full gauge projector, Hilbert-space map and Hamiltonian intertwining remain open. No continuum limit or Millennium theorem is implied.
+\end{document}

@@ -1,0 +1,8 @@
+order,obligation,depends_on,status,evidence
+1,REC-002B obstruction,REC-002A,predecessor PR #66,research/REC/002B/README.md
+2,Octahedral PL replacement and boundary,REC.002C.01-02,analytical proof,manuscript
+3,Edge cost bound and minimal switch factorization,REC.002C.02-04,analytical and exact replay; Lean pending,replay.py; Collective.lean
+4,Fixed spherical geometry obstruction,REC.002C.05,analytical and exact replay,manuscript; results.json
+5,Boundary-fixed flag obstruction,REC.002C.06-07,exact replay; scoped Lean pending,results.json; Collective.lean
+6,Law-derived nondegenerate geometry and transport,2-5,open,next obligation
+7,"Physical state map, Hamiltonian and uniform bounds",6,open,later obligations
