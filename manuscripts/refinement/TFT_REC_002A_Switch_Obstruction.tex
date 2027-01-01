@@ -1,0 +1,98 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[hypertexnames=false]{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\newtheorem{proposition}{Proposition}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\C}{\mathbb C}
+\title{This From That --- TFT--REC--002A\\
+\large Original Central-Edge Switch and the Spatial Intertwining Obstruction}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+We recover the original central-edge transition in the seven-label geometry sector and separate its configuration Hamiltonian from the spatial Laplacian. The switch preserves degrees, connected components and cycle rank, but is not a refinement of vertex count. We derive an exact local triangle-change identity and exhibit an admissible cross-orbit switch with spatial Laplacian cubic traces 742 and 748. Every isometry between the two seven-dimensional scalar vertex spaces has nonzero intertwining defect, bounded below by $2(1-\cos(2\pi/7))$. This closes a scoped spatial obstruction, not a theorem about the full gauge--fermion Hamiltonian.
+\end{abstract}
+
+\section{Recovered premises and dependency order}
+The original law is recorded in \texttt{This\_From\_That\_Cosmology\_Connection\_001.tex}, section Existing microscopic theory, and the tensor-criticality source, section Canonical microscopic switches. Four distinct vertices $a,b,c,d$ obey
+\[
+(ab,bc,cd)\longleftrightarrow(ac,bc,bd),\qquad
+H^{\rm geo}=J_*[(1+\eta)M-B].
+\]
+The two inserted edges are absent before the move. $B$ counts reversal-paired channels with multiplicity, $M$ is the diagonal activity matrix, $J_*>0$, and $\eta\ge0$. This operator acts on $\ell^2(\Omega)$, where $\Omega$ is the finite configuration sector. In contrast, the dimensionless unweighted spatial operator is $L_G=D_G-A_G$ on $\C^{V(G)}$.
+
+The seven-label four-regular sector consists of complements of $C_7$ (360 graphs) and $C_3\sqcup C_4$ (105 graphs). The new derivation depends on the original switch, elementary graph identities, then an explicit original-sector witness. FM.09--19 are retained as prerequisites for REC--002B and later, not consequences of the bare graph move.
+\section{Exact switch invariants}
+\begin{proposition}
+If $G$ is simple and finite and the prescribed switch is admissible, then $G'$ is simple, the switch is reversible, every labeled degree is unchanged, and connected-component equivalence is unchanged. Hence $\beta_1=|E|-|V|+b_0$ of the graph is unchanged.
+\end{proposition}
+\begin{proof}
+Two distinct edges $ab,cd$ are removed and two absent edges $ac,bd$ inserted. The inverse is the same law with ordered vertices $(a,c,b,d)$. Every affected vertex loses and gains one incident edge. Every deleted edge has a replacement walk in $G'$ ($a\to c\to b$, $c\to b\to d$), and every inserted edge has a replacement walk in $G$ ($a\to b\to c$, $b\to c\to d$). Substitution into arbitrary walks proves equivalence of reachability. Vertex count, edge count and number of components are therefore fixed.
+\end{proof}
+The switch supplies no change of lattice scale $h$. A scale-changing family and its physical normalization must be derived independently.
+\clearpage
+\section{Local triangle change}
+Write $T(G)$ for the number of unordered triangles and $n_{uv}=1_{uv\in E(G)}$. All triangles disjoint from changed edges cancel. A triangle supported entirely on $\{a,b,c,d\}$ cannot occur before or after: the internal induced graph is a path, with the possible extra edge $ad$ producing a four-cycle. A triangle using a changed edge must thus have its third vertex outside this set. For each such vertex $u$ the change is
+\[
+n_{ua}n_{uc}+n_{ub}n_{ud}-n_{ua}n_{ub}-n_{uc}n_{ud}.
+\]
+Factoring gives the exact identity
+\begin{equation}
+\boxed{T(G')-T(G)=\sum_{u\notin\{a,b,c,d\}}
+(n_{ua}-n_{ud})(n_{uc}-n_{ub}).}\tag{REC.002A.01}
+\end{equation}
+Nothing fixes the sign. For an $r$-regular simple graph on $n$ vertices, $L=rI-A$, and
+$\tr A=0$, $\tr A^2=nr$, $\tr A^3=6T(G)$. Expanding the cube yields
+\begin{equation}
+\tr L^3=nr^3+3nr^2-6T(G).
+\tag{REC.002A.02}
+\end{equation}
+
+\section{Exact archived-sector witness}
+Take labels $V=\{0,1,2,3,4,5,6\}$ and $G=\overline{C_7}$ with the cycle $0,1,2,3,4,5,6,0$. The switch $(a,b,c,d)=(0,2,6,3)$ removes $02,36$, retains $26$, and inserts $06,23$. All admissibility conditions hold. The new complement has triangle $0,1,2,0$ and square $3,4,5,6,3$.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Invariant or diagnostic & Before & After\\
+\midrule
+Vertices & 7 & 7\\
+Edges & 14 & 14\\
+Degree at every vertex & 4 & 4\\
+Connected components & 1 & 1\\
+Graph cycle rank & 8 & 8\\
+Triangles & 7 & 6\\
+$\tr L^3$ & 742 & 748\\
+\bottomrule
+\end{tabular}
+\end{center}
+Both complements and all edges are verified with integer arithmetic. In particular
+\begin{equation}
+\boxed{\tr L_{G'}^3-\tr L_G^3=6\ne0.}\tag{REC.002A.03}
+\end{equation}
+If $J:\C^7\to\C^7$ were an isometry with $L_{G'}J=JL_G$, it would be unitary and $L_{G'}=JL_GJ^*$. Trace invariance contradicts (REC.002A.03). Thus even arbitrary, nonlocal, unitary identifications cannot exactly intertwine these two unweighted spatial Laplacians.
+\clearpage
+\section{Quantitative defect}
+On the constant-orthogonal subspace, $L_G+L_{\bar G}=7I$ follows from $L_{K_7}=7I-\mathbf1\mathbf1^T$. For the cycle $C_7$, the discrete Fourier modes have $L_{C_7}$ eigenvalues $2-2\cos(2\pi k/7)$. Consequently $\lambda_{\max}(L_G)=5+2\cos(2\pi/7)$. For $C_3\sqcup C_4$, a nonconstant vector constant on each component and orthogonal to $\mathbf1$ is in the kernel of its Laplacian. Since $L_{\bar G'}\succeq0$, this gives $\lambda_{\max}(L_{G'})=7$.
+For any isometry $J$ the Hermitian difference $L_{G'}-JL_GJ^*$ has norm at least the difference of largest eigenvalues (evaluate the Rayleigh quotient on the top eigenvector of $L_{G'}$). Therefore
+\begin{equation}
+\boxed{\|L_{G'}J-JL_G\|_{2\to2}
+\ge 2(1-\cos(2\pi/7))>0.}\tag{REC.002A.04}
+\end{equation}
+The bound is dimensionless and is approximately $0.7530204$. It is an obstruction at fixed geometry size, not a bound on a physical energy or on the defect of an unknown continuum refinement family.
+
+\section{Reproducibility, scope and next dependency}
+\begin{itemize}
+\item The standard-library replay enumerates all 465 labeled configurations and 17,640 directed elementary channels (one ordering per reversal pair), checks switch inverses, degree and component preservation and verifies (REC.002A.01) on every channel. There are 5,040 triangle-decreasing, 7,560 preserving and 5,040 increasing channels.
+\item The Lean 4.19 source defines a general finite-walk closure and proves its preservation under the original move; verifies scalar incidence and triangle identities; checks the admissible seven-label witness, degree lists, inverse and cubic trace mismatch by computational reduction. It does not formalize the analytic operator-norm inequality. Verification requires successful pinned Lean replay and axiom reports.
+\item The new equation register uses \texttt{REC.002A.*} to avoid overwriting REC.001--003 or the original switch equations (2256)--(2258).
+\end{itemize}
+\textbf{Scope boundary.} This is not a no-go theorem for $H^{\rm geo}$, the gauge--fermion operator $H_E+H_U+aT$, the covariant Laplacian with nontrivial transporters, or physical refinement into a larger Hilbert space. The original graph-switch sector and FM tetrahedral dual/flag sector must first be joined by an actual configuration-to-transport map. The full physical projector and original quaternion spin transport have not been transported by this proof.
+
+\textbf{Next obligation (REC--002B).} Recover the original tetrahedral projectivity and quaternion construction on both sides of a geometrically admissible move, or prove that no such realization follows from the bare switch. A path-product update may provide a comparison construction but is not evidence that the microscopic action generates it.
+
+\end{document}

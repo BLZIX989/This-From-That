@@ -11,3 +11,5 @@ This branch preserves the main-branch research, uses the six supplied documents 
 - [Exact computational replay](../../reproducibility/MILL/README.md)
 
 Seven independent closure standards: Yang–Mills existence AND mass gap; Navier–Stokes global smoothness OR admissible breakdown; P=NP OR P≠NP; RH; Hodge for rational (p,p) classes on smooth projective complex varieties; BSD rank equality and leading-coefficient formula for elliptic curves over Q according to the official statement; Poincaré already proved by Perelman, here a benchmark. None of the new finite kernels establishes the open closures.
+
+- [Phase II REC-002A: original switch and spatial intertwining obstruction](../REC/002A/README.md) (independent finite bridge, not a Millennium theorem).

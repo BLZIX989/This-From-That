@@ -205,3 +205,7 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 [SLR-615](../reproducibility/slr-615/) advances scalar normalization through the local exact sum rule, Marshall positivity, rational relaxation counterexamples and the conditional stability hierarchy.
 
 [SLR-DIM-002](../reproducibility/slr-dim-002/) supplements DIM-001 with fixed-exchange microscopic moment bounds and a continuum heat-trace crosscheck.
+
+## Microscopic refinement (REC)
+
+- [TFT-REC-002A — original switch and spatial obstruction](../research/REC/002A/README.md) · [Equation register](../registers/rec/equation-register.csv).
