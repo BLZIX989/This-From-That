@@ -1,0 +1,231 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry,hyperref}
+\geometry{margin=1in}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\id}[1]{\tag{MID.001E.#1}}
+\newcommand{\R}{\mathbb R}
+\title{TFT--MID--001E: Certified Limiting Spectral Selection and Macroscopic Ground-Projector Coherence}
+\author{Keith Blaze --- This From That: Unity Without Degeneracy}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the closed regular 16-cell ordered REC-E reference family with the specified direct radial-affine CAL.524 extension, we prove a positive dimensionless limiting standard/trivial spectral separation. The proof combines a universal opposite-edge ring upper bound over all recurrent microscopic patch types, certified matrix enclosures on a rational parameter mesh, an analytic interpolation remainder and an independent standard-sector Bloch Rayleigh lower bound. The gap is at least $121/160000$. This gives eventual standard ground-isotype selection and competing-isotype ultraviolet exclusion under a common diverging clock-scaled hopping. Separate certified local standard-sector upper envelopes exclude concentration of the true ground projector at the coarse vertices and the four nonalternating coarse coordinate-edge families. If the aggregate smooth coordinate source mass collapses along a bounded-rank subsequence, every weak limit of the ground marginal is atomic, with even rank quanta, invariant under all coordinate sign changes and supported away from the excluded strata. Its per-copy ground rank must be divisible by eight. In particular the minimum standard rank four implies uniform aggregate source survival along such a sequence. No uniform rank-four theorem, infrared criterion, interacting transport, causal cone or physical identification is claimed.
+\end{abstract}
+\section{Microscopic scope}
+The original FM.14--19 Hamiltonian, CAL.524 and the exact neutral zero-electric-flux one-fermion reduction of REC-F are unchanged. All results use the same conditional closed regular 16-cell radial-affine geometry as MID-C/D. Negative hopping is assumed as in MID-C. Each ordered coarse tetrahedron contains one signed unit coordinate vector per coordinate. Integer barycentric coordinates $a=(a_0,a_1,a_2,a_3)$ are nonnegative with sum $m$; cumulative coordinates are $x=(a_0,a_0+a_1,a_0+a_1+a_2)$. In an affine chamber, define
+\begin{equation}
+ D=\begin{pmatrix}1&0&0\\-1&1&0\\0&-1&1\\0&0&-1\end{pmatrix},\qquad
+ v_j=a+D\sum_{\ell<j} e_{\sigma(\ell)},\quad j=0,1,2,3,
+ \id{01}
+\end{equation}
+where $\sigma$ is a permutation of three coordinate steps and all four $v_j$ are nonnegative. In a signed coarse parent apply its diagonal sign matrix to all $v_j$. The terminal raw center is $r_i=5\sum_j v_j-4v_i$ (normalization cancels $16m$). Let $p_i=r_i/|r_i|$; the CAL.524 block from $x$ to $y$ is $W_{yx}^\lambda=\rho_\lambda(\pi_{yx})\otimes(\bar p_y p_x-1)/|p_x-p_y|$. Let $B_{\lambda,m}$ be the degree-four Hermitian adjacency and $\beta_{\lambda,m}$ its upper edge. MID-D proves existence of $b_\lambda=\lim_m\beta_{\lambda,m}$ and $b_{\rm triv}=b_{\rm sgn}$. The true relative block generator is $K_m=A_m(\max_\lambda \beta_{\lambda,m} I-B_m)$ with $A_m>0$. No physical clock is determined here.
+\section{Opposite-color edge rings}
+The global chain coloring is the sum of cumulative coordinates modulo four; each chain contains all four colors and the colors agree on shared coarse faces because the cumulative keys depend only on absolute barycentric coefficients. Use either of the two partitions of intermediate tetrahedra according to their edge of colors $\{0,2\}$ or $\{1,3\}$. In chain order these are the edges $(v_0,v_2)$ and $(v_1,v_3)$, in either order. In a given partition a tetrahedron belongs to exactly one ring. The shared facets containing the defining edge connect cells within the ring. The other two facets per tetrahedron are omitted exterior links.
+
+For each ring $R$ retain all terminal K4 internal links and the exterior links through the defining edge's incident facets. Add $+I$ at the terminal vertices whose exterior link has been omitted. Write its finite Hermitian matrix as $H_R^\lambda$. For any unitary omitted transport, $2\operatorname{Re}\langle u,Wv\rangle\le\|u\|^2+\|v\|^2$. Hence for either partition $\mathcal R_t$,
+\begin{equation}
+ B_{\lambda,m}\preceq\bigoplus_{R\in\mathcal R_t} H_R^\lambda.
+ \id{02}
+\end{equation}
+For a root intermediate tetrahedron $C$, let $R_0(C),R_1(C)$ be its two opposite-edge rings, in either order. Averaging the two diagonal majorants of (02) gives
+\begin{equation}
+ B_{\lambda,m}\preceq\bigoplus_C d_{\lambda,m}(C) I_C,\qquad
+ d_{\lambda,m}(C)=\frac{\lambda_{\max}H_{R_0(C)}^\lambda+
+ \lambda_{\max}H_{R_1(C)}^\lambda}{2}.
+ \id{03}
+\end{equation}
+Each ring matrix has upper edge at most four, by its absolute block row degrees: three internal links plus one exterior link or diagonal identity. The exact inequality is global and needs no local plane-wave or ground-state ansatz.
+\subsection{Complete finite ring topology enumeration}
+For an edge $(v_j,v_{j+2})$, $j=0,1$, let $h,k$ be its two successive steps, $c$ the third, $u=v_j$, $w=v_{j+2}$. In the unrestricted cumulative cube grid, a chain containing that edge must traverse $h,k$ consecutively, in either order. Its third step is before or after them. Consequently its only candidate intermediate tetrahedra in one coarse parent are
+\begin{equation}
+ \operatorname{chain}(u;i,\ell,c),\qquad
+ \operatorname{chain}(u-D e_c;c,i,\ell),
+ \quad (i,\ell)=(h,k),(k,h).
+ \id{04}
+\end{equation}
+Discard candidates with a negative barycentric coordinate. Across coarse boundaries, every coarse parent containing both endpoints has the same absolute barycentric coordinates, and its sign can differ from the root parent only at coordinates zero at both endpoints. Thus one includes all signs of precisely those zero coordinates for each valid candidate. A shared facet is identified by equality of its three signed vertex keys. Every actual tetrahedron incident to the edge is obtained this way: its parent contains the endpoints, and its ordered cumulative chain has exactly three positive unit steps, of which the two making the edge are consecutive. Conversely each valid candidate with these signs is in the closed REC-E refinement and contains the edge.
+
+The construction is invariant under translating the whole star by a common barycentric offset supported on coordinates positive throughout the candidate star. From (04) the integer offsets relative to the root chain's lower anchor $a$ have every barycentric component between $-2$ and $2$: the candidate cumulative offset is a sum of root-prefix steps, the possible negative third step and three candidate steps; for $j=0$ components lie in $[-1,1]$, for $j=1$ in $[0,2]$. Differences of adjacent components and endpoint coefficients lie in $[-2,2]$. Thus clipping
+\begin{equation}
+ \widehat a_i=\min(a_i,3),\qquad F=\{i:\widehat a_i=3\}
+ \id{05}
+\end{equation}
+preserves all nonnegativity and endpoint-zero decisions. Since for large $m$ at least one coordinate is at least three, only nonempty $F$ are needed. Translating back adds $a-\widehat a$ in all common parents; these coordinates are never reflected, so all edge displacement vectors are unchanged. This proves that enumeration over $\widehat a\in\{0,1,2,3\}^4$, nonempty $F$, the six chain permutations and both ring choices is exhaustive at every large resolution, including every boundary or intermediate-distance stratum. Numeric color shifts under translation may exchange the two partitions but do not affect their unordered average. Arbitrary flag frames give block unitary gauge equivalence, so chain order may be used for every ring.
+
+The exact enumeration verifies that every listed ring has four intermediate tetrahedra, sixteen terminal vertices, 28 retained links and eight added diagonal blocks. Four candidates may be distributed across several coarse parents, but all shared facets are matched in integer keys. After ordering cells and dividing each displacement by its positive integer gcd, the unordered pairs of trivial-sector rings with their free-coordinate supports give 123 distinct templates (three, 20, 48 and 52 with respectively four, three, two and one free coordinates). The standard templates additionally carry exact flag permutations and are enumerated by the same rule; their geometry is checked against the trivial templates. These are finite combinatorial checks, not an assumption about an infinite lattice.
+\subsection{Limit geometry for every template}
+In an all-positive root coarse parent, the limiting anchor barycentric vector belongs to
+\begin{equation}
+ \Sigma_F=\{z_i\ge0:\ z_i=0\ (i\notin F),\ \sum_i z_i=1\}.
+ \id{06}
+\end{equation}
+Coordinates in $F$ may themselves have zero limit. This includes anchors approaching boundary strata at any intermediate scale. For adjacent terminal centers with fixed primitive affine raw displacement $d$, the MID-D tangent formula reduces, using quaternion left trivialization, to
+\begin{equation}
+ q(z,d)=\frac{\operatorname{Im}(\bar z d)}{|\operatorname{Im}(\bar z d)|}.
+ \id{07}
+\end{equation}
+Indeed $DF_0(z)d$ for $F_0(z)=z/|z|$ projects perpendicular to $z$ and common factors cancel after normalization; $\operatorname{Im}(\bar z d)$ is precisely the left-trivialized projection. Translating to a signed root parent is a diagonal orthogonal map of ambient $\R^4$. Its induced orthogonal map on the three-dimensional tangent imaginary quaternion space has determinant equal to that of the ambient map, since the outward unit radial direction is carried to the new radial direction and quaternion left multiplication preserves ambient orientation. Any proper three-rotation is quaternion conjugation. Any improper three-rotation is minus a proper one. Thus after a common spin basis change the tangent edge matrices of a signed root are either $q(z,d)$ or $-q(z,d)$ for the same template. Both signs are included in the replay; no parity-dependent energetic equality of the penalized rings is assumed.
+
+For each template displacement and support $F$ the exact enumeration finds a vector $n\in\{-1,0,1\}^4$ with $n_i=1$ on $F$, $n\cdot d=0$. Hence $n\cdot z=1$ and $|n|\le2$. Projection perpendicular to $d$ gives
+\begin{equation}
+ |\operatorname{Im}(\bar z d)|=|d|\operatorname{dist}(z,\R d)\ge |d|/2.
+ \id{08}
+\end{equation}
+This also certifies nondegeneracy on every boundary of $\Sigma_F$. Every sequence of root cells at $m\to\infty$ has a subsequence with fixed clipped type, fixed signed root parent and anchor converging in this simplex. The two finite matrices then converge in operator norm to the corresponding tangent ring matrices by (07), even for sequences moving toward a coarse seam. Together with (03) this proves the complete-family upper bound
+\begin{equation}
+ b_{\rm triv}\le
+ \max_{\substack{\text{123 templates},\ z\in\Sigma_F\\ \varepsilon=\pm1}}
+ \frac{\lambda_{\max}H_0(z,\varepsilon)+\lambda_{\max}H_1(z,\varepsilon)}2.
+ \id{09}
+\end{equation}
+The same local upper-majorant statement applies to the standard representation with the corresponding flag matrices. No exchange of an uncontrolled finite-size limit with numerical sampling is used.
+\section{Certified continuum of parameters}
+\begin{lemma}[Uniform parameter interpolation]
+For a regular ordered barycentric subdivision of $\Sigma_F$ of denominator $N$, the average ring upper-edge function at an arbitrary $z$ is bounded by the largest certified grid-node average for that template plus $48/(5N^2)$. If $|F|=2$, the remainder is $24/(5N^2)$.
+\end{lemma}
+\begin{proof}
+Write $A_d z=\operatorname{Im}(\bar z d)$, $e=A_d z/|A_d z|$. For an imaginary-vector variation $w=a e+b$ with $b\perp e$, direct differentiation of normalization $n(v)=v/|v|$ gives $D^2n(v)[w,w]=-(2ab+|b|^2e)/|v|^2$. Its numerator squared is $4a^2|b|^2+|b|^4\le(4/3)|w|^4$. Since $2/\sqrt3<6/5$, $\|A_d\|\le|d|$ and (08) holds on the simplex,
+\begin{equation}
+ \|D^2 q(z,d)[h,h]\|\le \frac{24}{5}\|h\|^2.
+ \id{10}
+\end{equation}
+For $z=\sum_k\theta_k z_k$ in a lattice simplex, Taylor's formula along segments to $z_k$ and cancellation of the first derivatives give
+\begin{equation}
+ \left\|q(z,d)-\sum_k\theta_k q(z_k,d)\right\|
+ \le \frac{12}{5}\sum_k\theta_k\|z_k-z\|^2.
+ \id{11}
+\end{equation}
+The latter variance equals $\sum_{i<j}\theta_i\theta_j\|z_i-z_j\|^2$. For any chain of at most three cumulative unit steps in the ordered barycentric parameter simplex, each pair difference has squared norm $2/N^2$, except possibly one pair corresponding to two nonadjacent consecutive steps in the chain, which has squared norm $4/N^2$. (In a three-step permutation the nonadjacent step pair can be consecutive at most once.) Hence multiplying the variance by $N^2$ yields at most $1-\sum_k\theta_k^2+2\theta_a\theta_b\le1$, omitting the last term if no exceptional pair exists. On a one-dimensional parameter edge the variance is at most $1/(2N^2)$. This reasoning holds also for supports of smaller dimension, using their ordered barycentric coordinates. A normalized imaginary quaternion has the same operator norm as its imaginary vector length; tensoring with an orthogonal flag matrix preserves that norm. Each ring matrix has at most four varying blocks in a site row and a fixed diagonal. Hermiticity and the row norm bound therefore give
+\begin{equation}
+ \left\|H_R(z)-\sum_k\theta_k H_R(z_k)\right\|
+ \le\frac{48}{5N^2}\quad(\text{or }24/(5N^2)\text{ on an edge}).
+ \id{12}
+\end{equation}
+The same interpolation weights apply to both rings for the same root template. The variational characterization of the upper edge of a Hermitian sum gives the asserted bound on their average.
+\end{proof}
+\subsection{Integer matrix certificate}
+At every denominator-64 node of every support simplex, verify both signed ring matrices. For integer $z,d$, the components of $v=\operatorname{Im}(\bar z d)$ are integers. To enclose $|v_j|/\sqrt{v\cdot v}$ at scale $S=10^7$, a floating-point proposal $k$ is accepted only if the exact signed-int64 inequalities
+\begin{equation}
+ (\max(k-1,0))^2(v\cdot v)\le S^2 v_j^2\le (k+1)^2(v\cdot v)
+ \id{13}
+\end{equation}
+hold; all products are separately bounded below $2^{63}$. This verifies entrywise real and imaginary errors at most $1/S$ for a trivial spin block, so the Hermitian matrix approximation satisfies $\|H-B/S\|\le12/S$. For standard axis and Bloch matrices the archived rational interval routines instead enclose every spin and flag product, giving $32/S$ error. For standard edge grids use separately certified integer spin and flag entries, followed by exact nearest integer product division: their real or imaginary tensor-product error is at most $3/S$ and the conservative row error is $96/S$. Diagonal penalties are exact. All norms refer to full Hermitian matrices.
+
+For a proposed integer upper endpoint $h$ in units of $1/H_0$, $H_0=10^5$, a sparse or dense numerical eigensolver is not a certificate. Here a dense Cholesky proposal for $(h-2)I/H_0-B/S$ is rounded componentwise to integer complex $C$ at scale $T=10^7$. The exact integer residual is
+\begin{equation}
+ R=\frac{(h-2)T^2}{H_0}I-\frac{T^2}{S}B-CC^*,\qquad
+ \|R\|_{\infty,1}/T^2+\epsilon<2/H_0,
+ \id{14}
+\end{equation}
+where the row norm uses the sum of absolute real and imaginary components and $\epsilon$ is the appropriate entry-error operator bound above. Each integer complex product is computed in binary64 only after checking a squared-row-norm bound, using Cauchy--Schwarz to bound the absolute sum of every elementary real or imaginary dot-product term. The checked bound, plus the target entry bound, is below $2^{53}$; the integer residual entries and final int64 row sums are exact. Consequently $hI/H_0-H\succ0$. Integer rounding proposals and library eigensolver accuracy are not hypotheses of the bound.
+
+The replay verifies 360,286 signed 32-dimensional trivial ring matrices, covering all 123 templates and all grid nodes in the 15 nonempty coordinate support simplices. Every two-ring average of the integer certified upper endpoints satisfies
+\begin{equation}
+ \frac{h_0+h_1}{2H_0}\le\frac{3439}{1000}.
+ \id{15}
+\end{equation}
+Equations (09), (12), and (15) prove
+\begin{equation}
+ b_{\rm triv}=b_{\rm sgn}\le\frac{3439}{1000}+\frac{48}{5\cdot64^2}
+ =\frac{110123}{32000}.
+ \id{16}
+\end{equation}
+The finite cover is over the complete limiting tangent parameter family, not just finite physical refinements or one generic period.
+\section{Standard lower witness and limiting selection}
+In the all-interior ordered Freudenthal grid the cumulative-coordinate unit cube has six intermediate tetrahedra (all permutations of three steps), four terminal cells each and 48 undirected edge orbits. Construct the 24-cell translation quotient directly by matching shared integer-key faces in neighboring cubes; the flag projectivity is the matched-vertex permutation in chain frames. At anchor barycentric direction $z=(1,0,1,0)/2$ the full infinite periodic grid is still a recurrent tangent limit: choose anchors with their second and fourth coefficients growing like $\sqrt m$ while their normalized values tend to zero and their first and third coefficients approach $m/2$. Every fixed finite cube patch then lies strictly inside the coarse parent for all sufficiently large $m$. The tangent matrices therefore have the same $z$ limit everywhere in any fixed patch. The Bloch wave with cumulative-coordinate phase $k=(\pi,\pi,\pi)$ has edge-orbit phase $(-1)^{s_1+s_2+s_3}$ for displacement by integer cube shift $s$.
+
+The resulting standard Bloch matrix has complex dimension 96 (24 terminal cells, standard plane times spinor). Its exact quaternion blocks and flag products are enclosed by rational intervals; the approximate integer matrix $B$ is Hermitian with error at most $32/S$. An eigensolver proposes an integer complex Rayleigh vector; the verifier checks its integer quadratic form exactly using a separately bounded binary64 integer matvec and arbitrary-precision scalar sums:
+\begin{equation}
+ \lambda_{\max}H_{\rm Bloch,std}(z,k)\ge
+ \frac{v^*Bv}{S v^*v}-\frac{32}{S}>\frac{34421}{10000}.
+ \id{17}
+\end{equation}
+A Bloch fiber vector is not square summable on the infinite lattice. Truncate its phase-modulated cell vector to a cube of $L^3$ periods and normalize. Only $O(L^2)$ boundary links are missing (range one) compared with norm square of order $L^3$, giving the fiber Rayleigh quotient in the limit $L\to\infty$. Each such fixed patch recurs in the actual closed refinement by the anchor construction above, and its Rayleigh quotient is a lower bound on the actual adjacency upper edge. Taking first $m\to\infty$ and then $L\to\infty$ proves
+\begin{equation}
+ b_{\rm std}\ge\frac{34421}{10000},\qquad
+ \Delta_\infty=b_{\rm std}-b_{\rm triv}
+ \ge\frac{34421}{10000}-\frac{110123}{32000}
+ =\frac{121}{160000}>0.
+ \id{18}
+\end{equation}
+By MID-D convergence, for every sufficiently large $m$ the actual neutral block ground is standard and the relative scaled energies satisfy
+\begin{equation}
+ K_m|_{\rm triv\oplus sgn}\succeq A_m\frac{121}{320000}I.
+ \id{19}
+\end{equation}
+Thus if $A_m\to\infty$, the nonstandard sectors escape every fixed bounded relative-energy window. This proves refinement-stable relative selection, not a particle assignment or finite energy within the selected sector.
+\section{Standard ground localization exclusion}
+Apply the ring majorant (03) to the standard flag plane. At the four positive coordinate axes, all templates whose support contains the axis are tested with both orientation signs. The 56 signed 64-dimensional standard ring matrices satisfy
+\begin{equation}
+ d_{\rm std}^{\rm axis}\le3439/1000.
+ \id{20}
+\end{equation}
+In addition consider the four nonalternating coordinate-edge supports $(0,1),(0,3),(1,2),(2,3)$ (their signed versions in all coarse parents). The other two supports are called alternating. All templates whose free-coordinate set contains the given edge support are included, not merely types lying exactly on it. For the 2,600 signed standard ring matrices on denominator-64 one-dimensional grids, the certified node averages are at most $34397/10000$. The edge-specific interpolation remainder in (12) gives a uniform local tangent envelope
+\begin{equation}
+ d_{\rm std}^{\rm nonalt}\le\frac{34397}{10000}+\frac{24}{5\cdot64^2}
+ =\frac{1101079}{320000}<\frac{3441}{1000}<\frac{34421}{10000}.
+ \id{21}
+\end{equation}
+Let $Z$ be the union on the unit sphere of these closed nonalternating signed coarse coordinate-edge arcs (including all eight coarse vertices). Then there exist $\delta_0>0,m_0$ such that for all terminal cells with chord distance to $Z$ less than $\delta_0$, their cluster scalar majorant in (03) is at most $3441/1000$. Otherwise one could choose $m\to\infty$, root sites approaching $Z$ and a subsequence of fixed template and limiting anchors as in (05)--(09). The tangent pair upper would violate (21), contradicting operator-norm convergence. In particular this conclusion covers all patches approaching $Z$ from the interior, corners, and seams.
+
+Choose a fixed real chord-Lipschitz cutoff $f$ equal to one on the $\delta_0/2$ neighborhood of $Z$ and supported in its $\delta_0$ neighborhood. With a unit vector $\psi$ in the actual standard ground, $B_{\rm std,m}\psi=\beta_{\rm std,m}\psi$. Expanding the ground equation at the ends of every edge gives
+\begin{equation}
+ \beta_{\rm std,m}\|f\psi\|^2-\langle f\psi,B_{\rm std,m}f\psi\rangle
+ =\sum_{\{x,y\}}(f_x-f_y)^2\operatorname{Re}\langle\psi_y,W_{yx}\psi_x\rangle.
+ \id{22}
+\end{equation}
+Using degree four and the edge chord bound $C/m$ of MID-D, the absolute right hand side is at most $2C^2\operatorname{Lip}(f)^2/m^2$. As $\beta_{\rm std,m}$ eventually exceeds $3441/1000$ by a fixed $\gamma>0$ by (18), the diagonal majorant on the support of $f$ yields
+\begin{equation}
+ \|f\psi\|^2\le\frac{2C^2\operatorname{Lip}(f)^2}{\gamma m^2}.
+ \id{23}
+\end{equation}
+This is independent of the choice of normalized ground vector and ground multiplicity. Averaging over the true standard ground projector, its normalized site marginal has mass $O(m^{-2})$ in a fixed neighborhood of $Z$. No global ground-delocalization assumption is present.
+\section{Ground-projector coherence: rank and localization}
+Use one standard irreducible copy after eventual selection; denote its ground projector by $P_m$, its complex rank by $r_m$ (a positive multiple of four by MID-D) and normalized marginal by $\mu_m(x)=\operatorname{tr}(P_m)_{xx}/r_m$. The two standard copies of the full neutral flag fiber have identical normalized scalar-source weights, since scalar site multiplication acts as identity on the copy label. Thus normalized results in one copy imply the same aggregate results in the actual full neutral block. With the pair measure from MID-D,
+\begin{equation}
+ \pi_m(x,y)=\|(P_m)_{xy}\|_{\rm HS}^2/r_m,\qquad
+ \mathcal W_m=\tfrac12\sum_{x,y}|p_x-p_y|^2\pi_m(x,y).
+ \id{24}
+\end{equation}
+Factor $P_m=VV^*$ with $V$ an isometry from its range, and use $\|V_x V_y^*\|_{\rm HS}^2\le\|V_x\|_{\rm HS}^2\|V_y\|_{\rm HS}^2$. This gives a quantitative rank/concentration inequality:
+\begin{equation}
+ \pi_m(x,y)\le r_m\mu_m(x)\mu_m(y),\qquad
+ \mathcal W_m\ge \frac{d^2}{2}
+ \left(1-r_m\sup_{x}\mu_m(\{y:|p_y-p_x|<d\})\right)_+.
+ \id{25}
+\end{equation}
+In particular ground rank and local concentration, not mere marginal symmetry, govern pair coherence.
+
+\begin{theorem}[Atomic quantization under bounded-rank collapse]
+Along any sequence with $r_m=r$ constant and $\mathcal W_m\to0$, every weak limit of the marginal on the unit sphere is atomic, with each nonzero atom having mass in $(2/r)\mathbb N$. It is invariant under all sixteen coordinate sign changes and supported away from $Z$. Necessarily $8\mid r$.
+\end{theorem}
+\begin{proof}
+Compactness provides subsequential weak limits of the pair measure. Equation (24) forces every such limit with $\mathcal W_m\to0$ to be supported on the diagonal; both marginals equal the limiting $\mu$. For a Borel continuity set $U$ of $\mu$, let $A_{U,m}=P_m \mathbf1_U P_m$ restricted to the ground range. This positive contraction obeys
+\begin{equation}
+ r^{-1}\operatorname{tr}A_{U,m}\to\mu(U),\qquad
+ r^{-1}\operatorname{tr}A_{U,m}^2=\pi_m(U\times U)\to\mu(U).
+ \id{26}
+\end{equation}
+Thus its eigenvalues in $[0,1]$ have total $\sum_j t_j(1-t_j)\to0$. Moreover it commutes with the quaternionic antiunitary square-minus-one symmetry of MID-C/D since both the scalar indicator and the projector commute with it. Every eigenvalue has even complex multiplicity. It follows that the limiting trace is an even integer. Therefore $r\mu(U)\in2\mathbb N_0$ for every continuity set. If the support had more than $r/2$ points, one could choose more than $r/2$ pairwise disjoint small open balls of positive mass and null boundary, contradicting their quantized masses. Shrinking a continuity ball about each isolated support point proves that its mass is an even integer divided by $r$.
+
+Every proper coordinate-sign change is generated by the antipodal inversion and conjugations by unit imaginary quaternion axes: an even change of two imaginary signs is one such conjugation, and a change of the real and one imaginary sign is its composition with inversion. These maps preserve the ordered flag geometry and their spin action is a constant unitary conjugation (or identity for inversion), so their spatial unitaries commute with each $B_\lambda$. The remaining improper sign changes are generated by quaternion conjugation composed with proper sign changes. MID-D's standard-sector $S=TU$ commutes with the standard adjacency and covers the spatial quaternion conjugation; hence every coordinate-sign change of the standard projector is implemented by a commuting unitary that permutes sites. Taking site traces shows exact marginal invariance at every $m$, and weak limits retain it. A point with $k$ nonzero coordinates has $2^k$ distinct sign images, all with equal mass. By (23), no marginal limit puts mass in the fixed neighborhood of $Z$. In particular $k\ge2$ for each atom, and if $k=2$ only alternating supports are allowed. Therefore every atom orbit has size a multiple of four. If one atom in an orbit has weight $2\ell/r$, its orbit contributes $2\ell\,2^k/r$. Summing over orbits,
+\begin{equation}
+ r=\sum_{\text{atom orbits}}2\ell\,2^k,\qquad k\ge2,\qquad 8\mid r.
+ \id{27}
+\end{equation}
+This proves the assertions, including the necessary rank divisibility.
+\end{proof}
+It follows that, on any sequence with bounded standard per-copy ground ranks none of which is divisible by eight, there is uniform positive aggregate coordinate-source mass. In particular
+\begin{equation}
+ r_m=4\ \text{eventually}\quad\Longrightarrow\quad
+ \liminf_m\mathcal W_m>0.
+ \id{28}
+\end{equation}
+Indeed a subsequence with mass tending to zero would have a further constant-rank subsequence and violate (27). For constant $r=8$, collapse is possible under the necessary conditions only if the marginal tends to a single four-point sign orbit with weights $1/4$ and with exactly two nonzero coordinates on an alternating edge. The theorem does not assert that such collapse occurs. No all-resolution bound on the actual ground rank, and no exclusion of the alternating-edge orbit, has been proved. The minimum rank four is forced as a divisibility lower bound, not proven to be attained.
+
+Combined with MID-D's moment bound $\int E\,d\nu_m\le2A_m C^2/m^2$, condition (28) establishes uniform positive total smooth-source preparation weight and ultraviolet tightness at candidate quadratic scaling. An independent inverse-energy or other infrared control is still necessary for a positive fixed-energy window, and nonzero fixed-distance retarded response requires another dynamical theorem. Spectral ordering alone is not physical propagation.
+\section{Provenance and open gates}
+The positive limiting separation is an analytical theorem with finite exact inequality replay for its constants, not a finite-size extrapolation. The mesh extension remains the specified radial-affine direct CAL transporter, not a law derived dynamically by the original interacting Hamiltonian. No result here identifies a Standard Model particle, selects dimension or physical clock, proves relativistic causal dispersion, or establishes actual interacting half-filled spatial response. The actual ground-rank classification and macroscopic source coherence without a rank hypothesis remain open. REC-N infrared susceptibility, REC-Q signed spectral criterion, REC-R arbitrary-coupling extension and REC-T interacting source selection remain active parallel obligations. Scoped Lean declarations verify scalar arithmetic and inequalities (not full operator/parameter-cover theorems). No new Hamiltonian terms, per-sector rescaling, GCI milestone upgrade, or compiled PDF are claimed.
+\end{document}

@@ -1,0 +1,29 @@
+identifier,formula,dependencies,hypotheses,evidence
+MID.001E.01,v_j=a+D sum previous steps,REC.002E; MID.001D.01,ordered barycentric chain,analytic
+MID.001E.02,"B_lambda,m <= direct sum ring H_lambda",MID.001E.01,either opposite-color edge partition,analytic
+MID.001E.03,B <= direct sum C d(C)I; d(C)=(max H_0+max H_1)/2,MID.001E.02,average of both partitions,analytic
+MID.001E.04,"ring candidates chain(u;i,l,c) or chain(u-D e_c;c,i,l)",MID.001E.01–03,complete edge star in each parent,analytic
+MID.001E.05,"clip a_i=min(a_i,3); F={i:clip=3}",MID.001E.04,large m; all boundary strata,analytic plus finite exact certificate
+MID.001E.06,Sigma_F={z>=0; sum z=1; z outside F=0},MID.001E.05,complete parameter support,analytic
+MID.001E.07,"q(z,d)=Im(bar z d)/|Im(bar z d)|",CAL.524; MID.001D.09; MID.001E.06,tangent ring limit,analytic
+MID.001E.08,|Im(bar z d)|>=|d|/2,MID.001E.04–07,exact separating normal witness,analytic plus finite exact certificate
+MID.001E.09,b_triv<=max all template signed tangent ring pair averages,MID.001E.03–08,full limiting family,analytic
+MID.001E.10,"||D²q[h,h]||<=24||h||²/5",MID.001E.08,normalization Hessian,analytic
+MID.001E.11,||q(z)-sum theta q(z_k)||<=12/5 sum theta ||z_k-z||²,MID.001E.10,barycentric interpolation,analytic
+MID.001E.12,||H(z)-sum theta H(z_k)||<=48/(5N²) or 24/(5N²) on edge,MID.001E.11,uniform operator remainder,analytic
+MID.001E.13,"max(k-1,0)² N<=S² v_j²<=(k+1)² N",MID.001E.07,exact integer spin entry enclosure,analytic plus finite exact certificate
+MID.001E.14,R=(h-2)T²/H_0 I - T²/S B - CC*; residual/T²+eps<2/H_0,MID.001D.16; MID.001E.13,verified integer upper factor residual,analytic plus finite exact certificate
+MID.001E.15,(h_0+h_1)/(2H_0)<=3439/1000,MID.001E.13–14,all denominator-64 grid nodes,analytic plus finite exact certificate
+MID.001E.16,b_triv=b_sgn<=110123/32000,MID.001E.09; MID.001E.12; MID.001E.15,complete limiting upper envelope,analytic plus finite exact certificate
+MID.001E.17,"beta_Bloch,std>=v*Bv/(S v*v)-32/S>34421/10000",MID.001E.07; MID.001D.15,"24-cell periodic witness at z=(1,0,1,0)/2 and all pi",analytic plus finite exact certificate
+MID.001E.18,Delta_infty>=121/160000>0,MID.001D.10; MID.001E.16–17,strict limiting spectral selection,analytic plus finite exact certificate
+MID.001E.19,K_triv+sgn>=A_m 121/320000 I eventually,MID.001D.03; MID.001E.18,actual neutral block ground shifted,analytic
+MID.001E.20,standard axis local envelope<=3439/1000,MID.001E.03; MID.001E.14,all signed axis stars,analytic plus finite exact certificate
+MID.001E.21,standard nonalternating edge local envelope<=1101079/320000<3441/1000<34421/10000,MID.001E.12; MID.001E.14; MID.001E.18,four coordinate-support families,analytic plus finite exact certificate
+MID.001E.22,"beta ||f psi||²-<f psi,B f psi>=sum df² Re<psi_y,W psi_x>",MID.001C.19; MID.001E.19,true standard neutral ground,analytic
+MID.001E.23,||f psi||²<=2C² Lip(f)²/(gamma m²),MID.001E.21–22; MID.001D.07,fixed neighborhood of excluded strata,analytic
+MID.001E.24,pi=||P_xy||HS²/r; W=1/2 sum d² pi,MID.001D.17–19; MID.001E.19,actual per-copy standard ground,analytic
+MID.001E.25,pi<=r mu(x)mu(y); W>=d²/2 (1-r sup mu(B_d))_+,MID.001E.24,rank and concentration inequality,analytic
+MID.001E.26,tr A_U/r->mu(U); tr A_U²/r->mu(U),MID.001E.24–25,bounded rank and collapsing W,analytic
+MID.001E.27,r=sum atom orbits 2 ell 2^k; k>=2; 8 divides r,MID.001D.25–28; MID.001E.23; MID.001E.26,constant-rank collapse; even quantization and sign invariance,analytic
+MID.001E.28,eventual r_m=4 implies liminf W>0,MID.001E.27,conditional actual minimal rank,analytic

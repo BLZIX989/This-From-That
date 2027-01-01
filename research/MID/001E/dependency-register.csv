@@ -1,0 +1,10 @@
+result,depends_on,scope
+MID.001E.01,REC.002E; MID.001D.01–03,unchanged radial-affine reference geometry
+MID.001E.02–05,MID.001E.01; MID.001D.07–11,all-resolution opposite-edge ring majorization and exhaustive template clipping
+MID.001E.06–09,MID.001D.07–11; MID.001E.04–05,complete tangent family including boundary limits
+MID.001E.10–12,MID.001E.08; MID.001E.09,uniform analytic interpolation remainder
+MID.001E.13–16,MID.001E.09–12; MID.001D.14–16,exact grid matrix certificates and all-resolution upper envelope
+MID.001E.17–19,MID.001D.10–12; MID.001E.16–17,periodic tangent lower certificate and positive limiting selection
+MID.001E.20–23,MID.001E.03; MID.001E.08–14; MID.001E.18,standard local exclusion and actual ground marginal
+MID.001E.24–28,MID.001D.17–30; MID.001E.19–23,actual neutral ground pair measure and bounded-rank coherence criterion
+physical matching,REC.002N; REC.002Q; REC.002R; REC.002T; MID.001E.28,open; no interacting closure or causal proof

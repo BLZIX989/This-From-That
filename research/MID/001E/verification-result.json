@@ -1,0 +1,32 @@
+{
+  "investigation": "TFT-MID-001E",
+  "base_head": "ff7173eeeb6ecc019f4bc327bf9e27f3ac22c34c",
+  "base_pull_request": 89,
+  "predecessor_verified_runs": [
+    53207272843,
+    53207279441,
+    53207272770,
+    53207279494
+  ],
+  "equations_registered": 28,
+  "template_pairs": 123,
+  "parameter_support_simplices": 15,
+  "denominator": 64,
+  "signed_trivial_ring_matrix_certificates": 360286,
+  "standard_axis_certificates": 56,
+  "standard_nonalternating_edge_certificates": 2600,
+  "periodic_standard_lower_terminal_cells": 24,
+  "periodic_standard_edge_orbits": 48,
+  "trivial_sign_limit_upper": "110123/32000",
+  "standard_limit_lower": "34421/10000",
+  "limiting_gap_lower": "121/160000",
+  "standard_nonalternating_local_upper": "1101079/320000",
+  "complete_final_replay": "passed locally",
+  "lean_declarations_staged": 16,
+  "lean_kernel_status": "pending remote scoped verification",
+  "all_size_proofs": "analytic with exact finite inequality certificates; not fully mechanized",
+  "coherence": "conditional bounded-rank collapse theorem; unconditional survival open",
+  "interacting_ground_state_diagonalization": false,
+  "compiled_pdf": false,
+  "physical_identification": false
+}

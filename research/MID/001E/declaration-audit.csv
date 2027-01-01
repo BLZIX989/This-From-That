@@ -1,0 +1,17 @@
+declaration,scope,status
+hessian_coefficient,scalar arithmetic or inequality only,pending-check
+hessian_square,scalar arithmetic or inequality only,pending-check
+interpolation_variance,scalar arithmetic or inequality only,pending-check
+edge_variance,scalar arithmetic or inequality only,pending-check
+upper_grid_arithmetic,scalar arithmetic or inequality only,pending-check
+limiting_gap,scalar arithmetic or inequality only,pending-check
+limiting_gap_positive,scalar arithmetic or inequality only,pending-check
+scaled_gap,scalar arithmetic or inequality only,pending-check
+nonalternating_edge_arithmetic,scalar arithmetic or inequality only,pending-check
+nonalternating_margin,scalar arithmetic or inequality only,pending-check
+local_cutoff,scalar arithmetic or inequality only,pending-check
+coherence_bound,scalar arithmetic or inequality only,pending-check
+pair_tail,scalar arithmetic or inequality only,pending-check
+atom_orbit_rank,scalar arithmetic or inequality only,pending-check
+minimum_rank_not_divisible,scalar arithmetic or inequality only,pending-check
+rank_eight_orbit,scalar arithmetic or inequality only,pending-check
