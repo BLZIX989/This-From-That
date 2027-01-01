@@ -1,0 +1,11 @@
+declaration,scope,status
+trace_partition,scalar trace fractions,pending-check
+average_sector,scalar average bound,pending-check
+window_endpoints,scalar moment window,pending-check
+rank_lower,scalar trace to rank step,pending-check
+rank_constant,scalar coefficient,pending-check
+standard_multiplicities,scalar solution of trace equations,pending-check
+sign_multiplicities,scalar solution of trace equations,pending-check
+relative_floor,scalar positivity,pending-check
+source_difference,scalar incidence covariance,pending-check
+longitudinal_contact,scalar longitudinal cancellation,pending-check

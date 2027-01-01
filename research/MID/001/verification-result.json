@@ -1,0 +1,13 @@
+{
+  "investigation": "TFT-MID-001A",
+  "base_head": "26a23e95057c02a70756107ca8da81aecab5563e",
+  "base_pull_request": 85,
+  "equations_registered": 20,
+  "finite_exact_replay": "passed locally",
+  "lean_declarations_staged": 10,
+  "lean_kernel_status": "pending remote scoped workflow; no local Lean executable",
+  "all_size_proofs": "analytical; not fully mechanized",
+  "ground_state_diagonalization": false,
+  "compiled_pdf": false,
+  "physical_identification": false
+}
