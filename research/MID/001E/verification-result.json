@@ -8,7 +8,7 @@
     53207272770,
     53207279494
   ],
-  "equations_registered": 28,
+  "equations_registered": 31,
   "template_pairs": 123,
   "parameter_support_simplices": 15,
   "denominator": 64,
@@ -22,10 +22,10 @@
   "limiting_gap_lower": "121/160000",
   "standard_nonalternating_local_upper": "1101079/320000",
   "complete_final_replay": "passed locally",
-  "lean_declarations_staged": 16,
+  "lean_declarations_staged": 18,
   "lean_kernel_status": "pending remote scoped verification",
   "all_size_proofs": "analytic with exact finite inequality certificates; not fully mechanized",
-  "coherence": "conditional bounded-rank collapse theorem; unconditional survival open",
+  "coherence": "conditional bounded-rank collapse theorem and quantitative sign-region bound; unconditional survival open",
   "interacting_ground_state_diagonalization": false,
   "compiled_pdf": false,
   "physical_identification": false

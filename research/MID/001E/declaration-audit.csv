@@ -15,3 +15,5 @@ pair_tail,scalar arithmetic or inequality only,pending-check
 atom_orbit_rank,scalar arithmetic or inequality only,pending-check
 minimum_rank_not_divisible,scalar arithmetic or inequality only,pending-check
 rank_eight_orbit,scalar arithmetic or inequality only,pending-check
+sign_orbit_overlap,scalar arithmetic or inequality only,pending-check
+rank_four_coefficient,scalar arithmetic or inequality only,pending-check

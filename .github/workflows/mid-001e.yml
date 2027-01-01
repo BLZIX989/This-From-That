@@ -58,9 +58,9 @@ jobs:
           assert not re.search(r'\bsorryAx\b|declaration uses .?sorry|\badmitted\b',log)
           actual=reports(log)
           expected=expected_reports(source)
-          assert len(actual)==len(expected)==16
+          assert len(actual)==len(expected)==18
           assert all(a=='TFT.MID.LimitingSelection.'+e for a,e in zip(actual,expected))
-          print('Verified 16 scoped declarations and allowed axiom reports.')
+          print('Verified 18 scoped declarations and allowed axiom reports.')
           PY
       - uses: actions/upload-artifact@v4
         if: always()

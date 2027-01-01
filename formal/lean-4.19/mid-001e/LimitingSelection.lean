@@ -56,6 +56,13 @@ theorem minimum_rank_not_divisible : ¬ 8 ∣ (4:ℕ) := by decide
 
 theorem rank_eight_orbit (n : ℕ) (hn : 1 ≤ n) (h : 8*n ≤ 8) : n = 1 := by omega
 
+theorem sign_orbit_overlap (r b q d s : ℝ)
+    (h1 : r*b^2 ≤ d+s) (h2 : d ≤ r^2*b^2/(2*q)) :
+    r*b^2-r^2*b^2/(2*q) ≤ s := by linarith only [h1,h2]
+
+theorem rank_four_coefficient (eta b : ℝ) :
+    2*eta^2*b^2*(1-(4:ℝ)/(2*4)) = eta^2*b^2 := by ring
+
 #print axioms hessian_coefficient
 #print axioms hessian_square
 #print axioms interpolation_variance
@@ -72,5 +79,7 @@ theorem rank_eight_orbit (n : ℕ) (hn : 1 ≤ n) (h : 8*n ≤ 8) : n = 1 := by 
 #print axioms atom_orbit_rank
 #print axioms minimum_rank_not_divisible
 #print axioms rank_eight_orbit
+#print axioms sign_orbit_overlap
+#print axioms rank_four_coefficient
 
 end TFT.MID.LimitingSelection

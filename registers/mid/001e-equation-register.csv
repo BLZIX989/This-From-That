@@ -27,3 +27,6 @@ MID.001E.25,pi<=r mu(x)mu(y); W>=d²/2 (1-r sup mu(B_d))_+,MID.001E.24,rank and 
 MID.001E.26,tr A_U/r->mu(U); tr A_U²/r->mu(U),MID.001E.24–25,bounded rank and collapsing W,analytic
 MID.001E.27,r=sum atom orbits 2 ell 2^k; k>=2; 8 divides r,MID.001D.25–28; MID.001E.23; MID.001E.26,constant-rank collapse; even quantization and sign invariance,analytic
 MID.001E.28,eventual r_m=4 implies liminf W>0,MID.001E.27,conditional actual minimal rank,analytic
+MID.001E.29,tr A_sigma²<=1/2 (tr A_sigma)²; tr(sum A_sigma)²>=r b²,MID.001E.24–27; MID.001D.25–28,sign regions; quaternionic paired eigenvalues,analytic
+MID.001E.30,W>=2 eta² b² (1-r/2^(k+1))_+,MID.001E.24; MID.001E.29,exact separated-region rank tradeoff,analytic
+MID.001E.31,W>=eta²/144 for sufficiently large m with r_m=4,MID.001E.23; MID.001E.30,conditional per-copy minimal rank; fixed eta>0,analytic
