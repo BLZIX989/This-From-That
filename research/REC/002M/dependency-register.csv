@@ -1,0 +1,10 @@
+order,obligation,depends_on,status,evidence
+1,Recover canonical action and merged predecessor,FM.14-19; REC-002G-L,unchanged; REC-L scoped remote passed,source-map.csv
+2,Signed ground-trace cross measure and cutoff coercivity,REC.002L.04-11,analytic sufficient criterion; not verified for actual ground trace,REC.002M.01-05
+3,Joint current and companion spectral softness,REC.002M.02-04; REC.002L.11,analytic conditional collapsing-subsequence theorem,REC.002M.06-07
+4,Fixed-regulator test and ordered infrared limits,REC.002M.02,analytic criterion and identity,REC.002M.08-12
+5,Exact source decomposition and frame norm,REC.002L.03-04; REC.002E,analytic; exact geometry and rational replay; scoped Lean,REC.002M.13-15
+6,Ground cluster curvature,REC.002M.01; REC.002L.03,analytic finite-size diagnostic; no uniform curvature bound,REC.002M.16
+7,Distinguish divergence from joint softness,REC.002M.03-07,exact abstract illustrative counterexample; not FM.18,manuscript and replay
+8,Verify companion threshold or fixed-regulator bound in actual ground trace,REC.002M.05; REC.002M.10; REC.002M.14,open,no positive first-moment liminf proved
+9,Physical normalization and causal propagation,SLR-DIM-003,open,no physical identification

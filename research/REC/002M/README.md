@@ -1,0 +1,13 @@
+# TFT–REC–002M — Inverse-Energy Susceptibility and Spectral Softness Classification
+
+Based on the actual REC-L merge 65f08554668374a4ba2de7124cd7bcc57aa929e6 into the REC-J integration branch. REC-L scoped remote verification 53153610978 passed. FM.18 remains unchanged.
+
+In the normalized true ground-space trace, the signed mixed-path current/companion cross-spectral measure has a fixed nonzero total imaginary part. Splitting the cross measure at a positive energy cutoff yields a strictly weaker sufficient condition than uniform inverse-energy susceptibility: at any fixed cutoff, the limsup of the per-cell low-energy companion weight must be strictly below F²/U_J. This produces an explicit size-uniform first-moment lower bound, asymptotically. An equivalent fixed-positive-regulator test is limsup_m epsilon chi_m(epsilon) < F²/U_J. The order of limits is refinement first, regulator removal second.
+
+If Q_m tends to zero along a subsequence, the signed cross weight is at least F/2 below the shrinking cutoff 4 U_B Q_m/F². Both current and companion masses on that same energy window have positive uniform lower bounds. An inverse moment divergence alone is insufficient to imply this joint softness: an exact illustrative three-level spectral model has Q=1 and Xi=1+1/epsilon while the soft companion mass tends to zero. This example is not a counterexample for FM.18.
+
+The exact companion source decomposition into internal matching defect and exterior difference (parent dual line graph) is valid for every nonnegative spectral weight, including inverse-energy, regulated and low-energy-window weights. The abstract source map has sharp squared frame bound 14/9 and a nontrivial null direction; neither fact identifies a physical excitation. The susceptibility is also exactly a sum of local directional Hessians of the mean of the isolated lowest ground cluster, for diagnostic hopping sources, not a new interaction.
+
+No uniform bound or divergence of the actual Xi_m has been established; the fixed-regulator and low-energy threshold remain open for the actual ground trace. No uniform first-moment lower bound, physical normalization, propagation or causal tensor is established. Continue by bounding the two low-energy source defect sums together, or meeting the single-regulator threshold, without assuming a many-body gap.
+
+[Manuscript](../../../manuscripts/refinement/TFT_REC_002M_Inverse_Energy_Susceptibility.tex) · [Equation register](../../../registers/rec/002m-equation-register.csv) · [Exact replay](../../../reproducibility/rec-002m/replay.py) · [Lean](../../../formal/lean-4.19/rec-002m/Susceptibility.lean) · [Verification](verification-result.json)

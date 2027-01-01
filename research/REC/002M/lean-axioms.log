@@ -1,0 +1,11 @@
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002m/Susceptibility.lean:54:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.REC.Susceptibility.cutoff_coercivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Susceptibility.joint_soft_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Susceptibility.mass_from_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Susceptibility.regulator_coercivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Susceptibility.regulator_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Susceptibility.source_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Susceptibility.frame_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Susceptibility.frame_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Susceptibility.mild_divergence_example' depends on axioms: [propext, Classical.choice, Quot.sound]

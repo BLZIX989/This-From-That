@@ -1,0 +1,128 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002M: Inverse-Energy Susceptibility and Spectral Softness Classification}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\section{Setting and a signed cross-spectral measure}
+Retain the unchanged original FM.14--19 Hamiltonian on the REC--002E family at fixed $U,\kappa>0$, $a\ne0$. All statements use the actual physical half-filled normalized ground-space trace $\rho_m=P_{0,m}/\operatorname{rank}P_{0,m}$ as in REC.002L.01; without ground uniqueness no claim about every pure ground vector is made. Put $K_m=H_m-E_{0,m}$, $Q_0=1-P_{0,m}$. For the $3N_m$ oriented mixed paths $p$, take precisely REC.002L.02--05's energy current $J_p$ and companion $B_p=T_{yz}/2-T_{xy}/6$. Define the positive measures $\mu_{J,m},\mu_{B,m}$ and complex cross measure
+\begin{equation}
+\mu_{A,m}(W)=N_m^{-1}\sum_p\operatorname{Tr}(\rho_m A_p P_{K_m}(W) A_p),\qquad
+Z_m(W)=N_m^{-1}\sum_p\operatorname{Tr}(\rho_m J_p P_{K_m}(W) B_p),
+\tag{REC.002M.01}
+\end{equation}
+on $W\subset(0,\infty)$, $A\in\{J,B\}$. These are per-cell unnormalized intensities. Write $Q_m=\int E\,d\mu_{J,m}$ and $\Xi_m=\int E^{-1}d\mu_{B,m}$, as in REC--002L. Set $U_J=3(12a^2/\hbar)^2$, $U_B=3(8\sqrt{10})^2=1920$, $F=\alpha c/(2|a|)>0$ with $\alpha=a^2/(4\hbar)$. These fixed constants satisfy $\mu_{J,m}((0,\infty))\le U_J$, $\mu_{B,m}((0,\infty))\le U_B$. By REC.002L.04,06--07 and ground-trace cyclicity,
+\begin{equation}
+\boxed{-\operatorname{sgn}(a)\operatorname{Im} Z_m((0,\infty))
+=-\operatorname{sgn}(a)\frac{\alpha}{2N_m}\operatorname{Tr}(\rho_m T)\ge F.}
+\tag{REC.002M.02}
+\end{equation}
+The cross measure, not just either diagonal spectral mass, is constrained. For any positive-energy set, spectral Cauchy--Schwarz gives $|Z_m(W)|\le\sqrt{\mu_{J,m}(W)\mu_{B,m}(W)}$.
+\section{A weaker sufficient criterion than bounded inverse susceptibility}
+Split the complex cross measure at any $\eta>0$. Since $\mu_{J,m}([\eta,\infty))\le Q_m/\eta$, (REC.002M.02) implies
+\begin{equation}
+\boxed{F\le \sqrt{U_J\mu_{B,m}((0,\eta))}
+                 +\sqrt{U_B Q_m/\eta}.}
+\tag{REC.002M.03}
+\end{equation}
+With $x_+=\max(x,0)$ this gives the quantitative coercivity estimate
+\begin{equation}
+\boxed{Q_m\ge\frac{\eta}{U_B}
+\left(F-\sqrt{U_J\mu_{B,m}((0,\eta))}\right)_+^2.}
+\tag{REC.002M.04}
+\end{equation}
+In particular if for some fixed $\eta>0$ and $b_{\rm IR}<F^2/U_J$ one has
+\begin{equation}
+\limsup_{m\to\infty}\mu_{B,m}((0,\eta))\le b_{\rm IR},
+\tag{REC.002M.05}
+\end{equation}
+then $\liminf Q_m\ge(\eta/U_B)(F-\sqrt{U_Jb_{\rm IR}})^2>0$. This criterion only requires a sufficiently small low-energy companion \emph{mass}, not a bounded inverse moment or a spectral gap. It is sufficient, not necessary, because a large low-energy mass may coexist with a separate high-energy cross signal.
+\section{Joint spectral softening at a controlled scale}
+REC.002L.11 proves $Q_m>0$ at every finite size for the true ground trace. Choose the diagnostic cutoff $\eta_m=4U_B Q_m/F^2$ (an energy, not a physical rescaling). Then the high-energy cross contribution is at most $F/2$, hence
+\begin{equation}
+\boxed{-\operatorname{sgn}(a)\operatorname{Im}Z_m((0,\eta_m))\ge F/2,\qquad
+\mu_{J,m}((0,\eta_m))\ge F^2/(4U_B),\quad
+\mu_{B,m}((0,\eta_m))\ge F^2/(4U_J).}
+\tag{REC.002M.06}
+\end{equation}
+The two mass bounds use $|Z|^2\le\mu_J\mu_B$ and the uniform total budgets. Thus if $Q_m\to0$ along a subsequence, \emph{both} families carry nonvanishing weight and a nonvanishing signed cross overlap below a linearly shrinking energy threshold. The softness is not solely an arbitrarily small companion weight close to zero. More sharply for every fixed $\eta>0$ on the same subsequence, (REC.002M.03) yields
+\begin{equation}
+\liminf\mu_{B,m}((0,\eta))\ge F^2/U_J.
+\tag{REC.002M.07}
+\end{equation}
+REC--002L gives the analogous $\mu_J$ bound and divergent $\Xi_m$. None of these conditional assertions proves that the actual sequence softens.
+\section{Regularized resolvent alternative}
+Define a positive regulator $\epsilon$ in energy units, with ground block excluded:
+\begin{equation}
+\chi_m(\epsilon)=\int_{(0,\infty)}\frac{d\mu_{B,m}(E)}{E+\epsilon}
+=N_m^{-1}\sum_p\operatorname{Tr}(\rho_m B_p Q_0(K_m+\epsilon)^{-1}Q_0 B_p).
+\tag{REC.002M.08}
+\end{equation}
+Cauchy--Schwarz with weights $(E+\epsilon)^{1/2}$ and $(E+\epsilon)^{-1/2}$ yields
+\begin{equation}
+\boxed{(Q_m+\epsilon W_{J,m})\chi_m(\epsilon)\ge F^2,\qquad
+Q_m\ge F^2/\chi_m(\epsilon)-\epsilon U_J.}
+\tag{REC.002M.09}
+\end{equation}
+Here $W_{J,m}=\mu_{J,m}((0,\infty))$ and $\chi_m>0$ by the nonzero cross signal. A sufficient single-regulator criterion is
+\begin{equation}
+\exists\epsilon>0:\quad\limsup_m \epsilon\chi_m(\epsilon)<F^2/U_J.
+\tag{REC.002M.10}
+\end{equation}
+All limits hold with the regulator fixed before refinement. For every $r>0$,
+\begin{equation}
+\frac{\epsilon}{\epsilon+r}\mu_{B,m}((0,r))
+\le\epsilon\chi_m(\epsilon)
+\le\mu_{B,m}((0,r))+\frac{\epsilon}{\epsilon+r}U_B.
+\tag{REC.002M.11}
+\end{equation}
+By taking size limsups and then $r\downarrow0$ for the lower inequality or first $\epsilon\downarrow0$ at fixed $r$ for the upper inequality, monotonicity gives the equality
+\begin{equation}
+\boxed{\lim_{\epsilon\downarrow0}\limsup_m\epsilon\chi_m(\epsilon)
+=\lim_{r\downarrow0}\limsup_m\mu_{B,m}((0,r)).}
+\tag{REC.002M.12}
+\end{equation}
+This identifies the uniform asymptotic pile-up mass without interchanging limit order. The strict threshold criteria (REC.002M.05),(REC.002M.10) are equivalent as existential tests. They need not follow from each individual finite-volume inverse moment being finite. Also
+$\Xi_m=\int_0^\infty\mu_{B,m}((0,r))r^{-2}dr$ by positive integration; endpoint conventions do not affect the integral. A uniform upper bound $\mu_{B,m}((0,r))\le C r^{1+\sigma}$ for $0<r\le r_0$ and $\sigma>0$ implies $\Xi_m\le C r_0^\sigma/\sigma+U_B/r_0$; a merely linear upper bound gives no such integral estimate.
+\section{Exact microscopic decomposition of the source susceptibility}
+The terminal $K_4$ clusters each have one exterior edge $e_x$ at each vertex $x$; here $e_x$ denotes an edge label, not the local energy. An internal edge $i=xy$ occurs in two mixed paths, paired respectively with $e_x$ and $e_y$. Let $w(E)\ge0$ for $E>0$ and define vectors in the Hilbert--Schmidt space
+\begin{equation}
+v_e=w(K_m)^{1/2}Q_0 T_e\rho_m^{1/2},\qquad
+\|v_e\|^2=\int w(E)d\nu_{T_e}(E).
+\tag{REC.002M.13}
+\end{equation}
+At each finite size $w=1/E$ or $1/(E+\epsilon)$ is allowed on the positive spectrum; no bound at zero is needed because the ground block is removed. Summing the parallelogram identity over internal edges gives
+\begin{equation}
+\boxed{\begin{aligned}
+\int w(E)d\mu_{B,m}(E)
+={}&\frac{1}{18N_m}\sum_{i=xy\ \mathrm{internal}}
+\|v_i-\tfrac32(v_{e_x}+v_{e_y})\|^2\\
+&+\frac{1}{8N_m}\sum_{i=xy\ \mathrm{internal}}
+\|v_{e_x}-v_{e_y}\|^2.
+\end{aligned}}
+\tag{REC.002M.14}
+\end{equation}
+For $w=1/E$, this is an exact decomposition of $\Xi_m$ into two nonnegative edge-source susceptibility sums, an internal matching defect and an exterior difference term. Both must be uniformly bounded for bounded $\Xi_m$. For the indicator weight it decomposes precisely the low-energy mass in (REC.002M.05), so one can seek cancellation of common soft edge amplitudes without controlling every individual inverse moment. The exterior difference index corresponds to the line graph of the parent dual graph: each exterior link is a vertex of that line graph and each internal edge connects two exterior links incident to the same parent tetrahedron. For any connected component the decomposition vanishes if and only if its exterior vectors are identical and its internal vectors are three times that common vector. This is a source-space null direction, not a physical zero-energy state.
+The companion map has a sharp algebraic squared operator norm upper bound:
+\begin{equation}
+\boxed{\int w\,d\mu_{B,m}\le\frac{14}{9N_m}\sum_{e\in E_m}\|v_e\|^2.}
+\tag{REC.002M.15}
+\end{equation}
+Indeed, let $S_I,S_E$ be the sums of squared norms over internal and exterior edges. The triangle inequality on the direct sum of path vectors gives $\sqrt{N_m\int w\,d\mu_B}\le\sqrt{S_I/18}+\sqrt{3S_E/2}\le\sqrt{(14/9)(S_I+S_E)}$. Equality for the abstract linear map is achieved by all exterior vectors equal to a nonzero $v$ and all internal vectors equal to $-v/9$; no claim is made that these vectors are realized by the TFT ground spectra. In particular the converse of (REC.002M.15) cannot hold on all source vectors because of the null direction.
+\section{Exact ground-space spectral curvature}
+A diagnostic amplitude-source comparison is $H_m(\mathbf t)=H_m+\sum_e t_e T_e$, with $r_m=\operatorname{rank}P_0$ fixed at $\mathbf t=0$. This does not modify the canonical dynamics used in the results. For sufficiently small perturbations at any fixed size, the isolated lowest $r_m$ eigenvalues define their mean per cell
+$\mathcal E_m(\mathbf t)=(N_m r_m)^{-1}\sum_{k=1}^{r_m}E_k(\mathbf t)$, not necessarily the lowest individual eigenvalue after splitting. For $V=\sum_e v_e^{\rm src}T_e$ in a real source direction, differentiating the isolated spectral projector gives $P_0'=-K_m^+VP_0-P_0 V K_m^+$, where $K_m^+$ is the inverse on positive energies, zero on the ground block. The trace derivative of the cluster energy is $(N_m r_m)^{-1}\operatorname{Tr}(P_0V)$; consequently
+\begin{equation}
+\boxed{-D^2\mathcal E_m(0)[v^{\rm src},v^{\rm src}]
+=\frac{2}{N_m}\operatorname{Tr}(\rho_m V K_m^+ V),\qquad
+\Xi_m=-\tfrac12\sum_p D^2\mathcal E_m(0)[b_p,b_p].}
+\tag{REC.002M.16}
+\end{equation}
+The vector $b_p$ has coefficients $1/2$ at the exterior and $-1/6$ at the internal edge, zero elsewhere. This identifies the exact required susceptibility as a trace of local amplitude-direction curvatures of the original ground cluster. It avoids pretending that a pure ground branch is twice differentiable in a degenerate sector. Uniform Lipschitz norm and concavity of the lowest-cluster energy sum alone do not bound its pointwise curvature at zero; the finite-size isolated neighborhood may shrink with size. No source curvature bound is inferred from these facts.
+\section{Limits and exact illustrative distinction}
+As an abstract spectral example, take a three-level Hamiltonian with excitation energies $1,\epsilon^2$, and a ground state $|0\rangle$. Let $J$ have only $J|0\rangle=i|1\rangle$ and its Hermitian conjugate transitions; let $B|0\rangle=|1\rangle+\sqrt\epsilon|2\rangle$ with Hermitian conjugate transitions. Then $|\operatorname{Im}Z|=1$, $Q=1$, $\Xi=1+\epsilon^{-1}$ and the companion low-energy mass $\epsilon$ tends to zero. All operator norms are uniformly bounded. This establishes that divergence of the inverse susceptibility alone need not imply current softness, even in a finite-dimensional positive spectral model obeying the cross inequalities. It is not a TFT counterexample or a claim about its actual ground spectra.
+The new results sharpen the softness alternative, give a weaker fixed-regulator sufficient criterion, and resolve the susceptibility into explicit microscopic source families and ground-cluster Hessian directions. Neither a uniform $\Xi_m$ upper bound, nor its divergence, nor the weaker low-energy threshold, nor actual $\liminf Q_m>0$ has been proved for FM.18. No physical source normalization, macroscopic transport, particle identity or common causal tensor is claimed. The next obligation is a true ground-state estimate of either term in the low-energy source decomposition together with its companion term, or a fixed-positive-regulator estimate meeting (REC.002M.10), rather than assuming inverse moments are bounded.
+\end{document}
