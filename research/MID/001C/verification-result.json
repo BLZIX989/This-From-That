@@ -12,9 +12,12 @@
   "certified_spectral_edge_enclosures": 6,
   "max_realified_dimension": 4096,
   "lean_declarations_staged": 12,
-  "lean_kernel_status": "pending remote scoped workflow; no local Lean",
+  "lean_kernel_status": "initial remote parse error in scalar residual_margin; notation repaired, rerun pending",
   "all_size_proofs": "analytical; not fully mechanized",
   "interacting_ground_state_diagonalization": false,
   "compiled_pdf": false,
-  "physical_identification": false
+  "physical_identification": false,
+  "initial_scoped_run": 53202531870,
+  "remote_finite_replay": "passed in initial scoped PR run",
+  "repository_integrity": "passed in job of PR run 53202531879"
 }

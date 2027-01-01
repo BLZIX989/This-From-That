@@ -35,8 +35,8 @@ theorem normalized_weight (d : ℝ) :
 theorem modulation_coefficient (h A : ℝ) :
     A * (4 * h^2 / 2) = 2*A*h^2 := by ring
 
-theorem residual_margin (e r m : ℝ) (h : r+e<m) :
-    0 < m-r-e := by linarith
+theorem residual_margin (eps res margin : ℝ) (h : res + eps < margin) :
+    0 < margin - res - eps := by linarith
 
 theorem moment_window (b l h w : ℝ) (ht : b ≤ l+h+w)
     (hl : l ≤ b/4) (hh : h ≤ b/4) : b/2 ≤ w := by linarith
