@@ -71,3 +71,5 @@ The two additional tests cover archived pairs and 500 rational examples. The [Le
 ## Follow-up
 
 [612](../slr-612/) derives uniform vector moment bounds directly for the 608 family. The resulting finite cutoff is larger than 10/3. A uniform bound for this paired comparison is still required.
+
+The independent [SLR-613E–H rational companion](../slr-613-exact/) encloses both four-site paired margins including ground-state and solve errors. It preserves the conditional six-site archive and does not establish uniform separation.

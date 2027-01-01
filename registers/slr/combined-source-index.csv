@@ -625,6 +625,10 @@ TFT-SLR-613A,canonical position,TFT-SLR-613A,,"A=K^2+z^2I,\quad r=f-Ax,\quad F-Q
 TFT-SLR-613B,canonical position,TFT-SLR-613B,,D\ge(425/576)(Q_v-16(Q_s+W_s)-36/425),Conditional identity or bound,"Positive M1, z=5/6. Uniform paired excess open.",reproducibility/slr-613/proofs.tex,Paired.lean related components: paired
 TFT-SLR-613C,canonical position,TFT-SLR-613C,,"W_s=\langle r_s,K r_s\rangle/(z^2 M_{1,s})",Conditional identity or bound,"Positive M1, z=5/6. Uniform paired excess open.",reproducibility/slr-613/proofs.tex,Paired.lean related components: weightedPenalty constantTrial
 TFT-SLR-613D,canonical position,TFT-SLR-613D,,"(K^2+z^2 I)x=f,\quad F=\langle f,Kx\rangle/M_1",Numerical benchmark,Two-cell electronic benchmark,reproducibility/slr-613/proofs.tex,
+TFT-SLR-613E,canonical position,TFT-SLR-613E,,"r_i=(Au)_i/(4u_i),\quad \ell=\min_i r_i\le E_0\le e=\sum_i\pi_i r_i",Analytical with integer witness,"Positive trial on signed connected ring; N=4 at rho=9,64 checked.",reproducibility/slr-613-exact/proofs.tex,
+TFT-SLR-613F,canonical position,TFT-SLR-613F,,"C_T=\sum_t\pi(U_t)(1-\pi(U_t))/c_t,\quad E_1\ge\ell+1/\widehat C_T,\quad \|\widehat\Omega-\Omega\|\le3\widehat r/[2(g-e+\ell)]",Analytical with rational certificate,"Positive connected tree, g>e-ell. Lean covers path and residual steps only.",reproducibility/slr-613-exact/proofs.tex,Paired.lean related components: path_cs residual_gap
+TFT-SLR-613G,canonical position,TFT-SLR-613G,,L_v-16U_s-36/425\le\delta_N\le U_v-16L_s-36/425,Proven conditional interval,Enclosures include ground transfer and quadratic residual.,reproducibility/slr-613-exact/proofs.tex,Paired.lean related components: finite_quadratic_error ratio_lower ratio_upper paired_margin cutoff_conversion
+TFT-SLR-613H,canonical position,TFT-SLR-613H,,"\delta_{4,9}\ge0.044710760610,\quad\delta_{4,64}\ge0.220916686546",Exact rational finite certificate,No uniform size claim. Six-site archived values remain conditional.,reproducibility/slr-613-exact/proofs.tex,
 TFT-SLR-RECOVERED.U01.E001,recovered local source,,U01.1,"\boxed{\
 &#x20;\mathfrak M_h=\
 &#x20;(\mathcal C_h,\mathcal H_h,\

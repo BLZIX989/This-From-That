@@ -1,0 +1,22 @@
+slr-613/PairedResponse.lean:25:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+slr-613/PairedResponse.lean:71:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+slr-613/PairedResponse.lean:74:36: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+slr-613/PairedResponse.lean:104:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+slr-613/PairedResponse.lean:104:8: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'TFT.SLR613.quadratic_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.kernel_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.quadratic_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.finite_quadratic_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.kernel_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.ratio_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.ratio_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.path_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.residual_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.paired_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.cutoff_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.strict_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

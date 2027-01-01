@@ -30,6 +30,23 @@ jobs:
       - name: Verify cumulative reverse-reconstruction SHA-256 ledger
         run: sha256sum -c docs/reverse-reconstruction/SHA256SUMS
 
+  slr613_exact:
+    needs: integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install finite certificate dependencies
+        run: python -m pip install numpy scipy
+      - name: Replay exact SLR-613 rational witnesses
+        working-directory: reproducibility/slr-613-exact
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python -m unittest -v
+
   lean:
     needs: integrity
     runs-on: ubuntu-latest

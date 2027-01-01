@@ -6,6 +6,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 LINKS = {
+    "613F":"path_cs residual_gap", "613G":"finite_quadratic_error ratio_lower ratio_upper paired_margin cutoff_conversion",
+
     "613":"paired persistence", "613A":"square penalty finiteBracket",
     "613B":"paired", "613C":"weightedPenalty constantTrial",
     "612":"uniform radii fixedCutoffCounterexample", "612A":"firstMoment distinctSpin",
@@ -85,11 +87,22 @@ for suffix, title, eq in [
                   "Two-cell electronic benchmark" if suffix=="D" else "Positive M1, z=5/6. Uniform paired excess open.",
                   "reproducibility/slr-613/proofs.tex", "new derivation"]
 
-ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"] + ["613"] + ["613"+x for x in "ABCD"]
+for suffix, title, eq, status, note in [
+    ("E", "Exact integer ground enclosure", r"r_i=(Au)_i/(4u_i),\quad \ell=\min_i r_i\le E_0\le e=\sum_i\pi_i r_i", "Analytical with integer witness", "Positive trial on signed connected ring; N=4 at rho=9,64 checked."),
+    ("F", "Tree gap and ground transfer", r"C_T=\sum_t\pi(U_t)(1-\pi(U_t))/c_t,\quad E_1\ge\ell+1/\widehat C_T,\quad \|\widehat\Omega-\Omega\|\le3\widehat r/[2(g-e+\ell)]", "Analytical with rational certificate", "Positive connected tree, g>e-ell. Lean covers path and residual steps only."),
+    ("G", "Ground-aware paired response interval", r"L_v-16U_s-36/425\le\delta_N\le U_v-16L_s-36/425", "Proven conditional interval", "Enclosures include ground transfer and quadratic residual."),
+    ("H", "Exact four-site positive margins", r"\delta_{4,9}\ge0.044710760610,\quad\delta_{4,64}\ge0.220916686546", "Exact rational finite certificate", "No uniform size claim. Six-site archived values remain conditional."),
+]:
+    k = "613"+suffix
+    entries[k] = ["TFT-SLR-"+k,"Paired spectral response",title,eq,status,note,
+                  "reproducibility/slr-613-exact/proofs.tex","new derivation"]
+
+ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"] + ["613"] + ["613"+x for x in "ABCDEFGH"]
 assert set(LINKS) <= entries.keys() <= set(ids)
 lean = (ROOT/"formal/lean-4.19/slr/SLR.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr/Microscopic.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr/Paired.lean").read_text()
+lean += "\n" + (ROOT/"formal/lean-4.19/slr-613/PairedResponse.lean").read_text()
 names = set(re.findall(r"^theorem (\w+)", lean, re.M))
 assert all(set(v.split()) <= names for v in LINKS.values())
 with (HERE/"registry.csv").open("w", newline="", encoding="utf8") as stream:
@@ -98,4 +111,4 @@ with (HERE/"registry.csv").open("w", newline="", encoding="utf8") as stream:
     for k in ids:
         row = entries.get(k, ["TFT-SLR-"+k,"","","","Unresolved","Source assignment needed","","gap"])
         out.writerow(row+[LINKS.get(k,"")])
-print(len(entries), "populated including twelve subentries,", len(ids)-len(entries), "unresolved,", len(LINKS), "with Lean links")
+print(len(entries), "populated including sixteen subentries,", len(ids)-len(entries), "unresolved,", len(LINKS), "with Lean links")

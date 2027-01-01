@@ -1,0 +1,134 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\ip}[2]{\langle#1,#2\rangle}
+\begin{document}
+{\small THIS FROM THAT \hfill TFT-SLR-613 \quad December 31, 2026}\\[7pt]
+{\LARGE\bfseries Microscopic paired-response separation}\\[3pt]
+{\large Exact rational companion to SLR-613 (canonical supplements E--H)}\\[2pt]
+Keith Blaze
+\section*{613: target and scope}
+Fix the original four-flag Hamiltonian of SLR-608 in unscaled energy units,
+\[
+ H=X+\rho\sum_x(1-P_x),\qquad X=\sum_{ab}(4\mathbf s_a\cdot\mathbf s_b-1).
+\]
+Use its staggered vector $V=N^{-1/2}\sum_x(-1)^x S_x^z$ and scalar
+$S=N^{-1/2}\sum_x(-1)^x\mathbf S_x\cdot\mathbf S_{x+1}$, with
+$\mathbf S_x=\sum_f\mathbf s_{xf}$. Both are odd under a one-site translation, so for the unique ground state $\Omega$ their expectations vanish. The spin-zero ground follows also from SLR-612. Work in the invariant, total-$S^z=0$ space; every total-spin multiplet has integer spin and meets that space.
+Set $K=H-E_0$, $f_a=O_a\Omega$, $M_{1,a}=\ip{f_a}{Kf_a}>0$, and
+\[
+ F_a(z)=\frac{\ip{f_a}{K(K^2+z^2)^{-1} f_a}}{M_{1,a}},\qquad
+ \delta_N=F_v(5/6)-16F_s(5/6)-36/425.
+\]
+The original cutoff is $c=10/3$. Since $g(c)=(c^2+z^2)^{-1}=36/425$ and
+$g(0)=36/25$ at $z=5/6$, splitting the normalized measures gives
+\[
+ F_v\le 36/425+(36/25-36/425)p_v(c),\qquad
+ F_s\ge(36/425)p_s(c).
+\]
+Therefore
+\[
+ \boxed{p_v(c)-p_s(c)\ge(425/576)\delta_N.}\tag{613}
+\]
+The merged SLR-613 projected-resolvent investigation is preserved; the labels below are local to this proof. Canonical supplements 613E--H cover the ground, tree, response interval and numerical certificate. A positive uniform $\delta_N$ would settle persistence. SLR-612 proves vector survival at larger fixed cutoffs, not this comparison.
+
+\section*{613A: quadratic-residual certificate}
+For any $K\succeq0$, let $B=K^2+z^2I$ with $z>0$. For any trial $y$, set
+\[
+ Q(y)=2\operatorname{Re}\ip{Kf}{y}-\ip{Ky}{By},\qquad r=f-By.
+\]
+Commutation of $K$ and $B$ gives the identity
+\[
+ \ip{f}{KB^{-1}f}-Q(y)=\ip{r}{KB^{-1}r}.
+\]
+On each spectral energy $E\ge0$, the multiplier $E/(E^2+z^2)$ lies between zero and $1/(2z)$, by $(E-z)^2\ge0$. Hence
+\[
+ \boxed{Q(y)\le\ip{f}{KB^{-1}f}\le Q(y)+\norm r^2/(2z).}\tag{613A}
+\]
+The upper error is quadratic rather than linear in the residual. No inverse square root, eigenbasis or positive excitation gap is required.
+\newpage
+{\small TFT-SLR-613 \hfill EXACT GROUND-STATE CERTIFICATE}
+\section*{613B: integer orbit representation}
+At $N=4$ the gauge-fixed orbit basis has 13,080 states. The diagonal change of coordinates $D_i=\sqrt{o_i}$, where $o_i\in\{1,2,4\}$ is an orbit size, and the Marshall sign $(-1)^{n_{\rm even}}$ give the matrix $H'=A/4$, with $A$ integer at integer $\rho$. The exchange coefficients are $\pm8$ or zero after the factor four; electric shifts contribute $-\rho$ and the cut diagonal $4\rho$. Distinct-site spin exchanges acquire a negative off-diagonal sign. We retain the exact weighted inner product with weights $4/o_i$, equivalent to the original orthonormal orbit basis up to a constant. Exact weighted symmetry and nonpositive off-diagonals are checked. The source matrices in these coordinates have integer coefficients divided by two (vector) and eight (scalar); no spectral approximation is used for either source.
+
+Let $u_i>0$ be the committed integer trial vector and put
+\[
+ Z=\sum_i\frac4{o_i}u_i^2,\qquad \pi_i=\frac{4u_i^2}{o_i Z},\qquad
+ r_i=\frac{(Au)_i}{4u_i},\quad
+ \ell=\min_i r_i,\quad e=\sum_i\pi_i r_i.
+\]
+Here $r_i$ are local energies, not the linear residual of 613A.
+The positive-vector transform of $L=H'-\operatorname{diag}(r_i)$ gives the quadratic form
+\[
+ \ip{u x}{L(ux)}/Z=\sum_{i<j} c_{ij}|x_i-x_j|^2,\quad
+ c_{ij}=-\frac{A_{ij}u_i u_j}{o_i Z}.
+\]
+Weighted symmetry makes the $c_{ij}$ symmetric. The exact witness includes a spanning tree $T$ with strictly positive conductance on every chosen edge. Thus $L\succeq0$ and has only one null direction. In particular $\ell\le E_0\le e$.
+
+\section*{613C: certified tree gap and ground error}
+For the weighted variance $\sum_{i<j}\pi_i\pi_j|x_i-x_j|^2$, Cauchy--Schwarz on the tree path from $i$ to $j$ gives an upper bound by the full Dirichlet form times the effective path resistance. Summing over pairs and then over edges gives
+\[
+ \operatorname{Var}_{\pi}(x)\le C_T\sum_{i<j}c_{ij}|x_i-x_j|^2,\quad
+ C_T=\sum_{t\in T}\frac{\pi(U_t)(1-\pi(U_t))}{c_t}.
+\]
+Here $U_t$ is either component of the tree with edge $t$ removed. All terms are nonnegative rational numbers. Summing their exact upward roundings gives $\widehat C_T\ge C_T$, and $g=1/\widehat C_T$ is a rigorous lower bound on the gap of $L$. By the min--max principle $E_1(H)\ge\ell+g$.
+Let $\widehat\Omega$ be the normalized trial. If $g>e-\ell$, spectral resolution on the orthogonal complement of the ground implies
+\[
+ \norm{\widehat\Omega-\Omega}
+ \le\sqrt2\,\frac{\norm{(H-e)\widehat\Omega}}{g-(e-\ell)}
+ \le d:=\frac{3\,\widehat r}{2[g-(e-\ell)]}.
+\]
+The positive trial and positive ground fix their relative phase. The stored $\widehat r$ is an upper rounding of an exact rational squared residual's square root. Hence the final response intervals include ground-vector and ground-energy uncertainty.
+\newpage
+{\small TFT-SLR-613 \hfill PAIRED ENCLOSURES AND STATUS}
+\section*{613D: transfers and normalization}
+Use $K'=H-\ell\succeq0$ and $\widehat f=O\widehat\Omega$. For $N=4$,
+$\norm V\le4$, $\norm S\le12$. Indeed site spin is at most two and
+$\norm{\mathbf S_x\cdot\mathbf S_y}\le6$. The spectrum of $H$ lies in
+$[-16N,\rho N]$. Put $W=\max\{N(16+\rho),\rho N-\ell\}$.
+For $m=\ip{\widehat f}{K'\widehat f}$ and the exact numerator
+$A_f=\ip{f}{K(K^2+z^2)^{-1}f}$, telescoping gives
+\[
+ |M_1-m|\le \norm O^2(2Wd+e-\ell)=:\eta_M.
+\]
+The derivative of $k_z(t)=t/(t^2+z^2)$ is bounded in absolute value by $1/z^2$ on the real line; also $\norm{k_z(K')}\le1/(2z)$. Since $K'$ and $K$ differ by a scalar,
+\[
+ |A_f-\ip{\widehat f}{k_z(K')\widehat f}|
+ \le\norm O^2(d/z+(e-\ell)/z^2)=:\eta_F.
+\]
+Applying (613A) to trial $y$ for $K'$ and using positivity of the true denominator, provided $m>\eta_M$, proves
+\[
+ L_a=\max\left(0,\frac{Q(y)-\eta_F}{m+\eta_M}\right)
+ \le F_a(z)\le
+ U_a=\min\left(z^{-2},\frac{Q(y)+\norm r^2/(2z)+\eta_F}{m-\eta_M}\right).
+\]
+If the numerator lower bound is negative the zero clipping is needed. The resulting paired interval is
+\[
+ \boxed{L_v-16U_s-36/425\le\delta_N\le U_v-16L_s-36/425.}\tag{613D}
+\]
+All these expressions are evaluated using integer arithmetic and rational fractions on the recorded witnesses. Numerical eigensolvers and conjugate gradients merely propose the witnesses; the replay requires neither. Outward decimal rounding is used only for interval endpoints.
+
+\section*{613E: results, and what remains}
+\begin{center}
+\small
+\begin{tabular}{rrrrr}
+\toprule
+$N$&$\rho$&$\delta_N$ lower&$p_v-p_s$ lower&status\\
+\midrule
+4&9&0.044710760610&0.032989710519&rational enclosure\\
+4&64&0.220916686546&0.163002763510&rational enclosure\\
+6&9&0.121793458584&0.089864965101&conditional archive\\
+6&64&0.322548686566&0.237991652414&conditional archive\\
+\bottomrule
+\end{tabular}
+\end{center}
+The four-site certificates include tree gap lower bounds of $0.00024958581$ and $0.000116569259$ for the auxiliary $L$, and ground-vector error ceilings of $6.36\times10^{-10}$ and $4.755\times10^{-9}$. The six-site values are truncated displays of SLR-611 conditional solver data; no exact ground or rounding enclosure is added for six sites. The common *finite-sample* lower margin does not establish a limit inferior. The four-site rational interval does not use the SLR-612 large-size moment premise.
+
+Twelve Lean declarations verify scalar and finite spectral algebra, the residual identity and error bounds, weighted path Cauchy--Schwarz and gap-residual steps, ratio steps, and the paired margin conversion. The integer orbit and spanning-tree argument and the rational numerical checks are separate from the Lean formalization.
+
+\textbf{Next obligation.} Construct uniform lower and upper response witnesses, or an independent comparison inequality, for the same $H_N$ and normalized probes at all sufficiently large even $N$. Control ground transfer and errors uniformly. The current finite tree estimate does not supply a uniform gap; larger sizes or a genuine local comparison theorem are needed. The original persistence claim is open.
+\end{document}

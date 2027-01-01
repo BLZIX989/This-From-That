@@ -107,3 +107,7 @@ The historical selection was 26 source versions; the current manifest selects 35
 ## SLR-611 finite spectral-survival extension
 
 [SLR-611](lean-4.19/slr-611/SpectralSurvival.lean) adds 24 theorem declarations with a fresh [Lean 4.19.0 axiom audit](logs/slr-611-spectral-survival.log). Only propext, Classical.choice and Quot.sound occur. The module is registered as archived-check and included in the independent source verification script. [Row-level coverage](../registers/spectral-legendre/proof-coverage.csv) explicitly distinguishes the finite versions and related sublemmas from unformalized identities, hypotheses and open targets. No microscopic continuum result is inferred from these checks.
+
+## TFT-SLR-613E–H exact companion
+
+[PairedResponse.lean](lean-4.19/slr-613/PairedResponse.lean) adds twelve freshly checked declarations; [axiom audit](logs/slr613-exact.log). These scalar and finite spectral components complement the seven merged SLR-613 declarations. The graph, rational witnesses and uniform microscopic proof are outside Lean.

@@ -17,3 +17,5 @@ REV-003/004 now independently reconstruct tree-level electroweak mass/flavor rel
 The [SLR-611 checkpoint](spectral-legendre/slr-611.md) adds a versioned 611-record registry with a row-level formal-scope crosswalk, 24 kernel-checked finite/scalar statements and additional numerical finite benchmarks. Direct spectral survival is proved conditionally without an unfiltered third-moment bound. The original electronic uniform moment floors and response matching remain the next physical obligation; the eight-site twisted comparator does not close the electronic refinement.
 
 The subsequently merged numbered SLR register and paired-probe comparison are also preserved. The [combined source index](../registers/slr/combined-source-index.csv) is the navigation entry point; the direct-survival companion supplies additional evidence without replacing the numbered registry.
+
+[SLR-613E–H](../reproducibility/slr-613-exact/) provides rational finite paired margins at N=4 for ρ=9,64 including ground-state error through a verified spanning tree and residual. Six-site values remain conditional. All-size paired separation remains open.
