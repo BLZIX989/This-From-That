@@ -1,0 +1,7 @@
+'TFT.REC.Infrared.block_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Infrared.schur_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Infrared.lower_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Infrared.upper_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Infrared.active_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Infrared.active_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Infrared.cutoff_margin' depends on axioms: [propext, Classical.choice, Quot.sound]

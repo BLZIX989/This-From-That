@@ -1,0 +1,107 @@
+{
+  "cases": {
+    "16-cell/m=1": {
+      "cells": 64,
+      "determinant_evaluations": 0,
+      "exact_gram_schur_checks": 1,
+      "exterior": 32,
+      "exterior_degree": 6,
+      "internal": 96,
+      "mixed_paths": 192,
+      "parent_degree": 4
+    },
+    "16-cell/m=2": {
+      "cells": 512,
+      "determinant_evaluations": 0,
+      "exact_gram_schur_checks": 1,
+      "exterior": 256,
+      "exterior_degree": 6,
+      "internal": 768,
+      "mixed_paths": 1536,
+      "parent_degree": 4
+    },
+    "16-cell/m=4": {
+      "cells": 4096,
+      "determinant_evaluations": 0,
+      "exact_gram_schur_checks": 1,
+      "exterior": 2048,
+      "exterior_degree": 6,
+      "internal": 6144,
+      "mixed_paths": 12288,
+      "parent_degree": 4
+    },
+    "5-cell/m=1": {
+      "cells": 20,
+      "determinant_evaluations": 5,
+      "exact_gram_schur_checks": 1,
+      "exterior": 10,
+      "exterior_degree": 6,
+      "internal": 30,
+      "mixed_paths": 60,
+      "parent_degree": 4
+    },
+    "5-cell/m=2": {
+      "cells": 160,
+      "determinant_evaluations": 0,
+      "exact_gram_schur_checks": 1,
+      "exterior": 80,
+      "exterior_degree": 6,
+      "internal": 240,
+      "mixed_paths": 480,
+      "parent_degree": 4
+    },
+    "5-cell/m=3": {
+      "cells": 540,
+      "determinant_evaluations": 0,
+      "exact_gram_schur_checks": 1,
+      "exterior": 270,
+      "exterior_degree": 6,
+      "internal": 810,
+      "mixed_paths": 1620,
+      "parent_degree": 4
+    },
+    "5-cell/m=4": {
+      "cells": 1280,
+      "determinant_evaluations": 0,
+      "exact_gram_schur_checks": 1,
+      "exterior": 640,
+      "exterior_degree": 6,
+      "internal": 1920,
+      "mixed_paths": 3840,
+      "parent_degree": 4
+    },
+    "5-cell/m=8": {
+      "cells": 10240,
+      "determinant_evaluations": 0,
+      "exact_gram_schur_checks": 1,
+      "exterior": 5120,
+      "exterior_degree": 6,
+      "internal": 15360,
+      "mixed_paths": 30720,
+      "parent_degree": 4
+    },
+    "600-cell/m=1": {
+      "cells": 2400,
+      "determinant_evaluations": 0,
+      "exact_gram_schur_checks": 1,
+      "exterior": 1200,
+      "exterior_degree": 6,
+      "internal": 3600,
+      "mixed_paths": 7200,
+      "parent_degree": 4
+    },
+    "600-cell/m=2": {
+      "cells": 19200,
+      "determinant_evaluations": 0,
+      "exact_gram_schur_checks": 1,
+      "exterior": 9600,
+      "exterior_degree": 6,
+      "internal": 28800,
+      "mixed_paths": 57600,
+      "parent_degree": 4
+    }
+  },
+  "scalar_polynomial_checks": 20,
+  "scope": "Exact incidence, Gram and Schur scalar forms, five determinant evaluations of K5 source frame (not full polynomial interpolation), illustrative threshold algebra; no actual ground-state solution or continuum simulation.",
+  "threshold_checks": 1
+}

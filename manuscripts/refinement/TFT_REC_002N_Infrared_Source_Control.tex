@@ -1,0 +1,118 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002N: Ground-State Infrared Source Control and Energetic Coercivity}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\section{Scope}
+Use unchanged FM.18 at fixed $a\ne0,U,\kappa>0$, on the closed REC--002E refinement, half-filled physical sector and normalized true ground trace of REC--002L/M. Let $N=N_m$, $K=H-E_0$, $Q_0=1-P_0$. The microscopic time is $t$. The following estimates do not assume a many-body gap, physical source map or continuum law. REC--002M is the direct predecessor, head f932dbba885de93407e28f846e4ce68d68e74108; scoped CI passed, PR remains draft at the base checkpoint.
+
+\section{Exact spatial source spectrum}
+Each internal edge $i=xy$ joins two exterior edge labels $e_x,e_y$ within a terminal cluster. Let $R$ be the unsigned incidence matrix from exterior labels to internal edges ($R_{ie}=1$ for these two labels), and let $L$ be the unweighted Laplacian of the exterior line graph. Write $n_I=3N/2,n_E=N/2$. Every exterior vertex has degree six, giving
+\begin{equation}
+ R^*R=12I-L,\qquad 0\preceq L\preceq12I.
+\tag{REC.002N.01}
+\end{equation}
+Indeed each internal row has two ones, each exterior column six ones, and off-diagonal counts are the line-graph adjacency. For nonnegative spectral weight $w$ define the Hilbert--Schmidt edge vector $v=(v_I,v_E)$ as in REC.002M.13. The companion map $D$ has one row per mixed path, with coefficients $-1/6$ on its internal edge and $1/2$ on its exterior edge. Then 
+\begin{equation}
+\int w\,d\mu_{B,m}=N^{-1}\langle v,Gv\rangle,\quad
+G=D^*D=\begin{pmatrix}
+I/18&-R/12\\-R^*/12&3I/2
+\end{pmatrix}.
+\tag{REC.002N.02}
+\end{equation}
+The tensor identity on the Hilbert--Schmidt space is implicit. This is a source-coordinate operator, not the physical Hamiltonian. Its Schur complement on exterior coordinates is exactly
+\begin{equation}
+\boxed{G_{EE}-G_{EI}G_{II}^{-1}G_{IE}=L/8.}
+\tag{REC.002N.03}
+\end{equation}
+Equivalently the completion of squares gives REC.002M.14. The kernel is the matched common exterior vector ($v_I=3v_E$ on each connected component).
+
+Let $\ell_j$ run over the eigenvalues of $L$, including multiplicity. For each exterior eigenvector with $\ell_j<12$, its normalized image under $R$ forms a two-dimensional block with that exterior eigenvector. The determinant lemma (or block elimination away from $1/18$, followed by polynomial continuation) handles also $\ell_j=12$, for which the exterior vector is in $\ker R$. In all cases
+\begin{equation}
+\det(G-zI)=(1/18-z)^{n_I-n_E}\prod_{j=1}^{n_E}
+\left[z^2-\frac{14}{9}z+\frac{\ell_j}{144}\right].
+\tag{REC.002N.04}
+\end{equation}
+Thus, in addition to the $n_I-n_E$ baseline roots $1/18$, the paired roots are
+\begin{equation}
+\boxed{g_\pm(\ell)=\tfrac12\left(\frac{14}{9}\pm
+\sqrt{(14/9)^2-\ell/36}\right),\qquad
+g_-g_+=\ell/144.}
+\tag{REC.002N.05}
+\end{equation}
+In particular $3/2\le g_+\le14/9$, $0\le g_-\le1/18$, and
+\begin{equation}
+\boxed{\ell/224\le g_-(\ell)\le\ell/216.}
+\tag{REC.002N.06}
+\end{equation}
+The bounds include $\ell=0$. This supplies the exact geometry of the near-null source directions, with no assumption that the quantum ground response lies in those directions.
+
+For a connected parent dual with $n=N/4$ vertices and $2n$ exterior links, let $C$ be its unsigned vertex-edge incidence and $L_P$ its four-regular Laplacian. Then $CC^*=8I-L_P$ and $C^*C=8I-L$ (each exterior edge belongs to two parent stars). The rectangular determinant identity gives
+\begin{equation}
+\det(L-zI)=(8-z)^n\det(L_P-zI).
+\tag{REC.002N.07}
+\end{equation}
+The identity holds in the bipartite case as well, including zero singular values. Hence the small nonzero source eigenvalues track parent dual spatial eigenvalues, not quantum excitation energies. The exterior line geometry has no independent uniform low-frequency gap implied by terminal rigidity.
+
+\section{A quantitative joint quantum--spatial test}
+For a positive energy set $W$, let $v(W)$ use the weight $\mathbf 1_W$; define $S_\gamma(W)=N^{-1}\|\mathbf1_{(\gamma,\infty)}(G)v(W)\|^2$, a nonnegative intensive spatial-source spectral weight. Since $\|T_e\|\le48$ by second quantization on a single unitary link (REC--002H), and there are $2N$ edges,
+\begin{equation}
+N^{-1}\|v(W)\|^2\le D_0:=4608.
+\tag{REC.002N.08}
+\end{equation}
+For any fixed $\gamma>0$, the spectral theorem for $G$ gives
+\begin{equation}
+\boxed{\gamma S_\gamma(W)\le\mu_{B,m}(W)\le
+\gamma D_0+\tfrac{14}{9}S_\gamma(W).}
+\tag{REC.002N.09}
+\end{equation}
+This bounds the low-energy companion weight by the genuinely active spatial-source component. With $F,U_J,U_B$ as in REC--002M, choose $\gamma=F^2/(8U_JD_0)$. A sufficient fixed-energy condition, now expressed only in the active spatial-source component, is
+\begin{equation}
+\limsup_m S_\gamma((0,\eta))<
+\frac{9}{14}\left(\frac{F^2}{U_J}-\gamma D_0\right)
+\quad\text{for some fixed }\eta>0.
+\tag{REC.002N.10}
+\end{equation}
+REC.002M.04 then gives strict positive first-moment liminf. No such upper estimate for the actual ground trace is yet proved.
+
+Conversely, along any subsequence with $Q_m\to0$, use the shrinking energy cutoff $\eta_m=4U_BQ_m/F^2$. REC.002M.06 and (09) imply
+\begin{equation}
+\boxed{S_\gamma((0,\eta_m))\ge
+\frac9{14}\frac{F^2}{8U_J}>0.}
+\tag{REC.002N.11}
+\end{equation}
+All constants are size independent. Thus a collapsing current first moment necessarily carries an intensive quantum-soft but spatial-source-active companion component, outside the low spectrum of $G$. This does not mean high physical momentum: $G$ also measures internal/exterior mismatch, and no continuum source identification is claimed. In particular, a hypothesis that all soft source amplitudes asymptotically lie in the near-null matched common modes cannot explain a collapsing $Q_m$. This is a new necessary condition on the actual ground trace, conditional only on collapse. Geometry supplies the filter, not the actual spectral weight in it.
+
+\section{Physical transport obstruction for collectively smeared local observables}
+REC.002H.13--17 is an interaction-picture path expansion. Extend the supports to even physical observables $A_{u,m},B_{v,m}$ on uniformly bounded vertex/link neighborhoods, including mixed-path currents. On disjoint supports at geometric separation at least $r>0$, the same recurrence has at most a fixed number $C_s$ of initial edges, and at most seven next edges. The support-to-support graph distance is at least $r/(C_g h_m)$ up to a bounded endpoint/link convention. Commuting on-site Hubbard and single-link electric dynamics do not transmit between disjoint site/link supports; transformed hopping support and norm stay bounded by $48|a_m|$. Thus there exists a size-independent $C_s'$ (including any bounded endpoint offset) such that for $\mu>0$ and $t\ge0$,
+\begin{equation}
+\|[A_{u,m}(t),B_{v,m}]\|\le C_s'\|A_{u,m}\|\|B_{v,m}\|
+\exp[-\mu r/(C_gh_m)+672e^\mu|a_m|t/\hbar].
+\tag{REC.002N.12}
+\end{equation}
+The assumed bounded local support includes arbitrary even gauge-invariant observables supported on these regions; it excludes nonlocal dressed operators. Derive (12) by the ordered integral chain tail of REC.002H.14 with the initial degree factor changed to $C_s$, then exponential weighting as in REC.002H.15. This bound holds before physical restriction and hence after it, for observables preserving the physical sector.
+
+Take macroscopic sources $A_m=\sum_u \alpha_{u,m}A_{u,m}$ and $B_m=\sum_v \beta_{v,m}B_{v,m}$ supported in separated regions a fixed distance $r>0$ apart. Assume the weighted norm product
+$P_m=(\sum_u|\alpha_{u,m}|\|A_{u,m}\|)(\sum_v|\beta_{v,m}|\|B_{v,m}\|)\le C h_m^{-p}$ for some fixed finite $p\ge0$. This covers polynomial cell-volume/area normalizations but does not derive any normalization. At physical time $t$ let microscopic evolution time be $\tau_m t$ with $\tau_m>0$ (the original fixed-time case is $\tau_m=1$). Summing (12), for any state,
+\begin{equation}
+\boxed{\sup_{0\le t\le T}\frac1\hbar
+|\langle[A_m(\tau_m t),B_m]\rangle|
+\le \frac{C C_s'}\hbar h_m^{-p}
+e^{-\mu r/(C_gh_m)+672e^\mu|a_m|\tau_m T/\hbar}.}
+\tag{REC.002N.13}
+\end{equation}
+If $h_m|a_m|\tau_m\to0$, the right side tends to zero (since $h_m\log(1/h_m)\to0$). In particular fixed microscopic couplings and time cannot transmit a nonzero finite-time retarded signal between separated supports even after arbitrary polynomial source amplitude normalization within this class. This is stronger than the local density statement; it includes suitable energy-current smears. If a nonzero response persists along a subsequence, logarithms in (13) require
+\begin{equation}
+\boxed{\liminf_{m\ \mathrm{in\ that\ subsequence}}
+h_m|a_m|\tau_m\ge \frac{\mu r\hbar}{672e^\mu C_g T}>0.}
+\tag{REC.002N.14}
+\end{equation}
+Neither sufficiency nor a scaling law follows. A matching to any nontrivial causal continuum response with nonzero separated smeared retarded observables in this map and normalization class is obstructed at fixed couplings/time. This is not a no-go theorem for all possible nonlocal source maps, scale changes, other refinements or Hamiltonians. Spacelike vanishing alone is not the test; one needs nonzero causal propagation for appropriate timelike or light-cone-intersecting smearings. Equal-time correlations do not evade the retarded obstruction.
+
+\section{Status}
+The uniform actual infrared bound (10) and first-moment coercivity remain open; the exact frame spectrum and (11) are stronger structural tests, not a solution of the interacting vacuum. The fixed-scale transport obstruction is unconditional in the local-source class stated. See the physical matching audit for the independent SM/GR targets and explicit missing bridges. All proofs of operator/spectral and locality statements are analytical; Lean checks selected scalar algebra, and exact replay checks the geometric incidence and illustrative spectral identities. 
+\end{document}
