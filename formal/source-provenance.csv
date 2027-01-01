@@ -67,5 +67,6 @@ formal/lean-4.19/rev-p1-matter/ChargedMatter.lean,repository-root,formal/lean-4.
 formal/lean-4.19/rtr-ew-002/InteractionCurvature.lean,repository-root,formal/lean-4.19/rtr-ew-002/InteractionCurvature.lean,843c77448fc9357eb5e0b54043bac84b6ff9f50b3120f380157237ccbe5d0983
 formal/lean-4.19/rev-p1-symplectic/SpinReduction.lean,repository-root,formal/lean-4.19/rev-p1-symplectic/SpinReduction.lean,c1aaa48c5aec1c533af0be0982ae68746f24356f6155ee5ff15579414659c391
 formal/lean-4.19/slr/SLR.lean,repository-root,formal/lean-4.19/slr/SLR.lean,b8eb0e7ebc761ffb066914ee156f8ba1890d6a8b8c832ecdeda2c71b75c4e123
-formal/lean-4.19/slr/Microscopic.lean,repository-root,formal/lean-4.19/slr/Microscopic.lean,0db44bf6ba9707204eef6d5e57ee4414ef433fd8e88843a6330a082475f640dc
 formal/lean-4.19/slr-611/SpectralSurvival.lean,repository-root,formal/lean-4.19/slr-611/SpectralSurvival.lean,343c4726b466d746a83d3689a30749b339e0bdcfb93fea7e4fba196bdbe4e11e
+formal/lean-4.19/slr/Microscopic.lean,repository-root,formal/lean-4.19/slr/Microscopic.lean,0db44bf6ba9707204eef6d5e57ee4414ef433fd8e88843a6330a082475f640dc
+formal/lean-4.19/slr/Paired.lean,repository-root,formal/lean-4.19/slr/Paired.lean,41fbc0d2fb87f43b446f10e994897b32307543f3b55b5d9499cd4ff8c3b930f3

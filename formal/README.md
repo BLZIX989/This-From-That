@@ -1,5 +1,9 @@
 # Formal verification
 
+## TFT-SLR-613
+
+[Paired.lean](lean-4.19/slr/Paired.lean) adds [seven checked components](logs/slr613.log) for weighted and unweighted residual bounds and conditional paired separation. The [operator proof](../reproducibility/slr-613/proofs.pdf) explains the remaining ground-state estimates.
+
 ## TFT-SLR-612
 
 [Microscopic.lean](lean-4.19/slr/Microscopic.lean) adds [11 dependency reports](logs/slr612.log) covering commutator identities, moment inequalities and a uniform finite-energy conclusion under explicit premises. The [operator proof and integer certificate](../reproducibility/slr-612/) supply the microscopic estimates outside Lean. The paired fixed-cutoff comparison is open.

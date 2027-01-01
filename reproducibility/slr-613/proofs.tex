@@ -1,0 +1,57 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\raggedbottom
+\begin{document}
+{\small THIS FROM THAT \hfill TFT-SLR-613}\\[9pt]
+{\LARGE\bfseries Paired response from projected linear solves}
+
+\textbf{Question.} At fixed $z=5/6$ and $c=4z=10/3$, can a common Hamiltonian force more staggered vector than scalar energy-weighted mass below or at $c$, uniformly in even length? We give a trial-vector test and reduce a polynomial version to finitely many local ground expectations. The uniform estimate itself remains open.
+
+\section*{613A \quad A two-sided bound from any trial}
+Let $K=H-E_0\ge0$ on the physical space, $f$ a connected probe, $M_1=\langle f,Kf\rangle>0$ and $A=K^2+z^2 I$ for any $z>0$. The normalized response is $F=\langle f,KA^{-1}f\rangle/M_1$. For any trial $x$ set
+\[
+ r=f-Ax,\qquad Q(x)=
+ \frac{2\operatorname{Re}\langle f,Kx\rangle-\langle x,KAx\rangle}{M_1}.
+\]
+Expand the quadratic form of $r$, using $[K,A]=0$, to obtain
+\[
+ F-Q(x)=\frac{\langle r,KA^{-1}r\rangle}{M_1}.
+\]
+The scalar kernel $E/(E^2+z^2)$ lies between zero and both $1/(2z)$ and $E/z^2$ for $E\ge0$. Hence
+\[
+ 0\le F-Q(x)\le
+ \min\left\{\frac{\|r\|^2}{2z M_1},\frac{\langle r,Kr\rangle}{z^2 M_1}\right\}.
+\]
+Either penalty alone suffices. Only the scalar trial needs a penalty for a lower bound on the contrast. These exact inequalities hold at fixed true ground and probe. An approximate eigenpair and floating-point arithmetic introduce separate errors.
+
+\section*{613B \quad Paired implication}
+Let $d\nu=E\,d\mu/M_1$ and $p=\nu([0,c])$. Splitting the integral of $(E^2+z^2)^{-1}$ at $c$ gives $a p_s\le F_s$ and $F_v\le a+(z^{-2}-a)p_v$ with $a=36/425$ at the specified scales. If $W_s$ is either scalar penalty, then
+\[
+ \boxed{p_v-p_s\ \ge\ \frac{425}{576}
+ \left[Q_v-16(Q_s+W_s)-\frac{36}{425}\right].}
+\]
+A common positive lower bound $d$ for the bracket eventually in even $N$ implies $\liminf(p_v-p_s)\ge425d/576$. A negative bracket is inconclusive.
+\newpage
+{\small TFT-SLR-613 \hfill LOCAL REDUCTION AND TESTS}
+\section*{613C \quad A finite list of microscopic quantities}
+For $x=P(K^2)f$ with real polynomial degree $k$, put $y=E^2$ and $a(y)=y+z^2$. Then
+\[
+ Q=\int [2P-aP^2]\,d\nu,\qquad
+ W_{\rm weighted}=z^{-2}\int[1-aP]^2\,d\nu.
+\]
+These require only $M_{2j+1}/M_1$ through $j=2k+2$. For constant trials let $a_1=M_3/M_1$ and $b_1=M_5/M_1$. Maximizing the lower and minimizing the weighted upper quadratic separately yields
+\[
+ \frac1{a_1+z^2}\le F\le z^{-2}\left(1-\frac{a_1^2}{b_1+z^2a_1}\right).
+\]
+Indeed the optimizers are $1/(a_1+z^2)$ and $a_1/(b_1+z^2a_1)$, respectively.
+
+For either Hermitian staggered operator $O$ in 608 and odd $m$, inserting the eigenbasis gives
+$2M_m=\langle[O,\operatorname{ad}_H^m(O)]\rangle$ with $\operatorname{ad}_H(B)=[H,B]$. Expand $O$ as a normalized sum of local terms. In tree gauge the cut projectors commute with each other, with both probe densities, and with every matched exchange except at the same cut. Disjoint exchanges commute even at fixed holonomy. Thus any nested term adding a generator commuting with all earlier factors vanishes by Jacobi. The final probe term must also overlap. For fixed $m$ the surviving terms involve connected intervals of bounded length, with the normalized sum averaging their translates. This is locality in the bond algebra, even though a cut acts on a suffix in bits. Uniform bounds on these expectations and positive normalization are still needed. A polynomial fitted at four sites has no automatic validity at larger sizes.
+
+\section*{613D \quad Numerical checks}
+At four sites the direct excess $F_v-16F_s-36/425$ is $-0.020968$ at $\rho=6$ and $0.026162$ at $\rho=8$. This sign change concerns a sufficient test. At $\rho=9,64$, respectively, zero-start conjugate gradients at step 16 give weighted trial excesses $0.044618$ and $0.216462$. In exact arithmetic the trials have degree at most 15. The six-site values use 611 archive inputs.
+
+In the separate two-cell signed-Fock benchmark with $U=\kappa=1$, $t=0.05,0.1,0.3$ gives $F=1.228134,1.241863,1.360397$ at fixed $z=5/6$. The projected solve agrees with the direct spectral sum within $2\times10^{-13}$ in this run. This single probe tests neither a scalar contrast nor a transporter-consistent sequence of electronic refinements.
+\end{document}

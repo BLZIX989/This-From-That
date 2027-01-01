@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+41fbc0d2fb87f43b446f10e994897b32307543f3b55b5d9499cd4ff8c3b930f3  Paired.lean
+'TFT.SLR613.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.finiteBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.weightedPenalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR613.constantTrial' depends on axioms: [propext, Classical.choice, Quot.sound]
