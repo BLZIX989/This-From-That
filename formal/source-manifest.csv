@@ -115,3 +115,4 @@ formal/lean-4.19/rec-002a/Switch.lean,fb6c0f3c6db653c2fe3bb2ae3179391f0eb829db74
 formal/lean-4.19/rec-002b/Transport.lean,789f2315ef4552921294f9045c393f2324088b05a0048f17edc60fefcf238b9a,archived-check,research/REC/002B/lean-axioms.log
 formal/lean-4.19/rec-002c/Collective.lean,dd7895241af09403e495700b76714da3482655cf0c8d5080cadfb66bf96b550b,archived-check,research/REC/002C/lean-axioms.log
 formal/lean-4.19/rec-002d/Refinement.lean,6eef6a4293c8980d35863e9c86c3c6b16f5cb83b7c297dc4d3a899f6fbaaccc1,archived-check,research/REC/002D/lean-axioms.log
+formal/lean-4.19/rec-002e/Mesh.lean,275256432e560aa564100d2d62b76e7b8046df4c564f1d99fdfaa59d58cf675a,archived-check,research/REC/002E/lean-axioms.log

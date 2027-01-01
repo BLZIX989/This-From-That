@@ -1,0 +1,12 @@
+order,obligation,depends_on,status,evidence
+1,Canonical branch ancestry and sources,REC-002D; FM.09-19; switch 2256-2258,reconciled via draft PR #69; no main merge,source-map.csv; README.md
+2,Conforming quasi-uniform geometric family,REC.002E.01-04,analytical; exact finite replay; not dynamical or decorated nested,manuscript; replay
+3,Intrinsic flag transport and terminal preservation,REC.002E.05,analytical; exact replay; no original coarse path-product proof,manuscript; replay
+4,Dimensionless spectral interval and finite twisted rank,REC.002E.06-07,analytical; exact terminal holonomy replay; D local spectrum inherited,manuscript; replay
+5,Undecorated charge spectral collapse,REC.002E.08-09,analytical; finite trial quotient; scoped Lean color identity,manuscript; replay; Mesh.lean
+6,Normalization ambiguity and conditional geometric divergence,REC.002E.10-12,analytical; scoped Lean weighted inequalities; no physical scaling,manuscript; Mesh.lean
+7,Shrinking-loop smooth connection obstruction,REC.002E.13-14,analytical; scoped Lean transposition identity,manuscript; Mesh.lean
+8,Fixed-count dynamical obstruction,REC.002E.15,analytical; scoped Lean positive threshold,manuscript; Mesh.lean
+9,Strictly nested decorated scale family; coarse route compatibility,steps 2-3,open,requires compatible refinement relation
+10,Irregular intrinsic spin transport; gauge/matter physical embedding; original H intertwining,steps 2-8; FM.09-19,open,absence of a derived count-changing law
+11,Independent physical normalization and common causal sector limit,steps 6-10; SLR-DIM-003,open,not inferred from charge graph floor

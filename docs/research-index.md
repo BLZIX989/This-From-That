@@ -215,3 +215,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002C: collective octahedral lift](../research/REC/002C/README.md) — abstract 4–4 construction, minimum switch factorization and scoped fixed-coordinate/flag obstructions.
 
 - [TFT–REC–002D: nondegenerate radial refinement](../research/REC/002D/README.md) — exterior flag preservation, internal nonflat holonomy, exact local charge spectral floor and mesh-vanishing obstruction.
+
+- [TFT–REC–002E: mesh-vanishing refinement](../research/REC/002E/README.md) — conforming quasi-uniform geometry, exact dimensionless charge bounds, twisted rank, smooth-holonomy obstruction and conditional geometric normalization divergence; local scoped Lean verification.

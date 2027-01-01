@@ -1,0 +1,21 @@
+{
+  "basis_commit": "5b08ab8946090d038c39ed7128b2d6c87d680614",
+  "conclusion": "local success; fresh scoped CI pending",
+  "lean_version": "4.19.0 (6caaee842e94)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lake_manifest_sha256": "a77b466c9d8cbd7b09b6685f4c02f06fe08d72a2919989ff4a9d0a4097a97af3",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "lean_source_sha256": "275256432e560aa564100d2d62b76e7b8046df4c564f1d99fdfaa59d58cf675a",
+  "axiom_log_sha256": "b253020029830112d8b2d9bb3c692158254f9ecc39435e5fe11079abac68efbe",
+  "declarations": 8,
+  "sorryAx": false,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exact_replay": "passed; deterministic repeat byte comparison",
+  "replay_sha256": "d83bd4febaa3c8ea1cc385d5dace0600762ade5ebadfc0f4542e97c994e52dc2",
+  "results_sha256": "3fd543bd25b88329e69f021f9f294554195657a12f2ea09a1481f9d9d09b8211",
+  "scope": "Local Lean kernel checks of finite color, scalar transposition, weighted-sum inequalities, inverse-square comparison and volume threshold. Entire geometric proof, connection ODE, spectral graph corollary and physical identification are not mechanized. No remote CI success asserted."
+}
