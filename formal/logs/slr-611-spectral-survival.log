@@ -1,0 +1,79 @@
+slr-611/SpectralSurvival.lean:44:28: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+slr-611/SpectralSurvival.lean:44:28: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+slr-611/SpectralSurvival.lean:73:0: warning: automatically included section variable(s) unused in theorem 'TFT.SLR611.finite_cs':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+slr-611/SpectralSurvival.lean:84:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+slr-611/SpectralSurvival.lean:86:0: warning: automatically included section variable(s) unused in theorem 'TFT.SLR611.finite_filtered_third':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+slr-611/SpectralSurvival.lean:100:0: warning: automatically included section variable(s) unused in theorem 'TFT.SLR611.finite_filtered_first':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+slr-611/SpectralSurvival.lean:120:5: warning: unused variable `hf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+slr-611/SpectralSurvival.lean:120:18: warning: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+slr-611/SpectralSurvival.lean:127:0: warning: automatically included section variable(s) unused in theorem 'TFT.SLR611.finite_response_error':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+slr-611/SpectralSurvival.lean:140:0: warning: automatically included section variable(s) unused in theorem 'TFT.SLR611.finite_tail_mass':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+slr-611/SpectralSurvival.lean:225:0: warning: automatically included section variable(s) unused in theorem 'TFT.SLR611.finite_resolvent_lower':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+slr-611/SpectralSurvival.lean:242:0: warning: automatically included section variable(s) unused in theorem 'TFT.SLR611.finite_resolvent_upper':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+slr-611/SpectralSurvival.lean:270:57: warning: unused variable `hp1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+slr-611/SpectralSurvival.lean:289:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+slr-611/SpectralSurvival.lean:294:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+slr-611/SpectralSurvival.lean:299:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+slr-611/SpectralSurvival.lean:305:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.SLR611.filter_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.filter_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.filter_third_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.filter_error_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.filter_monotone_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.response_kernel_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.finite_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.finite_filtered_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.finite_filtered_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.fractional_overlap_from_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.finite_response_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.finite_tail_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.finite_low_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.finite_direct_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.finite_probability_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.direct_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.resolvent_kernel_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.finite_resolvent_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.finite_resolvent_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.resolvent_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.reference_phase_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.single_pole_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.reference_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR611.uv_escape_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

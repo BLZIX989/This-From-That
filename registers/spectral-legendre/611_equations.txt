@@ -1,0 +1,23 @@
+001|H_N=H_{\rm hop,N}+H_{U,N}+H_{E,N}
+002|K_{yx}=a_{yx}V_{yx}\otimes L_{q_{yx}}
+003|H_N|\Omega_N\rangle=E_{0,N}|\Omega_N\rangle
+004|\mathcal K_N=H_N-E_{0,N}\mathbf1
+005||f_N(k)\rangle=P_{\perp,N}\rho_N(k)|\Omega_N\rangle
+006|M_{r,N}(k)=\langle f_N(k)|\mathcal K_N^r|f_N(k)\rangle
+007|M_{-1,N}=\langle f_N|\mathcal K_N^{-1}|f_N\rangle,\ M_{0,N}=\langle f_N|f_N\rangle,\ M_{1,N}=\langle f_N|\mathcal K_N|f_N\rangle
+008|J_N=\alpha N,\ k_N=k_{\rm phys}/N
+009|\lambda_N=4\sin^2(k_{\rm phys}/(2N))
+010|A_N=J_Ns^2\lambda_N
+011|A_N=\alpha s^2k_{\rm phys}^2/N+O(N^{-3})
+012|X_N=M_{-1,N}/A_N,\ Y_N=M_{0,N}/A_N,\ Z_N=M_{1,N}/A_N
+013|\limsup_N X_N<\infty,\ \liminf_N Y_N>0,\ 0<\liminf_N Z_N\le\limsup_N Z_N<\infty
+014|p_N(R)=\langle f_N|\mathcal K_N\mathbf1_{(0,R]}(\mathcal K_N)|f_N\rangle/\langle f_N|\mathcal K_N|f_N\rangle
+015|p_N(R)\ge(M_{0,N}-M_{1,N}/R)_+^2/(M_{-1,N}M_{1,N})
+016|\overline E_N=M_{1,N}/M_{0,N}
+017|\mathcal S_N=M_{0,N}^2/(M_{-1,N}M_{1,N})
+018|p_N(R)\ge\mathcal S_N(1-\overline E_N/R)_+^2
+019|\liminf_N p_N(R_*)>0
+020|M_{1,N}/M_{0,N}\le E_*
+021|M_{0,N}^2/(M_{-1,N}M_{1,N})\ge S_*
+022|p_N(2E_*)\ge S_*/4>0
+023|H_{\rm micro}\Rightarrow(d\mu_1,\ldots,d\mu_s)\Rightarrow I_s^{-1/2}C_s^{ij}I_s^{-1/2}\to c_*^2g^{ij}\mathbf1_s

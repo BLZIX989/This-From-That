@@ -20,6 +20,13 @@ jobs:
         run: python scripts/check_repository.py
       - name: Validate equation-registry navigation indexes
         run: python scripts/build_registry_indexes.py --check
+      - name: Validate canonical SLR register and proof coverage
+        run: |
+          python registers/spectral-legendre/build_registry.py --check
+          python registers/spectral-legendre/build_coverage.py --check
+          python registers/slr/build.py
+          git diff --exit-code -- registers/slr/registry.csv
+          python registers/slr/build_combined_index.py --check
       - name: Verify cumulative reverse-reconstruction SHA-256 ledger
         run: sha256sum -c docs/reverse-reconstruction/SHA256SUMS
 

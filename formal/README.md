@@ -95,3 +95,7 @@ COSMO-026 checks discrete dimension tables, conditional finite spectral support,
 COSMO-027 formalizes cleared axial residual and Ward arithmetic, scalar pure-frame cancellation, two-dimensional trace obstruction, refinement scaling arithmetic and finite N=4 spin energy enumeration. The analytic phase-space arguments and numerical solver remain outside its scope.
 
 The historical selection was 26 source versions; the current manifest selects 35. This is a target count, while actual pass counts are recorded by verify.sh. SEL-001 is not Lean-checked.
+
+## SLR-611 finite spectral-survival extension
+
+[SLR-611](lean-4.19/slr-611/SpectralSurvival.lean) adds 24 theorem declarations with a fresh [Lean 4.19.0 axiom audit](logs/slr-611-spectral-survival.log). Only propext, Classical.choice and Quot.sound occur. The module is registered as archived-check and included in the independent source verification script. [Row-level coverage](../registers/spectral-legendre/proof-coverage.csv) explicitly distinguishes the finite versions and related sublemmas from unformalized identities, hypotheses and open targets. No microscopic continuum result is inferred from these checks.
