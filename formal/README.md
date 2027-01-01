@@ -119,3 +119,7 @@ The historical selection was 26 source versions; the current manifest selects 35
 ## TFT-SLR-615
 
 [ScalarFloor.lean](lean-4.19/slr-615/ScalarFloor.lean) adds ten [checked scalar and finite-sum components](logs/slr615.log). The gauge/Marshall construction and compactness argument are analytical; the exact patch and interval results have integer rational replay. No uniform positive scalar lower bound has been formalized or proved.
+
+## TFT-SLR-DIM-002
+
+[Dimensional.lean](lean-4.19/slr-dim-002/Dimensional.lean) adds seven [checked scalar arithmetic declarations](logs/slr-dim-002.log). Graph spectral convergence and microscopic local counting are analytical, not kernel-formalized.

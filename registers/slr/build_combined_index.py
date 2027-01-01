@@ -26,7 +26,7 @@ def build():
         ident=r['Registry_ID']
         add(ident,'canonical position',ident,'',r['Equation_LaTeX'],r['Mathematical_Status'],
             r['Conditions_and_Notes'],r['Provenance'],
-            (('Paired.lean' if ident.startswith('TFT-SLR-613') else 'Microscopic.lean' if ident.startswith('TFT-SLR-612') else 'SLR.lean')+' related components: '+r['Lean_components_only']) if r['Lean_components_only'] else '')
+            (('Dimensional.lean' if ident.startswith('TFT-SLR-DIM-002') else 'ScalarFloor.lean' if ident.startswith('TFT-SLR-615') else 'LocalWitness.lean' if ident.startswith('TFT-SLR-614') else 'PairedResponse.lean' if ident[:11]=='TFT-SLR-613' and ident[-1:] in 'EFGH' else 'Paired.lean' if ident.startswith('TFT-SLR-613') else 'Microscopic.lean' if ident.startswith('TFT-SLR-612') else 'SLR.lean')+' related components: '+r['Lean_components_only']) if r['Lean_components_only'] else '')
     for r in local:
         ident=f"TFT-SLR-RECOVERED.{r['Local_series']}.E{int(r['Local_tag']):03d}"
         add(ident,'recovered local source','',''.join([r['Local_series'],'.',r['Local_tag']]),

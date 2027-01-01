@@ -59,3 +59,4 @@ formal/lean-4.19/slr/Paired.lean,41fbc0d2fb87f43b446f10e994897b32307543f3b55b5d9
 formal/lean-4.19/slr-613/PairedResponse.lean,0964beff98a9023a6b6320a950a1ee1836be39d400953cd66d3919347c0f5080,archived-check,formal/logs/slr613-exact.log
 formal/lean-4.19/slr-614/LocalWitness.lean,6ddad959ce0bd1d5b6ac48e7f29d33f1fe22593da242582a6452922abce831cc,archived-check,formal/logs/slr614.log
 formal/lean-4.19/slr-615/ScalarFloor.lean,c1ef5ba9e2c6580fe01a0aaabaab84826465aed580ee6a4d01ab4b1462842782,archived-check,formal/logs/slr615.log
+formal/lean-4.19/slr-dim-002/Dimensional.lean,dfb8ac3add6013d43628bdec5f02e0b9a9243ab8ca14b249bf42e47b52ed02e1,archived-check,formal/logs/slr-dim-002.log

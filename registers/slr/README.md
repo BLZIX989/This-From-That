@@ -49,7 +49,7 @@ To add recovered tags, use one line per identifier in recovered.txt with ID, tit
 
 ## Reconciled chat and proof companion
 
-The [combined source index](combined-source-index.csv) preserves every existing canonical position and recovered local display together with the [new chat equation and proof companion](../spectral-legendre/). It has 1,229 distinct record IDs including 644 canonical positions (335 populated, 309 unresolved), 241 recovered local source fragments and 344 additional records. Of these, 920 contain a formula or recovered source fragment. This is a navigation count, not a count of mathematically distinct laws. The 267 inherited IDs are represented once in the combined index; canonical historical assignments remain authoritative here. Neither local series is renumbered or matched to a canonical slot by position. Source fragments may duplicate formulas from the independent transcriptions.
+The [combined source index](combined-source-index.csv) preserves every existing canonical position and recovered local display together with the [new chat equation and proof companion](../spectral-legendre/). It has 1,235 distinct record IDs including 650 canonical positions (341 populated, 309 unresolved), 241 recovered local source fragments and 344 additional records. Of these, 926 contain a formula or recovered source fragment. This is a navigation count, not a count of mathematically distinct laws. The 267 inherited IDs are represented once in the combined index; canonical historical assignments remain authoritative here. Neither local series is renumbered or matched to a canonical slot by position. Source fragments may duplicate formulas from the independent transcriptions.
 
 The [24 additional checked declarations](../../formal/lean-4.19/slr-611/SpectralSurvival.lean) and [scope crosswalk](../spectral-legendre/proof-coverage.csv) complement, not replace, the 48 declarations in SLR.lean. The older comparison of staggered and scalar probes and the newer single-source survival criterion are distinct investigations. Their proofs and numerical evidence are complementary. The [direct-survival manuscript](../../manuscripts/spectral-universality/TFT_SLR_611_Spectral_Survival.pdf) records the newer criterion, including a positive-frequency resolvent equivalence, and its limits.
 
@@ -62,3 +62,6 @@ The [SLR-613E–H exact companion](../../reproducibility/slr-613-exact/) adds fo
 
 
 [SLR-615A–F](../../reproducibility/slr-615/) adds seven canonical records and ten checked scalar/finite-sum declarations. Exact scalar finite positivity and upper bound, rational local relaxation counterexamples and the conditional stability hierarchy do not establish the uniform scalar floor.
+
+
+[SLR-DIM-002A–E](../../reproducibility/slr-dim-002/) adds six parallel canonical records and seven Lean arithmetic components, supplementing the merged DIM-001 graph benchmark without changing it.
