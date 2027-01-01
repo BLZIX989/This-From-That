@@ -1,0 +1,3 @@
+N,rho,vector_degree,scalar_degree,vector_max_odd_m,scalar_max_odd_m,delta,weight_lower
+4,9,6,10,27,45,0.01137562551252723,0.00839347368545846
+4,64,5,8,23,37,0.005532967610411846,0.004082484781987907

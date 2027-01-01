@@ -1,0 +1,7 @@
+{
+  "dimension": 1024,
+  "gauge_actions": 16,
+  "exchange_polynomial_zero": true,
+  "electric_projector": true,
+  "commuting_bare_electric_probes": true
+}

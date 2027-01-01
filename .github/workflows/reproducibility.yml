@@ -47,6 +47,13 @@ jobs:
           OMP_NUM_THREADS: '1'
         run: python -m unittest -v
 
+      - name: Verify SLR-614 local witnesses
+        working-directory: reproducibility/slr-614
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python -m unittest -v
+
   lean:
     needs: integrity
     runs-on: ubuntu-latest

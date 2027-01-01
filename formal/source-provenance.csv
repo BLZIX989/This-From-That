@@ -71,3 +71,4 @@ formal/lean-4.19/slr-611/SpectralSurvival.lean,repository-root,formal/lean-4.19/
 formal/lean-4.19/slr/Microscopic.lean,repository-root,formal/lean-4.19/slr/Microscopic.lean,0db44bf6ba9707204eef6d5e57ee4414ef433fd8e88843a6330a082475f640dc
 formal/lean-4.19/slr/Paired.lean,repository-root,formal/lean-4.19/slr/Paired.lean,41fbc0d2fb87f43b446f10e994897b32307543f3b55b5d9499cd4ff8c3b930f3
 formal/lean-4.19/slr-613/PairedResponse.lean,repository-root,formal/lean-4.19/slr-613/PairedResponse.lean,0964beff98a9023a6b6320a950a1ee1836be39d400953cd66d3919347c0f5080
+formal/lean-4.19/slr-614/LocalWitness.lean,repository-root,formal/lean-4.19/slr-614/LocalWitness.lean,6ddad959ce0bd1d5b6ac48e7f29d33f1fe22593da242582a6452922abce831cc

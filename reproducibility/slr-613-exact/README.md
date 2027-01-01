@@ -43,3 +43,5 @@ The replay is the recommended verification. Without --replay, the program genera
 This independent companion preserves the merged [SLR-613 projected-resolvent investigation](../slr-613/) and its seven Lean declarations. The new canonical supplements 613E–H correspond to the integer ground enclosure, tree gap, ground-aware response interval and exact finite margins. The proof PDF uses local section labels 613A–E; they are not reassigned canonical IDs. The quadratic identity overlaps the existing 613A–C.
 
 The next calculation must bridge the finite certificates to a size-uniform estimate for the original pair. SLR-612's uniform vector tail alone is insufficient; the scalar normalized response needs a comparable uniform bound or a direct paired inequality.
+
+The [SLR-614 companion](../slr-614/) derives the uniform absolute local moment envelope and conditional polynomial completeness, and tests reduced-degree trials. The exact finite certificates above are unchanged.

@@ -199,3 +199,5 @@ The [SLR-611 investigation](spectral-legendre/slr-611.md) links the [canonical r
 The [combined SLR source index](../registers/slr/combined-source-index.csv) reconciles the numbered A01–611 slots, recovered local displays and independent chat equations. It preserves source provenance rather than claiming mathematical uniqueness.
 
 [SLR-613E–H](../reproducibility/slr-613-exact/) contains the exact paired-response companion proof, committed integer witnesses, rational interval CSVs and a twelve-declaration Lean component module.
+
+[SLR-614](../reproducibility/slr-614/) develops size-uniform local Krylov witnesses, ten Lean components and a numerical degree reduction without asserting the limiting paired margin.

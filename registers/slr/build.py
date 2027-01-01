@@ -97,12 +97,27 @@ for suffix, title, eq, status, note in [
     entries[k] = ["TFT-SLR-"+k,"Paired spectral response",title,eq,status,note,
                   "reproducibility/slr-613-exact/proofs.tex","new derivation"]
 
-ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"] + ["613"] + ["613"+x for x in "ABCDEFGH"]
+for suffix,title,eq,status,note,links in [
+    ("","Size-uniform local Krylov witnesses",r"L_v-16U_s>36/425","Open microscopic target","Fixed exchange units; not the electronic refinement.","paired_approximation paired_positive"),
+    ("A","Separate variational optimization",r"L=\int(2P-aP^2)d\nu,\quad U=t^{-1}\int(1-2yP+yaP^2)d\nu","Exact analytical identity","Normal-equation Gram optimization; Lean scalar/finite components.","lower_deficit upper_deficit pointwise_bracket finite_bracket lower_normal_equation upper_normal_equation"),
+    ("B","Unreduced local gauge Hamiltonian",r"h_x=X_x+\rho(1-P_x),\quad -16I\le X_x\le0","Exact local operator identity","Two-site integer gauge and projector algebra independently checked.",""),
+    ("C","Uniform odd-moment envelope",r"M_m\le16b^2(2\ell+m-1)(\ell+m)! (16+\rho)^{m-1}/\ell!","Proven analytical bound","Odd m, fixed exchange units; absolute rather than normalized ceiling.",""),
+    ("D","Uniform polynomial completeness",r"\sup_{\nu\in\mathcal C}|F-L(P_v)|,\ \sup_{\nu\in\mathcal C}|U(P_s)-F|<\epsilon","Conditional analytical theorem","Exponential moment envelope; scalar first-moment floor unresolved. No constructive degree.","paired_approximation paired_positive"),
+    ("E","Optimized mixed-degree trials",r"\delta_{4,9}^{(6,10)}\approx0.01137563,\quad\delta_{4,64}^{(5,8)}\approx0.00553297","Conditional numerical diagnostics","Reuses archived N=4 ground witnesses. Not rational intervals.",""),
+    ("F","Local ground-state certificate target",r"\langle T_v-L C_{v,1}\rangle\ge0,\quad\langle U C_{s,1}-T_s\rangle\ge0,\quad L-16U>36/425","Open sufficient criterion","Identical abstract measures defeat moment-only ceilings; actual microscopic contrast open.","constant_lower equal_energy_obstruction"),
+]:
+    k="614"+suffix
+    entries[k]=["TFT-SLR-"+k,"Paired spectral response",title,eq,status,note,
+                "reproducibility/slr-614/proofs.tex","new derivation"]
+    if links: LINKS[k]=links
+
+ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"] + ["613"] + ["613"+x for x in "ABCDEFGH"] + ["614"] + ["614"+x for x in "ABCDEF"]
 assert set(LINKS) <= entries.keys() <= set(ids)
 lean = (ROOT/"formal/lean-4.19/slr/SLR.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr/Microscopic.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr/Paired.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr-613/PairedResponse.lean").read_text()
+lean += "\n" + (ROOT/"formal/lean-4.19/slr-614/LocalWitness.lean").read_text()
 names = set(re.findall(r"^theorem (\w+)", lean, re.M))
 assert all(set(v.split()) <= names for v in LINKS.values())
 with (HERE/"registry.csv").open("w", newline="", encoding="utf8") as stream:

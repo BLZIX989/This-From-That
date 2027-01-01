@@ -33,3 +33,5 @@ Use Python 3.10+, NumPy and SciPy. From this directory run
 The solve uses projected conjugate gradients. The electronic spectral decomposition is a separate validation step. The solver reports the norm-based quadratic penalty in the width columns. These values can be smaller than floating-point rounding. All numerical bounds are conditional on ground identification, probe construction and arithmetic accuracy. The [seven Lean reports](../../formal/logs/slr613.log) cover real finite sums, scalar algebra and the conditional persistence implication. The operator locality argument and numerical inputs are outside Lean.
 
 The independent [SLR-613E–H rational companion](../slr-613-exact/) encloses both four-site paired margins including ground-state and solve errors. It preserves the conditional six-site archive and does not establish uniform separation.
+
+The next companion [SLR-614](../slr-614/) optimizes separate trials and derives size-uniform local moment ceilings; positive limiting contrast remains open.

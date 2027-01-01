@@ -111,3 +111,7 @@ The historical selection was 26 source versions; the current manifest selects 35
 ## TFT-SLR-613E–H exact companion
 
 [PairedResponse.lean](lean-4.19/slr-613/PairedResponse.lean) adds twelve freshly checked declarations; [axiom audit](logs/slr613-exact.log). These scalar and finite spectral components complement the seven merged SLR-613 declarations. The graph, rational witnesses and uniform microscopic proof are outside Lean.
+
+## TFT-SLR-614
+
+[LocalWitness.lean](lean-4.19/slr-614/LocalWitness.lean) adds ten [checked scalar and finite-spectral declarations](logs/slr614.log), with no custom axioms or admissions. Local operator counting and compactness/minimax are analytical in the [proof manuscript](../reproducibility/slr-614/proofs.pdf); no microscopic all-size contrast is asserted.
