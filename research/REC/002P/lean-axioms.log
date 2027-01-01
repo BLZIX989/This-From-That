@@ -1,0 +1,19 @@
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002p/SourceTransfer.lean:8:32: warning: unused variable `hx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002p/SourceTransfer.lean:39:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002p/SourceTransfer.lean:50:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002p/SourceTransfer.lean:62:5: warning: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'TFT.REC.SourceTransfer.compressed_commutator' depends on axioms: [propext, Quot.sound]
+'TFT.REC.SourceTransfer.filter_x_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SourceTransfer.filter_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SourceTransfer.filter_low_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SourceTransfer.filter_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SourceTransfer.contact_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SourceTransfer.window_mean_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SourceTransfer.concentration_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SourceTransfer.residue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SourceTransfer.finite_time_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.SourceTransfer.equal_moment_toy' depends on axioms: [propext, Classical.choice, Quot.sound]

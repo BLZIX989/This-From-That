@@ -1,0 +1,67 @@
+name: REC-002P scoped certificate
+on:
+  push:
+    paths:
+      - 'formal/lean-4.19/rec-002p/**'
+      - 'reproducibility/rec-002p/**'
+      - 'research/REC/002P/**'
+      - 'registers/rec/002p-equation-register.csv'
+      - 'manuscripts/refinement/TFT_REC_002P_Collective_Source_Transfer.tex'
+      - '.github/workflows/rec-002p.yml'
+  pull_request:
+    paths:
+      - 'formal/lean-4.19/rec-002p/**'
+      - 'reproducibility/rec-002p/**'
+      - 'research/REC/002P/**'
+      - 'registers/rec/002p-equation-register.csv'
+      - 'manuscripts/refinement/TFT_REC_002P_Collective_Source_Transfer.tex'
+      - '.github/workflows/rec-002p.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact source filter and spectral algebra replay
+        run: |
+          set -euo pipefail
+          python reproducibility/rec-002p/replay.py | cmp - reproducibility/rec-002p/results.json
+          sha256sum -c research/REC/002P/SHA256SUMS
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compile and audit scoped Lean certificate
+        working-directory: formal/lean-4.19
+        run: |
+          set -euo pipefail
+          lake env lean --version
+          lake env lean rec-002p/SourceTransfer.lean | tee rec-002p-lean.log
+          python - rec-002p-lean.log <<'PY'
+          import pathlib,sys,re
+          sys.path.insert(0,'../../scripts')
+          from check_repository import reports,expected_reports
+          source=pathlib.Path('rec-002p/SourceTransfer.lean').read_text()
+          log=pathlib.Path(sys.argv[1]).read_text()
+          assert not re.search(r'\bsorryAx\b|declaration uses .?sorry|\badmitted\b',log)
+          actual=reports(log)
+          expected=expected_reports(source)
+          assert len(actual)==len(expected)==11
+          assert all(a=='TFT.REC.SourceTransfer.'+e for a,e in zip(actual,expected))
+          print('Verified 11 scoped declarations and allowed axiom reports.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rec-002p-lean
+          path: formal/lean-4.19/rec-002p-lean.log

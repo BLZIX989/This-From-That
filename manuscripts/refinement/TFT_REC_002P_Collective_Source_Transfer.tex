@@ -1,0 +1,176 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002P: Low-Energy Collective Source Transfer and Dynamical Exponent Selection}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\section{Scope and exact smooth-source budget}
+Continue from actual REC--002O merge \texttt{e298f9d409f7001312b400204b5c6b37632244b3} into the REC--002N branch; scoped CI 53158061935 passed. Retain FM.18 and the physical half-filled normalized ground trace $\rho_m$ with the entire ground projector removed for positive-energy measures. Use the common clock notation of REC.002O.01, $H=\widetilde H_m$ and $K=H-E_0$, $A=\tau_m|a_m|$, $u=\tau_m U_m$, $b=\tau_m\kappa_m$, $\epsilon=\epsilon_m$. Variable ratios and the clock remain diagnostic. Take a finite family of real Lipschitz density sources $O_f=N^{-1/2}\sum_x f_x(n_x-24)$ as in REC.002G.15, with $|f_x-f_y|\le L_f^*\epsilon$ on links. Assume a bounded scalar coefficient $\sup_m A_m\epsilon_m^2\le D_0<\infty$ when making uniform collective estimates. Let $\mu_{fg,m}(W)=\operatorname{Tr}(\rho_m O_f P_K(W)O_g)$ on $W\subset(0,\infty)$, $\sigma_{fg,m}(dE)=E\mu_{fg,m}(dE)$. By REC.002O.17 and positivity of the matrix-valued measure,
+\begin{equation}
+\boxed{\sigma_{ff,m}((0,\infty))\le C_f:=48D_0(L_f^*)^2,qquad
+\int E\,d|\mu_{fg,m}|\le\sqrt{C_fC_g}.}
+\tag{REC.002P.01}
+\end{equation}
+These are actual interacting ground-trace bounds, not a positive lower bound on a collective first moment. $C_f$ is a budget, not a speed or a physical source normalization.
+
+\section{Exact Hamiltonian-derived energy filter}
+At fixed positive clock-energy cutoff $\Lambda$, define the even exponential time average
+\begin{equation}
+\boxed{\mathcal L_{\Lambda}(O)=\frac{\Lambda}{2\hbar}
+\int_{-\infty}^{\infty} e^{-\Lambda|t|/\hbar}
+e^{it H/\hbar}Oe^{-itH/\hbar}\,dt.}
+\tag{REC.002P.02}
+\end{equation}
+This finite-dimensional Bochner integral exists in norm. It is a unital completely positive convex average of unitary conjugations, preserves Hermiticity and the physical number/gauge constraints for admissible sources, and commutes with the derivation $i[H,\cdot]/\hbar$. It is not an idempotent projection nor a derived choice of $\Lambda$. Its matrix elements are calculated exactly by integrating the exponential kernel: a transition at energy difference $E_i-E_j$ is multiplied by $g_\Lambda(E_i-E_j)=\Lambda^2/(\Lambda^2+(E_i-E_j)^2)$. Thus, writing $j_f=i[H,O_f]/\hbar$,
+\begin{equation}
+\boxed{\mathcal L_\Lambda(j_f)=\frac{i}{\hbar}[H,\mathcal L_\Lambda(O_f)],
+\quad d\mu_{\mathcal L(O_f)\mathcal L(O_g)}=g_\Lambda(E)^2d\mu_{fg},
+\quad d\nu_{\mathcal L(j_f)}=\hbar^{-2}E^2g_\Lambda(E)^2d\mu_{ff}.}
+\tag{REC.002P.03}
+\end{equation}
+The same averaging of every local density and edge number current preserves the exact microscopic continuity identity; the conserved total number is unchanged. The filter therefore supplies a controlled energy-dependent diagnostic transfer from the same Hamiltonian, unlike the scalar amplitude rescalings ruled out in REC--002O.
+
+Using $E g_\Lambda(E)^2\le \Lambda/2$ (since $x/(1+x^2)\le1/2$ for $x\ge0$), $E g_\Lambda^2\le E$, and $E g_\Lambda^2\le\Lambda^4/E^3$ for $E>0$, (01) gives
+\begin{equation}
+\boxed{\begin{aligned}
+\nu_{\mathcal L(j_f)}((0,\infty))&\le C_f\Lambda/(2\hbar^2),\\
+\nu_{\mathcal L(j_f)}((0,\delta))&\le C_f\delta/\hbar^2,\\
+\nu_{\mathcal L(j_f)}((R,\infty))&\le C_f\Lambda^4/(\hbar^2 R^3).
+\end{aligned}}
+\tag{REC.002P.04}
+\end{equation}
+All constants are independent of refinement at fixed $\Lambda$. For the local averaged number-current divergence the uniform density mass budget $576$ of REC.002O.04 yields even without (01)
+\begin{equation}
+\boxed{\bar\nu_{\mathcal L(\widetilde j)}((0,\infty))\le
+144\Lambda^2/\hbar^2,\quad
+\bar\nu_{\mathcal L(\widetilde j)}((0,\delta))\le576\delta^2/\hbar^2,\quad
+\bar\nu_{\mathcal L(\widetilde j)}((R,\infty))\le576\Lambda^4/(\hbar^2R^2).}
+\tag{REC.002P.05}
+\end{equation}
+Here $x^2/(1+x^2)^2\le1/4$ follows by $(1-x^2)^2\ge0$. The filtered measures are uniformly bounded and tight at both energy endpoints. No strictly positive mass has been deduced; when $u/A\to\infty$, REC.002O.12 in fact makes the local filtered weight vanish.
+
+\section{Exact spectral compression and its contact defects}
+For comparison let $P=P_K([0,\Lambda])$ contain the entire ground space, $Q=1-P$. Compression to $\operatorname{ran} P$ uses $H_P=PHP$ and $O_P=POP$ as operators on that subspace. Since $P$ commutes with $H$,
+\begin{equation}
+\boxed{\frac{i}{\hbar}[H_P,O_P]=P\frac{i}{\hbar}[H,O]P,\qquad
+[POP,PVP]=P[O,V]P-POQVP+PVQOP.}
+\tag{REC.002P.06}
+\end{equation}
+The exact positive-energy preparation measures of compressed sources are the restrictions to $(0,\Lambda]$. Thus all projected continuity identities hold on the compressed subspace, but equal-time commutation need not be inherited. For the commuting density pair $O_f,O_g$, the original ground-trace commutator is zero and
+\begin{equation}
+\boxed{|\operatorname{Tr}(\rho[PO_fP,PO_gP])|\le
+2\sqrt{C_fC_g}/\Lambda.}
+\tag{REC.002P.07}
+\end{equation}
+This follows from Cauchy--Schwarz of the high-energy preparation vectors and (01); it is not an operator-norm algebra bound. The time-subtracted retarded response $\chi_{fg}(t)-\chi_{fg}(0)$ has kernel
+$2\hbar^{-1}\operatorname{Im}(e^{-iEt/\hbar}-1)$ against the cross measure (the subtraction also cancels the ground block for pure ground states). Consequently
+\begin{equation}
+\boxed{\sup_{t\ge0}|(\chi_{fg}(t)-\chi_{fg}(0))-
+(\chi^P_{fg}(t)-\chi^P_{fg}(0))|
+\le4\sqrt{C_fC_g}/(\hbar\Lambda).}
+\tag{REC.002P.08}
+\end{equation}
+Both estimate the ground-level response, not preservation of a complete physical operator algebra.
+
+The first-moment equal-time sum rule is more demanding. For self-adjoint $O$ and the true ground trace, the full minus compressed nested commutator is exactly
+\begin{equation}
+\boxed{\tfrac12\operatorname{Tr}\rho[O,[H,O]]
+-\tfrac12\operatorname{Tr}\rho[O_P,[H_P,O_P]]
+=\int_{(\Lambda,\infty)} E\,d\nu_O(E).}
+\tag{REC.002P.09}
+\end{equation}
+On candidate clock scales of REC--002O with $u/A\le L$, $b/A\le1$, the unscaled local density per-cell version obeys
+\begin{equation}
+\boxed{\overline{M_1-M_1^P}\ge c_L A_m-576\Lambda,}
+\tag{REC.002P.10}
+\end{equation}
+where $c_L$ is REC.002O.13. In particular this discarded first-moment contact diverges if $A_m\to\infty$ at fixed $\Lambda$. Compression that simply deletes the UV spectrum cannot reproduce this unrenormalized sum rule. A derived effective source functional may contain compensating contact or mixing terms; no such physical matching is asserted by compression alone.
+
+\section{Subsequential collective response and classification of endpoints}
+For any finite set of $f$ the matrix measure $\sigma_m$ is positive semidefinite and has uniformly bounded trace by (01). On the compactification $[0,\infty]$ (e.g. coordinate $E/(1+E)$), compactness of finite measures and polarization yield a common subsequence converging weakly as matrix measures to $\sigma$; positivity is preserved. This is a response compactness result for the original ground-trace family under the stated candidate scaling, not spatial or pole convergence. The subtracted time kernel
+\begin{equation}
+k_t(E)=\frac{e^{-iEt/\hbar}-1}{E},\qquad
+k_t(0)=-it/\hbar,\quad k_t(\infty)=0
+\tag{REC.002P.11}
+\end{equation}
+is continuous on this compactification. It yields the limit
+\begin{equation}
+\boxed{\chi_{fg,m}(t)-\chi_{fg,m}(0)\longrightarrow
+\frac{2}{\hbar}\operatorname{Im}\int_{[0,\infty]} k_t(E)d\sigma_{fg}(E)}
+\tag{REC.002P.12}
+\end{equation}
+uniformly on bounded time intervals: pointwise convergence and uniform Lipschitz constant $2\sqrt{C_fC_g}/\hbar^2$ from the first moment suffice. For the filtered diagonal derivative and any bounded continuous $\varphi$ on positive energies, $\varphi(E) E g_\Lambda(E)^2$ vanishes at both endpoints and extends continuously by zero. Hence
+\begin{equation}
+\boxed{\nu_{\mathcal L(j_f),m}\rightharpoonup
+\hbar^{-2} E g_\Lambda(E)^2\sigma_{ff}|_{(0,\infty)},\qquad
+\lim_m\nu_{\mathcal L(j_f),m}((0,\infty))>0
+\iff\sigma_{ff}((0,\infty))>0.}
+\tag{REC.002P.13}
+\end{equation}
+The equivalence holds along the selected subsequence; $g_\Lambda>0$ at every finite energy. A nonzero interior measure entails some fixed finite window bounded away from zero carrying positive limiting weight, and the filtered current retains it. No such interior mass is yet proved for an actual smooth ground-state source.
+
+For each diagonal, let $S_0=\sigma_{ff}(\{0\})$, $S_\infty=\sigma_{ff}(\{\infty\})$. Formula (12) separates three possibilities: zero-energy weighted mass gives a linear-in-time term, interior weighted mass gives a genuine finite-frequency response, and escaping weighted mass is invisible to the finite-time kernel. More precisely for the limiting subtracted response $\chi_f(t)$,
+\begin{equation}
+\boxed{\begin{aligned}
+\chi_f(t)&=-2t S_0/\hbar^2-\frac2\hbar\int_{(0,\infty)}\frac{\sin(Et/\hbar)}E d\sigma_{ff},\\
+\chi_f'(0)&=-2(S_0+\sigma_{ff}((0,\infty)))/\hbar^2,\\
+\lim_m\chi_{ff,m}'(0)-\chi_f'(0)&=-2 S_\infty/\hbar^2 .
+\end{aligned}}
+\tag{REC.002P.14}
+\end{equation}
+Use dominated convergence since $|\sin x|\le |x|$ and the measure is finite. The last identity uses convergence of total mass on the compactification; differentiating a subsequential limit and taking the limit of derivatives need not commute. For $t>0$, $1-\sin(Et/\hbar)/(Et/\hbar)>0$ for each positive $E$, so
+\begin{equation}
+\boxed{\chi_f(t)-t\chi_f'(0)=\frac{2t}{\hbar^2}\int_{(0,\infty)}
+\left(1-\frac{\sin(Et/\hbar)}{Et/\hbar}\right)d\sigma_{ff}>0
+\iff\sigma_{ff}((0,\infty))>0.}
+\tag{REC.002P.15}
+\end{equation}
+This is an exact test on the \emph{limiting} response, not the finite-size slope (which includes escaping contact). Abstract positive measures $\nu_m=(1/e_m)\delta_{e_m}$ with $e_m\to0$, $e_m=1$, or $e_m\to\infty$ have identical first moment one, but give respectively the linear, interior, or invisible contributions; the first example can have divergent preparation variance, which (01) alone does not exclude for smooth counting-normalized density. These are illustrative measures, not TFT vacuum spectra. A nonzero first moment alone does not prove interior weight.
+
+\section{Locality of time filters}
+For bounded local even physical operators $O,V$ on uniformly bounded neighborhoods with geometric support separation $r>0$, the REC.002N.12 envelope at the common clock is $C_s\|O\|\|V\|\exp[-\mu r/(C_g\epsilon)+v_\mu A|t|/\hbar]$, with $v_\mu=672e^\mu$ and a shape/convention constant $C_g$ (absorbing a bounded endpoint offset). Split (02) at $t_*=\mu r\hbar/(2C_g\epsilon v_\mu A)$, and outside use $2\|O\|\|V\|$. The two-sided exponential kernel has exact mass $e^{-\Lambda t_*/\hbar}$ outside that interval. Therefore
+\begin{equation}
+\boxed{\|[\mathcal L_\Lambda(O),V]\|\le\|O\|\|V\|
+\left(C_s e^{-\mu r/(2C_g\epsilon)}
++2e^{-\mu r\Lambda/(2C_g v_\mu A\epsilon)}\right).}
+\tag{REC.002P.16}
+\end{equation}
+At fixed couplings and clock the bound certifies decaying commutators at fixed separation as $\epsilon\to0$. Under candidate scalar propagation scaling $A\epsilon^2\to D_0>0$, the second term of this particular envelope no longer tends to zero for fixed $\Lambda$; the uniform locality of the filtered source in that family is not established. Increasing $\Lambda$ can improve this bound but removes the uniform finite-current envelope (04) unless additional estimates are derived. This is a limitation of the bound, not a theorem of nonlocality. The sharp compression (06) is global; (07) cannot replace physical locality or joint gauge/metric constraint identities.
+
+\section{A finite-window exponent and residue test}
+For each proposed common physical covector $\xi$, choose an independently specified source and positive energy window $W=[\delta,R]$. For its energy-weighted diagonal measure $\sigma_{\xi,m}$ let $s_0=\int_W d\sigma$, $s_1=\int_W E\,d\sigma$, $s_2=\int_W E^2 d\sigma$. If $s_0>0$ define
+\begin{equation}
+\boxed{\bar E_m=s_1/s_0,\quad V_m=s_2/s_0-\bar E_m^2\ge0,\quad
+\sigma_{\xi,m}(W\setminus[\bar E_m-r,\bar E_m+r])\le s_0 V_m/r^2.}
+\tag{REC.002P.17}
+\end{equation}
+If $s_0\to s_*>0$, $\bar E_m\to E_*>0$ and $V_m\to0$, the restricted weighted measure converges to $s_*\delta_{E_*}$, and its unweighted spectrum to $(s_*/E_*)\delta_{E_*}$. This follows from the displayed concentration inequality and compactness on $W$. The two-covector mean ratio becomes a pole-ratio test only under such concentration (or another independently proved pole extraction). A ratio of two for means alone is insufficient: weighted measures $(\delta_1+\delta_3)/2$ and $(\delta_2+\delta_6)/2$ have means two and four but nonzero variances one and four. No actual many-body centroid, pole or ratio has been computed.
+
+If there exists a common bulk covector dictionary with smooth phase samples satisfying $L_{f_\xi}^*\le C_g'|\xi|$ for arbitrarily small $|\xi|$, then (01) gives $s_0\le48 D_0(C_g')^2|\xi|^2$ for each such source. Real sine/cosine components may be used. A gapless pole $E_*(\xi)\ge v|\xi|$ in this dictionary necessarily has unweighted residue $w_*(\xi)=s_*(\xi)/E_*(\xi)$ obeying
+\begin{equation}
+\boxed{w_*(\xi)\le\frac{48D_0(C_g')^2}{v}|\xi|.}
+\tag{REC.002P.18}
+\end{equation}
+In contrast, a normalized free massless field coordinate with finite positive kinetic coefficient $I$ has oscillator spectral residue $\hbar/(2I\omega)$ and hence $Ew=\hbar^2/(2I)$; this does not vanish at small covector. The counting-normalized smooth density cannot directly be that canonical field coordinate with nonsingular constant dictionary. A derivative form factor or a different physical source is required. This is a conditional bulk source test, not a claim that the finite curved graph has translation symmetry or continuously variable eigenmomenta. It neither excludes a derivative density response of an actual massless collective mode nor identifies a photon or graviton. REC.002O.14 rejects the scalar comparator separately.
+
+\section{Parallel actual mixed energy-current infrared obligation}
+Return now to the fixed original couplings of REC--002L/M/N, with $J_p$ the mixed-path energy current, $B_p$ its companion, $F>0$, $U_B=1920$, per-cell $Q_m=\int E d\mu_{J,m}$, and signed cross response
+$C_m(t)=-\operatorname{sgn}(a)\operatorname{Im}N_m^{-1}\sum_p\operatorname{Tr}(\rho_m J_p(t)B_p)$
+with microscopic time and the original H. The normalized ground trace removes the ground-block imaginary part, and $C_m(0)\ge F$ exactly. Spectral Cauchy--Schwarz and $|e^{-ix}-1|^2\le2|x|$ give
+\begin{equation}
+\boxed{|C_m(t)-C_m(0)|^2\le 2|t|U_B Q_m/\hbar.}
+\tag{REC.002P.19}
+\end{equation}
+Indeed the difference is bounded by the integral against the cross measure and then by $\sqrt{U_B\int |e^{-iEt/\hbar}-1|^2d\mu_J}$. If some fixed finite $T>0$ has $|C_m(T)|\le F/2$ eventually, (19) gives
+\begin{equation}
+\boxed{Q_m\ge\hbar F^2/(8TU_B)>0.}
+\tag{REC.002P.20}
+\end{equation}
+For the average $T^{-1}\int_0^T C_m(t)dt$, the analogous condition gives $Q_m\ge9\hbar F^2/(32TU_B)$ by integrating the square-root bound. Conversely a collapsing $Q_m$ forces the signed mixed-path cross response to stay near its nonzero initial value on every fixed finite time interval. This is an alternate finite-time decorrelation proof target for the true vacuum, not a demonstration of decorrelation or a substitute assumption for the unknown REC--002N upper bound. It does not mix the number-density transfer with the energy-current sector.
+
+\section{Conclusion}
+The original dynamics provide a continuity-preserving energy-dependent diagnostic filter and controlled ground-response spectral compression. The smooth collective family has subsequential subtracted retarded limits and tight filtered derivative measures; nonzero finite-energy survival is exactly their interior weighted mass, still unknown in the actual ground state. Equal-time contact loss and the filter locality limitation are essential missing physical-projection gates. Dynamical exponent selection requires pole concentration and residue, not centroids alone. No physical clock, local continuum field, actual SM/GR dispersion or common causal tensor is derived. All operator, measure and convergence proofs are analytical; the Lean module verifies scoped identities and inequalities and the rational replay verifies illustrative spectra, hopping/graph source budgets and finite algebra, not the interacting vacuum.
+\end{document}

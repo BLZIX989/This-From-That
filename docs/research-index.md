@@ -237,3 +237,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002N: ground-state infrared source control and energetic coercivity](../research/REC/002N/README.md) — exact source-frame spectrum, conditional joint infrared criterion, collective local-source transport obstruction and SM/GR matching audit; scoped local Lean verification.
 
 - [TFT–REC–002O: physical clock, geometric scale and causal reconstruction](../research/REC/002O/README.md) — joint benchmark scale constraints, true ground-state UV escape, strong-Hubbard charge and smooth-response bounds, massless dispersion rejection and physical matching gates; scoped local Lean verification.
+
+- [TFT–REC–002P: low-energy collective source transfer and dynamical exponent selection](../research/REC/002P/README.md) — continuity-preserving energy filter, contact defects and weighted response compactness, pole/residue tests and finite-time mixed-current criterion; scoped local Lean verification.

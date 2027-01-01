@@ -1,0 +1,12 @@
+declaration,scope,axioms,status
+TFT.REC.SourceTransfer.compressed_commutator,scoped noncommutative or scalar algebraic inequality or identity,"propext, Quot.sound",local-kernel-verified
+TFT.REC.SourceTransfer.filter_x_bound,scoped noncommutative or scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SourceTransfer.filter_local_bound,scoped noncommutative or scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SourceTransfer.filter_low_bound,scoped noncommutative or scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SourceTransfer.filter_tail_bound,scoped noncommutative or scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SourceTransfer.contact_lower,scoped noncommutative or scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SourceTransfer.window_mean_variance,scoped noncommutative or scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SourceTransfer.concentration_algebra,scoped noncommutative or scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SourceTransfer.residue_bound,scoped noncommutative or scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SourceTransfer.finite_time_test,scoped noncommutative or scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SourceTransfer.equal_moment_toy,scoped noncommutative or scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
