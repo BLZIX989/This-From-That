@@ -4,10 +4,10 @@ MID.001B.02,q_xy=bar q_yx; |q_yx|=1; Re q_yx=-d_xy/2,MID.001B.01,unit centers,an
 MID.001B.03,d_0i d_ij d_j0 Q=2[(b0-1)a_vec+(1-a0)b_vec],MID.001B.01–02,root center left-normalized to 1,analytic; exact replay
 MID.001B.04,Re Q=0; Q²=-1; ||I-Q||=sqrt2; ||I-Ad Q||=2,MID.001B.03,every triangle of distinct centers,analytic; exact replay
 MID.001B.05,||U_gamma-I||<=exp(C length(gamma))-1→0,REC.002E.14; MID.001B.04,comparison to bounded smooth spin connection,analytic obstruction
-MID.001B.06,H=rho((ij))⊗Q; H²=-I; (I-H)* (I-H)=2I,REC.002E.05; MID.001B.04,honest flag; half-integer spin,analytic; scalar Lean pending
+MID.001B.06,H=rho((ij))⊗Q; H²=-I; (I-H)* (I-H)=2I,REC.002E.05; MID.001B.04,honest flag; half-integer spin,analytic; scoped scalar Lean archived
 MID.001B.07,2||f_v||²<=3 E_triangle,MID.001B.06,three-edge telescoping,analytic
 MID.001B.08,E_triangle>=(2-sqrt3)Σ||f||²,MID.001B.06,unitary triangle shift C^6=-I,analytic
-MID.001B.09,L_CAL>=(3/2)(2-sqrt3)I> I/3; L_CAL<=8I,MID.001B.07–08; REC.002E,closed terminal family; distinct centers,analytic; scalar Lean pending
+MID.001B.09,L_CAL>=(3/2)(2-sqrt3)I> I/3; L_CAL<=8I,MID.001B.07–08; REC.002E,closed terminal family; distinct centers,analytic; scoped scalar Lean archived
 MID.001B.10,P_{A_m L_CAL}(W)=0 eventually,MID.001B.09; REC.002F; REC.002S,absolute reference not shifted ground; diverging A_m,analytic
 MID.001B.11,t_i=Im p_i/(1-Re p_i); Q_0ij=(t_j-t_i)/|t_j-t_i|,MID.001B.03,stereographic pole at root,analytic; exact replay
 MID.001B.12,|t_i-t_j|=2d_ij/(d_0i d_0j),MID.001B.11,distinct centers,analytic; exact replay
