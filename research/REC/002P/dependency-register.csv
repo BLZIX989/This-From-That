@@ -1,0 +1,10 @@
+order,obligation,depends_on,status,evidence
+1,reconcile actual REC-O merged branch,FM.18; REC-O,unchanged; prior scoped CI success,source-map.csv
+2,exact continuity-preserving time filter and uniform tightness,REC.002J.02; REC.002O.17,analytic; no positive mass proved,REC.002P.01-05
+3,sharp compression and equal-time contact reconstruction,REC.002G.16; REC.002I.04-05; REC.002O.13,analytic contact/tail identities; no physical projection,REC.002P.06-10
+4,subsequential time response and endpoint classification,REC.002P.01; REC.002I.05,analytic measure argument; actual interior mass open,REC.002P.11-15
+5,time-filter locality,REC.002N.12; REC.002P.02,analytic upper envelope; no locality certificate at candidate scalar scale,REC.002P.16
+6,window concentration and small-covector residue,REC.002O.14; REC.002P.01,analytic conditional test; actual many-body pole open,REC.002P.17-18
+7,mixed path current finite-time decorrelation criterion,REC.002M.02-06; REC.002N,analytic alternative criterion; unknown in actual ground,REC.002P.19-20
+8,SM/GR independent physical reconstruction,GRSM.B01-B26; SLR-DIM-003,no gates promoted,physical-matching-gates.md
+9,actual interior mass and actual mixed-current bound,REC.002P.13; REC.002P.20; REC.002N.10,open,no physical identification
