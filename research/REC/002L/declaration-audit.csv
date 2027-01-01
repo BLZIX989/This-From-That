@@ -1,0 +1,10 @@
+declaration,scope,axioms,status
+TFT.REC.Coercivity.incidence_weights,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Coercivity.constant_reduction,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Coercivity.mass_lower,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Coercivity.positive_from_product,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Coercivity.inverse_bound,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Coercivity.conditional_moment,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Coercivity.basis_fraction,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Coercivity.soft_weight,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Coercivity.finite_window,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified

@@ -1,0 +1,130 @@
+{
+  "cases": {
+    "16-cell/m=1": {
+      "cells": 64,
+      "external_incidence_six": 32,
+      "internal_incidence_two": 96,
+      "mixed_paths": 192
+    },
+    "16-cell/m=2": {
+      "cells": 512,
+      "external_incidence_six": 256,
+      "internal_incidence_two": 768,
+      "mixed_paths": 1536
+    },
+    "16-cell/m=4": {
+      "cells": 4096,
+      "external_incidence_six": 2048,
+      "internal_incidence_two": 6144,
+      "mixed_paths": 12288
+    },
+    "5-cell/m=1": {
+      "cells": 20,
+      "external_incidence_six": 10,
+      "internal_incidence_two": 30,
+      "mixed_paths": 60
+    },
+    "5-cell/m=2": {
+      "cells": 160,
+      "external_incidence_six": 80,
+      "internal_incidence_two": 240,
+      "mixed_paths": 480
+    },
+    "5-cell/m=3": {
+      "cells": 540,
+      "external_incidence_six": 270,
+      "internal_incidence_two": 810,
+      "mixed_paths": 1620
+    },
+    "5-cell/m=4": {
+      "cells": 1280,
+      "external_incidence_six": 640,
+      "internal_incidence_two": 1920,
+      "mixed_paths": 3840
+    },
+    "5-cell/m=8": {
+      "cells": 10240,
+      "external_incidence_six": 5120,
+      "internal_incidence_two": 15360,
+      "mixed_paths": 30720
+    },
+    "600-cell/m=1": {
+      "cells": 2400,
+      "external_incidence_six": 1200,
+      "internal_incidence_two": 3600,
+      "mixed_paths": 7200
+    },
+    "600-cell/m=2": {
+      "cells": 19200,
+      "external_incidence_six": 9600,
+      "internal_incidence_two": 28800,
+      "mixed_paths": 57600
+    }
+  },
+  "examples": {
+    "degenerate_block_example": {
+      "excited_energy": 1,
+      "ground_energies": [
+        0,
+        0
+      ],
+      "ground_trace_commutator": 0,
+      "positive_energy_weight": 0,
+      "pure_ground_commutator_imag_parts": [
+        -2,
+        2
+      ]
+    },
+    "soft_two_level_examples": [
+      {
+        "commutator_modulus": "2",
+        "companion_inverse_moment": "1",
+        "epsilon": "1",
+        "first_moment": "1",
+        "positive_weight": "1"
+      },
+      {
+        "commutator_modulus": "2",
+        "companion_inverse_moment": "2",
+        "epsilon": "1/2",
+        "first_moment": "1/2",
+        "positive_weight": "1"
+      },
+      {
+        "commutator_modulus": "2",
+        "companion_inverse_moment": "4",
+        "epsilon": "1/4",
+        "first_moment": "1/4",
+        "positive_weight": "1"
+      },
+      {
+        "commutator_modulus": "2",
+        "companion_inverse_moment": "16",
+        "epsilon": "1/16",
+        "first_moment": "1/16",
+        "positive_weight": "1"
+      },
+      {
+        "commutator_modulus": "2",
+        "companion_inverse_moment": "64",
+        "epsilon": "1/64",
+        "first_moment": "1/64",
+        "positive_weight": "1"
+      },
+      {
+        "commutator_modulus": "2",
+        "companion_inverse_moment": "256",
+        "epsilon": "1/256",
+        "first_moment": "1/256",
+        "positive_weight": "1"
+      }
+    ]
+  },
+  "local": {
+    "one_body_commutator_checks": 1152,
+    "projectivity_pairs": 576,
+    "spin_scope": "identity for integer replay; arbitrary unitary analytic tree reduction",
+    "weighted_star_nonzero_eigenvalue_squared": "5/18"
+  },
+  "scope": "Exact geometric multiplicities, identity-spin permutation matrices, and finite rational illustrations; no numerical interacting ground spectrum computed."
+}
