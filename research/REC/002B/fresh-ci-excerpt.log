@@ -1,0 +1,11 @@
+2027-01-01T08:18:21.1280770Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T08:19:25.4748475Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T08:19:30.2072982Z 'TFT.REC.Transport.path_inverse' depends on axioms: [propext]
+2027-01-01T08:19:30.2073411Z 'TFT.REC.Transport.path_covariance' depends on axioms: [propext]
+2027-01-01T08:19:30.2073795Z 'TFT.REC.Transport.path_product_preserved' depends on axioms: [propext]
+2027-01-01T08:19:30.2074191Z 'TFT.REC.Transport.intersection_zero' depends on axioms: [propext]
+2027-01-01T08:19:30.2074563Z 'TFT.REC.Transport.intersection_one' depends on axioms: [propext]
+2027-01-01T08:19:30.2075522Z 'TFT.REC.Transport.intersection_two' depends on axioms: [propext]
+2027-01-01T08:19:30.2075894Z 'TFT.REC.Transport.intersection_three' depends on axioms: [propext]
+2027-01-01T08:19:30.2076366Z 'TFT.REC.Transport.chord_not_proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T08:19:30.4047121Z Verified 8 scoped declarations and allowed axiom reports.

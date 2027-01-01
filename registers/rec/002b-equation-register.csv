@@ -1,0 +1,7 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002B.01,F=faces(A) symmetric_difference faces(D),REC-002A; closed simplicial tetrahedral complex,two removed cells; fixed surroundings,exposed face identity,manuscript; exact overlap replay
+REC.002B.02,G'=tau_ad G,REC.002B.01; two-cell rigidity,unchanged endpoint adjacency; admissible switch; fixed other cells,iff frozen lift,manuscript; replay
+REC.002B.03,"(W'_ac,W'_cb,W'_bd)=(BA,B^-1,CB)",group multiplication; original ordered path,abstract group-valued links,"comparison, not microscopic lift",Lean path_inverse
+REC.002B.04,(CB)B^-1(BA)=CBA,REC.002B.03,group,endpoint path product,Lean path_product_preserved
+REC.002B.05,(g_c B g_b^-1)(g_b A g_a^-1)=g_c BA g_a^-1,REC.002B.03,group; vertex frame change,gauge covariance,Lean path_covariance
+REC.002B.06,p_i q_j-p_j q_i=0 for all i<j,archived quaternion law; projective SO(3),nonzero real quaternions,iff same projective rotation; diagnostic,manuscript; replay; Lean scalar witness

@@ -1,0 +1,211 @@
+{
+  "16-cell": {
+    "counts": {
+      "admissible": 288,
+      "no_frozen_lift": 288,
+      "path_chord_agree_edges": 0,
+      "path_chord_differ_edges": 576
+    },
+    "first_quaternion_mismatch": {
+      "new_ac_shared_vertices": 2,
+      "p_ac_path": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "q_ac_chord": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "q_ac_path": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "switch": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "tetrahedra": [
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          5,
+          7
+        ]
+      ]
+    },
+    "removed_tet_intersection_hist": {
+      "1": 192,
+      "3": 96
+    },
+    "vertices_dual": 16
+  },
+  "5-cell": {
+    "counts": {},
+    "first_quaternion_mismatch": null,
+    "removed_tet_intersection_hist": {},
+    "vertices_dual": 5
+  },
+  "600-cell": {
+    "counts": {
+      "admissible": 10800,
+      "no_frozen_lift": 10800,
+      "path_chord_agree_edges": 0,
+      "path_chord_differ_edges": 21600
+    },
+    "first_quaternion_mismatch": {
+      "new_ac_shared_vertices": 2,
+      "p_ac_path": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "q_ac_chord": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "q_ac_path": [
+        [
+          -1,
+          -2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "switch": [
+        4,
+        0,
+        1,
+        6
+      ],
+      "tetrahedra": [
+        [
+          0,
+          33,
+          40,
+          41
+        ],
+        [
+          0,
+          33,
+          34,
+          41
+        ],
+        [
+          0,
+          33,
+          34,
+          42
+        ],
+        [
+          0,
+          34,
+          37,
+          42
+        ]
+      ]
+    },
+    "removed_tet_intersection_hist": {
+      "1": 7200,
+      "2": 3600
+    },
+    "vertices_dual": 600
+  },
+  "local_rigidity": [
+    {
+      "boundary_faces": 8,
+      "candidate_tetrahedra": 2,
+      "intersection": 0
+    },
+    {
+      "boundary_faces": 8,
+      "candidate_tetrahedra": 2,
+      "intersection": 1
+    },
+    {
+      "boundary_faces": 8,
+      "candidate_tetrahedra": 2,
+      "intersection": 2
+    },
+    {
+      "boundary_faces": 6,
+      "candidate_tetrahedra": 2,
+      "intersection": 3
+    }
+  ],
+  "scope": "closed simplicial tetrahedral dual; all cells except a,d frozen; path/chord comparison in fixed original geometry is diagnostic only"
+}

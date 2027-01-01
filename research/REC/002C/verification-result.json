@@ -1,0 +1,18 @@
+{
+  "commit": "88933eed1fd0df0407636d9bf61cb54d345983fb",
+  "workflow_run_id": 53113181028,
+  "job_id": 164471464511,
+  "conclusion": "success",
+  "lean_version": "4.19.0",
+  "exact_replay": "passed",
+  "declarations": 9,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sorryAx": false,
+  "initial_failed_run": 53112993627,
+  "initial_failure": "reserved identifier universe; renamed edgeUniverse",
+  "scope": "canonical boundary, overlap, graph switches, removed edges, scalar flag conflict and antipodal linear relation; general PL and exhaustive computation are separate"
+}
