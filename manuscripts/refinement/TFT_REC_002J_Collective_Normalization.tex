@@ -1,0 +1,105 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002J: Collective Normalization and Emergent Physical Transport}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\section{Setting and exact spectral current identity}
+Work on the REC--002E closed four-regular dual graphs with $N_m$ sites, mesh $h_m\asymp m^{-1}$ and edge center distances bounded by $C_g h_m$. Retain FM.14--19 with $U,\kappa>0$ and $a\ne0$ fixed. The physical half-filled sector, any normalized ground eigenvector $\Omega_m$, ground energy $E_{0,m}$, full ground projector $P_{0,m}$ and $K_m=H_m-E_{0,m}$ are as in REC--002G. No ground-state uniqueness, clustering, translational invariance or additional interaction is assumed. For self-adjoint gauge-invariant $A$ define
+\begin{equation}
+F_A=(1-P_{0,m})A\Omega_m,\quad
+\nu_A(S)=\langle F_A,P_K(S)F_A\rangle,\quad
+\dot A=\frac{i}{\hbar}[H_m,A].
+\tag{REC.002J.01}
+\end{equation}
+All spectral measures below refer to positive energies. Since $[H,A]\Omega_m=K_m A\Omega_m$, the derivative kills the entire ground component. For any such $A,B$, with $\mu_{AB}(S)=\langle F_A,P_K(S)F_B\rangle$,
+\begin{equation}
+\boxed{\mu_{\dot A\dot B}(S)=\hbar^{-2}\int_S E^2\,d\mu_{AB}(E).}
+\tag{REC.002J.02}
+\end{equation}
+This is an exact spectral identity, not a transport coefficient.
+\section{Local particle-number current survival}
+Let $j_x=\dot n_x$ be the net local number inflow, equivalently the sum of incident oriented number currents. REC.002G.09--13 establishes $\bar M_1\ge c$, $\bar M_2\le M_2=9216a^2$, and $\bar\nu_n([d,R])\ge w$, with $M_0=576$, $c>0$, $d=c/(4M_0)$, $R=4M_2/c$, $w=c^2/(8M_2)$. Equation (REC.002J.02) yields the intensive lower and upper bounds
+\begin{equation}
+\boxed{\frac1{N_m}\sum_x\nu_{j_x}([d,R])\ge d^2 w/\hbar^2>0,\qquad
+\frac1{N_m}\sum_x\nu_{j_x}((0,\infty))\le M_2/\hbar^2.}
+\tag{REC.002J.03}
+\end{equation}
+Every local total measure is bounded by $M_2/\hbar^2$; at least fraction $d^2 w/(2M_2)$ of sites consequently has window weight at least $d^2 w/(2\hbar^2)$. The response is the number-current divergence, not a measured energy current, a flux across a macroscopic cut, or a propagating pole.
+REC.002H.08 also gives on its good neighboring edges $|\mu_{n_x n_y}|([d_H,R_H])\ge c^2/(512 M_2)$ with $d_H=c/(32M_0)$, $R_H=32M_2/c$. Multiplication by a positive density multiplies the total variation measure by the same density. Thus
+\begin{equation}
+|\mu_{j_xj_y}|([d_H,R_H])\ge d_H^2 c^2/(512\hbar^2 M_2).
+\tag{REC.002J.04}
+\end{equation}
+These are shared finite-energy spectral responses, not directed transport.
+\section{Canonical energy allocation and conserved first moment}
+Use precisely the symmetric local allocation from REC.002I.07, $e_x=d_x+q_x=H_{U,x}+\frac12\sum_{b\ni x}(H_{E,b}+aT_b)$. Write
+\begin{equation}
+D=12U+2\kappa,\quad A_0=96|a|,\quad B_0=D+A_0,\quad
+J_0=2A_0(2D+A_0)/\hbar.
+\tag{REC.002J.05}
+\end{equation}
+Then $\|e_x\|\le B_0$, $J_{xy}=(i/\hbar)[e_x,e_y]$ has $\|J_{xy}\|\le J_0$ and vanishes if $d_G(x,y)>2$. These are operator bounds on the full kinematic space before restriction. Local allocations are not unique; no physical energy normalization has been inferred.
+For a real Lipschitz sample $f_x$, $L_f=\operatorname{Lip}(f)$, test the same counting normalization used for matter density in REC.002G.15:
+\begin{equation}
+A_{f,m}=N_m^{-1/2}\sum_x f_xe_x,\qquad
+I_{f,m}=\dot A_{f,m}=N_m^{-1/2}\sum_{x<y}(f_y-f_x)J_{xy}.
+\tag{REC.002J.06}
+\end{equation}
+The latter is a gradient-smeared energy current, not the energy current across a macroscopic cut. Constant samples give no positive-energy spectral measure because $H_m\Omega_m=E_{0,m}\Omega_m$. The spatial matrix $C_{xy}=\operatorname{Re}\langle F_{e_x},K_m F_{e_y}\rangle$ is real symmetric positive semidefinite with zero row sums, since $\sum_x F_{e_x}=0$. Expanding the ground expectation of the double commutator (also for noncommuting $e_x,e_y$) gives
+\begin{equation}
+C_{xy}=\tfrac12\langle[e_x,[H_m,e_y]]\rangle,\qquad
+M_1(A_{f,m})=-\frac1{N_m}\sum_{x<y}C_{xy}(f_x-f_y)^2.
+\tag{REC.002J.07}
+\end{equation}
+Here $M_k(A)=\int E^k d\nu_A$. Only terms $e_z$ with $d_G(z,y)\le2$ enter $[H,e_y]$, and $z=y$ is zero. The support lies within the radius-three star ball of $y$; thus $C_{xy}=0$ if $d_G(x,y)>4$. At most 16 terms enter, each inner commutator norm is at most $\hbar J_0$; hence $|C_{xy}|\le16B_0\hbar J_0$. There are at most $4+12+36+108=160$ distinct other sites at distance at most four, or at most $80N_m$ unordered pairs. For these pairs $|f_x-f_y|\le4C_gL_fh_m$. Consequently
+\begin{equation}
+\boxed{0\le M_1(A_{f,m})\le C_1 h_m^2,qquad
+C_1=20480 B_0\hbar J_0 C_g^2 L_f^2.}
+\tag{REC.002J.08}
+\end{equation}
+For every fixed finite positive interval $[\delta,R]$, equation (REC.002J.02) already gives $\nu_{I_f}([\delta,R])\le R C_1h_m^2/\hbar^2$. This is a smooth energy-current window obstruction independent of clustering or an assumed continuum limit.
+\section{Total gradient-smeared energy-current obstruction}
+The distance-two pairs in (REC.002J.06) number at most $8N_m$; assign each pair to its first endpoint (anchor), with at most 16 pairs per anchor. Denote $b_r=1+4\sum_{k=0}^{r-1}3^k=2\cdot3^r-1$, the degree-four graph ball bound. A pair current is supported within radius three of its anchor. Therefore $[H,J_{uv}]$ is a sum over at most $b_4$ local energies and is supported within radius five of its anchor. For any two such currents $J_p,J_q$, the double commutator $[J_p,[H,J_q]]$ vanishes if the anchors are at distance greater than eight, and its norm is at most $4 b_4 B_0 J_0^2$. This statement uses full kinematic even supports and holds after restriction to the physical space. For the coefficients $g_p=f_y-f_x$, $|g_p|\le2C_gL_fh_m$. There are at most $8N_m\cdot16 b_8$ ordered pairs of potentially nonzero double commutators. Expanding the first moment of $I_f$ thus gives
+\begin{equation}
+\boxed{M_1(I_{f,m})=\hbar^{-2}M_3(A_{f,m})\le C_3 h_m^2,\quad
+C_3=1024 b_4 b_8 B_0 J_0^2 C_g^2 L_f^2.}
+\tag{REC.002J.09}
+\end{equation}
+The spectral Cauchy--Schwarz inequality $M_2(A)^2\le M_1(A)M_3(A)$ now implies
+\begin{equation}
+\boxed{\nu_{I_{f,m}}((0,\infty))\le
+\frac{\sqrt{C_1 C_3}}{\hbar}h_m^2.}
+\tag{REC.002J.10}
+\end{equation}
+Thus all positive-energy weight of this counting-normalized gradient-smeared energy current, not only its finite-energy-window weight, vanishes at fixed couplings. In contrast, the local number-current divergence retains intensive positive weight. These are distinct observables, not identified fundamental interactions. This theorem neither excludes individually responsive microscopic energy currents nor controls a differently normalized current or a non-gradient divergence-free current.
+\section{Preparation normalization and the necessary missing estimate}
+Put $\sigma_{f,m}^2=\|F_{A_f}\|^2=\nu_{A_f}((0,\infty))$. If this is nonzero, a preparation-normalized state has measure $\widehat\nu=\nu_{A_f}/\sigma_{f,m}^2$. Markov's inequality and (REC.002J.08) give
+\begin{equation}
+\boxed{\widehat\nu_{A_f}([\eta,\infty))\le
+\frac{C_1 h_m^2}{\eta\sigma_{f,m}^2}\quad(\eta>0).}
+\tag{REC.002J.11}
+\end{equation}
+In particular, if $\sigma_{f,m}^2/h_m^2\to\infty$, every such normalized finite-positive-energy tail vanishes. If a fixed positive-energy tail persists with lower bound $p>0$ along a subsequence, then necessarily $\sigma_{f,m}^2\le C_1h_m^2/(\eta p)$ there. No sufficient lower estimate or asymptotic variance law is derived. The same reasoning applies to the density bound of REC.002G.17.
+For the energy-current probe itself, scaling by a positive scalar $z_m$ multiplies unnormalized weight by $z_m^2$. Therefore
+\begin{equation}
+\boxed{z_m h_m\to0\quad\Longrightarrow\quad
+\nu_{z_m I_{f,m}}((0,\infty))\to0.}
+\tag{REC.002J.12}
+\end{equation}
+If the scaled current has strictly positive limiting weight, $z_m$ must be at least inverse-mesh order along the relevant subsequence. This is necessary, not sufficient. The identity $\nu_{zA}/\|F_{zA}\|^2=\nu_A/\|F_A\|^2$ shows why post hoc unit normalization cannot determine physical source strength. No $z_m$ is assigned physical status.
+\section{Uniform time response}
+Since $P_0 I_f\Omega=0$, stationarity and Cauchy--Schwarz give a bound for any $t\ge0$ (including resolution-dependent times) on the unscaled retarded current response:
+\begin{equation}
+\boxed{\left| -\frac{i}{\hbar}\langle[I_f(t),I_g]\rangle\right|
+\le \frac{2}{\hbar}\sqrt{\nu_{I_f}((0,\infty))\nu_{I_g}((0,\infty))}
+\le \frac{2\sqrt{K_fK_g}}{\hbar}h_m^2,}
+\tag{REC.002J.13}
+\end{equation}
+where $K_f=\sqrt{C_{1,f}C_{3,f}}/\hbar$ and $K_g$ is defined similarly. This statement concerns microscopic time evolution and unscaled current amplitudes; a simultaneous rescaling of current/source or physical response is not covered.
+\section{A controlled obstruction, not physical transport}
+The positive local number-current result, exact energy first-moment identity, total smooth energy-current collapse and variance-dependent normalization criterion are new consequences of the unchanged action. The energy-current lower bound in the actual half-filled ground state, its variance scaling, full transport response beyond gradient-smeared currents, physically derived source normalization, nonzero propagating pole and common causal tensor remain open. Computational replay checks graph support budgets and exact rational scalar spectral inequalities, not a numerical many-body ground state. Lean verifies scoped arithmetic and finite-sum inequalities, not the full operator theorems.
+\end{document}

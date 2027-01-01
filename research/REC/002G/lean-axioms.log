@@ -1,0 +1,13 @@
+formal/lean-4.19/rec-002g/Intensive.lean:60:5: warning: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'TFT.REC.Intensive.occupation_double_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Intensive.fourier_pair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Intensive.ritz_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Intensive.ritz_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Intensive.matching_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Intensive.star_norm_count' does not depend on any axioms
+'TFT.REC.Intensive.spectral_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Intensive.window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Intensive.window_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Intensive.tail_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Intensive.inverse_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,692 @@
+{
+  "cases": {
+    "16-cell/m=1": {
+      "all_site_nonzero_character_pairs_covered": 192,
+      "dual_edges": 128,
+      "exact_neutral_support_three_characters": 64,
+      "exact_single_charge_support_three_assignments": 384,
+      "fine_cells": 64,
+      "first_moment_over_abs_a": "16/15",
+      "m_squared_first_moment_over_abs_a": "16/15",
+      "neutral_one_particle_dimension": 768,
+      "second_moment_over_abs_a_squared": "32/15",
+      "six_sheet_adjacency_edges": 768,
+      "six_sheet_adjacency_vertices": 384,
+      "zero_flux_scalar_degree": 4,
+      "zero_flux_scalar_dimension": 64
+    },
+    "16-cell/m=2": {
+      "all_site_nonzero_character_pairs_covered": 1536,
+      "dual_edges": 1024,
+      "exact_neutral_support_three_characters": 512,
+      "exact_single_charge_support_three_assignments": 3072,
+      "fine_cells": 512,
+      "first_moment_over_abs_a": "200/199",
+      "m_squared_first_moment_over_abs_a": "800/199",
+      "neutral_one_particle_dimension": 6144,
+      "second_moment_over_abs_a_squared": "688/199",
+      "six_sheet_adjacency_edges": 6144,
+      "six_sheet_adjacency_vertices": 3072,
+      "zero_flux_scalar_degree": 4,
+      "zero_flux_scalar_dimension": 512
+    },
+    "16-cell/m=4": {
+      "all_site_nonzero_character_pairs_covered": 12288,
+      "dual_edges": 8192,
+      "exact_neutral_support_three_characters": 4096,
+      "exact_single_charge_support_three_assignments": 24576,
+      "fine_cells": 4096,
+      "first_moment_over_abs_a": "83/206",
+      "m_squared_first_moment_over_abs_a": "664/103",
+      "neutral_one_particle_dimension": 49152,
+      "second_moment_over_abs_a_squared": "671/515",
+      "six_sheet_adjacency_edges": 49152,
+      "six_sheet_adjacency_vertices": 24576,
+      "zero_flux_scalar_degree": 4,
+      "zero_flux_scalar_dimension": 4096
+    },
+    "5-cell/m=1": {
+      "all_site_nonzero_character_pairs_covered": 60,
+      "dual_edges": 40,
+      "exact_neutral_support_three_characters": 20,
+      "exact_single_charge_support_three_assignments": 120,
+      "fine_cells": 20,
+      "first_moment_over_abs_a": "5/4",
+      "m_squared_first_moment_over_abs_a": "5/4",
+      "neutral_one_particle_dimension": 240,
+      "second_moment_over_abs_a_squared": "5/2",
+      "six_sheet_adjacency_edges": 240,
+      "six_sheet_adjacency_vertices": 120,
+      "zero_flux_scalar_degree": 4,
+      "zero_flux_scalar_dimension": 20
+    },
+    "5-cell/m=2": {
+      "all_site_nonzero_character_pairs_covered": 480,
+      "dual_edges": 320,
+      "exact_neutral_support_three_characters": 160,
+      "exact_single_charge_support_three_assignments": 960,
+      "fine_cells": 160,
+      "first_moment_over_abs_a": "125/112",
+      "m_squared_first_moment_over_abs_a": "125/28",
+      "neutral_one_particle_dimension": 1920,
+      "second_moment_over_abs_a_squared": "215/56",
+      "six_sheet_adjacency_edges": 1920,
+      "six_sheet_adjacency_vertices": 960,
+      "zero_flux_scalar_degree": 4,
+      "zero_flux_scalar_dimension": 160
+    },
+    "5-cell/m=3": {
+      "all_site_nonzero_character_pairs_covered": 1620,
+      "dual_edges": 1080,
+      "exact_neutral_support_three_characters": 540,
+      "exact_single_charge_support_three_assignments": 3240,
+      "fine_cells": 540,
+      "first_moment_over_abs_a": "47115/76736",
+      "m_squared_first_moment_over_abs_a": "424035/76736",
+      "neutral_one_particle_dimension": 6480,
+      "second_moment_over_abs_a_squared": "77355/38368",
+      "six_sheet_adjacency_edges": 6480,
+      "six_sheet_adjacency_vertices": 3240,
+      "zero_flux_scalar_degree": 4,
+      "zero_flux_scalar_dimension": 540
+    },
+    "5-cell/m=4": {
+      "all_site_nonzero_character_pairs_covered": 3840,
+      "dual_edges": 2560,
+      "exact_neutral_support_three_characters": 1280,
+      "exact_single_charge_support_three_assignments": 7680,
+      "fine_cells": 1280,
+      "first_moment_over_abs_a": "83/184",
+      "m_squared_first_moment_over_abs_a": "166/23",
+      "neutral_one_particle_dimension": 15360,
+      "second_moment_over_abs_a_squared": "671/460",
+      "six_sheet_adjacency_edges": 15360,
+      "six_sheet_adjacency_vertices": 7680,
+      "zero_flux_scalar_degree": 4,
+      "zero_flux_scalar_dimension": 1280
+    },
+    "5-cell/m=8": {
+      "all_site_nonzero_character_pairs_covered": 30720,
+      "dual_edges": 20480,
+      "exact_neutral_support_three_characters": 10240,
+      "exact_single_charge_support_three_assignments": 61440,
+      "fine_cells": 10240,
+      "first_moment_over_abs_a": "8425/59192",
+      "m_squared_first_moment_over_abs_a": "67400/7399",
+      "neutral_one_particle_dimension": 122880,
+      "second_moment_over_abs_a_squared": "12785/29596",
+      "six_sheet_adjacency_edges": 122880,
+      "six_sheet_adjacency_vertices": 61440,
+      "zero_flux_scalar_degree": 4,
+      "zero_flux_scalar_dimension": 10240
+    },
+    "600-cell/m=1": {
+      "all_site_nonzero_character_pairs_covered": 7200,
+      "dual_edges": 4800,
+      "exact_neutral_support_three_characters": 2400,
+      "exact_single_charge_support_three_assignments": 14400,
+      "fine_cells": 2400,
+      "first_moment_over_abs_a": "600/599",
+      "m_squared_first_moment_over_abs_a": "600/599",
+      "neutral_one_particle_dimension": 28800,
+      "second_moment_over_abs_a_squared": "1200/599",
+      "six_sheet_adjacency_edges": 28800,
+      "six_sheet_adjacency_vertices": 14400,
+      "zero_flux_scalar_degree": 4,
+      "zero_flux_scalar_dimension": 2400
+    },
+    "600-cell/m=2": {
+      "all_site_nonzero_character_pairs_covered": 57600,
+      "dual_edges": 38400,
+      "exact_neutral_support_three_characters": 19200,
+      "exact_single_charge_support_three_assignments": 115200,
+      "fine_cells": 19200,
+      "first_moment_over_abs_a": "2500/2597",
+      "m_squared_first_moment_over_abs_a": "10000/2597",
+      "neutral_one_particle_dimension": 230400,
+      "second_moment_over_abs_a_squared": "8600/2597",
+      "six_sheet_adjacency_edges": 230400,
+      "six_sheet_adjacency_vertices": 115200,
+      "zero_flux_scalar_degree": 4,
+      "zero_flux_scalar_dimension": 19200
+    }
+  },
+  "finite_character_covariance_checks": 9216,
+  "periodic_reference": {
+    "bloch_quadratic_tensor": [
+      [
+        "1/36",
+        "1/72",
+        "1/72"
+      ],
+      [
+        "1/72",
+        "1/36",
+        "1/72"
+      ],
+      [
+        "1/72",
+        "1/72",
+        "1/36"
+      ]
+    ],
+    "cell_vertices": 24,
+    "corrector_columns": [
+      [
+        "0",
+        "-1/8",
+        "-1/12",
+        "-1/8",
+        "0",
+        "-1/8",
+        "-1/12",
+        "-1/8",
+        "-7/24",
+        "-7/24",
+        "-3/8",
+        "-3/8",
+        "-13/24",
+        "-7/12",
+        "-13/24",
+        "-2/3",
+        "-7/24",
+        "-7/24",
+        "-3/8",
+        "-3/8",
+        "-13/24",
+        "-7/12",
+        "-13/24",
+        "-2/3"
+      ],
+      [
+        "0",
+        "0",
+        "-1/12",
+        "-1/12",
+        "-1/4",
+        "-7/24",
+        "-1/4",
+        "-3/8",
+        "7/24",
+        "1/6",
+        "5/24",
+        "1/6",
+        "7/24",
+        "1/6",
+        "5/24",
+        "1/6",
+        "-1/4",
+        "-7/24",
+        "-1/4",
+        "-3/8",
+        "0",
+        "0",
+        "-1/12",
+        "-1/12"
+      ],
+      [
+        "0",
+        "-1/24",
+        "0",
+        "-1/8",
+        "1/4",
+        "1/4",
+        "1/6",
+        "1/6",
+        "0",
+        "-1/24",
+        "0",
+        "-1/8",
+        "1/4",
+        "1/4",
+        "1/6",
+        "1/6",
+        "13/24",
+        "5/12",
+        "11/24",
+        "5/12",
+        "13/24",
+        "5/12",
+        "11/24",
+        "5/12"
+      ]
+    ],
+    "determinant": "1/93312",
+    "oriented_edge_list": [
+      [
+        0,
+        1,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        0,
+        2,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        0,
+        3,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        0,
+        15,
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        3,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        9,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        2,
+        3,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        2,
+        6,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        3,
+        16,
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      [
+        4,
+        5,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        4,
+        6,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        4,
+        7,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        4,
+        23,
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        5,
+        6,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        5,
+        7,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        5,
+        17,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        6,
+        7,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        7,
+        8,
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      [
+        8,
+        9,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        8,
+        10,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        8,
+        11,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        9,
+        10,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        9,
+        11,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        10,
+        11,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        10,
+        14,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        11,
+        20,
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      [
+        12,
+        13,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        12,
+        14,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        12,
+        15,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        12,
+        19,
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        13,
+        14,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        13,
+        15,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        13,
+        21,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        14,
+        15,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        16,
+        17,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        16,
+        18,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        16,
+        19,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        17,
+        18,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        17,
+        19,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        18,
+        19,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        18,
+        22,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        20,
+        21,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        20,
+        22,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        20,
+        23,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        21,
+        22,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        21,
+        23,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        22,
+        23,
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "undirected_periodic_edges": 48
+  },
+  "scope": "Exact gauge character algebra, refined geometry, scalar and six-sheet physical one-fermion block, triangle fluxes, and rational spectral moments. Gap upper bound from trial, not eigenvalue. Identity spin and a<0 for collective scalar test; arbitrary unitary spin for neutral reduction."
+}

@@ -1,0 +1,9 @@
+order,obligation,depends_on,status,evidence
+1,Recover FM.18 and REC-G basis,FM.05-19; REC-002G,verified predecessor scoped and aggregate jobs; stacked,source-map.csv
+2,Cross spectral matrix and moment upper bounds,REC.002H.01-03,analytic positive matrix measure; variation not positive offdiagonal,manuscript
+3,Exact spatial first moment and good neighboring edge fraction,REC.002H.04-07,analytic; exact local matrix-element checks; scoped Lean,manuscript; replay
+4,Finite window cross spectral moment and nonzero short time response,REC.002H.08-11,analytic; scoped Lean inequalities; neighboring not fixed distance,manuscript
+5,Interaction-picture support and finite speed upper bound,REC.002H.12-15,analytic Lieb-Robinson recurrence and time-ordered chain count; exact finite replay,manuscript
+6,Fixed-distance propagation obstruction and necessary scale,REC.002H.16-18,analytic under given geometry/observable and fixed time; no fitted scale,manuscript
+7,Independent physical scale and spacetime normalization,"REC.002F.12,16; REC.002H.18",open,original dynamics unchanged
+8,"Collective propagation, energy current, relativistic poles and common causal geometry",SLR-DIM-003; steps 4-7,open,no physical identification

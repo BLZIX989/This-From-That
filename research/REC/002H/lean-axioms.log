@@ -1,0 +1,12 @@
+formal/lean-4.19/rec-002h/Spatial.lean:41:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.REC.Spatial.neighbor_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Spatial.row_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Spatial.good_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Spatial.finite_cross_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Spatial.cross_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Spatial.short_time_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Spatial.chain_count' depends on axioms: [propext]
+'TFT.REC.Spatial.chain_exponential_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Spatial.physical_distance_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Spatial.positive_fraction_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

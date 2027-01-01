@@ -1,0 +1,19 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002G.01,|M_m|=N_m/2,REC.002E.04; REC.002E.05,terminal K4 clusters,perfect matching on every refined graph,analytic; exact replay
+REC.002G.02,H_m=H_U+H_E+a sum T_e; H0>=0,FM.14-19,"half-filled physical sector; fixed a!=0,U,kappa>0",unchanged canonical Hamiltonian,canonical input
+REC.002G.03,"||T_e u||^2=48; <v,H0 v>=D=U+3kappa/4",REC.002G.02; FM.05-17,matched pair polarized in orthogonal transported spin directions; zero flux,exact physical pair trial; Fourier weights 12,analytic; exact identity-spin Fock replay; Lean arithmetic
+REC.002G.04,"H_Ritz=[[0,a sqrt48],[a sqrt48,D]]; -epsilon=(D-sqrt(D^2+192a^2))/2",REC.002G.03,two orthonormal pair trial vectors,negative pair Ritz energy; not reducing block,analytic compression
+REC.002G.05,e_rat=-(48a^2/D)/(1+48a^2/D^2)<0,REC.002G.03-04,nonzero a; D>0,explicit rational trial upper bound,analytic; exact rational replay; Lean
+REC.002G.06,"E0,m<=-N_m epsilon/2",REC.002G.01-04,product over matching pairs; cross-pair hopping expectation zero,extensive interacting physical ground energy upper bound,analytic; finite matching replay; Lean scalar
+REC.002G.07,-a<T>/N_m>=epsilon/2=c>0,"REC.002G.02,06",any physical half-filled ground vector,intensive kinetic expectation lower bound,analytic
+REC.002G.08,bar nu_m=N_m^-1 sum_x nu_x; bar M_j=int E^j d bar nu,FM.21-23; REC.002G.02,ground projector removes all zero-energy components; local number probe,positive unnormalized averaged spectral measure,definition; analytic M0<=576
+REC.002G.09,bar M1=-a<T>/N_m>=c,REC.002G.07-08; canonical anticommutation,gauge-invariant on-site density; all ground vectors,exact many-body density sum rule and positive first moment,analytic; finite Fock double-commutator checks; Lean scalar
+REC.002G.10,"||[H,n_x]||<=96|a|; bar M2<=9216 a^2","REC.002G.02,08",four distinct neighbors; unitary transport; local star,intensive local current and second moment bound,analytic second quantization; exact star replay; Lean count
+REC.002G.11,"c<=bar M1<=d M0+R bar nu([d,R])+M2/R",REC.002G.09-10,0<d<R; positivity,positive spectral window inequality,analytic splitting; Lean pointwise and scalar
+REC.002G.12,d=c/(4M0); R=4M2/c; w=c^2/(8M2),REC.002G.09-11,"fixed positive c,M0,M2; Cauchy-Schwarz",size-independent comparison thresholds,analytic; rational exact replay; Lean
+REC.002G.13,"bar nu_m([d,R])>=w>0",REC.002G.11-12,any physical ground state; fixed nonzero hopping,finite-positive-energy intensive spectral survival; not individual pole or gap,analytic; Lean scalar window bound
+REC.002G.14,"nu_x((Lambda,infty))<=M2/Lambda^2; int_tail E^-1 dnu_x<=M2/Lambda^3",REC.002G.10,Lambda>0; positive local spectral measure,uniform high-energy local response tail; not operator Feshbach,analytic; Lean pointwise tail inequalities
+REC.002G.15,"O_f,m=N_m^-1/2 sum_x f_x(n_x-24)",REC.002G.08; REC.002E.04,real samples of fixed Lipschitz function; canonical half filling,gauge-invariant coherent density observable,definition
+REC.002G.16,int E dnu_f=-a/(2N_m) sum_edges (f_y-f_x)^2 <T_xy>,"REC.002G.09,15",any real samples and ground vector,exact weighted density f-sum rule,analytic canonical commutator
+REC.002G.17,"0<=int E dnu_f<=48|a|C_f^2 h_m^2; nu_f([eta,infty))<=48|a|C_f^2 h_m^2/eta",REC.002G.16; REC.002E.04,Lipschitz samples; fixed normalization; eta>0,smooth density finite-energy spectral collapse,analytic edge bounds and positivity
+REC.002G.18,||(exp(-i tau K/hbar)-I)O_f Omega||^2<=96|a| C_f^2|tau|h_m^2/hbar,REC.002G.17,fixed tau and fixed a; indicated observable normalization,finite-time freezing for prepared vectors; not full evolution limit,analytic spectral calculus
