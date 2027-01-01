@@ -1,0 +1,312 @@
+{
+  "algebra": {
+    "L_star": 31234,
+    "electric_curvature_example": [
+      [
+        0,
+        0,
+        "-1"
+      ],
+      [
+        1,
+        1,
+        "1"
+      ]
+    ],
+    "parameter_cases": [
+      {
+        "U/A": "1/1000",
+        "conservative_wedge": true,
+        "exact_sufficient_region": true,
+        "kappa/A": "1/100000"
+      },
+      {
+        "U/A": "1/1000",
+        "conservative_wedge": true,
+        "exact_sufficient_region": true,
+        "kappa/A": "1/10000"
+      },
+      {
+        "U/A": "1/1000",
+        "conservative_wedge": true,
+        "exact_sufficient_region": true,
+        "kappa/A": "1/5000"
+      },
+      {
+        "U/A": "1/1000",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/100"
+      },
+      {
+        "U/A": "1/1000",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1"
+      },
+      {
+        "U/A": "1/100",
+        "conservative_wedge": true,
+        "exact_sufficient_region": true,
+        "kappa/A": "1/100000"
+      },
+      {
+        "U/A": "1/100",
+        "conservative_wedge": true,
+        "exact_sufficient_region": true,
+        "kappa/A": "1/10000"
+      },
+      {
+        "U/A": "1/100",
+        "conservative_wedge": true,
+        "exact_sufficient_region": true,
+        "kappa/A": "1/5000"
+      },
+      {
+        "U/A": "1/100",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/100"
+      },
+      {
+        "U/A": "1/100",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1"
+      },
+      {
+        "U/A": "1/20",
+        "conservative_wedge": false,
+        "exact_sufficient_region": true,
+        "kappa/A": "1/100000"
+      },
+      {
+        "U/A": "1/20",
+        "conservative_wedge": false,
+        "exact_sufficient_region": true,
+        "kappa/A": "1/10000"
+      },
+      {
+        "U/A": "1/20",
+        "conservative_wedge": false,
+        "exact_sufficient_region": true,
+        "kappa/A": "1/5000"
+      },
+      {
+        "U/A": "1/20",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/100"
+      },
+      {
+        "U/A": "1/20",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1"
+      },
+      {
+        "U/A": "1/5",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/100000"
+      },
+      {
+        "U/A": "1/5",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/10000"
+      },
+      {
+        "U/A": "1/5",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/5000"
+      },
+      {
+        "U/A": "1/5",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/100"
+      },
+      {
+        "U/A": "1/5",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1"
+      },
+      {
+        "U/A": "1",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/100000"
+      },
+      {
+        "U/A": "1",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/10000"
+      },
+      {
+        "U/A": "1",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/5000"
+      },
+      {
+        "U/A": "1",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1/100"
+      },
+      {
+        "U/A": "1",
+        "conservative_wedge": false,
+        "exact_sufficient_region": false,
+        "kappa/A": "1"
+      }
+    ],
+    "window_d": "1/2304",
+    "window_r": 2247696589824
+  },
+  "geometries": {
+    "16-cell/m=1": {
+      "edges": 128,
+      "endpoint_incidences": 384,
+      "hopping_edge_incidences": 1536,
+      "link_coordinate_incidences": 384,
+      "mixed_paths": 192,
+      "tetrahedra": 64
+    },
+    "16-cell/m=2": {
+      "edges": 1024,
+      "endpoint_incidences": 3072,
+      "hopping_edge_incidences": 12288,
+      "link_coordinate_incidences": 3072,
+      "mixed_paths": 1536,
+      "tetrahedra": 512
+    },
+    "16-cell/m=4": {
+      "edges": 8192,
+      "endpoint_incidences": 24576,
+      "hopping_edge_incidences": 98304,
+      "link_coordinate_incidences": 24576,
+      "mixed_paths": 12288,
+      "tetrahedra": 4096
+    },
+    "5-cell/m=1": {
+      "edges": 40,
+      "endpoint_incidences": 120,
+      "hopping_edge_incidences": 480,
+      "link_coordinate_incidences": 120,
+      "mixed_paths": 60,
+      "tetrahedra": 20
+    },
+    "5-cell/m=2": {
+      "edges": 320,
+      "endpoint_incidences": 960,
+      "hopping_edge_incidences": 3840,
+      "link_coordinate_incidences": 960,
+      "mixed_paths": 480,
+      "tetrahedra": 160
+    },
+    "5-cell/m=3": {
+      "edges": 1080,
+      "endpoint_incidences": 3240,
+      "hopping_edge_incidences": 12960,
+      "link_coordinate_incidences": 3240,
+      "mixed_paths": 1620,
+      "tetrahedra": 540
+    },
+    "5-cell/m=4": {
+      "edges": 2560,
+      "endpoint_incidences": 7680,
+      "hopping_edge_incidences": 30720,
+      "link_coordinate_incidences": 7680,
+      "mixed_paths": 3840,
+      "tetrahedra": 1280
+    },
+    "5-cell/m=8": {
+      "edges": 20480,
+      "endpoint_incidences": 61440,
+      "hopping_edge_incidences": 245760,
+      "link_coordinate_incidences": 61440,
+      "mixed_paths": 30720,
+      "tetrahedra": 10240
+    },
+    "600-cell/m=1": {
+      "edges": 4800,
+      "endpoint_incidences": 14400,
+      "hopping_edge_incidences": 57600,
+      "link_coordinate_incidences": 14400,
+      "mixed_paths": 7200,
+      "tetrahedra": 2400
+    },
+    "600-cell/m=2": {
+      "edges": 38400,
+      "endpoint_incidences": 115200,
+      "hopping_edge_incidences": 460800,
+      "link_coordinate_incidences": 115200,
+      "mixed_paths": 57600,
+      "tetrahedra": 19200
+    }
+  },
+  "hubbard": {
+    "dimension": 16,
+    "matrix_entries_compared": 256,
+    "nonzero_entries": [
+      [
+        3,
+        3,
+        "-2"
+      ],
+      [
+        3,
+        12,
+        "2"
+      ],
+      [
+        6,
+        6,
+        "2"
+      ],
+      [
+        6,
+        9,
+        "-2"
+      ],
+      [
+        9,
+        6,
+        "-2"
+      ],
+      [
+        9,
+        9,
+        "2"
+      ],
+      [
+        12,
+        3,
+        "2"
+      ],
+      [
+        12,
+        12,
+        "-2"
+      ]
+    ],
+    "scope": "one paired flag, exact Fock signs; not interacting ground-state evaluation",
+    "spectrum": {
+      "-4": 1,
+      "0": 14,
+      "4": 1
+    }
+  },
+  "one_body": {
+    "double_commutator_checks": 2880,
+    "hopping_permutations": 24,
+    "scope": "exact identity-spin flags; arbitrary FM.16 spin unitary proved analytically",
+    "transport_permutations": 24
+  },
+  "scope": "Exact incidence, Fock algebra, finite rational bounds and illustrative positive-projector curvature; no actual interacting ground-state spectrum computed."
+}

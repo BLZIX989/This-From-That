@@ -1,0 +1,14 @@
+declaration,scope,axioms,status
+TFT.REC.LocalCoercivity.double_comm,scoped algebra and active integer block,"propext, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.incident_edge,scoped algebra and active integer block,"propext, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.energy_curvature,scoped algebra and active integer block,"propext, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.centered_constant,scoped algebra and active integer block,"propext, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.hubbard_active_form,scoped algebra and active integer block,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.hubbard_lower,scoped algebra and active integer block,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.hubbard_defect_lower,scoped algebra and active integer block,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.assembled_bound,scoped algebra and active integer block,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.kinetic_floor,scoped algebra and active integer block,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.weak_wedge,scoped algebra and active integer block,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.window_mass,scoped algebra and active integer block,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.clock_power,scoped algebra and active integer block,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.LocalCoercivity.exact_active_block,scoped algebra and active integer block,"propext, Classical.choice, Quot.sound",local-kernel-verified

@@ -1,0 +1,67 @@
+name: REC-002R scoped certificate
+on:
+  push:
+    paths:
+      - 'formal/lean-4.19/rec-002r/**'
+      - 'reproducibility/rec-002r/**'
+      - 'research/REC/002R/**'
+      - 'registers/rec/002r-equation-register.csv'
+      - 'manuscripts/refinement/TFT_REC_002R_Local_Ground_State_Coercivity.tex'
+      - '.github/workflows/rec-002r.yml'
+  pull_request:
+    paths:
+      - 'formal/lean-4.19/rec-002r/**'
+      - 'reproducibility/rec-002r/**'
+      - 'research/REC/002R/**'
+      - 'registers/rec/002r-equation-register.csv'
+      - 'manuscripts/refinement/TFT_REC_002R_Local_Ground_State_Coercivity.tex'
+      - '.github/workflows/rec-002r.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact curvature, incidence and Fock replay
+        run: |
+          set -euo pipefail
+          python reproducibility/rec-002r/replay.py | cmp - reproducibility/rec-002r/results.json
+          sha256sum -c research/REC/002R/SHA256SUMS
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compile and audit scoped Lean certificate
+        working-directory: formal/lean-4.19
+        run: |
+          set -euo pipefail
+          lake env lean --version
+          lake env lean rec-002r/Coercivity.lean | tee rec-002r-lean.log
+          python - rec-002r-lean.log <<'PY'
+          import pathlib,sys,re
+          sys.path.insert(0,'../../scripts')
+          from check_repository import reports,expected_reports
+          source=pathlib.Path('rec-002r/Coercivity.lean').read_text()
+          log=pathlib.Path(sys.argv[1]).read_text()
+          assert not re.search(r'\bsorryAx\b|declaration uses .?sorry|\badmitted\b',log)
+          actual=reports(log)
+          expected=expected_reports(source)
+          assert len(actual)==len(expected)==13
+          assert all(a=='TFT.REC.LocalCoercivity.'+e for a,e in zip(actual,expected))
+          print('Verified 13 scoped declarations and allowed axiom reports.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rec-002r-lean
+          path: formal/lean-4.19/rec-002r-lean.log

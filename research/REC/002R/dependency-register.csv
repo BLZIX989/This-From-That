@@ -1,0 +1,8 @@
+order,obligation,depends_on,status,evidence
+1,reconcile REC-Q draft head,FM.14-19; REC-Q,prior scoped CI success; stacked on unmerged Q; original unchanged,source-map.csv
+2,exact extensive hopping curvature,REC.002G.07; REC.002K.14; REC.002L.04,analytical; exact incidence and local CAR replay,REC.002R.01-06
+3,Hubbard and electric curvature,FM.14-16; REC.002R.01,analytical local expectation identities and operator inequalities,REC.002R.07-15
+4,fixed-coupling ground-state energetic coercivity,"REC.002R.06,10,13",proved in sufficient coupling region; arbitrary ratios and D2 open,REC.002R.16-22
+5,candidate clock UV compatibility,REC.002O; REC.002R.19-20,conditional normalization obstruction,REC.002R.23-25
+6,true ground-state local finite-time response,REC.002R.20; REC.002Q.08,proved in sufficient region; fixed smooth source and signed cross open,REC.002R.26-27
+7,physical interpretation,SLR-DIM-003; independent SM/GR,open; no field or propagation identification,physical-matching-gates.md

@@ -241,3 +241,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002P: low-energy collective source transfer and dynamical exponent selection](../research/REC/002P/README.md) — continuity-preserving energy filter, contact defects and weighted response compactness, pole/residue tests and finite-time mixed-current criterion; scoped local Lean verification.
 
 - [TFT–REC–002Q: interior spectral weight and finite-time ground-state witnesses](../research/REC/002Q/README.md) — endpoint-blind Abel test, actual UV saturation of diagnostic mesh-dependent density sources, bounded-patch mixed-current criterion and scoped local Lean verification. Fixed smooth-source positivity and mixed-current coercivity remain open.
+
+- [TFT–REC–002R: local ground-state expectation certification and collective spectral coercivity](../research/REC/002R/README.md) — exact kinetic and Hubbard curvature, actual first-moment and fixed finite-energy window theorem in a sufficient coupling regime, local finite-time witness and clock-scaled UV obstruction; arbitrary ratios, signed cross and fixed smooth collective sources remain open.

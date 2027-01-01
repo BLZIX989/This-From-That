@@ -142,3 +142,4 @@ formal/lean-4.19/rec-002n/Infrared.lean,repository-root,formal/lean-4.19/rec-002
 formal/lean-4.19/rec-002o/ClockCausality.lean,repository-root,formal/lean-4.19/rec-002o/ClockCausality.lean,99e8431d94707796689d1e3f827d6f699aa3242057cf6a29664ab709b7017155
 formal/lean-4.19/rec-002p/SourceTransfer.lean,repository-root,formal/lean-4.19/rec-002p/SourceTransfer.lean,e4eaec431a90089d872650274a37a82e332e6cb9dcaa061021781c6520776dfc
 formal/lean-4.19/rec-002q/Interior.lean,repository-root,formal/lean-4.19/rec-002q/Interior.lean,167b1f1778aa720e0ad0b0c0d03c84e4cd4bb26efa58701d2d363530b985da8e
+formal/lean-4.19/rec-002r/Coercivity.lean,repository-root,formal/lean-4.19/rec-002r/Coercivity.lean,cd1a421188c2fc4cadef968800bf01ade6591904db79f8f5ff66f9e4d5c2de31
