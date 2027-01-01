@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+0db44bf6ba9707204eef6d5e57ee4414ef433fd8e88843a6330a082475f640dc  Microscopic.lean
+'TFT.SLR612.trialEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR612.firstMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR612.thirdMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR612.localJacobi' depends on axioms: [propext]
+'TFT.SLR612.groundCommutator' depends on axioms: [propext]
+'TFT.SLR612.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR612.halfMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR612.radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR612.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.SLR612.distinctSpin' does not depend on any axioms
+'TFT.SLR612.fixedCutoffCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

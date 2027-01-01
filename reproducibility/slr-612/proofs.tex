@@ -1,0 +1,88 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.93in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\av}[1]{\langle #1\rangle}
+\raggedbottom
+\begin{document}
+{\small THIS FROM THAT \hfill TFT-SLR-612 \quad 1 / 3}\\[9pt]
+{\LARGE\bfseries Uniform vector weight from the microscopic ring}\\[3pt]
+{\large A finite-energy theorem and the remaining comparison problem}
+
+\textbf{Result.} Fix $\rho>0$ and even $N\ge6$. In the periodic four-flag model of 608, the normalized energy-weighted staggered vector measure satisfies
+\[
+ \boxed{\displaystyle p_v(R)\ge 1-\frac{289(868+384\rho)}{1644 R^2}\qquad (R>0).}
+\]
+This yields a common finite radius at each fixed coupling. The bound gives no positive vector floor at $R=10/3$. The proof uses local operators, a variational state and an exact finite matrix calculation.
+
+\section*{612A \quad Ground sector and first moment}
+Use the tree gauge of \texttt{TFT\_SLR\_608.py}. At each site there are four spins $1/2$ indexed by $f\in V_4$. A bond matches equal flags except across the seam, where the matching is translated by holonomy $h\in V_4$. For a matched pair $a,b$ put
+\[
+ h_{ab}=4\mathbf s_a\cdot\mathbf s_b-1,\quad
+ X=\sum_{ab}h_{ab},\quad H=X+\rho\sum_x(1-P_x).
+\]
+$P_x$ averages the four simultaneous translations of $h$ and of flags strictly after cut $x$. This is an orthogonal projector. Work in the subspace invariant under global flag translation at total $S^z=0$.
+
+\textbf{Singlet.} Before global orbit reduction, multiply each basis state by $(-1)^{n_{\rm even}}$ where $n_{\rm even}$ counts down spins on even sites. Every exchange off-diagonal becomes negative. Electric moves preserve the sign. The seam cut changes $h$ arbitrarily without moving spins. Thus every seam matching is accessible, and internal and seam exchanges generate swaps on a connected graph of spin positions. Edge transpositions generate all permutations, so the fixed-count configuration graph is connected. Perron--Frobenius applied to a shifted negative Hamiltonian gives a unique strictly positive transformed ground vector. Global flag translations preserve it. A product of singlets paired from even to odd sites at fixed holonomy has nonnegative transformed coefficients up to one sign. Its overlap is nonzero. Since $H$ commutes with total spin, uniqueness in $S^z=0$ forces spin zero. All spins here are integer in total, so each multiplet meets that sector.
+
+Write $V=N^{-1/2}\sum_x(-1)^xS_x^z$, $\mathbf S_x=\sum_f\mathbf s_{xf}$, $K=H-E_0$ and $M_j=\av{VK^j V}$ in the ground state. Each $P_x$ commutes with $V$. The transverse exchange flips change $V$ by $\pm2/\sqrt N$. Isotropy then gives
+\[
+ M_1=\tfrac12\av{[V,[H,V]]}=-\tfrac2N\av{X_{\rm transverse}}
+ =-\tfrac43(\av X/N+4).
+\]
+\newpage
+{\small TFT-SLR-612 \hfill MICROSCOPIC ESTIMATES \quad 2 / 3}
+\section*{612B \quad Uniform normalization}
+Use the symmetric spin-two subspace at every site. Take uniform holonomy and a product over even--odd dimers of
+\[
+ (|2,-2\rangle-t|1,-1\rangle)/\sqrt{1+t^2},\qquad t=1/4,
+\]
+where the labels denote spin projections. Every $P_x$ fixes this state. Inside the symmetric subspace each flag spin compresses to $\mathbf S_x/4$, so the four matched terms compress to $\mathbf S_x\cdot\mathbf S_{x+1}-4$, independently of holonomy. The internal dot product has diagonal entries $-4,-1$ and off-diagonal $2$. Across dimers only the mean longitudinal spins contribute. Thus
+\[
+ \frac{\av X}{N}\le\frac{E_0}{N}\le -4+\frac12
+ \left[\frac{-4-4t-t^2}{1+t^2}-\left(\frac{2+t^2}{1+t^2}\right)^2\right]
+ =-4-\frac{1233}{289}.
+\]
+Here $\av X$ is the exact ground expectation. For a central spin and its two matched neighbors the sum of its two exchange terms is at least $-6$ by adding the neighbor spin $0$ or $1$ to spin $1/2$. Summing over $4N$ centers counts every edge twice, giving $X\ge-12N$. Consequently
+\[
+ 1644/289\le M_1\le32/3 .
+\]
+\section*{612C \quad Third moment from six consecutive spins}
+Put $L=[X,\sqrt N V]=\sum_x L_x$ with $L_x$ the four matched skew currents on edge $x$. Since $K\Omega=0$ and $iL$ is Hermitian,
+\[
+ M_3=\tfrac{1}{2N}\av{[iL,[H,iL]]}=-\tfrac{1}{2N}\av{[L,[H,L]]}.
+\]
+At fixed holonomy each flag traces a path. For a central matched bond only three adjacent currents, including its own, enter the inner exchange commutator. The outer one adds at most one edge at each end. For $N\ge6$ the resulting six sites are distinct. Label the five edges $0,\ldots,4$, and their single-pair currents $k_j$. In down-bit notation on configuration $b$, with $b'$ swapping unequal bits $j,j+1$,
+\[
+ (k_j)_{b'b}=-4(-1)^j(b_j-b_{j+1}),\qquad
+ T=-\tfrac12\left[\sum_{j=0}^4 k_j,\left[h_{23},\sum_{j=1}^3k_j\right]\right].
+\]
+An overall alternating sign cancels. The central exchange has diagonal $-2$ and swap $2$ on unequal bits, zero otherwise. All 64 leading principal minors of $217I-T$ are positive by integer elimination in \texttt{slr612.py}. Sylvester's criterion gives $T\preceq217I$. There are $4N$ central bonds. The exchange contribution is therefore at most $868$.
+\newpage
+{\small TFT-SLR-612 \hfill CONSEQUENCES AND LIMITS \quad 3 / 3}
+\section*{612D \quad Electric contribution and survival}
+A suffix translation changes only the matching at its cut. On internal suffix edges both ends are relabeled, and on the seam the holonomy update compensates the relabeling. For the seam cut itself only the seam changes. Thus $[P_x,L_y]=0$ for $y\ne x$. Although tree gauge uses a suffix, disjoint currents commute since they are diagonal in $h$.
+
+For an orthogonal projector $P$, $\|[P,A]\|\le\|A\|$ by replacing $P$ with $P-I/2$. Each pair current has norm $4$, hence $\|L_x\|\le16$. In the electric double commutator at cut $x$, the term with outer current $L_x$ has norm at most $16^2$ after the factor $1/2$. For $y\ne x$ use
+\[
+ [L_y,[P_x,L_x]]=[P_x,[L_y,L_x]] .
+\]
+Only the two neighboring edges contribute. For each neighbor exactly four pairs of terms share a spin at fixed $h$. Thus $\|[L_y,L_x]\|\le4\cdot2\cdot4^2=128$. Each neighbor costs at most $64$ after the factor $1/2$. Summing cuts and dividing by $N$ gives
+\[
+ M_3\le868+(256+2\cdot64)\rho.
+\]
+For $d\mu_v=\av{V P_K(dE)V}$ and $d\nu_v=E\,d\mu_v/M_1$ the second moment of $\nu_v$ is $M_3/M_1$. Bounding the tail by this moment divided by $R^2$ proves the result. Jensen also gives $F_v(\lambda)\ge1/(A+\lambda^2)$ for $A=289(868+384\rho)/1644$.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$\rho$ & $M_3$ ceiling & $A$ & $R$ & guaranteed $p_v(R)$\\
+\midrule
+9&4324&$312409/411$&39&$312722/625131$\\
+64&25444&$1838329/411$&95&$1870946/3709275$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{What remains.} A scalar bond probe commutes with total spin and preserves the singlet. The vector transforms as spin one, since $[S^a_{\rm tot},V^b]=i\epsilon_{abc}V^c$ and the ground state is a singlet. The two channels are orthogonal even after energy projection. Their energy distributions can still coincide. For example $d\mu_v=(3/2)\delta_4$ gives $M_1=6$, $M_3=96$ and obeys both bounds while $p_v(10/3)=0$. Assigning the same measure to a different spin sector gives zero contrast. This tests logical sufficiency of the inequalities alone. It is not a claim about the spectrum of the ring.
+
+The remaining target is a uniform lower estimate of the paired response at the original scale, for example $F_v(5/6)-16F_s(5/6)>36/425$ with a common positive excess. The bounds here leave that estimate open.
+\end{document}

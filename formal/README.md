@@ -1,5 +1,9 @@
 # Formal verification
 
+## TFT-SLR-612
+
+[Microscopic.lean](lean-4.19/slr/Microscopic.lean) adds [11 dependency reports](logs/slr612.log) covering commutator identities, moment inequalities and a uniform finite-energy conclusion under explicit premises. The [operator proof and integer certificate](../reproducibility/slr-612/) supply the microscopic estimates outside Lean. The paired fixed-cutoff comparison is open.
+
 ## TFT-SLR through 611
 
 [SLR.lean](lean-4.19/slr/SLR.lean) adds 48 checked declarations with [dependency reports](logs/slr.log). The module is registered for the standard Lean replay. The [equation crosswalk](../registers/slr/) separates checked components from mathematical assumptions and historical status. The new finite comparison uses inverse moments without requiring a positive sector gap. Establishing its uniform hypotheses for the Hamiltonian remains open.

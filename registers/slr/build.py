@@ -6,6 +6,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 LINKS = {
+    "612":"uniform radii fixedCutoffCounterexample", "612A":"firstMoment distinctSpin",
+    "612B":"trialEnergy firstMoment", "612C":"groundCommutator",
+    "612D":"localJacobi thirdMoment tail halfMass",
     "A01":"phaseSquare", "150":"normalizedWeight", "162":"witness", "177":"ward", "231":"phaseSquare", "232":"phaseSquare", "233":"phaseSquare", "568":"relativeOrder", "610":"normalizedWeight",
     "042":"invariantRange", "068":"finiteVariance", "069":"finiteVariance quarticSign",
     "071":"inverseDerivative", "121":"twoPole", "122":"twoPole", "123":"taylorRemainder",
@@ -55,9 +58,22 @@ for line in (HERE/"recovered.txt").read_text().splitlines():
             note = "Vector support above or at 0<=g<c. v<=F_v and F_s<=u."
     entries[k] = ["TFT-SLR-"+k, "Microscopic spectral response", title, eq, status, note, source, kind]
 
-ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611"]
+for suffix, title, eq in [
+    ("", "Uniform vector survival", r"p_v(R)\ge 1-289(868+384\rho)/(1644R^2)"),
+    ("A", "Vector sum rule", r"M_1=-\tfrac43(\langle X\rangle/N+4)"),
+    ("B", "Dimer and three-spin bounds", r"1644/289\le M_1\le32/3"),
+    ("C", "Local exchange ceiling", r"T\preceq217I,\quad M_{3,X}\le868"),
+    ("D", "Electric locality and vector tail", r"M_3\le868+384\rho,\quad R^2(1-p_v(R))\le M_3/M_1"),
+]:
+    k = "612"+suffix
+    entries[k] = ["TFT-SLR-"+k, "Staggered vector", title, eq, "Analytical with integer certificate",
+                  "Even N>=6, rho>0, R>0, 608 Hamiltonian. Paired separation open.",
+                  "reproducibility/slr-612/proofs.tex", "new derivation"]
+
+ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"]
 assert set(LINKS) <= entries.keys() <= set(ids)
 lean = (ROOT/"formal/lean-4.19/slr/SLR.lean").read_text()
+lean += "\n" + (ROOT/"formal/lean-4.19/slr/Microscopic.lean").read_text()
 names = set(re.findall(r"^theorem (\w+)", lean, re.M))
 assert all(set(v.split()) <= names for v in LINKS.values())
 with (HERE/"registry.csv").open("w", newline="", encoding="utf8") as stream:
@@ -66,4 +82,4 @@ with (HERE/"registry.csv").open("w", newline="", encoding="utf8") as stream:
     for k in ids:
         row = entries.get(k, ["TFT-SLR-"+k,"","","","Unresolved","Source assignment needed","","gap"])
         out.writerow(row+[LINKS.get(k,"")])
-print(len(entries), "populated including four subentries,", len(ids)-len(entries), "unresolved,", len(LINKS), "with Lean links")
+print(len(entries), "populated including eight subentries,", len(ids)-len(entries), "unresolved,", len(LINKS), "with Lean links")
