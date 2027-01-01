@@ -1,0 +1,628 @@
+{
+  "cases": {
+    "16-cell/m=1": {
+      "chain_counts": [
+        {
+          "length": 1,
+          "max_touched_distance": 1,
+          "total_chains": 4,
+          "touched_sites": 5
+        },
+        {
+          "length": 2,
+          "max_touched_distance": 2,
+          "total_chains": 28,
+          "touched_sites": 11
+        },
+        {
+          "length": 3,
+          "max_touched_distance": 3,
+          "total_chains": 196,
+          "touched_sites": 23
+        },
+        {
+          "length": 4,
+          "max_touched_distance": 4,
+          "total_chains": 1372,
+          "touched_sites": 38
+        },
+        {
+          "length": 5,
+          "max_touched_distance": 5,
+          "total_chains": 9604,
+          "touched_sites": 50
+        },
+        {
+          "length": 6,
+          "max_touched_distance": 6,
+          "total_chains": 67228,
+          "touched_sites": 59
+        },
+        {
+          "length": 7,
+          "max_touched_distance": 7,
+          "total_chains": 470596,
+          "touched_sites": 63
+        },
+        {
+          "length": 8,
+          "max_touched_distance": 8,
+          "total_chains": 3294172,
+          "touched_sites": 64
+        }
+      ],
+      "edge_chain_branching": 7,
+      "edges": 128,
+      "fine_cells": 64,
+      "max_root_graph_distance": 8,
+      "signed_form_identity": "passed"
+    },
+    "16-cell/m=2": {
+      "chain_counts": [
+        {
+          "length": 1,
+          "max_touched_distance": 1,
+          "total_chains": 4,
+          "touched_sites": 5
+        },
+        {
+          "length": 2,
+          "max_touched_distance": 2,
+          "total_chains": 28,
+          "touched_sites": 11
+        },
+        {
+          "length": 3,
+          "max_touched_distance": 3,
+          "total_chains": 196,
+          "touched_sites": 23
+        },
+        {
+          "length": 4,
+          "max_touched_distance": 4,
+          "total_chains": 1372,
+          "touched_sites": 40
+        },
+        {
+          "length": 5,
+          "max_touched_distance": 5,
+          "total_chains": 9604,
+          "touched_sites": 60
+        },
+        {
+          "length": 6,
+          "max_touched_distance": 6,
+          "total_chains": 67228,
+          "touched_sites": 90
+        },
+        {
+          "length": 7,
+          "max_touched_distance": 7,
+          "total_chains": 470596,
+          "touched_sites": 122
+        },
+        {
+          "length": 8,
+          "max_touched_distance": 8,
+          "total_chains": 3294172,
+          "touched_sites": 166
+        }
+      ],
+      "edge_chain_branching": 7,
+      "edges": 1024,
+      "fine_cells": 512,
+      "max_root_graph_distance": 19,
+      "signed_form_identity": "passed"
+    },
+    "16-cell/m=4": {
+      "chain_counts": [
+        {
+          "length": 1,
+          "max_touched_distance": 1,
+          "total_chains": 4,
+          "touched_sites": 5
+        },
+        {
+          "length": 2,
+          "max_touched_distance": 2,
+          "total_chains": 28,
+          "touched_sites": 11
+        },
+        {
+          "length": 3,
+          "max_touched_distance": 3,
+          "total_chains": 196,
+          "touched_sites": 23
+        },
+        {
+          "length": 4,
+          "max_touched_distance": 4,
+          "total_chains": 1372,
+          "touched_sites": 40
+        },
+        {
+          "length": 5,
+          "max_touched_distance": 5,
+          "total_chains": 9604,
+          "touched_sites": 60
+        },
+        {
+          "length": 6,
+          "max_touched_distance": 6,
+          "total_chains": 67228,
+          "touched_sites": 90
+        },
+        {
+          "length": 7,
+          "max_touched_distance": 7,
+          "total_chains": 470596,
+          "touched_sites": 122
+        },
+        {
+          "length": 8,
+          "max_touched_distance": 8,
+          "total_chains": 3294172,
+          "touched_sites": 166
+        }
+      ],
+      "edge_chain_branching": 7,
+      "edges": 8192,
+      "fine_cells": 4096,
+      "max_root_graph_distance": 43,
+      "signed_form_identity": "passed"
+    },
+    "5-cell/m=1": {
+      "chain_counts": [
+        {
+          "length": 1,
+          "max_touched_distance": 1,
+          "total_chains": 4,
+          "touched_sites": 5
+        },
+        {
+          "length": 2,
+          "max_touched_distance": 2,
+          "total_chains": 28,
+          "touched_sites": 11
+        },
+        {
+          "length": 3,
+          "max_touched_distance": 3,
+          "total_chains": 196,
+          "touched_sites": 20
+        },
+        {
+          "length": 4,
+          "max_touched_distance": 3,
+          "total_chains": 1372,
+          "touched_sites": 20
+        },
+        {
+          "length": 5,
+          "max_touched_distance": 3,
+          "total_chains": 9604,
+          "touched_sites": 20
+        },
+        {
+          "length": 6,
+          "max_touched_distance": 3,
+          "total_chains": 67228,
+          "touched_sites": 20
+        },
+        {
+          "length": 7,
+          "max_touched_distance": 3,
+          "total_chains": 470596,
+          "touched_sites": 20
+        },
+        {
+          "length": 8,
+          "max_touched_distance": 3,
+          "total_chains": 3294172,
+          "touched_sites": 20
+        }
+      ],
+      "edge_chain_branching": 7,
+      "edges": 40,
+      "fine_cells": 20,
+      "max_root_graph_distance": 3,
+      "signed_form_identity": "passed"
+    },
+    "5-cell/m=2": {
+      "chain_counts": [
+        {
+          "length": 1,
+          "max_touched_distance": 1,
+          "total_chains": 4,
+          "touched_sites": 5
+        },
+        {
+          "length": 2,
+          "max_touched_distance": 2,
+          "total_chains": 28,
+          "touched_sites": 11
+        },
+        {
+          "length": 3,
+          "max_touched_distance": 3,
+          "total_chains": 196,
+          "touched_sites": 23
+        },
+        {
+          "length": 4,
+          "max_touched_distance": 4,
+          "total_chains": 1372,
+          "touched_sites": 35
+        },
+        {
+          "length": 5,
+          "max_touched_distance": 5,
+          "total_chains": 9604,
+          "touched_sites": 52
+        },
+        {
+          "length": 6,
+          "max_touched_distance": 6,
+          "total_chains": 67228,
+          "touched_sites": 76
+        },
+        {
+          "length": 7,
+          "max_touched_distance": 7,
+          "total_chains": 470596,
+          "touched_sites": 99
+        },
+        {
+          "length": 8,
+          "max_touched_distance": 8,
+          "total_chains": 3294172,
+          "touched_sites": 131
+        }
+      ],
+      "edge_chain_branching": 7,
+      "edges": 320,
+      "fine_cells": 160,
+      "max_root_graph_distance": 10,
+      "signed_form_identity": "passed"
+    },
+    "5-cell/m=3": {
+      "chain_counts": [
+        {
+          "length": 1,
+          "max_touched_distance": 1,
+          "total_chains": 4,
+          "touched_sites": 5
+        },
+        {
+          "length": 2,
+          "max_touched_distance": 2,
+          "total_chains": 28,
+          "touched_sites": 11
+        },
+        {
+          "length": 3,
+          "max_touched_distance": 3,
+          "total_chains": 196,
+          "touched_sites": 23
+        },
+        {
+          "length": 4,
+          "max_touched_distance": 4,
+          "total_chains": 1372,
+          "touched_sites": 35
+        },
+        {
+          "length": 5,
+          "max_touched_distance": 5,
+          "total_chains": 9604,
+          "touched_sites": 52
+        },
+        {
+          "length": 6,
+          "max_touched_distance": 6,
+          "total_chains": 67228,
+          "touched_sites": 76
+        },
+        {
+          "length": 7,
+          "max_touched_distance": 7,
+          "total_chains": 470596,
+          "touched_sites": 99
+        },
+        {
+          "length": 8,
+          "max_touched_distance": 8,
+          "total_chains": 3294172,
+          "touched_sites": 135
+        }
+      ],
+      "edge_chain_branching": 7,
+      "edges": 1080,
+      "fine_cells": 540,
+      "max_root_graph_distance": 18,
+      "signed_form_identity": "passed"
+    },
+    "5-cell/m=4": {
+      "chain_counts": [
+        {
+          "length": 1,
+          "max_touched_distance": 1,
+          "total_chains": 4,
+          "touched_sites": 5
+        },
+        {
+          "length": 2,
+          "max_touched_distance": 2,
+          "total_chains": 28,
+          "touched_sites": 11
+        },
+        {
+          "length": 3,
+          "max_touched_distance": 3,
+          "total_chains": 196,
+          "touched_sites": 23
+        },
+        {
+          "length": 4,
+          "max_touched_distance": 4,
+          "total_chains": 1372,
+          "touched_sites": 35
+        },
+        {
+          "length": 5,
+          "max_touched_distance": 5,
+          "total_chains": 9604,
+          "touched_sites": 52
+        },
+        {
+          "length": 6,
+          "max_touched_distance": 6,
+          "total_chains": 67228,
+          "touched_sites": 76
+        },
+        {
+          "length": 7,
+          "max_touched_distance": 7,
+          "total_chains": 470596,
+          "touched_sites": 99
+        },
+        {
+          "length": 8,
+          "max_touched_distance": 8,
+          "total_chains": 3294172,
+          "touched_sites": 135
+        }
+      ],
+      "edge_chain_branching": 7,
+      "edges": 2560,
+      "fine_cells": 1280,
+      "max_root_graph_distance": 25,
+      "signed_form_identity": "passed"
+    },
+    "5-cell/m=8": {
+      "chain_counts": [
+        {
+          "length": 1,
+          "max_touched_distance": 1,
+          "total_chains": 4,
+          "touched_sites": 5
+        },
+        {
+          "length": 2,
+          "max_touched_distance": 2,
+          "total_chains": 28,
+          "touched_sites": 11
+        },
+        {
+          "length": 3,
+          "max_touched_distance": 3,
+          "total_chains": 196,
+          "touched_sites": 23
+        },
+        {
+          "length": 4,
+          "max_touched_distance": 4,
+          "total_chains": 1372,
+          "touched_sites": 35
+        },
+        {
+          "length": 5,
+          "max_touched_distance": 5,
+          "total_chains": 9604,
+          "touched_sites": 52
+        },
+        {
+          "length": 6,
+          "max_touched_distance": 6,
+          "total_chains": 67228,
+          "touched_sites": 76
+        },
+        {
+          "length": 7,
+          "max_touched_distance": 7,
+          "total_chains": 470596,
+          "touched_sites": 99
+        },
+        {
+          "length": 8,
+          "max_touched_distance": 8,
+          "total_chains": 3294172,
+          "touched_sites": 135
+        }
+      ],
+      "edge_chain_branching": 7,
+      "edges": 20480,
+      "fine_cells": 10240,
+      "max_root_graph_distance": 56,
+      "signed_form_identity": "passed"
+    },
+    "600-cell/m=1": {
+      "chain_counts": [
+        {
+          "length": 1,
+          "max_touched_distance": 1,
+          "total_chains": 4,
+          "touched_sites": 5
+        },
+        {
+          "length": 2,
+          "max_touched_distance": 2,
+          "total_chains": 28,
+          "touched_sites": 11
+        },
+        {
+          "length": 3,
+          "max_touched_distance": 3,
+          "total_chains": 196,
+          "touched_sites": 23
+        },
+        {
+          "length": 4,
+          "max_touched_distance": 4,
+          "total_chains": 1372,
+          "touched_sites": 41
+        },
+        {
+          "length": 5,
+          "max_touched_distance": 5,
+          "total_chains": 9604,
+          "touched_sites": 74
+        },
+        {
+          "length": 6,
+          "max_touched_distance": 6,
+          "total_chains": 67228,
+          "touched_sites": 110
+        },
+        {
+          "length": 7,
+          "max_touched_distance": 7,
+          "total_chains": 470596,
+          "touched_sites": 176
+        },
+        {
+          "length": 8,
+          "max_touched_distance": 8,
+          "total_chains": 3294172,
+          "touched_sites": 242
+        }
+      ],
+      "edge_chain_branching": 7,
+      "edges": 4800,
+      "fine_cells": 2400,
+      "max_root_graph_distance": 30,
+      "signed_form_identity": "passed"
+    },
+    "600-cell/m=2": {
+      "chain_counts": [
+        {
+          "length": 1,
+          "max_touched_distance": 1,
+          "total_chains": 4,
+          "touched_sites": 5
+        },
+        {
+          "length": 2,
+          "max_touched_distance": 2,
+          "total_chains": 28,
+          "touched_sites": 11
+        },
+        {
+          "length": 3,
+          "max_touched_distance": 3,
+          "total_chains": 196,
+          "touched_sites": 23
+        },
+        {
+          "length": 4,
+          "max_touched_distance": 4,
+          "total_chains": 1372,
+          "touched_sites": 41
+        },
+        {
+          "length": 5,
+          "max_touched_distance": 5,
+          "total_chains": 9604,
+          "touched_sites": 76
+        },
+        {
+          "length": 6,
+          "max_touched_distance": 6,
+          "total_chains": 67228,
+          "touched_sites": 114
+        },
+        {
+          "length": 7,
+          "max_touched_distance": 7,
+          "total_chains": 470596,
+          "touched_sites": 175
+        },
+        {
+          "length": 8,
+          "max_touched_distance": 8,
+          "total_chains": 3294172,
+          "touched_sites": 243
+        }
+      ],
+      "edge_chain_branching": 7,
+      "edges": 38400,
+      "fine_cells": 19200,
+      "max_root_graph_distance": 61,
+      "signed_form_identity": "passed"
+    }
+  },
+  "local": {
+    "diagonal": "-T_e",
+    "exact_matrix_element_sign_checks": 18432,
+    "neighbor_offdiagonal": "+T_e",
+    "nonincident": "0"
+  },
+  "rational_bound_examples": [
+    {
+      "U": "1",
+      "a": "1/8",
+      "c_rational": "21/122",
+      "cross_variation_lower": "49/121929728",
+      "edge_w_threshold": "21/976",
+      "fraction_lower": "7/976",
+      "kappa": "1",
+      "retarded_response_lower_at_time": "49/15241216",
+      "short_time_upper_in_hbar_units": "7/46848",
+      "window": [
+        "7/749568",
+        "187392/7"
+      ]
+    },
+    {
+      "U": "2",
+      "a": "1/2",
+      "c_rational": "408/481",
+      "cross_variation_lower": "289/473827328",
+      "edge_w_threshold": "51/481",
+      "fraction_lower": "17/1924",
+      "kappa": "3",
+      "retarded_response_lower_at_time": "289/59228416",
+      "short_time_upper_in_hbar_units": "17/369408",
+      "window": [
+        "17/369408",
+        "1477632/17"
+      ]
+    },
+    {
+      "U": "1",
+      "a": "-1/3",
+      "c_rational": "80/139",
+      "cross_variation_lower": "25/39569408",
+      "edge_w_threshold": "10/139",
+      "fraction_lower": "5/556",
+      "kappa": "2",
+      "retarded_response_lower_at_time": "25/4946176",
+      "short_time_upper_in_hbar_units": "5/71168",
+      "window": [
+        "5/160128",
+        "284672/5"
+      ]
+    }
+  ],
+  "scope": "Exact neighbor commutator matrix elements, finite edge-chain combinatorics, signed Laplacian identities and rational response/window comparisons. Not a numerical many-body propagator."
+}

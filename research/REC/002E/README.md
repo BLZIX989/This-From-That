@@ -1,0 +1,15 @@
+# TFT–REC–002E — Mesh-vanishing refinement
+
+Canonical checkpoint: Jan. 1, 2027, TFT-SYNC-2027-001. Base: REC–002D merge `5b08ab8946090d038c39ed7128b2d6c87d680614` on `tft-rec-002c-collective-lift`. Main at `7e301161505626f9bdf9cd46308ff201d54ba406`; integration [PR #69](https://github.com/BLZIX989/This-From-That/pull/69) is a separate draft. No main update or history rewrite was made.
+
+The ordered edgewise mesh in fixed projective affine charts is conforming and quasi-uniform, with $N_m=4N_0m^3$ after a terminal affine-centroid 1–4 split and $h_m\asymp m^{-1}$. This recovers the REC–002D construction at $m=1$. The final split preserves intermediate exterior flag projectivities; its intrinsic internal transpositions generate the residual $S_3$ action. The real sum-zero charge graph satisfies $I\preceq L_m\preceq 8I$ for all $m$. The twisted finite coboundary over the Klein group has rank $2N_m$ and neutral electric character count $4^{N_m}$.
+
+Two obstructions distinguish geometric coercivity from physical identification. Plain edgewise subdivision admits a color-parallel interior frame, allowing an unweighted Rayleigh quotient $O(m^{-2})$. In the decorated family, norm-two holonomy defects on shrinking loops obstruct any fixed smooth bounded local connection realizing all these charge transports. Positive geometric weights proportional to mesh and vertex masses proportional to mesh cubed imply that every normalized charge eigenvalue diverges like $h_m^{-2}$, conditional on that geometric second-order prescription. No unique physical normalization follows from the unweighted spectral floor.
+
+The full family does not follow from the fixed-count original switch sector. Coarse-to-intermediate path-product equivalence, strict nesting of the decorated meshes, spin reconstruction on irregular cells, physical-state embedding, operator normalization from FM.18, and a physical continuum theorem all remain open. No original dynamics, prior result or Millennium problem is modified or claimed solved.
+
+[Formal derivation (LaTeX)](../../../manuscripts/refinement/TFT_REC_002E_Mesh_Vanishing.tex) · [Equation register](../../../registers/rec/002e-equation-register.csv) · [Dependencies](dependency-register.csv) · [Source map](source-map.csv).
+
+[Exact replay](../../../reproducibility/rec-002e/replay.py) · [Exact results](../../../reproducibility/rec-002e/results.json) · [Lean 4.19 source](../../../formal/lean-4.19/rec-002e/Mesh.lean) · [Local axiom reports](lean-axioms.log) · [Declaration audit](declaration-audit.csv) · [Verification record](verification-result.json) · [SHA-256 manifest](SHA256SUMS).
+
+The replay reproduces determinant, face compatibility, color, projectivity and holonomy checks in the stated test range. Eight local Lean declarations passed with the identical archived dependency lock and Lean 4.19.0. The general geometric, spectral and differential-geometric derivations are analytical, not wholly formalized. Fresh remote scoped CI is required before promotion.

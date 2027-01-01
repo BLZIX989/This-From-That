@@ -1,0 +1,6 @@
+declaration,scope,axioms,status
+TFT.REC.Scale.smooth_cross_bound,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Scale.current_budget,scoped algebraic inequality or identity,"propext, Quot.sound",local-kernel-verified
+TFT.REC.Scale.energy_bound_coeff,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Scale.scale_ratio,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Scale.scale_incompatibility_bound,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified

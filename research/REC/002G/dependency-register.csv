@@ -1,0 +1,11 @@
+order,obligation,depends_on,status,evidence
+1,Recover canonical half-filled Hamiltonian and branch ancestry,FM.05-19; REC-002F,verified F basis and completed scoped/aggregate checks,source-map.csv
+2,Construct gauge-invariant perfect-matched pair trial,REC.002G.01-05,analytical arbitrary spin; exact identity-spin Fock certificate,manuscript; replay
+3,Extend variational bound to true half-filled physical ground states,REC.002G.06-07,"analytic, size-uniform; no small-hopping condition",manuscript
+4,Local density sum rule and intensive current moment,REC.002G.08-10,analytic actual ground states; scoped algebra Lean,manuscript; replay
+5,Force spectral weight into finite window,REC.002G.11-13,analytic; finite moment split Lean; averaged not individual pole,manuscript
+6,Uniform high-energy local response bound,REC.002G.14,analytic; Lean pointwise tail bounds; not global Feshbach,manuscript
+7,Smooth coherent density spectral and finite-time test,REC.002G.15-18,analytic; fixed normalization; not physical scale law,manuscript
+8,Spatially separated density/current spectral matrices and signal propagation,REC.002G.09-18,open; next gate,no propagating pole established
+9,Physical microscopic scaling and intrinsic spin law,REC-002E/F; REC.002G.17,open,original dynamics unchanged
+10,Physical identification and common causal tensor,SLR-DIM-003; steps 8-9,open,no SM/GR or Millennium identification

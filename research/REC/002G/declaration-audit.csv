@@ -1,0 +1,12 @@
+declaration,scope,axioms,status
+TFT.REC.Intensive.occupation_double_commutator,occupation double commutator scalar identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Intensive.fourier_pair_cost,exact Fourier pair energy arithmetic,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Intensive.ritz_numerator,Ritz numerator identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Intensive.ritz_negative,strict rational Ritz negativity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Intensive.matching_energy,scalar matching energy bound,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Intensive.star_norm_count,local current positive-mode norm count,none,local-kernel-verified
+TFT.REC.Intensive.spectral_split,pointwise three-window spectral splitting,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Intensive.window_bound,spectral window bound given moments,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Intensive.window_parameters,threshold parameter identities,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Intensive.tail_weight,positive spectral tail comparison,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Intensive.inverse_tail,inverse response tail comparison,"propext, Classical.choice, Quot.sound",local-kernel-verified

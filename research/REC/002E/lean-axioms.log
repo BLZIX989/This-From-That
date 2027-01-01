@@ -1,0 +1,8 @@
+'TFT.REC.Mesh.rainbow_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Mesh.transposition_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Mesh.weighted_sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Mesh.weighted_sum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Mesh.normalized_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Mesh.normalized_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Mesh.inverse_square_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Mesh.volume_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

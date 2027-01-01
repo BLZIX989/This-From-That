@@ -1,0 +1,11 @@
+order,obligation,depends_on,status,evidence
+1,Recover original FM Hamiltonian and REC-E branch,FM.05-19; REC-002E,verified basis; E scoped and aggregate CI success; stack pending,source-map.csv
+2,Physical one-fermion reducing map and uniform hopping bound,REC.002F.01-05,analytic; exact finite character and adjacency replay; scoped Lean pieces,manuscript
+3,Charged-sector minimal dressing and nondivergence,REC.002F.06-07,analytic all resolutions; exact witnesses; scope one fermion,manuscript; replay
+4,Exact scalar effective block and complementary threshold,REC.002F.08-09,analytic; identity spin and negative hopping benchmark only,manuscript; replay
+5,Macroscopic spectral tail and finite-time convergence,REC.002F.10-12,analytic upper bounds; rational first and second moments; scoped Lean inequalities,manuscript; replay
+6,Local periodic affine dispersion,REC.002F.13-16,analytic Bloch expansion; exact rational cell corrector; no global homogenization,manuscript; replay
+7,Finite energy observable spectral survival,REC.002F.17,analytic stationary neutral flux; exact support count; normalized preparation,manuscript; replay
+8,Half-filled local spectral probe response and intensive Feshbach bounds,FM.31-35; REC.002F.04-17,open; original sufficient extensive bound is nonuniform,next phase
+9,Intrinsic spin reconstruction and physical scaling law,"REC-002E; REC.002F.12,16",open,original dynamics not replaced
+10,"Global homogenization, physical matching and common causal tensor",SLR-DIM-003; steps 8-9,open,no physical continuum or Millennium theorem
