@@ -7,14 +7,24 @@
   "lean_version_target": "4.19.0",
   "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
   "lean_source_sha256": "30efb073bbdd679fd1ade1729a450e9edb7ea7986ffdc5aa34fa8b41b6b0d4fd",
-  "lean_status": "pending-check; local lean/lake unavailable",
+  "lean_status": "remote kernel and axiom audit passed; no local toolchain available",
   "declarations_submitted": 10,
-  "kernel_verified_declarations_this_turn": 0,
-  "sorryAx": "not yet kernel-audited; scoped CI checks axiom reports",
+  "kernel_verified_declarations_this_turn": 10,
+  "sorryAx": false,
   "replay_sha256": "da7b425d238be3d10a746bc375256dbb15ab8bd150e71697c1a6c48d83c0a8bb",
   "results_sha256": "195094a244f3f56f86258470ba98fbab4e1fe1edfefca1f91c16cd4bb0d3371f",
   "exact_replay": "passed twice; byte-identical results",
   "counted_checks": 11012,
   "pdf": "not compiled; pdflatex format missing; alternate tectonic attempt did not produce PDF",
-  "scope": "Finite rational illustrative matrices and scalar inequalities; full operator, analytic-strip and continuum comparison proofs analytical. No original interacting ground state diagonalization or physical clock/field derived."
+  "scope": "Finite rational illustrative matrices and scalar inequalities; full operator, analytic-strip and continuum comparison proofs analytical. No original interacting ground state diagonalization or physical clock/field derived.",
+  "remote_scoped_ci": {
+    "verified_commit": "ec1a25aefeb09795e8fcce8231fc7ecc549f5d05",
+    "run_id": 53190590635,
+    "job_id": 164714795404,
+    "conclusion": "success",
+    "lean_version": "4.19.0 (6caaee842e94)",
+    "axiom_log": "research/REC/002T/lean-axioms.log",
+    "axiom_log_sha256": "287749a6bcb3479e89692497fbac5b9908f49a5719dde4eb7c70d70e6cfd0f52",
+    "log_provenance": "Exact axiom report lines retrieved from successful GitHub Actions job log, with runner timestamps removed. The Lean source is byte-identical to the tested commit."
+  }
 }
