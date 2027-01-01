@@ -114,3 +114,4 @@ formal/lean-4.19/millennium/YangMills.lean,5e3aa859c570c7e894ac4b5780ff633009e9c
 formal/lean-4.19/rec-002a/Switch.lean,fb6c0f3c6db653c2fe3bb2ae3179391f0eb829db743e149af7710217ecc00718,archived-check,research/REC/002A/lean-axioms.log
 formal/lean-4.19/rec-002b/Transport.lean,789f2315ef4552921294f9045c393f2324088b05a0048f17edc60fefcf238b9a,archived-check,research/REC/002B/lean-axioms.log
 formal/lean-4.19/rec-002c/Collective.lean,dd7895241af09403e495700b76714da3482655cf0c8d5080cadfb66bf96b550b,archived-check,research/REC/002C/lean-axioms.log
+formal/lean-4.19/rec-002d/Refinement.lean,6eef6a4293c8980d35863e9c86c3c6b16f5cb83b7c297dc4d3a899f6fbaaccc1,pending-check,

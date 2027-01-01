@@ -213,3 +213,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002B: frozen tetrahedral lift obstruction](../research/REC/002B/README.md) — analytical and exact computational result; eight scoped Lean declarations verified.
 
 - [TFT–REC–002C: collective octahedral lift](../research/REC/002C/README.md) — abstract 4–4 construction, minimum switch factorization and scoped fixed-coordinate/flag obstructions.
+
+- [TFT–REC–002D: nondegenerate radial refinement](../research/REC/002D/README.md) — exterior flag preservation, internal nonflat holonomy, exact local charge spectral floor and mesh-vanishing obstruction.
