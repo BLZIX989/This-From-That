@@ -1,0 +1,24 @@
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002o/ClockCausality.lean:18:18: warning: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002o/ClockCausality.lean:38:5: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002o/ClockCausality.lean:63:5: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002o/ClockCausality.lean:63:18: warning: unused variable `he`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002o/ClockCausality.lean:72:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002o/ClockCausality.lean:75:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.REC.ClockCausality.kinetic_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.hubbard_moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.current_second_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.tail_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.amplitude_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.defect_square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.strong_hubbard_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.scaled_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.quadratic_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.infrared_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.homogeneous_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.ClockCausality.smooth_hubbard_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
