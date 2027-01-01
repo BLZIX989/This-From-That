@@ -9,7 +9,7 @@
   "finite_local_replay": "passed; six tested standard top ranks",
   "tested_cells": 28224,
   "directed_symmetry_checks": 677376,
-  "registered_equations": 22,
+  "registered_equations": 25,
   "lean_declarations": 13,
   "lean_status": "pending remote scoped check",
   "all_resolution_proofs": "analytical",

@@ -9,7 +9,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-For the unchanged closed ordered regular 16-cell REC-E radial-affine CAL.524 reference family, cyclic coordinate symmetry and a Clifford algebra of sign-reflection symmetries are derived at every resolution. The standard one-copy adjacency is exactly four copies of a reduced Hermitian operator; the actual multiplicity problem is simplicity of its upper edge, not merely Kramers degeneracy. Certified finite signed-factor residuals establish simplicity of that reduced edge at the tested resolutions. The new spatial symmetry strengthens MID-E's atomic obstruction to collapse of macroscopic coordinate-source mass from divisibility by eight to divisibility by sixteen. A uniform positive lower bound follows at every sufficiently fine resolution with rank at most twelve. In particular rank eight cannot realize the previously remaining alternating-edge localization mechanism. Rank sixteen collapse would require exactly the eight signed alternating-edge midpoints. Neither eventual rank four nor unconditional source survival, finite positive-energy weight, fixed-distance response or a causal cone is established.
+For the unchanged closed ordered regular 16-cell REC-E radial-affine CAL.524 reference family, cyclic coordinate symmetry and a Clifford algebra of sign-reflection symmetries are derived at every resolution. The standard one-copy adjacency is exactly four copies of a reduced Hermitian operator; the actual multiplicity problem is simplicity of its upper edge, not merely Kramers degeneracy. Certified finite signed-factor residuals establish simplicity of that reduced edge at the tested resolutions. The new spatial symmetry strengthens MID-E's atomic obstruction to collapse of macroscopic coordinate-source mass from divisibility by eight to divisibility by sixteen. A uniform positive lower bound follows at every sufficiently fine resolution with rank at most twelve. In particular rank eight cannot realize the previously remaining alternating-edge localization mechanism. Rank sixteen collapse would require exactly the eight signed alternating-edge midpoints. The coordinate-source spectral Gram matrix is exactly scalar at every resolution, giving the conditional total positive-energy bound for every fixed unit coordinate combination. Neither eventual rank four nor unconditional source survival, finite positive-energy weight, fixed-distance response or a causal cone is established.
 \end{abstract}
 \section{Exact coordinate symmetries}
 Keep the original FM.14--19 Hamiltonian and the conditional geometry and CAL transporter of MID-C--E. Work in one standard flag copy, with Hermitian adjacency $B_m$ and $L_m=4I-B_m$. In integer barycentric coordinates $a_i\ge0$, $\sum a_i=m$, use $x=(a_0,a_0+a_1,a_0+a_1+a_2)$, $x_0=0$ and $x_1,x_2,x_3$ the three cumulative coordinates. The ordered Freudenthal simplices are precisely closures of the chambers cut by
@@ -167,6 +167,26 @@ Therefore at every sufficiently fine resolution with $r_m\le12$,
  \id{22}
 \end{equation}
 No numerical $d$ or $L$ is claimed. This bound uses the exact geometric selection and symmetry of the actual standard reference ground, not a freely chosen wavepacket or artificial source. Combined with MID-D it yields total positive-energy aggregate source weight and ultraviolet tightness under bounded $A_m/m^2$ in these ranks. It does not bound the infrared inverse moment, and therefore does not alone deliver a fixed strictly positive-energy spectral window, retarded propagation or a causal cone.
+
+\section{Fixed coordinate-source spectral covariance}
+One can strengthen the aggregate conclusion without choosing a resolution-dependent source. Let $X_i$ multiply by coordinate $p_i$, $K_m=A_m(\beta_m I-B_m)$ in the standard block, and, for every Borel energy set $W$, define
+\begin{equation}
+ G_m(W)_{ij}=r_m^{-1}\operatorname{Tr}(P_m X_i P_{K_m}(W) X_j),\qquad
+ \nu_{i,m}(W)=G_m(W)_{ii}.
+ \id{23}
+\end{equation}
+All spatial lifts of (04) commute with $P_m$ and $K_m$ and conjugate multiplication by a scalar function to multiplication by its spatially transformed function. A single-coordinate sign change reverses $X_i$ while leaving $X_j$ unchanged for $j\ne i$. Trace invariance forces $G_m(W)_{ij}=0$ for $i\ne j$, including the imaginary part. The cyclic shift permutes the four diagonal entries. Thus
+\begin{equation}
+ G_m(W)=\tfrac14\nu_{\rm agg,m}(W)I_4,\qquad
+ \nu_{\rm agg,m}=\sum_{i=0}^3\nu_{i,m}.
+ \id{24}
+\end{equation}
+In particular $\nu_{\rm agg,m}((0,\infty))=\mathcal W_m$ by the MID-D projector identity. For any fixed real unit vector $v$ and source $X_v=\sum_i v_i X_i$, its spectral measure is exactly $\nu_{\rm agg,m}/4$ at every resolution, and on the fine rank-at-most-twelve sequence (22) implies
+\begin{equation}
+ \nu_{X_v,m}((0,\infty))=\mathcal W_m/4\ge d^2/(128L^2)>0.
+ \id{25}
+\end{equation}
+This removes the need to vary the coordinate source with resolution in the conditional reference-sector total spectral mass result. It also transfers aggregate ultraviolet tightness to each fixed coordinate combination. It is a statement about this four-source Gram matrix, not the universal normalized spatial principal symbol, isotropic physical dispersion, the unresolved infrared moment or a fixed positive-energy window. In particular it does not resolve fixed smooth-source survival for the original interacting energy-current sector in REC.
 
 \section{Remaining gates}
 The actual eventual rank-four conjecture is precisely eventual simplicity of the explicitly derived reduced upper edge, or can be bypassed for coherence by an eventual rank at most twelve theorem. For rank sixteen the only remaining collapse marginal is (19); higher or unbounded ranks require additional control. A uniform lower window bound requires the infrared obligation independently of coherence. REC-N infrared susceptibility, REC-Q signed spectral criterion, REC-R arbitrary-coupling extension and REC-T interacting source selection remain active in parallel. The one-fermion geometry is a specified extension of CAL, not a dynamically selected law. The original Hamiltonian is unchanged. No interacting half-filled result, particle identification, physical scale determination, universal causal principal symbol or GCI milestone upgrade is claimed. Lean declarations check scalar sublemmas; the full geometry, operator and spectral arguments are analytical and finite matrix certificates are replayed independently.

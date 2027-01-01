@@ -21,3 +21,6 @@ MID.001F.19,rank-16 collapse uniform midpoint measure,MID.001D; MID.001E,closed 
 MID.001F.20,even multiplicity compression trace estimates,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
 MID.001F.21,separated eight orbit coherence inequality,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference,analytic
 MID.001F.22,uniform rank <= 12 coherence lower bound,MID.001D; MID.001E,closed ordered radial-affine regular 16-cell CAL standard reference; fine rank <= 12,analytic
+MID.001F.23,coordinate-source spectral Gram matrix,MID.001D.17–20; MID.001F.04,standard block,analytic
+MID.001F.24,exact scalar coordinate-source Gram matrix,MID.001F.04; MID.001F.23,standard block all Borel windows,analytic
+MID.001F.25,fixed unit coordinate source mass lower bound,MID.001F.22–24,rank at most 12 at sufficiently fine resolution,analytic
