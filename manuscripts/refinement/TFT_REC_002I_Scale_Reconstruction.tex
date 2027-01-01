@@ -1,0 +1,104 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002I: Microscopic Scale Reconstruction and Energy Transport}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\section{Canonical setting}
+Use REC--002E's closed four-regular dual graphs with $N_m$ sites and $2N_m$ edges, $h_m\asymp m^{-1}$, and center distances at most $C_g h_m$ on an edge. Retain FM.14--19, with possibly resolution-dependent parameters for conditional comparisons:
+\begin{equation}
+H_m=H_{U,m}+H_{E,m}+a_m T_m,\qquad U_m,\kappa_m>0 .
+\tag{REC.002I.01}
+\end{equation}
+The canonical fixed-parameter case is included. No parameter flow is derived or imposed as physical input. The ground-state density analysis is in the canonical physical half-filled sector with the entire ground projector removed; the energy identity below is operator-level and does not require a ground state.
+\section{Smooth two-point dynamical obstruction}
+For real Lipschitz samples use precisely REC.002G.15's counting normalization:
+\begin{equation}
+O_{f,m}=N_m^{-1/2}\sum_x f(x)(n_x-24),\quad
+F_{f,m}=(1-P_{0,m})O_{f,m}\Omega_m .
+\tag{REC.002I.02}
+\end{equation}
+The previous exact density first-moment sum rule REC.002G.16--17, valid pointwise in the parameters, gives
+\begin{equation}
+0\le M_f=\langle F_{f,m},K_mF_{f,m}\rangle
+\le48|a_m|C_g^2h_m^2\operatorname{Lip}(f)^2.
+\tag{REC.002I.03}
+\end{equation}
+This is a previously established first-moment bound, not a new survival theorem. Define $\mu_{fg}(B)=\langle F_f,P_K(B)F_g\rangle$ on positive energies. Spectral Cauchy--Schwarz, weighted by $E$, gives
+\begin{equation}
+\int E\,d|\mu_{fg}|\le\sqrt{M_fM_g}
+\le48|a_m|C_g^2h_m^2\operatorname{Lip}(f)\operatorname{Lip}(g).
+\tag{REC.002I.04}
+\end{equation}
+Densities commute at time zero; the entire ground contribution is time-independent. Hence for $t\ge0$ the exact retarded response is $\chi_{fg}(t)=(2/\hbar)\operatorname{Im}\int(e^{-iEt/\hbar}-1)d\mu_{fg}(E)$. The inequality $|e^{-iz}-1|\le|z|$ yields
+\begin{equation}
+\boxed{|\chi_{fg,m}(t)|\le
+\frac{96t}{\hbar^2}|a_m|C_g^2h_m^2\operatorname{Lip}(f)\operatorname{Lip}(g).}
+\tag{REC.002I.05}
+\end{equation}
+In particular this holds for fixed spatially separated smooth sources, uniformly on every bounded time interval. It does not assume a uniform norm of $O_f\Omega_m$. Thus even hopping of order $h_m^{-1}$, which evades REC.002H.18's necessary locality constraint, cannot sustain this smooth source response. A nonzero response bounded below along a subsequence at fixed positive time requires
+\begin{equation}
+\limsup_m |a_m|h_m^2>0.
+\tag{REC.002I.06}
+\end{equation}
+This condition is specific to the stated density normalization and fixed clock. It is not sufficient for transport, and no inference is made about other normalized preparations or energy-current spectral measures.
+\section{Microscopic energy current and averaged continuity}
+Fix a symmetric energy allocation (a convention, not uniquely selected by FM.18):
+\begin{equation}
+e_x=H_{U,x}+\tfrac12\sum_{b\ni x}(H_{E,b}+a_mT_b),\qquad H_m=\sum_x e_x.
+\tag{REC.002I.07}
+\end{equation}
+These terms are gauge invariant, even and supported on the site's star. Write $e_x=d_x+q_x$ where $d_x$ consists of Hubbard and electric terms. They obey $[d_x,d_y]=0$, and
+\begin{equation}
+\|d_x\|\le D_m=12U_m+2\kappa_m,\qquad
+\|q_x\|\le A_m=96|a_m|.
+\tag{REC.002I.08}
+\end{equation}
+Indeed there are 24 centered Hubbard flag summands each bounded by $U_m/2$, four half-weighted electric terms and four half-weighted hopping terms of norm at most 48. Define the oriented energy current
+\begin{equation}
+J_{xy}=\frac{i}{\hbar}[e_x,e_y],\qquad J_{yx}=-J_{xy},\qquad
+\dot e_x(t)=-\sum_y J_{xy}(t).
+\tag{REC.002I.09}
+\end{equation}
+The operators are self-adjoint, preserve the physical sector and vanish for $d_G(x,y)>2$, by disjoint even supports. They are exact continuity currents for the chosen allocation, not measured positive energy fluxes. Using the cancellation of the diagonal-block commutator yields
+\begin{equation}
+\|J_{xy}\|\le 2 A_m(2D_m+A_m)/\hbar .
+\tag{REC.002I.10}
+\end{equation}
+Let $\mathcal E_m(f)=N_m^{-1}\sum_x f(x)e_x$. Summing the continuity identity over unordered pairs with any orientation gives
+\begin{equation}
+\dot{\mathcal E}_m(f,t)=N_m^{-1}\sum_{x<y}(f(y)-f(x))J_{xy}(t).
+\tag{REC.002I.11}
+\end{equation}
+There are at most 16 distinct partners per site within graph distance two, giving at most $8N_m$ unordered pairs. The corresponding center separation is at most $2C_gh_m$. Unitarity preserves the current norm, so
+\begin{equation}
+\boxed{\|\mathcal E_m(f,t)-\mathcal E_m(f,0)\|
+\le\frac{32 C_g\operatorname{Lip}(f)|t|}{\hbar}
+h_m A_m(2D_m+A_m).}
+\tag{REC.002I.12}
+\end{equation}
+This is state-independent operator-norm freezing of the specified averaged microscopic energy at fixed couplings and finite time. It neither fixes physical energy per unit volume nor proves a nonzero current expectation or a transport coefficient. The result allows arbitrary physical states and is consistent with local stationary and responsive sectors coexisting.
+\section{Common-scale incompatibility}
+Consider the restricted comparison in which $a_m=s_m a$, $U_m=s_m U$, $\kappa_m=s_m\kappa$ with fixed nonzero $a$, $U,\kappa>0$, and $s_m>0$. This is not a canonical refinement law; it tests the possibility of a single uniform energy or clock conversion. Because $H_m(s_m)=s_m H_m(1)$ exactly, projectors and energy ratios are unchanged and
+\begin{equation}
+e^{-it H_m(s_m)/\hbar}=e^{-i(s_mt) H_m(1)/\hbar}.
+\tag{REC.002I.13}
+\end{equation}
+In the explicitly restricted REC.002F.16 periodic identity-spin negative-hopping scalar benchmark and REC.002F.17 stationary triangular flux preparation, the two scales are
+\begin{equation}
+Q_m=s_m|a|/m^2,\qquad B_m=3s_m\kappa,\qquad
+\boxed{Q_m/B_m=|a|/(3\kappa m^2).}
+\tag{REC.002I.14}
+\end{equation}
+Here $Q_m$ multiplies the exact rational bulk quadratic tensor, not an independently identified macroscopic dispersion in the interacting system. The flux preparation has exact normalized energy $B_m$. If $B_m\to B_*>0$ finite, $s_m\to B_* /(3\kappa)$ and $Q_m\to0$. If $Q_m\to Q_*>0$ finite, $s_m/m^2\to Q_*/|a|$ and $B_m\to\infty$. Therefore
+\begin{equation}
+\boxed{\nexists s_m>0:\quad Q_m\to Q_*\in(0,\infty),\quad B_m\to B_*\in(0,\infty).}
+\tag{REC.002I.15}
+\end{equation}
+Even a common clock rescaling cannot change this ratio. This is a compatibility obstruction across specific benchmark sectors of the same action, conditional on requiring both of those scales to survive as energies. Neither benchmark sector has been identified as an observed field. The result does not preclude physical decoupling of the flux sector, a derived nonuniform renormalization, a different collective sector or independently justified spacetime reconstruction. The quadratic bulk tensor is not a relativistic light cone.
+\section{Scope and next gate}
+The new results are the smooth cross-response inequality, an exact local energy continuity construction and its state-independent averaged transport obstruction, and common-scale incompatibility. No numerical interacting propagation, physical scale law, nonzero transport coefficient, continuum particle, relativistic dispersion or common causal tensor is asserted. Independently derive or obstruct the required collective normalization and construct energy-current spectral measures with size-uniform nonzero lower bounds before identifying continuum motion. The scoped Lean checks algebraic inequalities and exact finite combinatorics only; operator proofs above are analytical.
+\end{document}

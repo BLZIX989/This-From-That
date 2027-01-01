@@ -1,0 +1,11 @@
+declaration,scope,axioms,status
+TFT.REC.Spatial.neighbor_commutator,neighbor scalar commutator sign,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Spatial.row_form,signed edge form identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Spatial.good_fraction,good-edge fraction inequality,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Spatial.finite_cross_window,signed cross-window upper moment,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Spatial.cross_variation,cross variation lower bound,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Spatial.short_time_response,short-time retarded scalar response inequality,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Spatial.chain_count,finite overlapping chain count induction,propext,local-kernel-verified
+TFT.REC.Spatial.chain_exponential_weight,exponential weight for chain tails,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Spatial.physical_distance_envelope,physical-distance exponential envelope,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Spatial.positive_fraction_nonzero,strict positive fraction,"propext, Classical.choice, Quot.sound",local-kernel-verified

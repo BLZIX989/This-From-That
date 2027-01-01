@@ -1,0 +1,235 @@
+{
+  "cases": {
+    "16-cell/m=1": {
+      "cells": 64,
+      "max_partners": 10,
+      "pairs_within_two": 320,
+      "weighted_continuity_identity": "passed"
+    },
+    "16-cell/m=2": {
+      "cells": 512,
+      "max_partners": 10,
+      "pairs_within_two": 2560,
+      "weighted_continuity_identity": "passed"
+    },
+    "16-cell/m=4": {
+      "cells": 4096,
+      "max_partners": 10,
+      "pairs_within_two": 20480,
+      "weighted_continuity_identity": "passed"
+    },
+    "5-cell/m=1": {
+      "cells": 20,
+      "max_partners": 10,
+      "pairs_within_two": 100,
+      "weighted_continuity_identity": "passed"
+    },
+    "5-cell/m=2": {
+      "cells": 160,
+      "max_partners": 10,
+      "pairs_within_two": 800,
+      "weighted_continuity_identity": "passed"
+    },
+    "5-cell/m=3": {
+      "cells": 540,
+      "max_partners": 10,
+      "pairs_within_two": 2700,
+      "weighted_continuity_identity": "passed"
+    },
+    "5-cell/m=4": {
+      "cells": 1280,
+      "max_partners": 10,
+      "pairs_within_two": 6400,
+      "weighted_continuity_identity": "passed"
+    },
+    "5-cell/m=8": {
+      "cells": 10240,
+      "max_partners": 10,
+      "pairs_within_two": 51200,
+      "weighted_continuity_identity": "passed"
+    },
+    "600-cell/m=1": {
+      "cells": 2400,
+      "max_partners": 10,
+      "pairs_within_two": 12000,
+      "weighted_continuity_identity": "passed"
+    },
+    "600-cell/m=2": {
+      "cells": 19200,
+      "max_partners": 10,
+      "pairs_within_two": 96000,
+      "weighted_continuity_identity": "passed"
+    }
+  },
+  "scales": [
+    {
+      "common_scale_exponent": 0,
+      "flux_energy": "6/5",
+      "m": 1,
+      "quadratic_coefficient": "1/3",
+      "ratio": "5/18"
+    },
+    {
+      "common_scale_exponent": 1,
+      "flux_energy": "6/5",
+      "m": 1,
+      "quadratic_coefficient": "1/3",
+      "ratio": "5/18"
+    },
+    {
+      "common_scale_exponent": 2,
+      "flux_energy": "6/5",
+      "m": 1,
+      "quadratic_coefficient": "1/3",
+      "ratio": "5/18"
+    },
+    {
+      "common_scale_exponent": 0,
+      "flux_energy": "6/5",
+      "m": 2,
+      "quadratic_coefficient": "1/12",
+      "ratio": "5/72"
+    },
+    {
+      "common_scale_exponent": 1,
+      "flux_energy": "12/5",
+      "m": 2,
+      "quadratic_coefficient": "1/6",
+      "ratio": "5/72"
+    },
+    {
+      "common_scale_exponent": 2,
+      "flux_energy": "24/5",
+      "m": 2,
+      "quadratic_coefficient": "1/3",
+      "ratio": "5/72"
+    },
+    {
+      "common_scale_exponent": 0,
+      "flux_energy": "6/5",
+      "m": 4,
+      "quadratic_coefficient": "1/48",
+      "ratio": "5/288"
+    },
+    {
+      "common_scale_exponent": 1,
+      "flux_energy": "24/5",
+      "m": 4,
+      "quadratic_coefficient": "1/12",
+      "ratio": "5/288"
+    },
+    {
+      "common_scale_exponent": 2,
+      "flux_energy": "96/5",
+      "m": 4,
+      "quadratic_coefficient": "1/3",
+      "ratio": "5/288"
+    },
+    {
+      "common_scale_exponent": 0,
+      "flux_energy": "6/5",
+      "m": 8,
+      "quadratic_coefficient": "1/192",
+      "ratio": "5/1152"
+    },
+    {
+      "common_scale_exponent": 1,
+      "flux_energy": "48/5",
+      "m": 8,
+      "quadratic_coefficient": "1/24",
+      "ratio": "5/1152"
+    },
+    {
+      "common_scale_exponent": 2,
+      "flux_energy": "384/5",
+      "m": 8,
+      "quadratic_coefficient": "1/3",
+      "ratio": "5/1152"
+    },
+    {
+      "common_scale_exponent": 0,
+      "flux_energy": "6/5",
+      "m": 16,
+      "quadratic_coefficient": "1/768",
+      "ratio": "5/4608"
+    },
+    {
+      "common_scale_exponent": 1,
+      "flux_energy": "96/5",
+      "m": 16,
+      "quadratic_coefficient": "1/48",
+      "ratio": "5/4608"
+    },
+    {
+      "common_scale_exponent": 2,
+      "flux_energy": "1536/5",
+      "m": 16,
+      "quadratic_coefficient": "1/3",
+      "ratio": "5/4608"
+    },
+    {
+      "common_scale_exponent": 0,
+      "flux_energy": "6/5",
+      "m": 32,
+      "quadratic_coefficient": "1/3072",
+      "ratio": "5/18432"
+    },
+    {
+      "common_scale_exponent": 1,
+      "flux_energy": "192/5",
+      "m": 32,
+      "quadratic_coefficient": "1/96",
+      "ratio": "5/18432"
+    },
+    {
+      "common_scale_exponent": 2,
+      "flux_energy": "6144/5",
+      "m": 32,
+      "quadratic_coefficient": "1/3",
+      "ratio": "5/18432"
+    },
+    {
+      "common_scale_exponent": 0,
+      "flux_energy": "6/5",
+      "m": 64,
+      "quadratic_coefficient": "1/12288",
+      "ratio": "5/73728"
+    },
+    {
+      "common_scale_exponent": 1,
+      "flux_energy": "384/5",
+      "m": 64,
+      "quadratic_coefficient": "1/192",
+      "ratio": "5/73728"
+    },
+    {
+      "common_scale_exponent": 2,
+      "flux_energy": "24576/5",
+      "m": 64,
+      "quadratic_coefficient": "1/3",
+      "ratio": "5/73728"
+    },
+    {
+      "common_scale_exponent": 0,
+      "flux_energy": "6/5",
+      "m": 128,
+      "quadratic_coefficient": "1/49152",
+      "ratio": "5/294912"
+    },
+    {
+      "common_scale_exponent": 1,
+      "flux_energy": "768/5",
+      "m": 128,
+      "quadratic_coefficient": "1/384",
+      "ratio": "5/294912"
+    },
+    {
+      "common_scale_exponent": 2,
+      "flux_energy": "98304/5",
+      "m": 128,
+      "quadratic_coefficient": "1/3",
+      "ratio": "5/294912"
+    }
+  ],
+  "scope": "Exact finite graph partner counts, antisymmetric scalar trial-current identities and rational common-scale comparison. No interacting current matrix elements or propagation simulated."
+}

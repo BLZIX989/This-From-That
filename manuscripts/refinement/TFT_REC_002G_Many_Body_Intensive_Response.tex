@@ -1,0 +1,299 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002G: Many-Body Collective Spectral Survival and Intensive Response}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+In the actual canonical half-filled FM.18 Hamiltonian, a perfect
+matching of the terminal REC--002E clusters permits a gauge-invariant
+variational construction with an extensive strictly negative ground
+energy at fixed nonzero hopping. An exact density double-commutator
+sum rule then yields a size-uniform positive, intensive first spectral
+moment for every physical ground state. A local star current norm
+bounds the second moment independently of volume, forcing nonzero
+averaged gauge-invariant density spectral weight into a fixed finite
+positive-energy interval. High-energy local inverse-response tails
+are uniformly controlled. In contrast, coherent smooth macroscopic
+density probes have vanishing first moment and positive-energy weight
+at fixed hopping. These are many-body statements about the unchanged
+Hamiltonian, not a proof of a gap, propagating pole, operator
+Feshbach convergence or physical normalization.
+\end{abstract}
+
+\section{Canonical setting}
+Let $G_m=(X_m,E_m)$ be the finite closed REC--002E family, with
+$N_m=4N_0m^3$, degree four, and mesh $h_m\asymp m^{-1}$.
+Every terminal $K_4$ contains two disjoint internal edges, giving an
+exact perfect matching $\mathcal M_m$ of $G_m$:
+\begin{equation}
+\boxed{|\mathcal M_m|=N_m/2.}
+\tag{REC.002G.01}
+\end{equation}
+The preceding REC--002F commit is
+\texttt{49ec5c2f065c4c41031941892b32b74623e4cf14}.
+Use FM.05--19, including the full physical gauge projector, matter
+carrier $\mathbb C[S_4]\otimes\mathbb C^2$ of dimension 48 per site,
+and twisted electric variables. Restrict to the invariant half-filled
+physical sector $n=24N_m$, with the unchanged Hamiltonian
+\begin{equation}
+H_m=H_{0,m}+a\sum_{xy\in E_m}T_{xy},\quad
+H_{0,m}=H_{U,m}+H_{E,m}\succeq0,\quad a\ne0,\quad U,\kappa>0.
+\tag{REC.002G.02}
+\end{equation}
+All constants below use fixed microscopic energy parameters. The
+argument holds for arbitrary prescribed unitary spin transports
+$S_{xy}$ satisfying FM.16; no intrinsic spin extension is inferred.
+Let $E_{0,m}$ be the lowest energy in this physical number sector,
+$K_m=H_m-E_{0,m}I$, and $\Omega_m$ any normalized ground vector.
+This is the true interacting ground energy within the specified
+sector, not a polarized reference energy. Degeneracy is permitted.
+
+\section{A gauge-invariant matched-pair trial}
+For each matched edge $xy$, choose a unit spin $s$ at $x$ and a unit
+spin $r$ at $y$ orthogonal to $S_{xy}s$. Occupy one fermion in that
+spin at each of the 24 flag orbitals at each site. Use the zero
+electric character on the edge. The normalized atomic pair state
+$u$ has 48 fermions, Hubbard and electric energy zero, and is invariant
+under the local Klein-group action: a nonidentity left multiplication
+on $S_4$ permutes the 24 occupied flags in 12 transpositions, with
+positive determinant. The electric zero character is invariant.
+These site choices may depend on their one matched edge, since the
+trial does not require consistency of spin orientation around loops.
+
+In the link-coordinate representation, for each $h\in V_4$ the
+hopping $T_{xy}(h)$ has 24 possible hops in each direction from $u$.
+The target spin is orthogonal to the occupied one by construction.
+Each resulting hole--doublon state has norm one and they are mutually
+orthogonal, including between the two directions. Moreover for
+distinct $h$ the matter vectors are orthogonal: fixing the source
+hole flag, the four possibilities for the target doublon flag differ
+by the free left action of $V_4$. Consequently the local normalized
+vector $v=T_{xy}u/\sqrt{48}$ is well-defined. The Fourier transform
+on the four link-coordinate values starts from the uniform
+zero-electric state, and the four character components of
+$T_{xy}u$ each have squared norm 12. Thus all components have
+Hubbard energy $U$; three quarters of the norm is in a nonzero
+electric character. Precisely,
+\begin{equation}
+\boxed{\|T_{xy}u\|^2=48,\qquad
+\langle v,H_0v\rangle=D:=U+3\kappa/4.}
+\tag{REC.002G.03}
+\end{equation}
+The pair transporter is gauge covariant, so $T_{xy}$ commutes with
+the local physical gauge action on the two sites and link. It follows
+that $v$ is physical and $u,v$ have 48 fermions. They are orthogonal
+because their site occupations differ. $H_0$ is diagonal in occupation
+and electric character. A hop changes the parity of the occupation
+at $x$, so the diagonal hopping expectations of both $u$ and $v$
+vanish. The compression onto their span is exactly
+\begin{equation}
+\boxed{\left.H_{xy}\right|_{\rm Ritz}=
+\begin{pmatrix}0&a\sqrt{48}\\a\sqrt{48}&D\end{pmatrix},
+\quad
+-\epsilon=\frac{D-\sqrt{D^2+192a^2}}2<0.}
+\tag{REC.002G.04}
+\end{equation}
+This is a Ritz compression, not an invariant two-dimensional
+Hamiltonian. Its lower eigenvector is a valid variational state.
+For rational replay one may instead take
+$u-(a/D)T_{xy}u$, normalized, with exact negative expectation
+\begin{equation}
+e_{\rm rat}=-\frac{48a^2/D}{1+48a^2/D^2}<0.
+\tag{REC.002G.05}
+\end{equation}
+Taking the tensor product (ordered fermionic product) of the
+matched-pair Ritz minimizers, with zero characters on all other
+links, is physical and half filled. Each matched pair has exactly
+48 particles; hopping between distinct pairs changes two separate
+pair numbers, so its expectation is zero. All unmatched electric
+energies vanish and the Hubbard terms are on-site. Therefore the
+variational principle yields
+\begin{equation}
+\boxed{E_{0,m}\le-N_m\epsilon/2.}
+\tag{REC.002G.06}
+\end{equation}
+In particular, since $H_0\succeq0$, for every ground vector
+\begin{equation}
+\boxed{-a\langle T\rangle_{\Omega_m}/N_m\ge\epsilon/2=:c>0.}
+\tag{REC.002G.07}
+\end{equation}
+No small-hopping or large-volume perturbation bound is invoked.
+
+\section{Actual interacting ground-state spectral sum rule}
+Write $n_x=\sum_{f,s}n_{xfs}$, a gauge-invariant number operator.
+It commutes with $H_U,H_E$. Let $P_{0,m}$ be the entire ground
+projector and set $F_x=(I-P_{0,m})(n_x-24)\Omega_m$.
+Define its positive spectral measure $\nu_x$ for $K_m$ and the
+intensive averaged measure
+\begin{equation}
+\bar\nu_m=N_m^{-1}\sum_x\nu_x,\qquad
+\bar M_j=\int_{(0,\infty)} E^j\,d\bar\nu_m(E).
+\tag{REC.002G.08}
+\end{equation}
+They are unnormalized operator-prepared measures. No lower bound
+on the norm of every local probe is assumed. As $0\le n_x\le48$,
+$\nu_x((0,\infty))\le576=:M_0$.
+
+The canonical anticommutation relations give
+$[n_x,C_{yz}]=(\delta_{xz}-\delta_{xy})C_{yz}$ for
+$C_{yz}=c_z^\dag W_{yz}c_y$ (the electric operator commutes with
+matter number). It follows that
+$[n_x,[H,n_x]]=-a\sum_{e\ni x}T_e$.
+For a ground state, the first spectral moment is half the expected
+double commutator, even if the ground is degenerate. Each edge
+appears twice when summed over its endpoints. Hence
+\begin{equation}
+\boxed{
+\bar M_1=-\frac{a}{N_m}\langle T\rangle_{\Omega_m}
+\ge c>0.}
+\tag{REC.002G.09}
+\end{equation}
+This is a many-body, gauge-invariant, all-resolution lower bound.
+
+\section{Intensive current norm and spectral window}
+The second moment of a local number probe is
+$\|[H,n_x]\Omega_m\|^2$. We sharpen the extensive hopping bound
+using just the incident star. In the link-coordinate representation,
+$i[T,n_x]$ is the second quantization of a Hermitian one-body
+current with off-diagonal blocks from the four distinct neighbors
+to the site $x$. These blocks are unitary up to phases. Their row
+operator $B$ has $BB^\dag=4 I_{48}$. The star matrix
+$\begin{psmallmatrix}0&B\\B^\dag&0\end{psmallmatrix}$
+therefore has eigenvalues $+2,-2$ each with multiplicity 48,
+and zeros. Fermionic second quantization has eigenvalues given
+by occupation sums, with largest absolute value 96; outside the
+star it acts trivially. The original link-coordinate operators
+commute and the same norm bound holds in every link-coordinate
+fiber, hence on the physical projection. We obtain
+\begin{equation}
+\boxed{\|[H,n_x]\|\le96|a|,\qquad
+\bar M_2\le M_2:=9216a^2.}
+\tag{REC.002G.10}
+\end{equation}
+This bound holds for all $x$ independently of size. It does not
+use a sum of $O(N)$ edge norms.
+
+For positive thresholds $0<d<R$, split the first moment into
+$(0,d)$, $[d,R]$, and $(R,\infty)$. Positivity gives
+\begin{equation}
+c\le\bar M_1\le
+d M_0+R\bar\nu_m([d,R])+M_2/R.
+\tag{REC.002G.11}
+\end{equation}
+Choose the nonfitted comparison thresholds
+\begin{equation}
+d=c/(4M_0),\quad R=4M_2/c,\quad
+w=c^2/(8M_2)>0.
+\tag{REC.002G.12}
+\end{equation}
+They are independent of $m$. Cauchy--Schwarz gives
+$c^2\le\bar M_1^2\le M_0M_2$, so $d<R$.
+The resulting main survival estimate is
+\begin{equation}
+\boxed{\bar\nu_m([d,R])\ge w>0
+\qquad\text{for every }m\text{ and every }\Omega_m.}
+\tag{REC.002G.13}
+\end{equation}
+The constants are conservative analytic bounds, not a calculated
+gap or a fitted spectral peak. At least a fraction $w/(2M_0)$
+of sites have local weight at least $w/2$ in this interval: if
+$p$ is the fraction, the average is at most $pM_0+w/2$.
+This proves extensive availability of local probes, not positivity
+at each site. Finite measures of total mass at most $M_0$ and bounded
+second moment are tight on $[0,\infty)$. Every weakly convergent
+subsequence of the averaged measures has mass at least $w$ on the
+closed interval $[d,R]$ by the closed-set inequality. We do not
+assume uniqueness of that limiting measure or a nonzero residue
+of an individual pole.
+
+For any single local probe and $\Lambda>0$, the same uniform
+second moment also controls high-energy weight and the truncated
+inverse response:
+\begin{equation}
+\boxed{\nu_x((\Lambda,\infty))\le M_2/\Lambda^2,\qquad
+\int_{(\Lambda,\infty)}\frac{d\nu_x(E)}{E}
+\le M_2/\Lambda^3.}
+\tag{REC.002G.14}
+\end{equation}
+The latter is also an error estimate for truncating the local
+zero-frequency positive spectral response above $\Lambda$,
+provided the untruncated response is considered only when finite.
+For the resolvent kernel $(E-z)^{-1}$ with $|z|\le\Lambda/2$
+the discarded tail is bounded in absolute value by
+$2M_2/\Lambda^3$. This is controlled elimination of high energies
+at the level of a local response, not uniform Feshbach decoupling
+of an entire many-body Hilbert-space block.
+
+\section{Coherent macroscopic density probes}
+Let $f$ be a real Lipschitz function on the fixed spherical domain,
+sampled at the fine cell centers, and define the gauge-invariant
+density observable
+\begin{equation}
+O_{f,m}=N_m^{-1/2}\sum_x f_x(n_x-24).
+\tag{REC.002G.15}
+\end{equation}
+A constant $f$ gives zero identically on the half-filled sector.
+Let $\nu_{f,m}$ be the positive spectral measure of
+$(I-P_{0,m})O_{f,m}\Omega_m$. The exact sum rule for any real
+samples is
+\begin{equation}
+\int E\,d\nu_{f,m}(E)
+=-\frac{a}{2N_m}\sum_{xy\in E_m}
+(f_y-f_x)^2\langle T_{xy}\rangle_{\Omega_m}.
+\tag{REC.002G.16}
+\end{equation}
+An individual edge hopping is the second quantization of a
+one-body unitary off-diagonal link and has norm at most 48.
+Shape control gives $|f_y-f_x|\le C_f h_m$, and $|E_m|=2N_m$.
+Thus, for every fixed $\eta>0$,
+\begin{equation}
+\boxed{0\le\int E\,d\nu_{f,m}\le
+48|a|C_f^2h_m^2,\qquad
+\nu_{f,m}([\eta,\infty))\le48|a|C_f^2h_m^2/\eta.}
+\tag{REC.002G.17}
+\end{equation}
+This is an exact full-Hamiltonian counterpart to REC--002F's
+one-particle smooth-probe collapse. It is an upper bound for the
+specified $N^{-1/2}$ normalization, not a claim about every possible
+normalized macroscopic state. The identity
+$|e^{-iz}-1|^2\le 2|z|$ also implies for fixed real time $\tau$
+\begin{equation}
+\boxed{\|(e^{-i\tau K_m/\hbar}-I)O_{f,m}\Omega_m\|^2
+\le 96|a|C_f^2|\tau|h_m^2/\hbar.}
+\tag{REC.002G.18}
+\end{equation}
+No bound on the preparation norm is required for this estimate.
+A finite nonzero first moment for this specific observable and
+smooth samples requires $|a_m|h_m^2$ bounded away from zero;
+the microscopic dynamics have not supplied such a scale law.
+
+\section{Evidence and next gate}
+The replay constructs disjoint matching pairs on ten finite
+REC--002E meshes, totaling 38,512 cells and 19,256 matched edges.
+For the identity-spin local example it evaluates the exact Fock
+hopping signs for all 24 projectivities and four link values;
+the 48 orthogonal one-hop states per link value, disjoint supports,
+and exact Fourier weights are checked. It checks the local star
+spectrum algebra and rational Ritz moment-window examples without
+full many-body diagonalization. The arbitrary-spin matched trial,
+ground-state variational bound and many-body sum rules are analytical.
+The scoped Lean proofs verify algebraic components only.
+
+This closes a specific intensive-response survival obligation
+without relying on FM.33's extensive band-isolation condition.
+It does not resolve full Feshbach operator convergence, transport
+of local excitations, a propagating pole, relativistic dispersion,
+physical scale identification, SM/GR correspondence or Millennium
+problems. A next investigation should use energy-weighted
+two-point density and current spectral matrices at separated
+locations, derive spatial propagation estimates and determine
+whether a nonzero finite-energy signal propagates at a physically
+identified speed. The mathematical distinction in this result
+is between local spectral availability and coherent smooth-density
+response, not between identified fundamental forces.
+\end{document}

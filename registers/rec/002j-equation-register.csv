@@ -1,0 +1,14 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002J.01,"F_A=(1-P0)A Omega; nu_A; dot A=i[H,A]/hbar",FM.18; REC.002G.08,physical half-filled ground,positive energy source and derivative,definition
+REC.002J.02,"mu_dotA,dotB(S)=hbar^-2 int_S E^2 dmu_AB",REC.002J.01,ground eigenvector,exact current weighting,analytic; rational replay
+REC.002J.03,"N^-1 sum nu_jx([d,R])>=d^2 w/hbar^2; total<=M2/hbar^2",REC.002G.09-13; REC.002J.02,fixed positive window; j_x=dot n_x,intensive local number divergence survival,analytic; scoped Lean
+REC.002J.04,"cross variation of j_x,j_y >=d_H^2 c^2/(512 hbar^2 M2)",REC.002H.08; REC.002J.02,good neighboring edges,local number cross weight,analytic
+REC.002J.05,D=12U+2k; A0=96|a|; B0=D+A0; J0=2A0(2D+A0)/hbar,REC.002I.07-10,symmetric allocation,inherited norm constants,analytic
+REC.002J.06,A_f=N^-1/2 sum f_x e_x; I_f=dot A_f,REC.002I.09-11,fixed smooth sample; counting normalization,gradient-smeared current,definition; continuity
+REC.002J.07,"C_xy=1/2<[e_x,[H,e_y]]>; M1(A_f)=-N^-1 sum_{x<y} C_xy(f_x-f_y)^2",REC.002J.06; FM.18,ground expectation; row sums zero,exact energy first moment,analytic
+REC.002J.08,M1(A_f)<=C1 h^2; C1=20480 B0 hbar J0 Cg^2 Lf^2,REC.002J.05-07,degree four; range four; fixed couplings,energy first moment collapse,analytic; graph support; scoped Lean
+REC.002J.09,M1(I_f)=M3(A_f)/hbar^2<=C3 h^2; C3=1024 b4 b8 B0 J0^2 Cg^2 Lf^2,"REC.002J.02,06",distance-two pairs and anchor locality,current first moment,analytic; replay; scoped Lean
+REC.002J.10,"nu_I((0,infty))<=sqrt(C1 C3) h^2/hbar",REC.002J.08-09,fixed microscopic couplings,total gradient energy current collapse,analytic; scoped Lean
+REC.002J.11,normalized tail<=C1 h^2/(eta sigma^2),REC.002J.08,nonzero preparation norm; eta>0,conditional normalized survival obstruction,analytic; toy exact replay; scoped Lean
+REC.002J.12,"z_m h_m→0 implies nu_zI((0,infty))→0",REC.002J.10,positive multiplicative source scaling,necessary not sufficient scaling,analytic
+REC.002J.13,"abs(retarded I_f,I_g response)<=2sqrt(K_f K_g)h^2/hbar",REC.002J.10,fixed couplings; unscaled current amplitudes; arbitrary time,uniform current response collapse,analytic

@@ -1,0 +1,8 @@
+order,obligation,depends_on,status,evidence
+1,Recover canonical action and predecessor,FM.14-19; REC-002G-I,unchanged; REC-I scoped remote passed,source-map.csv
+2,Current spectral identity and local number-current survival,REC.002G.09-13; REC.002H.08; REC.002J.01-04,analytic; scoped arithmetic,manuscript
+3,Energy first-moment conservation and finite range,REC.002I.07-11; REC.002J.05-08,analytic; exact support replay,manuscript
+4,Total smooth energy-current weight obstruction,REC.002J.08-10,analytic with finite support bounds and scoped algebra,manuscript
+5,Preparation normalization criterion and scaled current obstruction,REC.002J.11-12,analytic necessary only; rational toy examples,manuscript
+6,Energy-current lower bound and physical normalization,REC.002J.08-12,open,no physical identification
+7,Propagating pole and common causal tensor,SLR-DIM-003,open,no physical identification

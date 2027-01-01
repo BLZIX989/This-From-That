@@ -1,0 +1,8 @@
+order,obligation,depends_on,status,evidence
+1,Recover canonical action and predecessor,FM.14-19; REC-002E-H,unchanged; REC-H scoped remote passed,source-map.csv
+2,Smooth cross spectral and retarded response,REC.002G.15-17; REC.002H.02; REC.002I.02-06,analytic with scoped scalar Lean,manuscript
+3,Exact local energy continuity,FM.14-19; REC.002I.07-11,analytic under symmetric allocation,manuscript
+4,Intensive average energy freezing,REC.002I.08-11,analytic and finite graph replay,manuscript; replay
+5,Common-scale obstruction,REC.002F.16-17; REC.002I.13-15,analytic benchmark comparison; exact rational replay and scoped Lean,manuscript
+6,Physical collective normalization and energy-current spectral lower bound,REC.002I.05-15,open,no physical identification
+7,Common relativistic causal tensor,SLR-DIM-003,open,no physical identification
