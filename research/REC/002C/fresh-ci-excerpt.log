@@ -1,0 +1,12 @@
+2027-01-01T08:29:05.1740177Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T08:29:55.8307990Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2027-01-01T08:30:08.5630424Z 'TFT.REC.Collective.boundary_preserved' depends on axioms: [propext]
+2027-01-01T08:30:08.5631272Z 'TFT.REC.Collective.boundary_size' depends on axioms: [propext]
+2027-01-01T08:30:08.5632049Z 'TFT.REC.Collective.face_overlap_at_most_one' depends on axioms: [propext]
+2027-01-01T08:30:08.5632857Z 'TFT.REC.Collective.first_switch_admissible' depends on axioms: [propext]
+2027-01-01T08:30:08.5633585Z 'TFT.REC.Collective.second_switch_admissible' depends on axioms: [propext]
+2027-01-01T08:30:08.5634086Z 'TFT.REC.Collective.two_switch_realization' depends on axioms: [propext]
+2027-01-01T08:30:08.5634556Z 'TFT.REC.Collective.four_removed_edges' depends on axioms: [propext]
+2027-01-01T08:30:08.5635033Z 'TFT.REC.Collective.exterior_flag_conflict' depends on axioms: [propext]
+2027-01-01T08:30:08.5635666Z 'TFT.REC.Collective.antipodal_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T08:30:08.6310189Z Verified 9 scoped declarations and allowed axiom reports.

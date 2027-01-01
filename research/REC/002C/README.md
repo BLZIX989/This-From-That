@@ -6,7 +6,7 @@ A four-to-four octahedral PL replacement preserves the boundary. At least four o
 - [Derivation (TeX)](../../../manuscripts/refinement/TFT_REC_002C_Collective_Lift.tex) · [PDF](../../../manuscripts/refinement/TFT_REC_002C_Collective_Lift.pdf)
 - [Dependencies](dependency-register.csv) · [Source map](source-map.csv) · [Equation subregister](../../../registers/rec/002c-equation-register.csv)
 - [Replay](../../../reproducibility/rec-002c/replay.py) · [Exact results](../../../reproducibility/rec-002c/results.json)
-- [Lean 4.19 source](../../../formal/lean-4.19/rec-002c/Collective.lean) — scoped verification pending.
+- [Lean 4.19 source](../../../formal/lean-4.19/rec-002c/Collective.lean) — scoped CI passed (Lean 4.19.0; nine declarations); [axiom reports](lean-axioms.log), [declaration audit](declaration-audit.csv), [verification result](verification-result.json).
 - [Immutable checksums](SHA256SUMS)
 
 Next: nondegenerate law-derived deformation or scale-changing refinement and intrinsic transport; physical gauge projection, state map, Hamiltonian and uniform spectral bounds remain open. No original source or prior REC equation register modified.

@@ -1,0 +1,10 @@
+declaration,scope,axioms,status
+TFT.REC.Collective.boundary_preserved,canonical four-cell bit-mask boundary only,propext,kernel-verified
+TFT.REC.Collective.boundary_size,canonical boundary eight faces,propext,kernel-verified
+TFT.REC.Collective.face_overlap_at_most_one,canonical cell pairs,propext,kernel-verified
+TFT.REC.Collective.first_switch_admissible,canonical first graph move,propext,kernel-verified
+TFT.REC.Collective.second_switch_admissible,canonical second graph move,propext,kernel-verified
+TFT.REC.Collective.two_switch_realization,canonical target dual equality,propext,kernel-verified
+TFT.REC.Collective.four_removed_edges,canonical deleted-edge count,propext,kernel-verified
+TFT.REC.Collective.exterior_flag_conflict,"two incompatible scalar constraints, not projectivity reconstruction",propext,kernel-verified
+TFT.REC.Collective.antipodal_relation,"linear relation only, not full determinant theorem","propext, Classical.choice, Quot.sound",kernel-verified
