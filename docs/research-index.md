@@ -229,3 +229,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002J: collective normalization and emergent physical transport](../research/REC/002J/README.md) — positive local number-current divergence, total smooth energy-current spectral collapse and variance-dependent normalization obstruction; scoped local Lean verification.
 
 - [TFT–REC–002K: ground-state energy-current survival and physical source reconstruction](../research/REC/002K/README.md) — edge number-current lower bound, uniform energy-reference shift ambiguity, invariant Schur window criterion, and exact mixed-path energy current trial activity; scoped local Lean verification.
+
+- [TFT–REC–002L: mixed-path energy-current ground-state coercivity](../research/REC/002L/README.md) — exact hopping reconstruction, uniform positive ground-trace mixed-current positive-energy weight, conditional first-moment coercivity and soft-weight alternative; scoped local Lean verification.

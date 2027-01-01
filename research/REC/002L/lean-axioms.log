@@ -1,0 +1,11 @@
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002l/Coercivity.lean:10:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.REC.Coercivity.incidence_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Coercivity.constant_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Coercivity.mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Coercivity.positive_from_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Coercivity.inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Coercivity.conditional_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Coercivity.basis_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Coercivity.soft_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Coercivity.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
