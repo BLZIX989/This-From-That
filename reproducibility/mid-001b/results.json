@@ -1,0 +1,60 @@
+{
+  "adjoint_nullity_checks": 12,
+  "certificate": "MID.001B exact rational finite diagnostics",
+  "distinct_center_examples": 4,
+  "examples": {
+    "antipodal_root_pair": {
+      "adjoint_parallel_dimensions_per_copy": [
+        0,
+        1,
+        0
+      ],
+      "stereographic_side_lengths_squared": [
+        "1",
+        "4",
+        "5"
+      ]
+    },
+    "collinear": {
+      "adjoint_parallel_dimensions_per_copy": [
+        1,
+        2,
+        0
+      ],
+      "stereographic_side_lengths_squared": [
+        "1",
+        "4",
+        "1"
+      ]
+    },
+    "equilateral": {
+      "adjoint_parallel_dimensions_per_copy": [
+        0,
+        1,
+        1
+      ],
+      "stereographic_side_lengths_squared": [
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    "irregular": {
+      "adjoint_parallel_dimensions_per_copy": [
+        0,
+        1,
+        0
+      ],
+      "stereographic_side_lengths_squared": [
+        "2",
+        "5",
+        "5"
+      ]
+    }
+  },
+  "flag_triangle_checks": 24,
+  "half_integer_floor": "(3/2)*(2-sqrt(3))",
+  "oriented_triangle_checks": 96,
+  "root_axis_and_chord_checks": 12,
+  "scope": "exact finite algebra, not actual refined mesh calibration or interacting diagonalization"
+}

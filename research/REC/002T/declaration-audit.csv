@@ -1,0 +1,11 @@
+declaration,scope,axioms,status
+TFT.REC.SourceSelection.current_mass_constant,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",remote-kernel-verified
+TFT.REC.SourceSelection.window_lower,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",remote-kernel-verified
+TFT.REC.SourceSelection.window_upper,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",remote-kernel-verified
+TFT.REC.SourceSelection.tail_cap,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",remote-kernel-verified
+TFT.REC.SourceSelection.lorentz_denominator_order,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",remote-kernel-verified
+TFT.REC.SourceSelection.gaussian_square_completion,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",remote-kernel-verified
+TFT.REC.SourceSelection.gaussian_exponent_bound,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",remote-kernel-verified
+TFT.REC.SourceSelection.linear_continuity_transfer,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",remote-kernel-verified
+TFT.REC.SourceSelection.locality_budget,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",remote-kernel-verified
+TFT.REC.SourceSelection.two_source_positive,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",remote-kernel-verified
