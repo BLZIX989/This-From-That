@@ -1,0 +1,26 @@
+{
+  "lean_version": "4.19.0 (6caaee842e94)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lake_manifest_sha256": "a77b466c9d8cbd7b09b6685f4c02f06fe08d72a2919989ff4a9d0a4097a97af3",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "basis_commit": "0316f11f8abebff163b2d7b650dad43890bf3080",
+  "predecessor_scoped_ci": {
+    "run_id": 53156028608,
+    "conclusion": "success"
+  },
+  "conclusion": "local success; fresh scoped CI pending",
+  "declarations": 12,
+  "sorryAx": false,
+  "lean_source_sha256": "99e8431d94707796689d1e3f827d6f699aa3242057cf6a29664ab709b7017155",
+  "axiom_log_sha256": "01453db703ccff8d830747e5e41aae1014b4efdd5ad57966cdab87eba6d7a515",
+  "replay_sha256": "95afe3fc9e3cd028c16e2e8f523bfbff04186ecfbffc3f0c142cf4ebb1b5822e",
+  "results_sha256": "e4aee5c06528f002715a3aaf1ba053dd07882a4fe7d30f7e4372e012d6f9a12e",
+  "exact_replay": "passed; repeat byte comparison",
+  "scope": "Scoped scalar algebra only; operator and ground-trace proofs analytical; no numerical interacting ground spectrum.",
+  "latex_compile": "not completed: local pdflatex installation lacks pdflatex.fmt; no PDF claimed"
+}

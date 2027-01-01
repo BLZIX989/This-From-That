@@ -1,0 +1,15 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002N.01,R^*R=12I-L; 0<=L<=12I,REC.002E; REC.002M.14,closed terminal cluster geometry,unsigned exterior line incidence,analytic; exact replay
+REC.002N.02,"int w dmu_B=N^-1 <v,Gv>; G=[[I/18,-R/12],[-R^*/12,3I/2]]",REC.002M.13-15; REC.002N.01,nonnegative spectral weight,exact source-frame Gram,analytic; exact replay
+REC.002N.03,G_EE-G_EI G_II^-1 G_IE=L/8,REC.002N.01-02,source-coordinate operator,exact Schur complement,analytic; scoped Lean; replay
+REC.002N.04,det(G-zI)=(1/18-z)^(n_I-n_E) product_j(z^2-14z/9+ell_j/144),REC.002N.01-03,ell_j line Lap spectrum,exact frame characteristic polynomial,analytic; scoped scalar Lean; five determinant evaluations
+REC.002N.05,g±=(14/9±sqrt((14/9)^2-ell/36))/2; g-g+=ell/144,REC.002N.04,line Lap eigenvalues,paired source spectrum,analytic
+REC.002N.06,ell/224<=g_-(ell)<=ell/216,REC.002N.05,0<=ell<=12,sharp scale comparison bounds; not quantum energy,analytic; scoped Lean
+REC.002N.07,det(L-zI)=(8-z)^n det(L_P-zI),REC.002N.01; REC.002E,closed simple parent dual four-regular,line/parent Laplacian spectrum,analytic; replay incidence
+REC.002N.08,N^-1||v(W)||^2<=D0=4608,REC.002M.13; REC.002H.07,indicator positive energies; true ground trace,uniform edge-source budget,analytic
+REC.002N.09,gamma S_gamma(W)<=mu_B(W)<=gamma D0+(14/9)S_gamma(W),"REC.002N.02,05,08",gamma>0; spectral projector of source Gram,joint quantum-spatial control,analytic; scoped Lean
+REC.002N.10,"limsup S_gamma((0,eta))<(9/14)(F^2/U_J-gamma D0)",REC.002N.09; REC.002M.04,fixed eta>0; gamma=F^2/(8 U_J D0),sufficient criterion; actual bound open,analytic conditional; scoped Lean
+REC.002N.11,"S_gamma((0,eta_m))>=(9/14) F^2/(8 U_J)",REC.002M.06; REC.002N.09,eta_m=4 U_B Q_m/F^2; fixed gamma as above,necessary active source weight under collapse,analytic conditional; scoped Lean
+REC.002N.12,"||[A_u(t),B_v]||<=C_s norm(A_u)norm(B_v) exp(-mu r/(C_g h)+672 exp(mu)|a_m|t/hbar)",REC.002H.13-17,bounded support even physical observables; separated geometry,locality extension,analytic
+REC.002N.13,sup retarded response <=C C_s/hbar h^-p exp(-mu r/(C_g h)+672 exp(mu)|a_m|tau_m T/hbar),REC.002N.12,polynomial norm sums; separated local sources,collective transport obstruction if h|a|tau->0,analytic
+REC.002N.14,liminf_sub h|a_m|tau_m>=mu r hbar/(672 exp(mu) C_g T),REC.002N.13,nonzero responding subsequence,necessary scale condition; not sufficient,analytic
