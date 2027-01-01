@@ -1,0 +1,10 @@
+declaration,scope,axioms,status
+TFT.REC.Interior.kernel_identity,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Interior.kernel_nonneg,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Interior.kernel_max,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Interior.kernel_low,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Interior.kernel_high,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Interior.interior_window,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Interior.penalty_selection,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Interior.commutator_moment_test,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Interior.even_witness,scoped scalar algebra only,"propext, Classical.choice, Quot.sound",local-kernel-verified

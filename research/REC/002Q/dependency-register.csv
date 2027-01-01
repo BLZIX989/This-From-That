@@ -1,0 +1,6 @@
+order,obligation,depends_on,status,evidence
+1,reconcile actual REC-P merger,FM.14-19; REC-P,prior scoped CI success; original unchanged,source-map.csv
+2,endpoint-blind criterion and finite-time bound,"REC.002P.01,11-15",analytical equivalence; actual smooth positivity open,REC.002Q.01-09
+3,actual UV endpoint obstruction for mesh-dependent probes,"REC.002O.04,13,17",analytical under diagnostic scale assumptions,REC.002Q.10-17
+4,mixed current local coercivity and finite-time witness,REC.002L; REC.002M; REC.002P.19,analytical conditional witness; actual expectation and REC-N open,REC.002Q.18-24
+5,physical interpretation,SLR-DIM-003; independent SM/GR,open; no physical field identification,physical-matching-gates.md

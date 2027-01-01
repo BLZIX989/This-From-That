@@ -1,0 +1,25 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002Q.01,chi(t)=-2/hbar int sin(Et/hbar)/E d sigma; |chi|<=2Ct/hbar^2,"REC.002P.01,11-14",fixed smooth source; bounded A eps²,uniform response,analytic
+REC.002Q.02,D(lambda)=-lambda²/2 int exp(-lambda t/hbar) chi(t)dt=int lambda²/(lambda²+E²) d sigma,REC.002Q.01,lambda>0,exact Abel response,analytic
+REC.002Q.03,W=D(2lambda)-D(lambda)=int k(E/lambda) d sigma; k(x)=3x²/((4+x²)(1+x²)),REC.002Q.02,lambda>0,endpoint-blind kernel,analytic; Lean; replay
+REC.002Q.04,"0<k(x)<=min(1/3,3x²/4,3/x²)",REC.002Q.03,x>0,sharp max and endpoint envelopes,analytic; Lean; replay
+REC.002Q.05,delta=lambda sqrt(w/(3C)); R=lambda sqrt(12C/w),REC.002Q.04,W>=w>0; total<=C,window selection,analytic
+REC.002Q.06,"sigma([delta,R])>=3w/2; mu([delta,R])>=3w/(2R)",REC.002Q.04-05,same,quantitative interior criterion,analytic; Lean algebra; replay
+REC.002Q.07,"W>=3(d/lambda)^2/((4+(r/lambda)^2)(1+(r/lambda)^2)) sigma([d,r])",REC.002Q.03,0<d<r,reverse interior implication,analytic
+REC.002Q.08,|D-D^T|<=C(1+lambda T/hbar)exp(-lambda T/hbar),REC.002Q.01-02,T>0,uniform finite-time truncation,analytic
+REC.002Q.09,"nu_filtered([delta,R])>=delta/hbar² (lambda²/(lambda²+R²))² 3w/2",REC.002Q.06; REC.002P.03,conditional witness,filtered current lower bound,analytic
+REC.002Q.10,s_z(x)=(-1)^(z dot v_x); E_z s_z(x)s_z(y)=delta_xy,REC.002E; REC.002G,distinct nonzero binary site labels,pairwise orthogonal finite sign frame,analytic; replay
+REC.002Q.11,O_z=eps/sqrt(N) sum s_z(x)(n_x-24),REC.002Q.10; REC.002G.16,mesh-dependent coefficients,diagnostic probe; not fixed smooth f,definition
+REC.002Q.12,E_z mu_Oz=eps² bar mu_n; E_z M_j(O_z)=eps² bar M_j(n),REC.002Q.10-11,any ground trace,exact spectral frame identity,analytic; replay
+REC.002Q.13,E M1>=q=c_L D_-; E M0<=576 eps²; M1<=C=192D_+,"REC.002O.04,13,17; REC.002Q.12",D_-<=A eps²<=D_+; b<=A; u/A<=L,actual ground trace under diagnostic scale,analytic
+REC.002Q.14,exists z: M1-q M0/(1152 eps²)>=q/2,REC.002Q.13,same,finite family existence; selection depends on ground,analytic; Lean; replay
+REC.002Q.15,q/2<=M1<=C; M0<=1152 C eps²/q,REC.002Q.14,selected probe,nonzero first moment and vanishing variance,analytic; Lean
+REC.002Q.16,"sigma((0,R])<=1152 CR eps²/q; sup_t |chi|<=2304 C eps²/(q hbar)",REC.002Q.15,fixed R; selected probe,all weighted limit mass at infinity; no response,analytic
+REC.002Q.17,W<=lambda M0; nu_filtered total<=lambda² M0/(4hbar²)->0,REC.002Q.15; REC.002P.05,fixed lambda; selected probe,UV saturation despite sum rule,analytic
+REC.002Q.18,C_even(t)=int cos(Et/hbar) d zeta,REC.002P.19; REC.002L.11,fixed canonical couplings; true ground trace,signed mixed response,analytic
+REC.002Q.19,"D2=int E² d zeta=-sgn(a)/N Im sum Tr rho [H,[H,J_p]] B_p",REC.002Q.18; REC.002L.11,fixed couplings; ground trace,bounded-patch witness,analytic; illustrative replay
+REC.002Q.20,|D2|²<=Q M3(B),REC.002Q.19; REC.002M.02-06,spectral Cauchy-Schwarz,weighted mixed coercivity test,analytic; replay
+REC.002Q.21,L(r)=2(2*3^(r+1)-1)(D+A0); ||ad_H^k B_p||<=||B_p|| prod_{j<k} L(3+2j),REC.002K.09; REC.002L,degree four; local star energy; fixed couplings,uniform support recursion; same for J,analytic
+REC.002Q.22,M3(B)<=sqrt(M2 M4)<=U_B L(3)^2 L(5)=B3,REC.002Q.21; REC.002M.02,B norm ceiling; 3 paths per site,uniform third moment,analytic
+REC.002Q.23,Q>=|D2|²/B3,"REC.002Q.20,22",fixed canonical couplings,conditional uniform lower; actual D2 open,analytic; Lean; replay
+REC.002Q.24,"|C(0)-C_even(t)-t² D2/(2hbar²)|<=t^4 Z4/(24hbar^4); if |D2|>=d, t²<=6d hbar²/Z4 then change>=d t²/(4hbar²)","REC.002Q.19,21; REC.002P.19",fixed canonical couplings; uniform local moments,finite-time local witness; actual condition open,analytic; scoped Lean
