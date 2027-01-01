@@ -217,3 +217,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002D: nondegenerate radial refinement](../research/REC/002D/README.md) — exterior flag preservation, internal nonflat holonomy, exact local charge spectral floor and mesh-vanishing obstruction.
 
 - [TFT–REC–002E: mesh-vanishing refinement](../research/REC/002E/README.md) — conforming quasi-uniform geometry, exact dimensionless charge bounds, twisted rank, smooth-holonomy obstruction and conditional geometric normalization divergence; local scoped Lean verification.
+
+- [TFT–REC–002F: collective spectral survival and physical scale reconstruction](../research/REC/002F/README.md) — exact one-fermion neutral reduction, finite charge cost and stationary electric spectral survival, quantitative macroscopic scalar freezing and exact affine bulk dispersion tensor; local scoped Lean verification.

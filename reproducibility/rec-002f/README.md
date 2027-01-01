@@ -1,0 +1,5 @@
+# REC–002F exact replay
+
+From the repository root, run `python reproducibility/rec-002f/replay.py | cmp - reproducibility/rec-002f/results.json`. No third-party Python packages are required.
+
+The program checks the Walsh character identities and coset/character transport, constructs the refinements by the archived REC–002E integer formula, explicitly constructs the neutral six-sheet adjacency and checks its scalar restriction, counts neutral triangle fluxes and one-site charge dressings, and computes exact rational first and second spectral moments of centered scalar trials. The first moments bound the scalar gap above, but are not eigenvalue estimates with a certified lower bound. The ten closed mesh samples total 38,512 fine tetrahedra. The periodic affine reference separately constructs all 48 edge orbits of the 24-cell period, solves its pinned corrector with rational Gaussian elimination, and checks its exact tensor and determinant. This is not a simulation of the full many-body Hamiltonian or a global continuum solution.
