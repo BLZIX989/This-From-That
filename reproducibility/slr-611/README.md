@@ -50,3 +50,20 @@ From this directory, Python 3.10+ with standard library only
     diff -r results replay
 
 Four tests cover all 12 response rows, upstream probability endpoints (absolute tolerance 1e-12), threshold equations, boundary cases and 500 deterministic random probability measures. Floating-point arithmetic does not enclose ground or rounding errors. No inference of a stable particle, an experimental scale or thermodynamic persistence follows here.
+
+## Inverse-moment refinement
+
+[Proof and assumptions](../../docs/spectral-legendre/proofs.pdf) · [Results](tangent.csv) · [Registry](../../registers/slr/)
+
+At the same cutoff and frequency, the vector inverse moment supplies a second bound without any assumed sector floor. With $v\le F_v$, $F_s\le u$, $B_v\ge\int E^{-1}d\nu_v$,
+
+$$
+D\ge \frac{25v/36-1/17-2B_v/15}{12/25-1/17}-425u/36 .
+$$
+
+At ρ = 9 the conditional lower bounds are 0.059560 and 0.211523 for four and six sites. At ρ = 64 they are 0.281741 and 0.443583. These improve all four ordinary matched-transform margins. The separate four-site archive transform at ρ = 9 still gives 0.149552. The comparisons use the recorded four-site norm and the six-site norm reconstructed from nonzero residual and error columns. Exact arithmetic on CSV decimals does not enclose solver or input errors.
+
+    python3 tangent.py | diff - tangent.csv
+    python3 -m unittest -v
+
+The two additional tests cover archived pairs and 500 rational examples. The [Lean comparison](../../formal/lean-4.19/slr/SLR.lean) includes finite sums and sufficient conditions for all large sizes. A size-uniform microscopic estimate remains open.

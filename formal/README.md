@@ -1,5 +1,9 @@
 # Formal verification
 
+## TFT-SLR through 611
+
+[SLR.lean](lean-4.19/slr/SLR.lean) adds 48 checked declarations with [dependency reports](logs/slr.log). The module is registered for the standard Lean replay. The [equation crosswalk](../registers/slr/) separates checked components from mathematical assumptions and historical status. The new finite comparison uses inverse moments without requiring a positive sector gap. Establishing its uniform hypotheses for the Hamiltonian remains open.
+
 ## Reverse reconstruction branch extension — TFT-REV-002
 
 The branch adds [REV-001](lean-4.19/rev-001/ReferenceKernels.lean) (10 reports, [archived compiler output](logs/rev-001-reference-kernels.log)) and [REV-002](lean-4.19/rev-002/ChiralStress.lean) (18 reports, [archived compiler output](logs/rev-002-chiral-stress.log)) to the inherited baseline. The latter was locally checked with the pinned Lean 4.19.0/Mathlib revision, and the finite Z₆ center theorem is axiom-free. The other reports use only permitted foundational axioms. No source bytes of older modules are changed. Both are registered as archived-check; the repository verification script automatically selects them on fresh CI. These are scoped algebraic reference theorems, including actual four-component scalar stress and improvement contractions, not full SM/GR quantum or continuum proofs. Counts below describe the previous UG baseline rather than these additional versions.
