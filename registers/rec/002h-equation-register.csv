@@ -1,0 +1,19 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002H.01,H_m=H_U+H_E+a sum T_e,FM.05-19; REC.002G.02,"physical half-filled sector, fixed nonzero a, U,kappa>0",canonical unchanged Hamiltonian,canonical input
+REC.002H.02,"mu_xy(B)=<F_x,P_K(B)F_y>; M_xy^j=int E^j dmu_xy",FM.21-23; REC.002G.08,ground-projected local density; entire ground projector,matrix-valued positive spectral measure; complex offdiagonal,definition; analytic positivity and row sums
+REC.002H.03,"|mu_xy|((0,infty))<=M0=576; int E^2 d|mu_xy|<=M2=9216a^2","REC.002G.08,10; REC.002H.02",finite spectral decomposition and Cauchy-Schwarz,uniform cross total variation and weighted bound,analytic
+REC.002H.04,"Re M_xy^1=(1/2)<[n_x,[H,n_y]]>",REC.002H.02; FM.18,arbitrary physical half-filled ground vector,exact spatial double-commutator identity,analytic
+REC.002H.05,Re M_xy^1=diag sum w_xz or -w_xy; w_xy=-a<T_xy>/2,"REC.002H.04; REC.002G.09,16",simple graph and gauge invariant number operators,signed weighted Laplacian; PSD real quadratic form,analytic; exact local commutator and signed-form replay; Lean scalar
+REC.002H.06,mean_edges w_e=-a<T>/(4N)>=c/4,REC.002G.07; REC.002H.05,degree four; c=epsilon/2>0,intensive mean spatial response,analytic
+REC.002H.07,fraction(w_e>=c/8)>=c/(192|a|),REC.002H.06; ||T_e||<=48,fixed nonzero hopping and ground state,extensive positive fraction of good edges,analytic; Lean scalar
+REC.002H.08,"Re int_[d,R] E dmu_xy<=-c/16; |mu_xy|([d,R])>=c^2/(512 M2)","REC.002H.03,07","good edge; d=c/(32M0),R=32M2/c",finite-energy cross variation survival; not pole,analytic; Lean scalar signed window
+REC.002H.09,"chi_xy ret(t)=-(i/hbar)<[O_x(t),O_y]>",FM.20; REC.002H.02,positive time; stationary physical ground,retarded density response,definition
+REC.002H.10,|chi_xy ret(t)+(2t/hbar^2)Re M_xy^1|<=M2t^2/hbar^3,"REC.002H.03,09",real t>=0; spectral expansion and same-time commuting densities,uniform short-time expansion,analytic
+REC.002H.11,chi_xy ret(t)>=c t/(8 hbar^2)>0 for 0<t<=c hbar/(8M2),"REC.002H.07,10",good edge; full retarded density response,nonzero neighboring response,analytic; rational replay; Lean scalar comparison
+REC.002H.12,Phi_e(t)=a exp(iH0t/hbar) T_e exp(-iH0t/hbar); ||Phi_e||<=48|a|,FM.14-18; REC.002H.01,on-site and single-link H0; edge transport unitary; even CAR,interaction-picture local support and norm,analytic
+REC.002H.13,"C_B(X,t)<=C_B(X,0)+(2J/hbar) sum touching edges int_0^t C_B(e,s) ds",REC.002H.12,even supported observables; t>=0; J=48|a|,commutator recurrence via Jacobi/unitary homogeneous evolution,analytic
+REC.002H.14,"||[O_x(t),O_y]||<=1152 sum_n>=d 4*7^(n-1)*(2Jt/hbar)^n/n!",REC.002H.13,distinct vertices; bounded degree four; edge chain lengths,factorial spatial response envelope,analytic; exact chain replay; Lean finite chain count
+REC.002H.15,|chi_xy ret(t)|<=(1152/hbar) exp(-mu d_G+672 exp(mu)|a|t/hbar),REC.002H.14,mu>0; t>=0,Lieb-Robinson upper envelope; not a dispersion,analytic exponential series; Lean termwise weight
+REC.002H.16,"d_G(x,y)>=r_m(x,y)/(C_g h_m)",REC.002E.04,"fixed geometric domain, adjacency shares face",metric graph distance comparison,analytic; Lean scalar envelope comparison
+REC.002H.17,"sup_r_m>=r,0<=t<=T |chi|<=(1152/hbar) exp(-mu r/(C_g h_m)+672 exp(mu)|a|T/hbar)->0",REC.002H.15-16,"r,T>0; fixed hopping or h_m|a_m|->0",fixed-distance fixed-time local retarded response obstruction,analytic; Lean exponential comparison
+REC.002H.18,limsup h_m|a_m|>=mu*r*hbar/(672 exp(mu) C_g T)>0,REC.002H.17,nonzero fixed-distance response lower bound along subsequence; T>0,necessary hopping scale; not sufficient or derived scale law,analytic logarithmic rearrangement

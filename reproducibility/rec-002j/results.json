@@ -1,0 +1,562 @@
+{
+  "ball_bounds": [
+    1,
+    5,
+    17,
+    53,
+    161,
+    485,
+    1457,
+    4373,
+    13121
+  ],
+  "cases": {
+    "16-cell/m=1": {
+      "cells": 64,
+      "distance_two_pairs": 320,
+      "max_partners": 10,
+      "sampled_ball_sizes": [
+        [
+          1,
+          5,
+          11,
+          23,
+          38,
+          50,
+          59,
+          63,
+          64
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          38,
+          50,
+          59,
+          63,
+          64
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          38,
+          50,
+          59,
+          63,
+          64
+        ]
+      ]
+    },
+    "16-cell/m=2": {
+      "cells": 512,
+      "distance_two_pairs": 2560,
+      "max_partners": 10,
+      "sampled_ball_sizes": [
+        [
+          1,
+          5,
+          11,
+          23,
+          40,
+          60,
+          90,
+          122,
+          166
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          40,
+          60,
+          90,
+          122,
+          166
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          39,
+          59,
+          83,
+          115,
+          154
+        ]
+      ]
+    },
+    "16-cell/m=4": {
+      "cells": 4096,
+      "distance_two_pairs": 20480,
+      "max_partners": 10,
+      "sampled_ball_sizes": [
+        [
+          1,
+          5,
+          11,
+          23,
+          40,
+          60,
+          90,
+          122,
+          166
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          40,
+          60,
+          90,
+          122,
+          166
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          39,
+          59,
+          83,
+          115,
+          154
+        ]
+      ]
+    },
+    "5-cell/m=1": {
+      "cells": 20,
+      "distance_two_pairs": 100,
+      "max_partners": 10,
+      "sampled_ball_sizes": [
+        [
+          1,
+          5,
+          11,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        [
+          1,
+          5,
+          11,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        [
+          1,
+          5,
+          11,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      ]
+    },
+    "5-cell/m=2": {
+      "cells": 160,
+      "distance_two_pairs": 800,
+      "max_partners": 10,
+      "sampled_ball_sizes": [
+        [
+          1,
+          5,
+          11,
+          23,
+          35,
+          52,
+          76,
+          99,
+          131
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          40,
+          66,
+          89,
+          116,
+          135
+        ],
+        [
+          1,
+          5,
+          11,
+          21,
+          29,
+          46,
+          62,
+          88,
+          110
+        ]
+      ]
+    },
+    "5-cell/m=3": {
+      "cells": 540,
+      "distance_two_pairs": 2700,
+      "max_partners": 10,
+      "sampled_ball_sizes": [
+        [
+          1,
+          5,
+          11,
+          23,
+          35,
+          52,
+          76,
+          99,
+          135
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          41,
+          70,
+          106,
+          157,
+          208
+        ],
+        [
+          1,
+          5,
+          11,
+          21,
+          29,
+          46,
+          62,
+          88,
+          110
+        ]
+      ]
+    },
+    "5-cell/m=4": {
+      "cells": 1280,
+      "distance_two_pairs": 6400,
+      "max_partners": 10,
+      "sampled_ball_sizes": [
+        [
+          1,
+          5,
+          11,
+          23,
+          35,
+          52,
+          76,
+          99,
+          135
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          41,
+          70,
+          106,
+          161,
+          220
+        ],
+        [
+          1,
+          5,
+          11,
+          21,
+          29,
+          46,
+          62,
+          88,
+          110
+        ]
+      ]
+    },
+    "5-cell/m=8": {
+      "cells": 10240,
+      "distance_two_pairs": 51200,
+      "max_partners": 10,
+      "sampled_ball_sizes": [
+        [
+          1,
+          5,
+          11,
+          23,
+          35,
+          52,
+          76,
+          99,
+          135
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          40,
+          68,
+          106,
+          158,
+          222
+        ],
+        [
+          1,
+          5,
+          11,
+          21,
+          29,
+          46,
+          62,
+          88,
+          110
+        ]
+      ]
+    },
+    "600-cell/m=1": {
+      "cells": 2400,
+      "distance_two_pairs": 12000,
+      "max_partners": 10,
+      "sampled_ball_sizes": [
+        [
+          1,
+          5,
+          11,
+          23,
+          41,
+          74,
+          110,
+          176,
+          242
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          41,
+          74,
+          110,
+          176,
+          242
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          41,
+          74,
+          110,
+          176,
+          242
+        ]
+      ]
+    },
+    "600-cell/m=2": {
+      "cells": 19200,
+      "distance_two_pairs": 96000,
+      "max_partners": 10,
+      "sampled_ball_sizes": [
+        [
+          1,
+          5,
+          11,
+          23,
+          41,
+          76,
+          114,
+          175,
+          243
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          40,
+          72,
+          108,
+          170,
+          232
+        ],
+        [
+          1,
+          5,
+          11,
+          23,
+          41,
+          75,
+          112,
+          168,
+          230
+        ]
+      ]
+    }
+  },
+  "scope": "Exact graph support and rational spectral examples; no actual many-body ground state or propagation computed.",
+  "spectra": [
+    {
+      "current_weight": "1/4",
+      "h": "1/2",
+      "measure": "vanishing_source_fixed_energy",
+      "moments": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "unit_normalized_tail": "1"
+    },
+    {
+      "current_weight": "1/64",
+      "h": "1/2",
+      "measure": "same_variance_soft_energy",
+      "moments": [
+        "1/4",
+        "1/16",
+        "1/64",
+        "1/256"
+      ],
+      "unit_normalized_tail": "0"
+    },
+    {
+      "current_weight": "13/48",
+      "h": "1/2",
+      "measure": "mixed",
+      "moments": [
+        "19/48",
+        "5/24",
+        "13/48",
+        "97/192"
+      ],
+      "unit_normalized_tail": "3/19"
+    },
+    {
+      "current_weight": "1/16",
+      "h": "1/4",
+      "measure": "vanishing_source_fixed_energy",
+      "moments": [
+        "1/16",
+        "1/16",
+        "1/16",
+        "1/16"
+      ],
+      "unit_normalized_tail": "1"
+    },
+    {
+      "current_weight": "1/4096",
+      "h": "1/4",
+      "measure": "same_variance_soft_energy",
+      "moments": [
+        "1/16",
+        "1/256",
+        "1/4096",
+        "1/65536"
+      ],
+      "unit_normalized_tail": "0"
+    },
+    {
+      "current_weight": "49/768",
+      "h": "1/4",
+      "measure": "mixed",
+      "moments": [
+        "67/192",
+        "5/96",
+        "49/768",
+        "1537/12288"
+      ],
+      "unit_normalized_tail": "3/67"
+    },
+    {
+      "current_weight": "1/64",
+      "h": "1/8",
+      "measure": "vanishing_source_fixed_energy",
+      "moments": [
+        "1/64",
+        "1/64",
+        "1/64",
+        "1/64"
+      ],
+      "unit_normalized_tail": "1"
+    },
+    {
+      "current_weight": "1/262144",
+      "h": "1/8",
+      "measure": "same_variance_soft_energy",
+      "moments": [
+        "1/64",
+        "1/4096",
+        "1/262144",
+        "1/16777216"
+      ],
+      "unit_normalized_tail": "0"
+    },
+    {
+      "current_weight": "193/12288",
+      "h": "1/8",
+      "measure": "mixed",
+      "moments": [
+        "259/768",
+        "5/384",
+        "193/12288",
+        "24577/786432"
+      ],
+      "unit_normalized_tail": "3/259"
+    },
+    {
+      "current_weight": "1/256",
+      "h": "1/16",
+      "measure": "vanishing_source_fixed_energy",
+      "moments": [
+        "1/256",
+        "1/256",
+        "1/256",
+        "1/256"
+      ],
+      "unit_normalized_tail": "1"
+    },
+    {
+      "current_weight": "1/16777216",
+      "h": "1/16",
+      "measure": "same_variance_soft_energy",
+      "moments": [
+        "1/256",
+        "1/65536",
+        "1/16777216",
+        "1/4294967296"
+      ],
+      "unit_normalized_tail": "0"
+    },
+    {
+      "current_weight": "769/196608",
+      "h": "1/16",
+      "measure": "mixed",
+      "moments": [
+        "1027/3072",
+        "5/1536",
+        "769/196608",
+        "393217/50331648"
+      ],
+      "unit_normalized_tail": "3/1027"
+    }
+  ]
+}

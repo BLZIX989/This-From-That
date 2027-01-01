@@ -1,0 +1,13 @@
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002i/Scale.lean:5:5: warning: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002i/Scale.lean:22:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002i/Scale.lean:27:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002i/Scale.lean:30:5: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'TFT.REC.Scale.smooth_cross_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Scale.current_budget' depends on axioms: [propext, Quot.sound]
+'TFT.REC.Scale.energy_bound_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Scale.scale_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Scale.scale_incompatibility_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

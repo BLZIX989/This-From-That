@@ -1,0 +1,304 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002H: Spatial Spectral Transport and Collective Propagation}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+The exact spatial first-moment matrix of gauge-invariant density
+probes in the true half-filled ground state of FM.18 is a real
+symmetric signed weighted graph Laplacian, positive semidefinite
+as a quadratic form. REC--002G's intensive kinetic lower bound
+forces a positive fraction of neighboring links to have a
+nonzero signed cross spectral moment, finite-energy cross spectral
+weight and a quantitative nonzero short-time retarded response.
+A state-independent, interaction-picture Lieb--Robinson bound
+controlled solely by microscopic hopping nevertheless enforces
+vanishing local retarded response over fixed nonzero geometric
+distance at every fixed time as mesh goes to zero and hopping is
+fixed. This is a macroscopic propagation obstruction on the
+prescribed geometry, not a physical metric identification.
+\end{abstract}
+\section{Canonical setting and exact matrix-valued response}
+Work on the REC--002E closed four-regular dual graphs
+$G_m=(X_m,E_m)$, $N_m=4N_0m^3$, $|E_m|=2N_m$,
+$h_m\asymp m^{-1}$. The predecessor is REC--002G commit
+\texttt{a56d88407d98a5f8c184f138dacd445c9d77d9e9}.
+Retain FM.05--19 on the physical half-filled sector $n=24N_m$:
+\begin{equation}
+H_m=H_{0,m}+a\sum_{e\in E_m}T_e,\quad
+H_{0,m}=H_{U,m}+H_{E,m},\quad U,\kappa>0,\quad a\ne0 .
+\tag{REC.002H.01}
+\end{equation}
+Prescribed unitary spin transports satisfying FM.16 are allowed;
+no intrinsic irregular spin law is asserted.
+Let $\Omega_m$ be any normalized physical half-filled ground
+vector, $K_m=H_m-E_{0,m}I$, $P_{0,m}$ the entire ground
+projector, $O_x=n_x-24$, and $F_x=(I-P_{0,m})O_x\Omega_m$.
+For Borel $B\subset(0,\infty)$ define
+\begin{equation}
+\boxed{\mu_{xy,m}(B)=\langle F_x,P_{K_m}(B)F_y\rangle,\qquad
+M_{xy}^{(j)}=\int E^j\,d\mu_{xy,m}(E).}
+\tag{REC.002H.02}
+\end{equation}
+The inner product is conjugate-linear in its first argument.
+The measure matrix is Hermitian positive semidefinite at each
+Borel set, but off-diagonal entries are generally complex measures.
+Half filling implies $\sum_x F_x=0$, hence $\mu_m(B)\mathbf1=0$.
+Cauchy--Schwarz in the finite spectral decomposition gives
+\begin{equation}
+|\mu_{xy,m}|((0,\infty))\le M_0=576,\qquad
+\int E^2\,d|\mu_{xy,m}|\le M_2=9216a^2.
+\tag{REC.002H.03}
+\end{equation}
+Indeed $|\langle P_EF_x,P_EF_y\rangle|\le
+\|P_EF_x\|\|P_EF_y\|$; summing with weights $1$ or $E^2$
+uses the diagonal bounds of REC.002G.08 and REC.002G.10.
+
+\section{Spatial sum rule and a positive fraction of responsive edges}
+Expanding the double commutator and using
+$H_m\Omega_m=E_{0,m}\Omega_m$ yields
+\begin{equation}
+\operatorname{Re} M_{xy}^{(1)}
+=\frac12\langle\Omega_m,[n_x,[H_m,n_y]]\Omega_m\rangle .
+\tag{REC.002H.04}
+\end{equation}
+Both $H_U,H_E$ commute with every $n_x$. The CAR give
+$[n_x,[T_{uv},n_y]]=-(\delta_{xv}-\delta_{xu})
+(\delta_{yv}-\delta_{yu})T_{uv}$.
+Set $w_{uv}=-a\langle T_{uv}\rangle/2$ and set $w_{xy}=0$
+for distinct nonadjacent sites. Then
+\begin{equation}
+\boxed{\operatorname{Re} M_{xy}^{(1)}=
+\begin{cases}
+\displaystyle\sum_{z\sim x}w_{xz},&x=y,\\
+-w_{xy},&x\ne y.
+\end{cases}}
+\tag{REC.002H.05}
+\end{equation}
+For real $f$ the form is
+$\sum_{uv\in E_m}w_{uv}(f_u-f_v)^2\ge0$ by spectral
+positivity. Individual weights need not be positive.
+For nonneighbors only this first real moment vanishes;
+the cross spectral measure need not vanish.
+
+The single-link hopping has norm at most 48: in a fixed
+link-coordinate fiber its one-body Hermitian off-diagonal
+unitary block has eigenvalues $\pm1$ each with multiplicity
+48, so the fermionic occupation sums are bounded by 48.
+Thus $|w_e|\le24|a|$. By REC.002G.07,
+$D=U+3\kappa/4$ and $c=(\sqrt{D^2+192a^2}-D)/4>0$ satisfy
+\begin{equation}
+\boxed{\frac1{|E_m|}\sum_{e\in E_m}w_e
+=-\frac{a}{4N_m}\langle T_m\rangle\ge\frac c4.}
+\tag{REC.002H.06}
+\end{equation}
+If $p_m$ is the fraction of good edges with $w_e\ge c/8$,
+the mean is at most $24|a|p_m+c/8$. Therefore
+\begin{equation}
+\boxed{p_m\ge\frac{c}{192|a|}>0.}
+\tag{REC.002H.07}
+\end{equation}
+No ground-state uniqueness or translation invariance is used.
+
+\section{Finite-energy neighboring cross spectral response}
+For a good edge $xy$, $\operatorname{Re}M_{xy}^{(1)}\le-c/8$.
+By (REC.002H.03), the first moment outside $[d,R]$ has
+absolute contribution at most $d M_0+M_2/R$.
+Take $d=c/(32M_0)$ and $R=32M_2/c$, with $d<R$ by
+$c^2\le M_0M_2$ in REC--002G. Then
+\begin{equation}
+\boxed{
+\operatorname{Re}\int_{[d,R]}E\,d\mu_{xy,m}(E)\le-c/16,\quad
+|\mu_{xy,m}|([d,R])\ge\frac{c^2}{512M_2}.}
+\tag{REC.002H.08}
+\end{equation}
+This is a finite-positive-energy cross spectral certificate, not
+a positive pole residue or measurement of energy current.
+
+For $t>0$ define the retarded density susceptibility
+\begin{equation}
+\chi_{xy,m}^{\rm ret}(t)=
+-\frac{i}{\hbar}\langle\Omega_m,[O_x(t),O_y]\Omega_m\rangle,
+\quad O_x(t)=e^{iH_mt/\hbar}O_xe^{-iH_mt/\hbar}.
+\tag{REC.002H.09}
+\end{equation}
+At zero the commutator vanishes and at negative times set
+the retarded response to zero.
+Stationarity gives
+$\langle O_x(t)O_y\rangle=
+\langle O_x\Omega_m,e^{-iK_mt/\hbar}O_y\Omega_m\rangle$.
+Its ground contribution is constant; the zeroth-time
+imaginary part cancels since $[O_x,O_y]=0$. Hence
+\[
+\chi_{xy,m}^{\rm ret}(t)=\frac2\hbar
+\operatorname{Im}\int(e^{-iEt/\hbar}-1)\,d\mu_{xy,m}(E).
+\]
+Using $|e^{-iz}-1+iz|\le z^2/2$ for real $z$, we get
+\begin{equation}
+\boxed{
+\left|\chi_{xy,m}^{\rm ret}(t)
++\frac{2t}{\hbar^2}\operatorname{Re}M_{xy}^{(1)}\right|
+\le\frac{M_2t^2}{\hbar^3}.}
+\tag{REC.002H.10}
+\end{equation}
+Every good link has a positive leading coefficient of at
+least $c/(4\hbar^2)$. In particular,
+\begin{equation}
+\boxed{\chi_{xy,m}^{\rm ret}(t)\ge\frac{ct}{8\hbar^2}>0,
+\qquad 0<t\le\frac{c\hbar}{8M_2}.}
+\tag{REC.002H.11}
+\end{equation}
+This holds uniformly as the distance of adjacent cells tends
+to zero. The bound concerns the full retarded response;
+(REC.002H.08) separately certifies finite-window cross
+spectral weight, not the time response restricted to that window.
+
+\section{Spatial locality of the original Hamiltonian}
+On the full kinematical Hilbert space even matter observables
+on disjoint site sets commute, and electric links are separate
+tensor factors. Each gauge-invariant hopping term is even and
+supported on its two endpoints and its electric link.
+$H_{0,m}$ is a sum of independent on-site Hubbard and single-link
+electric operators. Its evolution preserves these supports.
+In the interaction picture,
+\begin{equation}
+\Phi_e(t)=a e^{iH_{0,m}t/\hbar}T_e e^{-iH_{0,m}t/\hbar},
+\qquad \|\Phi_e(t)\|\le J=48|a|.
+\tag{REC.002H.12}
+\end{equation}
+Density commutes with $H_{0,m}$, so its full Heisenberg
+evolution equals its interaction-picture evolution
+$\tau_t^I(O_x)$. Gauge-invariant operators preserve the physical
+subspace; restricting a full kinematical commutator cannot
+increase its norm. Thus the potentially nonlocal physical
+projector itself need not be assigned a local support.
+
+For even $B$ with fixed support put
+$C_B(X,t)=\sup_{\mathrm{supp}(A)\subset X,\ A\ne0}
+\|[\tau_t^I(A),B]\|/\|A\|$, over even operators.
+Differentiate the commutator for fixed $A$: only terms
+meeting $X$ contribute. By the Jacobi identity the derivative
+splits into homogeneous commutator evolution generated by
+the self-adjoint sum of those evolved terms, and an
+inhomogeneous term bounded by
+$2\|A\|\sum_{e\cap X\ne\varnothing}
+\|\Phi_e(s)\|C_B(e,s)/\hbar$. The homogeneous propagator
+is unitary, preserving norm. Integration gives, for $t\ge0$,
+\begin{equation}
+C_B(X,t)\le C_B(X,0)+\frac{2J}{\hbar}
+\sum_{e\cap X\ne\varnothing}\int_0^t C_B(e,s)\,ds .
+\tag{REC.002H.13}
+\end{equation}
+Here an edge represents its endpoints and electric link.
+$C_B(X,0)=0$ for disjoint supports and otherwise
+$C_B(X,0)\le2\|B\|$. Iterate: the first edge touching
+$x$ has four choices; each successor touching the last
+edge has at most seven choices including the last edge
+itself. An edge chain from $x$ to $y$ has length at least
+$d_G(x,y)$. The residual after $n$ iterations vanishes as
+$n\to\infty$ by the ordered-time-integral factorial and the
+trivial bound $C_B\le2\|B\|$. Thus for $x\ne y$,
+$\|O_x\|,\|O_y\|\le24$,
+\begin{equation}
+\boxed{
+\|[O_x(t),O_y]\|
+\le1152\sum_{n\ge d_G(x,y)}
+\frac{4\,7^{n-1}}{n!}
+\left(\frac{2Jt}{\hbar}\right)^n.}
+\tag{REC.002H.14}
+\end{equation}
+Weight every term in the tail by $e^{\mu(n-d_G)}\ge1$,
+$\mu>0$, and sum using $4\,7^{n-1}\le7^n$:
+\begin{equation}
+\boxed{
+|\chi_{xy,m}^{\rm ret}(t)|
+\le\frac{1152}{\hbar}
+\exp\left[-\mu d_G(x,y)+
+\frac{672e^\mu|a|t}{\hbar}\right].}
+\tag{REC.002H.15}
+\end{equation}
+This is a state-independent Lieb--Robinson upper envelope,
+not a dispersion relation. The velocity bound is independent
+of $U,\kappa$ because their interaction-picture dynamics
+do not transmit between distinct supports.
+
+\section{Fixed-distance geometric propagation obstruction}
+Let $r_m(x,y)$ be distance between cell centers in the
+fixed spherical domain. The REC--002E shared-face geometry
+has $r_m(x,y)\le C_g h_m$ across every dual edge for fixed
+$C_g$. The triangle inequality along a shortest path yields
+\begin{equation}
+d_G(x,y)\ge\frac{r_m(x,y)}{C_g h_m}.
+\tag{REC.002H.16}
+\end{equation}
+Thus for each fixed $r>0$ and finite horizon $T>0$,
+\begin{equation}
+\boxed{
+\sup_{r_m(x,y)\ge r,\ 0\le t\le T}
+|\chi_{xy,m}^{\rm ret}(t)|
+\le\frac{1152}{\hbar}
+\exp\left[-\frac{\mu r}{C_g h_m}
++\frac{672e^\mu|a| T}{\hbar}\right]
+\longrightarrow0.}
+\tag{REC.002H.17}
+\end{equation}
+This is an obstruction to fixed-distance, fixed-time
+retarded local density response at fixed hopping on the
+specified geometric refinement. It holds despite the
+finite local spectral weight of REC--002G. It does not
+exclude every differently normalized collective observable,
+nonlocal preparation, rescaled time, or long-range
+equal-time/Euclidean correlations.
+
+A geometric upper-envelope speed is
+$v_{\rm LR}(m;\mu)=672e^\mu C_g|a|h_m/(\mu\hbar)$,
+which vanishes at fixed coupling. If $h_m|a_m|\to0$ the
+same conclusion holds even for variable $U_m,\kappa_m$.
+If instead a nonzero lower bound on the local retarded
+response at distance at least $r>0$ occurs by time $T>0$
+along a subsequence, taking logarithms of (REC.002H.17)
+and multiplying by $h_m$ necessarily requires
+\begin{equation}
+\boxed{
+\limsup_m h_m|a_m|\ge
+\frac{\mu r\hbar}{672e^\mu C_g T}>0.}
+\tag{REC.002H.18}
+\end{equation}
+The condition is necessary, not sufficient. It does not
+derive a physical scale law or speed. Optimizing the envelope
+in $\mu$ gives $\mu=1$ since $\mu e^{-\mu}$ is maximal there.
+This does not supersede REC--002F's stronger inverse-square
+condition for its specific quadratic scalar dispersion
+or establish the SLR--DIM--003 common causal tensor.
+
+\section{Evidence and next gate}
+Exact replay checks 18,432 local occupation commutator
+matrix-element signs (identity spin, all 24 projectivities
+and four link values), the signed weighted Laplacian form,
+and chain branching and support on ten refined cases
+totaling 38,512 cells and 77,024 dual links. This replay
+does not calculate an interacting many-body propagator.
+The general arbitrary-spin response, variational input,
+spectral decomposition and Lieb--Robinson proof are
+analytical. Scoped Lean verifies algebraic sign, window,
+short-time, chain count and exponential-envelope inequalities,
+not the full operator and geometric theorem.
+
+The same unchanged Hamiltonian supports nonzero finite-window
+density cross spectral weight and short-time neighboring
+density response, yet its fixed-hopping local retarded
+density commutators vanish at fixed positive geometric
+distance in finite time. The local spectral excitations
+have not been shown to carry macroscopic energy current.
+The next gate must recover physical spacetime scaling from
+the microscopic dynamics or obstruct it, and test appropriate
+collective operators and their dispersion without fitting
+the hopping, metric or propagation velocity. No physical
+particle, pole, smooth continuum field, SM/GR correspondence
+or Millennium theorem is claimed.
+\end{document}
