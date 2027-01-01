@@ -1,0 +1,9 @@
+order,obligation,depends_on,status,evidence
+1,REC-002C collective obstruction,REC-002B,predecessor PR #67,research/REC/002C/README.md
+2,Nondegenerate radial subdivision,REC.002D.01-03,analytical; exact replay; Lean local lemma verified,manuscript; replay
+3,Combinatorial counts and mesh obstruction,REC.002D.04-05,analytical; replay; Lean scalar verified,manuscript; replay
+4,Exterior reconstruction and internal holonomy,REC.002D.06-08,analytical; exact replay; scoped Lean verified,manuscript; replay
+5,Local and fine charge-graph spectral floor,REC.002D.09-12,analytical; exact polynomial; Lean scalar verified,manuscript; replay
+6,Conditional quaternion diagnostic,archived BRIDGE-008; irregular circumcenter extension,conditional replay,results.json
+7,Shape-controlled mesh vanishing and intrinsic physical transport,2-6,open,next obligation
+8,"Physical projector, Hamiltonian, uniform spectral scaling",7,open,later obligations

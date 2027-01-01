@@ -1,0 +1,13 @@
+declaration,scope,axioms,status
+TFT.REC.Survival.character_orthogonality,exact finite character orthogonality,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Survival.trivial_character,trivial character identity,propext,local-kernel-verified
+TFT.REC.Survival.fixed_labels,finite fixed label identity,propext,local-kernel-verified
+TFT.REC.Survival.character_add,finite character product law,"propext, Quot.sound",local-kernel-verified
+TFT.REC.Survival.reflection_source,finite reflection source identity,"propext, Quot.sound",local-kernel-verified
+TFT.REC.Survival.edge_bound,scalar edge norm inequality,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Survival.shifted_charge_interval,scalar shifted charge interval,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Survival.zero_coupling,matrix zero-coupling identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Survival.spectral_tail,finite positive spectral weight comparison,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Survival.necessary_scale,scalar necessary scale threshold,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Survival.tensor_quadratic,exact calculated tensor quadratic identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Survival.tensor_lower,scalar tensor coercivity,"propext, Classical.choice, Quot.sound",local-kernel-verified

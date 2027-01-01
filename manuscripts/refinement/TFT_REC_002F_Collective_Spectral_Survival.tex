@@ -1,0 +1,384 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002F: Collective Spectral Survival and Physical Scale Reconstruction}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+The divergent geometrically normalized residual charge Laplacian of
+REC--002E is not the high-energy block of the original FM.18 Hamiltonian.
+In the physical one-fermion sector, a gauge-neutral matter subspace with
+zero electric flux is exactly reducing, for arbitrary prescribed unitary
+spin transports. Every refined site and nonzero matter character admits
+a three-link electric dressing; the charged sector has a uniform finite
+energy upper bound at fixed microscopic parameters. Neutral triangular
+electric fluxes supply exact finite-energy excitations. In the explicit
+identity-spin benchmark the scalar collective block is exactly the dual
+graph adjacency. Its smooth macroscopic probes instead have vanishing
+positive-energy spectral weight at fixed hopping, with quantitative
+bounds. An exact periodic affine cell-corrector calculation derives the
+quadratic dispersion tensor $(I+\mathbf1\mathbf1^T)/72$. This identifies
+the geometric power of the required hopping scale, not its physical
+value. The half-filled interacting continuum, irregular spin transport
+and common causal tensor remain open.
+\end{abstract}
+
+\section{Canonical hypotheses and sector distinction}
+Work on the REC--002E family of closed four-regular dual cell graphs
+$G_m=(X_m,E_m)$, $N_m=4N_0m^3$, mesh $h_m\asymp m^{-1}$.
+Every final vertex belongs to a terminal $K_4$ cluster and has exactly
+one exterior link. The base is the verified REC--002E commit
+\texttt{cdded50ba384bca3360a8ff9ca07d824cbfab622}.
+Use the original FM.05--19 finite gauge--fermion model, with its
+matter carrier $W_x=\mathbb C[S_4]\otimes\mathbb C^2$ and
+$V_4$ gauge action. The canonical physical space is $\operatorname{im}\Pi$,
+not the real sum-zero graph charge carrier of REC--002E.
+The unchanged finite Hamiltonian is
+\begin{equation}
+H=H_E+H_U+aT,\qquad
+H_E|\lambda\rangle=\kappa|\operatorname{supp}\lambda|
+|\lambda\rangle ,\qquad [H,\Pi]=[H,\widehat n]=0.
+\tag{REC.002F.01}
+\end{equation}
+The parameters $U,\kappa>0$, $a\in\mathbb R$ have energy units.
+We hold them fixed unless explicitly stating a necessary conditional
+scale law. The geometric shell family is external to the original
+fixed-count switch. Prescribed $S_{xy}\in U(2)$ with inverse on the
+reverse link are sufficient for the algebra below. No irregular spin
+law is derived.
+
+\section{An exact physical reducing block}
+In the one-fermion sector every occupation configuration has all
+$24N_m$ flag orbitals empty except one singly occupied orbital.
+Thus FM.15 gives the exact scalar
+\begin{equation}
+H_U|_{n=1}=b_m I,\qquad b_m=\frac U2(24N_m-1).
+\tag{REC.002F.02}
+\end{equation}
+Each left $V_4$ coset in $S_4$ has four elements and affords the
+regular representation. For its six representatives $r$ and a
+unit spin basis vector $s$, define the normalized matter character
+vectors
+\begin{equation}
+|x,r,\mu,s\rangle=\frac12\sum_{g\in V_4}
+\chi_\mu(g)|x,gr,s\rangle,\qquad
+\chi_\mu(g)=(-1)^{\mu\cdot g}.
+\tag{REC.002F.03}
+\end{equation}
+Each character has multiplicity $12$ per site; the finite character
+orthogonality identity is $\sum_g\chi_\mu(g)\chi_\nu(g)=4\delta_{\mu\nu}$.
+The Gauss condition FM.12 is $\delta_m^T\lambda+\mu_x=0$ (in
+$\mathbb F_2$, with the one matter character at its occupied site).
+
+The transporter $W_{xy}(h)=L(h)P(p_{xy})\otimes S_{xy}$
+carries a character to the transported character
+$\mu_y=(A_{xy}^{-1})^T\mu_x$, and multiplication by the resulting
+character of the link variable translates its Fourier electric label.
+For $\mu=0$, the character multiplier is identically one, so no link
+label changes. This is exact before and after gauge projection.
+The zero-flux neutral physical projector $P$ consists of
+all $|\lambda=0\rangle\otimes|x,r,0,s\rangle$ and has rank $12N_m$.
+Since $T$ maps it into itself and $H$ is self-adjoint, for $Q=1-P$ on
+the physical one-fermion sector,
+\begin{equation}
+\boxed{QHP=PHQ=0,\qquad
+P H P=b_m I+a\mathcal A_{6,m}^{S}.}
+\tag{REC.002F.04}
+\end{equation}
+The operator $\mathcal A_{6,m}^{S}$ is the six-coset adjacency with
+spin transport: on an edge the coset is carried by the projectivity
+and the spin by $S_{xy}$. The Feshbach operator at any $z$ outside
+$\operatorname{spec}(QHQ)$ is therefore exactly $PHP$, with no
+self-energy correction. This is a reducing block, not a claim that
+the entire complementary sector decouples in every particle number.
+
+On the one-fermion space, transport between adjacent sites is unitary
+on the spin, flag and electric variables. For a vector written as
+site components $f_x$, the pairing across each undirected edge is
+bounded by $2\|f_x\|\|f_y\|\le\|f_x\|^2+\|f_y\|^2$.
+Degree four gives
+\begin{equation}
+\boxed{\|T|_{n=1}\|\le4.}
+\tag{REC.002F.05}
+\end{equation}
+Restriction to the physical space preserves this bound. It is
+independent of the extensive many-body hopping bound of FM.33.
+
+\section{Exact finite charge cost and an obstruction to ultraviolet elimination}
+For a nonzero electric character on a directed edge the twisted
+coboundary transpose contributes its nonzero values at both endpoints
+(one transported by the transpose of the oriented group automorphism
+as in FM.10). Any support forest has at least two leaves in some
+nontrivial component, hence cannot give a single charged site or zero
+charge globally. Support of size one or two is a forest on a simple
+graph. Consequently every nonzero physical electric label in the
+one-fermion sector has support at least three.
+
+Every terminal cluster is a $K_4$. A based triangular projectivity
+acts on the nonzero characters by a transposition. For a reflection
+$R$ of $\mathbb F_2^2$, $R$ fixes one nonzero vector and exchanges
+the other two; $I+R$ maps both exchanged vectors to the fixed
+nonzero vector. Backward transport of a nonzero character along a
+triangle cancels all internal vertex charges, leaving the root
+source $\ell+R\ell$. The three based triangles at any root generate
+the three distinct reflections on nonzero labels, hence realize all
+three possible nonzero root sources. A neutral triangle has exactly
+one nonzero fixed character. Since a triangle across clusters would
+contain two exterior edges sharing a vertex, impossible with one
+exterior edge per vertex, all triangles are the internal ones.
+There are exactly four per cluster, or $N_m$ in total.
+We obtain the all-resolution atomic identities
+\begin{equation}
+\boxed{d_m(x,\mu)=3\quad(\mu\ne0),\qquad
+\Delta_{E,0}(G_m)=3\kappa,\qquad
+\operatorname{mult}_{E,0}(3\kappa)=N_m.}
+\tag{REC.002F.06}
+\end{equation}
+Here $d_m(x,\mu)$ is minimal electric support for the stated one-site
+matter charge. The multiplicity denotes pure neutral electric
+characters, not the interacting many-body multiplicity. Each
+triangle has three root choices and two nonfixed labels, giving
+exactly $6N_m$ support-three single-charge assignments.
+
+The charged one-fermion space (nonzero local matter character) is
+reducing: hopping transports a nonzero character to a nonzero
+character. Denote by $E_{\mathrm{ch},m}$ the bottom of its spectrum.
+Every basis state in this subspace costs at least $3\kappa$ above $b_m$
+in the atomic part; a localized dressed character with exactly three
+links is a normalized Rayleigh trial having zero hopping expectation
+because there is no self-loop. Using (REC.002F.05),
+\begin{equation}
+\boxed{3\kappa-4|a|\le E_{\mathrm{ch},m}-b_m\le3\kappa.}
+\tag{REC.002F.07}
+\end{equation}
+This holds for every resolution and arbitrary prescribed unitary spin
+links. The geometrically normalized REC--002E operator has lower
+bound proportional to $h_m^{-2}$; (REC.002F.07) proves that it cannot
+be identified, with that divergent normalization at fixed couplings,
+as the bottom of the original single-charge excitation block.
+The two operators even have different carriers.
+No divergent physical charge gap has been established.
+
+A neutral electric label is conserved when the matter character is
+zero. Thus each of the $N_m$ neutral triangular flux labels supplies
+another copy of the neutral adjacency shifted by $3\kappa$. In
+the zero-fermion sector hopping vanishes and the same pure-electric
+excitations are exact eigenstates. They have fixed energy above the
+respective vacuum-sector reference but are stationary flux labels,
+not demonstrated propagating fields.
+
+\section{Exact scalar collective sector and finite spectral survival}
+Select the explicitly archived benchmark $S_{xy}=I_2$ and $a=-t<0$,
+$t=|a|>0$. The six-coset constant vector and fixed spin are preserved
+by every link, regardless of flag twist. The scalar adjacency
+$A_m$ of $G_m$ is therefore an exact invariant restriction of
+(REC.002F.04), with one-particle bottom $E_{0,m}^{(1)}=b_m-4t$.
+Indeed the uniform scalar vector attains this and $H_E\ge0$ with
+(REC.002F.05) excludes anything below it.
+After subtracting this \emph{internal sector} reference,
+\begin{equation}
+\boxed{K_m^{\mathrm{sc}}=t(4I-A_m)=t L_m^{\mathrm{sc}}.}
+\tag{REC.002F.08}
+\end{equation}
+No geometric weight has been added. On the charged subspace and
+the complement to the zero-flux neutral block,
+\begin{equation}
+\boxed{
+3\kappa\le E_{\mathrm{ch},m}-E_{0,m}^{(1)}
+\le3\kappa+4t,\qquad
+\min\operatorname{spec}(QHQ)-E_{0,m}^{(1)}=3\kappa.}
+\tag{REC.002F.09}
+\end{equation}
+For the second identity the support lower bound holds on every state
+in $Q$ and the upper bound is attained by a neutral triangular flux
+times the scalar ground state. Thus the low-energy zero-flux neutral
+block is exact below $3\kappa$ above this sector bottom. Its entire
+band is below the complement if $8t<3\kappa$. There is no large
+energy limit in this separation. The exact finite-energy excitations
+at $3\kappa$ have at least $N_m$ distinct orthogonal flux labels.
+The complement therefore has a finite threshold even if $t$ is allowed
+to vary with resolution while $\kappa$ is fixed in this benchmark.
+Neither the one-fermion ground reference nor the zero-fermion
+reference is asserted to be the half-filled or grand-canonical ground
+state.
+
+Let $\varphi$ be a fixed nonconstant Lipschitz scalar function on the
+spherical domain, evaluated at affine-radial cell centers and
+centered by the counting mean. Choose, for example, the minimum
+barycentric coordinate on one original parent, extended by zero.
+This function vanishes at that parent's boundary and is globally
+Lipschitz. Uniform shape control ensures that two regions of
+different values each contain at least a positive fraction of
+$N_m$ centers for sufficiently large $m$. Hence the counting norm
+squared of the centered samples is bounded below by $c N_m$.
+The difference across each dual edge is at most $C h_m$ and there
+are $2N_m$ edges. For the normalized centered state $f_m$ we obtain
+\begin{equation}
+\boxed{\langle f_m,K_m^{\mathrm{sc}} f_m\rangle\le C_0t h_m^2,
+\qquad \Delta_m^{\mathrm{sc}}\le C_0t h_m^2.}
+\tag{REC.002F.10}
+\end{equation}
+The scalar graph is connected, so the constant is its unique scalar
+ground state and the second inequality is variational. With the
+spectral probability measure $\nu_m$ of $f_m$, positivity and
+$0\le K_m^{\mathrm{sc}}\le8tI$ give, for every fixed $\epsilon>0$,
+\begin{equation}
+\boxed{\nu_m([\epsilon,\infty))\le C_0 t h_m^2/\epsilon,
+\qquad \|(e^{-i\tau K_m^{\mathrm{sc}}/\hbar}-I)f_m\|
+\le\frac{|\tau|}{\hbar}\sqrt{8C_0}\,t h_m.}
+\tag{REC.002F.11}
+\end{equation}
+The second estimate uses $|e^{-iz}-1|\le |z|$ and
+$\langle K^2\rangle\le8t\langle K\rangle$.
+This is a quantitative spectral and finite-time convergence result
+for these macroscopic scalar preparations at fixed hopping; it is
+not a strong resolvent result on unidentified Hilbert spaces.
+Finite positive-energy weight collapses here despite the exact
+invariance of the scalar block. If the mean of such a smooth probe
+is instead required to remain bounded below by $c>0$ along the
+family, (REC.002F.10) necessarily requires
+\begin{equation}
+t_m\ge \frac{c}{C_0h_m^2}.
+\tag{REC.002F.12}
+\end{equation}
+This is a necessary conditional scaling obligation, not a fitted
+parameter or a derivation that $a_m$ in FM.18 obeys it.
+
+\section{Exact local periodic dispersion, without normalization fitting}
+The scalar reduction permits an independent bulk calculation in a
+fixed affine chamber away from coarse boundaries. Extend one
+Freudenthal cube and its terminal centroid splits periodically
+over $\mathbb Z^3$. There are $M=24$ fine cells in the period,
+$48$ undirected edge orbits. Edges have representative
+$(u,v,d)$, where the neighboring cell is at displacement
+$d\in\mathbb Z^3$ in period coordinates. Define the row incidence
+$B_e= e_v^T-e_u^T$ and $D_e=d^T$. For the scalar Bloch Laplacian,
+\begin{equation}
+\langle z,L(k)z\rangle
+=\sum_{e=(u,v,d)}|e^{ik\cdot d}z_v-z_u|^2.
+\tag{REC.002F.13}
+\end{equation}
+The quotient graph is connected (also certified by the nonsingular
+pinned Laplacian), so $L(0)$ has a simple constant ground vector.
+It is an analytic Hermitian matrix family, and the lowest
+eigenvalue is analytic near zero. Complex conjugation gives evenness.
+With first-order eigenvector represented by
+$z_u=M^{-1/2}(1+i k^T\chi_u)+O(|k|^2)$ up to normalization and
+a constant phase, the second-order energy minimizes
+$M^{-1}\|Dk+B\chi k\|^2$; equivalently the first-order eigenvector
+equations yield the pinned corrector
+\begin{equation}
+B^TB\chi=-B^TD,\qquad
+\mathsf D_*=M^{-1}(D+B\chi)^T(D+B\chi).
+\tag{REC.002F.14}
+\end{equation}
+The exact rational replay constructs every periodic edge from its
+shared face, solves the three pinned linear systems and verifies all
+unpinned equations and the tensor. The result is
+\begin{equation}
+\boxed{
+\mathsf D_*=
+\frac1{72}\begin{pmatrix}2&1&1\\1&2&1\\1&1&2\end{pmatrix},
+\quad \operatorname{spec}\mathsf D_*=
+\{1/72,1/72,1/18\},\quad\det\mathsf D_*=1/93312.}
+\tag{REC.002F.15}
+\end{equation}
+Thus, for dimensionless wave covector $\xi$ in the fixed affine
+chart, a period spacing $1/m$ means $k=\xi/m$ and gives
+\begin{equation}
+\boxed{
+E_m^{\mathrm{bulk}}(\xi)-E_m^{\mathrm{bulk}}(0)
+=\frac{t}{72m^2}\bigl(|\xi|^2+(\xi_1+\xi_2+\xi_3)^2\bigr)
++O(t|\xi|^4/m^4).}
+\tag{REC.002F.16}
+\end{equation}
+The expansion is local to the periodic affine reference problem, with
+uniform remainder for $|\xi|/m$ sufficiently small. It does not
+prove global homogenization across the spherical charts. The tensor
+and its scaling are derived without fitting; the energy normalization
+of the microscopic hopping is not determined. At fixed $t$, smooth
+bulk energies vanish. A finite nonzero quadratic coefficient would
+require $t_m/m^2$ to tend to a positive constant; the original
+Hamiltonian has not derived such a law. The dispersion here is
+quadratic, not a relativistic light cone or a common causal tensor.
+
+\section{An observable with exact finite-energy spectral survival}
+For any neutral support-three electric character $\lambda$, define
+the electric Fourier translation $X_\lambda$ by
+$X_\lambda|\lambda'\rangle=|\lambda'+\lambda\rangle$.
+In the link-coordinate representation it is multiplication by the
+real character $\chi_\lambda(h)$. The Gauss condition
+$\delta^T\lambda=0$ implies
+$\chi_\lambda(h+\delta g)=\chi_\lambda(h)$, so $X_\lambda$ is a
+gauge-invariant self-adjoint unitary. In the zero-fermion sector
+let $\Omega_m$ be zero flux, with its constant Hubbard energy
+subtracted. Alternatively take the neutral zero-flux one-fermion
+scalar ground vector in the identity-spin negative-hopping
+benchmark. The $N_m$ neutral triangle labels, denoted $\Lambda_{3,m}$,
+give mutually orthogonal normalized eigenvectors
+$X_\lambda\Omega_m$ at exactly $3\kappa$ above the corresponding
+sector reference. For any normalized coefficient family
+$\sum_{\lambda\in\Lambda_{3,m}}|c_\lambda|^2=1$, set
+$F_m=\sum_\lambda c_\lambda X_\lambda\Omega_m$. Then
+\begin{equation}
+\boxed{\|F_m\|=1,\quad
+K_mF_m=3\kappa F_m,\quad
+\nu_{F_m}=\delta_{3\kappa},\quad
+\nu_{F_m}((0,\infty))=1.}
+\tag{REC.002F.17}
+\end{equation}
+The spectral measure uses the sector-shifted Hamiltonian in FM.23.
+A uniform superposition is allowed and has exact fixed energy and
+full preparation-normalized spectral weight. The observable sum
+need not have bounded operator norm as $m$ grows; the vector norm
+is exact. The individual flux labels are stationary in these
+reducing sectors, so their finite energy and weight are not
+evidence of a propagating collective field, physical mass or
+a continuum limit of their observables.
+
+\section{Evidence, limitations and next gate}
+The replay uses exact integer barycentric meshes, the canonical
+projectivity and character operations, six-sheet adjacency, and
+rational Rayleigh and second-moment calculations. Ten closed-mesh
+cases across the 5-, 16- and 600-cell families contain 38,512 fine
+cells and 231,072 support-three single-charge assignments; the
+identity-spin scalar restriction is checked by exact adjacency
+application. The rational bulk cell corrector is a separate exact
+certificate. The finite test samples are not continuum eigenvalues.
+For example the exact first moments, in units $t$, for the centered
+5-cell scalar trial are
+\begin{center}
+\begin{tabular}{rrl}
+\toprule
+$m$ & fine cells & first moment / $t$\\
+\midrule
+1 & 20 & $5/4$\\
+2 & 160 & $125/112$\\
+3 & 540 & $47115/76736$\\
+4 & 1280 & $83/184$\\
+8 & 10240 & $8425/59192$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The analytic estimate (REC.002F.10), rather than an extrapolation
+from these rational values, establishes decay at large $m$.
+The scoped Lean file checks algebraic lemmas, not the operator
+spectral theorem, geometric arguments or complete physical proof.
+
+The full half-filled FM.31--35 Feshbach reduction still has its
+original sufficient small-hopping condition involving the extensive
+bound $96N_m$. It cannot be used uniformly at fixed nonzero hopping
+on this family. Neither our one-particle exact reduction nor the
+geometric divergence result proves that its eliminated many-body
+block is separated uniformly at fixed hopping. The next gate is
+to use genuinely gauge-invariant local spectral probes at the
+canonical half-filled preparation and derive an intensive control
+of their virtual exchange response, with no size-dependent coupling
+chosen solely to enforce a desired result. Original spin transport,
+physical normalization, continuum identification, Standard Model and
+general relativity matching, and Millennium problems remain open.
+\end{document}

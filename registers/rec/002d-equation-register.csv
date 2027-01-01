@@ -1,0 +1,13 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002D.01,b=sum_i v_i/||sum_i v_i||; T_i=V with column i replaced by b,REC-002C; positive cone,independent unit vertices,radial 1-4 construction,manuscript
+REC.002D.02,det V_i=det V/||sum_i v_i|| !=0,REC.002D.01,independent unit vertices,nondegenerate radial cells,analytic; positive coefficient Lean; exact affine coefficient replay
+REC.002D.03,det G=(1-rho)^3(1+3rho); ||sum v_i||^2=4(1+3rho),regular Gram matrix,-1/3<rho<1,Gram identity,analytic; exact Gram replay
+REC.002D.04,"delta f=(1,4,6,3)",REC.002D.01,unique interior vertex per parent,combinatorial refinement,analytic; replay
+REC.002D.05,h_n>=d_0>0,REC.002D.01,interior-only subdivisions; retained nonzero original edge,no vanishing mesh,analytic; Lean scalar floor
+REC.002D.06,"h_yj^-1 pprime_(xi,yj) h_xi=p_xy",REC.002D.01; archived projectivity,unchanged exterior shared face,external flag preservation,analytic; exact replay
+REC.002D.07,h_j^-1 pprime_ij h_i=(i j)=s_ij,REC.002D.01; archived projectivity,distinct children,internal flag connection,analytic; replay
+REC.002D.08,s_ki s_jk s_ij=(j k),REC.002D.07,"distinct i,j,k",nonflat internal holonomy,Lean finite identity; replay
+REC.002D.09,"E(f)=sum_{i<j}||f_j-R_ij f_i||^2=<f,Lf>; L=3I-A",REC.002D.07,real residual charge permutation rep,local unweighted connection Laplacian,analytic; replay
+REC.002D.10,L_triv|U=3I; L_a|U=3I-2R_a,REC.002D.09,four-child Klein Fourier transform; U=sum-zero,local Fourier blocks,analytic; Lean reflection sums and inequalities
+REC.002D.11,"spec L|U^4=1^3,3^2,5^3; E(f)>=sum_i||f_i||^2",REC.002D.10,real sum-zero charge sector; internal edges only,dimensionless local spectral floor,analytic; exact integer characteristic polynomial; Lean scalar bounds
+REC.002D.12,E_fine(f)>=sum_parent E_internal(f)>=sum_children ||f_i||^2,REC.002D.11; edge energy additivity,all parents subdivided once; real sum-zero residual charge; unweighted edges,size-independent fine charge-graph lower bound,analytic disjoint-cluster sum

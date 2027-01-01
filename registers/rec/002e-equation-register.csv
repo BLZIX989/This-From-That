@@ -1,0 +1,16 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002E.01,"D={0<=x1<=x2<=x3<=1}; lambda=(x1,x2-x1,x3-x2,1-x3); F(x)=normalized sum lambda_i v_i",REC.002D.01-03,fixed finite independent unit-vector base; ordered vertices,bi-Lipschitz affine-projective chart,analytical
+REC.002E.02,"Freudenthal vertices (a,a+e_pi1,a+e_pi1+e_pi2,a+(1,1,1))/m",REC.002E.01,integer grid and global ordering,conforming ordered edgewise triangulation,analytical; exact determinant and face trace replay
+REC.002E.03,N(P_m)=N0*m^3; coarse face count=m^2,REC.002E.02,closed conforming fixed base,intermediate counts,analytical; exact replay
+REC.002E.04,N_m=4*N0*m^3; c/m<=h_m<=C/m; inrad>=c*h_m; vol~h_m^3,REC.002E.01-03; REC.002D.01-02,terminal affine centroid split; fixed base,quasi-uniform conforming mesh-vanishing family; decorated nesting not established,analytical; exact affine determinant replay
+REC.002E.05,h_j^-1 pprime_ij h_i=(i j); s_ki s_jk s_ij=(j k),REC.002D.06-08; REC.002E.04,terminal cluster; intrinsic flag projectivity,preserved intermediate exterior transport; internal holonomy,REC-002D proof; exact replay
+REC.002E.06,"||f||_0^2<=E_m(f)=<f,L_m f><=8||f||_0^2",REC.002D.11-12; REC.002E.05,real sum-zero charge; unweighted; every intermediate cell decorated; dual degree four,uniform dimensionless two-sided spectral estimate,analytical; inherited exact local spectrum
+REC.002E.07,rank_F2 delta_m=2N_m; |ker(delta_m^T)|=4^N_m,FM.09-13; REC.002E.05,twisted V4 coboundary; closed four-regular fine graph,all-resolution full finite coboundary rank and neutral character count,analytical; exact no-parallel-label replay
+REC.002E.08,chi(z)=sum_i z_i mod 4,REC.002E.02,one original parent; undecorated lattice paths,rainbow frame and internally flat flag transport,analytical; exact replay; scoped Lean rainbow identity
+REC.002E.09,0<=lambda_min(L_Pm|U)<=E(f)/||f||_0^2<=C0/m^2,REC.002E.08,plain ordered edgewise family; compactly supported Lipschitz trial,unweighted gap collapse; not normalized gap,analytical; rational finite trial replay
+REC.002E.10,alpha_m<=lambda_min(alpha_m L_m)<=lambda_max(alpha_m L_m)<=8 alpha_m,REC.002E.06,positive scalar alpha_m,scale non-identification,analytical
+REC.002E.11,a h_m<=w_xy<=b h_m; A h_m^3<=m_x<=B h_m^3,REC.002E.04,positive volume and face/distance weights; fixed base; geometric candidate,conditional geometric second-order normalization,analytical dimensional/shape comparison; not derived from FM.18
+REC.002E.12,a/(B h_m^2)<=E_w(f)/||f||_m^2<=8b/(A h_m^2),REC.002E.06; REC.002E.11,nonzero charge field; positive constants and weights,divergent geometric normalized charge band,analytical; scoped Lean weighted comparison and thresholds
+REC.002E.13,||R-I||_op=2,REC.002E.05,real sum-zero charge reflection,order-one loop holonomy on shrinking loops,analytical; scoped Lean squared defect
+REC.002E.14,||P_gamma-I||<=exp(C length(gamma))-1 -> 0,REC.002E.04; REC.002E.13,uniform bounded local metric connection in fixed atlas; orthonormal endpoint frames,obstruction to realizing every shrinking loop holonomy by smooth bounded connection,analytical ODE bound
+REC.002E.15,V<=C_Omega N h^3 => h^3>=V/(C_Omega N)>0,original switch 2256-2258; REC.002D.05,fixed positive domain volume and fixed count,no mesh vanishing under original switch alone,analytical; scoped Lean scalar threshold

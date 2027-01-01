@@ -1,0 +1,8 @@
+declaration,scope,axioms,status
+TFT.REC.Normalization.current_window,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Normalization.positive_fraction,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Normalization.graph_ball_budget,scoped algebraic inequality or identity,propext,local-kernel-verified
+TFT.REC.Normalization.first_moment_budget,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Normalization.derivative_budget,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Normalization.total_current_from_moments,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Normalization.necessary_variance,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified

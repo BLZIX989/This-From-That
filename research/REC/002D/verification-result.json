@@ -1,0 +1,16 @@
+{
+  "commit": "531ed62216fa735c76be598278c105c91805cbfc",
+  "workflow_run_id": 53114169719,
+  "job_id": 164474544385,
+  "conclusion": "success",
+  "lean_version": "4.19.0",
+  "exact_replay": "passed",
+  "declarations": 9,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sorryAx": false,
+  "scope": "scalar coefficient, finite flag triangle identity, reflection entry identities, finite invariant labels, scalar block bounds and retained edge; general geometry, Fourier decomposition, global corollary and exact replay separate"
+}

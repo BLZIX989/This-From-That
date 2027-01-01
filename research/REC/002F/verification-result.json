@@ -1,0 +1,25 @@
+{
+  "basis_commit": "cdded50ba384bca3360a8ff9ca07d824cbfab622",
+  "predecessor_scoped_ci": {
+    "run_id": 53126253362,
+    "conclusion": "success"
+  },
+  "conclusion": "local success; fresh scoped CI pending",
+  "lean_version": "4.19.0 (6caaee842e94)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lake_manifest_sha256": "a77b466c9d8cbd7b09b6685f4c02f06fe08d72a2919989ff4a9d0a4097a97af3",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "lean_source_sha256": "0748cbe306576a745f0cfe7bd32dd907759d1011c2d6ac78ae0991cc752055e6",
+  "axiom_log_sha256": "2dd7bcc43f3eb7bb8b5509fdba2c025d8a61a9f62c721f9390a26c84f074a65d",
+  "declarations": 12,
+  "sorryAx": false,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exact_replay": "passed; deterministic repeat byte comparison",
+  "replay_sha256": "6a6c2d5462b1e9a6386cba058c54cd70dc64e6574a6178d2fab51325b82abae4",
+  "results_sha256": "aa6b669a39708298beff5fc2cbd3f2de93664e17455d8946e266249f29b13593",
+  "scope": "Local Lean checks for finite Walsh and reflection algebra, scalar inequalities, zero-coupling matrix identity, tensor quadratic bounds. Full operator reduction, geometric analysis, Bloch perturbation and physical identification not mechanized. No fresh remote success asserted."
+}

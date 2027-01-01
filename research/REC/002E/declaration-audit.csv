@@ -1,0 +1,9 @@
+declaration,scope,axioms,status
+TFT.REC.Mesh.rainbow_colors,finite cyclic color injection,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Mesh.transposition_defect,real scalar squared transposition defect,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Mesh.weighted_sum_lower,finite weighted lower sum comparison,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Mesh.weighted_sum_upper,finite weighted upper sum comparison,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Mesh.normalized_lower,scalar normalized inverse-square lower estimate,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Mesh.normalized_upper,scalar normalized inverse-square upper estimate,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Mesh.inverse_square_threshold,positive inverse-square threshold,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Mesh.volume_threshold,fixed-count volume threshold,"propext, Classical.choice, Quot.sound",local-kernel-verified

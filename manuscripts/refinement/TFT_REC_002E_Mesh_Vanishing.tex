@@ -1,0 +1,330 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{remark}{Scope}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathcal E}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002E: Mesh-vanishing refinement, charge coercivity and the normalization obstruction}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+A conforming, quasi-uniform mesh family is constructed by ordered edgewise
+subdivision in fixed affine tetrahedral charts followed by a terminal
+positive interior 1--4 split. It recovers REC--002D at resolution one. The
+terminal clusters retain the exact unweighted real sum-zero charge floor of
+one at arbitrarily small mesh, and force full rank of the finite twisted
+Klein-group coboundary. They also carry order-one transposition holonomies
+around shrinking contractible loops, obstructing identification with a
+smooth bounded local connection. Edgewise subdivision without the terminal
+split instead permits an unweighted charge Rayleigh quotient of order the
+mesh squared. A geometric second-order normalization, under explicit
+positive volume and face-weight assumptions, forces the decorated charge
+spectrum to diverge rather than produce a finite-energy continuum band.
+The original fixed-count switch Hamiltonian cannot generate this
+count-changing family, and the physical normalization remains unidentified.
+These results are geometric and operator-theoretic, not a derivation of
+the physical Hamiltonian or a Millennium theorem.
+\end{abstract}
+
+\section{Canonical inputs and mesh construction}
+The source is REC.002D.01--12 at commit
+\texttt{5b08ab8946090d038c39ed7128b2d6c87d680614}.
+FM.09--12 define flag conjugation on $V_4$, the twisted coboundary and the
+gauge projector. FM.14--19 define the finite Hamiltonian
+$H(a)=H_E+H_U+aT$, including an independent spin transporter;
+the archived central-edge switch (2256--2258) generates
+$H_7=J_*[(1+\eta)M-B]$ on a fixed labeled configuration sector.
+Neither is identified with the charge-connection graph Laplacian.
+Let $\mathcal T$ be a fixed finite closed nondegenerate spherical
+tetrahedral triangulation with $N_0$ cells and globally ordered vertices.
+All geometric constants below may depend on this fixed base; no uniform
+claim over arbitrary degenerating bases is made.
+
+For a cell with independent unit vectors $v_0,\ldots,v_3$ in order,
+use the affine chamber
+\begin{equation}
+D=\{0\le x_1\le x_2\le x_3\le1\},\quad
+\lambda(x)=(x_1,x_2-x_1,x_3-x_2,1-x_3),\quad
+F(x)=\frac{\sum_i\lambda_i(x)v_i}{\|\sum_i\lambda_i(x)v_i\|}.
+\tag{REC.002E.01}
+\end{equation}
+$F$ is a smooth bi-Lipschitz chart on $D$: there is a unique functional
+$\ell(v_i)=1$; its inverse on the spherical cell is obtained by
+intersecting the ray with $\ell=1$, then taking affine coordinates.
+The denominator is bounded away from zero on compact $D$ by independence,
+and $\ell$ is positive and bounded away from zero on the image.
+
+For integer $m\ge1$, subdivide the cube by the grid of spacing $1/m$.
+In each small cube, use the six Freudenthal tetrahedra, with path vertices
+\begin{equation}
+\frac{1}{m}\bigl(a, a+e_{\pi(1)}, a+e_{\pi(1)}+e_{\pi(2)},
+ a+e_1+e_2+e_3\bigr),\quad
+a\in\{0,\ldots,m-1\}^3,\quad \pi\in S_3.
+\tag{REC.002E.02}
+\end{equation}
+Retain those contained in $D$. To see coverage and conformity, within each
+small cube the simplex is selected by the decreasing order of the
+fractional coordinates. A wall $x_i=x_{i+1}$ either misses that cube's
+interior or is a fractional-coordinate equality, which is a union of
+simplex faces. The walls $x_1=0$, $x_3=1$ are grid faces. On a wall
+$x_i=x_{i+1}$, the duplicate coordinate is removed; the grid and
+ordering of the independent fractional coordinates induce precisely the
+two-dimensional construction. On an outer wall one constant coordinate
+is removed with the same consequence. Thus on any original
+face the induced ordering is the ordering of its three vertices, independent
+of the missing vertex. The resulting subdivisions agree on both sides of
+each shared face. Edges similarly have $m$ segments.
+The affine determinant of every retained simplex is $\pm m^{-3}$,
+since its differences are cumulative coordinate unit vectors. The
+chamber has volume $1/6$, so the intermediate mesh $\mathcal P_m$ has
+\begin{equation}
+N(\mathcal P_m)=N_0m^3,\qquad
+\#\{\text{triangles in each original face}\}=m^2.
+\tag{REC.002E.03}
+\end{equation}
+
+Each intermediate simplex is a translated, permuted copy of one
+orthoscheme scaled by $1/m$. Subdivide it into four by joining its affine
+centroid to its faces and then applying $F$ (equivalently taking a
+positive interior ray). The original REC--002D centroid agrees at $m=1$.
+For $m>1$ this choice extends the positive-interior construction, not
+the original Hamiltonian. Every child determinant is one quarter of
+its parent's determinant; there are only finitely many reference shapes.
+The resulting decorated mesh is $\mathcal T_m$.
+The chart bounds transfer the Euclidean diameter, inradius and volume
+estimates uniformly for the fixed finite base. Writing $h_m$ for the maximum
+spherical cell diameter, there exist positive constants independent of $m$:
+\begin{equation}
+\boxed{
+N_m=4N_0m^3,\quad
+c/m\le h_m\le C/m,\quad
+\operatorname{inrad}(K)\ge c' h_m,\quad
+c_v h_m^3\le\operatorname{vol}(K)\le C_v h_m^3.}
+\tag{REC.002E.04}
+\end{equation}
+Inradius is with respect to the spherical metric inside each cell.
+Conformity follows because the last step does not modify intermediate
+faces. Taking dyadic $m$ gives nested intermediate grids; the terminal
+decorated triangulations are not asserted to be nested. This is a
+conforming family on the same domain, not a derived dynamical refinement.
+
+\section{Exact intrinsic flag geometry}
+On any fine neighboring cells use the archived projectivity $p_{xy}$
+fixing the shared flags and pairing opposite flags. Its action on the
+nonidentity elements of $V_4$ is $A_{xy}$ as in FM.09. For the terminal
+1--4 split the exterior projectivity agrees exactly with that of its
+\emph{intermediate} parent link, in the REC.002D.06 flag frames. The
+internal projectivities are transpositions, with based triangles
+\begin{equation}
+h_j^{-1}p'_{ij}h_i=(i\ j),\qquad
+s_{ki}s_{jk}s_{ij}=(j\ k).
+\tag{REC.002E.05}
+\end{equation}
+This is an intrinsic flag connection, not a path-independent quotient to
+the original coarse graph. Face subdivisions agree geometrically, but
+coarse-to-intermediate transporter products have not been proved to
+intertwine the original connection. In fact a descent identifying every
+terminal cluster with one coarse vertex and making its internal paths
+trivial is impossible by (REC.002E.05).
+
+Let $U=\{z\in\R^3:\sum z_i=0\}$. The identity of the final four-child
+cluster with REC.002D.09--11 recovers its spectrum
+$1^{(3)},3^{(2)},5^{(3)}$. Write $R_{xy}$ for the induced orthogonal
+charge matrices on $U$. Let $L_m$ denote the unweighted connection
+Laplacian on $U^{N_m}$, with quadratic form summing each undirected edge
+once and canonical counting norm $\|f\|_0^2=\sum_x\|f_x\|^2$.
+Disjoint internal clusters and nonnegative exterior energies yield the
+lower bound; $\|a-b\|^2\le 2\|a\|^2+2\|b\|^2$ and dual degree four
+give the upper bound. Thus, independently of $m$,
+\begin{equation}
+\boxed{\|f\|_0^2\le\E_m(f)=\langle f,L_m f\rangle
+=\sum_{xy}\|f_y-R_{xy} f_x\|^2\le8\|f\|_0^2.}
+\tag{REC.002E.06}
+\end{equation}
+In particular $\operatorname{Spec}(L_m)\subset[1,8]$, on the designated
+charge sector only. No assertion about full matter or scalar excitations
+follows.
+
+The local $S_3$ action permutes transitively the three nonzero $V_4$ labels.
+If the FM.10 coboundary $\delta_m g$ vanishes, transport around every
+terminal cluster triangle fixes the value at its root, forcing it to be
+zero. Since every fine cell lies in a cluster, $\ker\delta_m=0$ over
+$\mathbb F_2$. The closed four-regular dual has $L=2N_m$ links, giving
+\begin{equation}
+\boxed{\operatorname{rank}_{\mathbb F_2}\delta_m=2N_m,\qquad
+|\ker\delta_m^{\mathsf T}|=2^{2L-2N_m}=4^{N_m}.}
+\tag{REC.002E.07}
+\end{equation}
+This extends the finite rank condition of FM.13 to this constructed family.
+It counts neutral electric character assignments, not physical state
+embeddings or a physical Hamiltonian intertwiner.
+
+\section{An alternative that loses the unweighted floor}
+Without the terminal 1--4 split, the intermediate mesh's interior
+projectivities are flat in each original parent chart.
+For integer chamber vertices $z=mx$, color by
+\begin{equation}
+\chi(z)=z_1+z_2+z_3\pmod4 .
+\tag{REC.002E.08}
+\end{equation}
+Every tetrahedron on a coordinate path has four consecutive colors, hence
+all four colors. Neighbor transport fixes the three shared colors and
+pairs the missing color. In the color frame it is the identity on all
+internal edges of the parent. Pick a unit nonzero $q\in U$ in this frame
+and a fixed compactly supported Lipschitz scalar function $\varphi$ in the
+interior of one original parent, equal to one on some open ball.
+On intermediate cells set $f_x=\varphi(c_x)q$ in color frames, where $c_x$
+is the affine center; set $f=0$ outside the parent. For sufficiently
+large $m$ all exterior crossing edges are zero, and on internal edges
+each energy is bounded by $C/m^2$. There are $O(m^3)$ edges; a fixed
+positive-volume interior region contains at least $c m^3$ centers,
+by the uniform volumes and shrinking diameters. Consequently
+\begin{equation}
+\boxed{0\le\lambda_{\min}(L_{\mathcal P_m}|_U)
+\le\frac{\E(f)}{\|f\|_0^2}\le C_0 m^{-2}.}
+\tag{REC.002E.09}
+\end{equation}
+This is a rigorous failure of the dimensionless size-uniform floor for
+the ordered edgewise family alone, independent of the exterior holonomy.
+It is not a claim that the geometric second-order normalized gap vanishes.
+The replay also evaluates an exact finite trial with scalar amplitude
+$\min_i\lambda_i(c_x)$ and zero on outside cells. At $m=1,2,3,4,8$ its
+quotients are $4,2,52/47,5/6,69/218$. These are upper bounds, not
+eigenvalues.
+
+\section{Physical normalization and the shrinking-loop obstruction}
+First, the dimensionless result does not pick units. For any positive
+scalar $\alpha_m$, (REC.002E.06) implies
+\begin{equation}
+\alpha_m\le\lambda_{\min}(\alpha_m L_m)
+\le\lambda_{\max}(\alpha_m L_m)\le8\alpha_m.
+\tag{REC.002E.10}
+\end{equation}
+The choices $\alpha_m=m^{-2},1,m^2$ give collapse, a bounded positive
+band and divergence respectively, all on the same geometric family.
+They are logical counterexamples to inferring a unique physical
+normalization from the dimensionless theorem, not physical parameters.
+
+A separate geometric normalization can be tested without fitting a
+constant. Let $m_x=\operatorname{vol}(K_x)$ and choose positive edge
+conductances $w_{xy}=\operatorname{area}(F_{xy})/d(c_x,c_y)$ with
+centers interior a uniformly positive fraction of $h_m$ from their
+faces (for example chart barycenters). Shape control bounds the numerator
+above and below by constants times $h_m^2$, the denominator by constants
+times $h_m$, and $m_x$ by constants times $h_m^3$. This is the
+dimensionally second-order finite-volume candidate; nonorthogonality
+means consistency with a particular differential operator is not
+assumed. More generally suppose
+\begin{equation}
+a h_m\le w_{xy}\le b h_m,\qquad
+A h_m^3\le m_x\le B h_m^3,\qquad a,b,A,B>0 .
+\tag{REC.002E.11}
+\end{equation}
+Define $\E_w(f)=\sum_{xy}w_{xy}\|f_y-R_{xy}f_x\|^2$ and
+$\|f\|_m^2=\sum_xm_x\|f_x\|^2$.
+Combining these positive comparisons with (REC.002E.06) gives the
+two-sided generalized spectral bound for every nonzero $f$:
+\begin{equation}
+\boxed{\frac{a}{B h_m^2}\le
+\frac{\E_w(f)}{\|f\|_m^2}
+\le\frac{8b}{A h_m^2}.}
+\tag{REC.002E.12}
+\end{equation}
+Thus every eigenvalue of $M_m^{-1/2} L_{w,m} M_m^{-1/2}$
+diverges at least as $h_m^{-2}$, not just its lowest eigenvalue. The
+coercivity survives in a mathematical sense but cannot give a finite
+nonzero low-energy charge band with this normalization. No subtraction,
+rescaling of time, renormalization or state projection is silently added.
+The ratios follow from geometric volume and face scaling, not from
+FM.18 or the configuration switch. They have inverse-length-squared
+units; a physical energy or frequency would require an independently
+derived inertial, kinetic or other coefficient and an identified sector.
+
+There is also an independent obstruction, requiring no choice of
+spectral normalization. Inside every intermediate parent the terminal
+dual triangle can be represented by interior center-to-face-center
+segments; shape control gives its length $O(h_m)$, and the loop lies
+in the contractible parent. Its induced holonomy $R$ on $U$ is a
+reflection, with spectrum $\{1,-1\}$ and
+\begin{equation}
+\boxed{\|R-I\|_{\rm op}=2.}
+\tag{REC.002E.13}
+\end{equation}
+Suppose instead that these transports were those of a fixed smooth
+metric connection on a rank-two charge bundle on the spherical domain,
+in orthonormal endpoint frames, or a sequence with uniformly bounded
+local connection coefficients in a fixed finite atlas. In a sufficiently
+small chart the local parallel transport solves
+$\dot P=-A(\dot\gamma)P$, $P(0)=I$. The integral inequality (or
+the convergent ordered-integral series) gives
+\begin{equation}
+\|P_\gamma-I\|\le e^{C\operatorname{length}(\gamma)}-1
+\longrightarrow0 .
+\tag{REC.002E.14}
+\end{equation}
+A compact chart cover and uniform bound allow this estimate on the
+shrinking loops. Holonomy conjugation by an orthonormal frame does not
+change its operator-norm distance to identity. Hence (REC.002E.13)
+contradicts (REC.002E.14). This excludes a smooth bounded local
+connection realizing all the terminal charge holonomies, even under
+arbitrary orthonormal vertex-frame changes. It does not exclude singular,
+weak, projected or coarse-grained effective limits, nor does it identify
+the original spin connection with $R$.
+
+\section{Why the original law does not close the gate}
+The archived switch preserves the labeled vertex set (tetrahedra in a
+geometric dual lift) and hence their number. On a fixed compact
+three-dimensional domain of positive volume $V$, a family of
+$N$ cells of maximum diameter $h$ has
+\begin{equation}
+V\le C_\Omega N h^3\quad\Longrightarrow\quad
+h^3\ge V/(C_\Omega N)>0\quad(N\ \text{fixed}).
+\tag{REC.002E.15}
+\end{equation}
+Indeed each cell lies in a metric ball of radius $h$ with volume
+bounded by $C_\Omega h^3$ at small $h$.
+A fixed-count switch sector alone cannot produce the family.
+The geometric construction uses no added terms in the original
+Hamiltonian and is explicitly an independent family, not an evolution
+generated by it. FM.16 needs the spin rule on irregular refined cells
+and FM.11--19 require a physical-state injection/intertwining criterion
+and actual scaling of sources and operators. None has been derived here.
+The fixed metric-graph assumptions of LSR--MILL are different; in
+particular its normalized-gap theorem cannot establish a physical
+continuum bound for these three-dimensional changing graphs.
+
+\section{Evidence and acceptance boundary}
+Exact integer replay uses the archived 5-, 16- and 600-cell connectivity
+and original flag and Klein-group operations. Across the recorded
+closed-mesh runs it checks 7,500 intermediate cells, 30,000 fine cells,
+15,000 exterior projectivities and 90,000 based triangle products;
+the reference grid at $m=1,2,3,4,8$ has exact determinant and face
+traces. The analytical proof establishes all $m$, not the finite replay.
+Scoped Lean source formalizes the finite rainbow identity, explicit
+transposition norm defect, finite weighted-sum comparisons, positive
+normalization bounds and finite-volume threshold; it does not
+formalize the general triangulation, connection ODE or physical theory.
+
+\textbf{Gate decision.} A quasi-uniform conforming geometric family,
+intrinsic nonflat flag transport, full finite coboundary rank and
+uniform dimensionless charge coercivity are established.
+A strictly nested decorated family, original coarse path-product
+intertwining, intrinsic spin reconstruction, physical state map and
+normalization from the unchanged microscopic action remain open.
+This investigation also establishes two negative results: plain edgewise
+refinement loses the unweighted floor, while retaining the terminal
+clusters creates order-one shrinking-loop holonomy and a diverging
+geometrically normalized charge band. Neither is a Yang--Mills mass gap.
+The next obligation is to determine whether a physically identified
+sector and independently derived scale law can avoid both obstructions,
+rather than treating a positive finite-graph spectrum as continuum
+identification.
+\end{document}
