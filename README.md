@@ -87,7 +87,13 @@ The next forward reconstruction tests whether distinct microscopic spectral sect
 The *proposed universality theorem*, not an established result, is convergence in an explicitly specified operator norm and common continuum normalization:
 
 ```math
-\boxed{\mathcal{A}_{s,h}^{ij}\xrightarrow[h\to 0]{}c_{*}^{2}g^{ij}\mathbf{1}_{s}\quad\text{for every eligible sector }s,\qquad 0<c_{*}^{2}<\infty.}
+\boxed{\mathcal{A}_{s,h}^{ij}\longrightarrow c_{*}^{2}g^{ij}\mathbf{1}_{s}}
+```
+
+as $h\to 0$, for every eligible sector $s$, with
+
+```math
+0\lt c_{*}^{2}\lt\infty.
 ```
 
 The microscopic temporal coefficient and spatial stiffness must be reconstructed independently from the **same unchanged Hamiltonian**, correctly identified connected sources and compatible momentum–frequency conventions. Under suitable regularity and inverse-moment convergence hypotheses, the candidate temporal response is
