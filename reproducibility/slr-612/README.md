@@ -33,3 +33,5 @@ The optional solve uses [the independent orbit-basis builder](../tft_solver.py).
 The [11 Lean reports](../../formal/logs/slr612.log) cover algebraic identities, bounds given local premises, the finite tail inequality and the uniform implication. The ground-state argument, spin representation, path construction, integer elimination and operator norms are justified separately in the proof and code. They are outside the Lean formalization.
 
 The next target is a paired bound at λ = 5/6 using the shared Hamiltonian. In the notation of [611](../slr-611/), a size-independent positive excess of the vector response over sixteen times the scalar response plus 36/425 would suffice.
+
+The independent [SLR-613E–H rational companion](../slr-613-exact/) encloses both four-site paired margins including ground-state and solve errors. It preserves the conditional six-site archive and does not establish uniform separation.
