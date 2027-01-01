@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ad}{\operatorname{ad}}
+\title{TFT-SLR-615: Scalar normalization and local ground-state certificates}
+\author{This From That --- Research verification companion}
+\date{December 2026}
+\begin{document}
+\maketitle
+\noindent\textbf{Scope.} The fixed-exchange periodic four-flag Hamiltonian and probes of SLR-612--614 are unchanged. We prove finite-size scalar positivity at all even $N\ge8$, a stronger uniform scalar upper bound, and a rigorous obstruction to a lower proof using only the known energy and Marshall-sign constraints. We derive a local cross-witness criterion and a complete conditional local-state hierarchy for the positive uniform floor. That floor and the positive paired contrast remain open. These results do not concern a diverging electronic refinement coupling.
+
+\section*{615A. Four-site scalar moment operator}
+Use the unreduced local gauge representation of SLR-614, with $H=\sum_x[X_x+\rho(1-P_x)]$ and $d_x=\mathbf S_x\cdot\mathbf S_{x+1}$. Let $D=\sum_x(-1)^x d_x$, $O_s=D/\sqrt N$. All $P_x$ commute with every $d_y$, so
+\begin{equation}
+ M_{1,s,N}=\frac1{2N}\av{[D,[H,D]]}
+ =\frac1{2N}\av{[D,[X,D]]}.
+\end{equation}
+The $\rho$ dependence enters the state, not the operator. For a central exchange $X_0$, only $y=-1,0,1$ can enter the inner commutator; only $z\in[\min(0,y)-1,\max(0,y)+1]\cap\mathbb Z$ can enter the outer one. There are 11 terms. Each lives on a path of at most three edges (four sites). Translate each by $-a$, $a=\min(0,y,z)$, to fit a common open four-site patch. Define
+\begin{equation}
+ C=\frac12\sum_{y=-1}^1\sum_{z=\min(0,y)-1}^{\max(0,y)+1}
+ (-1)^{y+z}[d_{z-a},[X_{-a},d_{y-a}]] .
+\end{equation}
+Translation of a product of two staggered signs is harmless. The normalized full double commutator is the translation average of $C$, hence $M_{1,s,N}=\av{C}$ for the translation-invariant ground state. For even $N\ge4$ every individual path embeds without repeating a site. At a fixed link configuration, relabel flags along the three open patch links to set them to identity; all terms transform together. The scalar $d$ is unchanged. The operator is diagonal in link labels, so its norm is bounded by the fixed-link patch matrix.
+
+Construct $\widetilde C=32C$ using $4d$ integer: on a pair $4\mathbf s_i\cdot\mathbf s_j$ has diagonal $+1$ or $-1$ and swap coefficient 2 on unequal bits; $X$ consists of matched pairs minus identity. The signed integer matrix in the eight-down-spin sector has dimension $\binom{16}{8}=12870$, is symmetric and has maximal absolute row sum 17536. The replay checks every row. The local operator is invariant under total spin, so every integer-spin irreducible component intersects the $S^z=0$ sector. Its full norm is bounded by the same row sum divided by 32. Thus
+\begin{equation}
+ \boxed{0\le M_{1,s,N}\le548,\qquad N\ge4\text{ even}.}
+\end{equation}
+This improves the absolute ceiling 6912 of SLR-614. The operator-norm bound also applies to the full normalized double commutator, not just its ground expectation.
+
+\section*{615B. Strict finite-size positivity from Marshall signs}
+Use SLR-612's positive signed ground vector $\Omega$ in the $S^z=0$ sector, with all holonomies allowed. Under the Marshall sign on even sites, the off-diagonal scalar pair exchanges of $D$ have negative sign on even bonds and positive sign on odd bonds. A fully polarized site has $S^z=\pm2$. Let $q=N/2$ be the number of even dimers.
+
+If $q$ is even, select a computational configuration $g$ with the two sites of every even dimer polarized together, and successive dimers alternating up and down. The configuration has $2N$ down spins. All even bonds have no off-diagonal flips; every odd bond contributes nonnegative signed off-diagonal entries. The diagonal of $D$ at $g$ is $4N$. Thus componentwise $Dg\ge4N g$.
+
+If $q$ is odd, use the even dimer at sites 0 and 1 as a special dimer. On it put the spin-two singlet in the symmetric four-spin subspaces. In Marshall coordinates it is strictly positive over all configurations with four down spins across those eight spins: the amplitude for a configuration with $k$ down spins on the first site is proportional to $1/\binom4k$. Its $d_0$ eigenvalue is $-6$. Polarize the remaining even dimers in alternating directions; their number is even, and total magnetization is zero. Choose any fixed holonomy, or average uniformly. The trial is invariant under the residual flag translations. On the support of this $g$, the non-special even bonds give $4(q-1)$, non-special neighboring odd bonds give $4(q-2)$, the special even bond gives $-6$, and the two odd bonds incident to the special dimer contribute diagonally at least $-8$. Outside the support, all even-bond terms vanish (the special bond preserves its support) and odd-bond off-diagonal entries are nonnegative. Therefore
+\begin{equation}
+ Dg\ge[4(q-1)+4(q-2)-6-8]g=(4N-26)g.
+\end{equation}
+For all even $N\ge8$ normalize $g$ and set $\gamma_N=4N$ for $q$ even or $4N-26$ otherwise. Both are positive. Signed positivity and self-adjointness imply
+\begin{equation}
+ \av{g,O_s\Omega}=\frac{\av{Dg,\Omega}}{\sqrt N}
+ \ge\frac{\gamma_N}{\sqrt N}\av{g,\Omega}>0.
+\end{equation}
+Translation invariance gives $\av{\Omega,O_s\Omega}=0$. Let $\Delta_N$ denote the strictly positive finite gap above the unique ground state in the physical singlet-compatible sector. The spectral theorem yields
+\begin{equation}
+ \boxed{M_{1,s,N}\ge\frac{\Delta_N\gamma_N^2}{N}
+ |\av{g,\Omega}|^2>0\quad(N\ge8\text{ even}).}
+\end{equation}
+The same first case covers $N=4$. We make no new analytic claim for $N=6$. The exact sparse integer replay tests both patterns through $N=22$. This proof does not bound either the gap or the overlap uniformly; strict finite-size positivity must not be confused with the target liminf.
+
+\section*{615C. Exact local obstruction}
+On the same open patch let $\bar X=(X_0+X_1+X_2)/3$. The known energy inequalities imply $-12\le\av{\bar X}\le -2389/289$ in the translation-invariant microscopic ground state. Consider the relaxation retaining only positivity, normalization, the Marshall entrywise sign condition and this energy interval. An integer vector $w\ge0$ in signed coordinates supported on 1024 of the 12870 configurations gives the exact normalized Rayleigh quotients
+\begin{equation}
+ \av{\bar X}_w=-\frac{6667095962}{774713127},\qquad
+ \av{C}_w=-\frac{7390518310}{258237709}.
+\end{equation}
+The energy is approximately $-8.605890$, within the required interval, but the moment expression is approximately $-28.619052$. Residual flag translation averaging preserves both quotients and the sign condition. One can even satisfy the known nonnegativity of the scalar moment: average the two translates of the spin-two dimer product of SLR-612, obtaining exact $\av{C}_+=36$, $\av{\bar X}_+=-2389/289$. Mix the negative witness with this positive state with negative-state weight
+\begin{equation}
+ \alpha=\frac{4648278762}{8343537917},\qquad
+ \av{C}_{\rm mix}=0,\quad
+ \av{\bar X}_{\rm mix}=-\frac{1568362963031}{185483266001}.
+\end{equation}
+The last energy is approximately $-8.455550$. This is an exact local-relaxation counterexample, not a ground state or a compatible infinite-chain marginal. The negative state does not satisfy full translation consistency, and no ground-state stability is asserted. It proves specifically that the scalar floor cannot follow from the energy interval, sign condition and $\av C\ge0$ alone. Additional constraints are necessary.
+
+A stronger exact relaxation counterexample averages each of two further nonnegative integer witnesses over all four cyclic translations of the spin patch. Their respective $(C,\bar X)$ expectations are
+\[\left(-\frac{101090866371}{3229391072},-\frac{2385951247}{403673884}\right),\quad\left(\frac{1478508083}{52726025},-\frac{120821981}{10545205}\right).\]
+Mix with negative-state weight $4774680803120034976/10104800350669040251$ to obtain
+\begin{equation}
+ \boxed{\av C=0,\qquad \av{\bar X}=-\frac{89291179314419940763}{10104800350669040251}\approx-8.836511.}
+\end{equation}
+Both density matrices are positive in the Marshall cone and the cyclic mixture has equal translated spin marginals inside the patch. Residual flag translation averaging is harmless. This still does not impose the singlet constraint, ground-state stability or infinite-chain extendibility. It rules out a lower proof even from the stated energy/sign constraints plus finite-patch spin translation consistency and moment nonnegativity.
+
+\section*{615D. Finite rational scalar first-moment intervals}
+Replay the integer ground witnesses of SLR-613E--H. In the weighted orbit representation $H=(A_X+\rho A_P)/4$, $O_s=A_s/8$ at $N=4$. The exact normalized trial expectation is
+\begin{equation}
+ \widehat M_1=
+ \frac{u^T W(2A_s A_X A_s-A_s^2A_X-A_X A_s^2)u}
+ {512\,u^TWu}.
+\end{equation}
+The previously certified ground error $d=\|\widehat\Omega-\Omega\|$ controls the discrepancy by $2\cdot548d$. All products are integer, with rational arithmetic and outward decimal rounding. The exact interval endpoints are
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+$\rho$ & Lower & Upper\\
+\midrule
+9 & 48.223386726 & 48.223388121\\
+64 & 43.449020902 & 43.449031325\\
+\bottomrule
+\end{tabular}
+\end{center}
+No new ground eigensolve is required. The intervals remain finite-size certificates.
+
+\section*{615E. Local cross-witness criterion and zero-limit constraints}
+For any fixed physical Hermitian local density $b_x$ of support length $\ell_b$ and norm $b_*$, define
+\[ B_N=N^{-1/2}\sum_x(-1)^x b_x.\]
+Then
+\begin{align}
+ c_{s,b,N}&=\tfrac12\av{[B_N,[H,O_s]]}
+ =\Re\av{B_N\Omega,K O_s\Omega},\\
+ M_{1,b,N}&=\av{B_N\Omega,K B_N\Omega}.
+\end{align}
+Cauchy--Schwarz for $K^{1/2}$ gives
+\begin{equation}
+ |c_{s,b,N}|^2\le M_{1,b,N}M_{1,s,N}.
+\end{equation}
+For a density supported on a site interval with internal links, the connected count from SLR-614, now allowing an electric contribution to the first commutator, gives $M_{1,b,N}\le A_b=2\ell_b(\ell_b+1)b_*^2(16+\rho)$. The mixed moment is itself a finite-patch expectation,
+\begin{equation}
+ c_{s,b,N}=\tfrac12\sum_j(-1)^j\av{[b_j,[H,d_0]]}.
+\end{equation}
+Hence any fixed local density with uniform $|c_{s,b,N}|\ge\epsilon>0$ proves the desired floor $M_{1,s,N}\ge\epsilon^2/A_b$. Conversely if $M_{1,s,N_k}\to0$, every such fixed cross expectation tends to zero. These zero-current constraints provide a search route that does not divide by the unknown normalization.
+
+\section*{615F. Complete conditional local-state hierarchy}
+For increasing finite intervals $I_r$ in the unreduced local gauge representation, consider density matrices on all sites and internal links. Impose positivity and unit trace; equality of translated reduced marginals whenever both fit; residual gauge invariance and spin symmetry; Marshall entrywise positivity; the established energy interval and $0\le\Tr(\Gamma C)\le548$ once the patch fits. For each finite set of physical local operators $B_i$ with interaction neighborhoods contained in $I_r$, impose the local ground-state stability matrix
+\begin{equation}
+ G_{ij}=\Tr(\Gamma B_i^\dagger[H,B_j]),\qquad G=G^\dagger\succeq0.
+\end{equation}
+Here $[H,B_j]$ uses only intersecting terms. In a finite ground state $G$ is a Gram matrix for $K^{1/2}B_i\Omega$. Therefore all actual sufficiently large finite rings are feasible. These are finite semidefinite constraints (one may take a progressively complete basis of the local physical algebra); symmetry and consistency are linear. As the interval grows the constraints are nested under restriction. Let $\beta_r$ be the minimum of $\Tr(\Gamma C)$ on the feasible set. Then $0\le\beta_r\le\beta_{r+1}\le548$ and every strictly positive $\beta_r$ is a uniform lower certificate for sufficiently large even rings.
+
+If all $\beta_r=0$, select minimizers, restrict to each fixed interval and extract a diagonal subsequence by compactness of finite-dimensional density matrices. Consistency gives a state on the local observable algebra, satisfying all retained constraints, local stability and $\av C=0$. Conversely any such locally consistent state forces all $\beta_r=0$. Thus exclusion of a zero moment state in this hierarchy is equivalent to success at a finite level; this is NOT an assertion that the hierarchy excluding zero has already been solved. One may impose the mixed zero constraints of 615E when searching for a zero-moment limit of actual finite rings, because they follow along such a subsequence. They are also consequences of local ground-state stability and translation consistency via finite staggered sums and the limit of their boundary terms: the mixed Cauchy--Schwarz bound follows from positivity of the full finite-interval $G$, then dividing by interval length and taking the interval limit. The hierarchy supplies a concrete semidefinite next test including the ground-state constraints missing from 615C.
+
+The original paired target still requires a separate channel-specific energy-sensitive bound, even if the scalar floor is established. Supporting scalar and finite-sum implications are checked in Lean; the operator proofs, matrix arithmetic and compactness argument are analytical/computational. No continuum or shared-causal-geometry claim is made.
+\end{document}

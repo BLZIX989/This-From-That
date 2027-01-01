@@ -1,0 +1,19 @@
+{
+  "zero_mixture_negative_weight": "4648278762/8343537917",
+  "zero_mixture_C": "0",
+  "zero_mixture_E": "-1568362963031/185483266001",
+  "zero_mixture_E_float": -8.455549639839447,
+  "positive_dimer_C": "36",
+  "positive_dimer_E": "-2389/289",
+  "dimension": 12870,
+  "nonzero": 1024,
+  "terms": 11,
+  "C_exact": "-7390518310/258237709",
+  "E_exact": "-6667095962/774713127",
+  "C": -28.619051565393185,
+  "E": -8.60589001223933,
+  "energy_threshold": "-2389/289",
+  "positive_cone": true,
+  "patch_norm_upper": 548,
+  "scope": "Open patch relaxation; no translation consistency or ground-state stability asserted."
+}

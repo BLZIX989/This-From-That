@@ -1,0 +1,11 @@
+{
+  "negative_C": "-101090866371/3229391072",
+  "negative_E": "-2385951247/403673884",
+  "positive_C": "1478508083/52726025",
+  "positive_E": "-120821981/10545205",
+  "negative_weight": "4774680803120034976/10104800350669040251",
+  "C_exact": "0",
+  "E_exact": "-89291179314419940763/10104800350669040251",
+  "E": -8.836510986435071,
+  "scope": "Cyclically translation-averaged spin patch; no SU(2) singlet constraint or ground-state stability asserted."
+}

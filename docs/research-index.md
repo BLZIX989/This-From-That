@@ -201,3 +201,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 [SLR-613E–H](../reproducibility/slr-613-exact/) contains the exact paired-response companion proof, committed integer witnesses, rational interval CSVs and a twelve-declaration Lean component module.
 
 [SLR-614](../reproducibility/slr-614/) develops size-uniform local Krylov witnesses, ten Lean components and a numerical degree reduction without asserting the limiting paired margin.
+
+[SLR-615](../reproducibility/slr-615/) advances scalar normalization through the local exact sum rule, Marshall positivity, rational relaxation counterexamples and the conditional stability hierarchy.

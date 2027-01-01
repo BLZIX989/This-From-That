@@ -21,3 +21,5 @@ The subsequently merged numbered SLR register and paired-probe comparison are al
 [SLR-613E–H](../reproducibility/slr-613-exact/) provides rational finite paired margins at N=4 for ρ=9,64 including ground-state error through a verified spanning tree and residual. Six-site values remain conditional. All-size paired separation remains open.
 
 [SLR-614](../reproducibility/slr-614/) gives fixed-exchange-unit uniform absolute odd-moment ceilings and a conditional uniform polynomial completeness theorem. The next obligation is uniform scalar M1 positivity and finite-patch ground-state witness inequalities for the unchanged shared Hamiltonian; all-size paired separation is open.
+
+[SLR-615](../reproducibility/slr-615/) proves finite scalar positivity for even N>=8 and a uniform absolute scalar ceiling 548 with exact finite N=4 intervals. Rational local relaxation states satisfy energy/sign and finite spin translation constraints with zero scalar moment. Next: exclude a zero scalar moment via microscopic local ground-state stability or a nonvanishing local cross witness; paired separation remains open.

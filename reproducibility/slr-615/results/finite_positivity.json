@@ -1,0 +1,56 @@
+[
+  {
+    "N": 4,
+    "gamma": 16,
+    "support": 1,
+    "image_support": 33
+  },
+  {
+    "N": 8,
+    "gamma": 32,
+    "support": 1,
+    "image_support": 65
+  },
+  {
+    "N": 10,
+    "gamma": 14,
+    "support": 70,
+    "image_support": 3878
+  },
+  {
+    "N": 12,
+    "gamma": 48,
+    "support": 1,
+    "image_support": 97
+  },
+  {
+    "N": 14,
+    "gamma": 30,
+    "support": 70,
+    "image_support": 6118
+  },
+  {
+    "N": 16,
+    "gamma": 64,
+    "support": 1,
+    "image_support": 129
+  },
+  {
+    "N": 18,
+    "gamma": 46,
+    "support": 70,
+    "image_support": 8358
+  },
+  {
+    "N": 20,
+    "gamma": 80,
+    "support": 1,
+    "image_support": 161
+  },
+  {
+    "N": 22,
+    "gamma": 62,
+    "support": 70,
+    "image_support": 10598
+  }
+]
