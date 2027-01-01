@@ -225,3 +225,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002H: spatial spectral transport and collective propagation](../research/REC/002H/README.md) — positive neighboring cross spectral and retarded response, exact signed first-moment matrix and fixed-distance propagation obstruction from an interaction-picture Lieb–Robinson bound; scoped local Lean verification.
 
 - [TFT–REC–002I: microscopic scale reconstruction and energy transport](../research/REC/002I/README.md) — smooth cross-response obstruction, exact local energy continuity and averaged-energy freezing, common-scale incompatibility for REC-F benchmark sectors; scoped local Lean verification.
+
+- [TFT–REC–002J: collective normalization and emergent physical transport](../research/REC/002J/README.md) — positive local number-current divergence, total smooth energy-current spectral collapse and variance-dependent normalization obstruction; scoped local Lean verification.
