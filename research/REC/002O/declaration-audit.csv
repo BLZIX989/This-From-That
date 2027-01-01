@@ -1,0 +1,13 @@
+declaration,scope,axioms,status
+TFT.REC.ClockCausality.kinetic_identity,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.hubbard_moment_bound,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.current_second_lower,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.tail_lower,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.amplitude_window,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.defect_square_bound,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.strong_hubbard_weight,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.scaled_ratio,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.quadratic_doubling,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.infrared_threshold,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.homogeneous_product,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.ClockCausality.smooth_hubbard_bound,scoped scalar algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified

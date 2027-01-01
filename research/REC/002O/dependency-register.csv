@@ -1,0 +1,11 @@
+order,obligation,depends_on,status,evidence
+1,reconcile verified REC-N branch,FM.18; REC-N,unchanged; prior scoped CI success,source-map.csv
+2,common clock and physical period scale,REC.002F.16-17; REC.002I.14-15,necessary benchmark conditions; actual scale law open,REC.002O.01-03
+3,true half-filled density second moment,REC.002G.07-10; FM.15,analytic unconditional if b<=A; arbitrary positive Hubbard,REC.002O.04-08
+4,local number-current UV escape and normalization obstruction,REC.002J.02; REC.002O.08,analytic full spectral weight and conditional joint-scale obstruction,REC.002O.09-10
+5,strong-Hubbard actual ground density control,FM.15-18; REC.002G.07-13,analytic uniform defect bound and UV dichotomy,REC.002O.11-13
+6,massless dispersion ratio test,REC.002F.16; SLR-DIM-003,analytic negative comparator; no physical field identity,REC.002O.14
+7,companion infrared covariance,REC.002M.04-05; REC.002N.10-11,exact clock covariance; actual infrared threshold open,REC.002O.15-16
+8,smooth ground-state response under strong Hubbard,REC.002G.16-17; REC.002I.04-05; REC.002O.12,analytic obstruction under bounded scalar coefficient,REC.002O.17-18
+9,SM and GR reference comparison and next gates,GRSM.B01-B26; SLR-DIM-003,reference matching audit; no promotion,physical-matching-gates.md
+10,actual mixed-current threshold and low-energy collective source transfer,REC.002N.10; REC.002O.09-18,open; no physical clock selected,physical-matching-gates.md
