@@ -191,3 +191,9 @@ Merged repairs PRs #29 and #30 collided again. Canonical gauge-003b restores PR 
 ## Spectral–Legendre reconstruction
 
 [SLR-A01 and SLR-263–266 reconciliation](spectral-legendre/reconciliation-2026-12-31.md) · [Supplementary equation register](spectral-legendre/register-supplement.csv) · [Replay and numerical data](../computational/slr-chat-reconciliation/README.md) · [SLR-608–610D](../reproducibility/slr-610/README.md). Reference theory, exact conditional filter bounds, finite benchmarks and unresolved microscopic estimates are distinguished.
+
+## SLR-611 canonical equation and spectral-survival verification
+
+The [SLR-611 investigation](spectral-legendre/slr-611.md) links the [canonical register](../registers/spectral-legendre/TFT_SLR_Canonical_Equation_Registry.csv), [row-level proof coverage](../registers/spectral-legendre/proof-coverage.csv), [proof manuscript](../manuscripts/spectral-universality/TFT_SLR_611_Spectral_Survival.pdf), [editable LaTeX](../sources/latex/spectral-universality/TFT_SLR_611_Spectral_Survival.tex), [Lean module](../formal/lean-4.19/slr-611/SpectralSurvival.lean) and [numerical replay](../computational/slr-611/README.md). The preserved numbering is not a claim that all intervening investigation sources were recovered or all rows formalized.
+
+The [combined SLR source index](../registers/slr/combined-source-index.csv) reconciles the numbered A01–611 slots, recovered local displays and independent chat equations. It preserves source provenance rather than claiming mathematical uniqueness.

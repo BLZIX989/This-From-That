@@ -1,0 +1,612 @@
+record_id,new_module_coverage,lean_declaration,note
+TFT-SLR-001,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-002,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-003,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-004,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-005,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-006,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-007,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-008,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-009,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-010,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-011,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-012,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-013,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-014,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-015,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-016,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-017,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-018,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-019,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-020,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-021,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-022,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-023,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-024,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-025,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-026,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-027,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-028,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-029,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-030,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-031,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-032,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-033,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-034,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-035,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-036,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-037,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-038,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-039,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-040,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-041,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-042,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-043,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-044,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-045,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-046,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-047,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-048,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-049,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-050,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-051,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-052,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-053,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-054,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-055,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-056,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-057,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-058,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-059,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-060,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-061,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-062,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-063,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-064,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-065,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-066,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-067,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-068,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-069,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-070,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-071,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-072,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-073,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-074,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-075,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-076,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-077,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-078,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-079,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-080,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-081,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-082,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-083,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-084,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-085,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-086,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-087,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-088,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-089,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-090,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-091,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-092,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-093,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-094,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-095,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-096,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-097,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-098,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-099,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-100,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-101,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-102,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-103,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-104,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-105,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-106,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-107,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-108,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-109,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-110,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-111,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-112,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-113,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-114,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-115,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-116,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-117,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-118,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-119,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-120,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-121,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-122,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-123,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-124,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-125,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-126,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-127,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-128,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-129,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-130,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-131,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-132,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-133,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-134,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-135,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-136,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-137,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-138,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-139,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-140,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-141,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-142,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-143,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-144,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-145,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-146,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-147,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-148,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-149,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-150,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-151,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-152,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-153,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-154,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-155,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-156,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-157,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-158,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-159,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-160,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-161,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-162,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-163,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-164,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-165,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-166,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-167,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-168,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-169,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-170,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-171,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-172,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-173,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-174,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-175,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-176,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-177,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-178,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-179,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-180,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-181,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-182,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-183,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-184,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-185,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-186,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-187,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-188,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-189,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-190,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-191,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-192,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-193,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-194,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-195,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-196,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-197,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-198,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-199,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-200,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-201,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-202,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-203,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-204,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-205,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-206,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-207,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-208,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-209,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-210,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-211,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-212,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-213,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-214,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-215,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-216,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-217,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-218,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-219,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-220,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-221,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-222,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-223,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-224,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-225,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-226,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-227,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-228,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-229,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-230,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-231,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-232,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-233,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-234,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-235,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-236,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-237,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-238,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-239,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-240,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-241,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-242,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-243,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-244,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-245,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-246,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-247,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-248,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-249,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-250,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-251,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-252,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-253,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-254,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-255,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-256,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-257,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-258,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-259,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-260,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-261,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-262,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-A01,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-263,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-264,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-265,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-266,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E001,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E002,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E003,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E004,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E005,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E006,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E007,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E008,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E009,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E010,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E011,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E012,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E013,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E014,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E015,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E016,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E017,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E018,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E019,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E020,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E021,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E022,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E023,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E024,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E025,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E026,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E027,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E028,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E029,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E030,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E031,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E032,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E033,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E034,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E035,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E036,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E037,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E038,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E039,related sublemma only,TFT.SLR611.filter_third_pointwise,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E040,related sublemma only,TFT.SLR611.filter_third_pointwise,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E041,finite version kernel checked,TFT.SLR611.filter_third_pointwise,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E042,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E043,finite version kernel checked,TFT.SLR611.finite_filtered_third,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E044,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E045,related sublemma only,TFT.SLR611.finite_filtered_third,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E046,related sublemma only,TFT.SLR611.finite_filtered_third,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E047,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E048,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E049,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E050,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E051,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E052,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E053,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E054,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E055,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E056,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E057,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E058,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E059,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E060,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E061,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E062,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E063,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E064,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E065,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E066,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E067,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E068,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E069,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E070,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E071,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E072,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E073,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E074,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E075,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E076,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E077,related sublemma only,TFT.SLR611.finite_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E078,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E079,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E080,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E081,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E082,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E083,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E084,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E085,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E086,related sublemma only,TFT.SLR611.filter_monotone_nonneg,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E087,finite version kernel checked,TFT.SLR611.finite_filtered_first,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E088,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E089,related sublemma only,TFT.SLR611.finite_filtered_first,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E090,related sublemma only,TFT.SLR611.finite_filtered_first,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E091,related sublemma only,TFT.SLR611.finite_filtered_first,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E092,related sublemma only,TFT.SLR611.filter_le_one,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E093,related sublemma only,TFT.SLR611.finite_filtered_first,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E094,related sublemma only,TFT.SLR611.finite_filtered_third,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E095,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E096,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E097,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E098,related sublemma only,TFT.SLR611.filter_error_pointwise,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E099,related sublemma only,TFT.SLR611.response_kernel_error,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E100,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E101,finite version kernel checked,TFT.SLR611.finite_response_error,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E102,related sublemma only,TFT.SLR611.finite_response_error,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E103,related sublemma only,TFT.SLR611.finite_response_error,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E104,related sublemma only,TFT.SLR611.finite_response_error,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E105,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E106,related sublemma only,TFT.SLR611.finite_response_error,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E107,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E108,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E109,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E110,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E111,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E112,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E113,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E114,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E115,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E116,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E117,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E118,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E119,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E120,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E121,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E122,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E123,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E124,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E125,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E126,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E127,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E128,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E129,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E130,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E131,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E132,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E133,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E134,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E135,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E136,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E137,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E138,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E139,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E140,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E141,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E142,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E143,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E144,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E145,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E146,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E147,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E148,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E149,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E150,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E151,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E152,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E153,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E154,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E155,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E156,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E157,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E158,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E159,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E160,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E161,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E162,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E163,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E164,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E165,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E166,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E167,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E168,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E169,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E170,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E171,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E172,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E173,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E174,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E175,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E176,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E177,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E178,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E179,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E180,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E181,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E182,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E183,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E184,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E185,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E186,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E187,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E188,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E189,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E190,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E191,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E192,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E193,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E194,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E195,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E196,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E197,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E198,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E199,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E200,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E201,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E202,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E203,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E204,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E205,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E206,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E207,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E208,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E209,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E210,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E211,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E212,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E213,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E214,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E215,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E216,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E217,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E218,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E219,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E220,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E221,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E222,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E223,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E224,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E225,finite version kernel checked,TFT.SLR611.finite_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E226,related sublemma only,TFT.SLR611.finite_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E227,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E228,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E229,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E230,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E231,related sublemma only,TFT.SLR611.finite_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E232,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E233,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E234,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E235,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E236,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E237,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E238,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E239,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E240,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E241,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E242,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E243,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E244,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E245,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E246,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E247,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E248,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E249,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E250,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E251,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E252,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E253,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E254,related sublemma only,TFT.SLR611.fractional_overlap_from_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E255,related sublemma only,TFT.SLR611.fractional_overlap_from_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E256,related sublemma only,TFT.SLR611.fractional_overlap_from_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E257,related sublemma only,TFT.SLR611.fractional_overlap_from_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E258,related sublemma only,TFT.SLR611.fractional_overlap_from_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E259,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E260,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E261,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E262,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E263,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E264,finite version kernel checked,TFT.SLR611.finite_tail_mass,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E265,finite version kernel checked,TFT.SLR611.finite_low_mass,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E266,related sublemma only,TFT.SLR611.finite_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E267,related sublemma only,TFT.SLR611.finite_direct_survival,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E268,related sublemma only,TFT.SLR611.finite_direct_survival,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E269,finite version kernel checked,TFT.SLR611.finite_probability_survival,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E270,related sublemma only,TFT.SLR611.finite_probability_survival,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E271,related sublemma only,TFT.SLR611.direct_cutoff,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E272,related sublemma only,TFT.SLR611.direct_cutoff,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E273,related sublemma only,TFT.SLR611.direct_cutoff,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E274,related sublemma only,TFT.SLR611.finite_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E275,related sublemma only,TFT.SLR611.finite_filtered_first,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E276,related sublemma only,TFT.SLR611.finite_filtered_first,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E277,related sublemma only,TFT.SLR611.finite_filtered_first,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E278,related sublemma only,TFT.SLR611.finite_filtered_third,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E279,related sublemma only,TFT.SLR611.finite_response_error,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E280,related sublemma only,TFT.SLR611.direct_cutoff,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E281,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E282,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E283,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E284,finite version kernel checked,TFT.SLR611.single_pole_saturation,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E285,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E286,related sublemma only,TFT.SLR611.finite_cs,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E287,related sublemma only,TFT.SLR611.single_pole_saturation,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-CHAT.E288,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-CHAT.E289,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-CHAT.E290,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E01,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E02,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E03,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E04,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E05,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E06,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E07,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E08,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-611.E09,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E10,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-611.E11,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E12,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E13,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-611.E14,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E15,finite version kernel checked,TFT.SLR611.finite_probability_survival,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-611.E16,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E17,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.E18,related sublemma only,TFT.SLR611.finite_probability_survival,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-611.E19,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-611.E20,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-611.E21,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-611.E22,related sublemma only,TFT.SLR611.direct_cutoff,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-611.E23,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-608.E01,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-608.E02,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-609.E01,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610A.E01,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610A.E02,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610B.E01,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610B.E02,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610B.E03,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610B.E04,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610B.E05,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610B.E06,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610B.E07,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610C.E01,related sublemma only,TFT.SLR611.finite_resolvent_upper,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-610C.E02,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610C.E03,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610C.E04,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610C.E05,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610C.E06,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610D.E01,"open, hypothesis or refuted",,No proof asserted for this row.
+TFT-SLR-610D.E02,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610D.E03,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610D.E04,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610D.E05,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610D.E06,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610D.E07,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-610D.E08,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.S01,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.
+TFT-SLR-611.S02,related sublemma only,TFT.SLR611.finite_resolvent_upper,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-611.S03,related sublemma only,TFT.SLR611.resolvent_survival,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-611.S04,related sublemma only,TFT.SLR611.uv_escape_counterexample,"Scope: finite positive-energy spectral sums, or stated scalar premises; no microscopic or limiting claim."
+TFT-SLR-611.S05,not independently formalized in SLR-611,,Preserved source status; older Lean modules may cover parts. No new equivalence claim.

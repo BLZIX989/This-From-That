@@ -1,0 +1,5 @@
+TFT-SLR-611.S01|TFT-SLR-611|T_N(z)=\int_{(0,\infty)}(E^2+z^2)^{-1}d\nu_N(E)=\langle f_N,\mathcal K_N(\mathcal K_N^2+z^2)^{-1}f_N\rangle/M_{1,N}|Definition and spectral identity|z>0 fixed physical energy; positive M1
+TFT-SLR-611.S02|TFT-SLR-611|p_N(R)/(R^2+z^2)\le T_N(z)\le p_N(R)/z^2+(1-p_N(R))/(R^2+z^2)|Analytical bound|Finite versions kernel checked; fixed physical R,z
+TFT-SLR-611.S03|TFT-SLR-611|\liminf_N T_N(z)>0\iff \exists R<\infty:\liminf_N p_N(R)>0|Conditional equivalence|z>0 fixed; probability measure on positive energies
+TFT-SLR-611.S04|TFT-SLR-611|d\mu_N=N^{-2}\delta_N,\quad A_N=N^{-1},\quad M_1/A_N=1,\quad M_0/A_N=N^{-1},\quad M_{-1}/A_N=N^{-2},\quad M_3/M_1=N^2|Analytical counterexample|p_N(R)=0 eventually for fixed R; finite scalar ratios partly kernel checked
+TFT-SLR-611.S05|TFT-SLR-611|\|\chi_N^{-1}-\chi^{-1}\|\le \|\chi_N^{-1}\|\,\|\chi_N-\chi\|\,\|\chi^{-1}\||Conditional bound|Invertible bounded operators on same subspace; uniform inverse norms and norm convergence sufficient, no general Mosco claim

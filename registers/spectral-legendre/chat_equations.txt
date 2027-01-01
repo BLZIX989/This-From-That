@@ -1,0 +1,290 @@
+001|H_N|\Omega_N\rangle=E_{0,N}|\Omega_N\rangle
+002|K_N=H_N-E_{0,N}\mathbf1\succeq0
+003|J_N\propto N,\ h_N\propto N^{-1},\ J_N\propto h_N^{-1}
+004|k_{\rm phys}=k_N/h_N,\ k_N=h_N k_{\rm phys}
+005|\lambda_N=4\sin^2(k_N/2)
+006|\lambda_N=h_N^2k_{\rm phys}^2+O(h_N^4k_{\rm phys}^4)
+007|A_N=J_Ns^2\lambda_N
+008|A_N=O(h_N k_{\rm phys}^2)
+009||f_N\rangle=(Q_N-\langle\Omega_N|Q_N|\Omega_N\rangle)|\Omega_N\rangle
+010|d\mu_N(E)=\langle f_N|P_{K_N}(dE)|f_N\rangle
+011|M_{r,N}=\int_0^\infty E^r\,d\mu_N(E)
+012|M_{r,N}=\langle f_N|K_N^r|f_N\rangle
+013|M_{0,N}=\|f_N\|^2
+014|M_{1,N}=\langle f_N|K_N|f_N\rangle
+015|M_{3,N}=\langle f_N|K_N^3|f_N\rangle
+016|M_{1/2,N}=\langle f_N|K_N^{1/2}|f_N\rangle
+017|M_{r,N}=J_N^r m_{r,N}
+018|M_{3,N}/M_{1,N}=J_N^2 m_{3,N}/m_{1,N}
+019|0<a\le M_{1,N}/A_N\le b<\infty
+020|\sup_N M_{3,N}/A_N<\infty
+021|\chi_N(i\omega)=2\int_0^\infty E/(E^2+\hbar^2\omega^2)\,d\mu_N(E)
+022|\chi_N(0)=2M_{-1,N}
+023|\widetilde\chi_N(i\omega)=\chi_N(i\omega)/A_N
+024|d\nu_N(E)=E\,d\mu_N(E)/M_{1,N}
+025|\int_0^\infty d\nu_N(E)=1
+026|\widetilde\chi_N(i\omega)=2M_{1,N}/A_N\int_0^\infty d\nu_N(E)/(E^2+\hbar^2\omega^2)
+027|f_\Lambda(E)=\Lambda^2/(E^2+\Lambda^2),\ \Lambda>0
+028|\operatorname{ad}_{H_N}(Q)=[H_N,Q]
+029|Q_{N,\Lambda}=f_\Lambda(\operatorname{ad}_{H_N})Q_N
+030|Q_{N,\Lambda}=\Lambda^2(\operatorname{ad}_{H_N}^2+\Lambda^2)^{-1}Q_N
+031|Q_N^\dagger=Q_N\Rightarrow Q_{N,\Lambda}^\dagger=Q_{N,\Lambda}
+032|UH_NU^\dagger=H_N,\ UQ_NU^\dagger=Q_N
+033|UQ_{N,\Lambda}U^\dagger=Q_{N,\Lambda}
+034|H_{N,\Lambda}=H_N
+035||f_{N,\Lambda}\rangle=f_\Lambda(K_N)|f_N\rangle
+036|d\mu_{N,\Lambda}(E)=\Lambda^4/(E^2+\Lambda^2)^2\,d\mu_N(E)
+037|M_{r,N}^{(\Lambda)}=\int_0^\infty E^r\Lambda^4/(E^2+\Lambda^2)^2\,d\mu_N(E)
+038|M_{3,N}^{(\Lambda)}=\int_0^\infty E\,E^2\Lambda^4/(E^2+\Lambda^2)^2\,d\mu_N(E)
+039|(E^2-\Lambda^2)^2\ge0
+040|(E^2+\Lambda^2)^2\ge4E^2\Lambda^2
+041|0\le E^2\Lambda^4/(E^2+\Lambda^2)^2\le\Lambda^2/4
+042|E=\Lambda
+043|M_{3,N}^{(\Lambda)}\le(\Lambda^2/4)M_{1,N}
+044|M_{1,N}\le bA_N
+045|M_{3,N}^{(\Lambda)}\le b\Lambda^2 A_N/4
+046|\sup_N M_{3,N}^{(\Lambda)}/(J_Ns^2\lambda_N)\le b\Lambda^2/4<\infty
+047|\Pi_N(R)=\mathbf1_{[0,R]}(K_N)
+048||u_N\rangle=K_N^{1/2}|f_N\rangle
+049|\|u_N\|^2=M_{1,N}
+050|p_N(R)=\int_0^R E\,d\mu_N(E)/M_{1,N}
+051|p_N(R)=\|\Pi_N(R)u_N\|^2/\|u_N\|^2=\nu_N([0,R])
+052|0\le p_N(R)\le1
+053|\exists R<\infty:\liminf_{N\to\infty}p_N(R)>0
+054|\exists R<\infty,\ p_*>0:\inf_Np_N(R)\ge p_*
+055|\langle w_N|w_N\rangle=1,\ \langle\Omega_N|w_N\rangle=0
+056|\langle w_N|K_N|w_N\rangle\le E_*<\infty
+057||\langle w_N|u_N\rangle|^2/M_{1,N}\ge q_*^2>0
+058|\|(\mathbf1-\Pi_N(R))w_N\|^2\le E_*/R
+059|\langle w_N|u_N\rangle=\langle\Pi_N w_N|\Pi_N u_N\rangle+\langle(1-\Pi_N)w_N|(1-\Pi_N)u_N\rangle
+060||\langle w_N|u_N\rangle|/\|u_N\|\le\sqrt{p_N(R)}+\sqrt{E_*/R}
+061|q_*\le\sqrt{p_N(R)}+\sqrt{E_*/R}
+062|p_N(R)\ge(q_*-\sqrt{E_*/R})_+^2
+063|R_*=4E_*/q_*^2
+064|\sqrt{E_*/R_*}=q_*/2
+065|p_N(R_*)\ge q_*^2/4
+066|p_*=q_*^2/4>0
+067||w_N\rangle=Q_N^{\rm eff}(k_N)|\Omega_N\rangle/\|Q_N^{\rm eff}(k_N)|\Omega_N\rangle\|
+068||w_N\rangle=|f_N\rangle/\sqrt{M_{0,N}}
+069|\langle w_N|K_N|w_N\rangle=M_{1,N}/M_{0,N}
+070|M_{1,N}^{\rm phys}\le bJ_Ns^2\lambda_N
+071|J_Ns^2\lambda_N=O(h_Nk_{\rm phys}^2)
+072|M_{0,N}^{\rm phys}=\chi_n O(h_N)
+073|M_{0,N}^{\rm phys}\ge c_0h_N,\ c_0>0
+074|\sup_N M_{1,N}^{\rm phys}/M_{0,N}^{\rm phys}\le E_*<\infty
+075|\langle w_N|u_N\rangle=M_{1/2,N}/\sqrt{M_{0,N}}
+076|q_N^2=|\langle w_N|u_N\rangle|^2/M_{1,N}=M_{1/2,N}^2/(M_{0,N}M_{1,N})
+077|M_{1/2,N}^2\le M_{0,N}M_{1,N}
+078|0\le q_N^2\le1
+079|\inf_N M_{1/2,N}^2/(M_{0,N}M_{1,N})\ge q_*^2>0
+080|d\mu_N(E)=Z_N\delta_{E_N}(dE),\ Z_N,E_N>0
+081|M_{r,N}=Z_NE_N^r
+082|M_{1,N}/M_{0,N}=E_N
+083|q_N^2=Z_N^2 E_N/(Z_N^2 E_N)=1
+084|M_{1,N}^{(\Lambda)}=\int_0^\infty E\Lambda^4/(E^2+\Lambda^2)^2\,d\mu_N(E)
+085|M_{1,N}^{(\Lambda)}\ge\int_0^R E\Lambda^4/(E^2+\Lambda^2)^2\,d\mu_N(E)
+086|\Lambda^4/(E^2+\Lambda^2)^2\ge\Lambda^4/(R^2+\Lambda^2)^2
+087|M_{1,N}^{(\Lambda)}\ge(\Lambda^2/(R^2+\Lambda^2))^2 p_N(R)M_{1,N}
+088|M_{1,N}\ge aA_N
+089|M_{1,N}^{(\Lambda)}/A_N\ge ap_N(R)(\Lambda^2/(R^2+\Lambda^2))^2
+090|\inf_N M_{1,N}^{(\Lambda)}/A_N\ge aq_*^2(\Lambda^2/(R_*^2+\Lambda^2))^2/4>0
+091|\inf_N M_{1,N}^{(\Lambda)}/A_N\ge aq_*^2(\Lambda^2/(\Lambda^2+16E_*^2/q_*^4))^2/4
+092|M_{1,N}^{(\Lambda)}\le M_{1,N}\le bA_N
+093|0<aq_*^2(\Lambda^2/(R_*^2+\Lambda^2))^2/4\le M_{1,N}^{(\Lambda)}/A_N\le b
+094|M_{3,N}^{(\Lambda)}/M_{1,N}^{(\Lambda)}\le b\Lambda^2(1+R_*^2/\Lambda^2)^2/(aq_*^2)
+095|\chi_{N,\Lambda}(i\omega)=2\int_0^\infty E f_\Lambda(E)^2/(E^2+\hbar^2\omega^2)\,d\mu_N(E)
+096|\chi_N-\chi_{N,\Lambda}=2\int_0^\infty E(1-f_\Lambda^2)/(E^2+\hbar^2\omega^2)\,d\mu_N(E)
+097|1-f_\Lambda(E)^2=E^2(E^2+2\Lambda^2)/(E^2+\Lambda^2)^2
+098|0\le1-f_\Lambda(E)^2\le2E^2/\Lambda^2
+099|0\le\chi_N-\chi_{N,\Lambda}\le4/\Lambda^2\int_0^\infty E^3/(E^2+\hbar^2\omega^2)\,d\mu_N(E)
+100|E^3/(E^2+\hbar^2\omega^2)\le E
+101|0\le\chi_N-\chi_{N,\Lambda}\le4M_{1,N}/\Lambda^2
+102|0\le(\chi_N-\chi_{N,\Lambda})/A_N\le4b/\Lambda^2
+103|\lim_{\Lambda\to\infty}\sup_N|\chi_N(i\omega)-\chi_{N,\Lambda}(i\omega)|/A_N=0
+104|\lim_{\Lambda\to\infty}\sup_{N,\omega}|\chi_N(i\omega)-\chi_{N,\Lambda}(i\omega)|/A_N=0
+105|\widetilde\chi_\Lambda(i\omega)=\lim_{N\to\infty}\chi_{N,\Lambda}(i\omega)/A_N
+106|\lim_N\chi_N(i\omega)/A_N=\lim_{\Lambda\to\infty}\lim_N\chi_{N,\Lambda}(i\omega)/A_N
+107|S_{\rm TFT}=\int dt\,d^dx\sqrt g[\hbar n(\partial_t\theta-A_0)-(n-n_0)^2/(2\chi_0)-\mathcal D_0g^{ij}(\partial_i\theta-A_i)(\partial_j\theta-A_j)/2]
+108|\chi_0>0,\ \mathcal D_0>0,\ g^{ij}\succ0
+109|\theta\mapsto\theta+\alpha,\ A_\mu\mapsto A_\mu+\partial_\mu\alpha
+110|D_\mu\theta=\partial_\mu\theta-A_\mu
+111|S_{\rm TFT}[\theta+\alpha,A+d\alpha]=S_{\rm TFT}[\theta,A]
+112|\hbar\partial_t n=\mathcal D_0\nabla_g^2\theta
+113|j^i=-\mathcal D_0g^{ij}\partial_j\theta/\hbar
+114|\partial_t n+\nabla_i j^i=0
+115|H_{\rm TFT}=\int d^dx\sqrt g[(n-n_0)^2/(2\chi_0)+\mathcal D_0|\nabla\theta|_g^2/2]\ge0
+116|e(n)=(n-n_0)^2/(2\chi_0)
+117|e''(n)=1/\chi_0>0
+118|\chi_n=\chi_0
+119|E_0(\Phi)-E_0(0)=\mathcal D_0\Phi^2/(2L)
+120|L\partial_\Phi^2E_0|_{\Phi=0}=\mathcal D_0>0
+121|n-n_0=\hbar\chi_0\partial_t\theta
+122|S_{\rm eff}[\theta]=\tfrac12\int dt\,d^dx\sqrt g[\hbar^2\chi_0\dot\theta^2-\mathcal D_0|\nabla\theta|_g^2]
+123|\hbar^2\chi_0\partial_t^2\theta-\mathcal D_0\nabla_g^2\theta=0
+124|I_0=\hbar^2\chi_0,\ C^{ij}=\mathcal D_0g^{ij}
+125|c_*^2=\mathcal D_0/(\hbar^2\chi_0)
+126|\omega^2=c_*^2g^{ij}k_i k_j
+127||k|_g^2=g^{ij}k_i k_j
+128|E_k=\hbar c_*|k|_g
+129|\chi_{nn}(i\omega,k)=\mathcal D_0|k|_g^2/(\hbar^2\omega^2+\mathcal D_0\chi_0^{-1}|k|_g^2)
+130|\chi_{nn}(i\omega,k)=\mathcal D_0|k|_g^2/(\hbar^2\omega^2+E_k^2)
+131|d\mu_k(E)=\mathcal D_0|k|_g^2\delta_{E_k}(dE)/(2E_k)
+132|Z_k=\mathcal D_0|k|_g^2/(2E_k)>0
+133|M_r(k)=\mathcal D_0|k|_g^2E_k^{r-1}/2
+134|M_0(k)=\mathcal D_0|k|_g^2/(2E_k)
+135|M_{1/2}(k)=\mathcal D_0|k|_g^2/(2\sqrt{E_k})
+136|M_1(k)=\mathcal D_0|k|_g^2/2
+137|M_3(k)=\hbar^2c_*^2\mathcal D_0|k|_g^4/2
+138|M_{-1}(k)=\chi_0/2
+139|M_{-3}(k)=\chi_0/(2E_k^2)
+140|M_{-5}(k)=\chi_0/(2E_k^4)
+141|M_3(k)/M_1(k)=E_k^2=\hbar^2c_*^2|k|_g^2
+142|M_1(k)/M_0(k)=\hbar c_*|k|_g
+143|M_{1/2}(k)^2/(M_0(k)M_1(k))=1
+144|p_k(R)=\begin{cases}0&R<E_k\\1&R\ge E_k\end{cases}
+145|-\partial_{k_i}\partial_{k_j}M_{-1}=2\hbar^2c_*^2g^{ij}M_{-3}
+146|M_{-1}(k)=\chi_0/2
+147|-\partial_{k_i}\partial_{k_j}M_{-1}=0
+148|2\hbar^2c_*^2g^{ij}M_{-3}=\chi_0g^{ij}/|k|_g^2
+149|-\partial_{k_i}\partial_{k_j}M_{-1}\ne2\hbar^2c_*^2g^{ij}M_{-3}
+150|\Gamma_\theta^{(2)}(i\omega,k)=\hbar^2\chi_0\omega^2+\mathcal D_0|k|_g^2
+151|\Gamma_{nn}^{(2)}(i\omega,k)=\chi_0^{-1}+\hbar^2\omega^2/(\mathcal D_0|k|_g^2)
+152|\Gamma_\theta^{(2)}=\chi_0\mathcal D_0|k|_g^2\Gamma_{nn}^{(2)}
+153|D_h\theta_x=(\theta_{x+h}-\theta_x)/h
+154|\widehat k_h=2\sin(kh/2)/h
+155|\widehat k_h=k-k^3h^2/24+k^5h^4/1920+O(h^6)
+156|E_h(k)=\hbar c_*|\widehat k_h|
+157|E_h(k)/E(k)=1-k^2h^2/24+O(h^4)
+158|\chi_h(i\omega,k)=\mathcal D_0\widehat k_h^2/(\hbar^2\omega^2+\hbar^2c_*^2\widehat k_h^2)
+159|\lim_{h\to0}\widehat k_h=k
+160|\lim_{h\to0}\chi_h(i\omega,k)=\mathcal D_0k^2/[\hbar^2(\omega^2+c_*^2k^2)]
+161|E_h(k)-E(k)=O(h^2)
+162|W[J]=\tfrac12\langle J,\chi J\rangle
+163|\varphi=\delta W/\delta J=\chi J
+164|\Gamma[\varphi]=\sup_J(\langle J,\varphi\rangle-W[J])
+165|\Gamma[\varphi]=\tfrac12\langle\varphi,\chi^{-1}\varphi\rangle
+166|W^{(2)}=\chi,\ \Gamma^{(2)}=\chi^{-1}
+167|W^{(2)}\Gamma^{(2)}=\mathbf1
+168|0\preceq\chi_h\preceq\chi_0\mathbf1
+169|\chi_h\xrightarrow{\rm strong}\chi
+170|\chi_h^{1/2}\xrightarrow{\rm strong}\chi^{1/2}
+171|J_h\rightharpoonup J
+172|\liminf_h\|\chi_h^{1/2}J_h\|^2\ge\|\chi^{1/2}J\|^2
+173|J_h=J
+174|\lim_h\|\chi_h^{1/2}J_h\|^2=\|\chi^{1/2}J\|^2
+175|W_h\xrightarrow{\rm Mosco}W
+176|\Gamma_h=W_h^*\xrightarrow{\rm Mosco}W^*=\Gamma
+177|S=\int dt\,d^dx\sqrt g[\hbar\mathbf n^{\mathsf T}D_t\boldsymbol\theta-\delta\mathbf n^{\mathsf T}\mathbf C^{-1}\delta\mathbf n/2-(D_i\boldsymbol\theta)^{\mathsf T}\mathbf D g^{ij}(D_j\boldsymbol\theta)/2]
+178|\mathbf C\succ0,\ \mathbf D\succ0
+179|\mathbf I=\hbar^2\mathbf C
+180|\mathbf D=\hbar^2c_*^2\mathbf C
+181|\mathbf D=c_*^2\mathbf I
+182|\mathbf I^{-1/2}\mathbf D\mathbf I^{-1/2}=c_*^2\mathbf1
+183|I_s^{-1/2}C_s^{ij}I_s^{-1/2}\to c_*^2g^{ij}\mathbf1_s,\ \forall s
+184|G^{\mu\nu}=\operatorname{diag}(1,-c_*^2g^{ij})
+185|S_{\rm TFT}=\tfrac12\int dt\,d^dx\sqrt g(\partial_\mu\boldsymbol\theta)^{\mathsf T}\mathbf I G^{\mu\nu}(\partial_\nu\boldsymbol\theta),\ \mathbf I\succ0
+186|\lim_N\chi_N(i\omega,k)/A_N\overset{?}=\widetilde\chi_{\rm TFT}(i\omega,k)
+187|\lim_{\Lambda\to\infty}\lim_N\chi_{N,\Lambda}(i\omega,k)/A_N\overset{?}=\widetilde\chi_{\rm TFT}(i\omega,k)
+188|\Gamma_{\rm micro}^{(2)}\overset{?}\longrightarrow\Gamma_{\rm TFT}^{(2)}
+189|\Gamma_{\rm micro}\overset{?}\xrightarrow{\rm Mosco}\Gamma_{\rm TFT}
+190| (H_N,Q_N,\Omega_N)\Rightarrow (K_N,\mu_N,M_r)\Rightarrow [aA_N\le M_1\le bA_N]\Rightarrow Q_{N,\Lambda}\Rightarrow M_3^{(\Lambda)}\le\Lambda^2M_1/4
+191|[\sup_N M_1/M_0<\infty,\ \inf_N M_{1/2}^2/(M_0M_1)>0]\Rightarrow p_N(R_*)\ge q_*^2/4\Rightarrow\inf_N M_1^{(\Lambda)}/A_N>0
+192|[0<a_\Lambda\le M_1^{(\Lambda)}/A_N\le b,\ M_3^{(\Lambda)}/A_N\le b\Lambda^2/4,\ \sup_N|\chi_N-\chi_{N,\Lambda}|/A_N\le4b/\Lambda^2]\Rightarrow\lim_\Lambda\lim_N\chi_{N,\Lambda}/A_N
+193|\Gamma_{\rm micro}^{(2)}\overset{?}\longrightarrow\Gamma_{\rm TFT}^{(2)}\Rightarrow I_s^{-1/2}C_s^{ij}I_s^{-1/2}\to c_*^2g^{ij}\mathbf1_s
+194|\mathcal E_N=M_{1,N}/M_{0,N}
+195|\mathcal Q_N=M_{1/2,N}^2/(M_{0,N}M_{1,N})
+196|\limsup_N\mathcal E_N<\infty
+197|\liminf_N\mathcal Q_N>0
+198|[\limsup_N\mathcal E_N<\infty,\ \liminf_N\mathcal Q_N>0]\Rightarrow\exists R<\infty:\liminf_N p_N(R)>0
+199|\lim_N\mathcal E_N(k)=\hbar c_*|k|_g
+200|\lim_N\mathcal Q_N(k)=1
+201|k_{\rm phys}>0
+202|J_N=\alpha N,\ k_N=k_{\rm phys}/N,\ \alpha>0
+203|\lambda_N=4\sin^2(k_{\rm phys}/(2N))
+204|\lambda_N=k_{\rm phys}^2/N^2-k_{\rm phys}^4/(12N^4)+O(N^{-6})
+205|A_N=\alpha s^2 k_{\rm phys}^2/N[1-k_{\rm phys}^2/(12N^2)+O(N^{-4})]
+206|\lim_NJ_N^2\lambda_N=\alpha^2k_{\rm phys}^2
+207|\lim_NJ_N\sqrt{\lambda_N}=\alpha k_{\rm phys}
+208|4k_{\rm phys}^2/(\pi^2N^2)\le\lambda_N\le k_{\rm phys}^2/N^2
+209|4\alpha s^2 k_{\rm phys}^2/(\pi^2N)\le A_N\le\alpha s^2 k_{\rm phys}^2/N
+210|A_N=\Theta(N^{-1})
+211|\chi_N(0,k_N)=2M_{-1,N}
+212|\widehat\chi_N(0,k_N)=J_N\chi_N(0,k_N)
+213|\widehat\chi_N(0,k_N)\le C_{\rm comp}s^2<\infty
+214|M_{-1,N}\le C_{\rm comp}s^2/(2J_N)
+215|M_{-1,N}/A_N\le C_{\rm comp}/(2J_N^2\lambda_N)
+216|M_{-1,N}/A_N\le\pi^2 C_{\rm comp}/(8\alpha^2k_{\rm phys}^2)
+217|\limsup_N M_{-1,N}/A_N\le C_{\rm comp}/(2\alpha^2 k_{\rm phys}^2)
+218|M_{-1,N}=O(N^{-1})
+219|M_{-1,N}=\langle f_N|K_N^{-1}|f_N\rangle
+220|M_{-1,N}=\sup_\psi[2\Re\langle f_N|\psi\rangle-\langle\psi|K_N|\psi\rangle]
+221||\langle f_N|\psi\rangle|^2\le C_{\rm comp}s^2\langle\psi|K_N|\psi\rangle/(2J_N)
+222|M_{0,N}=\langle f_N|f_N\rangle=\int_0^\infty d\mu_N(E)
+223|M_{1,N}^2\le M_{0,N}M_{2,N}
+224|M_{0,N}\ge M_{1,N}^2/M_{2,N}
+225|M_{0,N}^2\le M_{-1,N}M_{1,N}
+226|M_{0,N}\le\sqrt{M_{-1,N}M_{1,N}}
+227|\Delta_1(k_N)\le M_{1,N}/M_{0,N}
+228|M_{0,N}\le M_{1,N}/\Delta_1(k_N)
+229|aA_N\le M_{1,N}\le bA_N,\ a=2/3
+230|M_{-1,N}\le C_{-1}A_N
+231|M_{0,N}\le\sqrt{bC_{-1}}A_N
+232|M_{0,N}=O(N^{-1})
+233|M_{0,N}\ge c_0A_N,\ c_0>0
+234|M_{0,N}=\Theta(N^{-1})
+235|M_{2,N}\le C_2A_N
+236|M_{0,N}\ge a^2 A_N^2/(C_2 A_N)
+237|M_{0,N}/A_N\ge a^2/C_2=4/(9C_2)
+238|\mathcal E_N=M_{1,N}/M_{0,N}
+239|\mathcal E_N\le c_vJ_N\sqrt{\lambda_N}
+240|M_{0,N}\ge M_{1,N}/(c_vJ_N\sqrt{\lambda_N})
+241|M_{0,N}\ge2s^2\sqrt{\lambda_N}/(3c_v)
+242|\liminf_N M_{0,N}/A_N\ge2/(3c_v\alpha k_{\rm phys})
+243|d\mu_N(E)=Z_N\delta_{\varepsilon_N}(dE)+d\mu_N^{\rm rem}(E)
+244|d\mu_N^{\rm rem}\ge0
+245|Z_N\ge z_*s^2\sqrt{\lambda_N},\ z_*>0
+246|M_{0,N}\ge Z_N
+247|\liminf_N M_{0,N}/A_N\ge z_*/(\alpha k_{\rm phys})>0
+248|aA_N\le M_{1,N}\le bA_N,\ M_{0,N}\ge c_0A_N,\ M_{-1,N}\le C_{-1}A_N
+249||w_N\rangle=|f_N\rangle/\sqrt{M_{0,N}}
+250|\langle w_N|K_N|w_N\rangle=M_{1,N}/M_{0,N}
+251|\langle w_N|K_N|w_N\rangle\le b/c_0=:E_*
+252|d\rho_N(E)=d\mu_N(E)/M_{0,N}
+253|F(x)=x^{-1/2}
+254|\int E^{1/2}d\rho_N\ge(\int E^{-1}d\rho_N)^{-1/2}
+255|M_{1/2,N}/M_{0,N}\ge\sqrt{M_{0,N}/M_{-1,N}}
+256|M_{1/2,N}^2\ge M_{0,N}^3/M_{-1,N}
+257|q_N^2=M_{1/2,N}^2/(M_{0,N}M_{1,N})\ge M_{0,N}^2/(M_{-1,N}M_{1,N})
+258|q_N^2\ge c_0^2/(C_{-1}b)=:q_*^2>0
+259|p_N(R)\ge(q_*-\sqrt{E_*/R})_+^2
+260|R_*=4b^2 C_{-1}/c_0^3
+261|\inf_N p_N(R_*)\ge c_0^2/(4 C_{-1}b)>0
+262|p_N(R)=\int_0^R E\,d\mu_N(E)/M_{1,N}
+263|M_{0,N}=\int_{[0,R]}d\mu_N+\int_{(R,\infty)}d\mu_N
+264|\int_{(R,\infty)}d\mu_N\le M_{1,N}/R
+265|\int_0^R d\mu_N\ge M_{0,N}-M_{1,N}/R
+266|(\int_0^R d\mu_N)^2\le(\int_0^R E^{-1}d\mu_N)(\int_0^R E\,d\mu_N)
+267|\int_0^R E^{-1}d\mu_N\le M_{-1,N}
+268|\int_0^R E\,d\mu_N\ge (M_{0,N}-M_{1,N}/R)_+^2/M_{-1,N}
+269|p_N(R)\ge (M_{0,N}-M_{1,N}/R)_+^2/(M_{-1,N}M_{1,N})
+270|p_N(R)\ge(c_0-b/R)_+^2/(C_{-1}b)
+271|R_{\rm direct}=2b/c_0
+272|c_0-b/R_{\rm direct}=c_0/2
+273|\inf_N p_N(R_{\rm direct})\ge c_0^2/(4C_{-1}b)>0
+274|c_0^2\le b C_{-1}
+275|M_{1,N}^{(\Lambda)}\ge(\Lambda^2/(R^2+\Lambda^2))^2p_N(R)M_{1,N}
+276|\inf_N M_{1,N}^{(\Lambda)}/A_N\ge ac_0^2(\Lambda^2/(\Lambda^2+4b^2/c_0^2))^2/(4 C_{-1}b)
+277|\inf_N M_{1,N}^{(\Lambda)}/A_N\ge c_0^2(\Lambda^2/(\Lambda^2+4b^2/c_0^2))^2/(6 C_{-1}b)>0
+278|\sup_N M_{3,N}^{(\Lambda)}/A_N\le b\Lambda^2/4
+279|\sup_N|\chi_N-\chi_{N,\Lambda}|/A_N\le4b/\Lambda^2
+280|(M_{-1},M_0,M_1)\Rightarrow\text{finite-energy survival}\Rightarrow\text{filtered UV stability}\Rightarrow\text{uniform susceptibility approximation}
+281|E_k=\hbar c_*|k|_g
+282|M_{-1}=\chi_0/2,\ M_0=\chi_0 E_k/2,\ M_1=\chi_0 E_k^2/2
+283|M_0/M_1=1/E_k,\ M_{-1}/M_1=1/E_k^2
+284|M_0^2=M_{-1}M_1
+285|\mathcal S_N=M_{0,N}^2/(M_{-1,N}M_{1,N})
+286|0<\mathcal S_N\le1
+287|\mathcal S_{\rm TFT}=1
+288|\mathcal B_{-1,N}=M_{-1,N}/A_N,\ \mathcal B_{0,N}=M_{0,N}/A_N,\ \mathcal B_{1,N}=M_{1,N}/A_N
+289|\limsup_N\mathcal B_{-1,N}<\infty,\ \liminf_N\mathcal B_{0,N}>0,\ 0<\liminf_N\mathcal B_{1,N}\le\limsup_N\mathcal B_{1,N}<\infty
+290|M_0=\|f\|^2,\ M_1=\langle f,Kf\rangle,\ Kx=f,\ M_{-1}=\langle f,x\rangle

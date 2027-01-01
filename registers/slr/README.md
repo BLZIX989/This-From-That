@@ -42,3 +42,11 @@ From the repository root with Python 3.10+, Lean 4.19, the pinned Mathlib enviro
     (cd docs/spectral-legendre && pdflatex -no-shell-escape proofs.tex)
 
 To add recovered tags, use one line per identifier in recovered.txt with ID, title and TeX separated by the first two vertical bars. Record the source in build.py and update counts here. Never assign a provisional local tag by position.
+
+## Reconciled chat and proof companion
+
+The [combined source index](combined-source-index.csv) preserves every existing canonical position and recovered local display together with the [new chat equation and proof companion](../spectral-legendre/). It has 1,201 distinct record IDs: 616 canonical positions (307 populated, 309 unresolved), 241 recovered local source fragments and 344 additional records. Of these, 892 contain a formula or recovered source fragment. This is a navigation count, not a count of mathematically distinct laws. The 267 inherited IDs are represented once in the combined index; canonical historical assignments remain authoritative here. Neither local series is renumbered or matched to a canonical slot by position. Source fragments may duplicate formulas from the independent transcriptions.
+
+The [24 additional checked declarations](../../formal/lean-4.19/slr-611/SpectralSurvival.lean) and [scope crosswalk](../spectral-legendre/proof-coverage.csv) complement, not replace, the 48 declarations in SLR.lean. The older comparison of staggered and scalar probes and the newer single-source survival criterion are distinct investigations. Their proofs and numerical evidence are complementary. The [direct-survival manuscript](../../manuscripts/spectral-universality/TFT_SLR_611_Spectral_Survival.pdf) records the newer criterion, including a positive-frequency resolvent equivalence, and its limits.
+
+To rebuild this non-destructive navigation index after changing either source registry, run `python registers/slr/build_combined_index.py`; use `--check` to verify the tracked bytes.

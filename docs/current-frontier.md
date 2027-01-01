@@ -11,3 +11,9 @@ REV-003/004 now independently reconstruct tree-level electroweak mass/flavor rel
 ## Spectral–Legendre reconciliation (December 31, 2026)
 
 [SLR-A01 and SLR-263–266 reconciliation](spectral-legendre/reconciliation-2026-12-31.md) preserves the 262-row archival register and adds a scoped [supplement](spectral-legendre/register-supplement.csv), exact conditional filtering/survival arguments, corrections to the moment inequalities, and finite replay evidence. The newer [SLR-608–610D branch of results](../reproducibility/slr-610/README.md) is retained and reconciled without confusing fixed scaled and fixed unscaled energy windows. The original electronic source's normalized static and equal-time moment bounds, uniform spectral survival and reference matching remain open. The research purpose is explanation of the origin and distinctions of interactions, not merger of the four forces.
+
+## TFT-SLR-611 — canonical register and direct survival
+
+The [SLR-611 checkpoint](spectral-legendre/slr-611.md) adds a versioned 611-record registry with a row-level formal-scope crosswalk, 24 kernel-checked finite/scalar statements and additional numerical finite benchmarks. Direct spectral survival is proved conditionally without an unfiltered third-moment bound. The original electronic uniform moment floors and response matching remain the next physical obligation; the eight-site twisted comparator does not close the electronic refinement.
+
+The subsequently merged numbered SLR register and paired-probe comparison are also preserved. The [combined source index](../registers/slr/combined-source-index.csv) is the navigation entry point; the direct-survival companion supplies additional evidence without replacing the numbered registry.
