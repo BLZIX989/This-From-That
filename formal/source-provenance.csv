@@ -141,3 +141,10 @@ formal/lean-4.19/rec-002m/Susceptibility.lean,repository-root,formal/lean-4.19/r
 formal/lean-4.19/rec-002n/Infrared.lean,repository-root,formal/lean-4.19/rec-002n/Infrared.lean,22e8e1da12b372afb1dd895451eb777efa7b94604dbf2e988b2ac70ca5545b26
 formal/lean-4.19/rec-002o/ClockCausality.lean,repository-root,formal/lean-4.19/rec-002o/ClockCausality.lean,99e8431d94707796689d1e3f827d6f699aa3242057cf6a29664ab709b7017155
 formal/lean-4.19/rec-002p/SourceTransfer.lean,repository-root,formal/lean-4.19/rec-002p/SourceTransfer.lean,e4eaec431a90089d872650274a37a82e332e6cb9dcaa061021781c6520776dfc
+formal/lean-4.19/rec-002q/Interior.lean,repository-root,formal/lean-4.19/rec-002q/Interior.lean,167b1f1778aa720e0ad0b0c0d03c84e4cd4bb26efa58701d2d363530b985da8e
+formal/lean-4.19/rec-002r/Coercivity.lean,repository-root,formal/lean-4.19/rec-002r/Coercivity.lean,cd1a421188c2fc4cadef968800bf01ade6591904db79f8f5ff66f9e4d5c2de31
+formal/lean-4.19/rec-002s/SpatialScale.lean,repository-root,formal/lean-4.19/rec-002s/SpatialScale.lean,e2320bdaf4fee198f83e3da9096b663fa006f3e21ab9e2aeef337e8495bf6b1e
+formal/lean-4.19/rec-002t/SourceSelection.lean,repository-root,formal/lean-4.19/rec-002t/SourceSelection.lean,30efb073bbdd679fd1ade1729a450e9edb7ea7986ffdc5aa34fa8b41b6b0d4fd
+formal/lean-4.19/mid-001/SectorSelection.lean,repository-root,formal/lean-4.19/mid-001/SectorSelection.lean,d7778338a8714e74a093116c8501d0e8fb557bcc1d97f2b9977c7fb944a4f22d
+formal/lean-4.19/mid-001b/HolonomySelection.lean,repository-root,formal/lean-4.19/mid-001b/HolonomySelection.lean,b1f693e23a258b49b11c35da3c1be35f407b2014c4463d531fd756f0a03d24f7
+formal/lean-4.19/mid-001c/RelativeSelection.lean,repository-root,formal/lean-4.19/mid-001c/RelativeSelection.lean,fdf0402af24b514f45b70c8d6c0842ff82cf5728831ce5afc4006a87c8c55508

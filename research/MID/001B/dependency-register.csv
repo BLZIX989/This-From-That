@@ -1,0 +1,8 @@
+result,depends_on,scope
+MID.001B.01–04,CAL.524; BRIDGE-007; BRIDGE-008; GAH.019–023,all distinct unit centers; direct archived formula
+MID.001B.05,MID.001B.04; REC.002E.13–14,bounded smooth spin connection obstruction on shrinking loops
+MID.001B.06–09,REC.002E.05; MID.001B.04; MID.001A.02,combined half-integer spin and honest flag absolute connection floor
+MID.001B.10,REC.002F; REC.002S; MID.001B.09,negative-hopping neutral one-fermion reference energy only
+MID.001B.11–15,MID.001B.03; REC.002E.05; MID.001A.02,local adjoint selection and shape criterion
+MID.001B.16,MID.001B.11–13; MID.001A.19,local spinor trivial/sign conjugacy
+physical matching,REC.002N; REC.002Q; REC.002R; REC.002T; MID.001A; MID.001B,open

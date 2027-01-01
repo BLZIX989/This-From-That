@@ -1,0 +1,9 @@
+source,role
+sources/latex/finite-microscopic/TFT_Finite_Canonical_Equations.tex,original FM.05–19
+manuscripts/refinement/TFT_REC_002E_Mesh_Vanishing.tex,terminal cluster geometry
+manuscripts/refinement/TFT_REC_002F_Collective_Spectral_Survival.tex,exact neutral one-fermion reducing block
+manuscripts/refinement/TFT_REC_002G_Many_Body_Intensive_Response.tex,actual ground-state bound and prior total-density moment
+research/REC/002H/README.md,interacting locality obligation
+research/REC/002S/README.md,scalar transport and causal counterexample
+research/REC/002T/physical-matching-gates.md,prior filters and physical matching gates
+manuscripts/refinement/TFT_MID_001_Microscopic_Physical_Sector_Selection.tex,new analytical derivation

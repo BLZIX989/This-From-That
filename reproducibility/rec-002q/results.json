@@ -1,0 +1,171 @@
+{
+  "commutator_cases": [
+    {
+      "B3": "1",
+      "D2": "1",
+      "Q": "1",
+      "energy": "1"
+    },
+    {
+      "B3": "1/8",
+      "D2": "1/4",
+      "Q": "1/2",
+      "energy": "1/2"
+    },
+    {
+      "B3": "1/64",
+      "D2": "1/16",
+      "Q": "1/4",
+      "energy": "1/4"
+    },
+    {
+      "B3": "1/512",
+      "D2": "1/64",
+      "Q": "1/8",
+      "energy": "1/8"
+    },
+    {
+      "B3": "1/4096",
+      "D2": "1/256",
+      "Q": "1/16",
+      "energy": "1/16"
+    },
+    {
+      "B3": "1/262144",
+      "D2": "1/4096",
+      "Q": "1/64",
+      "energy": "1/64"
+    },
+    {
+      "B3": "1/2097152",
+      "D2": "1/16384",
+      "Q": "1/128",
+      "energy": "1/128"
+    }
+  ],
+  "geometries": {
+    "16-cell/m=1": {
+      "cells": 64,
+      "edge_pair_certificates": 128,
+      "links": 128,
+      "sign_frame_size": 128
+    },
+    "16-cell/m=2": {
+      "cells": 512,
+      "edge_pair_certificates": 1024,
+      "links": 1024,
+      "sign_frame_size": 1024
+    },
+    "16-cell/m=4": {
+      "cells": 4096,
+      "edge_pair_certificates": 8192,
+      "links": 8192,
+      "sign_frame_size": 8192
+    },
+    "5-cell/m=1": {
+      "cells": 20,
+      "edge_pair_certificates": 40,
+      "links": 40,
+      "sign_frame_size": 32
+    },
+    "5-cell/m=2": {
+      "cells": 160,
+      "edge_pair_certificates": 320,
+      "links": 320,
+      "sign_frame_size": 256
+    },
+    "5-cell/m=3": {
+      "cells": 540,
+      "edge_pair_certificates": 1080,
+      "links": 1080,
+      "sign_frame_size": 1024
+    },
+    "5-cell/m=4": {
+      "cells": 1280,
+      "edge_pair_certificates": 2560,
+      "links": 2560,
+      "sign_frame_size": 2048
+    },
+    "5-cell/m=8": {
+      "cells": 10240,
+      "edge_pair_certificates": 20480,
+      "links": 20480,
+      "sign_frame_size": 16384
+    },
+    "600-cell/m=1": {
+      "cells": 2400,
+      "edge_pair_certificates": 4800,
+      "links": 4800,
+      "sign_frame_size": 4096
+    },
+    "600-cell/m=2": {
+      "cells": 19200,
+      "edge_pair_certificates": 38400,
+      "links": 38400,
+      "sign_frame_size": 32768
+    }
+  },
+  "kernels": {
+    "endpoint_cases": 24,
+    "pointwise_cases": 289,
+    "rows": [
+      {
+        "interior": "3/10",
+        "n": 1,
+        "soft": "3/10",
+        "uv": "3/10"
+      },
+      {
+        "interior": "3/10",
+        "n": 2,
+        "soft": "12/85",
+        "uv": "3/10"
+      },
+      {
+        "interior": "3/10",
+        "n": 4,
+        "soft": "48/1105",
+        "uv": "12/85"
+      },
+      {
+        "interior": "3/10",
+        "n": 8,
+        "soft": "192/16705",
+        "uv": "48/1105"
+      },
+      {
+        "interior": "3/10",
+        "n": 16,
+        "soft": "768/263425",
+        "uv": "192/16705"
+      },
+      {
+        "interior": "3/10",
+        "n": 32,
+        "soft": "3072/4199425",
+        "uv": "768/263425"
+      },
+      {
+        "interior": "3/10",
+        "n": 64,
+        "soft": "12288/67129345",
+        "uv": "3072/4199425"
+      },
+      {
+        "interior": "3/10",
+        "n": 128,
+        "soft": "49152/1073823745",
+        "uv": "12288/67129345"
+      }
+    ]
+  },
+  "scope": "Exact rational kernels, Walsh orthogonality and geometry; illustrative covariance and cross measures only. No interacting ground-state computation.",
+  "small_frame": {
+    "gram_checks": 81,
+    "moments_checked": 5,
+    "scope": "illustrative vector covariance; not actual ground data",
+    "selected_probe": 5,
+    "signs": 16,
+    "sites": 9
+  }
+}
