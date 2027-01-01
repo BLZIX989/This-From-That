@@ -1,0 +1,67 @@
+name: MID-001A scoped certificate
+on:
+  push:
+    paths:
+      - 'formal/lean-4.19/mid-001/**'
+      - 'reproducibility/mid-001/**'
+      - 'research/MID/001/**'
+      - 'registers/mid/001a-equation-register.csv'
+      - 'manuscripts/refinement/TFT_MID_001_Microscopic_Physical_Sector_Selection.tex'
+      - '.github/workflows/mid-001.yml'
+  pull_request:
+    paths:
+      - 'formal/lean-4.19/mid-001/**'
+      - 'reproducibility/mid-001/**'
+      - 'research/MID/001/**'
+      - 'registers/mid/001a-equation-register.csv'
+      - 'manuscripts/refinement/TFT_MID_001_Microscopic_Physical_Sector_Selection.tex'
+      - '.github/workflows/mid-001.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Deterministic finite sector replay and checksum verification
+        run: |
+          set -euo pipefail
+          python reproducibility/mid-001/replay.py | cmp - reproducibility/mid-001/results.json
+          sha256sum -c research/MID/001/SHA256SUMS
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compile and audit scoped Lean certificate
+        working-directory: formal/lean-4.19
+        run: |
+          set -euo pipefail
+          lake env lean --version
+          lake env lean mid-001/SectorSelection.lean | tee mid-001-lean.log
+          python - mid-001-lean.log <<'PY'
+          import pathlib,sys,re
+          sys.path.insert(0,'../../scripts')
+          from check_repository import reports,expected_reports
+          source=pathlib.Path('mid-001/SectorSelection.lean').read_text()
+          log=pathlib.Path(sys.argv[1]).read_text()
+          assert not re.search(r'\bsorryAx\b|declaration uses .?sorry|\badmitted\b',log)
+          actual=reports(log)
+          expected=expected_reports(source)
+          assert len(actual)==len(expected)==10
+          assert all(a=='TFT.MID.SectorSelection.'+e for a,e in zip(actual,expected))
+          print('Verified 10 scoped declarations and allowed axiom reports.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mid-001-lean
+          path: formal/lean-4.19/mid-001-lean.log

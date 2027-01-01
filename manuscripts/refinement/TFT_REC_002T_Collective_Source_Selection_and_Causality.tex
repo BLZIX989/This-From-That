@@ -1,0 +1,195 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry}
+\geometry{margin=1in}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ad}{\operatorname{ad}}
+\title{This From That --- Unity Without Degeneracy\\TFT--REC--002T: Collective Source Selection and Emergent Causal Dynamics}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend REC-P's diagnostic energy filtering to the original REC-S mixed-path currents. A fixed physical-energy multiplier suppresses the escaping extensive ultraviolet band at the natural diagnostic amplitude, while exactly intertwining the microscopic time derivation and linear continuity identities. Positive fixed-window mass remains equivalent to that of the original normalized source: it is not supplied by the filter. A general analytic-strip theorem excludes nonzero strictly cone-causal separated retarded responses of any selected source family with uniformly exponential energy moments, including sharp bounded-energy cutoffs and Gaussian filters of uniformly bounded raw mass. A finite-time convolution of spatially supported sources inherits the microscopic locality obstruction at sub-ballistic scaling, irrespective of source-space rank. We also exhibit an abstract positive spectral matrix with finite moments of every polynomial order and a delayed nonzero commutator, showing why spectral tightness is distinct from exponential localization. No new physical source, scale, propagating interacting field, or relativistic pole is identified.
+\end{abstract}
+
+\section{Canonical scope and dependencies}
+The canonical original FM.14--19 and the actual interacting $24N_m$-fermion physical sector remain unchanged. This draft is stacked on REC-S PR \#84, head \texttt{399caff4e93dc258c1a1829533b1dd0a3801b62d}, whose scoped remote run 53188532751 succeeded at retrieval; broader reproducibility was still running. Write $\widetilde H_m=\tau_m H_m$, $K_m=\widetilde H_m-E_{0,m}$, $A_m=\tau_m|a_m|>0$, $u_m=\tau_m U_m$, $b_m=\tau_m\kappa_m$. The actual ground-state density $\rho_m$ may be any pure ground state or the normalized ground-space trace; the proofs also apply to any density supported in that space. For the specific interacting current bounds use REC-S's wedge $48u_m+2304b_m\le A_m$ eventually. The general filter and analytic-strip theorems do not need this wedge. No clock, metric spacing $h_m$, coupling flow or cutoff follows from the microscopic dynamics here. REC-P already derived Lorentzian filtering and contact defects for smooth sources. The new results apply to the mixed-current Gram family, compare cutoff classes by their consequences for causality, and extend the locality envelope to bounded-time filters.
+
+\section{Exact microscopic transfer}
+For Hermitian preparations $X,Y$ in the physical finite-resolution system, include the ground block in the complex finite spectral measure
+\begin{equation}
+ \mu_{XY,m}(W)=\Tr(\rho_m X P_{K_m}(W)Y),\quad
+ \mu_{YX,m}=\overline{\mu_{XY,m}},\quad
+ \mu_{XX,m}\ge0\qquad(W\subset[0,\infty)).
+ \tag{REC.002T.01}
+\end{equation}
+This includes possible $E=0$ weight; no subtraction of a degenerate ground block is assumed. The following estimates can also be applied to a positive-energy connected measure if the corresponding deleted zero term is accounted for. For nonnegative Borel $w$,
+\begin{equation}
+ \int w\,d|\mu_{XY,m}|\le
+ \left(\int w\,d\mu_{XX,m}\int w\,d\mu_{YY,m}\right)^{1/2}.
+ \tag{REC.002T.02}
+\end{equation}
+Indeed for a partition, Hilbert--Schmidt Cauchy--Schwarz applied to $P_K(W)X\rho^{1/2}$ and $P_K(W)Y\rho^{1/2}$ gives the bound for each cell, and a second Cauchy--Schwarz sums disjoint cells. Approximation by simple weights and monotone convergence gives (T.02).
+
+Take a real, even, integrable time kernel $k$ of integral one and define
+\begin{equation}
+ \mathcal F_k(X)=\int_{\mathbb R} k(s)e^{is\widetilde H/\hbar}Xe^{-is\widetilde H/\hbar}\,ds,
+ \quad w_k(E)=\int_{\mathbb R}k(s)e^{-isE/\hbar}\,ds.
+ \tag{REC.002T.03}
+\end{equation}
+At finite resolution this is a norm-convergent operator integral. The kernel is real, hence Hermiticity is preserved, and its evenness gives a real even multiplier. Ground-state spectral matrix elements give the exact identity
+\begin{equation}
+ \mu_{\mathcal F_k(X),\mathcal F_k(Y),m}(dE)
+ =|w_k(E)|^2\mu_{XY,m}(dE).
+ \tag{REC.002T.04}
+\end{equation}
+It follows equally for the real source Gram and the positive-energy restriction. The filter commutes with $\mathcal D=i\ad_{\widetilde H}/\hbar$ and fixes operators commuting with $\widetilde H$. If the physical constraint sector is invariant under evolution and the original operators preserve it, so do the filtered operators. For a microscopic continuity equation $\mathcal D n_x+\sum_y j_{xy}=0$,
+\begin{equation}
+ \mathcal D\mathcal F_k(n_x)+\sum_y\mathcal F_k(j_{xy})=0.
+ \tag{REC.002T.05}
+\end{equation}
+The same statement holds for the full local allocation-energy continuity equation of REC-I/J using the same filter and consistent common normalization on density and all currents. Individual mixed-path currents are not independently identified as full energy fluxes. Products, equal-time canonical algebra, Ward contact terms and spatial support are not automatically preserved; REC-P's contact audit remains applicable.
+
+\section{Suppression of the extensive mixed-current ultraviolet band}
+Use the original REC-S mixed-path currents $J_p$ (three per microscopic cell), $P_m=3N_m$, and diagnostic normalized intensive measure, including zero,
+\begin{equation}
+ d\eta_m(E)=\frac{\hbar^2}{N_m A_m^4}\sum_{p=1}^{P_m}d\mu_{J_pJ_p,m}(E),
+ \qquad \eta_m([0,\infty))\le432 .
+ \tag{REC.002T.06}
+\end{equation}
+The bound follows directly from REC-R/S $\|J_p\|\le12A_m^2/\hbar$ and does not discard the ground block. This is not a physically selected normalization. REC-S bounds the intensive positive-energy band $W_m=[d A_m,r A_m]$, $d=1/2304$, $r=2304 L_*^2$, $L_*=31234$. In particular $\eta_m(W_m)\ge3/(8r)>0$ throughout the wedge.
+
+For $\Lambda>0$ fixed in the candidate physical clock and integer $q\ge1$, compare the REC-P Lorentzian convolution powers and Gaussian diagnostic:
+\begin{equation}
+ w_{L,q}(E)=(1+E^2/\Lambda^2)^{-q},
+ \qquad w_G(E)=\exp(-E^2/\Lambda^2).
+ \tag{REC.002T.07}
+\end{equation}
+The former uses the $q$-fold convolution of $\Lambda e^{-\Lambda|s|/\hbar}/(2\hbar)$, the latter the normalized kernel $\Lambda e^{-\Lambda^2s^2/(4\hbar^2)}/(2\sqrt\pi\hbar)$. Elementary Fourier integration gives these multipliers. Thus both are real, preserve (T.05), and yield $d\eta_m^w=|w|^2d\eta_m$.
+
+\begin{theorem}[Ultraviolet transfer without a positive-survival theorem]
+For any physical threshold $R>0$ the two filtered intensive measures obey
+\begin{equation}
+ \eta_m^{L,q}([R,\infty))\le432(1+R^2/\Lambda^2)^{-2q},
+ \qquad\eta_m^{G}([R,\infty))\le432e^{-2R^2/\Lambda^2}.
+ \tag{REC.002T.08}
+\end{equation}
+For $A_m\to\infty$, in particular,
+\begin{equation}
+ \eta_m^{L,q}(W_m)\le432(1+d^2 A_m^2/\Lambda^2)^{-2q}\to0,
+ \qquad\eta_m^G(W_m)\le432e^{-2d^2A_m^2/\Lambda^2}\to0 .
+ \tag{REC.002T.09}
+\end{equation}
+For the dimensionless REC-S Gram $\Gamma_m$ restricted to $W_m$ the analogous operator inequality is
+\begin{equation}
+ 0\preceq\Gamma_m^w\preceq |w(dA_m)|^2\Gamma_m
+ \preceq |w(dA_m)|^2 C_\Gamma I.
+ \tag{REC.002T.10}
+\end{equation}
+Thus the extensive band can be suppressed in intensive trace and source-space operator norm without a static spatial projection. For any fixed $0<\delta<R$, both filters obey
+\begin{equation}
+ |w(R)|^2\eta_m([\delta,R])\le\eta_m^w([\delta,R])\le\eta_m([\delta,R]).
+ \tag{REC.002T.11}
+\end{equation}
+Positive uniform finite-positive-energy response after filtering is equivalent to positive uniform response of the underlying diagnostic measure in that window.
+\end{theorem}
+\begin{proof}
+The multipliers are positive, decreasing on $[0,\infty)$, at most one, and tend to zero at infinity. Apply (T.04) and (T.06) on each interval. For (T.10), apply the weighted Gram inequality to every real source vector then use REC.002S.06; $C_\Gamma=432 B_8 L_*/d$. For (T.11), the lower multiplier bound is strictly positive and resolution independent. No hypothesis implies a fixed-window lower bound when $A_m\to\infty$. This selection is energy-dependent, not a full-column uniform real source map of REC-S. It does not contradict REC-S.
+\end{proof}
+
+Uniformly bounded total mass also implies, for $0\le p\le4q$,
+\begin{equation}
+ \int E^p\,d\eta_m^{L,q}\le432\Lambda^p .
+ \tag{REC.002T.12}
+\end{equation}
+Indeed $x^p/(1+x^2)^{2q}\le1$ both for $0\le x\le1$ and $x\ge1$ (interpret $x^0=1$). In contrast, the Gaussian yields for every $\alpha>0$,
+\begin{equation}
+ \int e^{\alpha E}\,d\eta_m^G\le432\exp(\alpha^2\Lambda^2/8).
+ \tag{REC.002T.13}
+\end{equation}
+This follows by completing the square in $\alpha E-2E^2/\Lambda^2$. The crucial distinction is not merely that the Gaussian suppresses more high energies. Its exponential moments impose temporal analyticity on bounded-mass response families.
+
+\section{An analytic-strip causal obstruction}
+Let $X_m,Y_m$ now be arbitrary selected Hermitian sources after all normalizations, with proposed physical supports at strictly positive fixed separation $\ell$. Do not assume the existence of such local sources from anchor labels. Set the underlying commutator (without the retarded step factor)
+\begin{equation}
+ F_m(t)=-\frac{i}{\hbar}\Tr(\rho_m[X_m(t),Y_m])
+ =-\frac{i}{\hbar}\int_{[0,\infty)}
+ (e^{-iEt/\hbar}\,d\mu_{XY,m}-e^{iEt/\hbar}\,d\mu_{YX,m}).
+ \tag{REC.002T.14}
+\end{equation}
+The equality follows from $\rho\widetilde H=E_0\rho$. Retarded response equals $F_m(t)$ for $t>0$ in the convention of this manuscript. The $E=0$ term is included, which accommodates degeneracy. Assume
+\begin{equation}
+ \exists\alpha,C>0:\quad
+ \sup_m\int e^{\alpha E}\,d\mu_{X_mX_m,m}\le C,\qquad
+ \sup_m\int e^{\alpha E}\,d\mu_{Y_mY_m,m}\le C .
+ \tag{REC.002T.15}
+\end{equation}
+The moment bound is per selected source, not merely an intensive trace bound across all microscopic directions. By (T.02) the same weighted total variation bound applies to the cross measure.
+
+\begin{theorem}[No nontrivial exactly delayed response under uniform exponential energy control]
+Every sequence satisfying (T.15) admits a subsequence on which both complex cross measures converge weakly as finite measures on $[0,\infty)$. Every limiting commutator is holomorphic in the strip $|\operatorname{Im}z|<\alpha\hbar$, with
+\begin{equation}
+ F(z)=-\frac{i}{\hbar}\int (e^{-iEz/\hbar}\,d\mu_{XY}-e^{iEz/\hbar}\,d\overline{\mu_{XY}}),
+ \qquad |F(z)|\le2C/\hbar.
+ \tag{REC.002T.16}
+\end{equation}
+Along that subsequence the real-time commutator converges at every $t$ (indeed locally uniformly). If a proposed finite causal speed $0<c<\infty$ requires $F(t)=0$ on $0<t<\ell/c$, then $F(t)=0$ for every real $t$. Therefore no subsequential nonzero separated retarded response can satisfy an exact finite causal cone and (T.15) simultaneously.
+\end{theorem}
+\begin{proof}
+Bound (T.02) and (T.15) give uniformly bounded total variations and exponentially small tails. Weak compactness of bounded tight finite complex measures (apply to real and imaginary Jordan decompositions) gives a subsequence and its conjugate limit. Lower semicontinuity of weighted total variation gives $\int e^{\alpha E}d|\mu_{XY}|\le C$; equivalently test compactly supported continuous functions bounded by $e^{\alpha E}$ and take the supremum. Fourier factors are bounded continuous for real time, hence convergence there. Derivatives on any smaller complex strip are dominated by the exponential bound because $E^n e^{\beta E}\le n!\,e^{\alpha E}/(\alpha-\beta)^n$ for $0\le\beta<\alpha$. The integral is holomorphic by differentiation under the integral. Equicontinuity on real compact intervals follows from the uniform first moment and gives locally uniform convergence. The identity theorem on the connected strip forces a holomorphic function zero on a real open interval to vanish identically. This proves the assertion. It is about the physical retarded commutator, not the discontinuous step at $t=0$.
+\end{proof}
+
+Consequently a hard fixed-energy cutoff with bounded selected-source mass satisfies (T.15) for every exponential rate; Gaussian filtering of selected sources with bounded raw total measures also satisfies (T.15) by (T.13)'s argument. They cannot be *final* local physical operators with both a strict causal delay and nonzero separated response. They can still be useful diagnostics, and a nonlocal or approximately causal smeared observable need not satisfy an exact cone. Uniform exponential moments are sufficient, not asserted to be necessary for analytic response. A Lorentzian multiplier gives polynomial moment control alone, so the theorem does not rule it out by that bound alone. Tightness at infinity is compatible with unbounded physical energy support; do not equate it with removing all arbitrarily high physical frequencies. The impossibility applies regardless of whether positive fixed-window spectral weight or a conservation identity has been proved.
+
+\section{Sub-ballistic locality for time-filtered singular selections}
+Let raw real source preparations $U_m,V_m$ be supported by bounded-support local even operators anchored in two fixed separated regions, with all operator norms and absolute coefficient sums (after chosen scalar factors) contributing only a polynomial prefactor in $h_m^{-1}$. No frame-rank lower bound is assumed. In the original REC-N/S locality estimate, for real $v$,
+\begin{equation}
+ |\Tr(\rho_m[U_m(v),V_m])|/\hbar
+ \le C h_m^{-p}\exp\left(-\frac{\mu\ell}{2C_g h_m}
+       +\frac{672e^\mu A_m|v|}{\hbar}\right).
+ \tag{REC.002T.17}
+\end{equation}
+Use the same graph metric assumptions, definition of $C_g$ and interaction-picture bound as REC.002S.14; both signs follow by time reversal of the norm bound. Now take possibly signed kernels $k_m,l_m$ supported in $[-s_m,s_m]$, with $L^1$ norms bounded polynomially. Stationarity gives the exact filtered cross commutator integral (here $F_{UV,m}$ denotes the unstepped commutator of $U,V$),
+\begin{equation}
+ F_{\mathcal F_{k_m}(U_m),\mathcal F_{l_m}(V_m),m}(t)
+ =\int k_m(s)l_m(u)F_{UV,m}(t+s-u)\,ds\,du .
+ \tag{REC.002T.18}
+\end{equation}
+Applying (T.17) for $|t|\le T$ yields, with a possibly increased polynomial exponent,
+\begin{equation}
+ \sup_{|t|\le T}|F_{\mathcal F_{k_m}(U_m),\mathcal F_{l_m}(V_m),m}(t)|
+ \le C' h_m^{-p'}\exp\left(-\frac{\mu\ell}{2C_g h_m}
+   +\frac{672e^\mu A_m(T+2s_m)}{\hbar}\right).
+ \tag{REC.002T.19}
+\end{equation}
+A nonzero uniform response on a subsequence therefore requires on that subsequence
+\begin{equation}
+ \liminf_m A_m h_m(T+2s_m)\ge
+ \frac{\mu\ell\hbar}{1344 e^\mu C_g}.
+ \tag{REC.002T.20}
+\end{equation}
+Otherwise a further subsequence has a strictly negative exponent coefficient in $1/h_m$, which dominates the polynomial. In particular $A_m h_m\to0$ and bounded $s_m$ force all such separated finite-time responses to vanish. This covers singular spatial maps with locally supported rows and polynomial coefficients, not merely full-rank mixing. It is the extension of REC-N's locality obstruction to bounded-time averaging, not a derived physical velocity. Infinite-time kernels are not covered by (T.19) without explicit tail estimates. Even when this necessary condition holds, a nonlocal filter could itself spread a preparation and cannot be a local physical witness without a separate dictionary.
+
+\section{Sharpness: tight spectral measures can have an exact delay}
+For a comparison only, choose a nonzero real smooth bump $a(t)$ compactly supported in $(t_0,t_1)$, $0<t_0<t_1$. Extend it oddly to the real line. Set
+\begin{equation}
+ g(E)=-\frac1\pi\int_0^\infty a(t)\sin(Et/\hbar)\,dt,\quad
+ dG(E)=\begin{pmatrix}|g(E)|&g(E)\\g(E)&|g(E)|\end{pmatrix}\,dE,\quad E>0.
+ \tag{REC.002T.21}
+\end{equation}
+The matrix is positive semidefinite, and all polynomial moments of its diagonal are finite by repeated integration by parts (the odd extension is smooth and compactly supported). Fourier sine inversion gives
+\begin{equation}
+ -\frac2\hbar\int_0^\infty g(E)\sin(Et/\hbar)\,dE=a(t)
+ \qquad (t>0).
+ \tag{REC.002T.22}
+\end{equation}
+For explicit ground-state realization take $\mathcal H=\mathbb C|0\rangle\oplus L^2(\mathbb R_+,dE)$ with $K|0\rangle=0$ and $Kf(E)=Ef(E)$ on the second summand. The bounded self-adjoint rank-two sources $X=|x\rangle\langle0|+|0\rangle\langle x|$, $Y=|y\rangle\langle0|+|0\rangle\langle y|$ with $x=\sqrt{|g|}$ and $y=\operatorname{sgn}(g)\sqrt{|g|}$ realize (T.21). Equation (T.22) is their exact retarded commutator. The sine transform of the compactly supported bump is entire and nonzero, so each nonempty positive-energy open interval has positive diagonal mass. Their diagonal exponential moment cannot be finite for any positive rate by the analytic-strip theorem. Thus even all finite polynomial moments and tightness do not impose analytic-strip obstruction. This abstract two-source example verifies spectral compatibility with a delayed response only. It is not the TFT Hamiltonian, a spatial local model, a derived finite cone for all observables or a physical mode.
+
+\section{Physical acceptance gates}
+The first theorem suppresses an actual interacting high-scale spectral band using the unchanged Hamiltonian's functional calculus. The source selection rule and $\Lambda$ are diagnostic, not microscopically selected. The four intended gates (positive fixed-window mass, tightness, continuity/contact compatibility and separated nonzero response) are not jointly established. In particular the raw normalized current fixed-window liminf at diverging $A_m$ remains open. The given continuity transfer is a linear identity only; REC-P's contact and equal-time algebra defects must be controlled. The analytic-strip theorem excludes over-filtering for final exact-causal operators, and the time-window theorem excludes sub-ballistic local reconstruction even for singular coefficient maps satisfying its hypotheses. Neither theorem rules out all collectively selected fields.
+
+The next obligation is to construct a physically local family with positive fixed-window cross-response, controlled ultraviolet tightness without a forced exponential physical-energy bound, and retained contact/conservation identities. Require an independently derived common clock and metric geometry, then test poles, residues, polarization and the principal symbol $\mathsf I_{s,h}^{-1/2}\mathsf C_{s,h}^{ij}\mathsf I_{s,h}^{-1/2}\to c_*^2g^{ij}\mathbf1_s$ on the eligible physical sectors. For fermions, retain the first-order chiral Dirac structure rather than assigning a bosonic second-order operator. REC-R extension outside the wedge, REC-N infrared source control, REC-Q signed $D_2$ and fixed smooth interior witness, and SLR-DIM-003 all remain open. No continuum SM/GR identification, physical scale, GCI advancement or Millennium closure is claimed.
+
+The analytical proofs, exact finite rational replay and scoped Lean algebra are separate evidence. The replay does not diagonalize an interacting ground state or evaluate the abstract continuum bump. The ten scoped Lean declarations were remotely kernel-verified without sorryAx in run 53190590635 (Lean 4.19.0; source unchanged after the initial REC-T commit). No local Lean toolchain was available. No formalization of the analytic-strip theorem or full operator convergence is claimed.
+\end{document}

@@ -1,0 +1,5 @@
+# REC–002R exact replay and scoped Lean
+
+From the repository root run `python reproducibility/rec-002r/replay.py | cmp - reproducibility/rec-002r/results.json` and `sha256sum -c research/REC/002R/SHA256SUMS`. The script imports the canonical REC-L geometry path; it checks all endpoint/link incidences, 2,880 exact identity-spin flag permutation double commutators, and the complete 16-state four-mode Fock curvature with exact CAR signs. Its two-level electric-curvature model is illustrative, and parameter examples test the sufficient algebraic region without fitting couplings. No interacting ground-state diagonalization is performed. Arbitrary unitary spin transport and the ground-state lower bounds are established analytically.
+
+In the pinned Lean 4.19 Mathlib environment, from `formal/lean-4.19` run `lake env lean rec-002r/Coercivity.lean`. Audit the resulting axiom reports against the archived log. The scoped Lean establishes algebraic components and the active four-mode integer block; the full Fock, geometry, positivity, spectral and physical interpretations are not mechanized.

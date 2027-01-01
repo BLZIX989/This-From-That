@@ -1,0 +1,21 @@
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002r/Coercivity.lean:43:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002r/Coercivity.lean:45:48: warning: unused variable `hD`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002r/Coercivity.lean:55:5: warning: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002r/Coercivity.lean:73:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.REC.LocalCoercivity.double_comm' depends on axioms: [propext, Quot.sound]
+'TFT.REC.LocalCoercivity.incident_edge' depends on axioms: [propext, Quot.sound]
+'TFT.REC.LocalCoercivity.energy_curvature' depends on axioms: [propext, Quot.sound]
+'TFT.REC.LocalCoercivity.centered_constant' depends on axioms: [propext, Quot.sound]
+'TFT.REC.LocalCoercivity.hubbard_active_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.LocalCoercivity.hubbard_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.LocalCoercivity.hubbard_defect_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.LocalCoercivity.assembled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.LocalCoercivity.kinetic_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.LocalCoercivity.weak_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.LocalCoercivity.window_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.LocalCoercivity.clock_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.LocalCoercivity.exact_active_block' depends on axioms: [propext, Classical.choice, Quot.sound]

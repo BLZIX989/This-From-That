@@ -241,3 +241,15 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002P: low-energy collective source transfer and dynamical exponent selection](../research/REC/002P/README.md) — continuity-preserving energy filter, contact defects and weighted response compactness, pole/residue tests and finite-time mixed-current criterion; scoped local Lean verification.
 
 - [TFT–REC–002Q: interior spectral weight and finite-time ground-state witnesses](../research/REC/002Q/README.md) — endpoint-blind Abel test, actual UV saturation of diagnostic mesh-dependent density sources, bounded-patch mixed-current criterion and scoped local Lean verification. Fixed smooth-source positivity and mixed-current coercivity remain open.
+
+- [TFT–REC–002R: local ground-state expectation certification and collective spectral coercivity](../research/REC/002R/README.md) — exact kinetic and Hubbard curvature, actual first-moment and fixed finite-energy window theorem in a sufficient coupling regime, local finite-time witness and clock-scaled UV obstruction; arbitrary ratios, signed cross and fixed smooth collective sources remain open.
+
+- [TFT–REC–002S: collective spatial transport and physical scale compatibility](../research/REC/002S/README.md) — extensive UV source rank and common-scale local response incompatibility in the REC-R wedge; quantitative scalar periodic Schrödinger propagation comparator without a finite causal cone; actual interacting macroscopic response and physical scale remain open.
+
+- [TFT–REC–002T: microscopic collective source selection and emergent causal dynamics](../research/REC/002T/README.md) — exact diagnostic filter transfer and suppression of the extensive REC-S band; analytic-strip causal no-go, bounded-time locality obstruction, and abstract delayed spectral comparator; actual positive-window, separated interacting response and physical scale remain open.
+
+- [TFT–MID–001A: microscopic physical-sector selection and common source dictionary](../research/MID/001/README.md) — exact right flag symmetry, extensive positive-energy density source rank in every isotype at fixed couplings, common external density/flux Ward identities, and identity-spin relative-sector exclusion under scalar comparator scaling. Intrinsic spin, physical dimensions, interacting transport and physical identification remain open.
+
+- [TFT–MID–001B: intrinsic spin transport, holonomy and representation selection](../research/MID/001B/README.md) — exact CAL.524 triangle half-turns, uniform absolute combined spinor connection floor, stereographic adjoint selection and local trivial/sign spinor conjugacy; actual band-edge dynamics, physical representation and refined spin-law selection remain open.
+
+- [TFT–MID–001C: global holonomy compatibility and relative spectral selection](../research/MID/001C/README.md) — exact reflection gluing criterion, certified loss of sign-adjoint compatibility and actual standard spinor relative spectral selection on the closed 16-cell second refinement, microscopic source weights and conditional smooth-source tightness. Higher-resolution and interacting transport gates remain open.

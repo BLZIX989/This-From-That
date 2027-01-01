@@ -1,0 +1,5 @@
+# REC–002S deterministic replay
+
+From the repository root run `python reproducibility/rec-002s/replay.py | cmp - reproducibility/rec-002s/results.json` and `sha256sum -c research/REC/002S/SHA256SUMS`. The script runs the canonical REC-R geometry counting, reconstructs the exact REC-F periodic corrector and compares the entire result to its archived certificate, checks quotient distances and displacements and the gap and perturbation constants. Finite rational source-rank and scaling examples are illustrative algebra, not eigenvalues of the true many-body spectral Gram. The extensive UV trace and ceiling, compact clock-scale theorem, norm convergence and separated one-particle transfer proof are analytical. There is no interacting ground-state diagonalization or numerical time evolution.
+
+From `formal/lean-4.19` use the pinned Mathlib environment and `lake env lean rec-002s/SpatialScale.lean` to verify 14 scoped scalar declarations and compare the axiom reports. These check window, rank and moment inequalities, quadratic and volume factors and rational constants; the full operator and Hilbert-space convergence results are not mechanized.
