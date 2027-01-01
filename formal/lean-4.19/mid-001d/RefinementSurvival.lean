@@ -45,6 +45,15 @@ theorem pair_lower (w d p : ℝ) (h : d*p ≤ 2*w) :
 theorem window_survival (b l h w : ℝ) (ht : b ≤ l+h+w)
     (hl : l ≤ b/4) (hh : h ≤ b/4) : b/2 ≤ w := by linarith
 
+theorem parity_multiplicity (n k : ℕ) (h : n = 2*k) :
+    n+n = 4*k := by omega
+
+theorem two_copies (n k : ℕ) (h : n = 4*k) (hk : 1 ≤ k) :
+    8 ≤ 2*n := by omega
+
+theorem source_weight_upper (w g : ℝ) (hg : 0 ≤ g) (h : w = 1-g) :
+    w ≤ 1 := by linarith
+
 #print axioms gap_three
 #print axioms gap_four
 #print axioms gap_five
@@ -57,5 +66,8 @@ theorem window_survival (b l h w : ℝ) (ht : b ≤ l+h+w)
 #print axioms pair_mass
 #print axioms pair_lower
 #print axioms window_survival
+#print axioms parity_multiplicity
+#print axioms two_copies
+#print axioms source_weight_upper
 
 end TFT.MID.RefinementSurvival

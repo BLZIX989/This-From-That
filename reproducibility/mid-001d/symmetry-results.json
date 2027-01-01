@@ -1,0 +1,30 @@
+{
+  "flag_determinant_checks": 24,
+  "meshes": {
+    "1": {
+      "cell_involution_checks": 64,
+      "cluster_orientation_checks": 16,
+      "directed_antipodal_link_checks": 256
+    },
+    "2": {
+      "cell_involution_checks": 512,
+      "cluster_orientation_checks": 128,
+      "directed_antipodal_link_checks": 2048
+    },
+    "3": {
+      "cell_involution_checks": 1728,
+      "cluster_orientation_checks": 432,
+      "directed_antipodal_link_checks": 6912
+    },
+    "4": {
+      "cell_involution_checks": 4096,
+      "cluster_orientation_checks": 1024,
+      "directed_antipodal_link_checks": 16384
+    },
+    "5": {
+      "cell_involution_checks": 8000,
+      "cluster_orientation_checks": 2000,
+      "directed_antipodal_link_checks": 32000
+    }
+  }
+}

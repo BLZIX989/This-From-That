@@ -34,6 +34,7 @@ jobs:
         run: |
           set -euo pipefail
           python reproducibility/mid-001d/replay.py | cmp - reproducibility/mid-001d/results.json
+          python reproducibility/mid-001d/symmetry_replay.py | cmp - reproducibility/mid-001d/symmetry-results.json
           sha256sum -c research/MID/001D/SHA256SUMS
       - uses: leanprover/lean-action@v1
         with:
@@ -58,9 +59,9 @@ jobs:
           assert not re.search(r'\bsorryAx\b|declaration uses .?sorry|\badmitted\b',log)
           actual=reports(log)
           expected=expected_reports(source)
-          assert len(actual)==len(expected)==12
+          assert len(actual)==len(expected)==15
           assert all(a=='TFT.MID.RefinementSurvival.'+e for a,e in zip(actual,expected))
-          print('Verified 12 scoped declarations and allowed axiom reports.')
+          print('Verified 15 scoped declarations and allowed axiom reports.')
           PY
       - uses: actions/upload-artifact@v4
         if: always()

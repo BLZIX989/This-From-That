@@ -23,3 +23,9 @@ MID.001D.21,W(f)<=Lip(f)² W,MID.001D.17; MID.001D.19,chord-Lipschitz scalar,ana
 MID.001D.22,delta² pi(d>=delta)/2<=W<=delta²/2+2pi(d>=delta),MID.001D.19,macroscopic pair coherence iff weight,analytic
 MID.001D.23,"int E dnu <=2A C²/m²; nu([R,infty))<=2A C²/(m² R)",MID.001C.19; MID.001D.19,actual ground ensemble; conditional quadratic scale,analytic
 MID.001D.24,"nu([delta,R])>=b/2",MID.001D.23; REC.002N,conditional mass and inverse moment,analytic
+MID.001D.25,"V²=I; [B,V]=0; VX_iV^-1=-X_i",MID.001D.01–02,all m; antipodal symmetry,analytic
+MID.001D.26,T²=-I; T B_std T^-1=-B_std,MID.001C.03; MID.001D.02,standard flag plane; orientation gauge,analytic
+MID.001D.27,"S=TU; S²=I; [S,B_std]=0; SV=-VS",MID.001D.05; MID.001D.25–26,all m standard sector,analytic
+MID.001D.28,dim standard eigenspace divisible by four per copy,MID.001D.27; MID.001C.13,all m; even and odd parity plus quaternionic symmetry,analytic
+MID.001D.29,W=1-sum_i ||P X_i P||HS²/r<=1,MID.001D.17–19,actual neutral ground projector,analytic
+MID.001D.30,W=1-2 sum_i ||P_- X_i P_+||HS²/r,MID.001D.25; MID.001D.29,both ground parity blocks; no single-parity shortcut,analytic

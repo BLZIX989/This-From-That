@@ -11,3 +11,6 @@ coordinate_total,scalar inequality or algebra only,pending-check
 pair_mass,scalar inequality or algebra only,pending-check
 pair_lower,scalar inequality or algebra only,pending-check
 window_survival,scalar inequality or algebra only,pending-check
+parity_multiplicity,scalar inequality or algebra only,pending-check
+two_copies,scalar inequality or algebra only,pending-check
+source_weight_upper,scalar inequality or algebra only,pending-check

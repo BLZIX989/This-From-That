@@ -8,7 +8,7 @@
     53203183243,
     53203183244
   ],
-  "equations_registered": 24,
+  "equations_registered": 30,
   "finite_exact_interval_replay": "passed locally",
   "fine_cells_examined": 13824,
   "undirected_links_examined": 27648,
@@ -18,11 +18,16 @@
     4,
     5
   ],
-  "lean_declarations_staged": 12,
+  "lean_declarations_staged": 15,
   "lean_kernel_status": "pending remote scoped verification",
   "all_size_proofs": "analytic; not fully mechanized",
   "all_size_limit_sign": "open",
   "interacting_ground_state_diagonalization": false,
   "compiled_pdf": false,
-  "physical_identification": false
+  "physical_identification": false,
+  "additional_all_m_standard_antipodal_doublet": "analytic; not fully mechanized",
+  "antipodal_replay": "passed locally",
+  "antipodal_directed_link_checks": 57600,
+  "antipodal_cluster_orientation_checks": 3600,
+  "flag_determinant_checks": 24
 }

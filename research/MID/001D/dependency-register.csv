@@ -6,4 +6,6 @@ MID.001D.12,MID.001D.10; MID.001C.14,conditional nonzero limiting separation
 MID.001D.13–16,MID.001C.15; MID.001D.06,finite exact bounds m=3 through 5
 MID.001D.17–22,MID.001C.14; MID.001D.07,actual neutral block ground-projector geometry
 MID.001D.23–24,MID.001C.19–21; REC.002N; MID.001D.17–22,ultraviolet tightness and conditional positive-window survival
+MID.001D.25–28,MID.001D.04–06; MID.001C.03; MID.001C.13,all-resolution standard antipodal parity multiplicity
+MID.001D.29–30,MID.001D.17–19; MID.001D.25–28,exact aggregate source mass and ground-parity obstruction
 physical matching,REC.002N; REC.002Q; REC.002R; REC.002T; MID.001D.10; MID.001D.22,open

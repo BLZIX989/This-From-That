@@ -11,7 +11,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-For the closed regular 16-cell ordered REC-E family with the specified radial-affine extension of CAL.524, a global quaternion reflection yields exact adjacency spectral symmetry in every flag isotype and exact trivial/sign spinor isospectrality at every resolution. A finite-patch localization and recurrence argument proves existence of each dimensionless upper band-edge limit without an assumption of a translation-invariant continuum or eigenvector delocalization. Exact-entry, integer-Rayleigh and integer-factor-residual certificates extend finite standard-isotype selection beyond MID-C. We derive a ground-projector pair-measure identity characterizing nonvanishing total positive-energy smooth collective preparation weight and its ultraviolet tightness. These results do not establish the sign of the limiting standard/trivial separation, an infrared bound, fixed-distance response or the physical clock.
+For the closed regular 16-cell ordered REC-E family with the specified radial-affine extension of CAL.524, a global quaternion reflection yields exact adjacency spectral symmetry in every flag isotype and exact trivial/sign spinor isospectrality at every resolution. A finite-patch localization and recurrence argument proves existence of each dimensionless upper band-edge limit without an assumption of a translation-invariant continuum or eigenvector delocalization. Exact-entry, integer-Rayleigh and integer-factor-residual certificates extend finite standard-isotype selection beyond MID-C. We derive a ground-projector pair-measure identity characterizing nonvanishing total positive-energy smooth collective preparation weight and its ultraviolet tightness. A second exact symmetry doubles standard-sector antipodal multiplicities and precludes a single-parity shortcut to source survival. These results do not establish the sign of the limiting standard/trivial separation, an infrared bound, fixed-distance response or the physical clock.
 \end{abstract}
 \section{Scope and microscopic operator}
 The Hamiltonian FM.14--19 is unchanged. Use the exact reducing neutral, zero-electric-flux, one-fermion block of REC-F with negative hopping, the MID-B direct CAL.524 radial-affine extension and the same closed regular 16-cell ordered REC-E mesh as MID-C. Its coarse vertices are $\{\pm e_i:0\le i<4\}$, with one from each coordinate in every coarse tetrahedron. Each ordered barycentric lattice is indexed by nonnegative integers $a_0+\cdots+a_3=m$, with cumulative coordinates $x=(a_0,a_0+a_1,a_0+a_1+a_2)$. The fine intermediate simplices are the chains of unit positive coordinate steps in $0\le x_1\le x_2\le x_3\le m$. Their terminal four-cell splits have affine child centers
@@ -206,6 +206,44 @@ The trace notation is the fiber trace of the indicated product. Each edge overla
 The window is nonempty since the moment inequalities and positive mass ensure $C_+ C_-\ge b^2$. More generally under tightness a uniform positive window is equivalent to $\liminf_m\nu_m([\delta,\infty))>0$ for some $\delta>0$. The proof is tail subtraction, not an assumption that finite positive-energy mass prevents infrared collapse.
 
 All scalar multipliers commute with flag-sector projectors. If the true ground is entirely standard they excite only the standard isotype. General bounded cross-isotype source maps into trivial/sign have exactly zero fixed-window spectral mass when $A_m\Delta_m$ eventually exceeds the window's upper endpoint. This is energetic exclusion, not erasure of the representation. Pair coherence is not retarded susceptibility, nor does a fixed positive window establish a causal cone.
+
+\section{Antipodal standard-sector degeneracy and a source obstruction}
+The antipodal map $a:p\mapsto-p$ is another coordinate-sign automorphism of the ordered mesh, preserving flag color frames. Here $q_{a(y)a(x)}=q_{yx}$ exactly, so with $(Vf)_{a(x)}=f_x$,
+\begin{equation}
+ V^2=I,\qquad [B_{\lambda,m},V]=0,\qquad V X_{p_i}V^{-1}=-X_{p_i}.
+ \id{25}
+\end{equation}
+The standard flag plane is real orthogonal. Let $J_F$ be rotation by $\pi/2$ in the two-dimensional plane. For every orthogonal matrix $M$, $J_F M J_F^{-1}=\det(M)M$: it commutes with rotations and anticommutes with reflections. The determinant of the standard flag permutation is its sign (also for the three-pair quotient of $S_4$). In the oriented color frames let $\eta_x$ be the sign of the determinant of the four intermediate ambient vertices in their frame (the same at each of its terminal children). Thus $\eta_y\eta_x\operatorname{sgn}\pi_{yx}=-1$ by MID-C. Set $(Tf)_x=\eta_x(J_F\otimes I)f_x$. On the standard sector,
+\begin{equation}
+ T^2=-I,\qquad TB_{\mathrm{std},m}T^{-1}=-B_{\mathrm{std},m}.
+ \id{26}
+\end{equation}
+Since $a$ has ambient determinant $+1$ and $r$ determinant $-1$, $\eta_{a(x)}=\eta_x$ and $\eta_{r(x)}=-\eta_x$. Consequently $TV=VT$, $TU=-UT$. The quaternion factor $p_x$ in (05) gives $U^2=I$ and $UV=-VU$. Hence $S=TU$ obeys
+\begin{equation}
+ S^2=I,\qquad [S,B_{\mathrm{std},m}]=0,\qquad SV=-VS.
+ \id{27}
+\end{equation}
+This proves that the two antipodal parities in the standard spinor adjacency are exactly isospectral, including multiplicities at every $m$. The antiunitary quaternionic symmetry of MID-C commutes with $V$ (the flag representation is real and $V$ only permutes vertices), so the complex dimension of each nonzero energy eigenspace in each parity is even. The bijection $S$ therefore forces
+\begin{equation}
+ \dim_{\mathbb C}\ker(B_{\mathrm{std},m}-\beta I)\in4\mathbb N
+ \quad\text{per irreducible copy}.
+ \id{28}
+\end{equation}
+Here $\beta$ is any standard-sector eigenvalue. Including the two regular-representation standard copies, the ground-space dimension at each certified selected resolution $m=2,3,4,5$ is at least eight. This strengthens the earlier lower bound of four. It does not identify a physical spin or particle multiplet.
+
+The actual aggregate source mass also has the sharper upper bound
+\begin{equation}
+ \mathcal W_m
+ =1-\frac1{r_m}\sum_{i=0}^3\|P_m X_{p_i}P_m\|_{\rm HS}^2\le1.
+ \id{29}
+\end{equation}
+Indeed $\sum_i X_{p_i}^2=I$; decompose $X_{p_i}P_m$ into the ground and off-ground blocks. The parity relation (25) makes $P_\pm X_{p_i}P_\pm=0$, where $P_\pm=P_m(I\pm V)/2$. Thus
+\begin{equation}
+ \mathcal W_m
+ =1-\frac2{r_m}\sum_i\|P_-X_{p_i}P_+\|_{\rm HS}^2.
+ \id{30}
+\end{equation}
+For a ground space wholly in one antipodal parity this would imply unit aggregate mass. However (27)--(28) rule out this shortcut precisely when the standard isotype is selected: both parities necessarily occur in the actual ground space, and ground-to-ground coordinate transitions must be controlled rather than discarded by symmetry. Neither their vanishing nor their saturation is established.
 \section{Open proof obligations and provenance}
 The nonselection symmetry and existence of the relative dimensionless limit are closed analytically within this specified geometry. The sign or vanishing rate of that limit remains open; its finite samples do not settle it. Need a uniform upper envelope over recurrent tangent patches and a certified competing standard lower bound, or a proof reversing or collapsing separation. Need an actual ground-projector macroscopic pair lower bound (or proof of its failure), then infrared spectral control, fixed-distance retarded response and normalized causal principal symbol. The REC-N infrared problem, REC-Q signed criterion, REC-R arbitrary-coupling extension and REC-T interacting source-selection problem remain independent active gates. The one-fermion result does not settle the interacting half-filled ground state, dimension selection or a physical representation assignment. The original microscopic Hamiltonian is not tuned, and no independent physical scale or GCI milestone upgrade is claimed. Scoped Lean declarations check scalar inequalities only; the operator and geometric proofs are analytical. The replay and source registry accompany this manuscript; no compiled PDF is claimed.
 \end{document}
