@@ -134,3 +134,4 @@ formal/lean-4.19/rec-002t/SourceSelection.lean,30efb073bbdd679fd1ade1729a450e9ed
 formal/lean-4.19/mid-001/SectorSelection.lean,d7778338a8714e74a093116c8501d0e8fb557bcc1d97f2b9977c7fb944a4f22d,archived-check,research/MID/001/lean-axioms.log
 formal/lean-4.19/mid-001b/HolonomySelection.lean,b1f693e23a258b49b11c35da3c1be35f407b2014c4463d531fd756f0a03d24f7,archived-check,research/MID/001B/lean-axioms.log
 formal/lean-4.19/mid-001c/RelativeSelection.lean,fdf0402af24b514f45b70c8d6c0842ff82cf5728831ce5afc4006a87c8c55508,archived-check,research/MID/001C/lean-axioms.log
+formal/lean-4.19/mid-001d/RefinementSurvival.lean,9538952a105ae36b908f8e72cd6ef7af84baf42c2f78895709b0e172d0bb3556,pending-check,

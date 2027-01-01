@@ -1,0 +1,25 @@
+identifier,formula,dependencies,hypotheses,evidence
+MID.001D.01,z_Ti=(5 sum v_j-4v_i)/16; p=z/|z|,REC.002E; MID.001C.14,radial affine child-center extension,analytic
+MID.001D.02,q_yx=(bar p_y p_x-1)/d; W=rho(pi) tensor q; L=4I-B,CAL.524; MID.001D.01,neutral CAL block,analytic
+MID.001D.03,beta=lambda_max B; K=A(max beta I-B),MID.001C.14,negative hopping; true block ground shift,analytic
+MID.001D.04,q_r(y)r(x)=-p_y q_yx bar p_x; pi_r(y)r(x)=pi_yx,MID.001D.01–02,regular 16-cell color frames,analytic
+MID.001D.05,BU=-UB; sigma(B)=-sigma(B),MID.001D.04,all isotypes; all m,analytic
+MID.001D.06,L_triv equivalent L_sgn; beta_triv=beta_sgn,MID.001D.05; MID.001C.03,all m,analytic
+MID.001D.07,c/m <= d distinct; d_edge <= C/m,MID.001D.01,shape regular radial family,analytic
+MID.001D.08,beta_patch >= beta_m-8C/R,MID.001D.07,bounded connected induced patch,analytic
+MID.001D.09,m(p_x-p_y) -> DF(z*)(b_x-b_y); q -> normalized tangent chord,MID.001D.07–08,recurring translated barycentric patches,analytic
+MID.001D.10,"beta_lambda,m -> b_lambda; Delta_m -> Delta_infty",MID.001D.08–09,all m; sign unknown,analytic
+MID.001D.11,b_lambda=sup recurrent limiting patch maximum,MID.001D.08–10,all m,analytic
+MID.001D.12,K_triv+sgn >= A Delta_infty/2,MID.001D.10; MID.001D.03,conditional Delta_infty>0 eventually,analytic
+MID.001D.13,Delta_3>=1/100; Delta_4>=9/1000; Delta_5>=1/125,MID.001D.06; MID.001D.14–16,"finite m=3,4,5; exact replay",exact finite replay and analytic
+MID.001D.14,||B-B_integer/S||<=2k/S,MID.001D.02,rational entry intervals and Hermiticity,exact finite replay and analytic
+MID.001D.15,beta>=v* B_integer v/(S v*v)-eps>l,MID.001D.14,exact complex integer Rayleigh,exact finite replay and analytic
+MID.001D.16,R=(h-margin)T²I-(T²/S)P B_integer P* - DD*; ||R||inf/T²+eps<margin,MID.001D.14,exact integer sparse residual certificate,exact finite replay and analytic
+MID.001D.17,"W(f)=||[X_f,P]||HS²/(2r)=sum |df|² ||P_xy||HS²/(2r)",MID.001D.03,actual neutral block ground projector,analytic
+MID.001D.18,"pi(x,y)=||P_xy||HS²/r; sum pi=1; marginal=tr P_xx/r",MID.001D.17,finite ground projector,analytic
+MID.001D.19,W=sum coordinate W=1/2 E_pi d²,MID.001D.17–18,four fixed coordinate sources,analytic
+MID.001D.20,W>=c² beta²/[2m²(4+beta²)],MID.001D.07; MID.001D.19,finite microscopic positivity,analytic
+MID.001D.21,W(f)<=Lip(f)² W,MID.001D.17; MID.001D.19,chord-Lipschitz scalar,analytic
+MID.001D.22,delta² pi(d>=delta)/2<=W<=delta²/2+2pi(d>=delta),MID.001D.19,macroscopic pair coherence iff weight,analytic
+MID.001D.23,"int E dnu <=2A C²/m²; nu([R,infty))<=2A C²/(m² R)",MID.001C.19; MID.001D.19,actual ground ensemble; conditional quadratic scale,analytic
+MID.001D.24,"nu([delta,R])>=b/2",MID.001D.23; REC.002N,conditional mass and inverse moment,analytic

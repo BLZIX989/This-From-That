@@ -1,0 +1,13 @@
+declaration,scope,status
+gap_three,scalar inequality or algebra only,pending-check
+gap_four,scalar inequality or algebra only,pending-check
+gap_five,scalar inequality or algebra only,pending-check
+scaled_half_gap,scalar inequality or algebra only,pending-check
+localization_loss,scalar inequality or algebra only,pending-check
+residual_margin,scalar inequality or algebra only,pending-check
+two_off_blocks,scalar inequality or algebra only,pending-check
+offdiag_fraction,scalar inequality or algebra only,pending-check
+coordinate_total,scalar inequality or algebra only,pending-check
+pair_mass,scalar inequality or algebra only,pending-check
+pair_lower,scalar inequality or algebra only,pending-check
+window_survival,scalar inequality or algebra only,pending-check
