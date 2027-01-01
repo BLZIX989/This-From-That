@@ -1,19 +1,21 @@
-# TFT-SLR equation register through 611
+# TFT-SLR equation register through 612
 
 [Registry](registry.csv) · [Local equations](local.csv) · [Proofs](../../docs/spectral-legendre/proofs.pdf) · [Lean source](../../formal/lean-4.19/slr/SLR.lean) · [Numerical replay](../../reproducibility/slr-611/)
 
-The index covers A01 and 001–611. **303 of 612 positions contain a formula or partial reconstruction.** Four additional rows distinguish 610A–D. The 309 gaps carry no mathematical assertion. A blank formula means that its historical assignment still needs a tagged source. Neither a file number nor a nearby display number determines that assignment.
+The index covers A01 and 001–612. **304 of 613 positions contain a formula or partial reconstruction.** Eight additional rows distinguish 610A–D and 612A–D. The 309 gaps carry no mathematical assertion. A blank formula means that its historical assignment still needs a tagged source. Neither a file number nor a nearby display number determines that assignment.
 
 | Source | Treatment |
 |---|---|
 | [001–262](../grsm-progress/records/TFT_Spectral_Legendre_Equation_Registry_Extended.csv) and [A01, 263–266](../../docs/spectral-legendre/register-supplement.csv) | All seven fields retained as published. Historical status is independent of formal coverage. |
 | [Later entries](recovered.txt) | Transcribed from numbered discussion excerpts, with subscripts abbreviated. Entry 429 is partial. The frequency expression in 578 and lower bound in 602 are reconstructions. Stages 608–611 summarize the merged implementations and proofs. |
 | [Local displays](local.csv) | All 200 consolidation tags and 41 provisional U01 tags in the recovered manuscript. These preserve source fragments including damaged markup. They have no assigned numeric crosswalk. |
-| [Formal reports](../../formal/logs/slr.log) | 48 Lean declarations. The final column links 40 rows to relevant components. It does not certify the entire row, numerical premises, original Hamiltonian, or physical interpretation. |
+| [Formal reports](../../formal/logs/slr.log) | 48 Lean declarations plus [11 for 612](../../formal/logs/slr612.log). The final column links 45 rows to relevant components. It does not certify the entire row, numerical premises, original Hamiltonian, or physical interpretation. |
 
 The source for local tags was TFT_SLR_Recovered.tex, SHA-256
 **79c11d49adbb9b400687e858f4d60608085a6c1e990f54b2a7bd21e19c4b5e81**.
 The proof appendix adapts the earlier TFT_SLR_Proof_Manuscript.tex. The main text derives the additional fixed-energy results. The inverse-moment refinement is a companion to 611 with no new canonical number.
+
+[612](../../reproducibility/slr-612/) supplies a uniform vector survival theorem. See the [proof](../../reproducibility/slr-612/proofs.pdf) for its assumptions and the larger cutoff. Formal links for 612 refer to the TFT.SLR612 namespace.
 
 ## Equations recoverable only by script name
 

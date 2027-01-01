@@ -67,3 +67,7 @@ At ρ = 9 the conditional lower bounds are 0.059560 and 0.211523 for four and si
     python3 -m unittest -v
 
 The two additional tests cover archived pairs and 500 rational examples. The [Lean comparison](../../formal/lean-4.19/slr/SLR.lean) includes finite sums and sufficient conditions for all large sizes. A size-uniform microscopic estimate remains open.
+
+## Follow-up
+
+[612](../slr-612/) derives uniform vector moment bounds directly for the 608 family. The resulting finite cutoff is larger than 10/3. A uniform bound for this paired comparison is still required.
