@@ -1,0 +1,874 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,longtable,hyperref,xcolor,fancyhdr}
+\usepackage[T1]{fontenc}
+\usepackage{fvextra}
+\allowdisplaybreaks
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}\fancyhf{}\lhead{This From That}\rhead{TFT-SLR}\cfoot{\thepage}
+\title{This From That\\Spectral--Legendre Reconstruction\\\large Consolidated research manuscript and equation registry}
+\author{TFT Research Program}\date{31 December 2026}
+\begin{document}\maketitle
+\begin{abstract}We consolidate the archived spectral--Legendre registry, finite gauge-matter calculations and continuum reconstruction criteria. Exact identities, conditional theorems, numerical evidence and open physical identifications are distinguished. The available registry contains 262 entries; subsequent developments are reconstructed from the available conversation record and saved computational outputs, not represented as a complete verbatim recovery. No research calculation is rerun.\end{abstract}
+\tableofcontents\newpage
+\section{Microscopic foundations and effective response}
+Let $H$ be self-adjoint on the physical Hilbert space, with gauge constraints imposed before inversion. For Hermitian probes $O_I$, define $H[J]=H-\sum_I J_IO_I$, $W=\beta^{-1}\log\operatorname{Tr}_{\rm phys}e^{-\beta H[J]}$ and $\Gamma=W^*$. At a regular point with invertible Hessian, differentiation of $\Phi=\nabla W$ yields $\Gamma^{(2)}=(W^{(2)})^{-1}$. This is a local Legendre identity, not a proof of a continuum limit.
+For a nondegenerate ground state, write $K=H-E_0$, $f_I=(1-P_0)O_I\Omega$ and $d\mu_{IJ}=\langle f_I,dP_K f_J\rangle$. The measure is positive semidefinite. In the symmetric even channel,
+\[\chi(i\omega)=2\int\frac{E\,d\mu(E)}{E^2+\hbar^2\omega^2},\qquad M_r=\int E^r d\mu(E).\]
+If the required inverse moments exist, the expansion is $\chi=2M_{-1}-2\hbar^2\omega^2M_{-3}+O(\omega^4)$. With $K_0=(2M_{-1})^{-1}$, the inertia is $I=2\hbar^2K_0M_{-3}K_0$. A common causal cone requires an additional spatial response condition; it does not follow from positivity alone.
+\section{Spectral survival and ultraviolet control (SLR.263--327)}
+For positive energy-weighted probability $d\nu=E\,d\mu/M_1$, define
+\[T(\Lambda)=\int\frac{d\nu(E)}{E^2+\Lambda^2},\quad p(C)=\nu([0,C]).\]
+Splitting the integral at $C>0$ gives the exact bounds
+\[\max\left(0,\frac{\Lambda^2}{C^2}[(C^2+\Lambda^2)T-1]\right)\le p(C)\le\min(1,(C^2+\Lambda^2)T).\]
+Indeed the kernel is at least $(C^2+\Lambda^2)^{-1}$ on the window and at most $\Lambda^{-2}$ there, and at most $(C^2+\Lambda^2)^{-1}$ outside. Consequently a positive limiting response at fixed nonzero $\Lambda$ is equivalent to a positive liminf of mass in some fixed finite window. This does not imply a pole. The filter $f_\Lambda(E)=\Lambda^2/(E^2+\Lambda^2)$ multiplies the measure by $f_\Lambda^2$; maximizing $E^2 f_\Lambda^2$ gives $M_3^{\Lambda}\le\Lambda^2 M_1/4$. Static convergence additionally requires infrared uniform integrability. Source dressing and uniform electronic transfer remain conditional.
+\section{Euclidean pole diagnostics (SLR.328--400)}
+In units $\hbar=1$, let $G(\tau)=\int e^{-\tau E}d\mu(E)$, $\mathcal E=-\partial_\tau\log G$ and $V=\partial_\tau^2\log G$. Direct differentiation gives $V=\operatorname{Var}_\tau(E)\ge0$ in the exponentially tilted probability. If $E_*$ is the lower support edge, dominated convergence at positive reference time gives $\lim_{\tau\to\infty}e^{E_*\tau}G(\tau)=\mu(\{E_*\})$. Integrating the logarithmic derivative shows that this limit is positive exactly when $\int_{\tau_0}^\infty(\mathcal E-E_*)d\tau$ is finite. A continuum threshold can have vanishing variance without an atom, so variance alone is insufficient.
+\section{Matter--electric reduction (SLR.401--570)}
+The reduced exchange model retains electric degrees of freedom with dimensionless Hamiltonian $X+\rho E$, $\rho=\kappa U/t^2$. It is not the full electronic Hubbard model. In the strong-electric limit the local invariant matter space contains spin two and two spin-zero copies. The spin-two-only projection is not invariant under the original exchange. The electric Schur expansion, with $A=PXP$, $V=QXP$, $D=QXQ$, $F=E_Q^{-1}$, is
+\[H_{\rm eff}=A-\rho^{-1}V^\dagger FV+\rho^{-2}\left(V^\dagger FDFV-\tfrac12\{V^\dagger F^2V,A\}\right)+O(\rho^{-3}).\]
+This finite-volume expansion requires a separated complement and is not uniform in volume by itself. The archived isolated-bond coefficients and seven-state calculations are preserved in the scripts. A dimer susceptibility peak in the truncated model was not reproduced in the full four-site matter--electric scan; no critical trajectory has been established.
+\section{Exact Schur response (SLR.571--607)}
+For $K=H-E_0$ in blocks $A,V^\dagger,V,B$, set $G_Q(z)=(B-z)^{-1}$, $S(z)=A-z-V^\dagger G_Q(z)V$, $b(z)=f_P-V^\dagger G_Q(z)f_Q$. Block Gaussian elimination yields
+\[\langle f,(K-z)^{-1}f\rangle=b(\bar z)^\dagger S(z)^{-1}b(z)+f_Q^\dagger G_Q(z)f_Q.\]
+The identity requires the indicated inverses. For a simple isolated root with normalized null vector $u$ and invertible complement, the spectral weight is $|u^\dagger b(E)|^2/[-u^\dagger S'(E)u]$. No finite-volume Schur identity establishes continuum locality or physical field identification.
+\section{Momentum reduction and independent benchmark (SLR.608--625)}
+The gauge-compensated translation obeys $T^N=1$ on the diagonal-invariant physical space. The Fourier projectors $P_m=N^{-1}\sum_{r=0}^{N-1}e^{-2\pi imr/N}T^r$ are mutually orthogonal and sum to identity by finite character orthogonality. The saved four-site test and independent user run agree. At $N=4$, $\rho=9$, $\Lambda=5$, the independent ground candidate is $-40.31819126721214$, residual $2.26415\times10^{-9}$. Maximum intertwining residual is $4.57\times10^{-15}$.
+\begin{center}\begin{tabular}{lrr}\toprule Channel & $T(5)$ & window lower bound ($C=20$)\\\midrule Scalar & 0.000804963004 & 0\\ Staggered vector & 0.015900247262 & 0.359850318\\ Long-wave vector & 0.001398993853 & 0\\\bottomrule\end{tabular}\end{center}
+The response hierarchy is numerical, not a universal inequality. The six-site sector dimensions independently reported are $(451352,450978,451302,451016,451302,450978)$, totaling $2706928$. No six-site ground or response result was reported. Linear-solve residual bounds are conditional on the ground-state input and are not total certified errors.
+\section{Research conclusion}
+The closed results concern finite operator identities, spectral positivity, exact response reduction and conditional survival criteria. A relativistic continuum, gauge and gravitational field identification, and independent physical constants remain open. The next test is the six-site response comparison, followed by controlled refinement, not an extrapolation from one finite system.
+\appendix\section{Original equation registry: TFT-SLR-001--262}
+The following entries retain the archived identifiers, formulas and status labels. These labels are historical source metadata, not new independent certification.\par
+\subsubsection*{TFT-SLR-001 --- Stationary action}
+\[\displaystyle \delta S=0\]
+\textit{Established}. Fixed boundary variations; stationarity not necessarily minimum\par
+\subsubsection*{TFT-SLR-002 --- SM and GR action}
+\[\displaystyle S=\int d^4x\sqrt{-g}[(R-2\Lambda)/(16\pi G)+\mathcal L_{SM}]\]
+\textit{Established EFT}. Natural units; boundary terms understood\par
+\subsubsection*{TFT-SLR-003 --- Einstein equation}
+\[\displaystyle G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi G T_{\mu\nu}/c^4\]
+\textit{Established}. Classical GR\par
+\subsubsection*{TFT-SLR-004 --- Schrodinger equation}
+\[\displaystyle i\hbar\partial_t\Psi=H\Psi\]
+\textit{Established}. Quantum evolution\par
+\subsubsection*{TFT-SLR-005 --- Unitary evolution}
+\[\displaystyle U(t)=e^{-itH/\hbar}\]
+\textit{Established}. Time-independent self-adjoint H\par
+\subsubsection*{TFT-SLR-006 --- Symmetry variation}
+\[\displaystyle \delta_\epsilon S=0\]
+\textit{Established}. Symmetry of action\par
+\subsubsection*{TFT-SLR-007 --- Nilpotency}
+\[\displaystyle d^2=0\]
+\textit{Established}. Exterior derivative\par
+\subsubsection*{TFT-SLR-008 --- RG flow}
+\[\displaystyle \mu\,dg_i/d\mu=\beta_i\]
+\textit{Established}. Scheme-dependent beta functions\par
+\subsubsection*{TFT-SLR-009 --- Quantum generating functional}
+\[\displaystyle \mathcal Z[J]=\int\mathcal D\Phi\,e^{i(S[\Phi]+\int J\Phi)/\hbar}\]
+\textit{Established formalism}. Lorentzian; regularization required\par
+\subsubsection*{TFT-SLR-010 --- Connected functional}
+\[\displaystyle W_L[J]=-i\hbar\ln\mathcal Z[J]\]
+\textit{Established formalism}. Lorentzian convention\par
+\subsubsection*{TFT-SLR-011 --- Connected two-point function}
+\[\displaystyle \delta^2W_L/\delta J_I(x)\delta J_J(y)=(i/\hbar)\langle T\Phi_I(x)\Phi_J(y)\rangle_c\]
+\textit{Established formalism}. Bosonic linear sources\par
+\subsubsection*{TFT-SLR-012 --- Lorentzian effective action}
+\[\displaystyle \Gamma_L[\Phi]=W_L[J]-\int J\Phi\]
+\textit{Established formalism}. Sign differs from thermodynamic conjugate\par
+\subsubsection*{TFT-SLR-013 --- Effective stationarity}
+\[\displaystyle \delta\Gamma/\delta\Phi=0\]
+\textit{Established formalism}. Zero external source; classical limit separately required\par
+\subsubsection*{TFT-SLR-014 --- Molecular action}
+\[\displaystyle S=\int dt[\sum_i m_i|\dot{\mathbf r}_i|^2/2-\sum_{i<j}V(r_{ij})]\]
+\textit{Established model}. Classical pair interactions\par
+\subsubsection*{TFT-SLR-015 --- Molecular equations}
+\[\displaystyle m_i\ddot{\mathbf r}_i=-\sum_{j\ne i}\nabla_iV(r_{ij})\]
+\textit{Derived}. Pair potential\par
+\subsubsection*{TFT-SLR-016 --- Lennard-Jones potential}
+\[\displaystyle V(r)=4\epsilon[(\sigma/r)^{12}-(\sigma/r)^6]\]
+\textit{Established model}. Illustrative intermolecular potential\par
+\subsubsection*{TFT-SLR-017 --- Potential minimum}
+\[\displaystyle r_{min}=2^{1/6}\sigma;\ V(r_{min})=-\epsilon\]
+\textit{Derived}. Lennard-Jones\par
+\subsubsection*{TFT-SLR-018 --- Oscillator action}
+\[\displaystyle S[q]=(m/2)\int_0^T(\dot q^2-\omega^2q^2)dt\]
+\textit{Established}. Harmonic oscillator\par
+\subsubsection*{TFT-SLR-019 --- Fixed endpoint variation}
+\[\displaystyle q_s(t)=s\sin(\pi t/T)\]
+\textit{Example}. Endpoints zero\par
+\subsubsection*{TFT-SLR-020 --- Action along variation}
+\[\displaystyle S[q_s]=ms^2(\pi^2-\omega^2T^2)/(4T)\]
+\textit{Derived}. Oscillator example\par
+\subsubsection*{TFT-SLR-021 --- Second variation}
+\[\displaystyle d^2S/ds^2=m(\pi^2-\omega^2T^2)/(2T)\]
+\textit{Derived}. Negative for T>pi/omega\par
+\subsubsection*{TFT-SLR-022 --- Helmholtz free energy}
+\[\displaystyle F=U-TS\]
+\textit{Established}. Fixed temperature and volume\par
+\subsubsection*{TFT-SLR-023 --- Ground energy variational principle}
+\[\displaystyle E_0=\inf_{\|\psi\|=1}\langle\psi,H\psi\rangle\]
+\textit{Established}. Self-adjoint bounded below\par
+\subsubsection*{TFT-SLR-024 --- Gibbs variational principle}
+\[\displaystyle F=\inf_\rho[\operatorname{Tr}(\rho H)-TS(\rho)]\]
+\textit{Established}. Normalized density matrices\par
+\subsubsection*{TFT-SLR-025 --- von Neumann entropy}
+\[\displaystyle S(\rho)=-k_B\operatorname{Tr}(\rho\ln\rho)\]
+\textit{Established}. Density operator\par
+\subsubsection*{TFT-SLR-026 --- Entropy bound}
+\[\displaystyle S(\rho)\le k_B\ln\dim\mathcal H_{phys}\]
+\textit{Derived}. Finite dimensional space\par
+\subsubsection*{TFT-SLR-027 --- Classical Gibbs distribution}
+\[\displaystyle p_x=e^{-\beta E_x}/\sum_y e^{-\beta E_y}\]
+\textit{Established}. Canonical ensemble\par
+\subsubsection*{TFT-SLR-028 --- Inverse temperature}
+\[\displaystyle \beta=(k_BT)^{-1}\]
+\textit{Definition}. Positive temperature\par
+\subsubsection*{TFT-SLR-029 --- Source Hamiltonian}
+\[\displaystyle H[J]=H_0-\sum_I J_IO_I\]
+\textit{Definition}. Hermitian probes; real sources\par
+\subsubsection*{TFT-SLR-030 --- Partition function}
+\[\displaystyle Z[J]=\operatorname{Tr}_{phys}e^{-\beta H[J]}\]
+\textit{Definition}. Finite trace\par
+\subsubsection*{TFT-SLR-031 --- Free energy}
+\[\displaystyle F[J]=-\beta^{-1}\ln Z[J]\]
+\textit{Definition}. Canonical ensemble\par
+\subsubsection*{TFT-SLR-032 --- Convex source functional}
+\[\displaystyle W[J]=-F[J]\]
+\textit{Definition}. Thermodynamic convention\par
+\subsubsection*{TFT-SLR-033 --- Mean field}
+\[\displaystyle \Phi_I=-\partial_I F=\langle O_I\rangle_J\]
+\textit{Derived}. Linear sources\par
+\subsubsection*{TFT-SLR-034 --- Susceptibility}
+\[\displaystyle \chi_{IJ}=\partial\Phi_I/\partial J_J=-\partial_I\partial_J F\]
+\textit{Derived}. Static response\par
+\subsubsection*{TFT-SLR-035 --- Commuting susceptibility}
+\[\displaystyle \chi_{OO}=\beta(\langle O^2\rangle-\langle O\rangle^2)\]
+\textit{Derived}. [H,O]=0\par
+\subsubsection*{TFT-SLR-036 --- Convex conjugate}
+\[\displaystyle \Gamma[\Phi]=\sup_J(\langle J,\Phi\rangle-W[J])\]
+\textit{Established}. Proper convex source functional\par
+\subsubsection*{TFT-SLR-037 --- Stationary Legendre expression}
+\[\displaystyle \Gamma[\Phi]=F[J]+\sum_I J_I\Phi_I\]
+\textit{Derived}. Attained differentiable dual pair\par
+\subsubsection*{TFT-SLR-038 --- Dual gradient}
+\[\displaystyle \partial\Gamma/\partial\Phi_I=J_I\]
+\textit{Derived}. Locally invertible gradient\par
+\subsubsection*{TFT-SLR-039 --- Inverse response identity}
+\[\displaystyle \Gamma^{(2)}=\chi^{-1}\]
+\textit{Derived}. Invertible physical response; static or appropriate Euclidean functional\par
+\subsubsection*{TFT-SLR-040 --- Quadratic expansion}
+\[\displaystyle \Gamma[\Phi_0+\delta\Phi]=\Gamma_0+\tfrac12\delta\Phi^T\chi^{-1}\delta\Phi+\cdots\]
+\textit{Derived}. Stationary background\par
+\subsubsection*{TFT-SLR-041 --- Physical state space}
+\[\displaystyle \mathcal H_{phys,h}=\bigcap_v\ker G_{v,h}\]
+\textit{Definition}. Specified constraints\par
+\subsubsection*{TFT-SLR-042 --- Physical evolution}
+\[\displaystyle [H_h,P_h]=0\]
+\textit{Required condition}. P\_h projects onto physical states\par
+\subsubsection*{TFT-SLR-043 --- Restricted Hamiltonian}
+\[\displaystyle H_{phys,h}=P_hH_hP_h\]
+\textit{Definition}. Restricted to range of P\_h\par
+\subsubsection*{TFT-SLR-044 --- Physical response compression}
+\[\displaystyle \chi_{phys,h}=\left.P_h^{src}\chi_hP_h^{src}\right|_{\operatorname{ran}P_h^{src}}\]
+\textit{Conditional construction}. Source-space projector distinct from state projector; P1-CH.06 / P1-ADM\par
+\subsubsection*{TFT-SLR-045 --- Eigenvalue equation}
+\[\displaystyle H_{phys,h}|n,h\rangle=E_{n,h}|n,h\rangle\]
+\textit{Definition}. Finite self-adjoint Hamiltonian\par
+\subsubsection*{TFT-SLR-046 --- Excitation energy}
+\[\displaystyle \Delta_{n,h}=E_{n,h}-E_{0,h}>0\]
+\textit{Definition}. Unique ground state; n>0\par
+\subsubsection*{TFT-SLR-047 --- Ground complement}
+\[\displaystyle Q_h=I-|0,h\rangle\langle0,h|\]
+\textit{Definition}. Physical Hilbert space\par
+\subsubsection*{TFT-SLR-048 --- Connected probe}
+\[\displaystyle f_{I,h}=Q_hP_hO_{I,h}|0,h\rangle\]
+\textit{Definition}. Physical projected probe\par
+\subsubsection*{TFT-SLR-049 --- Transition matrix}
+\[\displaystyle V_{nI,h}=\langle n,h|f_{I,h}\rangle\]
+\textit{Definition}. Energy basis\par
+\subsubsection*{TFT-SLR-050 --- Spectral measure}
+\[\displaystyle d\mu_{IJ,h}(E)=\sum_{n>0}V_{nI,h}^*V_{nJ,h}\delta(E-\Delta_{n,h})dE\]
+\textit{Derived}. Finite spectrum\par
+\subsubsection*{TFT-SLR-051 --- Spectral positivity}
+\[\displaystyle u^\dagger d\mu_h(E)u=\sum_{n>0}|\sum_I V_{nI,h}u_I|^2\delta(E-\Delta_{n,h})dE\ge0\]
+\textit{Derived}. Positive matrix-valued measure\par
+\subsubsection*{TFT-SLR-052 --- Transition frequency}
+\[\displaystyle \omega_{nm}=(E_n-E_m)/\hbar\]
+\textit{Derived}. Energy eigenstates\par
+\subsubsection*{TFT-SLR-053 --- Real-time correlation}
+\[\displaystyle C_{AB}(t)=\sum_{n>0}\langle0|A|n\rangle\langle n|B|0\rangle e^{-i\Delta_nt/\hbar}\]
+\textit{Derived}. Connected ground-state correlation\par
+\subsubsection*{TFT-SLR-054 --- Euclidean correlation}
+\[\displaystyle C_{IJ,h}(\tau)=\langle f_{I,h}|e^{-\tau\Delta H_h/\hbar}|f_{J,h}\rangle\]
+\textit{Derived}. Positive imaginary time\par
+\subsubsection*{TFT-SLR-055 --- Symmetric Euclidean response}
+\[\displaystyle \chi_{IJ,h}(i\omega)=2\operatorname{Re}\sum_{n>0}\Delta_{n,h}V_{nI,h}^*V_{nJ,h}/(\Delta_{n,h}^2+\hbar^2\omega^2)\]
+\textit{Derived}. Even symmetric Hermitian-probe sector; not full mixed response\par
+\subsubsection*{TFT-SLR-056 --- Spectral integral}
+\[\displaystyle \chi_h(i\omega,\mathbf k)=2\int_0^\infty E\,d\mu_h^{sym}(E,\mathbf k)/(E^2+\hbar^2\omega^2)\]
+\textit{Derived}. Momentum-resolved symmetric sector\par
+\subsubsection*{TFT-SLR-057 --- Static spectral susceptibility}
+\[\displaystyle \chi_{IJ}(0)=2\operatorname{Re}\sum_{n>0}\langle0|O_I|n\rangle\langle n|O_J|0\rangle/\Delta_n\]
+\textit{Derived}. Unique ground state\par
+\subsubsection*{TFT-SLR-058 --- Spectral moments}
+\[\displaystyle M_{r,h}=\int_0^\infty E^r d\mu_h^{sym}(E)\]
+\textit{Definition}. Moments must exist\par
+\subsubsection*{TFT-SLR-059 --- Moment operator identity}
+\[\displaystyle M_r=\langle f,(\Delta H)^r f\rangle\]
+\textit{Derived}. Scalar probe; inverse on excited space\par
+\subsubsection*{TFT-SLR-060 --- Double commutator sum rule}
+\[\displaystyle M_1=\tfrac12\langle0|[O,[H,O]]|0\rangle\]
+\textit{Derived}. Hermitian probe\par
+\subsubsection*{TFT-SLR-061 --- Low frequency expansion}
+\[\displaystyle \chi=2M_{-1}-2\hbar^2\omega^2M_{-3}+2\hbar^4\omega^4M_{-5}+\cdots\]
+\textit{Derived}. Below probe-visible threshold\par
+\subsubsection*{TFT-SLR-062 --- High frequency expansion}
+\[\displaystyle \chi=2M_1/(\hbar^2\omega^2)-2M_3/(\hbar^4\omega^4)+\cdots\]
+\textit{Derived}. Finite spectrum; large frequency\par
+\subsubsection*{TFT-SLR-063 --- Expansion coefficients}
+\[\displaystyle A=2M_{-1};\ B=2\hbar^2M_{-3};\ D=2\hbar^4M_{-5}\]
+\textit{Definition}. Even frequency expansion\par
+\subsubsection*{TFT-SLR-064 --- Inverse expansion}
+\[\displaystyle \Gamma^{(2)}=A^{-1}+\omega^2A^{-1}BA^{-1}+\omega^4(A^{-1}BA^{-1}BA^{-1}-A^{-1}DA^{-1})+\cdots\]
+\textit{Derived}. Invertible A\par
+\subsubsection*{TFT-SLR-065 --- Restoring kernel}
+\[\displaystyle K=(2M_{-1})^{-1}\]
+\textit{Derived}. Invertible response\par
+\subsubsection*{TFT-SLR-066 --- Temporal coefficient}
+\[\displaystyle I=2\hbar^2KM_{-3}K\]
+\textit{Derived}. Symmetric regular sector\par
+\subsubsection*{TFT-SLR-067 --- Temporal positivity}
+\[\displaystyle I\succeq0\]
+\textit{Derived}. Positive spectral measure\par
+\subsubsection*{TFT-SLR-068 --- Inverse moment inequality}
+\[\displaystyle M_{-3}^2\le M_{-1}M_{-5}\]
+\textit{Derived}. Scalar positive measure; Cauchy-Schwarz\par
+\subsubsection*{TFT-SLR-069 --- Fourth order coefficient}
+\[\displaystyle \Gamma_{\omega^4}^{(2)}=-\hbar^4(M_{-1}M_{-5}-M_{-3}^2)/(2M_{-1}^3)\le0\]
+\textit{Derived}. Scalar; equality iff one supported energy\par
+\subsubsection*{TFT-SLR-070 --- Spatial coefficient}
+\[\displaystyle C^{ij}=\tfrac12\partial_{k_i}\partial_{k_j}\chi^{-1}\]
+\textit{Derived}. At zero frequency and momentum\par
+\subsubsection*{TFT-SLR-071 --- Spatial moment formula}
+\[\displaystyle C^{ij}=-K(\partial_i\partial_j M_{-1})K\]
+\textit{Derived}. First momentum derivatives vanish\par
+\subsubsection*{TFT-SLR-072 --- Quadratic Euclidean kernel}
+\[\displaystyle \Gamma^{(2)}=K+I\omega^2+C^{ij}k_i k_j+\cdots\]
+\textit{Conditional expansion}. Regular even sector\par
+\subsubsection*{TFT-SLR-073 --- Real frequency kernel}
+\[\displaystyle \Gamma_R^{(2)}=K-I\omega^2+C^{ij}k_i k_j\]
+\textit{Quadratic approximation}. Analytic continuation\par
+\subsubsection*{TFT-SLR-074 --- Dispersion determinant}
+\[\displaystyle \det(K+C^{ij}k_i k_j-I\omega^2)=0\]
+\textit{Derived}. Quadratic approximation\par
+\subsubsection*{TFT-SLR-075 --- Normalized dispersion operator}
+\[\displaystyle \mathcal D(\mathbf k)=I^{-1/2}(K+C^{ij}k_i k_j)I^{-1/2}\]
+\textit{Derived}. I positive definite\par
+\subsubsection*{TFT-SLR-076 --- Mode spectrum}
+\[\displaystyle \omega_s^2(\mathbf k)=\lambda_s(\mathcal D(\mathbf k))\]
+\textit{Derived}. Quadratic modes; not exact full poles\par
+\subsubsection*{TFT-SLR-077 --- Rest-frequency operator}
+\[\displaystyle \mathsf M^2=I^{-1/2}KI^{-1/2}\]
+\textit{Derived}. Quadratic approximation\par
+\subsubsection*{TFT-SLR-078 --- Moment rest-frequency operator}
+\[\displaystyle \mathsf M^2=(2\hbar^2KM_{-3}K)^{-1/2}K(2\hbar^2KM_{-3}K)^{-1/2}\]
+\textit{Derived}. Positive definite temporal kernel\par
+\subsubsection*{TFT-SLR-079 --- Velocity tensor}
+\[\displaystyle \mathsf V^{ij}=I^{-1/2}C^{ij}I^{-1/2}\]
+\textit{Derived}. Quadratic approximation\par
+\subsubsection*{TFT-SLR-080 --- Candidate mass}
+\[\displaystyle m_s=\hbar\sqrt{\lambda_s(\mathsf M^2)}/c_*^2\]
+\textit{Conditional identification}. Relativistic normalization\par
+\subsubsection*{TFT-SLR-081 --- Universal causal convergence}
+\[\displaystyle I_{s,h}^{-1/2}C_{s,h}^{ij}I_{s,h}^{-1/2}\to c_*^2g^{ij}\mathbf1_s\]
+\textit{Open target}. LSR.099\par
+\subsubsection*{TFT-SLR-082 --- Relativistic dispersion}
+\[\displaystyle E_s^2=m_s^2c_*^4+c_*^2|\mathbf p|_g^2\]
+\textit{Established target}. p=hbar k\par
+\subsubsection*{TFT-SLR-083 --- Isolated pole}
+\[\displaystyle \chi_h^R(i\omega,\mathbf k)=Z_h(\mathbf k)/(\omega^2+\Omega_h^2(\mathbf k))+\chi_h^{reg}\]
+\textit{Conditional representation}. Stable isolated mode\par
+\subsubsection*{TFT-SLR-084 --- Pole frequency and residue}
+\[\displaystyle \Omega_h=\Delta_h/\hbar;\ Z_h=2\Delta_hw_h/\hbar^2\]
+\textit{Derived}. Single excitation\par
+\subsubsection*{TFT-SLR-085 --- Probe renormalization}
+\[\displaystyle O_h^R=r_hO_h;\ w_h^R=r_h^2w_h\]
+\textit{Definition}. Real scalar normalization\par
+\subsubsection*{TFT-SLR-086 --- Renormalized residue}
+\[\displaystyle Z_h^R=2r_h^2\Delta_hw_h/\hbar^2\]
+\textit{Derived}. Isolated pole\par
+\subsubsection*{TFT-SLR-087 --- Pole survival}
+\[\displaystyle 0<\lim_{h\to0}r_h^2\Delta_hw_h<\infty\]
+\textit{Open target}. BRIDGE-013 / 014; fixed physical normalization\par
+\subsubsection*{TFT-SLR-088 --- Power-law scaling}
+\[\displaystyle \Delta_h\sim Ah^d;\ w_h\sim Bh^b;\ r_h\sim Rh^{-z}\]
+\textit{Assumption}. Positive finite prefactors\par
+\subsubsection*{TFT-SLR-089 --- Residue asymptotics}
+\[\displaystyle Z_h^R\sim 2ABR^2h^{d+b-2z}/\hbar^2\]
+\textit{Derived}. Pure power laws\par
+\subsubsection*{TFT-SLR-090 --- Residue exponent balance}
+\[\displaystyle 2z=d+b\]
+\textit{Derived}. Necessary and sufficient under stated asymptotics\par
+\subsubsection*{TFT-SLR-091 --- Infrared density}
+\[\displaystyle d\mu(E)\sim AE^\alpha dE\]
+\textit{Assumption}. A positive\par
+\subsubsection*{TFT-SLR-092 --- Inverse moment threshold}
+\[\displaystyle M_{-(2n+1)}^{IR}<\infty\iff\alpha>2n\]
+\textit{Derived}. Pure infrared power law; UV separate\par
+\subsubsection*{TFT-SLR-093 --- Frequency difference}
+\[\displaystyle \chi(0)-\chi(i\omega)=2\hbar^2\omega^2\int d\mu(E)/[E(E^2+\hbar^2\omega^2)]\]
+\textit{Derived}. Finite static response\par
+\subsubsection*{TFT-SLR-094 --- Mellin integral}
+\[\displaystyle \int_0^\infty x^{\alpha-1}/(1+x^2)dx=\pi/[2\sin(\pi\alpha/2)]\]
+\textit{Established}. 0<alpha<2\par
+\subsubsection*{TFT-SLR-095 --- Nonanalytic susceptibility}
+\[\displaystyle \chi(0)-\chi(i\omega)\sim\pi A(\hbar|\omega|)^\alpha/\sin(\pi\alpha/2)\]
+\textit{Derived}. 0<alpha<2; UV control\par
+\subsubsection*{TFT-SLR-096 --- Nonanalytic inverse kernel}
+\[\displaystyle \Gamma^{(2)}(i\omega)-\Gamma^{(2)}(0)\sim\pi A(\hbar|\omega|)^\alpha/[\chi(0)^2\sin(\pi\alpha/2)]\]
+\textit{Derived}. Scalar; finite positive static response\par
+\subsubsection*{TFT-SLR-097 --- Uniform response bounds}
+\[\displaystyle 0<c_-I\preceq\chi_h^R\preceq c_+I\]
+\textit{Assumption}. Regular physical sector\par
+\subsubsection*{TFT-SLR-098 --- Inverse bounds}
+\[\displaystyle c_+^{-1}I\preceq\Gamma_h^{(2)}\preceq c_-^{-1}I\]
+\textit{Derived}. Uniform positive bounds\par
+\subsubsection*{TFT-SLR-099 --- Inverse difference identity}
+\[\displaystyle A_h^{-1}-A^{-1}=A_h^{-1}(A-A_h)A^{-1}\]
+\textit{Established}. Invertible operators\par
+\subsubsection*{TFT-SLR-100 --- Inverse convergence estimate}
+\[\displaystyle \|A_h^{-1}-A^{-1}\|\le m^{-2}\|A_h-A\|\]
+\textit{Derived}. Common Hilbert space; A\_h,A >= mI\par
+\subsubsection*{TFT-SLR-101 --- Massless response}
+\[\displaystyle \chi(i\omega,\mathbf k)\sim Z/(\omega^2+c^2|\mathbf k|^2)\]
+\textit{Target form}. Physical pole; positive residue\par
+\subsubsection*{TFT-SLR-102 --- Massless inverse kernel}
+\[\displaystyle \Gamma^{(2)}\sim Z^{-1}(\omega^2+c^2|\mathbf k|^2)\]
+\textit{Derived}. Leading isolated massless response\par
+\subsubsection*{TFT-SLR-103 --- Mosco weak lower bound}
+\[\displaystyle J_h\rightharpoonup J\Rightarrow W[J]\le\liminf_hW_h[J_h]\]
+\textit{Established criterion}. Common Hilbert space\par
+\subsubsection*{TFT-SLR-104 --- Mosco recovery sequence}
+\[\displaystyle \forall J\ \exists J_h\to J:\limsup_hW_h[J_h]\le W[J]\]
+\textit{Established criterion}. Strong recovery\par
+\subsubsection*{TFT-SLR-105 --- Mosco conjugacy}
+\[\displaystyle W_h\xrightarrow{M}W\iff W_h^*\xrightarrow{M}W^*\]
+\textit{Established theorem}. Proper lower semicontinuous convex functionals on Hilbert space\par
+\subsubsection*{TFT-SLR-106 --- Legendre continuum commutation}
+\[\displaystyle \lim_h\mathfrak L[W_h^R]=\mathfrak L[\lim_h W_h^R]\]
+\textit{Open target}. GCI-4; appropriate variational topology\par
+\subsubsection*{TFT-SLR-107 --- Inverse differentiation}
+\[\displaystyle dK=-K(d\chi)K\]
+\textit{Derived}. Invertible susceptibility\par
+\subsubsection*{TFT-SLR-108 --- Dual derivative}
+\[\displaystyle \partial_{\Phi_I}=K_{aI}\partial_{J_a}\]
+\textit{Derived}. Locally invertible gradient\par
+\subsubsection*{TFT-SLR-109 --- Cubic vertex}
+\[\displaystyle \Gamma^{(3)}_{IJK}=-K_{Ia}K_{Jb}K_{Kc}W^{(3)}_{abc}\]
+\textit{Derived}. Smooth bosonic duality\par
+\subsubsection*{TFT-SLR-110 --- Scalar cubic vertex}
+\[\displaystyle \Gamma'''=-W'''/(W'')^3\]
+\textit{Derived}. Scalar channel\par
+\subsubsection*{TFT-SLR-111 --- Scalar quartic vertex}
+\[\displaystyle \Gamma''''=3(W''')^2/(W'')^5-W''''/(W'')^4\]
+\textit{Derived}. Scalar channel\par
+\subsubsection*{TFT-SLR-112 --- Kallen-Lehmann measure}
+\[\displaystyle \rho_s(d\mu^2)=\sum_a Z_{s,a}\delta_{m_{s,a}^2}(d\mu^2)+\rho_s^{cont}(d\mu^2)\]
+\textit{Established representation}. Positive-metric channels; stable poles and continuum\par
+\subsubsection*{TFT-SLR-113 --- Relativistic spectral propagator}
+\[\displaystyle G_s(p_E)=\int_0^\infty\rho_s(d\mu^2)/(p_E^2+\mu^2)\]
+\textit{Established representation}. Scalar channel; natural units; possible subtractions/contact terms\par
+\subsubsection*{TFT-SLR-114 --- Quadratic matching}
+\[\displaystyle \lim_{h\to0}[\chi_{micro,h}^R(p)]^{-1}\overset{?}{=}\Gamma_{SM+GR}^{(2)}(p)\]
+\textit{Open target}. GCI-4/5; physical sector\par
+\subsubsection*{TFT-SLR-115 --- Higher vertex matching}
+\[\displaystyle \Gamma_h^{(n),R}\to\Gamma_{SM+GR}^{(n)},\ n\ge3\]
+\textit{Open target}. GCI-5; nonlinear interactions\par
+\subsubsection*{TFT-SLR-116 --- Full effective action matching}
+\[\displaystyle \lim_{h\to0}\Gamma_{micro,h}^R[\Phi]\overset{?}{=}\Gamma_{SM+GR}^{EFT}[\Phi]\]
+\textit{Open target}. Specified physical energy regime; not UV completion\par
+\subsubsection*{TFT-SLR-117 --- Oscillator source Hamiltonian}
+\[\displaystyle H[J]=p^2/(2m)+m\omega_0^2x^2/2-Jx\]
+\textit{Example}. Harmonic oscillator\par
+\subsubsection*{TFT-SLR-118 --- Oscillator free energy}
+\[\displaystyle F[J]=F[0]-J^2/(2m\omega_0^2)\]
+\textit{Derived example}. Exact shifted oscillator\par
+\subsubsection*{TFT-SLR-119 --- Oscillator duality}
+\[\displaystyle \chi=1/(m\omega_0^2);\ \Gamma[\Phi]=F[0]+m\omega_0^2\Phi^2/2\]
+\textit{Derived example}. Exact\par
+\subsubsection*{TFT-SLR-120 --- Single spectral model}
+\[\displaystyle d\mu_A=\delta(E-1)dE;\ \chi_A=2/(1+\omega^2);\ \Gamma_A=(1+\omega^2)/2\]
+\textit{Example}. hbar=1\par
+\subsubsection*{TFT-SLR-121 --- Two spectral model}
+\[\displaystyle d\mu_B=[\delta(E-1)+\delta(E-2)]dE/2;\ \chi_B=1/(1+\omega^2)+2/(4+\omega^2)\]
+\textit{Example}. hbar=1\par
+\subsubsection*{TFT-SLR-122 --- Two spectral inverse}
+\[\displaystyle \Gamma_B=(1+\omega^2)(4+\omega^2)/(6+3\omega^2)\]
+\textit{Derived example}. Exact rational function\par
+\subsubsection*{TFT-SLR-123 --- Two spectral Taylor series}
+\[\displaystyle \Gamma_B=2/3+\omega^2/2-\omega^4/12+O(\omega^6)\]
+\textit{Derived example}. Verified algebra\par
+\subsubsection*{TFT-SLR-124 --- Two Hamiltonian obstruction}
+\[\displaystyle H_1=\Delta\sigma_z/2;\ H_2=\Delta\sigma_x/2;\ O=\sigma_z\]
+\textit{Example}. Same spectrum, different probe orientation\par
+\subsubsection*{TFT-SLR-125 --- Two Hamiltonian responses}
+\[\displaystyle \chi_1=0;\ \chi_2=2/\Delta\]
+\textit{Derived example}. Delta positive; fixed probe\par
+\subsubsection*{TFT-SLR-126 --- Constrained quantum action}
+\[\displaystyle S_h=\int dt\,[i\hbar(\langle\Psi|\dot\Psi\rangle-\langle\dot\Psi|\Psi\rangle)/2-\langle H_h\rangle+\sum_I J_I\langle O_I\rangle]\]
+\textit{Conditional}. Variations restricted to physical subspace; expectation of gauge generator alone insufficient\par
+\subsubsection*{TFT-SLR-127 --- Moment pencil}
+\[\displaystyle M_{-1}u=\hbar^2\Omega^2M_{-3}u\]
+\textit{Derived}. Quadratic kernel approximation, not exact poles\par
+\subsubsection*{TFT-SLR-128 --- Rest energy pencil}
+\[\displaystyle \hbar^2\Omega^2\in\operatorname{spec}(M_{-3}^{-1/2}M_{-1}M_{-3}^{-1/2})\]
+\textit{Derived}. Positive definite moments\par
+\subsubsection*{TFT-SLR-129 --- Causal moment matching}
+\[\displaystyle -\partial_i\partial_j M_{-1}=2\hbar^2c_*^2g^{ij}M_{-3}\]
+\textit{Conditional target}. Regular expansion with vanishing first momentum derivatives\par
+\subsubsection*{TFT-SLR-130 --- Twisted spin ring}
+\[\displaystyle H_N=J_N[\sum_{j=1}^{N-1}\mathbf S_j\cdot\mathbf S_{j+1}+\mathbf S_N\cdot R_\pi\mathbf S_1]\]
+\textit{Model}. Spin two, even N\par
+\subsubsection*{TFT-SLR-131 --- Twist}
+\[\displaystyle R_\pi=\operatorname{diag}(-1,-1,1)\]
+\textit{Model}. \par
+\subsubsection*{TFT-SLR-132 --- Transverse Laplacian}
+\[\displaystyle \lambda_N=4\sin^2(\pi/(2N))\sim\pi^2/N^2\]
+\textit{Derived}. Antiperiodic path around ring\par
+\subsubsection*{TFT-SLR-133 --- Transverse source}
+\[\displaystyle O_N=\sum_j f_jS_j^x,\quad\sum_j f_j^2=1\]
+\textit{Definition}. Antiperiodic lowest mode\par
+\subsubsection*{TFT-SLR-134 --- First moment upper bound}
+\[\displaystyle \delta_Ng_N\le M_{1,N}\le J_Ns^2\lambda_N\]
+\textit{Derived}. Probe-visible threshold delta; g=M0\par
+\subsubsection*{TFT-SLR-135 --- Local current}
+\[\displaystyle i[H_N,O_N]=J_N\sum_j d_jB_j\]
+\textit{Derived}. Transported bond current\par
+\subsubsection*{TFT-SLR-136 --- Gradient norm}
+\[\displaystyle \sum_j d_j^2=\lambda_N\]
+\textit{Derived}. Normalized lowest mode\par
+\subsubsection*{TFT-SLR-137 --- Third moment commutator}
+\[\displaystyle M_3=\tfrac12\langle[A,[H,A]]\rangle,\quad A=i[H,O]\]
+\textit{Derived}. Hermitian source, ground state\par
+\subsubsection*{TFT-SLR-138 --- Third moment bound}
+\[\displaystyle M_{3,N}\le96s^5(s+1)J_N^3\lambda_N\]
+\textit{Derived}. Locality counting on ring\par
+\subsubsection*{TFT-SLR-139 --- First moment bond identity}
+\[\displaystyle M_1=-\tfrac J2\sum_j d_j^2\langle S_j^y\widetilde S_{j+1}^y+S_j^z\widetilde S_{j+1}^z\rangle\]
+\textit{Derived}. Twisted transport\par
+\subsubsection*{TFT-SLR-140 --- Symmetry bond energy}
+\[\displaystyle e=2Y+Z,\quad Y+Z\le(e+s^2)/2\]
+\textit{Derived}. Symmetry-adapted ground state\par
+\subsubsection*{TFT-SLR-141 --- Dimer trial}
+\[\displaystyle \phi(t)=(|s,-s\rangle-t|s-1,-s+1\rangle)/\sqrt{1+t^2}\]
+\textit{Variational}. \par
+\subsubsection*{TFT-SLR-142 --- Internal dimer energy}
+\[\displaystyle e_{\rm in}=-s^2+[(2s-1)t^2-2st]/(1+t^2)\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-143 --- External dimer energy}
+\[\displaystyle e_{\rm out}=-(s-t^2/(1+t^2))^2\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-144 --- Spin two trial bound}
+\[\displaystyle e_0\le-1233/289=-4-77/289\]
+\textit{Derived}. t=1/4; even N>=4\par
+\subsubsection*{TFT-SLR-145 --- Spin two moment sandwich}
+\[\displaystyle 77J\lambda/1156\le M_1\le4J\lambda,\quad M_3\le9216J^3\lambda\]
+\textit{Derived}. Symmetry-adapted ground; bounded J for uniform physical control\par
+\subsubsection*{TFT-SLR-146 --- Normalized first moment floor}
+\[\displaystyle a=77/4624\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-147 --- Physical moment ratio}
+\[\displaystyle \mathcal R_h=M_{3,h}/(J(h)^2M_{1,h})\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-148 --- Refinement moment condition}
+\[\displaystyle \mathcal R_h=O(h^2)\]
+\textit{Conditional}. Required for bounded physical second moment if J proportional to 1/h\par
+\subsubsection*{TFT-SLR-149 --- Dimensionless moments}
+\[\displaystyle M_{r,N}=J_N^r\sum_n\varepsilon_n^rw_n\]
+\textit{Derived}. E=J epsilon\par
+\subsubsection*{TFT-SLR-150 --- Energy weighted probability}
+\[\displaystyle dP_N=E\,d\mu_N/M_{1,N}\]
+\textit{Definition}. M1 positive\par
+\subsubsection*{TFT-SLR-151 --- Physical mean square}
+\[\displaystyle M_3/M_1=J_N^2\int\varepsilon^2dP_N\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-152 --- Visible gap obstruction}
+\[\displaystyle M_3/M_1\ge J_N^2\delta_N^2\]
+\textit{Derived}. Dimensionless visible gap\par
+\subsubsection*{TFT-SLR-153 --- Hard spectral fraction}
+\[\displaystyle P_N(\varepsilon\ge\eta)\le B/(J_N^2\eta^2)\]
+\textit{Derived}. If physical second moment <= B\par
+\subsubsection*{TFT-SLR-154 --- Two-sector scaling}
+\[\displaystyle q_h\sim Qh^\gamma,\quad\gamma\ge2\]
+\textit{Conditional}. Bounded second moment for soft O(h), hard O(1), J proportional to 1/h\par
+\subsubsection*{TFT-SLR-155 --- Moment Jensen bound}
+\[\displaystyle M_3/M_1\ge(M_1/M_0)^2\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-156 --- Necessary source weight}
+\[\displaystyle M_0=\Omega(N^{-1})\]
+\textit{Conditional}. J proportional to N; bounded physical second moment\par
+\subsubsection*{TFT-SLR-157 --- UV counterexample}
+\[\displaystyle \nu_h=a\delta_{E_*}+(1-a)\delta_{1/h}\]
+\textit{Example}. Surviving response despite divergent second moment\par
+\subsubsection*{TFT-SLR-158 --- Survival equivalence}
+\[\displaystyle \liminf_h\chi_h^R(i\omega)>0\iff\exists R<\infty:\liminf_h\nu_h([0,R])>0\]
+\textit{Derived}. Fixed nonzero frequency; uniformly bounded positive measures\par
+\subsubsection*{TFT-SLR-159 --- Microscopic survival target}
+\[\displaystyle \liminf_N\sum_{0<\varepsilon_n\le R/J_N}\varepsilon_n w_n/(s^2\lambda_N)>0\]
+\textit{Open target}. \par
+\subsubsection*{TFT-SLR-160 --- Energy weighted vector}
+\[\displaystyle u_h=(H_h-E_0)^{1/2}f_h,\quad\|u_h\|^2=M_1\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-161 --- Low energy fraction}
+\[\displaystyle p_h(R)=\|\Pi_h(R)u_h\|^2/M_1\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-162 --- Variational witness}
+\[\displaystyle p_h(R)\ge(q-\sqrt{E_*/R})_+^2\]
+\textit{Derived}. Normalized witness orthogonal to full ground space; energy <= E*, overlap >= q\par
+\subsubsection*{TFT-SLR-163 --- Witness radius}
+\[\displaystyle R=4E_*/q^2\implies p_h(R)\ge q^2/4\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-164 --- Natural witness energy}
+\[\displaystyle \langle v|K|v\rangle=M_1/M_0,\quad v=f/\sqrt{M_0}\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-165 --- Natural witness overlap}
+\[\displaystyle q^2=M_{1/2}^2/(M_0M_1)\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-166 --- Filtered response}
+\[\displaystyle \mathcal T_h(\Lambda)=\langle f|K(K^2+\Lambda^2)^{-1}|f\rangle/M_1\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-167 --- Resolvent variational principle}
+\[\displaystyle \mathcal T_h=\sup_x[2\Re\langle u,x\rangle-\langle x,(K^2+\Lambda^2)x\rangle]/M_1\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-168 --- Krylov coefficients}
+\[\displaystyle b_i=M_{2i+1},\quad G_{ij}=M_{2i+2j+3}+\Lambda^2M_{2i+2j+1}\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-169 --- Krylov lower bound}
+\[\displaystyle \mathcal T_h^{(m)}=b^TG^+b/M_1\le\mathcal T_h\]
+\textit{Derived}. Pseudoinverse for singular Gram matrix\par
+\subsubsection*{TFT-SLR-170 --- First Krylov bound}
+\[\displaystyle \mathcal T_h^{(1)}=M_1/(M_3+\Lambda^2M_1)\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-171 --- Filtered vector}
+\[\displaystyle u_{\Lambda}=\Lambda^2(K^2+\Lambda^2)^{-1}u\]
+\textit{Derived}. Cannot create spectral weight\par
+\subsubsection*{TFT-SLR-172 --- Dimensionless static response}
+\[\displaystyle \widehat\chi_N=2m_{-1,N}\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-173 --- Static upper bound}
+\[\displaystyle \chi_N^R(i\omega)\le B_*\widehat\chi_N/(J_N^2s^2\lambda_N)\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-174 --- Necessary inverse moment}
+\[\displaystyle \liminf_N m_{-1,N}>0\]
+\textit{Conditional}. For survival with J proportional to N\par
+\subsubsection*{TFT-SLR-175 --- Characteristic energy}
+\[\displaystyle \sqrt{m_1/m_{-1}}=O(N^{-1})\]
+\textit{Necessary condition}. Not sufficient for survival\par
+\subsubsection*{TFT-SLR-176 --- Normalized current}
+\[\displaystyle \mathcal J_N=\lambda_N^{-1/2}\sum_j d_jB_j\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-177 --- Current Ward identity}
+\[\displaystyle \varepsilon_n^2w_n=\lambda_N\lvert\langle n\vert\mathcal J_N\vert0\rangle\rvert^2\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-178 --- Current measure relation}
+\[\displaystyle d\mu=\lambda_N\varepsilon^{-2}d\sigma\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-179 --- Current moment relation}
+\[\displaystyle m_r=\lambda_N\int\varepsilon^{r-2}d\sigma\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-180 --- Current response}
+\[\displaystyle \chi^R=2B_*/s^2\int d\sigma/[\varepsilon(J_N^2\varepsilon^2+\hbar^2\omega^2)]\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-181 --- Current survival criterion}
+\[\displaystyle \liminf_N\int_0^{R/J_N}d\sigma/\varepsilon>0\]
+\textit{Open target}. \par
+\subsubsection*{TFT-SLR-182 --- IR suppression}
+\[\displaystyle \sigma((0,x])\le Cx^{1+\eta}\implies\int_0^x d\sigma/\varepsilon\le C(1+1/\eta)x^\eta\]
+\textit{Derived}. eta positive\par
+\subsubsection*{TFT-SLR-183 --- Soft mode scaling}
+\[\displaystyle \varepsilon_n\sim\kappa/N,\quad \lvert\langle n\vert\mathcal J_N\vert0\rangle\rvert^2\sim A/N\]
+\textit{Conditional}. Finite nonzero normalized pole residue\par
+\subsubsection*{TFT-SLR-184 --- Soft source weight}
+\[\displaystyle w_n\sim\pi^2 A/(\kappa^2N)\]
+\textit{Derived}. Under soft mode scaling\par
+\subsubsection*{TFT-SLR-185 --- Soft pole residue}
+\[\displaystyle \mathcal Z_*=2B_*A/(s^2\kappa)\]
+\textit{Conditional}. \par
+\subsubsection*{TFT-SLR-186 --- Single pole action}
+\[\displaystyle \Gamma_E=(2\mathcal Z_*)^{-1}\int d\tau[\hbar^2(\partial_\tau\Phi)^2+E_*^2\Phi^2]\]
+\textit{Conditional}. If pole exhausts response\par
+\subsubsection*{TFT-SLR-187 --- Refinement dispersion}
+\[\displaystyle \varepsilon(q)^2=d_h^2+v_h^2q^2+O(q^4)\]
+\textit{Ansatz}. Branch identification required\par
+\subsubsection*{TFT-SLR-188 --- Single scale ratio}
+\[\displaystyle E_{\rm rest}/(\hbar c_{\rm phys})=d_h/(hv_h)\]
+\textit{Derived}. Erest=Jd; c=Jhv/hbar\par
+\subsubsection*{TFT-SLR-189 --- Compton matching}
+\[\displaystyle \lim_{h\to0}d_h/(hv_h)=mc_*/\hbar\]
+\textit{Open target}. \par
+\subsubsection*{TFT-SLR-190 --- Dispersion length}
+\[\displaystyle \xi_h=v_h/d_h\]
+\textit{Definition}. Not automatically correlation length\par
+\subsubsection*{TFT-SLR-191 --- Critical scaling trajectory}
+\[\displaystyle \lvert g(h)-g_c\rvert\sim(C_\xi h/\bar\lambda_C)^{1/\nu}\]
+\textit{Conditional}. Requires independently established critical point and exponent\par
+\subsubsection*{TFT-SLR-192 --- Original Hamiltonian}
+\[\displaystyle H=H_U+H_E+tT\]
+\textit{Canonical}. No independent magnetic or curvature term\par
+\subsubsection*{TFT-SLR-193 --- Centered Hubbard}
+\[\displaystyle H_U=\frac U2\sum_{xf}(n_{xf\uparrow}+n_{xf\downarrow}-1)^2\]
+\textit{Canonical}. \par
+\subsubsection*{TFT-SLR-194 --- Electric energy}
+\[\displaystyle H_E|\lambda\rangle=\kappa|\operatorname{supp}\lambda|\,|\lambda\rangle\]
+\textit{Canonical}. \par
+\subsubsection*{TFT-SLR-195 --- Gauge dressed transporter}
+\[\displaystyle W_{xy}(h)=L(h_{xy})P(p_{xy})\otimes S_{xy}\]
+\textit{Canonical}. \par
+\subsubsection*{TFT-SLR-196 --- Physical projector}
+\[\displaystyle \Pi=4^{-N}\sum_g U_g\]
+\textit{Canonical}. \par
+\subsubsection*{TFT-SLR-197 --- Gauss constraint}
+\[\displaystyle \delta^T\lambda+\mu=0\]
+\textit{Canonical}. \par
+\subsubsection*{TFT-SLR-198 --- Hopping}
+\[\displaystyle T=\sum_{xy}(c_y^\dagger W_{xy}c_x+\mathrm{h.c.})\]
+\textit{Canonical}. \par
+\subsubsection*{TFT-SLR-199 --- Exchange scale}
+\[\displaystyle J=t^2/U,\quad\rho=\kappa/J\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-200 --- Reduced matter electric operator}
+\[\displaystyle H_{\rm ME}=J(X+\rho E)\]
+\textit{Leading order}. Compatible tree gauge; uniform electronic reduction open\par
+\subsubsection*{TFT-SLR-201 --- Exchange operator}
+\[\displaystyle X=4\sum_{xy,f}(\mathbf S_{xf}\cdot\mathbf S_{yf}-1/4)\]
+\textit{Derived reduction}. Identity spin transporter\par
+\subsubsection*{TFT-SLR-202 --- Cut electric projector}
+\[\displaystyle E_e=I-\frac14\sum_{g\in V_4}U_{>e}(g)\]
+\textit{Derived}. Open tree gauge\par
+\subsubsection*{TFT-SLR-203 --- Virtual exchange}
+\[\displaystyle H_{\rm eff}^{(2)}=-t^2\sum_e PT_e(Q_0/U+Q_1/(U+\kappa))T_eP\]
+\textit{Canonical}. Atomic neutral band, distinct from retained-electric reduction\par
+\subsubsection*{TFT-SLR-204 --- Exchange coefficient}
+\[\displaystyle J_{\rm ex}=\frac{t^2}{4}(1/U+3/(U+\kappa))\]
+\textit{Canonical}. Atomic neutral band\par
+\subsubsection*{TFT-SLR-205 --- Pair dispersion}
+\[\displaystyle E_{\rm pair}(K)-E_{\rm pair}(0)=D(\rho)K^2+O(K^4)\]
+\textit{Conditional}. Isolated pair path benchmark\par
+\subsubsection*{TFT-SLR-206 --- Path kinetic operator}
+\[\displaystyle K_N=-2L_N\]
+\textit{Model reduction}. \par
+\subsubsection*{TFT-SLR-207 --- Two character Hamiltonian}
+\[\displaystyle H_N^{(2)}=K_N^{(1)}+K_N^{(2)}+\rho|x_1-x_2|\]
+\textit{Derived reduction}. Distinguishable orbit carrier\par
+\subsubsection*{TFT-SLR-208 --- Four character Gauss law}
+\[\displaystyle \lambda_j=c(\sum_{a=1}^4\mathbf1_{x_a\le j}\bmod2)\]
+\textit{Derived}. Same nontrivial character; open path\par
+\subsubsection*{TFT-SLR-209 --- Four character potential}
+\[\displaystyle V_4=x_{(2)}-x_{(1)}+x_{(4)}-x_{(3)}\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-210 --- Minimum matching}
+\[\displaystyle V_{2m}=\min_{\mathcal P}\sum_{(a,b)\in\mathcal P}|x_a-x_b|\]
+\textit{Derived}. Adjacent ordered matching on line\par
+\subsubsection*{TFT-SLR-211 --- Four character Hamiltonian}
+\[\displaystyle H_N^{(4)}=\sum_{a=1}^4K_N^{(a)}+\rho V_4\]
+\textit{Derived reduction}. \par
+\subsubsection*{TFT-SLR-212 --- Interaction diagnostic}
+\[\displaystyle \Delta_{\rm int}=E^{(4)}-2E^{(2)}+E^{(0)}\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-213 --- Independent pair inequality}
+\[\displaystyle H_N^{(4)}\preceq H_{12}^{(2)}+H_{34}^{(2)}\]
+\textit{Proven}. Distinguishable orbit carrier\par
+\subsubsection*{TFT-SLR-214 --- Recombination advantage}
+\[\displaystyle W=|x_1-x_2|+|x_3-x_4|-V_4\ge0\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-215 --- Variational attraction}
+\[\displaystyle \langle\Omega_2\otimes\Omega_2,H^{(4)}\Omega_2\otimes\Omega_2\rangle=2E^{(2)}-\rho\langle W\rangle\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-216 --- Strict attraction}
+\[\displaystyle E_N^{(4)}<2E_N^{(2)}\]
+\textit{Proven}. N>=2, rho>0; irreducible staggered kinetic operator\par
+\subsubsection*{TFT-SLR-217 --- Multiple composite subadditivity}
+\[\displaystyle E_N^{(2m+2n)}\le E_N^{(2m)}+E_N^{(2n)}\]
+\textit{Proven}. Available distinguishable orbits\par
+\subsubsection*{TFT-SLR-218 --- Infinite volume binding}
+\[\displaystyle \liminf_N(2E_N^{(2)}-E_N^{(4)})>0\]
+\textit{Open target}. Finite strict attraction insufficient\par
+\subsubsection*{TFT-SLR-219 --- Character lowering operator}
+\[\displaystyle b_c^\dagger=\frac12\sum_f\chi_c(f)S_f^-\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-220 --- Character commutator}
+\[\displaystyle [b_c,b_d^\dagger]=\frac12\sum_f\chi_c(f)\chi_d(f)S_f^z\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-221 --- Orbit saturation}
+\[\displaystyle (b_c^\dagger)^5=0\]
+\textit{Proven}. Four spin-half flags\par
+\subsubsection*{TFT-SLR-222 --- Flag exclusion}
+\[\displaystyle (S_f^-)^2=0\]
+\textit{Proven}. \par
+\subsubsection*{TFT-SLR-223 --- Exchange occupation expansion}
+\[\displaystyle X_{xy,f}=-2(n_{xf}+n_{yf})+2(b_{xf}^\dagger b_{yf}+b_{yf}^\dagger b_{xf})+4n_{xf}n_{yf}\]
+\textit{Derived}. Spin half\par
+\subsubsection*{TFT-SLR-224 --- Exclusion interaction}
+\[\displaystyle V_{\rm excl}=4Jn_{xf}n_{yf}\succeq0\]
+\textit{Derived}. Does not alone prove sector repulsion\par
+\subsubsection*{TFT-SLR-225 --- Shared orbit interaction}
+\[\displaystyle B_N=\mathcal E_{4,N}-2\mathcal E_{2,N}+\mathcal E_{0,N}\]
+\textit{Definition}. Sign opposite to binding convention\par
+\subsubsection*{TFT-SLR-226 --- Cut probability}
+\[\displaystyle p_e=\sum_{x\le e}|u_N(x)|^2,\quad q_e=p_e(1-p_e)\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-227 --- Two excitation slope}
+\[\displaystyle \mathcal E_{2,N}'(0^+)=\tfrac12\sum_e q_e\]
+\textit{Reported derivation}. Degenerate perturbation calculation requires replay\par
+\subsubsection*{TFT-SLR-228 --- Four excitation slope}
+\[\displaystyle \mathcal E_{4,N}'(0^+)=3\sum_e q_e(1-q_e)\]
+\textit{Reported derivation}. Degenerate perturbation calculation requires replay\par
+\subsubsection*{TFT-SLR-229 --- Repulsion slope}
+\[\displaystyle B_N'(0^+)=\sum_e q_e(2-3q_e)>0\]
+\textit{Conditional}. Depends on preceding perturbative slopes\par
+\subsubsection*{TFT-SLR-230 --- Hydrodynamic action}
+\[\displaystyle S=\int dt dx[-\hbar n\dot\theta-e(n)-\mathcal D(\partial_x\theta)^2/2]\]
+\textit{Conditional EFT}. Assumes homogeneous fluid and phase variable\par
+\subsubsection*{TFT-SLR-231 --- Quadratic density action}
+\[\displaystyle S^{(2)}=\int dt dx[-\hbar\delta n\dot\theta-e''(n_0)(\delta n)^2/2-\mathcal D(\partial_x\theta)^2/2]\]
+\textit{Derived conditional}. \par
+\subsubsection*{TFT-SLR-232 --- Density elimination}
+\[\displaystyle \delta n=-\hbar\dot\theta/e''(n_0)\]
+\textit{Derived conditional}. \par
+\subsubsection*{TFT-SLR-233 --- Phase action}
+\[\displaystyle S_\theta^{(2)}=\frac12\int dt dx[\hbar^2\dot\theta^2/e''(n_0)-\mathcal D(\partial_x\theta)^2]\]
+\textit{Derived conditional}. \par
+\subsubsection*{TFT-SLR-234 --- Sound velocity}
+\[\displaystyle c_s^2=\mathcal D e''(n_0)/\hbar^2\]
+\textit{Derived conditional}. \par
+\subsubsection*{TFT-SLR-235 --- Fluid stability}
+\[\displaystyle \mathcal D>0,\quad e''(n_0)>0\]
+\textit{Open microscopic target}. \par
+\subsubsection*{TFT-SLR-236 --- Linear dispersion target}
+\[\displaystyle 0<\lim_{k\to0}\Delta(k)/|k|<\infty\]
+\textit{Open target}. z=1\par
+\subsubsection*{TFT-SLR-237 --- Gauge invariant density}
+\[\displaystyle Q_x=\sum_{f=1}^4S_{xf}^z,\quad[Q_x,U_g]=0\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-238 --- Fourier density}
+\[\displaystyle Q_N(k)=sN^{-1/2}\sum_x e^{ikx}Q_x\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-239 --- Momentum factor}
+\[\displaystyle \lambda(k)=4\sin^2(k/2)\]
+\textit{Definition}. \par
+\subsubsection*{TFT-SLR-240 --- Electric density commutation}
+\[\displaystyle [E_N,Q_N(k)]=0\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-241 --- First moment sum rule}
+\[\displaystyle M_1=\tfrac12\langle[Q_N^\dagger,[H,Q_N]]\rangle\]
+\textit{Derived}. Symmetrized source measure\par
+\subsubsection*{TFT-SLR-242 --- Matter electric bond sum}
+\[\displaystyle M_1=-4Js^2\lambda(k)/(3N)\sum_{xy,f}\langle\mathbf S_{xf}\cdot\mathbf S_{yf}\rangle\]
+\textit{Derived}. Spin rotation invariant ground ensemble\par
+\subsubsection*{TFT-SLR-243 --- Neel trial bound}
+\[\displaystyle E_0\le-8J(N-1)\]
+\textit{Derived}. Four flags per site\par
+\subsubsection*{TFT-SLR-244 --- Bond correlation bound}
+\[\displaystyle \sum_{xy,f}\langle\mathbf S_{xf}\cdot\mathbf S_{yf}\rangle\le-(N-1)\]
+\textit{Derived}. Electric energy positive\par
+\subsubsection*{TFT-SLR-245 --- Matter electric first moment floor}
+\[\displaystyle M_1\ge\frac43(1-1/N)Js^2\lambda\ge\frac23Js^2\lambda\]
+\textit{Derived}. N>=2\par
+\subsubsection*{TFT-SLR-246 --- Edge energy norm}
+\[\displaystyle \|h_e\|\le J(16+\rho)\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-247 --- Edge current norm}
+\[\displaystyle \|A_e\|\le8J|s|\sqrt{\lambda/N}\]
+\textit{Derived}. Conservative bound\par
+\subsubsection*{TFT-SLR-248 --- Matter electric third moment}
+\[\displaystyle M_3\le1536(16+\rho)J^3s^2\lambda\]
+\textit{Derived}. Local representation; bounded J needed for uniform physical bound\par
+\subsubsection*{TFT-SLR-249 --- Uniform moment constants}
+\[\displaystyle a=2/3,\quad b=1536(16+\rho_{\max})J_{\max}^2\]
+\textit{Derived}. Bounded J and rho; not J proportional to 1/h\par
+\subsubsection*{TFT-SLR-250 --- UV tail bound}
+\[\displaystyle \nu_N([R,\infty))\le b/(aR^2)\]
+\textit{Derived}. Probability measure E dmu/M1\par
+\subsubsection*{TFT-SLR-251 --- Jensen response floor}
+\[\displaystyle \chi_N(i\omega)\ge2M_1^2/(M_3+\hbar^2\omega^2M_1)\]
+\textit{Derived}. \par
+\subsubsection*{TFT-SLR-252 --- Normalized response floor}
+\[\displaystyle \chi_N(i\omega)/(Js^2\lambda)\ge2a/(b/a+\hbar^2\omega^2)\]
+\textit{Derived}. Nonzero frequency\par
+\subsubsection*{TFT-SLR-253 --- Matrix moment hypothesis}
+\[\displaystyle M_1\succeq aA_N I,\quad M_3\preceq bA_N I\]
+\textit{Open target}. All physical source directions; A\_N=Js\textasciicircum{}2 lambda\par
+\subsubsection*{TFT-SLR-254 --- Matrix response floor}
+\[\displaystyle \chi_{\rm phys}/A_N\succeq[2a/(b/a+\hbar^2\omega^2)]I\]
+\textit{Conditional}. Matrix moment hypothesis\par
+\subsubsection*{TFT-SLR-255 --- Inverse norm bound}
+\[\displaystyle \|(\chi_{\rm phys}/A_N)^{-1}\|\le(b/a+\hbar^2\omega^2)/(2a)\]
+\textit{Conditional}. Gauge quotient before inversion\par
+\subsubsection*{TFT-SLR-256 --- High low source block}
+\[\displaystyle Q_{\rm high,low}=(t/U)P_1[T,Q]P+O(t^2/U^2)\]
+\textit{Leading order}. Sign depends on block transformation convention; fixed size and suitable gap\par
+\subsubsection*{TFT-SLR-257 --- High energy weight}
+\[\displaystyle \mu_{\rm high}\sim(t/U)^2\|P_1[T,Q]\Omega\|^2\]
+\textit{Conditional scaling}. \par
+\subsubsection*{TFT-SLR-258 --- High third moment}
+\[\displaystyle M_3^{\rm high}\sim t^2U\|P_1[T,Q]\Omega\|^2=JU^2\|P_1[T,Q]\Omega\|^2\]
+\textit{Conditional scaling}. Small spectral weight may still dominate positive moments\par
+\subsubsection*{TFT-SLR-259 --- Dressed Hamiltonian}
+\[\displaystyle H^{\rm eff}=P\mathcal U H\mathcal U^\dagger P\]
+\textit{Definition}. Same block transformation as source\par
+\subsubsection*{TFT-SLR-260 --- Dressed source}
+\[\displaystyle Q^{\rm eff}=P\mathcal U Q\mathcal U^\dagger P\]
+\textit{Definition}. Physical source identification required\par
+\subsubsection*{TFT-SLR-261 --- Electronic third moment target}
+\[\displaystyle \sup_N M_{3,N}^{\rm phys}/(J_Ns^2\lambda_N)<\infty\]
+\textit{Open target}. \par
+\subsubsection*{TFT-SLR-262 --- Electronic first moment target}
+\[\displaystyle \inf_N M_{1,N}^{\rm phys}/(J_Ns^2\lambda_N)>0\]
+\textit{Open target}. \par
+\section{Saved numerical records}
+\subsection*{TFT\_SLR\_571\_results.csv}
+\begin{Verbatim}[breaklines=true,breakanywhere=true,fontsize=\small]
+N,rho,ground,chi_full,chi_reduced,chi_Q,error,reconstruction_residual,ground_P_weight
+4,8.0,-40.62549701913719,1.2850216117551079,1.158363338600432,0.12665827315468928,1.3350431871117507e-14,2.0920641463479843e-11,0.7109274476374389
+4,9.0,-40.318191267212214,1.2724209107524544,1.166452938053284,0.10596797269918083,1.0366707492437399e-14,2.0047498048456384e-11,0.7428139173219552
+4,10.0,-40.048463417647056,1.2617641067911571,1.172443590388523,0.08932051640264121,7.16093850883226e-15,1.9908392382442838e-11,0.7699667575885795
+4,16.0,-38.9366718237661,1.229246772201382,1.1924814273344024,0.03676534486697932,2.5673907444456745e-16,1.1154776178854043e-11,0.8709657957287805
+4,64.0,-36.90093932842446,1.2462954299323703,1.2451660655020989,0.0011293644302736872,2.2360585605341043e-15,5.449615789862561e-12,0.9869504861527567
+\end{Verbatim}
+\subsection*{TFT\_SLR\_578\_results.csv}
+\begin{Verbatim}[breaklines=true,breakanywhere=true,fontsize=\small]
+N,rho,omega_energy,chi,chi_reduced,chi_Q,complex_error,residual,quadrature_error,M0,M1,p_C20,visible_ritz
+4,9,0,1.2724209107524533,1.1664529380505577,0.10596797269918073,1.3574419366335633e-12,2.501699890646362e-09,6.661338147750939e-16,5.376792479499448,48.22338742333898,1.8324358926588422e-34,7.551842234192891
+4,9,1,1.2528856573320288,1.1472593181739974,0.10562633915607347,1.319353207528041e-12,2.465201845252427e-09,8.882868333007365e-16,5.376792479499448,48.22338742333898,1.8324358926588422e-34,7.551842234192891
+4,9,5,0.921510529055724,0.823349410417396,0.09816111863969573,7.161592919582535e-13,1.7909573165646253e-09,1.1443916996305594e-15,5.376792479499448,48.22338742333898,1.8324358926588422e-34,7.551842234192891
+4,9,10,0.5173303948034609,0.43615741781407297,0.08117297698900276,2.0090758339971555e-13,8.232549558195851e-10,1.7711450232597923e-15,5.376792479499448,48.22338742333898,1.8324358926588422e-34,7.551842234192891
+4,64,0,1.2462954299323776,1.2451660655022092,0.001129364430273689,5.2633244984612304e-14,1.883371028154988e-09,3.3306690738754696e-15,5.201597472801156,43.4490261133039,1.0540059735276038e-31,8.342846210135509
+4,64,1,1.2286517170355937,1.2275225562427774,0.0011291607929061593,5.248128268910656e-14,1.8686157405514252e-09,2.6425071805701497e-15,5.201597472801156,43.4490261133039,1.0540059735276038e-31,8.342846210135509
+4,64,5,0.917086797208984,0.9159625014294702,0.0011242957794452431,4.1351969511839455e-14,1.587283012409412e-09,1.9117124947201705e-15,5.201597472801156,43.4490261133039,1.0540059735276038e-31,8.342846210135509
+4,64,10,0.5116972905678516,0.5105879272308022,0.0011093633370246952,3.3009734036607734e-14,1.1314282040549452e-09,9.485749680535094e-16,5.201597472801156,43.4490261133039,1.0540059735276038e-31,8.342846210135509
+\end{Verbatim}
+\subsection*{TFT\_SLR\_595\_results.csv}
+\begin{Verbatim}[breaklines=true,breakanywhere=true,fontsize=\small]
+N,rho,channel,dimension,Lambda,M0,M1,T,error_bound,p_lower,p_upper,ground_residual
+2,9,vector,88,5.0,2.9216980076238728,12.981105215989947,0.009736966408722127,3.071528063350506e-17,0.19613817023168068,1,1.624533627387752e-14
+2,9,vector,88,20.0,2.9216980076238728,12.981105215989947,0.002033344195215747,3.504664972804032e-18,0.6266753561725948,1,1.624533627387752e-14
+2,64,vector,88,5.0,3.9574700277544306,8.850522435098597,0.02217784538044071,4.590664397945193e-16,0.5265990179179442,1,4.969262018118345e-14
+2,64,vector,88,20.0,3.9574700277544306,8.850522435098597,0.0023532454423567644,3.3129909566088556e-17,0.8825963538853852,1,4.969262018118345e-14
+4,9,scalar,13080,5.0,5.37679247949944,48.22338742333879,0.0008049630037891833,1.6448051355268317e-14,0,0.34210927661739327,6.960033637939932e-14
+4,9,scalar,13080,20.0,5.37679247949944,48.22338742333879,0.0005971626128249627,9.685193755984059e-15,0,0.4777300902677183,6.960033637939932e-14
+4,9,vector,13080,5.0,5.790109328296048,8.967898246060399,0.01590024726257028,3.0103284427841357e-13,0.3598503179040269,1,6.960033637939932e-14
+4,9,vector,13080,20.0,5.790109328296048,8.967898246060399,0.002087786387168218,6.489038753362876e-14,0.670229109682662,1,6.960033637939932e-14
+4,64,scalar,13080,5.0,5.201597472801154,43.449026113304036,0.0008767062106927852,3.4096094425287e-14,0,0.3726001395589245,1.3658005066773727e-13
+4,64,scalar,13080,20.0,5.201597472801154,43.449026113304036,0.0006595996498988352,1.3673021423481873e-14,0,0.5276797199300066,1.3658005066773727e-13
+4,64,vector,13080,5.0,6.626863690971449,7.246571562944097,0.02254322411865372,1.70436897027469e-13,0.5363043906472122,1,1.3658005066773727e-13
+4,64,vector,13080,20.0,6.626863690971449,7.246571562944097,0.0023193365832181526,6.278055741102283e-14,0.8554692665242976,1,1.3658005066773727e-13
+\end{Verbatim}
+\subsection*{TFT\_SLR\_608\_test.csv}
+\begin{Verbatim}[breaklines=true,breakanywhere=true,fontsize=\small]
+N,rho,ground_m,E0,ground_residual,channel,q,Lambda,T,conditional_error,linear_residual,M1,p_lower,p_upper
+4,9.0,0,-40.31819126721241,9.573495564636475e-10,scalar,2,5,0.0008049630037920096,1.0555641897006704e-17,4.3904670311203034e-15,48.22338742250955,0,0.34210927661160856
+4,9.0,0,-40.31819126721241,9.573495564636475e-10,vector_staggered,2,5,0.015900247262526458,2.4671591914801927e-16,1.838969212297905e-14,8.967898246098436,0.3598503179108525,1
+4,9.0,0,-40.31819126721241,9.573495564636475e-10,vector_long,1,5,0.0013989938525616468,1.8569914020936992e-17,2.0250467342428626e-15,4.48394912287994,0,0.5945723873387078
+\end{Verbatim}
+\end{document}
