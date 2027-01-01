@@ -1,0 +1,67 @@
+{
+  "adjacency_top_enclosures": {
+    "m=1/sign": {
+      "dimension_realified": 256,
+      "lower": "419/125",
+      "upper": "671/200",
+      "verified_positive_margin": true
+    },
+    "m=1/standard": {
+      "dimension_realified": 512,
+      "lower": "419/125",
+      "upper": "671/200",
+      "verified_positive_margin": true
+    },
+    "m=1/trivial": {
+      "dimension_realified": 256,
+      "lower": "419/125",
+      "upper": "671/200",
+      "verified_positive_margin": true
+    },
+    "m=2/sign": {
+      "dimension_realified": 2048,
+      "lower": "3401/1000",
+      "upper": "681/200",
+      "verified_positive_margin": true
+    },
+    "m=2/standard": {
+      "dimension_realified": 4096,
+      "lower": "3413/1000",
+      "upper": "1709/500",
+      "verified_positive_margin": true
+    },
+    "m=2/trivial": {
+      "dimension_realified": 2048,
+      "lower": "3401/1000",
+      "upper": "681/200",
+      "verified_positive_margin": true
+    }
+  },
+  "geometries": {
+    "1": {
+      "edges": 128,
+      "exterior_edges": 32,
+      "exterior_line_incompatibilities_certified": 0,
+      "fine_cells": 64,
+      "global_sign_adjoint_kernel_dimension": 1,
+      "orientation_checks": 128,
+      "witness_edge": null,
+      "witness_squared_sine_lower_bound": "0"
+    },
+    "2": {
+      "edges": 1024,
+      "exterior_edges": 256,
+      "exterior_line_incompatibilities_certified": 64,
+      "fine_cells": 512,
+      "global_sign_adjoint_kernel_dimension": 0,
+      "orientation_checks": 1024,
+      "witness_edge": [
+        9,
+        15
+      ],
+      "witness_squared_sine_lower_bound": "3/100"
+    }
+  },
+  "m2_standard_relative_gap_to_trivial_and_sign_lower_bound": "1/125",
+  "scope": "closed 16-cell direct CAL radial-affine-center meshes; exact intervals; no interacting diagonalization or continuum spectrum"
+}
