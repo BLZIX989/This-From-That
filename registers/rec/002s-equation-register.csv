@@ -1,0 +1,29 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002S.01,G(W)_{pq}=Re Tr rho J_p P_K(W) J_q; v^T G v=nu_sum vJ(W)>=0,REC.002R.01; REC.002H.02,real Hermitian sources; true ground state,positive spatial source Gram,analytic
+REC.002S.02,"F_pq=int E dG_pq=Tr rho[J_p,[Htilde,J_q]]/2",REC.002S.01; REC.002R.01,ground-state density matrix,exact cross first moment,analytic
+REC.002S.03,"F_pq=0 if d_G(x_p,x_q)>8; |F_pq|<=L_* A j²",REC.002J.09; REC.002R.23,bounded support; wedge; j=12A²/hbar,spatial support and termwise bound,analytic
+REC.002S.04,0<=F<=3 B8 j² L_* A I=432 B8 L_* A^5/hbar² I,REC.002S.02-03; REC.002R.04,three current anchors per site; B8=2*3^8-1,uniform spatial Gram ceiling,analytic; scoped Lean
+REC.002S.05,"Tr G([dA,rA])/N>=3 A^4/(8r hbar²)",REC.002R.24,wedge; d=1/2304; r=2304L_*²,actual high-scale trace lower,analytic inherited
+REC.002S.06,Gamma=hbar² G(W)/A^4; beta=1/(8r); Tr Gamma>=P beta; 0<=Gamma<=C_Gamma I; Theta=hbar²/A^5 int_W E dG; Tr Theta>=P/8; 0<=Theta<=C_F I; Theta<=r Gamma,"REC.002S.04-05; REC.002R.20,23-24",P=3N; C_F=432 B8 L_*; C_Gamma=C_F/d,dimensionless trace and energy-weighted Gram caps,analytic
+REC.002S.07,number eig(Gamma)>=beta/2 is >=P/(16 C_F),REC.002S.06,true ground; wedge; min-max,"extensive high-scale source rank, not excitation count",analytic; Lean rank algebra; replay
+REC.002S.08,Tr(P_proj Gamma P_proj)>=(P/8-C_F k)/r,REC.002S.06-07,orthogonal real projection; discarded rank k,subextensive deletion obstruction,analytic; Lean rank algebra
+REC.002S.09,"nu^{S,z}(W)=z²/N Tr(S G(W) S^T)",REC.002S.01,real mixing; original-cell normalization,diagnostic source dictionary,definition
+REC.002S.10,"ell z² bar nu_J<=nu^{S,z}<=u z² bar nu_J",REC.002S.09,ell I<=S^T S<=u I uniformly,full-column frame comparison,analytic
+REC.002S.11,0<c1<=z² A^4/hbar²<=c2,"REC.002S.05,08-10; REC.002R.23","uniform bounded total, positive fixed window; frame or o(N) deletion",normalization budget,analytic
+REC.002S.12,"nu^{S,z}([delta,infty))<=||S||² 432 L_*²/delta² (z² A^4/hbar²) A²",REC.002S.11; REC.002R.23,fixed delta>0,soft scale tail obstruction,analytic; Lean scalar
+REC.002S.13,0<liminf A<=limsup A<infty,"REC.002S.05,08,10-12","frame or o(N) deletion; tight at infinity, positive fixed window, bounded mass",common hopping scale compelled compact,analytic
+REC.002S.14,sup_t |chi_XY|<=C h^-p exp(-mu r_XY/(2 C_g h)+672 exp(mu) A T/hbar)->0,"REC.002N.12-14; REC.002S.11,13",separated supports; polynomial coefficient sums,no separated finite-time transport for specified local family,analytic
+REC.002S.15,liminf k/P>=1/(8 C_F)>0,REC.002S.08-09; REC.002R.23,A->infty; orthogonal projected normalized measure tight with positive fixed-window mass,necessary extensive deletion; not sufficient,analytic; scoped Lean algebra
+REC.002S.16,M1(O_f)<=48 C_g² L_f² A h²; M1(Y_f)<=C_Y C_g² L_f² A h²; C_Y=20480*97*18816,REC.002I.03; REC.002J.08; REC.002R.23,wedge; Y_f energy divided by A; fixed smooth samples,normalized conserved-density comparison,analytic
+REC.002S.17,"sigma_Z([delta,R])<=M1; W<=M1/3; nu_dotZ([delta,R])<=R M1/hbar²",REC.002S.16; REC.002J.02; REC.002Q.04,specified smooth sources; fixed finite window,vanish if A h bounded; need A h² nonzero,analytic
+REC.002S.18,lambda(k)=k^T D_* k+O(|k|^4); D_*=(I+11^T)/72,REC.002F.13-16,scalar periodic affine benchmark; identity spin negative hop,inherited exact tensor,analytic; rational corrector replay
+REC.002S.19,lambda_2(L(0))>=g=2/(23*4)=1/46,REC.002S.18,24 cells; exact quotient diameter four,explicit reference Bloch gap bound,analytic; Lean constant; replay
+REC.002S.20,||P(k)-P0||<=C_P|k|; C_P=16/g; r0=g/32,REC.002S.19,|k|<=r0/2; complex resolvent contour,analytic quantitative band projector,analytic
+REC.002S.21,|lambda(k)-k^T D_* k|<=C4 |k|^4; C4=g/r0^4,REC.002S.18-20,|k|<=r0/2; even branch; Cauchy estimate,explicit quartic remainder,analytic; replay constants
+REC.002S.22,J_epsilon f(k)=epsilon^-3/2 fhat(k/epsilon)e0,REC.002S.18,band-limited; epsilon M<pi,isometric sampling dictionary for scalar reference,analytic
+REC.002S.23,||E_epsilon J_epsilon f-f e0||<=epsilon M||f||,REC.002S.22,piecewise constant cell embedding; band-limited f,counting-to-volume approximation,analytic; Lean volume factor
+REC.002S.24,H_*=-D0 sum D_*^ij partial_i partial_j; Fourier symbol D0 xi^T D_* xi,REC.002O.03; REC.002S.18,A_epsilon epsilon²->D0>0 candidate,anisotropic Schrodinger limit generator,definition; analytic limit
+REC.002S.25,|A lambda(eps xi)-D0 xi^T D_* xi|<=|A eps²-D0| ||D_*|| M²+C4 A eps^4 M^4,"REC.002S.21,24",|xi|<=M; eps M<=r0/2,uniform Fourier energy error,analytic; Lean scalar identity
+REC.002S.26,sup_|t|<=T ||E exp(-it K/hbar) E* (f e0)-U_* f e0||<=((2+2C_P)eps M+T/hbar (|A eps²-D0| ||D_*|| M²+C4 A eps^4 M^4))||f||,"REC.002S.20,23-25",affine scalar benchmark; bandlimited; candidate scale; general f by tail,strong evolution convergence,analytic
+REC.002S.27,U_* f(x)= (4pi i s)^(-3/2) (det D_*)^-1/2 int exp(i(x-y)^T D_*^-1 (x-y)/(4s)) f(y)dy; s=D0 t/hbar,REC.002S.24,t>0; compactly supported smooth f,anisotropic Schrodinger kernel,analytic
+REC.002S.28,"lim ||Pi_V,eps exp(-it K/hbar) E* (f e0)||²=||1_V U_*f||²>0",REC.002S.26-27,nonzero compact f; nonempty bounded open V positively separated; t>0,actual scalar affine macroscopic amplitude transfer; no finite cone,analytic

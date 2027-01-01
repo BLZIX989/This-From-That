@@ -1,0 +1,15 @@
+declaration,scope,axioms,status
+TFT.REC.SpatialScale.window_order,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.extensive_count,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.rank_removal,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.trace_fraction,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.uniform_frame,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.soft_tail,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.normalized_mass_upper,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.row_bound,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.affine_quadratic,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.affine_floor,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.phase_energy_identity,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.cell_radius_integral,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.gap_constant,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.SpatialScale.weak_wedge_band_constants,scoped scalar algebra and rational constants,"propext, Classical.choice, Quot.sound",local-kernel-verified
