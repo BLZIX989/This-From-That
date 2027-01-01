@@ -73,6 +73,57 @@ I_s^{-1/2}C_s^{ij}I_s^{-1/2}
 
 To claim a common physical metric one must identify the operators and sources, establish convergence and normalization across sectors, recover the correct gauge and gravitational constraints, and test the result against independent observables.
 
+### TFT-SLR-DIM-003 — Universal causal geometry (open proof target)
+
+The next forward reconstruction tests whether distinct microscopic spectral sectors share one emergent causal geometry. For every identified massless sector (s) with positive, invertible temporal inertia (mathsf I_{s,h}) on the physical response subspace, define the normalized spatial response tensor
+
+```math
+\boxed{
+\mathcal A_{s,h}^{ij}
+=\mathsf I_{s,h}^{-1/2}\mathsf C_{s,h}^{ij}\mathsf I_{s,h}^{-1/2}.
+}
+```
+
+The *proposed universality theorem*, not an established result, is convergence in an explicitly specified operator norm and common continuum normalization:
+
+```math
+\boxed{
+\mathcal A_{s,h}^{ij}
+\xrightarrow[h\to0]{}
+c_*^2g^{ij}\mathbf1_s\quad\text{for every eligible sector }s,
+\qquad 0<c_*^2<\infty.
+}
+```
+
+The microscopic temporal coefficient and spatial stiffness must be reconstructed independently from the **same unchanged Hamiltonian**, correctly identified connected sources and compatible momentum–frequency conventions. Under suitable regularity and inverse-moment convergence hypotheses, the candidate temporal response is
+
+```math
+\mathsf I_{s,h}=2\hbar^2\int_{0^+}^{\infty}E^{-3}\,d\boldsymbol\mu_{s,h}(E),
+\qquad
+\mathsf C_{s,h}^{ij}
+=\frac12\left.
+\frac{\partial^2\mathsf K_{s,h}(\mathbf k)}
+{\partial k_i\partial k_j}\right|_{\mathbf k=0}.
+```
+
+This defines the **normalized universality defect**
+
+```math
+\boxed{
+\mathsf R_{s,h}^{ij}=\mathsf C_{s,h}^{ij}
+-c_*^2g^{ij}\mathsf I_{s,h},
+\qquad
+\max_{i,j}\left\|
+\mathsf I_{s,h}^{-1/2}\mathsf R_{s,h}^{ij}
+\mathsf I_{s,h}^{-1/2}
+\right\|_{\mathrm{op}}\xrightarrow[h\to0]{}0.
+}
+```
+
+In a scalar isotropic response sector, if symmetry and microscopic calculations independently justify (mathsf C_{s,h}^{ij}=C_{s,h}\delta^{ij}mathbf1_s) and (mathsf I_{s,h}=I_{s,h}mathbf1_s), the test reduces to comparing (c_{s,h}^2=C_{s,h}/I_{s,h}) across sectors. Cubic spatial symmetry alone does **not** establish intersector speed equality or full Lorentz invariance.
+
+The stronger *Unity Without Degeneracy* objective is simultaneous persistent spectral distinction and shared limiting causal propagation: the sectors may have different energy-weighted spectral distributions while approaching the same finite propagation tensor. The paired distinction at the original cutoff, scalar first-moment floor, compatible continuum refinement, positive finite inertia, identification of physical sources, universal limiting speed and dynamical Einstein geometry all remain open. The existing three-dimensional product-graph calculation selects its spatial dimension by construction; it does not explain dimensional selection. See [TFT-SLR-DIM-002](reproducibility/slr-dim-002/) and the [current frontier](docs/current-frontier.md).
+
 ## Research status
 
 **Current scientific position:** finite mathematical and spectral results coexist with conditional geometric and gauge-selection results; reverse reference reconstruction has advanced into coupled classical gauge–gravity–chiral matter dynamics. The **full coupled normal-deformation/graded constraint closure remains open**. Phase I is not complete.
