@@ -1,0 +1,185 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--MID--001C: Global Holonomy Compatibility and Relative Spectral Selection}
+\author{Keith Blaze --- TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+The direct archived CAL.524 extension admits an exact ambient-reflection description of the sign-adjoint connection on an oriented closed refined tetrahedral mesh. We characterize global parallel sections by the gluing of the locally selected terminal lines, and give quantitative compression bounds. A parallel sign-adjoint direction is precisely the obstruction-free condition for a spin-only vertex-unitary conjugacy between the trivial and sign spinor hoppings. On the closed regular 16-cell REC--002E reference family, with radial affine child centers, this line glues at resolution one but fails at resolution two; exact rational intervals certify at least 64 incompatible exterior links at the second resolution. Certified spectral enclosures relative to the actual neutral one-fermion band minimum establish selection of the standard flag isotype over both one-dimensional isotypes at resolution two, with gap at least $A_2/125$. Time reversal gives a necessary even spinor multiplicity. Local density probes retain exactly known cross-isotype spectral weights; scalar smooth density modulation has a uniform high-energy tightness bound at the candidate quadratic scaling. These are genuine finite closed-mesh selection and conditional scaling theorems, not a continuum or interacting transport result.
+\end{abstract}
+
+\section{Setting and exact reflection identity}
+Keep the original FM.14--19 Hamiltonian, CAL.524, REC--002E closed terminal split, and REC--002F neutral zero-electric-flux one-fermion reducing block. The direct CAL extension between distinct unit quaternion centers $p_x,p_y$ is
+\begin{equation}
+q_{yx}=\bar p_y(p_x-p_y)/d_{xy},\quad d_{xy}=|p_x-p_y|,\quad
+F_{yx}=I_4-2\frac{(p_x-p_y)(p_x-p_y)^{\mathsf T}}{d_{xy}^2}.
+\tag{MID.001C.01}
+\end{equation}
+$F_{yx}$ is the orthogonal reflection across the chord-normal hyperplane in the ambient $\mathbb R^4$. It maps $p_x$ to $p_y$ and the tangent space at $p_x$ to the tangent space at $p_y$. For an imaginary quaternion $v$, identify its tangent vector with $w_x=p_xv$. Put $u=(p_x-p_y)/d_{xy}$. Quaternion reflection satisfies $F_{yx}w=-u\bar w u$, as is checked by reducing to the scalar-unit normal. Because $\bar p_xu=-\bar u p_y$,
+\begin{equation}
+\boxed{F_{yx}(p_xv)=-p_yq_{yx}v\bar q_{yx}.}
+\tag{MID.001C.02}
+\end{equation}
+On an oriented tetrahedral triangulation, choose each flag frame orientation compatible with the ambient orientation. Neighboring tetrahedra lie on opposite sides of their shared face, and identifying shared vertices plus the two opposite vertices reverses orientation. In arbitrary frames write $\eta_x\in\{\pm1\}$ for the relative orientation. The geometric flag projectivity satisfies
+\begin{equation}
+\operatorname{sgn}(\pi_{yx})=-\eta_y\eta_x .
+\tag{MID.001C.03}
+\end{equation}
+This holds for the inherited terminal frames, where all internal edges are transpositions. Thus after orienting the sign flag frames and using the tangent identification, the sign-adjoint transporter is exactly $F_{yx}$. This is a fixed geometric identity, not the dynamical electric Wilson loop or a new gauge term.
+
+\section{Global line compatibility}
+Choose distinct, linearly independent unit centers $p_0,\ldots,p_3$ in each terminal cluster $C$. There is a unique ambient vector $N_C$ solving
+\begin{equation}
+\langle N_C,p_i\rangle=1\quad(i=0,1,2,3),\qquad
+w_i=N_C-p_i,\qquad |w_i|^2=|N_C|^2-1>0 .
+\tag{MID.001C.04}
+\end{equation}
+Indeed linear independence gives the unique solution; equality $|N_C|=1$ would force all four unit centers equal by Cauchy--Schwarz. Every internal chord is orthogonal to $N_C$, so $F_{ji}N_C=N_C$ and $F_{ji}w_i=w_j$. The noncollinearity argument and sign-adjoint nullity in MID.001B.11--15 show that this spans the full internal kernel. Normalize $\widehat w_i=w_i/|w_i|$; its norm is one at every child. For radial affine child barycenters in the REC--002E chart, the four unnormalized centers are proportional to $5c-v_i$, with $c$ the affine parent centroid. They are affinely independent in a hyperplane separated from zero; radial normalization preserves linear independence. No assumption of a dynamically selected center rule is made.
+
+For an exterior edge between cluster $C$ at child $x$ and cluster $D$ at child $y$, define the scalar seam coefficient
+\begin{equation}
+\tau_{DC}=\langle\widehat w_y,F_{yx}\widehat w_x\rangle\in[-1,1],\qquad
+s_{DC}^2=1-\tau_{DC}^2
+=|\widehat w_y\wedge F_{yx}\widehat w_x|^2 .
+\tag{MID.001C.05}
+\end{equation}
+Parallel global sections must have the form $z_x=a_C\widehat w_x$ with constant $a_C$ within each cluster. A nonzero section has nonzero norm at every vertex of the connected graph. Exterior compatibility is therefore equivalent to $|\tau_{DC}|=1$ on all exterior edges, with transported amplitudes $a_D=\tau_{DC}a_C$. Tree extension and consistency on the remaining edges prove
+\begin{equation}
+\boxed{
+\dim\ker L_{\rm sgn,Ad}=
+\begin{cases}
+1,& |\tau_e|=1\ \forall e,\ \prod_{e\in\gamma}\tau_e=1\ \forall\gamma,\\
+0,&\text{otherwise}.
+\end{cases}}
+\tag{MID.001C.06}
+\end{equation}
+The same dimensions hold after complexification. Local sign lines may fail even at a single exterior link. This theorem is global on any connected admissible terminal family, not only on regular symmetric cells.
+
+For later gluing estimates, the compression of the exterior energy to the local kernel is precisely
+\begin{equation}
+E_{\rm seam}(a)=\sum_{CD}(|a_C|^2+|a_D|^2-2\tau_{DC}\operatorname{Re}(\bar a_Da_C)),\qquad
+\|z\|^2=4\sum_C|a_C|^2.
+\tag{MID.001C.07}
+\end{equation}
+Each term bounds both $(|a_C|-|a_D|)^2$ and $(1-|\tau_{DC}|)(|a_C|^2+|a_D|^2)$. If a witness seam has $1-|\tau_e|\ge\mu>0$ and the connected cluster graph has $M$ vertices and diameter $D$, propagate absolute amplitudes along a shortest path from one witness endpoint. Then $|a_C|^2\le 2(\mu^{-1}+D)E_{\rm seam}$ at every cluster. Consequently
+\begin{equation}
+E_{\rm seam}\ge\gamma\|z\|^2,\qquad
+\gamma=[8M(\mu^{-1}+D)]^{-1}.
+\tag{MID.001C.08}
+\end{equation}
+This is conservative and not uniform as $M,D$ grow. If $\delta$ is a lower bound on the first strictly positive internal sign-adjoint cluster eigenvalue, decompose $f=z+r$ into cluster kernel and orthogonal complement. Internal energy bounds $\delta\|r\|^2$. The exterior graph is a perfect matching of fine vertices, so its defect operator has norm at most $\sqrt2$. Cauchy--Schwarz gives
+\begin{equation}
+\gamma\|z\|^2\le\|D_{\rm ext}z\|^2
+\le(1+2/\delta)E(f),\qquad
+\boxed{L_{\rm sgn,Ad}\succeq
+[\delta^{-1}+(1+2/\delta)/\gamma]^{-1}I.}
+\tag{MID.001C.09}
+\end{equation}
+The internal $\delta$ is positive on every finite mesh by the exact kernel theorem. The displayed global bound uses a defective seam and is not a uniform physical gap. Nor is the adjoint connection Laplacian the many-body Hamiltonian.
+
+\section{Actual closed-mesh comparison}
+Use the regular 16-cell with vertices $\pm e_i$ in $\mathbb R^4$ and 16 base tetrahedra indexed by sign choices. Reconstruct the same integer barycentric keys, ordered Freudenthal grid and terminal decoration of REC--002E. For each intermediate tetrahedron of four affine grid vertices $v_i$ take distinct unit child centers by radially normalizing $5\sum_jv_j-4v_i$; the common scalar factor cancels. This is the conditional radial-affine-center CAL extension of MID--001B, not a theorem about irregular spherical circumcenters.
+
+At $m=1$ each exterior edge flips exactly one ambient coordinate; its chord reflection maps the entire neighboring center sets onto one another. The unique normal with $\langle N,p_i\rangle=1$ maps to the neighboring unique normal, so normalized tangent lines glue with $\tau=1$ everywhere. At $m=2$ the certified rational interval computation checks every exterior seam with the formula (MID.001C.05). It solves each rational raw-center matrix system using exact fractions and intervals for square roots; the wedge-squared numerator divided by the product of the two squared line norms certifies incompatibility on 64 exterior edges out of 256. The recorded edge between fine-cell indices 9 and 15 has $s_e^2\ge 3/100$, and hence $1-|\tau_e|\ge s_e^2/2\ge3/200$. Both fine graphs are connected. The exact conclusions are
+\begin{equation}
+\boxed{\dim\ker L_{\rm sgn,Ad}^{(m=1)}=1,\qquad
+\dim\ker L_{\rm sgn,Ad}^{(m=2)}=0.}
+\tag{MID.001C.10}
+\end{equation}
+This is an actual closed refinement comparison under the stated CAL extension; it is not an isolated terminal toy model. It cannot infer failure for every $m\ge2$ from these two meshes.
+
+\section{The connection between global compatibility and spinor nonselection}
+Let $B_m$ be spinor connection adjacency in the trivial flag isotype, so $L_{\rm triv}=4I-B_m$. The parity relation (MID.001C.03) gives, after diagonal orientation gauge,
+\begin{equation}
+L_{\rm sgn}\simeq4I+B_m .
+\tag{MID.001C.11}
+\end{equation}
+A global parallel sign-adjoint unit imaginary vector field $n_x$ has $n_y=-q_{yx} n_x\bar q_{yx}$. It yields the vertex unitary $U_x=n_x$ with $U_yq_{yx}=-q_{yx}U_x$, and therefore $UB_mU^*=-B_m$. Conversely, if a vertex-block spin-only unitary conjugates $B_m$ to $-B_m$, the edge condition just displayed follows by comparing off-diagonal blocks. Transport conjugates each $U_x$ to $-U_y$; around an odd triangle its complex trace equals its negative and therefore is zero. Determinants agree on the connected graph because the matrices are two-dimensional. Multiplication by one common phase makes determinant one; a trace-zero $SU(2)$ matrix is a unit imaginary quaternion. This gives precisely the global sign-adjoint parallel field. In particular,
+\begin{equation}
+\boxed{
+\exists\text{ spin-only vertex-unitary }U:UB_mU^*=-B_m
+\quad\Longleftrightarrow\quad\ker L_{\rm sgn,Ad}\ne0 .
+}
+\tag{MID.001C.12}
+\end{equation}
+The terminal triangles ensure the needed odd loop. At resolution one the trivial and sign spinor spectra agree globally. At resolution two the corresponding local spin-only unitary is impossible, but this does not imply unequal spectra by itself: other unitary mechanisms are not excluded.
+
+Every real quotient flag irrep tensored with the spin-$1/2$ factor has an antiunitary $J=I\otimes i\sigma_y\mathcal K$ (complex conjugation in the real flag frame), with $J^2=-I$. Each unit quaternion spin matrix intertwines $J$, and real flag matrices do too. Thus $J$ commutes with the connection Laplacian, its spectral projectors and shifted operator. For every eigenvector, its $J$ transform is orthogonal to it (apply antiunitarity and $J^2=-I$). Every eigenvalue has even spinor multiplicity per irreducible flag copy:
+\begin{equation}
+\dim_{\mathbb C}\operatorname{ran}P_{\lambda,E}\equiv0\pmod2.
+\tag{MID.001C.13}
+\end{equation}
+This finite Kramers-pair statement is not a derivation of physical spin-statistics or a claim of time-reversal symmetry for arbitrary full interacting sectors.
+
+\section{Certified relative spectral selection in the refined neutral spinor block}
+For each flag isotype, use the exact unit quaternion connection and real quotient matrices, taking one irreducible copy of the standard flag plane. The quotient is the permutation representation on the three partitions of the four flag labels into unordered pairs, restricted to the sum-zero plane. Its orthonormal basis is $(1,-1,0)/\sqrt2,(1,1,-2)/\sqrt6$. The spin matrices are the usual complex two-dimensional quaternion representation; realification preserves extrema. Let $\beta_{\lambda,m}=\lambda_{\max}(B_{\lambda,m})$. For negative hopping the common one-fermion offset is the same on all isotypes, so the true relative spinor operator is
+\begin{equation}
+K_m=A_m\big(L_m-(4-\max_\lambda\beta_{\lambda,m}) I\big),\quad
+\inf\sigma(K_m|_\lambda)=A_m(\max_\mu\beta_{\mu,m}-\beta_{\lambda,m}).
+\tag{MID.001C.14}
+\end{equation}
+The exact computational certificate establishes the following rational enclosures, not merely converged numerical eigenvalues:
+\begin{equation}
+\begin{array}{c|ccc}
+&\beta_{\rm triv}&\beta_{\rm sgn}&\beta_{\rm std}\\\hline
+m=1 &[3.352,3.355]&[3.352,3.355]&[3.352,3.355]\\
+m=2 &[3.401,3.405]&[3.401,3.405]&[3.413,3.418]
+\end{array}
+\tag{MID.001C.15}
+\end{equation}
+For precision and reproducibility: construct entrywise rational intervals for the exact quaternion and flag matrices and round to an integer matrix $B$ divided by $S=10^7$, verifying each entry error at most $1/S$. In real dimension $n$ the operator-norm error is at most $n/S$. A proposed Rayleigh vector rounded to integers certifies a lower endpoint by exact integer inner products. For an upper endpoint $b$, propose a rounded integer Cholesky factor $C$ scaled by $T=500000$ for $(b-\varepsilon)I-B/S$. Check the exact residual matrix $R=(b-\varepsilon)I-B/S-CC^{\mathsf T}/T^2$ with absolute row-sum norm, and require $\|R\|_\infty+n/S<\varepsilon$. Then the true $bI-B_{\lambda,m}$ is positive definite, since the factor term is positive semidefinite and the remaining margin is strictly positive. The certificate uses floating solvers only as proposals: integer-valued binary64 dot products for $CC^{\mathsf T}$ are exact under the checked bound $n\max|C_{ij}|^2<2^{53}$, since every product and every partial sum is an exactly representable integer. Residual sums and Rayleigh products are verified as integers; no fitted value is used as evidence. The two resolutions have 64 and 512 fine cells. Realified dimensions at resolution two are 2048 and 4096 for a one-dimensional and standard irreducible flag copy respectively.
+
+It follows from the strict disjoint intervals, relative to the actual neutral-block minimum, that
+\begin{equation}
+\boxed{\operatorname{ran}P_{K_2}(0)\subset\mathcal H_{\rm std},\qquad
+K_2|_{\rm triv\oplus sgn}\succeq (A_2/125)I .}
+\tag{MID.001C.16}
+\end{equation}
+The standard quotient copy occurs twice in the regular flag carrier and each energy has even spinor multiplicity. Hence the selected ground block has dimension at least four, not an assigned particle multiplet. At resolution one the enclosures overlap and cannot establish standard ordering or equality to the trivial/sign maximum. At resolution two this proves relative selection on a closed refined model with no restriction to one terminal cluster. It makes no all-$m$ assertion about the spectral separation, no fixed-energy physical gap prediction, and no identification of the standard $S_3$ irrep with Standard Model matter. The actual full interacting half-filled ground state is not the one-fermion block ground.
+
+\section{Microscopic source weights and the remaining transport gate}
+The physical neutral one-fermion orbit-density projection at fine cell $x$ and coset $q$ is $D_{xq}=|x,q\rangle\langle x,q|\otimes I_2$ (the centered density differs by a multiple of identity). For the global isotypic projectors $P_\lambda$ with diagonal $d_\lambda/6$ on each orbit fiber, every normalized one-fermion state $\psi$ satisfies
+\begin{equation}
+\sum_{x,q}\|P_\lambda D_{xq}\psi\|^2
+=\frac{d_\lambda}{6}\sum_{x,q}\|D_{xq}\psi\|^2
+=\frac{d_\lambda}{6}.
+\tag{MID.001C.17}
+\end{equation}
+For any ground state of the certified $m=2$ block, the trivial and sign contributions are therefore positive-energy weights of $1/6$ each, supported at relative energies at least $A_2/125$ and at most $8A_2$ by the degree-four bound. In terms of the positive spectral measures of the projected microscopic preparations this means
+\begin{equation}
+\sum_{x,q}\nu_{P_\lambda D_{xq}\psi}([A_2/125,8A_2])=1/6
+\quad(\lambda=\mathrm{triv},\mathrm{sgn}).
+\tag{MID.001C.18}
+\end{equation}
+These are summed unnormalized source-preparation weights at one resolution. They do not prove a fixed smooth source, fixed physical time, or a spatial response at separated regions. If the relative separation extended uniformly to all $m$ and the clock diverged, these weights would instead escape every bounded energy window.
+
+For a real scalar profile $f_x$ sampled from a fixed Lipschitz spatial function and acting identically on all orbit and spin labels, use the true normalized block ground $\psi_m$, not an unshifted constant vector. Since $L\psi_m=\ell_m\psi_m$ and the hopping blocks are unitary, the ground-state equation gives the exact modulation identity
+\begin{equation}
+\begin{aligned}
+\int E\,d\nu_{f\psi_m}(E)
+&= A_m\sum_{xy}(f_y-f_x)^2
+\operatorname{Re}\langle\psi_{m,y},W_{yx}\psi_{m,x}\rangle\\
+&\le 2A_m\max_{xy}|f_y-f_x|^2 .
+\end{aligned}
+\tag{MID.001C.19}
+\end{equation}
+Here the sum is over base links, each once, and inner products include the flag and spin factors. The equality follows by multiplying the ground-state equation at each endpoint by $f_x^2$ and subtracting the cross terms. Individual edge overlaps need not be positive, but the total moment is nonnegative. Each overlap is bounded by half the sum of the two squared norms and degree four gives the inequality. This proof does not assume delocalized or positive ground amplitudes. For edge lengths $\le C_h h_m$ and Lipschitz constant $L_f$, the upper bound is $2 A_m C_h^2 L_f^2 h_m^2$. Thus at the candidate quadratic scaling $A_m h_m^2\to D_0$, the positive spectral measures of smooth ground preparations obey the high-energy tightness estimate
+\begin{equation}
+\nu_{f\psi_m}([R,\infty))\le
+2A_m C_h^2 L_f^2 h_m^2/R .
+\tag{MID.001C.20}
+\end{equation}
+This is an upper bound, not a survival assertion. If additionally $\|(I-P_{\ker K_m})f\psi_m\|^2\ge b>0$ and the inverse-energy moment off the ground space is uniformly bounded by $C_-$, then with $C_+$ an upper bound in (MID.001C.19), choosing $\delta=b/(4C_-)$, $R=4C_+/b$ (positive constants and a nonempty window) yields
+\begin{equation}
+\nu_{f\psi_m}([\delta,R])\ge b-\delta C_- - C_+/R\ge b/2.
+\tag{MID.001C.21}
+\end{equation}
+Cauchy--Schwarz ensures $b^2\le C_- C_+$ and hence $\delta<R$. Neither the norm lower bound nor the inverse-energy bound is established here. This gives a precise parallel obligation to REC--002N and the fixed smooth-source problem. Even both would not imply a nonzero retarded cross-response at fixed distance; this is the REC--002Q/T transport gate. No principal-symbol universality or causal dispersion is inferred.
+
+\section{Evidence and scope}
+The new all-size algebraic transport and conditional spectral estimates are analytical; the actual closed-mesh spectral selection is certified at the two indicated resolutions. The replay checks integer orientation/projectivity, interval seam defects, and exact certificate inequalities for the finite neutral CAL reference block. Scoped Lean declarations check scalar algebra only. No new Hamiltonian term, independent per-sector clock, numerical solution of the half-filled problem, dimension selection, physical identification or GCI upgrade is asserted. The next obligation is to extend relative spectral-edge selection (or demonstrate its breakdown) and actual normalized smooth source survival through the refinement sequence, then derive nonzero spatial response in the interacting ground state.
+\end{document}

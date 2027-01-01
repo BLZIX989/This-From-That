@@ -1,0 +1,20 @@
+{
+  "investigation": "TFT-MID-001C",
+  "base_head": "49692fafc12de366256ca8274b135cf0d194435c",
+  "base_pull_request": 87,
+  "predecessor_archive_scoped_pr_run": 53199248616,
+  "predecessor_archive_aggregate_pr_run": 53199248655,
+  "equations_registered": 21,
+  "finite_exact_interval_replay": "passed locally",
+  "fine_cells_examined": 576,
+  "orientation_edge_checks": 1152,
+  "exterior_seam_checks": 288,
+  "certified_spectral_edge_enclosures": 6,
+  "max_realified_dimension": 4096,
+  "lean_declarations_staged": 12,
+  "lean_kernel_status": "pending remote scoped workflow; no local Lean",
+  "all_size_proofs": "analytical; not fully mechanized",
+  "interacting_ground_state_diagonalization": false,
+  "compiled_pdf": false,
+  "physical_identification": false
+}

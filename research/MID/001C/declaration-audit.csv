@@ -1,0 +1,13 @@
+declaration,scope,status
+reflection_sign,scalar reflection sign algebra,pending-check
+seam_energy,scalar seam quadratic identity,pending-check
+sine_defect,scalar sine defect bound,pending-check
+witness_mu,scalar witness coefficient,pending-check
+separation_endpoint,rational separation bound,pending-check
+scaled_separation,scalar scaled separation,pending-check
+ground_shift,scalar common ground subtraction,pending-check
+density_partition,scalar isotype weight partition,pending-check
+normalized_weight,scalar normalized source weight,pending-check
+modulation_coefficient,scalar degree-four constant,pending-check
+residual_margin,scalar positive certificate margin,pending-check
+moment_window,scalar tightness window bound,pending-check
