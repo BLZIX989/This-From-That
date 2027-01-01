@@ -1,0 +1,16 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002I.01,Original H=H_U+H_E+aT,FM.14-19,fixed canonical or variable conditional,preserved canonical,canonical
+REC.002I.02,O_f=N^-1/2 sum f_x(n_x-24); F_f=(1-P0)O_f Omega,REC.002G.15,physical half-filled ground,inherited normalization,definition
+REC.002I.03,0<=M_f<=48|a|C_g^2 h^2 Lip(f)^2,REC.002G.16-17,smooth real samples,"inherited, pointwise in couplings",analytic
+REC.002I.04,int E d|mu_fg|<=sqrt(M_f M_g),REC.002I.03; REC.002H.02,finite spectral decomposition,cross first moment,analytic; scoped Lean comparison
+REC.002I.05,|chi_fg(t)|<=96t|a|C_g^2h^2 Lip(f)Lip(g)/hbar^2,REC.002I.04; REC.002H.09,fixed clock and counting normalization,smooth two-point response,analytic
+REC.002I.06,limsup |a_m| h_m^2>0,REC.002I.05,nonzero fixed-horizon smooth response along subsequence,necessary only,analytic
+REC.002I.07,"e_x=H_U,x+1/2 sum incident (H_E,b+aT_b)",FM.14-19,symmetric allocation,local energy convention,definition
+REC.002I.08,||d_x||<=12U+2kappa; ||q_x||<=96|a|,REC.002H.12; REC.002I.07,"degree four, 24 flags",local operator norms,analytic
+REC.002I.09,"J_xy=i[e_x,e_y]/hbar; J_yx=-J_xy; dot e_x=-sum J_xy",REC.002I.07,Heisenberg dynamics,exact microscopic energy continuity,analytic
+REC.002I.10,||J_xy||<=2A(2D+A)/hbar,REC.002I.08-09,commuting diagonal parts,current upper bound,analytic
+REC.002I.11,dot E(f)=N^-1 sum_{x<y}(f_y-f_x) J_xy,REC.002I.09,average energy; arbitrary orientation,weak continuity,analytic; exact scalar replay
+REC.002I.12,"||E(f,t)-E(f,0)||<=32 C_g Lip(f)|t| h A(2D+A)/hbar",REC.002I.08-11,distance-two support; degree four,averaged energy freezing at fixed couplings,analytic; graph replay; scoped Lean
+REC.002I.13,exp(-it sH/hbar)=exp(-i(st)H/hbar),FM.20; REC.002I.01,positive common scale,clock equivalence,analytic
+REC.002I.14,Q_m=s_m|a|/m^2; B_m=3s_m kappa; Q_m/B_m=|a|/(3kappa m^2),REC.002F.16-17,specified scalar/flux benchmarks; common scaling,exact ratio,analytic; exact replay; scoped Lean
+REC.002I.15,no s_m with both Q_m and B_m tending to finite positive values,REC.002I.14,conditional on both benchmark scales,common scale obstruction,analytic
