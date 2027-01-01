@@ -1,0 +1,80 @@
+{
+  "kind": "research gates only",
+  "nodes": [
+    "archive",
+    "finite kernels",
+    "LSR-MILL-002",
+    "actual transport refinement",
+    "uniform limits",
+    "sector cone",
+    "YM",
+    "NS",
+    "PNP",
+    "RH",
+    "PC",
+    "HC",
+    "BSD"
+  ],
+  "edges": [
+    {
+      "from": "archive",
+      "to": "finite kernels",
+      "kind": "execution prerequisite"
+    },
+    {
+      "from": "finite kernels",
+      "to": "LSR-MILL-002",
+      "kind": "execution prerequisite"
+    },
+    {
+      "from": "LSR-MILL-002",
+      "to": "actual transport refinement",
+      "kind": "execution prerequisite"
+    },
+    {
+      "from": "actual transport refinement",
+      "to": "uniform limits",
+      "kind": "execution prerequisite"
+    },
+    {
+      "from": "uniform limits",
+      "to": "sector cone",
+      "kind": "execution prerequisite"
+    },
+    {
+      "from": "finite kernels",
+      "to": "YM",
+      "kind": "independent closure track"
+    },
+    {
+      "from": "finite kernels",
+      "to": "NS",
+      "kind": "independent closure track"
+    },
+    {
+      "from": "finite kernels",
+      "to": "PNP",
+      "kind": "independent closure track"
+    },
+    {
+      "from": "finite kernels",
+      "to": "RH",
+      "kind": "independent closure track"
+    },
+    {
+      "from": "finite kernels",
+      "to": "PC",
+      "kind": "independent closure track"
+    },
+    {
+      "from": "finite kernels",
+      "to": "HC",
+      "kind": "independent closure track"
+    },
+    {
+      "from": "finite kernels",
+      "to": "BSD",
+      "kind": "independent closure track"
+    }
+  ]
+}

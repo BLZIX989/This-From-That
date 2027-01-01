@@ -1,0 +1,18 @@
+id,required_condition,source_status,discharge
+PNP.001,Formal computational model,P,consult source; explicit proof or citation required
+PNP.002,Input encoding and resource accounting,P,consult source; explicit proof or citation required
+PNP.003,Deterministic polynomial time,P,consult source; explicit proof or citation required
+PNP.004,Polynomial witness verification,P,consult source; explicit proof or citation required
+PNP.005,Inclusion \\(\mathbf P\subseteq\mathbf{NP}\\),P,consult source; explicit proof or citation required
+PNP.006,Polynomial-time reductions,P,consult source; explicit proof or citation required
+PNP.007,NP-completeness,P,consult source; explicit proof or citation required
+PNP.008,Exact constraint representation,P,consult source; explicit proof or citation required
+PNP.009,Computational search reconstruction,C,consult source; explicit proof or citation required
+PNP.010,Universal polynomial SAT algorithm,O,consult source; explicit proof or citation required
+PNP.011,Unrestricted computational lower bound,O,consult source; explicit proof or citation required
+PNP.012,Circuit and machine correspondence,P,consult source; explicit proof or citation required
+PNP.013,Relativization barrier,P,consult source; explicit proof or citation required
+PNP.014,Natural proofs barrier,P/C,consult source; explicit proof or citation required
+PNP.015,Algebrization barrier,P,consult source; explicit proof or citation required
+PNP.016,Final equality or separation theorem,O,consult source; explicit proof or citation required
+PNP.017,Formal verification and publication,Pending,consult source; explicit proof or citation required

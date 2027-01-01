@@ -1,0 +1,9 @@
+track,scope,status
+YM,A finite averaging projection is idempotent when the group action is unitary and Haar averaging is invariant.,pending Lean replay
+NS,The nonlinear transfer is skew under the incompressibility and boundary assumptions.,pending Lean replay
+PNP,A nonnegative integer constraint energy is zero exactly on satisfying witnesses; counting costs remain explicit.,pending Lean replay
+RH,A positive measure has nonnegative quadratic moment expressions; zeta realization is not established.,pending Lean replay
+PC,The normalized round-sphere scalar-curvature/volume scaling is constant.,pending Lean replay
+HC,Signed boundary composition vanishes; algebraic cycles require a separate theorem.,pending Lean replay
+BSD,Local factors encode point counts; analytic rank is separate.,pending Lean replay
+LSR,coercivity scalar arithmetic and uniform refinement estimate,pending Lean replay

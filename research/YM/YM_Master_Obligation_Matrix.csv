@@ -1,0 +1,17 @@
+id,obligation,TFT_connection,source_status,source,line,assessment
+YM.001,General compact simple gauge group,"GAUGE, REL",C,Pasted text(20270101-064304).txt,107,inherited; not recertified
+YM.002,Gauge-invariant microscopic dynamics,"CAL, DYN",P/C,Pasted text(20270101-064304).txt,108,inherited; not recertified
+YM.003,Physical Hilbert space,"CAL, SLR",P — finite models,Pasted text(20270101-064304).txt,109,inherited; not recertified
+YM.004,Self-adjoint Hamiltonian,"SLR, BRIDGE",P — finite models,Pasted text(20270101-064304).txt,110,inherited; not recertified
+YM.005,Unique physical vacuum,"SLR, SPG",C,Pasted text(20270101-064304).txt,111,inherited; not recertified
+YM.006,Positive Euclidean measure or OS functional,"BRIDGE, formal companion",O,Pasted text(20270101-064304).txt,112,inherited; not recertified
+YM.007,Reflection positivity,Formal companion,O,Pasted text(20270101-064304).txt,113,inherited; not recertified
+YM.008,Four-dimensional continuum limit,"GEO, REL, BRIDGE",O,Pasted text(20270101-064304).txt,114,inherited; not recertified
+YM.009,Euclidean and Poincaré invariance,BRIDGE,O,Pasted text(20270101-064304).txt,115,inherited; not recertified
+YM.010,Local gauge-invariant fields,"CAL, GAUGE",C/O,Pasted text(20270101-064304).txt,116,inherited; not recertified
+YM.011,Einstein causality,BRIDGE,O,Pasted text(20270101-064304).txt,117,inherited; not recertified
+YM.012,UV renormalization control,"RG, BRIDGE",O,Pasted text(20270101-064304).txt,118,inherited; not recertified
+YM.013,Infinite-volume convergence,"SLR, SPG",O,Pasted text(20270101-064304).txt,119,inherited; not recertified
+YM.014,Nontrivial interacting continuum theory,"SLR, BRIDGE",O,Pasted text(20270101-064304).txt,120,inherited; not recertified
+YM.015,Strict positive continuum mass gap,"SPG, SLR",C/O,Pasted text(20270101-064304).txt,121,inherited; not recertified
+YM.016,Wightman/OS reconstruction and closure,"Volume II, YM closure theorem",C,Pasted text(20270101-064304).txt,122,inherited; not recertified

@@ -1,0 +1,38 @@
+{
+  "kind": "execution order, not theorem implication",
+  "nodes": [
+    {
+      "id": "HC.001",
+      "obligation": "Smooth projective complex variety and rational cohomology"
+    },
+    {
+      "id": "HC.002",
+      "obligation": "Hodge decomposition and rational (p,p) classes"
+    },
+    {
+      "id": "HC.003",
+      "obligation": "Algebraic cycle class and comparison map"
+    },
+    {
+      "id": "HC.004",
+      "obligation": "Every rational Hodge class lies in rational cycle span"
+    }
+  ],
+  "edges": [
+    {
+      "from": "HC.001",
+      "to": "HC.002",
+      "kind": "review sequence"
+    },
+    {
+      "from": "HC.002",
+      "to": "HC.003",
+      "kind": "review sequence"
+    },
+    {
+      "from": "HC.003",
+      "to": "HC.004",
+      "kind": "review sequence"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+id,source,line,verbatim_occurrence,assessment
+PNP–001,Pasted text (3)(2).txt,3,## **TFT–PNP–001 | Computational Complexity and Algorithmic Separation Research Codex**,source occurrence; proof status not inferred
+PNP.001,Pasted text (3)(2).txt,62,"| PNP.001 | Formal computational model                    | DYN, formal systems             | P       |",source occurrence; proof status not inferred
+PNP.002,Pasted text (3)(2).txt,63,| PNP.002 | Input encoding and resource accounting        | Reproducibility                 | P       |,source occurrence; proof status not inferred
+PNP.003,Pasted text (3)(2).txt,64,| PNP.003 | Deterministic polynomial time                 | Computational dynamics          | P       |,source occurrence; proof status not inferred
+PNP.004,Pasted text (3)(2).txt,65,"| PNP.004 | Polynomial witness verification               | CAL, constraints                | P       |",source occurrence; proof status not inferred
+PNP.005,Pasted text (3)(2).txt,66,| PNP.005 | Inclusion \\(\mathbf P\subseteq\mathbf{NP}\\) | Logical implication             | P       |,source occurrence; proof status not inferred
+PNP.006,Pasted text (3)(2).txt,67,"| PNP.006 | Polynomial-time reductions                    | REL, structural transformations | P       |",source occurrence; proof status not inferred
+PNP.007,Pasted text (3)(2).txt,68,| PNP.007 | NP-completeness                               | Cook–Levin                      | P       |,source occurrence; proof status not inferred
+PNP.008,Pasted text (3)(2).txt,69,"| PNP.008 | Exact constraint representation               | CAL, spectral methods           | P       |",source occurrence; proof status not inferred
+PNP.009,Pasted text (3)(2).txt,70,"| PNP.009 | Computational search reconstruction           | SLR, BRIDGE                     | C       |",source occurrence; proof status not inferred
+PNP.010,Pasted text (3)(2).txt,71,| PNP.010 | Universal polynomial SAT algorithm            | Algorithmic closure             | O       |,source occurrence; proof status not inferred
+PNP.011,Pasted text (3)(2).txt,72,| PNP.011 | Unrestricted computational lower bound        | Complexity separation           | O       |,source occurrence; proof status not inferred
+PNP.012,Pasted text (3)(2).txt,73,| PNP.012 | Circuit and machine correspondence            | BRIDGE                          | P       |,source occurrence; proof status not inferred
+PNP.013,Pasted text (3)(2).txt,74,| PNP.013 | Relativization barrier                        | Obstruction registry            | P       |,source occurrence; proof status not inferred
+PNP.014,Pasted text (3)(2).txt,75,| PNP.014 | Natural proofs barrier                        | Obstruction registry            | P/C     |,source occurrence; proof status not inferred
+PNP.015,Pasted text (3)(2).txt,76,| PNP.015 | Algebrization barrier                         | Obstruction registry            | P       |,source occurrence; proof status not inferred
+PNP.016,Pasted text (3)(2).txt,77,| PNP.016 | Final equality or separation theorem          | PNP closure                     | O       |,source occurrence; proof status not inferred
+PNP.017,Pasted text (3)(2).txt,78,"| PNP.017 | Formal verification and publication           | Lean, external review           | Pending |",source occurrence; proof status not inferred
+PNP.018,Pasted text (3)(2).txt,102,"\\[ \chi_L(x)= \begin{cases} 1,&x\in L,\\\ 0,&x\notin L. \end{cases} \tag{PNP.018} \\]",source occurrence; proof status not inferred
+PNP.019,Pasted text (3)(2).txt,112,\\[ \boxed{ C\_{t+1}=\delta\_{\mathfrak M}(C_t). } \tag{PNP.019} \\],source occurrence; proof status not inferred
+PNP.020,Pasted text (3)(2).txt,122,\\[ \boxed{ \mathbf P= \bigcup\_{k\geq1}\operatorname{DTIME}(n^k). } \tag{PNP.020} \\],source occurrence; proof status not inferred
+PNP.021,Pasted text (3)(2).txt,140,\\[ \boxed{ \mathbf{NP} = \bigcup\_{k\geq1}\operatorname{NTIME}(n^k). } \tag{PNP.021} \\],source occurrence; proof status not inferred
+PNP.022,Pasted text (3)(2).txt,144,"\\[ \boxed{ x\in L \iff \exists w,\quad |w|\leq p(|x|),\quad V(x,w)=1, } \tag{PNP.022} \\]",source occurrence; proof status not inferred
+PNP.023,Pasted text (3)(2).txt,172,\\[ \boxed{\mathbf P\subseteq\mathbf{NP}.} \tag{PNP.023} \\],source occurrence; proof status not inferred
+PNP.024,Pasted text (3)(2).txt,192,\\[ \boxed{ x\in L_1 \iff r(x)\in L_2. } \tag{PNP.024} \\],source occurrence; proof status not inferred
+PNP.025,Pasted text (3)(2).txt,206,\\[ \boxed{ \mathrm{SAT}\in\mathbf P \iff \mathbf P=\mathbf{NP}. } \tag{PNP.025} \\],source occurrence; proof status not inferred
+PNP.026,Pasted text (3)(2).txt,220,"\\[ \Phi(x)= \bigwedge\_{a=1}^{m}C_a(x), \tag{PNP.026} \\]",source occurrence; proof status not inferred
+PNP.027,Pasted text (3)(2).txt,230,\\[ \boxed{ \Phi(x)=1 \iff C_a(x)=1\quad\forall a. } \tag{PNP.027} \\],source occurrence; proof status not inferred
+PNP.028,Pasted text (3)(2).txt,263,\\[ \boxed{ H\_\Phi(x)=\sum\_{a=1}^{m}h_a(x). } \tag{PNP.028} \\],source occurrence; proof status not inferred
+PNP.029,Pasted text (3)(2).txt,273,\\[ \boxed{ \Phi\text{ satisfiable} \iff \min_xH\_\Phi(x)=0. } \tag{PNP.029} \\],source occurrence; proof status not inferred
+PNP.030,Pasted text (3)(2).txt,281,"\\[ \widehat H\_\Phi = \sum\_{x\in\\{0,1\\}^n} H\_\Phi(x)|x\rangle\langle x|. \tag{PNP.030} \\]",source occurrence; proof status not inferred
+PNP.031,Pasted text (3)(2).txt,289,\\[ \boxed{ E_0(\widehat H\_\Phi)=0 \iff \Phi\in\mathrm{SAT}. } \tag{PNP.031} \\],source occurrence; proof status not inferred
+PNP.032,Pasted text (3)(2).txt,307,\\[ \boxed{ \text{Positive spectral separation} \not\Rightarrow \text{Efficient spectral reconstruction}. } \tag{PNP.032} \\],source occurrence; proof status not inferred
+PNP.033,Pasted text (3)(2).txt,361,\\[ \boxed{ Z\_\Phi(\beta) = \sum_xe^{-\beta H\_\Phi(x)}. } \tag{PNP.033} \\],source occurrence; proof status not inferred
+PNP.034,Pasted text (3)(2).txt,375,\\[ \boxed{ \lim\_{\beta\to\infty}Z\_\Phi(\beta) = \\#\mathrm{SAT}(\Phi). } \tag{PNP.034} \\],source occurrence; proof status not inferred
+PNP.035,Pasted text (3)(2).txt,397,"\\[ \boxed{ \begin{aligned} \Phi\text{ satisfiable} &\Rightarrow Z\_\Phi(\beta)\geq1,\\\ \Phi\text{ unsatisfiable} &\Rightarrow Z\_\Phi(\beta)\leq\frac14. \end{aligned} } \tag{PNP.035} \\]",source occurrence; proof status not inferred
+PNP.036,Pasted text (3)(2).txt,490,"\\[ \boxed{ \forall M\text{ deciding SAT}, \quad \forall k\geq1,\quad T_M(n)\notin O(n^k). } \tag{PNP.036} \\]",source occurrence; proof status not inferred
+PNP.037,Pasted text (3)(2).txt,534,\\[ \mathcal C_L(n) = \min\_{C_n} \operatorname{size}(C_n). \tag{PNP.037} \\],source occurrence; proof status not inferred
+PNP.038,Pasted text (3)(2).txt,538,"\\[ \boxed{ \mathbf{P/poly} = \left\\{ L:\exists k,\ \mathcal C_L(n)=O(n^k) \right\\}. } \tag{PNP.038} \\]",source occurrence; proof status not inferred
+PNP.039,Pasted text (3)(2).txt,542,\\[ \boxed{\mathbf P\subseteq\mathbf{P/poly}.} \tag{PNP.039} \\],source occurrence; proof status not inferred
+PNP.040,Pasted text (3)(2).txt,546,\\[ \boxed{ \mathbf{NP}\not\subseteq\mathbf{P/poly} \Rightarrow \mathbf P\neq\mathbf{NP}. } \tag{PNP.040} \\],source occurrence; proof status not inferred
+PNP.041,Pasted text (3)(2).txt,577,\\[ \boxed{ \mathbf P^B\neq\mathbf{NP}^B. } \tag{PNP.041} \\],source occurrence; proof status not inferred
+PNP.042,Pasted text (3)(2).txt,656,\\[ \boxed{ \text{Identical solution space} \not\Rightarrow \text{Identical computational complexity}. } \tag{PNP.042} \\],source occurrence; proof status not inferred
+PNP–043,Pasted text (3)(2).txt,674,### **TFT–PNP–043 — Spectral invariants do not determine witness reconstruction**,source occurrence; proof status not inferred
+PNP–044,Pasted text (3)(2).txt,746,### **TFT–PNP–044 — Constructive algorithmic closure**,source occurrence; proof status not inferred
+PNP–045,Pasted text (3)(2).txt,804,### **TFT–PNP–045 — Universal circuit lower-bound closure**,source occurrence; proof status not inferred
+PNP.045,Pasted text (3)(2).txt,812,"\\[ \boxed{ \forall k\geq1,\quad \mathcal C\_{L\_\*}(n)\notin O(n^k). } \tag{PNP.045} \\]",source occurrence; proof status not inferred
+PNP.046,Pasted text (3)(2).txt,862,"\\[ \operatorname{perm}(X) = \sum\_{\sigma\in S_n} \prod\_{i=1}^{n}X\_{i,\sigma(i)}. \tag{PNP.046} \\]",source occurrence; proof status not inferred
+PNP.047,Pasted text (3)(2).txt,866,"\\[ \det(X) = \sum\_{\sigma\in S_n} \operatorname{sgn}(\sigma) \prod\_{i=1}^{n}X\_{i,\sigma(i)}. \tag{PNP.047} \\]",source occurrence; proof status not inferred
+PNP.048,Pasted text (3)(2).txt,916,"\\[ \boxed{ \exists s\in\\{0,1\\}^{|S|}: \mathrm{SAT}(\Phi_A|\_s) \land \mathrm{SAT}(\Phi_B|\_s). } \tag{PNP.048} \\]",source occurrence; proof status not inferred
+PNP.049,Pasted text (3)(2).txt,932,"\\[ \boxed{ T(n,w)=2^{O(w)}\operatorname{poly}(n). } \tag{PNP.049} \\]",source occurrence; proof status not inferred
+PNP.050,Pasted text (3)(2).txt,972,\\[ \mathcal B_j=2^{w_j}. \tag{PNP.050} \\],source occurrence; proof status not inferred
+PNP.051,Pasted text (3)(2).txt,1002,\\[ \boxed{ \mathbf{NP}=\mathbf{coNP} \iff \text{a polynomially bounded propositional proof system exists}. } \tag{PNP.051} \\],source occurrence; proof status not inferred
+PNP.052,Pasted text (3)(2).txt,1027,\\[ \boxed{ \mathbf P\subseteq\mathbf{BPP} \subseteq\mathbf{BQP}. } \tag{PNP.052} \\],source occurrence; proof status not inferred
+PNP.053,Pasted text (3)(2).txt,1058,"\\[ \Delta\_{\min} = \inf\_{s\in[0,1]} \big(E_1(s)-E_0(s)\big). \tag{PNP.053} \\]",source occurrence; proof status not inferred
+PNP.054,Pasted text (3)(2).txt,1094,\\[ \boxed{ \mathfrak A\_{\mathrm{PNP}} = \bigcap\_{j=1}^{10} \\{\mathfrak M:C_j(\mathfrak M)=1\\}. } \tag{PNP.054} \\],source occurrence; proof status not inferred
+PNP–001,Pasted text (3)(2).txt,1172,| 1        | TFT–PNP–001   | Master obligation matrix                               |,source occurrence; proof status not inferred
+PNP–002,Pasted text (3)(2).txt,1173,| 2        | TFT–PNP–002   | Constraint Hamiltonian and exact spectral encoding     |,source occurrence; proof status not inferred
+PNP–003,Pasted text (3)(2).txt,1174,| 3        | TFT–PNP–003   | Spectral information-loss theorems                     |,source occurrence; proof status not inferred
+PNP–004,Pasted text (3)(2).txt,1175,| 4        | TFT–PNP–004   | Partition-function complexity and approximation bounds |,source occurrence; proof status not inferred
+PNP–005,Pasted text (3)(2).txt,1176,| 5        | TFT–PNP–005   | Constraint decomposition and separator complexity      |,source occurrence; proof status not inferred
+PNP–006,Pasted text (3)(2).txt,1177,| 6        | TFT–PNP–006   | Polynomial reductions and resource preservation        |,source occurrence; proof status not inferred
+PNP–007,Pasted text (3)(2).txt,1178,| 7        | TFT–PNP–007   | Restricted circuit and proof-system lower bounds       |,source occurrence; proof status not inferred
+PNP–008,Pasted text (3)(2).txt,1179,| 8        | TFT–PNP–008   | Algebraic and geometric invariants                     |,source occurrence; proof status not inferred
+PNP–009,Pasted text (3)(2).txt,1180,| 9        | TFT–PNP–009   | Proof-barrier compatibility analysis                   |,source occurrence; proof status not inferred
+PNP–010,Pasted text (3)(2).txt,1181,| 10       | TFT–PNP–010   | General-model algorithm or lower bound                 |,source occurrence; proof status not inferred
+PNP–011,Pasted text (3)(2).txt,1182,| 11       | TFT–PNP–011   | Formal closure and independent verification            |,source occurrence; proof status not inferred
+PNP–002,Pasted text (3)(2).txt,1277,"### **TFT–PNP–002 — Constraint Spectra, Information Loss and Computational Reconstruction**",source occurrence; proof status not inferred
+PNP.055,Pasted text (3)(2).txt,1281,"\\[ \boxed{ \widehat H\_\Phi = \sum\_{a=1}^{m}\widehat h_a, \qquad \widehat h_a^2=\widehat h_a. } \tag{PNP.055} \\]",source occurrence; proof status not inferred
+PNP.056,Pasted text (3)(2).txt,1291,\\[ \boxed{ P\_{\mathrm{SAT}} = \prod\_{a=1}^{m}(I-\widehat h_a). } \tag{PNP.056} \\],source occurrence; proof status not inferred
+PNP.057,Pasted text (3)(2).txt,1295,\\[ \boxed{ \operatorname{rank}P\_{\mathrm{SAT}} = \\#\mathrm{SAT}(\Phi). } \tag{PNP.057} \\],source occurrence; proof status not inferred

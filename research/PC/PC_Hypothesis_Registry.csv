@@ -1,0 +1,19 @@
+id,required_condition,source_status,discharge
+PC.002,Closed 3-manifold definition,P,consult source; explicit proof or citation required
+PC.003,Fundamental group and simple connectivity,P,consult source; explicit proof or citation required
+PC.004,Smooth Riemannian realization,P,consult source; explicit proof or citation required
+PC.005,Ricci flow evolution,P,consult source; explicit proof or citation required
+PC.006,Short-time existence,P,consult source; explicit proof or citation required
+PC.007,Curvature evolution identities,P,consult source; explicit proof or citation required
+PC.008,Hamilton–Ivey pinching,P/R,consult source; explicit proof or citation required
+PC.009,Perelman entropy monotonicity,P/R,consult source; explicit proof or citation required
+PC.010,No local collapsing,P/R,consult source; explicit proof or citation required
+PC.011,Blow-up and singularity models,P/R,consult source; explicit proof or citation required
+PC.012,Canonical neighborhood theorem,P/R,consult source; explicit proof or citation required
+PC.013,Ricci flow with surgery,P/R,consult source; explicit proof or citation required
+PC.014,Topological bookkeeping,P/R,consult source; explicit proof or citation required
+PC.015,Finite-time extinction,P/R,consult source; explicit proof or citation required
+PC.016,Spherical topology classification,P,consult source; explicit proof or citation required
+PC.017,Poincaré conjecture,P,consult source; explicit proof or citation required
+PC.018,Independent TFT reconstruction,O,consult source; explicit proof or citation required
+PC.019,Comprehensive Lean formalization,O,consult source; explicit proof or citation required

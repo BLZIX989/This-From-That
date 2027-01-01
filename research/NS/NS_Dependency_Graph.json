@@ -1,0 +1,146 @@
+{
+  "kind": "execution order, not theorem implication",
+  "nodes": [
+    {
+      "id": "NS.001",
+      "obligation": "Three-dimensional dynamical equations"
+    },
+    {
+      "id": "NS.002",
+      "obligation": "Admissible initial-data space"
+    },
+    {
+      "id": "NS.003",
+      "obligation": "Incompressibility constraint"
+    },
+    {
+      "id": "NS.004",
+      "obligation": "Pressure reconstruction"
+    },
+    {
+      "id": "NS.005",
+      "obligation": "Local smooth existence"
+    },
+    {
+      "id": "NS.006",
+      "obligation": "Kinetic energy inequality"
+    },
+    {
+      "id": "NS.007",
+      "obligation": "Global weak existence"
+    },
+    {
+      "id": "NS.008",
+      "obligation": "Vorticity evolution"
+    },
+    {
+      "id": "NS.009",
+      "obligation": "Vortex-stretching control"
+    },
+    {
+      "id": "NS.010",
+      "obligation": "Spectral energy-transfer identities"
+    },
+    {
+      "id": "NS.011",
+      "obligation": "Scale-critical norm control"
+    },
+    {
+      "id": "NS.012",
+      "obligation": "Uniform ultraviolet estimates"
+    },
+    {
+      "id": "NS.013",
+      "obligation": "Strong continuum convergence"
+    },
+    {
+      "id": "NS.014",
+      "obligation": "Global smooth existence"
+    },
+    {
+      "id": "NS.015",
+      "obligation": "Admissible finite-time breakdown"
+    },
+    {
+      "id": "NS.016",
+      "obligation": "Independent verification"
+    }
+  ],
+  "edges": [
+    {
+      "from": "NS.001",
+      "to": "NS.002",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.002",
+      "to": "NS.003",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.003",
+      "to": "NS.004",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.004",
+      "to": "NS.005",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.005",
+      "to": "NS.006",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.006",
+      "to": "NS.007",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.007",
+      "to": "NS.008",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.008",
+      "to": "NS.009",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.009",
+      "to": "NS.010",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.010",
+      "to": "NS.011",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.011",
+      "to": "NS.012",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.012",
+      "to": "NS.013",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.013",
+      "to": "NS.014",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.014",
+      "to": "NS.015",
+      "kind": "review sequence"
+    },
+    {
+      "from": "NS.015",
+      "to": "NS.016",
+      "kind": "review sequence"
+    }
+  ]
+}

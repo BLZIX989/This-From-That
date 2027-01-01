@@ -1,0 +1,94 @@
+track,id,obligation,TFT_connection,source_status,source,line,assessment
+YM,YM.001,General compact simple gauge group,"GAUGE, REL",C,Pasted text(20270101-064304).txt,107,inherited; not recertified
+YM,YM.002,Gauge-invariant microscopic dynamics,"CAL, DYN",P/C,Pasted text(20270101-064304).txt,108,inherited; not recertified
+YM,YM.003,Physical Hilbert space,"CAL, SLR",P — finite models,Pasted text(20270101-064304).txt,109,inherited; not recertified
+YM,YM.004,Self-adjoint Hamiltonian,"SLR, BRIDGE",P — finite models,Pasted text(20270101-064304).txt,110,inherited; not recertified
+YM,YM.005,Unique physical vacuum,"SLR, SPG",C,Pasted text(20270101-064304).txt,111,inherited; not recertified
+YM,YM.006,Positive Euclidean measure or OS functional,"BRIDGE, formal companion",O,Pasted text(20270101-064304).txt,112,inherited; not recertified
+YM,YM.007,Reflection positivity,Formal companion,O,Pasted text(20270101-064304).txt,113,inherited; not recertified
+YM,YM.008,Four-dimensional continuum limit,"GEO, REL, BRIDGE",O,Pasted text(20270101-064304).txt,114,inherited; not recertified
+YM,YM.009,Euclidean and Poincaré invariance,BRIDGE,O,Pasted text(20270101-064304).txt,115,inherited; not recertified
+YM,YM.010,Local gauge-invariant fields,"CAL, GAUGE",C/O,Pasted text(20270101-064304).txt,116,inherited; not recertified
+YM,YM.011,Einstein causality,BRIDGE,O,Pasted text(20270101-064304).txt,117,inherited; not recertified
+YM,YM.012,UV renormalization control,"RG, BRIDGE",O,Pasted text(20270101-064304).txt,118,inherited; not recertified
+YM,YM.013,Infinite-volume convergence,"SLR, SPG",O,Pasted text(20270101-064304).txt,119,inherited; not recertified
+YM,YM.014,Nontrivial interacting continuum theory,"SLR, BRIDGE",O,Pasted text(20270101-064304).txt,120,inherited; not recertified
+YM,YM.015,Strict positive continuum mass gap,"SPG, SLR",C/O,Pasted text(20270101-064304).txt,121,inherited; not recertified
+YM,YM.016,Wightman/OS reconstruction and closure,"Volume II, YM closure theorem",C,Pasted text(20270101-064304).txt,122,inherited; not recertified
+NS,NS.001,Three-dimensional dynamical equations,Continuum dynamics,P,Pasted text (2)(20270101-064416).txt,58,inherited; not recertified
+NS,NS.002,Admissible initial-data space,BRIDGE,P,Pasted text (2)(20270101-064416).txt,59,inherited; not recertified
+NS,NS.003,Incompressibility constraint,"CAL, constrained operators",P,Pasted text (2)(20270101-064416).txt,60,inherited; not recertified
+NS,NS.004,Pressure reconstruction,"REL, operator projection",P,Pasted text (2)(20270101-064416).txt,61,inherited; not recertified
+NS,NS.005,Local smooth existence,Established PDE theory,P,Pasted text (2)(20270101-064416).txt,62,inherited; not recertified
+NS,NS.006,Kinetic energy inequality,Positive operator structure,P,Pasted text (2)(20270101-064416).txt,63,inherited; not recertified
+NS,NS.007,Global weak existence,Functional analysis,P,Pasted text (2)(20270101-064416).txt,64,inherited; not recertified
+NS,NS.008,Vorticity evolution,Nonlinear response,P,Pasted text (2)(20270101-064416).txt,65,inherited; not recertified
+NS,NS.009,Vortex-stretching control,Tensor response,O,Pasted text (2)(20270101-064416).txt,66,inherited; not recertified
+NS,NS.010,Spectral energy-transfer identities,"SPG, SLR",P,Pasted text (2)(20270101-064416).txt,67,inherited; not recertified
+NS,NS.011,Scale-critical norm control,"RG, BRIDGE",O,Pasted text (2)(20270101-064416).txt,68,inherited; not recertified
+NS,NS.012,Uniform ultraviolet estimates,"SLR, BRIDGE",O,Pasted text (2)(20270101-064416).txt,69,inherited; not recertified
+NS,NS.013,Strong continuum convergence,BRIDGE,C/O,Pasted text (2)(20270101-064416).txt,70,inherited; not recertified
+NS,NS.014,Global smooth existence,NS closure,O,Pasted text (2)(20270101-064416).txt,71,inherited; not recertified
+NS,NS.015,Admissible finite-time breakdown,Obstruction registry,O,Pasted text (2)(20270101-064416).txt,72,inherited; not recertified
+NS,NS.016,Independent verification,"Lean, reproducibility",Pending,Pasted text (2)(20270101-064416).txt,73,inherited; not recertified
+PNP,PNP.001,Formal computational model,"DYN, formal systems",P,Pasted text (3)(2).txt,62,inherited; not recertified
+PNP,PNP.002,Input encoding and resource accounting,Reproducibility,P,Pasted text (3)(2).txt,63,inherited; not recertified
+PNP,PNP.003,Deterministic polynomial time,Computational dynamics,P,Pasted text (3)(2).txt,64,inherited; not recertified
+PNP,PNP.004,Polynomial witness verification,"CAL, constraints",P,Pasted text (3)(2).txt,65,inherited; not recertified
+PNP,PNP.005,Inclusion \\(\mathbf P\subseteq\mathbf{NP}\\),Logical implication,P,Pasted text (3)(2).txt,66,inherited; not recertified
+PNP,PNP.006,Polynomial-time reductions,"REL, structural transformations",P,Pasted text (3)(2).txt,67,inherited; not recertified
+PNP,PNP.007,NP-completeness,Cook–Levin,P,Pasted text (3)(2).txt,68,inherited; not recertified
+PNP,PNP.008,Exact constraint representation,"CAL, spectral methods",P,Pasted text (3)(2).txt,69,inherited; not recertified
+PNP,PNP.009,Computational search reconstruction,"SLR, BRIDGE",C,Pasted text (3)(2).txt,70,inherited; not recertified
+PNP,PNP.010,Universal polynomial SAT algorithm,Algorithmic closure,O,Pasted text (3)(2).txt,71,inherited; not recertified
+PNP,PNP.011,Unrestricted computational lower bound,Complexity separation,O,Pasted text (3)(2).txt,72,inherited; not recertified
+PNP,PNP.012,Circuit and machine correspondence,BRIDGE,P,Pasted text (3)(2).txt,73,inherited; not recertified
+PNP,PNP.013,Relativization barrier,Obstruction registry,P,Pasted text (3)(2).txt,74,inherited; not recertified
+PNP,PNP.014,Natural proofs barrier,Obstruction registry,P/C,Pasted text (3)(2).txt,75,inherited; not recertified
+PNP,PNP.015,Algebrization barrier,Obstruction registry,P,Pasted text (3)(2).txt,76,inherited; not recertified
+PNP,PNP.016,Final equality or separation theorem,PNP closure,O,Pasted text (3)(2).txt,77,inherited; not recertified
+PNP,PNP.017,Formal verification and publication,"Lean, external review",Pending,Pasted text (3)(2).txt,78,inherited; not recertified
+RH,RH.003,Dirichlet series convergence,Arithmetic codex,P,Pasted text (4)(1).txt,54,inherited; not recertified
+RH,RH.004,Euler prime product,Arithmetic products,P,Pasted text (4)(1).txt,55,inherited; not recertified
+RH,RH.005,Meromorphic continuation,"BRIDGE, analytic reconstruction",P,Pasted text (4)(1).txt,56,inherited; not recertified
+RH,RH.006,Functional equation,Symmetry invariants,P,Pasted text (4)(1).txt,57,inherited; not recertified
+RH,RH.007,Classification of trivial zeros,Analytic structure,P,Pasted text (4)(1).txt,58,inherited; not recertified
+RH,RH.008,Critical-strip confinement,Zero-location theory,P,Pasted text (4)(1).txt,59,inherited; not recertified
+RH,RH.009,Completed entire zeta function,Spectral codex,P,Pasted text (4)(1).txt,60,inherited; not recertified
+RH,RH.010,Prime–zero explicit formulas,Arithmetic spectral duality,P,Pasted text (4)(1).txt,61,inherited; not recertified
+RH,RH.011,Zero-counting asymptotics,Spectral density,P,Pasted text (4)(1).txt,62,inherited; not recertified
+RH,RH.012,Li positivity equivalence,"SPG, moment inequalities",P,Pasted text (4)(1).txt,63,inherited; not recertified
+RH,RH.013,Weil positivity equivalence,Positive operators,P,Pasted text (4)(1).txt,64,inherited; not recertified
+RH,RH.014,Arithmetic moment representation,SPG,C/O,Pasted text (4)(1).txt,65,inherited; not recertified
+RH,RH.015,Self-adjoint spectral construction,"SLR, spectral reconstruction",O,Pasted text (4)(1).txt,66,inherited; not recertified
+RH,RH.016,Complete zero–spectrum correspondence,BRIDGE,O,Pasted text (4)(1).txt,67,inherited; not recertified
+RH,RH.017,Universal critical-line confinement,RH closure,O,Pasted text (4)(1).txt,68,inherited; not recertified
+RH,RH.018,Certified off-line counterexample,Obstruction registry,O,Pasted text (4)(1).txt,69,inherited; not recertified
+RH,RH.019,Formal verification and publication,"Lean, reproducibility",Pending,Pasted text (4)(1).txt,70,inherited; not recertified
+PC,PC.002,Closed 3-manifold definition,GEO,P,Pasted text (5)(1).txt,57,inherited; not recertified
+PC,PC.003,Fundamental group and simple connectivity,"REL, topology",P,Pasted text (5)(1).txt,58,inherited; not recertified
+PC,PC.004,Smooth Riemannian realization,"GEO, BRIDGE",P,Pasted text (5)(1).txt,59,inherited; not recertified
+PC,PC.005,Ricci flow evolution,DYN,P,Pasted text (5)(1).txt,60,inherited; not recertified
+PC,PC.006,Short-time existence,Evolution equations,P,Pasted text (5)(1).txt,61,inherited; not recertified
+PC,PC.007,Curvature evolution identities,"CAL, GEO",P,Pasted text (5)(1).txt,62,inherited; not recertified
+PC,PC.008,Hamilton–Ivey pinching,Curvature control,P/R,Pasted text (5)(1).txt,63,inherited; not recertified
+PC,PC.009,Perelman entropy monotonicity,Thermal and spectral codex,P/R,Pasted text (5)(1).txt,64,inherited; not recertified
+PC,PC.010,No local collapsing,Multiscale stability,P/R,Pasted text (5)(1).txt,65,inherited; not recertified
+PC,PC.011,Blow-up and singularity models,BRIDGE,P/R,Pasted text (5)(1).txt,66,inherited; not recertified
+PC,PC.012,Canonical neighborhood theorem,Local geometric reconstruction,P/R,Pasted text (5)(1).txt,67,inherited; not recertified
+PC,PC.013,Ricci flow with surgery,"REL, DYN",P/R,Pasted text (5)(1).txt,68,inherited; not recertified
+PC,PC.014,Topological bookkeeping,Constraint preservation,P/R,Pasted text (5)(1).txt,69,inherited; not recertified
+PC,PC.015,Finite-time extinction,Global evolution,P/R,Pasted text (5)(1).txt,70,inherited; not recertified
+PC,PC.016,Spherical topology classification,Topological closure,P,Pasted text (5)(1).txt,71,inherited; not recertified
+PC,PC.017,Poincaré conjecture,Millennium closure,P,Pasted text (5)(1).txt,72,inherited; not recertified
+PC,PC.018,Independent TFT reconstruction,Shared mathematical codex,O,Pasted text (5)(1).txt,73,inherited; not recertified
+PC,PC.019,Comprehensive Lean formalization,Formal companion,O,Pasted text (5)(1).txt,74,inherited; not recertified
+HC,HC.001,Smooth projective complex variety and rational cohomology,problem-specific reconstruction,R/O,authored extension,,new planning entry
+HC,HC.002,"Hodge decomposition and rational (p,p) classes",problem-specific reconstruction,R/O,authored extension,,new planning entry
+HC,HC.003,Algebraic cycle class and comparison map,problem-specific reconstruction,O,authored extension,,new planning entry
+HC,HC.004,Every rational Hodge class lies in rational cycle span,problem-specific reconstruction,O,authored extension,,new planning entry
+BSD,BSD.001,Elliptic curve over Q and minimal model,problem-specific reconstruction,R/O,authored extension,,new planning entry
+BSD,BSD.002,Local factors and analytic continuation,problem-specific reconstruction,R/O,authored extension,,new planning entry
+BSD,BSD.003,Rank and arithmetic invariants,problem-specific reconstruction,O,authored extension,,new planning entry
+BSD,BSD.004,Analytic order equals Mordell–Weil rank,problem-specific reconstruction,O,authored extension,,new planning entry
+BSD,BSD.005,Leading coefficient formula under stated hypotheses,problem-specific reconstruction,O,authored extension,,new planning entry

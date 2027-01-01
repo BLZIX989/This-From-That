@@ -1,0 +1,47 @@
+{
+  "kind": "execution order, not theorem implication",
+  "nodes": [
+    {
+      "id": "BSD.001",
+      "obligation": "Elliptic curve over Q and minimal model"
+    },
+    {
+      "id": "BSD.002",
+      "obligation": "Local factors and analytic continuation"
+    },
+    {
+      "id": "BSD.003",
+      "obligation": "Rank and arithmetic invariants"
+    },
+    {
+      "id": "BSD.004",
+      "obligation": "Analytic order equals Mordell–Weil rank"
+    },
+    {
+      "id": "BSD.005",
+      "obligation": "Leading coefficient formula under stated hypotheses"
+    }
+  ],
+  "edges": [
+    {
+      "from": "BSD.001",
+      "to": "BSD.002",
+      "kind": "review sequence"
+    },
+    {
+      "from": "BSD.002",
+      "to": "BSD.003",
+      "kind": "review sequence"
+    },
+    {
+      "from": "BSD.003",
+      "to": "BSD.004",
+      "kind": "review sequence"
+    },
+    {
+      "from": "BSD.004",
+      "to": "BSD.005",
+      "kind": "review sequence"
+    }
+  ]
+}

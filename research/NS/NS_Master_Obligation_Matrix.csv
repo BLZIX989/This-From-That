@@ -1,0 +1,17 @@
+id,obligation,TFT_connection,source_status,source,line,assessment
+NS.001,Three-dimensional dynamical equations,Continuum dynamics,P,Pasted text (2)(20270101-064416).txt,58,inherited; not recertified
+NS.002,Admissible initial-data space,BRIDGE,P,Pasted text (2)(20270101-064416).txt,59,inherited; not recertified
+NS.003,Incompressibility constraint,"CAL, constrained operators",P,Pasted text (2)(20270101-064416).txt,60,inherited; not recertified
+NS.004,Pressure reconstruction,"REL, operator projection",P,Pasted text (2)(20270101-064416).txt,61,inherited; not recertified
+NS.005,Local smooth existence,Established PDE theory,P,Pasted text (2)(20270101-064416).txt,62,inherited; not recertified
+NS.006,Kinetic energy inequality,Positive operator structure,P,Pasted text (2)(20270101-064416).txt,63,inherited; not recertified
+NS.007,Global weak existence,Functional analysis,P,Pasted text (2)(20270101-064416).txt,64,inherited; not recertified
+NS.008,Vorticity evolution,Nonlinear response,P,Pasted text (2)(20270101-064416).txt,65,inherited; not recertified
+NS.009,Vortex-stretching control,Tensor response,O,Pasted text (2)(20270101-064416).txt,66,inherited; not recertified
+NS.010,Spectral energy-transfer identities,"SPG, SLR",P,Pasted text (2)(20270101-064416).txt,67,inherited; not recertified
+NS.011,Scale-critical norm control,"RG, BRIDGE",O,Pasted text (2)(20270101-064416).txt,68,inherited; not recertified
+NS.012,Uniform ultraviolet estimates,"SLR, BRIDGE",O,Pasted text (2)(20270101-064416).txt,69,inherited; not recertified
+NS.013,Strong continuum convergence,BRIDGE,C/O,Pasted text (2)(20270101-064416).txt,70,inherited; not recertified
+NS.014,Global smooth existence,NS closure,O,Pasted text (2)(20270101-064416).txt,71,inherited; not recertified
+NS.015,Admissible finite-time breakdown,Obstruction registry,O,Pasted text (2)(20270101-064416).txt,72,inherited; not recertified
+NS.016,Independent verification,"Lean, reproducibility",Pending,Pasted text (2)(20270101-064416).txt,73,inherited; not recertified

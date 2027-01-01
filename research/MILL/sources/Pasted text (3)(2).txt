@@ -1,0 +1,1392 @@
+# **THIS FROM THAT**
+
+## **TFT–PNP–001 | Computational Complexity and Algorithmic Separation Research Codex**
+
+**Research objective:** Construct a mathematically traceable pathway from the formal foundations of computational complexity to either a rigorous proof that \\(\mathbf P=\mathbf{NP}\\) or a universal computational lower bound establishing \\(\mathbf P\neq\mathbf{NP}\\).
+
+Following our TFT–YM and TFT–NS investigations, we will operate bidirectionally: backward from the necessary mathematical conditions for resolving the problem and forward from explicit computational structures, constraint systems, algebraic invariants, information propagation and complexity bounds.
+
+This introduces a third dimension to the broader *This From That* research program.
+
+| Research program | Fundamental mathematical question                                                                              |
+| ---------------- | -------------------------------------------------------------------------------------------------------------- |
+| **TFT–YM**       | Can physical excitations be separated from the vacuum by a strictly positive energy threshold?                 |
+| **TFT–NS**       | Can nonlinear dynamics remain controlled across arbitrarily small spatial scales?                              |
+| **TFT–PNP**      | Can the resources required to discover a solution be fundamentally separated from those required to verify it? |
+
+The common research theme is the relationship between **local admissibility and global reconstruction**.
+
+In Yang–Mills, local gauge constraints restrict physical states. In Navier–Stokes, incompressibility constrains nonlinear evolution. In computational complexity, local logical constraints determine whether a globally admissible assignment exists.
+
+Our objective is to investigate whether these local-to-global transitions admit rigorous resource bounds, while preserving the mathematical independence of each problem.
+
+## **1. Master research architecture**
+
+| Architecture | Mathematical function                                                                       |
+| ------------ | ------------------------------------------------------------------------------------------- |
+| **Matrix**   | Maps computational proof obligations to exact mathematical dependencies.                    |
+| **Codex**    | Preserves definitions, reductions, algorithms, inequalities and certificates.               |
+| **Cipher**   | Distinguishes proven results, conditional statements and unresolved lower bounds.           |
+| **Filter**   | Rejects restricted-model arguments, hidden exponential costs and invalid complexity claims. |
+| **Closure**  | Determines whether either direction of P versus NP has been established.                    |
+
+We retain the existing TFT proof-status cipher.
+
+| Cipher | Meaning                                  |
+| ------ | ---------------------------------------- |
+| P      | Analytically proven                      |
+| L      | Lean verified                            |
+| E      | Exact computational certificate          |
+| N      | Numerically supported                    |
+| C      | Conditional theorem                      |
+| O      | Open mathematical obligation             |
+| X      | Obstruction or counterexample            |
+| I      | Computational or physical identification |
+
+For this investigation, the cipher **P** denotes proof status, whereas the bold mathematical symbol \\(\mathbf P\\) denotes the complexity class.
+
+## **2. The P versus NP master obligation matrix**
+
+The two resolution pathways are
+
+\\[ \boxed{ \mathfrak C\_{\mathrm{equal}} : \mathbf P=\mathbf{NP} } \\]
+
+and
+
+\\[ \boxed{ \mathfrak C\_{\mathrm{separate}} : \mathbf P\neq\mathbf{NP}. } \\]
+
+Only one must be established.
+
+| ID      | Required mathematical result                  | TFT connection                  | Status  |
+| ------- | --------------------------------------------- | ------------------------------- | ------- |
+| PNP.001 | Formal computational model                    | DYN, formal systems             | P       |
+| PNP.002 | Input encoding and resource accounting        | Reproducibility                 | P       |
+| PNP.003 | Deterministic polynomial time                 | Computational dynamics          | P       |
+| PNP.004 | Polynomial witness verification               | CAL, constraints                | P       |
+| PNP.005 | Inclusion \\(\mathbf P\subseteq\mathbf{NP}\\) | Logical implication             | P       |
+| PNP.006 | Polynomial-time reductions                    | REL, structural transformations | P       |
+| PNP.007 | NP-completeness                               | Cook–Levin                      | P       |
+| PNP.008 | Exact constraint representation               | CAL, spectral methods           | P       |
+| PNP.009 | Computational search reconstruction           | SLR, BRIDGE                     | C       |
+| PNP.010 | Universal polynomial SAT algorithm            | Algorithmic closure             | O       |
+| PNP.011 | Unrestricted computational lower bound        | Complexity separation           | O       |
+| PNP.012 | Circuit and machine correspondence            | BRIDGE                          | P       |
+| PNP.013 | Relativization barrier                        | Obstruction registry            | P       |
+| PNP.014 | Natural proofs barrier                        | Obstruction registry            | P/C     |
+| PNP.015 | Algebrization barrier                         | Obstruction registry            | P       |
+| PNP.016 | Final equality or separation theorem          | PNP closure                     | O       |
+| PNP.017 | Formal verification and publication           | Lean, external review           | Pending |
+
+The established entries represent standard mathematical complexity theory. They should not be described as original TFT discoveries.
+
+## **3. The fundamental computational codex**
+
+### **Layer I — Exact computational model**
+
+Let
+
+\\[ \Sigma=\\{0,1\\} \\]
+
+be the input alphabet and
+
+\\[ \Sigma^\*=\bigcup\_{n=0}^{\infty}\Sigma^n \\]
+
+the set of all finite binary strings.
+
+A decision problem is a language
+
+\\[ L\subseteq\Sigma^\*. \\]
+
+Its characteristic function is
+
+\\[ \chi_L(x)= \begin{cases} 1,&x\in L,\\\ 0,&x\notin L. \end{cases} \tag{PNP.018} \\]
+
+A deterministic Turing machine can be represented by
+
+\\[ \mathfrak M=(Q,\Sigma,\Gamma,\delta,q_0, q\_{\mathrm{acc}},q\_{\mathrm{rej}}), \\]
+
+where \\(\delta\\) determines the next computational transition.
+
+The computational evolution is
+
+\\[ \boxed{ C\_{t+1}=\delta\_{\mathfrak M}(C_t). } \tag{PNP.019} \\]
+
+Here \\(C_t\\) denotes the complete machine configuration at computational step \\(t\\).
+
+This gives us an exact discrete dynamical system, but computational time is a count of machine operations rather than physical time.
+
+### **Layer II — Deterministic polynomial-time computation**
+
+Define
+
+\\[ \boxed{ \mathbf P= \bigcup\_{k\geq1}\operatorname{DTIME}(n^k). } \tag{PNP.020} \\]
+
+Equivalently, a language belongs to \\(\mathbf P\\) if there exists a deterministic machine \\(M\\), constants \\(C>0\\) and \\(k\geq1\\), such that
+
+\\[ M(x)=\chi_L(x) \\]
+
+and
+
+\\[ T_M(x)\leq C(1+|x|)^k \\]
+
+for every input.
+
+The critical requirement is a uniform worst-case bound over arbitrarily large inputs.
+
+### **Layer III — Nondeterministic polynomial-time verification**
+
+Define
+
+\\[ \boxed{ \mathbf{NP} = \bigcup\_{k\geq1}\operatorname{NTIME}(n^k). } \tag{PNP.021} \\]
+
+The equivalent verifier formulation is
+
+\\[ \boxed{ x\in L \iff \exists w,\quad |w|\leq p(|x|),\quad V(x,w)=1, } \tag{PNP.022} \\]
+
+where \\(V\\) is a deterministic polynomial-time verifier and \\(p\\) is a polynomial.
+
+The certificate \\(w\\) need not be efficiently discoverable.
+
+### **Important example classifications**
+
+| Problem                     | Complexity classification                                                       |
+| --------------------------- | ------------------------------------------------------------------------------- |
+| Shortest path               | In P                                                                            |
+| 2-SAT                       | In P                                                                            |
+| 3-SAT                       | NP-complete                                                                     |
+| Clique decision             | NP-complete                                                                     |
+| Traveling Salesman decision | NP-complete                                                                     |
+| Generalized Sudoku          | NP-complete                                                                     |
+| Integer factorization       | Search problem with efficiently verifiable factors; not known to be NP-complete |
+
+A fixed-size Sudoku board is not an asymptotic complexity problem. The NP-completeness result concerns generalized boards whose size can grow.
+
+## **4. The logical inclusion and reduction codex**
+
+### **Layer IV — The established inclusion**
+
+Every deterministic polynomial-time decision algorithm can be interpreted as a polynomial-time verifier that ignores its witness.
+
+Therefore,
+
+\\[ \boxed{\mathbf P\subseteq\mathbf{NP}.} \tag{PNP.023} \\]
+
+The unresolved question is whether this inclusion is strict.
+
+**Equality pathway**
+
+Every efficiently verifiable decision problem is efficiently decidable.
+
+**Separation pathway**
+
+At least one efficiently verifiable decision problem requires superpolynomial deterministic time.
+
+### **Layer V — Polynomial-time reductions**
+
+For two decision languages \\(L_1,L_2\\), define
+
+\\[ L_1\leq_p L_2 \\]
+
+if there exists a polynomial-time computable transformation \\(r\\) satisfying
+
+\\[ \boxed{ x\in L_1 \iff r(x)\in L_2. } \tag{PNP.024} \\]
+
+A language \\(L\_\*\\) is NP-complete if
+
+\\[ L\_\*\in\mathbf{NP} \\]
+
+and
+
+\\[ \forall L\in\mathbf{NP}, \quad L\leq_p L\_\*. \\]
+
+The Cook–Levin theorem establishes that Boolean satisfiability is NP-complete.
+
+Consequently,
+
+\\[ \boxed{ \mathrm{SAT}\in\mathbf P \iff \mathbf P=\mathbf{NP}. } \tag{PNP.025} \\]
+
+This allows us to concentrate the entire problem on one exact mathematical object: Boolean satisfiability.
+
+## **5. The Boolean constraint architecture**
+
+This is where the original TFT constraint-based methodology becomes directly relevant.
+
+Let
+
+\\[ x=(x_1,\ldots,x_n)\in\\{0,1\\}^n. \\]
+
+A Boolean formula in conjunctive normal form is
+
+\\[ \Phi(x)= \bigwedge\_{a=1}^{m}C_a(x), \tag{PNP.026} \\]
+
+where each \\(C_a\\) is a clause.
+
+For 3-SAT, each clause contains three literals,
+
+\\[ C_a=\ell\_{a1}\lor\ell\_{a2}\lor\ell\_{a3}. \\]
+
+A satisfying configuration obeys
+
+\\[ \boxed{ \Phi(x)=1 \iff C_a(x)=1\quad\forall a. } \tag{PNP.027} \\]
+
+This produces a local-to-global constraint problem.
+
+A factor graph representing overlapping local Boolean constraints. Edges indicate variable incidence, not literal signs.
+
+### **Correspondence with TFT–YM and TFT–NS**
+
+| Mathematical structure | Yang–Mills                     | Navier–Stokes       | P versus NP              |
+| ---------------------- | ------------------------------ | ------------------- | ------------------------ |
+| Configuration          | Gauge fields                   | Velocity fields     | Boolean assignments      |
+| Local constraint       | Gauge invariance               | Incompressibility   | Clause satisfaction      |
+| Admissible space       | Physical Hilbert space         | Solenoidal fields   | Satisfying assignments   |
+| Interaction            | Gauge coupling                 | Nonlinear advection | Overlapping clauses      |
+| Global reconstruction  | Quantum continuum              | Smooth evolution    | Satisfying configuration |
+| Main obstruction       | Spectral and continuum control | Concentration       | Computational complexity |
+
+The correspondence is structural. It does not establish equivalence between the three problems.
+
+## **6. The constraint Hamiltonian and spectral codex**
+
+This is potentially the strongest connection between our existing mathematical physics research and computational complexity.
+
+For a clause \\(C_a\\), define its violation indicator
+
+\\[ h_a(x)=1-C_a(x). \\]
+
+Then
+
+\\[ h_a(x)\in\\{0,1\\}. \\]
+
+Construct the dimensionless cost Hamiltonian
+
+\\[ \boxed{ H\_\Phi(x)=\sum\_{a=1}^{m}h_a(x). } \tag{PNP.028} \\]
+
+The Hamiltonian counts the number of violated clauses.
+
+Therefore,
+
+\\[ H\_\Phi(x)\geq0 \\]
+
+and
+
+\\[ \boxed{ \Phi\text{ satisfiable} \iff \min_xH\_\Phi(x)=0. } \tag{PNP.029} \\]
+
+We can represent this as a diagonal operator on the configuration Hilbert space
+
+\\[ \mathcal H_n=(\mathbb C^2)^{\otimes n}, \\]
+
+with
+
+\\[ \widehat H\_\Phi = \sum\_{x\in\\{0,1\\}^n} H\_\Phi(x)|x\rangle\langle x|. \tag{PNP.030} \\]
+
+Its dimension is
+
+\\[ \dim\mathcal H_n=2^n. \\]
+
+The ground-state energy satisfies
+
+\\[ \boxed{ E_0(\widehat H\_\Phi)=0 \iff \Phi\in\mathrm{SAT}. } \tag{PNP.031} \\]
+
+**Classification: P.** This is an exact encoding of satisfiability as a classical constraint-energy minimization problem.
+
+It is not an efficient algorithm for finding the ground state.
+
+### **6.1 The fundamental spectral obstruction**
+
+The spectrum of this Hamiltonian consists entirely of nonnegative integers,
+
+\\[ \operatorname{Spec}(\widehat H\_\Phi) \subseteq\\{0,1,\ldots,m\\}. \\]
+
+Consequently, distinct energy levels are separated by at least one unit.
+
+Nevertheless, determining whether zero belongs to the spectrum remains NP-complete.
+
+This gives us an important theorem-level distinction:
+
+\\[ \boxed{ \text{Positive spectral separation} \not\Rightarrow \text{Efficient spectral reconstruction}. } \tag{PNP.032} \\]
+
+This should be incorporated into the shared TFT spectral codex. It identifies a limitation of spectral-gap reasoning that is especially relevant to our SPG and SLR investigations.
+
+A spectral gap can separate admissible configurations from inadmissible ones without providing an efficient method for locating those configurations.
+
+### **Interactive constraint Hamiltonian**
+
+### **Boolean constraint-energy laboratory**
+
+Change the assignment and observe the exact violation energy.
+
+Variable x1
+
+01
+
+Variable x2
+
+01
+
+Variable x3
+
+01
+
+x₁ ∨ x₂ ∨ x₃
+
+Satisfied
+
+¬x₁ ∨ x₂ ∨ ¬x₃
+
+Violated
+
+x₁ ∨ ¬x₂ ∨ x₃
+
+Satisfied
+
+¬x₁ ∨ ¬x₂ ∨ ¬x₃
+
+Satisfied
+
+Constraint energy H(x)
+
+# **1**
+
+Global admissibility
+
+## **Not satisfied**
+
+Exact enumeration of all eight configurations. Enumeration grows exponentially with the number of variables.
+
+## **7. The spectral partition-function bridge**
+
+Define the partition function associated with the Boolean constraint Hamiltonian,
+
+\\[ \boxed{ Z\_\Phi(\beta) = \sum_xe^{-\beta H\_\Phi(x)}. } \tag{PNP.033} \\]
+
+Here \\(\beta\\) is a dimensionless inverse-temperature parameter.
+
+Let \\(g_j\\) denote the number of assignments with exactly \\(j\\) violated clauses. Then
+
+\\[ Z\_\Phi(\beta) = \sum\_{j=0}^{m}g_je^{-\beta j}. \\]
+
+The zero-energy degeneracy is
+
+\\[ g_0=\\#\mathrm{SAT}(\Phi). \\]
+
+Therefore,
+
+\\[ \boxed{ \lim\_{\beta\to\infty}Z\_\Phi(\beta) = \\#\mathrm{SAT}(\Phi). } \tag{PNP.034} \\]
+
+This is an exact correspondence between statistical mechanics and computational counting complexity.
+
+Counting satisfying assignments is #P-complete, a distinct complexity classification from NP-completeness.
+
+### **7.1 Finite-temperature separation theorem**
+
+For an unsatisfiable formula, every configuration has energy at least one. Consequently,
+
+\\[ Z\_\Phi(\beta)\leq2^ne^{-\beta}. \\]
+
+For a satisfiable formula, at least one configuration has zero energy, so
+
+\\[ Z\_\Phi(\beta)\geq1. \\]
+
+Choose
+
+\\[ \beta=n\ln2+\ln4. \\]
+
+Then
+
+\\[ \boxed{ \begin{aligned} \Phi\text{ satisfiable} &\Rightarrow Z\_\Phi(\beta)\geq1,\\\ \Phi\text{ unsatisfiable} &\Rightarrow Z\_\Phi(\beta)\leq\frac14. \end{aligned} } \tag{PNP.035} \\]
+
+Thus a sufficiently accurate deterministic polynomial-time additive approximation to this partition function would decide SAT in polynomial time.
+
+This provides a precise bridge to our previous CAL partition-function and thermal-response investigations.
+
+However, evaluating or approximating the partition function with the required accuracy and parameter scaling is itself a computational challenge. The mathematical encoding does not eliminate that challenge.
+
+### **Interactive thermal discrimination filter**
+
+### **Thermal separation of satisfiable and unsatisfiable formulas**
+
+Number of variables n
+
+20
+
+Inverse-temperature parameter β
+
+16.0
+
+Satisfiable lower bound
+
+# **1**
+
+Unsatisfiable upper bound
+
+# **1.180e-1**
+
+**The analytical bounds are separated.**
+
+Inverse temperature required for the certified 1/4 upper bound: 15.249.
+
+The required inverse-temperature parameter grows only linearly with the number of variables. That is mathematically useful, but it does not prove that equilibrium preparation or partition-function evaluation is efficient.
+
+## **8. The computational resource matrix**
+
+A valid proof must account for all computational resources, not merely the number of visible algorithmic steps.
+
+| Resource             | Mathematical quantity              | Potential hidden obstruction             |
+| -------------------- | ---------------------------------- | ---------------------------------------- |
+| Time                 | \\(T(n)\\)                         | Exponential execution                    |
+| Space                | \\(S(n)\\)                         | Exponential memory                       |
+| Circuit size         | \\(C(n)\\)                         | Exponential number of gates              |
+| Circuit depth        | \\(D(n)\\)                         | Parallelism may hide enormous size       |
+| Numerical precision  | \\(b(n)\\)                         | Exponentially many required bits         |
+| Preprocessing        | \\(T\_{\mathrm{pre}}(n)\\)         | Expensive instance-dependent preparation |
+| Witness length       | \\(\|w\|\\)                        | Certificates must remain polynomial      |
+| Representation size  | \\(\|\mathcal R(x)\|\\)            | Exponential state-space expansion        |
+| Randomness           | Number of random bits              | Probabilistic computation differs from P |
+| Physical preparation | Energy, time and control resources | Physical encoding may conceal complexity |
+
+For an algorithm to establish \\(\mathbf P=\mathbf{NP}\\), the complete deterministic computation must remain polynomial in the original encoded input length.
+
+### **8.1 The configuration-space growth filter**
+
+### **Computational growth laboratory**
+
+Input size n
+
+## **40**
+
+Polynomial exponent
+
+n²n³n⁵n¹⁰
+
+Linear
+
+4.00 × 10^1
+
+Polynomial
+
+6.40 × 10^4
+
+Exponential
+
+1.10 × 10^12
+
+Factorial
+
+8.16 × 10^47
+
+Bar lengths represent logarithmic operation counts, not measured execution times.
+
+The distinction between polynomial and exponential complexity is asymptotic. Even an extremely expensive polynomial algorithm would establish \\(\mathbf P=\mathbf{NP}\\) if its correctness and polynomial bound were proven.
+
+Conversely, an algorithm that performs exceptionally well on millions of tested instances may still have exponential worst-case complexity.
+
+## **9. The universal lower-bound codex**
+
+To prove \\(\mathbf P\neq\mathbf{NP}\\), we must establish a statement about every deterministic polynomial-time algorithm.
+
+For SAT, the required quantifier structure is
+
+\\[ \boxed{ \forall M\text{ deciding SAT}, \quad \forall k\geq1,\quad T_M(n)\notin O(n^k). } \tag{PNP.036} \\]
+
+More explicitly,
+
+\\[ \forall M,\forall k,\forall C>0,\forall n_0, \\]
+
+\\[ \exists x,\quad |x|\geq n_0, \\]
+
+such that
+
+\\[ T_M(x)>C|x|^k, \\]
+
+where \\(M\\) ranges over correct deterministic SAT deciders.
+
+This is much stronger than showing that a particular algorithm fails.
+
+### **The quantifier filter**
+
+| Lower-bound claim                                                   | Sufficient for P ≠ NP?        |
+| ------------------------------------------------------------------- | ----------------------------- |
+| Brute-force search requires exponential time                        | No                            |
+| A particular SAT solver requires exponential time                   | No                            |
+| A particular family of algorithms requires exponential time         | No                            |
+| Every comparison-based algorithm requires exponential time          | No                            |
+| Every bounded-depth circuit requires exponential size               | No                            |
+| Every deterministic SAT decider has superpolynomial worst-case time | Yes                           |
+| SAT requires superpolynomial unrestricted Boolean circuit size      | Yes — stronger than necessary |
+
+This is one of the most important filters in the entire computational codex.
+
+Our research must distinguish an obstruction to a representation from an obstruction to computation itself.
+
+## **10. Boolean circuits and computational reconstruction**
+
+A Boolean circuit is a directed acyclic graph whose nodes implement elementary Boolean operations.
+
+Let
+
+\\[ C_n:\\{0,1\\}^n\to\\{0,1\\} \\]
+
+be a circuit deciding a language on inputs of length \\(n\\).
+
+Define the circuit complexity
+
+\\[ \mathcal C_L(n) = \min\_{C_n} \operatorname{size}(C_n). \tag{PNP.037} \\]
+
+The class of languages admitting polynomial-size circuit families is
+
+\\[ \boxed{ \mathbf{P/poly} = \left\\{ L:\exists k,\ \mathcal C_L(n)=O(n^k) \right\\}. } \tag{PNP.038} \\]
+
+Every polynomial-time deterministic algorithm can be simulated by polynomial-size Boolean circuits:
+
+\\[ \boxed{\mathbf P\subseteq\mathbf{P/poly}.} \tag{PNP.039} \\]
+
+Consequently,
+
+\\[ \boxed{ \mathbf{NP}\not\subseteq\mathbf{P/poly} \Rightarrow \mathbf P\neq\mathbf{NP}. } \tag{PNP.040} \\]
+
+The reverse implication is not established.
+
+Circuit complexity measures the minimum computational structure required to represent a Boolean function.
+
+### **Circuit hierarchy matrix**
+
+| Circuit model     | Restriction                                   | Research role                       |
+| ----------------- | --------------------------------------------- | ----------------------------------- |
+| AC⁰               | Constant depth, unbounded fan-in AND/OR       | Established strong lower bounds     |
+| AC⁰[p]            | Constant depth with modular gates             | Algebraic lower-bound techniques    |
+| ACC⁰              | Constant depth with modular gates             | Restricted-model separation         |
+| NC¹               | Logarithmic depth, bounded fan-in             | Parallel computational structure    |
+| Monotone circuits | No negation gates                             | Strong but restricted lower bounds  |
+| P/poly            | Unrestricted polynomial-size Boolean circuits | Major unresolved lower-bound target |
+
+The challenge is transferring a lower bound from a restricted model to a sufficiently general one.
+
+## **11. The three proof-barrier filters**
+
+These barriers should become mandatory components of the TFT–PNP obstruction registry.
+
+### **Barrier I — Relativization**
+
+Baker, Gill and Solovay established the existence of oracles \\(A\\) and \\(B\\) satisfying
+
+\\[ \boxed{ \mathbf P^A=\mathbf{NP}^A } \\]
+
+and
+
+\\[ \boxed{ \mathbf P^B\neq\mathbf{NP}^B. } \tag{PNP.041} \\]
+
+Therefore, a proof technique that establishes the same resolution relative to every oracle cannot resolve the unrelativized problem.
+
+The research filter is:
+
+\\[ \boxed{ \text{Does the proposed argument use structure} } \\]
+
+\\[ \boxed{ \text{that arbitrary oracle access destroys?} } \\]
+
+If not, the argument may be subject to the relativization barrier.
+
+### **Barrier II — Natural proofs**
+
+Razborov and Rudich identified a barrier to broad classes of circuit lower-bound arguments.
+
+A natural property of Boolean functions typically combines three features.
+
+| Feature        | Mathematical requirement                                                  |
+| -------------- | ------------------------------------------------------------------------- |
+| Constructivity | The property can be recognized efficiently in the truth-table size        |
+| Largeness      | A sufficiently large fraction of Boolean functions possess it             |
+| Usefulness     | Functions possessing it cannot be computed by the targeted small circuits |
+
+Under sufficiently strong pseudorandom-function assumptions, these properties cannot simultaneously provide the desired general circuit lower bounds.
+
+This is a conditional barrier, not an unconditional proof that every combinatorial lower-bound technique must fail.
+
+### **Barrier III — Algebrization**
+
+Aaronson and Wigderson extended the relativization analysis to proof methods that also access suitable algebraic extensions of oracles.
+
+The result demonstrates that even some powerful non-relativizing algebraic techniques remain insufficient to resolve major complexity separations.
+
+The TFT filter must therefore examine whether an argument genuinely uses the internal structure of the computational model rather than only its black-box or algebraically extended behavior.
+
+### **Master proof-barrier matrix**
+
+| Barrier                       | Established obstruction                                               | Required research response                                                      |
+| ----------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Relativization                | Oracle worlds support opposite outcomes                               | Identify non-relativizing structure                                             |
+| Natural proofs                | Conditional obstruction to large constructive circuit properties      | Avoid at least one applicable naturalness condition or challenge the assumption |
+| Algebrization                 | Algebraic oracle extensions preserve unresolved alternatives          | Identify structure beyond the algebrizing framework                             |
+| Restricted-model lower bounds | Hardness may disappear in a stronger model                            | Establish general-model transfer                                                |
+| Nonuniformity                 | Circuit families need not yield uniform algorithms                    | Track construction and uniformity                                               |
+| Average-case reasoning        | Typical hardness does not automatically prove worst-case lower bounds | Establish the appropriate implication                                           |
+
+These barriers do not require every possible proof of P versus NP to be a non-naturalizing circuit lower-bound proof. Their applicability depends on the proof direction and technique.
+
+Geometric Complexity Theory is a significant proposed research program, but it has not yet established a resolution or a guaranteed way around every relevant barrier.
+
+## **12. The information-theoretic obstruction**
+
+A particularly tempting approach is to argue that finding a satisfying assignment requires examining all possible configurations.
+
+There are
+
+\\[ 2^n \\]
+
+possible assignments.
+
+However, the number of configurations is not itself a computational lower bound.
+
+For example, consider a hidden string
+
+\\[ s\in\\{0,1\\}^n \\]
+
+and a black-box verifier
+
+\\[ V_s(x)= \begin{cases} 1,&x=s,\\\ 0,&x\neq s. \end{cases} \\]
+
+A deterministic black-box search algorithm can require exponentially many queries to locate the hidden string.
+
+But if the same condition is presented explicitly as
+
+\\[ \Phi_s(x) = \bigwedge\_{i=1}^n (x_i=s_i), \\]
+
+the satisfying assignment can be reconstructed directly in linear time.
+
+\\[ \boxed{ \text{Identical solution space} \not\Rightarrow \text{Identical computational complexity}. } \tag{PNP.042} \\]
+
+This is a fundamental obstruction to deriving P versus NP from state-space dimension alone.
+
+**Black-box representation**
+
+Search may require examining exponentially many possibilities.
+
+**Explicit representation**
+
+The same kind of unique solution may be directly readable.
+
+The unresolved difficulty is not merely the existence of many possible configurations. It is whether the explicit structure of arbitrary NP-complete instances can always be exploited efficiently.
+
+## **13. The TFT spectral reconstruction obstruction theorem**
+
+This is a result we can derive immediately using the existing spectral methodology.
+
+### **TFT–PNP–043 — Spectral invariants do not determine witness reconstruction**
+
+Let \\(N=2^n\\), and for each assignment \\(s\\), define
+
+\\[ H_s=I-|s\rangle\langle s|. \\]
+
+Then
+
+\\[ \operatorname{Spec}(H_s) = \\{0,1\\}, \\]
+
+with multiplicities
+
+\\[ g_0=1,\qquad g_1=N-1. \\]
+
+Every \\(H_s\\) has the same:
+
+| Spectral invariant        | Exact value                        |
+| ------------------------- | ---------------------------------- |
+| Ground-state energy       | \\(0\\)                            |
+| Spectral gap              | \\(1\\)                            |
+| Trace                     | \\(N-1\\)                          |
+| Positive integer moments  | \\(\operatorname{Tr}(H_s^k)=N-1\\) |
+| Partition function        | \\(1+(N-1)e^{-\beta}\\)            |
+| Characteristic polynomial | \\(\lambda(\lambda-1)^{N-1}\\)     |
+| Ground-state degeneracy   | \\(1\\)                            |
+
+Nevertheless, the unique ground-state vector is different for each \\(s\\).
+
+### **Proof**
+
+Since
+
+\\[ P_s=|s\rangle\langle s| \\]
+
+is a rank-one orthogonal projection,
+
+\\[ P_s^2=P_s. \\]
+
+Consequently,
+
+\\[ H_s^2=(I-P_s)^2=I-P_s=H_s. \\]
+
+Thus \\(H_s\\) is itself an orthogonal projection with kernel
+
+\\[ \ker H_s=\operatorname{span}\\{|s\rangle\\}. \\]
+
+For any two assignments \\(s,t\\), there exists a permutation unitary \\(U\\) satisfying
+
+\\[ U|s\rangle=|t\rangle. \\]
+
+Hence
+
+\\[ UH_sU^\dagger=H_t. \\]
+
+All unitarily invariant spectral quantities coincide.
+
+But
+
+\\[ \ker H_s\neq\ker H_t \qquad(s\neq t). \\]
+
+Therefore, spectral invariants alone cannot uniquely reconstruct the marked configuration in the original computational basis.
+
+\\[ \boxed{ \text{Spectral identification} \not\Rightarrow \text{Configuration identification}. } \qquad\square \\]
+
+**Classification: P.**
+
+This is a precise information-loss theorem, not a computational lower bound for SAT. In particular, it does not exclude efficient algorithms that inspect matrix entries, eigenvectors or the explicit formula.
+
+It extends the conceptual distinction in our previous SPG dense-probe research: knowing the spectral edge is not equivalent to knowing the physical or computational state associated with that edge.
+
+## **14. The polynomial algorithm closure pathway**
+
+### **TFT–PNP–044 — Constructive algorithmic closure**
+
+Suppose an algorithm \\(A\\) satisfies the following requirements for every encoded 3-SAT instance \\(\Phi\\):
+
+\\[ A(\Phi)= \begin{cases} 1,&\Phi\text{ satisfiable},\\\ 0,&\Phi\text{ unsatisfiable}, \end{cases} \\]
+
+and
+
+\\[ T_A(\Phi)\leq C(1+|\Phi|)^k. \\]
+
+Then
+
+\\[ \boxed{\mathbf P=\mathbf{NP}.} \\]
+
+### **Proof**
+
+Let \\(L\in\mathbf{NP}\\).
+
+By NP-completeness of 3-SAT, there exists a polynomial-time reduction \\(r_L\\) satisfying
+
+\\[ x\in L \iff r_L(x)\in\mathrm{3SAT}. \\]
+
+Define
+
+\\[ M_L(x)=A(r_L(x)). \\]
+
+Suppose
+
+\\[ T\_{r_L}(x)\leq c(1+|x|)^d. \\]
+
+Since the reduction cannot output more symbols than its computation permits, its output length is polynomially bounded.
+
+Thus
+
+\\[ T\_{M_L}(x) \leq T\_{r_L}(x) + C(1+|r_L(x)|)^k. \\]
+
+Consequently,
+
+\\[ T\_{M_L}(x)=O((1+|x|)^{dk}) \\]
+
+for suitable positive integer exponents.
+
+Therefore,
+
+\\[ L\in\mathbf P. \\]
+
+Since \\(L\\) was arbitrary,
+
+\\[ \mathbf{NP}\subseteq\mathbf P. \\]
+
+Combining this with the established inclusion,
+
+\\[ \boxed{\mathbf P=\mathbf{NP}.} \qquad\square \\]
+
+**Classification: P/C.** The implication is established. The required algorithm remains unknown.
+
+## **15. The circuit separation closure pathway**
+
+### **TFT–PNP–045 — Universal circuit lower-bound closure**
+
+Suppose there exists a language
+
+\\[ L\_\*\in\mathbf{NP} \\]
+
+whose minimum unrestricted Boolean circuit complexity satisfies
+
+\\[ \boxed{ \forall k\geq1,\quad \mathcal C\_{L\_\*}(n)\notin O(n^k). } \tag{PNP.045} \\]
+
+Then
+
+\\[ \mathbf P\neq\mathbf{NP}. \\]
+
+### **Proof**
+
+Assume for contradiction that
+
+\\[ \mathbf P=\mathbf{NP}. \\]
+
+Then
+
+\\[ L\_\*\in\mathbf P. \\]
+
+By the polynomial-time machine-to-circuit simulation theorem,
+
+\\[ L\_\*\in\mathbf{P/poly}. \\]
+
+Therefore, there exists some \\(k\\) such that
+
+\\[ \mathcal C\_{L\_\*}(n)=O(n^k), \\]
+
+contradicting the assumed lower bound.
+
+Hence,
+
+\\[ \boxed{\mathbf P\neq\mathbf{NP}.} \qquad\square \\]
+
+**Classification: P/C.**
+
+This is a sufficient separation route, not a necessary one. It demands a stronger circuit lower bound than is strictly required to resolve P versus NP.
+
+## **16. The algebraic and geometric complexity codex**
+
+This research direction is especially relevant to our background in representation theory, geometry and spectral invariants.
+
+Instead of representing computation exclusively through Boolean operations, algebraic complexity theory studies the resources required to compute polynomial families.
+
+Two central complexity classes are
+
+\\[ \mathbf{VP} \qquad\text{and}\qquad \mathbf{VNP}. \\]
+
+Broadly, VP concerns polynomial families of polynomially bounded degree and variable count that admit polynomial-size arithmetic circuits. VNP concerns families expressible through exponentially large Boolean-indexed sums of suitable VP families.
+
+A central algebraic problem is the complexity of the permanent.
+
+For an \\(n\times n\\) matrix \\(X\\),
+
+\\[ \operatorname{perm}(X) = \sum\_{\sigma\in S_n} \prod\_{i=1}^{n}X\_{i,\sigma(i)}. \tag{PNP.046} \\]
+
+The determinant is
+
+\\[ \det(X) = \sum\_{\sigma\in S_n} \operatorname{sgn}(\sigma) \prod\_{i=1}^{n}X\_{i,\sigma(i)}. \tag{PNP.047} \\]
+
+The expressions differ only by the permutation sign, yet their known computational behavior differs dramatically.
+
+| Property                 | Determinant            | Permanent                        |
+| ------------------------ | ---------------------- | -------------------------------- |
+| Permutation expansion    | \\(n!\\) terms         | \\(n!\\) terms                   |
+| Permutation signs        | Alternating            | All positive                     |
+| Algebraic cancellation   | Strong                 | No alternating-sign cancellation |
+| Exact integer evaluation | Polynomial time        | #P-complete                      |
+| Symmetry structure       | Extensively understood | Central lower-bound target       |
+
+This is an important example of how algebraic structure can radically alter computational cost despite identical naive expansion sizes.
+
+### **Geometric Complexity Theory**
+
+The GCT program studies complexity through algebraic geometry and representation theory, including orbit closures and representation multiplicities.
+
+Conceptual illustration of geometric separation, not an established permanent-versus-determinant obstruction.
+
+### **TFT inheritance matrix**
+
+| Existing mathematical discipline | Complexity application                       |
+| -------------------------------- | -------------------------------------------- |
+| Representation theory            | Orbit and symmetry decomposition             |
+| Algebraic geometry               | Polynomial varieties and orbit closures      |
+| Spectral theory                  | Operator and tensor invariants               |
+| Noncommutative algebra           | Restricted noncommutative circuit complexity |
+| Tensor decomposition             | Rank and border-rank complexity              |
+| Topology                         | Structural obstructions and invariants       |
+| Schur complements                | Elimination and computational compression    |
+
+We must distinguish algebraic complexity separations such as VP versus VNP from the original Boolean P versus NP problem. A transfer between them requires additional mathematical justification.
+
+## **17. The multiscale computational filter**
+
+This is the natural counterpart of our TFT–YM Schur-complement and TFT–NS dyadic decomposition investigations.
+
+Suppose a computational constraint system is decomposed into smaller subsystems.
+
+Let
+
+\\[ \Phi=\Phi_A\land\Phi_B, \\]
+
+with shared boundary variables
+
+\\[ S=V_A\cap V_B. \\]
+
+The global satisfiability condition becomes
+
+\\[ \boxed{ \exists s\in\\{0,1\\}^{|S|}: \mathrm{SAT}(\Phi_A|\_s) \land \mathrm{SAT}(\Phi_B|\_s). } \tag{PNP.048} \\]
+
+This is an exact local-to-global reconstruction identity.
+
+The complexity depends critically on the number of shared variables.
+
+A separator of size \\(w\\) admits
+
+\\[ 2^w \\]
+
+possible boundary assignments.
+
+Consequently, bounded-width constraint systems can often be solved efficiently using dynamic programming.
+
+For example, given a suitable width-\\(w\\) tree decomposition of a SAT instance's primal graph, the computational cost can be bounded in the form
+
+\\[ \boxed{ T(n,w)=2^{O(w)}\operatorname{poly}(n). } \tag{PNP.049} \\]
+
+This yields polynomial time whenever
+
+\\[ w=O(\log n). \\]
+
+### **Interactive structural-width filter**
+
+### **Constraint decomposition cost**
+
+\\(T\_{\mathrm{model}}(n,w)=n\\,2^w\\)
+
+Instance size n
+
+1,000
+
+Boundary width w
+
+10
+
+Boundary assignments
+
+# **1.02e+3**
+
+Illustrative operation count
+
+# **1.02e+6**
+
+Reference logarithmic width log₂(n) = 9.97. This is an illustrative cost model, not a universal SAT algorithm.
+
+### **Proposed TFT computational mixing diagnostic**
+
+For a hierarchical constraint decomposition, let \\(S_j\\) denote the separator at scale \\(j\\).
+
+Define
+
+\\[ w_j=|S_j|. \\]
+
+The associated boundary-state complexity is
+
+\\[ \mathcal B_j=2^{w_j}. \tag{PNP.050} \\]
+
+We can investigate whether exact structural transformations reduce the effective boundary-state complexity without losing satisfiability information.
+
+The critical issue is whether such compression can be achieved for arbitrary instances with polynomial computational resources.
+
+Large treewidth is an obstruction to certain decomposition algorithms. It is not a universal computational lower bound.
+
+## **18. The proof-complexity architecture**
+
+There is another important local-to-global distinction: proving that a formula has no satisfying assignment.
+
+Let
+
+\\[ \Phi\notin\mathrm{SAT}. \\]
+
+A proof system may produce a certificate of unsatisfiability.
+
+The class
+
+\\[ \mathbf{coNP} = \\{L:\overline L\in\mathbf{NP}\\} \\]
+
+contains the complements of NP languages.
+
+In particular,
+
+\\[ \mathrm{UNSAT}\in\mathbf{coNP}. \\]
+
+The Cook–Reckhow framework connects polynomially bounded propositional proof systems with the equality
+
+\\[ \boxed{ \mathbf{NP}=\mathbf{coNP} \iff \text{a polynomially bounded propositional proof system exists}. } \tag{PNP.051} \\]
+
+This gives us a related but distinct research pathway.
+
+| Proof system        | Mathematical mechanism                      |
+| ------------------- | ------------------------------------------- |
+| Resolution          | Clause elimination                          |
+| Cutting planes      | Integer linear inequalities                 |
+| Polynomial calculus | Algebraic derivations                       |
+| Sum of squares      | Positive polynomial certificates            |
+| Frege systems       | Propositional deductions                    |
+| Extended Frege      | Auxiliary definitions and proof compression |
+
+Strong lower bounds are known for various restricted proof systems.
+
+However, proving that resolution requires exponential proof length does not establish that every possible proof system or SAT algorithm requires exponential resources.
+
+This distinction is especially relevant to our Lean research: efficient verification of a supplied proof does not imply efficient discovery of that proof.
+
+## **19. The quantum computation and physical identification filter**
+
+Because *This From That* originated in mathematical physics, quantum computational approaches should be incorporated without confusing physical and classical complexity classes.
+
+The standard inclusion is
+
+\\[ \boxed{ \mathbf P\subseteq\mathbf{BPP} \subseteq\mathbf{BQP}. } \tag{PNP.052} \\]
+
+Here BQP denotes bounded-error quantum polynomial time.
+
+The relationship between NP and BQP is unresolved.
+
+| Computational mechanism | What it establishes                   | What it does not establish                |
+| ----------------------- | ------------------------------------- | ----------------------------------------- |
+| Quantum superposition   | Representation of many amplitudes     | Simultaneous extraction of all answers    |
+| Grover search           | Quadratic black-box search speedup    | Polynomial-time general SAT               |
+| Shor's algorithm        | Quantum polynomial-time factorization | Classical polynomial-time factorization   |
+| Quantum annealing       | Ground-state search framework         | Universal polynomial-time convergence     |
+| Adiabatic evolution     | Conditional ground-state preparation  | Uniform polynomial gap and runtime        |
+| Hamiltonian encoding    | Exact optimization correspondence     | Efficient solution of the encoded problem |
+
+For unstructured search over \\(2^n\\) assignments, Grover's algorithm requires on the order of
+
+\\[ \sqrt{2^n}=2^{n/2} \\]
+
+queries.
+
+That remains exponential in \\(n\\).
+
+### **The adiabatic spectral filter**
+
+Consider an interpolating Hamiltonian
+
+\\[ H(s)=(1-s)H_0+sH\_\Phi, \qquad s\in[0,1]. \\]
+
+Define the minimum instantaneous spectral gap
+
+\\[ \Delta\_{\min} = \inf\_{s\in[0,1]} \big(E_1(s)-E_0(s)\big). \tag{PNP.053} \\]
+
+Adiabatic runtime estimates depend on this gap, the variation of the Hamiltonian, error tolerances and other hypotheses.
+
+Even if the final constraint Hamiltonian has an integer-valued spectrum, the interpolating Hamiltonian may develop an extremely small gap.
+
+Illustrative avoided crossing. A positive final spectral gap does not guarantee efficient adiabatic evolution.
+
+This is a particularly direct conceptual connection to our existing mass-gap research.
+
+Nevertheless, even a polynomial-time quantum algorithm for SAT would establish \\(\mathbf{NP}\subseteq\mathbf{BQP}\\), not necessarily \\(\mathbf P=\mathbf{NP}\\).
+
+## **20. Reconciliation with the existing TFT research families**
+
+| TFT family             | Existing mathematical contribution              | P versus NP application                   | Limitation                                                  |
+| ---------------------- | ----------------------------------------------- | ----------------------------------------- | ----------------------------------------------------------- |
+| **SPG**                | Positive spectral measures and inverse moments  | Ground-state detection                    | Detection cost and witness recovery remain unresolved       |
+| **SLR**                | Spectral separation and response survival       | Constraint-energy separation              | Spectral separation is not computational separation         |
+| **CAL**                | Local constraints and exact partition functions | SAT Hamiltonians and counting             | Efficient evaluation not established                        |
+| **REL**                | Structural transformations and refinement       | Polynomial reductions and decompositions  | Must preserve computational cost                            |
+| **BRIDGE**             | Controlled limiting procedures                  | Asymptotic complexity bounds              | Finite calculations cannot establish universal lower bounds |
+| **DYN**                | Constrained evolution                           | Machine transition systems                | Physical time differs from computational time               |
+| **RG**                 | Multiscale transformations                      | Constraint elimination and compression    | Effective descriptions may grow exponentially               |
+| **Lean companion**     | Formal mathematical verification                | Algorithm correctness and resource bounds | Verification does not imply proof discovery                 |
+| **Geometric research** | Symmetry, representation and tensor structure   | Algebraic complexity                      | Boolean transfer requires independent proof                 |
+
+Our strongest inheritance is not a previously established complexity lower bound. It is a mathematical toolkit for studying constraint preservation, spectral information loss and structural reconstruction.
+
+## **21. The master admissibility cipher**
+
+Define the computational obligation vector
+
+\\[ \mathbf C\_{\mathrm{PNP}} = \begin{pmatrix} C\_{\mathrm{model}}\\\ C\_{\mathrm{encoding}}\\\ C\_{\mathrm{correctness}}\\\ C\_{\mathrm{uniformity}}\\\ C\_{\mathrm{resources}}\\\ C\_{\mathrm{reduction}}\\\ C\_{\mathrm{asymptotic}}\\\ C\_{\mathrm{universality}}\\\ C\_{\mathrm{barriers}}\\\ C\_{\mathrm{closure}} \end{pmatrix}. \\]
+
+The proposed proof is admissible only if every applicable obligation is satisfied.
+
+\\[ \boxed{ \mathfrak A\_{\mathrm{PNP}} = \bigcap\_{j=1}^{10} \\{\mathfrak M:C_j(\mathfrak M)=1\\}. } \tag{PNP.054} \\]
+
+### **Adversarial rejection matrix**
+
+| Proposed claim                                                           | Rejection condition                                         |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------- |
+| SAT has \\(2^n\\) configurations, therefore it requires exponential time | State-space size does not imply a computational lower bound |
+| Verification is easy but search appears difficult                        | Empirical difficulty is not a universal theorem             |
+| A particular SAT solver is exponential                                   | Other algorithms remain possible                            |
+| The constraint Hamiltonian has a positive gap                            | Efficient ground-state detection does not follow            |
+| The partition function separates SAT from UNSAT                          | Evaluation complexity remains unresolved                    |
+| A restricted circuit model cannot solve SAT efficiently                  | Stronger computational models may succeed                   |
+| Quantum superposition evaluates every assignment                         | Extracting useful information has its own complexity        |
+| A finite numerical experiment shows exponential growth                   | Asymptotic universal behavior is unproven                   |
+| A Lean theorem verifies an inequality                                    | The inequality may not imply a computational lower bound    |
+| A proof avoids relativization                                            | Other barriers and mathematical obligations remain          |
+| An algebraic invariant separates two polynomial families                 | Transfer to Boolean complexity must be established          |
+
+## **22. Research dependency graph**
+
+## **23. Proposed repository architecture**
+
+```plaintext
+This-From-That/
+│
+├── research/
+│   ├── YM/
+│   ├── NS/
+│   ├── PNP/
+│   │   ├── README.md
+│   │   ├── PNP_Master_Obligation_Matrix.csv
+│   │   ├── PNP_Derivation_Codex.csv
+│   │   ├── PNP_Dependency_Graph.json
+│   │   ├── PNP_Hypothesis_Registry.csv
+│   │   ├── PNP_Obstruction_Registry.csv
+│   │   ├── PNP_Computational_Models/
+│   │   ├── PNP_Boolean_Constraints/
+│   │   ├── PNP_Spectral_Encoding/
+│   │   ├── PNP_Partition_Functions/
+│   │   ├── PNP_Algorithmic_Complexity/
+│   │   ├── PNP_Circuit_Lower_Bounds/
+│   │   ├── PNP_Proof_Complexity/
+│   │   ├── PNP_Algebraic_Complexity/
+│   │   ├── PNP_Proof_Barriers/
+│   │   └── PNP_Closure/
+│   │
+│   └── Shared/
+│       ├── Positive_Operators/
+│       ├── Constrained_Evolution/
+│       ├── Spectral_Moments/
+│       ├── Multiscale_Inequalities/
+│       ├── Structural_Transformations/
+│       └── Information_Reconstruction/
+│
+├── formal/
+│   └── companion/
+│       └── TFT/
+│           └── Complexity/
+│               ├── BooleanConstraints.lean
+│               ├── ConstraintHamiltonian.lean
+│               ├── SpectralIndistinguishability.lean
+│               ├── PartitionFunctionBounds.lean
+│               ├── PolynomialReductions.lean
+│               ├── ResourceBounds.lean
+│               └── Closure.lean
+│
+└── reproducibility/
+    ├── YM/
+    ├── NS/
+    └── PNP/
+```
+
+As with the preceding two investigations, every theorem should retain its source, hypotheses, proof status, computational model, resource dependence, counterexamples and formal-verification references.
+
+## **24. Research execution hierarchy**
+
+| Priority | Investigation | Required deliverable                                   |
+| -------- | ------------- | ------------------------------------------------------ |
+| 1        | TFT–PNP–001   | Master obligation matrix                               |
+| 2        | TFT–PNP–002   | Constraint Hamiltonian and exact spectral encoding     |
+| 3        | TFT–PNP–003   | Spectral information-loss theorems                     |
+| 4        | TFT–PNP–004   | Partition-function complexity and approximation bounds |
+| 5        | TFT–PNP–005   | Constraint decomposition and separator complexity      |
+| 6        | TFT–PNP–006   | Polynomial reductions and resource preservation        |
+| 7        | TFT–PNP–007   | Restricted circuit and proof-system lower bounds       |
+| 8        | TFT–PNP–008   | Algebraic and geometric invariants                     |
+| 9        | TFT–PNP–009   | Proof-barrier compatibility analysis                   |
+| 10       | TFT–PNP–010   | General-model algorithm or lower bound                 |
+| 11       | TFT–PNP–011   | Formal closure and independent verification            |
+
+## **25. Current research dashboard**
+
+### **P versus NP research obligation tracker**
+
+# **6**
+
+Established
+
+# **2**
+
+Conditional
+
+# **4**
+
+Open
+
+AllEstablishedConditionalOpen
+
+Formal P and NP definitions
+
+Established
+
+P ⊆ NP
+
+Established
+
+Cook–Levin reductions
+
+Established
+
+Constraint Hamiltonian encoding
+
+Established
+
+Spectral information-loss theorem
+
+Established
+
+Partition-function separation
+
+Established
+
+Polynomial algorithm closure
+
+Conditional
+
+Circuit lower-bound closure
+
+Conditional
+
+Efficient multiscale compression
+
+Open
+
+Universal SAT algorithm
+
+Open
+
+Unrestricted circuit lower bound
+
+Open
+
+Complete proof-barrier-compatible resolution
+
+Open
+
+This tracker includes established complexity theory and derived elementary identities. It is not a percentage estimate of progress toward solving P versus NP.
+
+## **26. Academic foundations**
+
+The computational complexity codex should be grounded in the following established mathematical literature.
+
+| Researcher or source          | Mathematical contribution                                                                                       |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Stephen Cook, 1971            | The complexity of theorem-proving procedures                                                                    |
+| Leonid Levin, 1973            | Universal sequential search problems                                                                            |
+| Richard Karp, 1972            | Reducibility among combinatorial problems                                                                       |
+| Baker, Gill and Solovay, 1975 | Relativization barrier                                                                                          |
+| Cook and Reckhow, 1979        | Propositional proof complexity                                                                                  |
+| Leslie Valiant, 1979          | Permanent complexity and algebraic complexity                                                                   |
+| Razborov and Rudich, 1997     | Natural proofs barrier                                                                                          |
+| Aaronson and Wigderson, 2009  | Algebrization barrier                                                                                           |
+| Mulmuley and Sohoni           | Geometric Complexity Theory                                                                                     |
+| Ryan Williams                 | Connections between algorithms and circuit lower bounds                                                         |
+| Sanjeev Arora and Boaz Barak  | *Computational Complexity: A Modern Approach*                                                                   |
+| Clay Mathematics Institute    | [Official P versus NP problem formulation](https://www.claymath.org/millennium/p-vs-np/?utm_source=chatgpt.com) |
+
+For our particular research background, Valiant's algebraic complexity theory, geometric complexity theory and the relationship between statistical mechanics and constraint satisfaction offer especially relevant starting points.
+
+The publication stage must remain independent of mathematical closure. The applicable Clay Mathematics Institute rules require qualifying publication, a minimum waiting period and general acceptance by the mathematical community.
+
+## **27. The next mathematically necessary investigation**
+
+### **TFT–PNP–002 — Constraint Spectra, Information Loss and Computational Reconstruction**
+
+I recommend beginning with the exact Boolean Hamiltonian
+
+\\[ \boxed{ \widehat H\_\Phi = \sum\_{a=1}^{m}\widehat h_a, \qquad \widehat h_a^2=\widehat h_a. } \tag{PNP.055} \\]
+
+Each \\(\widehat h_a\\) is a diagonal projection onto configurations violating clause \\(a\\).
+
+Since these projections commute,
+
+\\[ [\widehat h_a,\widehat h_b]=0. \\]
+
+The projector onto the satisfying subspace is
+
+\\[ \boxed{ P\_{\mathrm{SAT}} = \prod\_{a=1}^{m}(I-\widehat h_a). } \tag{PNP.056} \\]
+
+Consequently,
+
+\\[ \boxed{ \operatorname{rank}P\_{\mathrm{SAT}} = \\#\mathrm{SAT}(\Phi). } \tag{PNP.057} \\]
+
+This is a remarkably direct mathematical correspondence with our original physical-state projection research.
+
+The projection exists explicitly. Its factors are local. They commute. Its defining algebraic structure is straightforward.
+
+Yet determining whether its range is nonzero remains NP-complete.
+
+### **Proposed first derivation series**
+
+| Target                                   | Method                    |
+| ---------------------------------------- | ------------------------- |
+| Exact clause projection identities       | Symbolic Boolean algebra  |
+| Global satisfying-space projector        | Operator identities       |
+| Rank and trace reconstruction            | Spectral theory           |
+| Isospectral constraint systems           | Exact counterexamples     |
+| Local versus global spectral information | Information-loss theorems |
+| Boundary-state complexity                | Graph decomposition       |
+| Resource cost of operator elimination    | Computational complexity  |
+| Finite-model verification                | Executable enumeration    |
+| Formal algebraic verification            | Lean 4                    |
+
+The central objective would be to determine which properties of the local projection algebra permit efficient global reconstruction, and which properties fail to provide such control.
+
+We should initially seek rigorous restricted-class theorems and explicit obstructions rather than assume that a universal complexity separation follows.
+
+# **28. The emerging TFT Millennium research architecture**
+
+We now have three independent Millennium Problem research codices organized around a common mathematical methodology.
+
+## **29. Unified mathematical comparison matrix**
+
+| Mathematical layer           | TFT–YM                     | TFT–NS                  | TFT–PNP                   |
+| ---------------------------- | -------------------------- | ----------------------- | ------------------------- |
+| Fundamental object           | Quantum field              | Velocity field          | Decision language         |
+| Configuration space          | Gauge configurations       | Divergence-free fields  | Boolean assignments       |
+| Constraint                   | Gauge invariance           | Incompressibility       | Logical satisfaction      |
+| Positive operator            | Hamiltonian                | Stokes operator         | Constraint Hamiltonian    |
+| Evolution                    | Unitary                    | Dissipative nonlinear   | Computational transitions |
+| Spectral target              | Positive lower threshold   | Bounded upper moments   | Efficient reconstruction  |
+| Critical limit               | Continuum and volume       | Frequency cutoff        | Input size                |
+| Main mathematical difficulty | Uniform spectral stability | Nonlinear concentration | Universal resource bounds |
+| Reconstruction               | OS/Wightman                | Strong PDE solution     | Algorithm or witness      |
+| Closure                      | Existence and mass gap     | Existence or breakdown  | Equality or separation    |
+
+### **The three mathematical targets**
+
+For Yang–Mills:
+
+\\[ \boxed{ \Delta\_{\mathrm{YM}} = \inf\operatorname{Spec} (H|\_{\Omega^\perp})>0. } \\]
+
+For Navier–Stokes:
+
+\\[ \boxed{ \sup\_{0\leq t\leq T} \\|u(t)\\|\_{H^1}<\infty \quad\forall T<\infty. } \\]
+
+For P versus NP:
+
+\\[ \boxed{ \mathrm{SAT}\in\mathbf P \quad\text{or}\quad \mathrm{SAT}\notin\mathbf P. } \\]
+
+These are different mathematical objectives. What connects them is the demand for control that survives increasing system complexity.
+
+## **30. The deeper TFT research principle**
+
+Consider a general constrained system,
+
+\\[ \mathfrak M_N= (\mathcal C_N,\mathcal A_N, \mathcal P_N,\mathcal D_N,\mathcal R_N), \\]
+
+where
+
+- \\(\mathcal C_N\\) is its configuration space.
+- \\(\mathcal A_N\\) is its admissibility structure.
+- \\(\mathcal P_N\\) is its constraint projection or selection operation.
+- \\(\mathcal D_N\\) is its evolution or computational transformation.
+- \\(\mathcal R_N\\) is its reconstruction procedure.
+
+The shared research question is whether mathematically admissible local structures can produce controlled global reconstruction as \\(N\to\infty\\).
+
+| Research direction | What must remain controlled            |
+| ------------------ | -------------------------------------- |
+| TFT–YM             | Physical spectral lower bounds         |
+| TFT–NS             | Nonlinear regularity norms             |
+| TFT–PNP            | Computational reconstruction resources |
+
+This suggests a broader research theme for *This From That*:
+
+**The mathematical theory of constrained global reconstruction.**
+
+The particularly interesting insight from the P versus NP investigation is that we can now distinguish four logically independent properties:
+
+\\[ \boxed{ \begin{aligned} &\text{Existence of an admissible state},\\\ &\text{Verification of an admissible state},\\\ &\text{Spectral separation of admissible states},\\\ &\text{Efficient reconstruction of an admissible state}. \end{aligned} } \\]
+
+None of these properties should automatically be substituted for another.
+
+That distinction strengthens our original research program considerably. It prevents us from mistaking a well-defined physical or mathematical configuration space for a constructive explanation of how its admissible states are actually reached.
+
+**Scope and limitations:** I introduced provisional PNP identifiers, a proposed repository structure, elementary spectral information-loss and partition-function separation results, and two conditional closure pathways. These are analytical derivations and research classifications, not claims of novel complexity lower bounds. I have not modified the repository, performed new numerical experiments, checked the new results in Lean or conducted an exhaustive literature review. P versus NP remains unresolved within this architecture, as do the Yang–Mills and Navier–Stokes Millennium Problems.
+
+The immediate opportunity is to develop the shared mathematical codex across all three investigations, particularly the distinction between **admissibility, stability, information and reconstruction cost**.

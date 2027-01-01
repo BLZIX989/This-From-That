@@ -1,0 +1,56 @@
+id,source,line,verbatim_occurrence,assessment
+YM–001,Pasted text(20270101-064304).txt,3,## **TFT–YM–001 | Yang–Mills Existence and Mass Gap Research Codex**,source occurrence; proof status not inferred
+YM.001,Pasted text(20270101-064304).txt,107,"| YM.001 | General compact simple gauge group          | GAUGE, REL                    | C                 |",source occurrence; proof status not inferred
+YM.002,Pasted text(20270101-064304).txt,108,"| YM.002 | Gauge-invariant microscopic dynamics        | CAL, DYN                      | P/C               |",source occurrence; proof status not inferred
+YM.003,Pasted text(20270101-064304).txt,109,"| YM.003 | Physical Hilbert space                      | CAL, SLR                      | P — finite models |",source occurrence; proof status not inferred
+YM.004,Pasted text(20270101-064304).txt,110,"| YM.004 | Self-adjoint Hamiltonian                    | SLR, BRIDGE                   | P — finite models |",source occurrence; proof status not inferred
+YM.005,Pasted text(20270101-064304).txt,111,"| YM.005 | Unique physical vacuum                      | SLR, SPG                      | C                 |",source occurrence; proof status not inferred
+YM.006,Pasted text(20270101-064304).txt,112,"| YM.006 | Positive Euclidean measure or OS functional | BRIDGE, formal companion      | O                 |",source occurrence; proof status not inferred
+YM.007,Pasted text(20270101-064304).txt,113,| YM.007 | Reflection positivity                       | Formal companion              | O                 |,source occurrence; proof status not inferred
+YM.008,Pasted text(20270101-064304).txt,114,"| YM.008 | Four-dimensional continuum limit            | GEO, REL, BRIDGE              | O                 |",source occurrence; proof status not inferred
+YM.009,Pasted text(20270101-064304).txt,115,| YM.009 | Euclidean and Poincaré invariance           | BRIDGE                        | O                 |,source occurrence; proof status not inferred
+YM.010,Pasted text(20270101-064304).txt,116,"| YM.010 | Local gauge-invariant fields                | CAL, GAUGE                    | C/O               |",source occurrence; proof status not inferred
+YM.011,Pasted text(20270101-064304).txt,117,| YM.011 | Einstein causality                          | BRIDGE                        | O                 |,source occurrence; proof status not inferred
+YM.012,Pasted text(20270101-064304).txt,118,"| YM.012 | UV renormalization control                  | RG, BRIDGE                    | O                 |",source occurrence; proof status not inferred
+YM.013,Pasted text(20270101-064304).txt,119,"| YM.013 | Infinite-volume convergence                 | SLR, SPG                      | O                 |",source occurrence; proof status not inferred
+YM.014,Pasted text(20270101-064304).txt,120,"| YM.014 | Nontrivial interacting continuum theory     | SLR, BRIDGE                   | O                 |",source occurrence; proof status not inferred
+YM.015,Pasted text(20270101-064304).txt,121,"| YM.015 | Strict positive continuum mass gap          | SPG, SLR                      | C/O               |",source occurrence; proof status not inferred
+YM.016,Pasted text(20270101-064304).txt,122,"| YM.016 | Wightman/OS reconstruction and closure      | Volume II, YM closure theorem | C                 |",source occurrence; proof status not inferred
+YM.015,Pasted text(20270101-064304).txt,126,"The most important observation is that **our spectral work is directly relevant to YM.015, while the BRIDGE research addresses the mathematical machinery required to make YM.015 physically meaningful.**",source occurrence; proof status not inferred
+YM.015,Pasted text(20270101-064304).txt,126,"The most important observation is that **our spectral work is directly relevant to YM.015, while the BRIDGE research addresses the mathematical machinery required to make YM.015 physically meaningful.**",source occurrence; proof status not inferred
+YM.017,Pasted text(20270101-064304).txt,181,\\[ \boxed{F=dA+A\wedge A.} \tag{YM.017} \\],source occurrence; proof status not inferred
+YM.018,Pasted text(20270101-064304).txt,185,"\\[ S\_{\mathrm{YM}}[A] = \frac{1}{4g^2} \int\_{\mathbb R^4} F\_{\mu\nu}^aF\_{\mu\nu}^a\\,d^4x. \tag{YM.018} \\]",source occurrence; proof status not inferred
+YM.019,Pasted text(20270101-064304).txt,209,"\\[ \mathcal H\_{\Gamma,G}^{\mathrm{kin}} = L^2(G^{E(\Gamma)},d\mu_H). \tag{YM.019} \\]",source occurrence; proof status not inferred
+YM.020,Pasted text(20270101-064304).txt,219,"\\[ \boxed{ P\_{\mathrm{phys}} = \int\_{G^{V(\Gamma)}}R(g)\\,dg } \tag{YM.020} \\]",source occurrence; proof status not inferred
+YM.021,Pasted text(20270101-064304).txt,227,"\\[ \mathcal H\_{\Gamma,G}^{\mathrm{phys}} = \operatorname{Ran}P\_{\mathrm{phys}}. \tag{YM.021} \\]",source occurrence; proof status not inferred
+YM.022,Pasted text(20270101-064304).txt,233,"\\[ \boxed{ [H\_{\Gamma,G},P\_{\mathrm{phys}}]=0. } \tag{YM.022} \\]",source occurrence; proof status not inferred
+YM.023,Pasted text(20270101-064304).txt,249,"\\[ K\_{a,L}\Omega\_{a,L}=0. \tag{YM.023} \\]",source occurrence; proof status not inferred
+YM.024,Pasted text(20270101-064304).txt,257,"\\[ \boxed{ K\_{a,L}\succeq \Delta\_{a,L}(I-P\_{0,a,L}). } \tag{YM.024} \\]",source occurrence; proof status not inferred
+YM.025,Pasted text(20270101-064304).txt,275,"\\[ d\mu_O(E) = \langle\psi_O,P_K(dE)\psi_O\rangle. \tag{YM.025} \\]",source occurrence; proof status not inferred
+YM.026,Pasted text(20270101-064304).txt,279,"\\[ \boxed{ C_O(\tau) = \int\_{[0,\infty)} e^{-\tau E/\hbar}\\,d\mu_O(E). } \tag{YM.026} \\]",source occurrence; proof status not inferred
+YM.027,Pasted text(20270101-064304).txt,296,\\[ \boxed{ E\_{\mathrm{edge}}(O) = -\hbar\lim\_{\tau\to\infty} \frac{1}{\tau} \log\frac{C_O(\tau)}{C_O(0)}. } \tag{YM.027} \\],source occurrence; proof status not inferred
+YM.028,Pasted text(20270101-064304).txt,306,\\[ \boxed{ E\_{\mathrm{edge}}(O) = \lim\_{n\to\infty} \left( \frac{M\_{-n}(O)}{M_0(O)} \right)^{-1/n}. } \tag{YM.028} \\],source occurrence; proof status not inferred
+YM.029,Pasted text(20270101-064304).txt,314,\\[ \boxed{ \Delta = \inf_j E\_{\mathrm{edge}}(O_j). } \tag{YM.029} \\],source occurrence; proof status not inferred
+YM.030,Pasted text(20270101-064304).txt,390,\\[ \boxed{ M\_{-1}\succeq \frac{a^2}{b}A_NI. } \tag{YM.030} \\],source occurrence; proof status not inferred
+YM.031,Pasted text(20270101-064304).txt,416,"\\[ \Delta\_{\mathrm{phys}}(a,L) = \frac{\hbar c}{a} \widehat\Delta(a,L). \tag{YM.031} \\]",source occurrence; proof status not inferred
+YM.032,Pasted text(20270101-064304).txt,452,"\\[ \boxed{ \liminf\_{\substack{a\to0\\\L\to\infty}} \frac{\hbar c}{a} \widehat\Delta(a,L)>0. } \tag{YM.032} \\]",source occurrence; proof status not inferred
+YM.033,Pasted text(20270101-064304).txt,482,"\\[ \boxed{ \langle\Theta F\\,F\rangle_E\geq0. } \tag{YM.033} \\]",source occurrence; proof status not inferred
+YM.034,Pasted text(20270101-064304).txt,490,\\[ \boxed{ \mathcal H\_{\mathrm{OS}} = \overline{\mathcal A\_+/\mathcal N}. } \tag{YM.034} \\],source occurrence; proof status not inferred
+YM–035,Pasted text(20270101-064304).txt,506,**TFT–YM–035 — Uniform Euclidean spectral-gap transfer**,source occurrence; proof status not inferred
+YM.036,Pasted text(20270101-064304).txt,529,\\[ C(\tau) \leq e^{-\tau\Delta\_\*/\hbar} \\|\psi\\|^2. \tag{YM.036} \\],source occurrence; proof status not inferred
+YM.037,Pasted text(20270101-064304).txt,591,\\[ \boxed{ A_k-B_kD_k^{-1}B_k^\dagger \succeq(1-q_k)A_k. } \tag{YM.037} \\],source occurrence; proof status not inferred
+YM.038,Pasted text(20270101-064304).txt,603,\\[ \boxed{ m_n\geq m_0\exp\left( -\frac{M\_{\mathrm{IR}}}{1-q\_\*} \right)>0. } \tag{YM.038} \\],source occurrence; proof status not inferred
+YM.039,Pasted text(20270101-064304).txt,649,\\[ \boxed{ \mathfrak A\_{\mathrm{YM}} = \bigcap\_{j=1}^{12} \left\\{ \mathfrak M:C_j(\mathfrak M)=1 \right\\}. } \tag{YM.039} \\],source occurrence; proof status not inferred
+YM–001,Pasted text(20270101-064304).txt,730,| 1        | TFT–YM–001    | Master obligation matrix and dependency codex                       |,source occurrence; proof status not inferred
+YM–002,Pasted text(20270101-064304).txt,731,| 2        | TFT–YM–002    | Universal compact-group gauge projection and Hamiltonian comparison |,source occurrence; proof status not inferred
+YM–003,Pasted text(20270101-064304).txt,732,| 3        | TFT–YM–003    | General spectral-edge and dense-probe reconstruction                |,source occurrence; proof status not inferred
+YM–004,Pasted text(20270101-064304).txt,733,| 4        | TFT–YM–004    | Multiscale Schur-complement gap estimates                           |,source occurrence; proof status not inferred
+YM–005,Pasted text(20270101-064304).txt,734,| 5        | TFT–YM–005    | Microscopic derivation of summable mixing coefficients              |,source occurrence; proof status not inferred
+YM–006,Pasted text(20270101-064304).txt,735,| 6        | TFT–YM–006    | Reflection-positive Euclidean construction                          |,source occurrence; proof status not inferred
+YM–007,Pasted text(20270101-064304).txt,736,| 7        | TFT–YM–007    | Four-dimensional nonperturbative refinement                         |,source occurrence; proof status not inferred
+YM–008,Pasted text(20270101-064304).txt,737,| 8        | TFT–YM–008    | Uniform physical-unit UV/IR bounds                                  |,source occurrence; proof status not inferred
+YM–009,Pasted text(20270101-064304).txt,738,| 9        | TFT–YM–009    | Nontrivial interacting continuum reconstruction                     |,source occurrence; proof status not inferred
+YM–010,Pasted text(20270101-064304).txt,739,| 10       | TFT–YM–010    | Final existence and mass-gap closure                                |,source occurrence; proof status not inferred
+YM–011,Pasted text(20270101-064304).txt,740,| 11       | TFT–YM–011    | Independent verification and publication                            |,source occurrence; proof status not inferred
+YM–002,Pasted text(20270101-064304).txt,822,### **TFT–YM–002 — Microscopic Multiscale Spectral Stability**,source occurrence; proof status not inferred
+YM.040,Pasted text(20270101-064304).txt,830,\\[ \boxed{ \sum\_{k=0}^{\infty} \left\\| A_k^{-1/2}B_kD_k^{-1/2} \right\\|^2 <\infty. } \tag{YM.040} \\],source occurrence; proof status not inferred

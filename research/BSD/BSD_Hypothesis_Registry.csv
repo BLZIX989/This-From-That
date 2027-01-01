@@ -1,0 +1,6 @@
+id,required_condition,source_status,discharge
+BSD.001,Elliptic curve over Q and minimal model,R/O,consult source; explicit proof or citation required
+BSD.002,Local factors and analytic continuation,R/O,consult source; explicit proof or citation required
+BSD.003,Rank and arithmetic invariants,O,consult source; explicit proof or citation required
+BSD.004,Analytic order equals Mordell–Weil rank,O,consult source; explicit proof or citation required
+BSD.005,Leading coefficient formula under stated hypotheses,O,consult source; explicit proof or citation required

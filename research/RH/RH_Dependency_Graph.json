@@ -1,0 +1,155 @@
+{
+  "kind": "execution order, not theorem implication",
+  "nodes": [
+    {
+      "id": "RH.003",
+      "obligation": "Dirichlet series convergence"
+    },
+    {
+      "id": "RH.004",
+      "obligation": "Euler prime product"
+    },
+    {
+      "id": "RH.005",
+      "obligation": "Meromorphic continuation"
+    },
+    {
+      "id": "RH.006",
+      "obligation": "Functional equation"
+    },
+    {
+      "id": "RH.007",
+      "obligation": "Classification of trivial zeros"
+    },
+    {
+      "id": "RH.008",
+      "obligation": "Critical-strip confinement"
+    },
+    {
+      "id": "RH.009",
+      "obligation": "Completed entire zeta function"
+    },
+    {
+      "id": "RH.010",
+      "obligation": "Prime–zero explicit formulas"
+    },
+    {
+      "id": "RH.011",
+      "obligation": "Zero-counting asymptotics"
+    },
+    {
+      "id": "RH.012",
+      "obligation": "Li positivity equivalence"
+    },
+    {
+      "id": "RH.013",
+      "obligation": "Weil positivity equivalence"
+    },
+    {
+      "id": "RH.014",
+      "obligation": "Arithmetic moment representation"
+    },
+    {
+      "id": "RH.015",
+      "obligation": "Self-adjoint spectral construction"
+    },
+    {
+      "id": "RH.016",
+      "obligation": "Complete zero–spectrum correspondence"
+    },
+    {
+      "id": "RH.017",
+      "obligation": "Universal critical-line confinement"
+    },
+    {
+      "id": "RH.018",
+      "obligation": "Certified off-line counterexample"
+    },
+    {
+      "id": "RH.019",
+      "obligation": "Formal verification and publication"
+    }
+  ],
+  "edges": [
+    {
+      "from": "RH.003",
+      "to": "RH.004",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.004",
+      "to": "RH.005",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.005",
+      "to": "RH.006",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.006",
+      "to": "RH.007",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.007",
+      "to": "RH.008",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.008",
+      "to": "RH.009",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.009",
+      "to": "RH.010",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.010",
+      "to": "RH.011",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.011",
+      "to": "RH.012",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.012",
+      "to": "RH.013",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.013",
+      "to": "RH.014",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.014",
+      "to": "RH.015",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.015",
+      "to": "RH.016",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.016",
+      "to": "RH.017",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.017",
+      "to": "RH.018",
+      "kind": "review sequence"
+    },
+    {
+      "from": "RH.018",
+      "to": "RH.019",
+      "kind": "review sequence"
+    }
+  ]
+}

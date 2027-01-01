@@ -1,0 +1,17 @@
+id,required_condition,source_status,discharge
+NS.001,Three-dimensional dynamical equations,P,consult source; explicit proof or citation required
+NS.002,Admissible initial-data space,P,consult source; explicit proof or citation required
+NS.003,Incompressibility constraint,P,consult source; explicit proof or citation required
+NS.004,Pressure reconstruction,P,consult source; explicit proof or citation required
+NS.005,Local smooth existence,P,consult source; explicit proof or citation required
+NS.006,Kinetic energy inequality,P,consult source; explicit proof or citation required
+NS.007,Global weak existence,P,consult source; explicit proof or citation required
+NS.008,Vorticity evolution,P,consult source; explicit proof or citation required
+NS.009,Vortex-stretching control,O,consult source; explicit proof or citation required
+NS.010,Spectral energy-transfer identities,P,consult source; explicit proof or citation required
+NS.011,Scale-critical norm control,O,consult source; explicit proof or citation required
+NS.012,Uniform ultraviolet estimates,O,consult source; explicit proof or citation required
+NS.013,Strong continuum convergence,C/O,consult source; explicit proof or citation required
+NS.014,Global smooth existence,O,consult source; explicit proof or citation required
+NS.015,Admissible finite-time breakdown,O,consult source; explicit proof or citation required
+NS.016,Independent verification,Pending,consult source; explicit proof or citation required

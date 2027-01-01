@@ -1,0 +1,146 @@
+{
+  "kind": "execution order, not theorem implication",
+  "nodes": [
+    {
+      "id": "YM.001",
+      "obligation": "General compact simple gauge group"
+    },
+    {
+      "id": "YM.002",
+      "obligation": "Gauge-invariant microscopic dynamics"
+    },
+    {
+      "id": "YM.003",
+      "obligation": "Physical Hilbert space"
+    },
+    {
+      "id": "YM.004",
+      "obligation": "Self-adjoint Hamiltonian"
+    },
+    {
+      "id": "YM.005",
+      "obligation": "Unique physical vacuum"
+    },
+    {
+      "id": "YM.006",
+      "obligation": "Positive Euclidean measure or OS functional"
+    },
+    {
+      "id": "YM.007",
+      "obligation": "Reflection positivity"
+    },
+    {
+      "id": "YM.008",
+      "obligation": "Four-dimensional continuum limit"
+    },
+    {
+      "id": "YM.009",
+      "obligation": "Euclidean and Poincaré invariance"
+    },
+    {
+      "id": "YM.010",
+      "obligation": "Local gauge-invariant fields"
+    },
+    {
+      "id": "YM.011",
+      "obligation": "Einstein causality"
+    },
+    {
+      "id": "YM.012",
+      "obligation": "UV renormalization control"
+    },
+    {
+      "id": "YM.013",
+      "obligation": "Infinite-volume convergence"
+    },
+    {
+      "id": "YM.014",
+      "obligation": "Nontrivial interacting continuum theory"
+    },
+    {
+      "id": "YM.015",
+      "obligation": "Strict positive continuum mass gap"
+    },
+    {
+      "id": "YM.016",
+      "obligation": "Wightman/OS reconstruction and closure"
+    }
+  ],
+  "edges": [
+    {
+      "from": "YM.001",
+      "to": "YM.002",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.002",
+      "to": "YM.003",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.003",
+      "to": "YM.004",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.004",
+      "to": "YM.005",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.005",
+      "to": "YM.006",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.006",
+      "to": "YM.007",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.007",
+      "to": "YM.008",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.008",
+      "to": "YM.009",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.009",
+      "to": "YM.010",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.010",
+      "to": "YM.011",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.011",
+      "to": "YM.012",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.012",
+      "to": "YM.013",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.013",
+      "to": "YM.014",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.014",
+      "to": "YM.015",
+      "kind": "review sequence"
+    },
+    {
+      "from": "YM.015",
+      "to": "YM.016",
+      "kind": "review sequence"
+    }
+  ]
+}

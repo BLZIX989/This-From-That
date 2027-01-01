@@ -1,0 +1,17 @@
+id,required_condition,source_status,discharge
+YM.001,General compact simple gauge group,C,consult source; explicit proof or citation required
+YM.002,Gauge-invariant microscopic dynamics,P/C,consult source; explicit proof or citation required
+YM.003,Physical Hilbert space,P — finite models,consult source; explicit proof or citation required
+YM.004,Self-adjoint Hamiltonian,P — finite models,consult source; explicit proof or citation required
+YM.005,Unique physical vacuum,C,consult source; explicit proof or citation required
+YM.006,Positive Euclidean measure or OS functional,O,consult source; explicit proof or citation required
+YM.007,Reflection positivity,O,consult source; explicit proof or citation required
+YM.008,Four-dimensional continuum limit,O,consult source; explicit proof or citation required
+YM.009,Euclidean and Poincaré invariance,O,consult source; explicit proof or citation required
+YM.010,Local gauge-invariant fields,C/O,consult source; explicit proof or citation required
+YM.011,Einstein causality,O,consult source; explicit proof or citation required
+YM.012,UV renormalization control,O,consult source; explicit proof or citation required
+YM.013,Infinite-volume convergence,O,consult source; explicit proof or citation required
+YM.014,Nontrivial interacting continuum theory,O,consult source; explicit proof or citation required
+YM.015,Strict positive continuum mass gap,C/O,consult source; explicit proof or citation required
+YM.016,Wightman/OS reconstruction and closure,C,consult source; explicit proof or citation required

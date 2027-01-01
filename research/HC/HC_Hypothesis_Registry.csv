@@ -1,0 +1,5 @@
+id,required_condition,source_status,discharge
+HC.001,Smooth projective complex variety and rational cohomology,R/O,consult source; explicit proof or citation required
+HC.002,"Hodge decomposition and rational (p,p) classes",R/O,consult source; explicit proof or citation required
+HC.003,Algebraic cycle class and comparison map,O,consult source; explicit proof or citation required
+HC.004,Every rational Hodge class lies in rational cycle span,O,consult source; explicit proof or citation required

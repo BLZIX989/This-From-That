@@ -1,0 +1,101 @@
+id,source,line,verbatim_occurrence,assessment
+RH–001,Pasted text (4)(1).txt,3,## **TFT–RH–001 | Riemann Hypothesis and Arithmetic Spectral Reconstruction Research Codex**,source occurrence; proof status not inferred
+RH.001,Pasted text (4)(1).txt,46,"\\[ \boxed{ \forall \rho\in\mathbb C,\quad \zeta(\rho)=0,\quad 0<\operatorname{Re}\rho<1 \implies \operatorname{Re}\rho=\frac12. } \tag{RH.001} \\]",source occurrence; proof status not inferred
+RH.002,Pasted text (4)(1).txt,50,"\\[ \boxed{ \exists\rho:\quad \zeta(\rho)=0,\quad 0<\operatorname{Re}\rho<1,\quad \operatorname{Re}\rho\neq\frac12. } \tag{RH.002} \\]",source occurrence; proof status not inferred
+RH.003,Pasted text (4)(1).txt,54,| RH.003 | Dirichlet series convergence          | Arithmetic codex                | P       |,source occurrence; proof status not inferred
+RH.004,Pasted text (4)(1).txt,55,| RH.004 | Euler prime product                   | Arithmetic products             | P       |,source occurrence; proof status not inferred
+RH.005,Pasted text (4)(1).txt,56,"| RH.005 | Meromorphic continuation              | BRIDGE, analytic reconstruction | P       |",source occurrence; proof status not inferred
+RH.006,Pasted text (4)(1).txt,57,| RH.006 | Functional equation                   | Symmetry invariants             | P       |,source occurrence; proof status not inferred
+RH.007,Pasted text (4)(1).txt,58,| RH.007 | Classification of trivial zeros       | Analytic structure              | P       |,source occurrence; proof status not inferred
+RH.008,Pasted text (4)(1).txt,59,| RH.008 | Critical-strip confinement            | Zero-location theory            | P       |,source occurrence; proof status not inferred
+RH.009,Pasted text (4)(1).txt,60,| RH.009 | Completed entire zeta function        | Spectral codex                  | P       |,source occurrence; proof status not inferred
+RH.010,Pasted text (4)(1).txt,61,| RH.010 | Prime–zero explicit formulas          | Arithmetic spectral duality     | P       |,source occurrence; proof status not inferred
+RH.011,Pasted text (4)(1).txt,62,| RH.011 | Zero-counting asymptotics             | Spectral density                | P       |,source occurrence; proof status not inferred
+RH.012,Pasted text (4)(1).txt,63,"| RH.012 | Li positivity equivalence             | SPG, moment inequalities        | P       |",source occurrence; proof status not inferred
+RH.013,Pasted text (4)(1).txt,64,| RH.013 | Weil positivity equivalence           | Positive operators              | P       |,source occurrence; proof status not inferred
+RH.014,Pasted text (4)(1).txt,65,| RH.014 | Arithmetic moment representation      | SPG                             | C/O     |,source occurrence; proof status not inferred
+RH.015,Pasted text (4)(1).txt,66,"| RH.015 | Self-adjoint spectral construction    | SLR, spectral reconstruction    | O       |",source occurrence; proof status not inferred
+RH.016,Pasted text (4)(1).txt,67,| RH.016 | Complete zero–spectrum correspondence | BRIDGE                          | O       |,source occurrence; proof status not inferred
+RH.017,Pasted text (4)(1).txt,68,| RH.017 | Universal critical-line confinement   | RH closure                      | O       |,source occurrence; proof status not inferred
+RH.018,Pasted text (4)(1).txt,69,| RH.018 | Certified off-line counterexample     | Obstruction registry            | O       |,source occurrence; proof status not inferred
+RH.019,Pasted text (4)(1).txt,70,"| RH.019 | Formal verification and publication   | Lean, reproducibility           | Pending |",source occurrence; proof status not inferred
+RH.020,Pasted text (4)(1).txt,84,\\[ \boxed{ \zeta(s)=\sum\_{n=1}^{\infty}n^{-s}. } \tag{RH.020} \\],source occurrence; proof status not inferred
+RH.021,Pasted text (4)(1).txt,88,\\[ \boxed{ \zeta(s)= \prod\_{p\ \mathrm{prime}} (1-p^{-s})^{-1}. } \tag{RH.021} \\],source occurrence; proof status not inferred
+RH.022,Pasted text (4)(1).txt,96,\\[ \boxed{ \log\zeta(s) = \sum_p\sum\_{r=1}^{\infty} \frac{p^{-rs}}{r}. } \tag{RH.022} \\],source occurrence; proof status not inferred
+RH.023,Pasted text (4)(1).txt,110,"\\[ \boxed{E\_{p,r}=r\log p.} \tag{RH.023} \\]",source occurrence; proof status not inferred
+RH.024,Pasted text (4)(1).txt,133,"\\[ \boxed{ \operatorname{Tr} e^{-sH\_{\mathrm{arith}}} = \zeta(s), \qquad \operatorname{Re}s>1. } \tag{RH.024} \\]",source occurrence; proof status not inferred
+RH.025,Pasted text (4)(1).txt,147,\\[ \boxed{ P\_\beta(n)=\frac{n^{-\beta}}{\zeta(\beta)}. } \tag{RH.025} \\],source occurrence; proof status not inferred
+RH.026,Pasted text (4)(1).txt,155,\\[ \boxed{ \frac{d^2}{d\beta^2}\log\zeta(\beta) = \operatorname{Var}\_\beta(\log n)>0. } \tag{RH.026} \\],source occurrence; proof status not inferred
+RH.027,Pasted text (4)(1).txt,195,\\[ \boxed{ Z(\beta)= \prod_p \sum\_{N_p=0}^{\infty} e^{-\beta N_p\log p}. } \tag{RH.027} \\],source occurrence; proof status not inferred
+RH.028,Pasted text (4)(1).txt,203,\\[ \boxed{ \langle N_p\rangle\_\beta = \frac{1}{p^\beta-1}. } \tag{RH.028} \\],source occurrence; proof status not inferred
+RH.029,Pasted text (4)(1).txt,217,"\\[ \boxed{ \Gamma(s)\zeta(s) = \int_0^\infty \frac{x^{s-1}}{e^x-1}\\,dx. } \tag{RH.029} \\]",source occurrence; proof status not inferred
+RH.030,Pasted text (4)(1).txt,227,\\[ \boxed{ \vartheta(t) = t^{-1/2}\vartheta(1/t). } \tag{RH.030} \\],source occurrence; proof status not inferred
+RH.031,Pasted text (4)(1).txt,239,\\[ \boxed{ \begin{aligned} \pi^{-s/2}\Gamma(s/2)\zeta(s) ={}&\frac{1}{s(s-1)}\\\ &+\frac12\int_1^\infty (\vartheta(t)-1) \left[ t^{s/2}+t^{(1-s)/2} \right]\frac{dt}{t}. \end{aligned} } \tag{RH.031} \\],source occurrence; proof status not inferred
+RH.031,Pasted text (4)(1).txt,247,The symmetry of RH.031 gives,source occurrence; proof status not inferred
+RH.032,Pasted text (4)(1).txt,249,\\[ \boxed{ \pi^{-s/2}\Gamma(s/2)\zeta(s) = \pi^{-(1-s)/2} \Gamma((1-s)/2)\zeta(1-s). } \tag{RH.032} \\],source occurrence; proof status not inferred
+RH.033,Pasted text (4)(1).txt,253,\\[ \boxed{ \zeta(s)= 2^s\pi^{s-1} \sin\left(\frac{\pi s}{2}\right) \Gamma(1-s)\zeta(1-s). } \tag{RH.033} \\],source occurrence; proof status not inferred
+RH.034,Pasted text (4)(1).txt,294,\\[ \boxed{ \xi(s)= \frac12s(s-1) \pi^{-s/2}\Gamma(s/2)\zeta(s). } \tag{RH.034} \\],source occurrence; proof status not inferred
+RH.035,Pasted text (4)(1).txt,302,\\[ \boxed{\xi(s)=\xi(1-s)} \tag{RH.035} \\],source occurrence; proof status not inferred
+RH.036,Pasted text (4)(1).txt,310,\\[ \boxed{ \Xi(z)=\xi\left(\frac12+iz\right). } \tag{RH.036} \\],source occurrence; proof status not inferred
+RH.037,Pasted text (4)(1).txt,320,\\[ \boxed{ \mathrm{RH} \iff \text{every zero of }\Xi(z)\text{ is real}. } \tag{RH.037} \\],source occurrence; proof status not inferred
+RH.038,Pasted text (4)(1).txt,332,"\\[ \boxed{ \rho,\quad \overline\rho,\quad 1-\rho,\quad 1-\overline\rho. } \tag{RH.038} \\]",source occurrence; proof status not inferred
+RH.039,Pasted text (4)(1).txt,344,\\[ \boxed{ \text{Reflection symmetry} \not\Rightarrow \text{Critical-line confinement}. } \tag{RH.039} \\],source occurrence; proof status not inferred
+RH.040,Pasted text (4)(1).txt,354,"\\[ \boxed{ \rho_n=\frac12+i\lambda_n, \qquad \lambda_n\in\operatorname{Spec}(L). } \tag{RH.040} \\]",source occurrence; proof status not inferred
+RH–041,Pasted text (4)(1).txt,387,### **TFT–RH–041 — Self-adjoint zero reconstruction**,source occurrence; proof status not inferred
+RH.041,Pasted text (4)(1).txt,391,\\[ \boxed{ \Xi(z)=0 \iff z\in\operatorname{Spec}\_p(L) } \tag{RH.041} \\],source occurrence; proof status not inferred
+RH.042,Pasted text (4)(1).txt,459,\\[ \boxed{ D_L(z) = \prod\_{n=1}^{\infty} \left(1-\frac{z^2}{\lambda_n^2}\right). } \tag{RH.042} \\],source occurrence; proof status not inferred
+RH.043,Pasted text (4)(1).txt,463,\\[ \boxed{ \frac{\Xi(z)}{\Xi(0)} = \det(I-z^2L^{-2}). } \tag{RH.043} \\],source occurrence; proof status not inferred
+RH.044,Pasted text (4)(1).txt,485,\\[ \boxed{ N(T)= \frac{T}{2\pi}\log\frac{T}{2\pi} -\frac{T}{2\pi} +O(\log T). } \tag{RH.044} \\],source occurrence; proof status not inferred
+RH.045,Pasted text (4)(1).txt,491,\\[ \boxed{ \overline d(T) = \frac{1}{2\pi} \log\frac{T}{2\pi}. } \tag{RH.045} \\],source occurrence; proof status not inferred
+RH.046,Pasted text (4)(1).txt,495,\\[ \boxed{ \overline{\Delta T} = \frac{2\pi}{\log(T/2\pi)}. } \tag{RH.046} \\],source occurrence; proof status not inferred
+RH.047,Pasted text (4)(1).txt,533,"\\[ \Lambda(n)= \begin{cases} \log p,&n=p^r,\quad r\geq1,\\\ 0,&\text{otherwise}. \end{cases} \tag{RH.047} \\]",source occurrence; proof status not inferred
+RH.048,Pasted text (4)(1).txt,537,"\\[ \boxed{ -\frac{\zeta'(s)}{\zeta(s)} = \sum\_{n=1}^{\infty} \frac{\Lambda(n)}{n^s}, \qquad \operatorname{Re}s>1. } \tag{RH.048} \\]",source occurrence; proof status not inferred
+RH.049,Pasted text (4)(1).txt,545,\\[ \boxed{ \psi(x) = x-\sum\_\rho\frac{x^\rho}{\rho} -\log(2\pi) -\frac12\log(1-x^{-2}). } \tag{RH.049} \\],source occurrence; proof status not inferred
+RH.050,Pasted text (4)(1).txt,573,\\[ \boxed{ \psi(x)=x+O(\sqrt{x}\log^2x). } \tag{RH.050} \\],source occurrence; proof status not inferred
+RH.051,Pasted text (4)(1).txt,587,\\[ \boxed{ \lambda_n = \frac{1}{(n-1)!} \left. \frac{d^n}{ds^n} \left[s^{n-1}\log\xi(s)\right] \right|\_{s=1}. } \tag{RH.051} \\],source occurrence; proof status not inferred
+RH.052,Pasted text (4)(1).txt,591,"\\[ \boxed{ \lambda_n = \sum\_\rho \left[ 1-\left(1-\frac1\rho\right)^n \right], } \tag{RH.052} \\]",source occurrence; proof status not inferred
+RH.053,Pasted text (4)(1).txt,597,\\[ \boxed{ \mathrm{RH} \iff \lambda_n\geq0 \quad\forall n\geq1. } \tag{RH.053} \\],source occurrence; proof status not inferred
+RH.054,Pasted text (4)(1).txt,617,\\[ \boxed{ |w(\rho)|^2-1 = \frac{1-2\sigma}{\sigma^2+t^2}. } \tag{RH.054} \\],source occurrence; proof status not inferred
+RH.055,Pasted text (4)(1).txt,621,\\[ \boxed{ \operatorname{Re}\rho=\frac12 \iff |w(\rho)|=1. } \tag{RH.055} \\],source occurrence; proof status not inferred
+RH.056,Pasted text (4)(1).txt,675,\\[ \boxed{ Q(f)= \sum\_\rho \widehat f(z\_\rho) \overline{\widehat f(\overline{z\_\rho})}. } \tag{RH.056} \\],source occurrence; proof status not inferred
+RH.057,Pasted text (4)(1).txt,681,\\[ \boxed{ \mathrm{RH} \iff Q(f)\geq0 \quad\forall f\in C_c^\infty(\mathbb R). } \tag{RH.057} \\],source occurrence; proof status not inferred
+RH.058,Pasted text (4)(1).txt,725,\\[ \boxed{ M_m=\sum_j\gamma_j^{-2m}. } \tag{RH.058} \\],source occurrence; proof status not inferred
+RH.059,Pasted text (4)(1).txt,729,\\[ \boxed{ M_m= -\frac{m}{(2m)!} \left. \frac{d^{2m}}{dz^{2m}}\log\Xi(z) \right|\_{z=0}. } \tag{RH.059} \\],source occurrence; proof status not inferred
+RH.060,Pasted text (4)(1).txt,745,"\\[ \boxed{ M\_{m+1} = \int_0^\infty x^m\\,d\mu(x). } \tag{RH.060} \\]",source occurrence; proof status not inferred
+RH.061,Pasted text (4)(1).txt,751,"\\[ \boxed{ \mathsf H_r= [M\_{i+j+1}]\_{i,j=0}^{r}\succeq0 } \tag{RH.061} \\]",source occurrence; proof status not inferred
+RH.062,Pasted text (4)(1).txt,755,"\\[ \boxed{ \widetilde{\mathsf H}\_r= [M\_{i+j+2}]\_{i,j=0}^{r}\succeq0. } \tag{RH.062} \\]",source occurrence; proof status not inferred
+RH.063,Pasted text (4)(1).txt,773,\\[ \boxed{ M_1M_3-M_2^2\geq0 } \tag{RH.063} \\],source occurrence; proof status not inferred
+RH.059,Pasted text (4)(1).txt,781,The crucial research task is to establish the entire hierarchy directly from the unconditional derivatives in RH.059.,source occurrence; proof status not inferred
+RH–064,Pasted text (4)(1).txt,785,### **TFT–RH–064 — Compact positive moment reconstruction**,source occurrence; proof status not inferred
+RH.064,Pasted text (4)(1).txt,803,"\\[ \boxed{ M\_{m+1} = \int_0^R x^m\\,d\mu(x) \quad\forall m\geq0. } \tag{RH.064} \\]",source occurrence; proof status not inferred
+RH.065,Pasted text (4)(1).txt,819,\\[ \boxed{ -\frac{F'(w)}{F(w)} = \int_0^R\frac{d\mu(x)}{1-wx}. } \tag{RH.065} \\],source occurrence; proof status not inferred
+RH.037,Pasted text (4)(1).txt,841,"By RH.037, the Riemann Hypothesis holds.",source occurrence; proof status not inferred
+RH.066,Pasted text (4)(1).txt,880,\\[ \boxed{ \lim\_{m\to\infty} \frac{M\_{m+1}}{M_m} = \gamma_1^{-2}. } \tag{RH.066} \\],source occurrence; proof status not inferred
+RH.067,Pasted text (4)(1).txt,884,\\[ \boxed{ \gamma_1= \lim\_{m\to\infty} \sqrt{\frac{M_m}{M\_{m+1}}}. } \tag{RH.067} \\],source occurrence; proof status not inferred
+RH.068,Pasted text (4)(1).txt,926,\\[ \boxed{ M_1=\frac12(\log\xi)''(\tfrac12). } \tag{RH.068} \\],source occurrence; proof status not inferred
+RH.069,Pasted text (4)(1).txt,936,\\[ \boxed{ M_1= -4+\frac18\psi_1(\tfrac14) +\frac12 \left[ \frac{\zeta''(\tfrac12)}{\zeta(\tfrac12)} - \left( \frac{\zeta'(\tfrac12)}{\zeta(\tfrac12)} \right)^2 \right]. } \tag{RH.069} \\],source occurrence; proof status not inferred
+RH.070,Pasted text (4)(1).txt,944,"\\[ \boxed{ \begin{aligned} M_1={}&-4+\frac{\pi^2}{8}+G\_{\mathrm{Cat}}\\\ &+\frac12 \left[ \frac{\zeta''(\tfrac12)}{\zeta(\tfrac12)} - \left( \frac{\zeta'(\tfrac12)}{\zeta(\tfrac12)} \right)^2 \right], \end{aligned} } \tag{RH.070} \\]",source occurrence; proof status not inferred
+RH.071,Pasted text (4)(1).txt,956,"\\[ \boxed{ \Xi(z)= \int_0^\infty K(u)\cos(zu)\\,du, } \tag{RH.071} \\]",source occurrence; proof status not inferred
+RH.072,Pasted text (4)(1).txt,960,\\[ K(u)= \sum\_{n=1}^{\infty} \left( 8\pi^2n^4e^{9u/2} -12\pi n^2e^{5u/2} \right) e^{-\pi n^2e^{2u}}. \tag{RH.072} \\],source occurrence; proof status not inferred
+RH.073,Pasted text (4)(1).txt,968,\\[ \boxed{ K(u)\geq0 \not\Rightarrow \text{all zeros of its Fourier transform are real}. } \tag{RH.073} \\],source occurrence; proof status not inferred
+RH.074,Pasted text (4)(1).txt,1010,\\[ \boxed{ \partial_tH_t = -\partial_z^2H_t. } \tag{RH.074} \\],source occurrence; proof status not inferred
+RH.075,Pasted text (4)(1).txt,1016,\\[ \boxed{ H_t\text{ has only real zeros} \iff t\geq\Lambda\_{\mathrm{DN}}. } \tag{RH.075} \\],source occurrence; proof status not inferred
+RH.076,Pasted text (4)(1).txt,1028,\\[ \boxed{ \mathrm{RH} \iff \Lambda\_{\mathrm{DN}}=0. } \tag{RH.076} \\],source occurrence; proof status not inferred
+RH.077,Pasted text (4)(1).txt,1052,\\[ \boxed{ R_2(u) = 1-\left( \frac{\sin\pi u}{\pi u} \right)^2. } \tag{RH.077} \\],source occurrence; proof status not inferred
+RH.078,Pasted text (4)(1).txt,1119,\\[ \boxed{ \mathfrak A\_{\mathrm{RH}} = \bigcap_j\\{\mathfrak M:C_j(\mathfrak M)=1\\}. } \tag{RH.078} \\],source occurrence; proof status not inferred
+RH–001,Pasted text (4)(1).txt,1203,| 1        | TFT–RH–001    | Master obligation matrix                          |,source occurrence; proof status not inferred
+RH–002,Pasted text (4)(1).txt,1204,| 2        | TFT–RH–002    | Arithmetic inverse-moment reconstruction          |,source occurrence; proof status not inferred
+RH–003,Pasted text (4)(1).txt,1205,| 3        | TFT–RH–003    | Exact Xi derivative identities                    |,source occurrence; proof status not inferred
+RH–004,Pasted text (4)(1).txt,1206,| 4        | TFT–RH–004    | Hankel and compact-support moment hierarchies     |,source occurrence; proof status not inferred
+RH–005,Pasted text (4)(1).txt,1207,| 5        | TFT–RH–005    | Li coefficient positivity                         |,source occurrence; proof status not inferred
+RH–006,Pasted text (4)(1).txt,1208,| 6        | TFT–RH–006    | Weil quadratic-form reconstruction                |,source occurrence; proof status not inferred
+RH–007,Pasted text (4)(1).txt,1209,| 7        | TFT–RH–007    | Arithmetic trace and determinant identities       |,source occurrence; proof status not inferred
+RH–008,Pasted text (4)(1).txt,1210,| 8        | TFT–RH–008    | Candidate self-adjoint operator                   |,source occurrence; proof status not inferred
+RH–009,Pasted text (4)(1).txt,1211,| 9        | TFT–RH–009    | Entire-function and zero-dynamics analysis        |,source occurrence; proof status not inferred
+RH–010,Pasted text (4)(1).txt,1212,| 10       | TFT–RH–010    | Universal positivity or complete spectral closure |,source occurrence; proof status not inferred
+RH–011,Pasted text (4)(1).txt,1213,| 11       | TFT–RH–011    | Formal verification and publication               |,source occurrence; proof status not inferred
+RH–002,Pasted text (4)(1).txt,1318,### **TFT–RH–002 — Arithmetic Inverse Moments and Positive Spectral Reconstruction**,source occurrence; proof status not inferred
+RH.079,Pasted text (4)(1).txt,1343,"\\[ \boxed{ [M\_{i+j+1}]\_{i,j=0}^{r}\succeq0 \quad\forall r\geq0 } \tag{RH.079} \\]",source occurrence; proof status not inferred
+RH.080,Pasted text (4)(1).txt,1347,"\\[ \boxed{ [M\_{i+j+2}]\_{i,j=0}^{r}\succeq0 \quad\forall r\geq0. } \tag{RH.080} \\]",source occurrence; proof status not inferred
+RH–064,Pasted text (4)(1).txt,1351,"The Stieltjes moment theorem then provides a positive measure, and TFT–RH–064 supplies the conditional analytical closure.",source occurrence; proof status not inferred
+RH–002,Pasted text (4)(1).txt,1423,"Of our four Millennium research pathways, I would prioritize **TFT–RH–002** for immediate integration with SPG. The inverse-moment and positive-measure machinery gives us a concrete mathematical starting point, with exact derivative formulas, executable tests, explicit falsification criteria and a clearly defined conditional closure theorem.",source occurrence; proof status not inferred
