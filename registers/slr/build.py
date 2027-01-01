@@ -6,6 +6,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 LINKS = {
+    "613":"paired persistence", "613A":"square penalty finiteBracket",
+    "613B":"paired", "613C":"weightedPenalty constantTrial",
     "612":"uniform radii fixedCutoffCounterexample", "612A":"firstMoment distinctSpin",
     "612B":"trialEnergy firstMoment", "612C":"groundCommutator",
     "612D":"localJacobi thirdMoment tail halfMass",
@@ -70,10 +72,24 @@ for suffix, title, eq in [
                   "Even N>=6, rho>0, R>0, 608 Hamiltonian. Paired separation open.",
                   "reproducibility/slr-612/proofs.tex", "new derivation"]
 
-ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"]
+for suffix, title, eq in [
+    ("", "Paired excess", r"D\ge(425/576)(F_v-16F_s-36/425)"),
+    ("A", "Trial identity", r"A=K^2+z^2I,\quad r=f-Ax,\quad F-Q(x)=\langle r,KA^{-1}r\rangle/M_1"),
+    ("B", "Paired trial certificate", r"D\ge(425/576)(Q_v-16(Q_s+W_s)-36/425)"),
+    ("C", "Energy-weighted residual", r"W_s=\langle r_s,K r_s\rangle/(z^2 M_{1,s})"),
+    ("D", "Electronic projected solve", r"(K^2+z^2 I)x=f,\quad F=\langle f,Kx\rangle/M_1"),
+]:
+    k = "613"+suffix
+    entries[k] = ["TFT-SLR-"+k, "Projected response", title, eq,
+                  "Numerical benchmark" if suffix=="D" else "Conditional identity or bound",
+                  "Two-cell electronic benchmark" if suffix=="D" else "Positive M1, z=5/6. Uniform paired excess open.",
+                  "reproducibility/slr-613/proofs.tex", "new derivation"]
+
+ids = ["A01"] + [f"{n:03}" for n in range(1,611)] + ["610"+x for x in "ABCD"] + ["611","612"] + ["612"+x for x in "ABCD"] + ["613"] + ["613"+x for x in "ABCD"]
 assert set(LINKS) <= entries.keys() <= set(ids)
 lean = (ROOT/"formal/lean-4.19/slr/SLR.lean").read_text()
 lean += "\n" + (ROOT/"formal/lean-4.19/slr/Microscopic.lean").read_text()
+lean += "\n" + (ROOT/"formal/lean-4.19/slr/Paired.lean").read_text()
 names = set(re.findall(r"^theorem (\w+)", lean, re.M))
 assert all(set(v.split()) <= names for v in LINKS.values())
 with (HERE/"registry.csv").open("w", newline="", encoding="utf8") as stream:
@@ -82,4 +98,4 @@ with (HERE/"registry.csv").open("w", newline="", encoding="utf8") as stream:
     for k in ids:
         row = entries.get(k, ["TFT-SLR-"+k,"","","","Unresolved","Source assignment needed","","gap"])
         out.writerow(row+[LINKS.get(k,"")])
-print(len(entries), "populated including eight subentries,", len(ids)-len(entries), "unresolved,", len(LINKS), "with Lean links")
+print(len(entries), "populated including twelve subentries,", len(ids)-len(entries), "unresolved,", len(LINKS), "with Lean links")
