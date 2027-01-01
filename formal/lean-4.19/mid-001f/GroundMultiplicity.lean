@@ -42,8 +42,7 @@ theorem coherence_constant (d b : ℝ) : d^2*b^2*(1-(12:ℝ)/16)/2 = d^2*b^2/8 :
 
 theorem compact_cover_coefficient (d L : ℝ) (hL : L ≠ 0) :
     d^2*(1/(2*L))^2/8 = d^2/(32*L^2) := by
-  field_simp
-  <;> ring
+  field_simp [hL] <;> ring <;> simp [hL]
 
 #print axioms quartet_rank
 #print axioms orbit_quantum

@@ -11,7 +11,13 @@
   "directed_symmetry_checks": 677376,
   "registered_equations": 25,
   "lean_declarations": 13,
-  "lean_status": "pending remote scoped check",
+  "lean_status": "denominator side condition repaired; fresh remote scoped check pending",
   "all_resolution_proofs": "analytical",
-  "compiled_pdf": false
+  "compiled_pdf": false,
+  "initial_scoped_remote_runs": [
+    53213480741,
+    53213506330
+  ],
+  "initial_remote_exact_replay": "success, both triggers",
+  "initial_lean_failure": "compact_cover_coefficient: unfinished True or d = 0 side goal; other twelve declarations emitted allowed axiom reports"
 }
