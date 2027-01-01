@@ -1,0 +1,16 @@
+{
+  "commit": "582688ed89391f4591459b34d7595a5e4f7d762f",
+  "workflow_run_id": 53112067991,
+  "job_id": 164468013466,
+  "conclusion": "success",
+  "lean_version": "4.19.0",
+  "exact_replay": "passed",
+  "declarations": 8,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sorryAx": false,
+  "scope": "group identities, four finite overlap certificates, scalar witness; not general simplicial theorem or physical Hamiltonian"
+}

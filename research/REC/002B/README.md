@@ -11,7 +11,7 @@ A reversible covariant group path-product rule is an abstract comparison, not a 
 - [Derivation (TeX)](../../../manuscripts/refinement/TFT_REC_002B_Transport_Obstruction.tex), [PDF](../../../manuscripts/refinement/TFT_REC_002B_Transport_Obstruction.pdf)
 - [Dependency register](dependency-register.csv), [source map](source-map.csv), [equation register](../../../registers/rec/002b-equation-register.csv)
 - [Exact replay](../../../reproducibility/rec-002b/replay.py), [results](../../../reproducibility/rec-002b/results.json)
-- [Lean 4.19 source](../../../formal/lean-4.19/rec-002b/Transport.lean); scoped compile/axiom report required before formal verification status is promoted.
+- [Lean 4.19 source](../../../formal/lean-4.19/rec-002b/Transport.lean); scoped CI passed (Lean 4.19.0, eight declarations); [axiom reports](lean-axioms.log), [declaration audit](declaration-audit.csv), [verification result](verification-result.json).
 - [SHA-256 manifest](SHA256SUMS)
 
 The earlier REC–002A equation register is immutable; the new subregister is additive. No original microscopic action or transporter was altered.

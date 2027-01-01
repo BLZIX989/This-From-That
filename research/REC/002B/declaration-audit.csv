@@ -1,0 +1,9 @@
+declaration,scope,axioms,status
+TFT.REC.Transport.path_inverse,abstract group rule only,propext,kernel-verified
+TFT.REC.Transport.path_covariance,abstract group frame covariance,propext,kernel-verified
+TFT.REC.Transport.path_product_preserved,abstract endpoint product,propext,kernel-verified
+TFT.REC.Transport.intersection_zero,canonical overlap 0 exact masks,propext,kernel-verified
+TFT.REC.Transport.intersection_one,canonical overlap 1 exact masks,propext,kernel-verified
+TFT.REC.Transport.intersection_two,canonical overlap 2 exact masks,propext,kernel-verified
+TFT.REC.Transport.intersection_three,canonical overlap 3 exact masks,propext,kernel-verified
+TFT.REC.Transport.chord_not_proportional,scalar witness only,"propext, Classical.choice, Quot.sound",kernel-verified
