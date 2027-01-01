@@ -1,0 +1,10 @@
+source,role
+sources/latex/finite-microscopic/TFT_Finite_Canonical_Equations.tex,FM.16 selectable spin transporter and original Hamiltonian
+docs/gr-sm/bridge-007-source-selection.md,original CAL.524 recovery and finite loop witness
+docs/gr-sm/bridge-008-geometric-frustration.md,original spin exchange and holonomy axes
+docs/gauge-holonomy/README.md,GAH.019–023 original regular binary octahedral and residual quaternion holonomy
+manuscripts/refinement/TFT_REC_002E_Mesh_Vanishing.tex,closed refined terminal clusters and flag triangle transpositions
+research/REC/002F/README.md,exact neutral zero-electric-flux one-fermion block
+research/REC/002S/README.md,scalar candidate scaling and its causal obstruction
+manuscripts/refinement/TFT_MID_001_Microscopic_Physical_Sector_Selection.tex,earlier identity-spin sector tests
+manuscripts/refinement/TFT_MID_001B_Intrinsic_Spin_Transport_and_Holonomy.tex,new analytical proofs

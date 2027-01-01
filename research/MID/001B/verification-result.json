@@ -1,0 +1,17 @@
+{
+  "investigation": "TFT-MID-001B",
+  "base_head": "8701b547ccef50cf6543155cd2e7177211aec41e",
+  "base_pull_request": 86,
+  "predecessor_scoped_pass": 53198160328,
+  "equations_registered": 16,
+  "finite_exact_replay": "passed locally",
+  "oriented_triangle_checks": 96,
+  "flag_triangle_checks": 24,
+  "adjoint_nullity_checks": 12,
+  "lean_declarations_staged": 10,
+  "lean_kernel_status": "pending remote scoped workflow; no local Lean",
+  "all_size_proofs": "analytical; not fully mechanized",
+  "interacting_ground_state_diagonalization": false,
+  "compiled_pdf": false,
+  "physical_identification": false
+}

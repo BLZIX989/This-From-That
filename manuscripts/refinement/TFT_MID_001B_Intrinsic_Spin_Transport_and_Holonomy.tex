@@ -1,0 +1,145 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--MID--001B: Intrinsic Spin Transport, Holonomy and Representation Selection}
+\author{Keith Blaze --- TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+The archived CAL.524 spin transporter on unit quaternion centers has an exact half-turn around every nondegenerate triangle, not merely the previously certified ten-edge loops of the regular 600-cell. On the REC--002E terminal four-child clusters the combined flag--spinor triangle holonomy squares to minus identity in every honest flag representation. We derive a resolution-uniform absolute connection-Laplacian floor in the exact neutral one-fermion CAL extension and a shrinking-loop obstruction to bounded smooth spin transport. An exact stereographic axis formula gives a local spin-one representation-selection criterion: for noncollinear stereographic centers the sign isotype has one parallel direction, the trivial isotype none, and the standard isotype has one intertwiner precisely for an equilateral stereographic triangle (two copies in the regular quotient). The trivial and sign spinor cluster Laplacians are nevertheless unitarily equivalent. These are conditional geometric and spectral results, not a derivation of a physical spin law from dynamics or of physical particle sectors.
+\end{abstract}
+
+\section{Source reconciliation}
+FM.16 permits an explicitly specified $S_{yx}\in U(2)$, with $S_{xy}=S_{yx}^*$; it does not vary or select $S$. The identity benchmark is not the original regular-geometry spin connection. CAL.524, reconstructed in BRIDGE--007/008 and GAH.019--023, uses the unit quaternion transporter for neighboring distinct unit centers $p_x,p_y\in S^3$:
+\begin{equation}
+\boxed{S_{yx}=q_{yx}:=\frac{\bar p_y(p_x-p_y)}{|p_x-p_y|}
+=\frac{\bar p_y p_x-1}{d_{xy}},\qquad d_{xy}=|p_x-p_y|.}
+\tag{MID.001B.01}
+\end{equation}
+Use the unit-quaternion realization of $SU(2)$, with product order last edge leftmost. Here $p_x$ is a center quaternion, not the flag projectivity; write $\pi_{yx}$ for the latter. On the regular original geometry this is the archived circumcenter formula. On a refined geometry the following is a conditional direct CAL extension to any prescribed distinct unit centers. Existence of distinct circumcenters on arbitrary refined cells, or selection of a specific center rule by FM.18, is not assumed. For example radial images of affine child barycenters in the REC--002E projective charts give such centers and reproduce normalized circumcenters for regular cells, but are not in general circumcenters. No term in FM.14--19 or original CAL.524 is changed. The previously established finite binary octahedral holonomy on the regular graph is not automatically a theorem about the refined graph.
+
+Quaternion norms and conjugation give
+\begin{equation}
+q_{xy}=\bar q_{yx},\qquad |q_{yx}|=1,\qquad
+\operatorname{Re}q_{yx}=-d_{xy}/2 .
+\tag{MID.001B.02}
+\end{equation}
+Thus the spinor law has a well-defined inverse but is not itself a near-identity edge matrix when $d_{xy}\to0$. Only loop invariants can decide a frame-independent obstruction.
+
+\section{Universal triangle holonomy}
+Simultaneous left multiplication of the three centers by a unit quaternion leaves (MID.001B.01) unchanged. For a based triangle, take $p_0=1$, $p_i=a=a_0+\mathbf a$, $p_j=b=b_0+\mathbf b$, with distinct unit centers. By direct multiplication,
+\begin{align}
+d_{0i}d_{ij}d_{j0}\,Q_{0ij}
+&=(b-1)(\bar b a-1)(\bar a-1)\notag\\
+&=\bar a-a+b-\bar b+\bar b a-b\bar a\notag\\
+&=2[(b_0-1)\mathbf a+(1-a_0)\mathbf b].
+\tag{MID.001B.03}
+\end{align}
+For the final equality the scalar parts of the two mixed products agree and their vector cross-product parts cancel. The product has norm one after division by the positive chord factors. Therefore for every such triangle, including non-small ones,
+\begin{equation}
+\boxed{\operatorname{Re}Q_{0ij}=0,\quad Q_{0ij}^2=-1,\quad
+\|I-Q_{0ij}\|_{\mathrm{op}}=\sqrt2,\quad
+\|I-\operatorname{Ad}Q_{0ij}\|_{\mathrm{op}}=2.}
+\tag{MID.001B.04}
+\end{equation}
+The last two norms are on the spinor and real adjoint representations respectively: the unit imaginary quaternion has spinor eigenvalues $\pm i$ and its adjoint is a rotation by $\pi$. This proves an all-triangle statement directly from CAL.524 rather than choosing a numerical loop. In particular the internal REC--002E triangles have length $O(h_m)$ in their contractible parents. A smooth spin connection with uniformly bounded coefficients in a fixed finite atlas has along such loops
+\begin{equation}
+\|U_\gamma-I\|\le e^{C\operatorname{length}(\gamma)}-1\longrightarrow0 .
+\tag{MID.001B.05}
+\end{equation}
+The ordered exponential estimate follows by integrating the parallel-transport equation. Loop conjugation by vertex frames cannot change the norms in (MID.001B.04); hence no such uniformly bounded smooth connection realizes the direct CAL extension on every terminal link. This strengthens the independent REC--002E charge obstruction to the original spin law. Singular or coarse-grained effective connections are not ruled out.
+
+\section{Combined flag--spinor holonomy and a uniform absolute floor}
+In the inherited terminal cluster frames, REC.002E.05 gives $\pi_{ji}=(ij)$ and based flag triangle product $(ij)$ for a loop from 0 through $i,j$ back to 0. For any honest unitary representation $\rho$ of these flag permutations (in particular the regular quotient $S_4/V_4$ and its three isotypes), the combined triangle holonomy is
+\begin{equation}
+\mathcal H_{0ij}=\rho((ij))\otimes Q_{0ij},\qquad
+\boxed{\mathcal H_{0ij}^{,2}=-I,\quad
+(I-\mathcal H_{0ij})^*(I-\mathcal H_{0ij})=2I.}
+\tag{MID.001B.06}
+\end{equation}
+Indeed $\rho((ij))^2=I$ and $Q^2=-I$. The honest flag action cannot cancel the spinor central sign, even if the adjoint rotation and flag projectivity correspond. More generally a spin-$j$ irreducible representation of $SU(2)$ has central character $(-1)^{2j}$, so the same square and defect hold for every half-integer $j$ tensored with an honest flag representation. This is a statement about mathematical connection representations, not a claim that those higher-spin fields occur in FM.18.
+
+For any section $f$ on a terminal triangle, define the energy $\mathcal E_\Delta$ as the sum of its three undirected squared covariant edge defects. Telescoping transported defects once around the triangle and applying Cauchy--Schwarz gives
+\begin{equation}
+2\|f_v\|^2=\|(I-\mathcal H_v)f_v\|^2\le3\mathcal E_\Delta
+\quad\text{at each of its three roots }v .
+\tag{MID.001B.07}
+\end{equation}
+Summing over roots and the four triangular faces of $K_4$ counts every vertex three times and every edge twice. Consequently $\mathcal E_{K_4}\ge\tfrac13\sum_v\|f_v\|^2$. A sharper constant is exact at the triangle level. Use a cyclic unitary shift $C$ on the three vertices, transporting along the oriented triangle; $C^3$ at every vertex equals its based holonomy and $C^6=-I$. Each eigenvalue of $C$ is a sixth root of $-1$; all possible real parts are at most $\sqrt3/2$. The triangle Laplacian is $2I-C-C^*$, giving
+\begin{equation}
+\mathcal E_\Delta\ge (2-\sqrt3)\sum_{v\in\Delta}\|f_v\|^2.
+\tag{MID.001B.08}
+\end{equation}
+All four triangles on every terminal parent yield the uniform absolute floor
+\begin{equation}
+\boxed{L^{\rm CAL}_m\succeq\lambda_*I,\qquad
+\lambda_*=\frac32(2-\sqrt3)>\frac13,\qquad L^{\rm CAL}_m\preceq8I .}
+\tag{MID.001B.09}
+\end{equation}
+Exterior edge squares are nonnegative, degree four gives the upper bound, and terminal clusters are disjoint. This applies to all three quotient isotypes, not just nontrivial ones. It is independent of the resolution and triangle shapes for admissible distinct centers. The neutral zero-electric-flux one-fermion block of REC--002F remains reducing for prescribed unitary spin matrices: its shifted counting operator for negative hopping is $A_m L^{\rm CAL}_m$ after subtraction of the common on-site energy minus $4A_m$. Thus for $A_m h_m^2\to D_0>0$ and every fixed bounded $W\subset[0,\infty)$,
+\begin{equation}
+\boxed{P_{A_mL_m^{\rm CAL}}(W)=0\quad\text{eventually}.}
+\tag{MID.001B.10}
+\end{equation}
+Crucially, this is an absolute reference-energy statement, not a gap above the actual block ground: the reference $b_m-4A_m$ is not the CAL block ground. If $\ell_m=\inf\sigma L^{\rm CAL}_m$, the physical shifted operator is $A_m(L^{\rm CAL}_m-\ell_m I)$; (MID.001B.09) gives no spacing or band curvature at $\ell_m$. A common subtraction can remove the extensive-in-scale offset, so neither suppression of all finite excitations nor nonexistence of a continuum quasiparticle follows. No statement about the full interacting half-filled ground is deduced from this reference block.
+
+\section{An exact local integer-spin selection criterion}
+Continue with $p_0=1$. For each other child $i=1,2,3$, introduce the stereographic coordinate relative to the root pole:
+\begin{equation}
+t_i=\frac{\operatorname{Im}p_i}{1-\operatorname{Re}p_i}\in\mathbb R^3,\qquad
+Q_{0ij}=\frac{t_j-t_i}{|t_j-t_i|}.
+\tag{MID.001B.11}
+\end{equation}
+This follows by factoring the positive coefficients in (MID.001B.03) and using the unit norm. Inverse stereographic coordinates are $p_i=(|t_i|^2-1+2t_i)/(1+|t_i|^2)$. Hence
+\begin{equation}
+|t_i-t_j|=\frac{2d_{ij}}{d_{0i}d_{0j}} .
+\tag{MID.001B.12}
+\end{equation}
+The three based triangle axes are the three side directions of the stereographic triangle. If the four centers are linearly independent as real quaternions, the three $t_i$ are noncollinear: otherwise their imaginary span is of dimension at most two, and the four centers lie in the span of that plane and 1. For instance the radial affine barycenters of the four child simplices are linearly independent: if parent affine vertices are $v_i$ and $c=\sum_i v_i/4$, child centers before normalization are $(5c-v_i)/4$. This affine map on the parent's hyperplane is invertible, so the four centers are affinely independent there; the hyperplane is separated from zero. Radial normalization preserves linear independence.
+
+Suppose $t_1,t_2,t_3$ noncollinear; write $W_t$ for the plane spanned by their differences, and $n$ for its unit normal. In root spin frames fixed by transport along the star of vertex 0, the three remaining links represent the three based holonomies. The adjoint spin-one action is the half-turn $R_{ij}$ about the line $\mathbb R(t_j-t_i)$:
+\begin{equation}
+R_{ij}=2u_{ij}u_{ij}^{\mathsf T}-I_3,\quad
+u_{ij}=\frac{t_j-t_i}{|t_j-t_i|},\quad
+R_{ij}n=-n,\quad R_{ij}|_{W_t}\text{ is a reflection}.
+\tag{MID.001B.13}
+\end{equation}
+An invariant section of the cluster connection Laplacian is exactly a root vector fixed by all three combined holonomies, extended along the root star. This follows from positivity of the individual edge squares. For a real isotype $\lambda$, identify tensor invariants with intertwiners $T:V_\lambda\to\mathbb R^3$, obeying
+\begin{equation}
+R_{ij}T=T\rho_\lambda((ij)),\qquad 1\le i<j\le3 .
+\tag{MID.001B.14}
+\end{equation}
+The three quotient transpositions are distinct and generate $S_3$. The trivial isotype has no invariant: noncollinear axes have no common fixed line. The sign isotype has exactly the common perpendicular $\mathbb R n$. The standard irreducible plane admits no map to the normal sign line. A nonzero intertwiner to $W_t$ has invariant kernel, hence is a bijection by irreducibility of the standard flag representation. Orthogonality implies $T^{\mathsf T}T$ commutes with the standard representation; it is a positive scalar by irreducibility (its eigenspaces would otherwise be invariant). Thus up to scale $T$ is an isometry and the three reflection axes must correspond by an orthogonal map. The three standard transpositions have unoriented pairwise axis angles $\pi/3$. The three triangle side lines have those angles exactly when the nondegenerate triangle is equilateral (each interior angle is then $\pi/3$ or $2\pi/3$ and their sum is $\pi$). Conversely an equilateral triangle admits an orthogonal map matching any labeling of the three standard reflections. Its intertwiner space is one-dimensional over the reals by the same commuting-reflection argument. We obtain
+\begin{equation}
+\boxed{
+\dim\ker L_{K_4}^{(\lambda,\mathrm{Ad})}
+=\begin{cases}
+0&\lambda=\mathrm{triv},\\
+1&\lambda=\mathrm{sgn},\\
+1&\lambda=\mathrm{std}\ \text{and } |t_1-t_2|=|t_1-t_3|=|t_2-t_3|,\\
+0&\lambda=\mathrm{std}\ \text{otherwise}.
+\end{cases}}
+\tag{MID.001B.15}
+\end{equation}
+This is per irreducible copy; in the regular quotient the standard occurs twice. The sign result is a guaranteed local spin-one parallel direction and the standard result is an exact shape criterion. If the three points are collinear, all three half-turns have the same axis; the respective dimensions are instead $1,2,0$. No global parallel section follows merely from the existence of a separate section on each cluster; the exterior holonomies can obstruct gluing. The spin-one connection is a representation-theoretic diagnostic applicable to adjoint transport, not an assertion that the spin-one Laplacian is the interacting exchange Hamiltonian or a particle mode.
+
+\section{A local spinor nonselection theorem}
+The standard and sign selection criterion above does not imply a spinor energy ordering. In the star tree spin frames for the trivial flag spinor, root edges have transporter $I$ and the remaining three edges have pure unit quaternion transports $Q_{0ij}$ in the plane $W_t$ (up to orientation). For any unit imaginary normal $n$ to those axes, $nQ_{0ij}=-Q_{0ij}n$. Set the root unitary to $n$ and the three other vertex unitaries to $-n$. Conjugating the hopping by this vertex block unitary changes the sign on every edge: on root edges from the opposite endpoint signs, and on the other edges from quaternion anticommutation. In the inherited flag frames every internal edge is a transposition, so the sign-sector spinor hopping is precisely the negative of the trivial-sector spinor hopping in the same spin frames. Thus
+\begin{equation}
+\boxed{
+L_{K_4}^{(\mathrm{sgn},1/2)}
+\simeq L_{K_4}^{(\mathrm{triv},1/2)},\qquad
+\sigma(A_{K_4}^{(\mathrm{triv},1/2)})=-\sigma(A_{K_4}^{(\mathrm{triv},1/2)}) .}
+\tag{MID.001B.16}
+\end{equation}
+Here $A$ denotes the connection adjacency and $L=3I-A$. The unitary construction also holds for collinear axes. Thus a precise local spinor degeneracy survives CAL rather than the identity-spin ordering of MID--001A. Exterior edges need not permit the unitary to extend globally; the theorem is local and independent of any interacting ground state.
+
+\section{Physical selection boundary}
+The CAL extension is a prescribed geometric spin rule, not an Euler--Lagrange equation of FM.18 with a spin variable. FM.16 permits identity and CAL with the same local field content, gauge covariance and Hubbard/electric terms; on a triangle their spin holonomies are not conjugate. The archived regular geometry does specify CAL.524, but a physical refinement or stationary rule selecting it over other prescriptions has not been derived. The results distinguish honest flag representations, integer/half-integer central characters, shape-controlled local adjoint cancellation and the absolute spinor reference floor. They neither select observed gauge representations nor determine a physical chirality, continuum causal pole, emergent dimension or physical clock. A globally consistent low-energy projector measured relative to the actual band minimum, normalized source residues, and actual interacting transport are indispensable next gates. REC--002N/Q/R/T remain open in their stated scopes. No coupling is fitted, no new term introduced, and no GCI milestone upgrade or Millennium closure is claimed.
+
+\section{Evidence}
+The all-size identities, variational floor, local classification and conjugacy arguments are analytical. The scoped standard-library certificate directly multiplies rational quaternion representatives (normalizations suppressed only in products where exact squared norms are tracked), checks triangle axes, tests integer-spin intertwiner dimensions on equilateral, irregular and collinear stereographic examples, and checks the local spinor sign conjugacy. Example centers are explicitly diagnostic, not full meshes or interacting ground-state diagonalizations. Scoped Lean declarations cover scalar and polynomial identities; they do not mechanize the entire continuum argument.
+\end{document}
