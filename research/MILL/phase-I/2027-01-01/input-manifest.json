@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "phase": "TFT-SYNC-MILL-003 / Phase I",
+  "baseline_commit": "3e9c0d6c6928d2c0af455fb5ca6727efbff54a71",
+  "failed_run": 53104236882,
+  "failed_job": 164443787474,
+  "lean": "v4.19.0",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "excluded_companion": "v4.37.1",
+  "expected_files": 8,
+  "expected_declarations": 19,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "prior_lsr_sha256": "07f0dc744f271f17ceb2405970498a15364a252ddd722e53996f3281e0b7e545",
+  "repaired_lsr_sha256": "93303818dc3389540a22296514b26eeead02c1eaf65735226ee26f9ecd4c7f35",
+  "inputs_sha256": {
+    "formal/lean-4.19/millennium/BSD.lean": "7ff56e73e8028a212169415f1446f774fa1bb6b42b63e40ca9a5652d348f55c4",
+    "formal/lean-4.19/millennium/Complexity.lean": "d0141c41aac1c2f51d4f9662b1621155b88552b9cb6fd69615985ce881814a80",
+    "formal/lean-4.19/millennium/Hodge.lean": "be8c7209fd7059afc7b796b446da5afc0faa91dc93dad4cffb0f3fc0cbe3a9ff",
+    "formal/lean-4.19/millennium/LSR.lean": "93303818dc3389540a22296514b26eeead02c1eaf65735226ee26f9ecd4c7f35",
+    "formal/lean-4.19/millennium/NavierStokes.lean": "7540a69623b111083cc3b67ccac0b8f1f2aeed9a61726a8ea04f4356f74c0850",
+    "formal/lean-4.19/millennium/Poincare.lean": "d96d967b24d3f010edb6047548f0dea5ad6d003d648ad05b3db47a610c3454e0",
+    "formal/lean-4.19/millennium/Riemann.lean": "b2b4e44c6ba271d879ac1cf5f6a2c9e41284e15c3fed648234bc7684b3ab17e1",
+    "formal/lean-4.19/millennium/YangMills.lean": "5e3aa859c570c7e894ac4b5780ff633009e9c8ab23bcb0ec5beb6cbce5d38ca1",
+    "formal/lean-4.19/lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "formal/lean-4.19/lakefile.toml": "8abd8853be42152eca48f658f6ce9c3e25dd90259b005c848b0e638af0e2de6e",
+    "formal/lean-4.19/lake-manifest.json": "a77b466c9d8cbd7b09b6685f4c02f06fe08d72a2919989ff4a9d0a4097a97af3",
+    "formal/lean-4.19/verify.sh": "357c71cc3cfbe512e4a1d9648dcd3a7842b1129d759ff6d5fa058f70d28c6b11",
+    "formal/companion/lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205",
+    "scripts/check_repository.py": "7bfa49f87eaf282781739318fea36036716e307cbcb7416b58185ad3f74ebff8",
+    "formal/source-manifest.csv": "b77c257c24b3f698e4f009b2e7d1d8088dacaf1bbbdefa1b78e6f3db8c56387c",
+    "formal/source-provenance.csv": "10849cf1ca982aed4d0e1688ef34b8fac336d25a565c4970d8b7ae050b0d804b",
+    "docs/reverse-reconstruction/SHA256SUMS": "06c138eb536c2f9af549a8b64d33b4830843a167e127bfad15c73f04ea9cf16e"
+  },
+  "status": "awaiting fresh pinned replay"
+}

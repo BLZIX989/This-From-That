@@ -1,9 +1,9 @@
 track,scope,status
-YM,A finite averaging projection is idempotent when the group action is unitary and Haar averaging is invariant.,pending Lean replay
-NS,The nonlinear transfer is skew under the incompressibility and boundary assumptions.,pending Lean replay
-PNP,A nonnegative integer constraint energy is zero exactly on satisfying witnesses; counting costs remain explicit.,pending Lean replay
-RH,A positive measure has nonnegative quadratic moment expressions; zeta realization is not established.,pending Lean replay
-PC,The normalized round-sphere scalar-curvature/volume scaling is constant.,pending Lean replay
-HC,Signed boundary composition vanishes; algebraic cycles require a separate theorem.,pending Lean replay
-BSD,Local factors encode point counts; analytic rank is separate.,pending Lean replay
-LSR,coercivity scalar arithmetic and uniform refinement estimate,pending Lean replay
+YM,Real restricted Schur completion and positivity given 0 ≤ a ≤ c. Finite Z2 averaging is tested separately in Python.,machine-checked scoped lemmas (Phase I; run 53106863636) (2 declarations)
+NS,Real antisymmetric two-mode cancellation and nonpositive quadratic dissipation given ν ≥ 0. No incompressible PDE theorem.,machine-checked scoped lemmas (Phase I; run 53106863636) (2 declarations)
+PNP,Two natural-number summands vanish iff both vanish; strict real weight comparison under x > 0. No algorithm or lower bound.,machine-checked scoped lemmas (Phase I; run 53106863636) (2 declarations)
+RH,Two-atom real Hankel determinant identity and positivity for nonnegative weights; squared-distance difference identity. No zeta realization.,machine-checked scoped lemmas (Phase I; run 53106863636) (3 declarations)
+PC,Round-scale scalar identity for q ≠ 0 and elementary extinction-scale equality; no Ricci-flow theorem.,machine-checked scoped lemmas (Phase I; run 53106863636) (2 declarations)
+HC,Scalar alternating cancellation for one triangle and positivity of two real squares. No algebraic cycles theorem.,machine-checked scoped lemmas (Phase I; run 53106863636) (2 declarations)
+BSD,Integer trace cancellation and local polynomial factor rearrangement; no analytic rank or global Euler product.,machine-checked scoped lemmas (Phase I; run 53106863636) (2 declarations)
+LSR,Two- and three-term real square estimates; conditional division by h² from an assumed uniform gap bound; arithmetic inequality 1 ≠ 4. No graph coercivity or constructed sector operators.,machine-checked scoped lemmas (Phase I; run 53106863636) (4 declarations)
