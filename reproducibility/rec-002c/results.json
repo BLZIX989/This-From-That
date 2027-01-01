@@ -1,0 +1,246 @@
+{
+  "counts": {
+    "S3_gauge_obstructed": 192,
+    "S4_gauge_obstructed": 192,
+    "abstract_flips": 48,
+    "degenerate_fixed_coordinate_flips": 48,
+    "minimal_labelings_two_switches": 96,
+    "shortest_factorizations": 192
+  },
+  "edge_valence_histograms": {
+    "16-cell": {
+      "4": 24
+    },
+    "5-cell": {
+      "3": 10
+    },
+    "600-cell": {
+      "5": 720
+    }
+  },
+  "first_witness": {
+    "S3_conflict": {
+      "edge": [
+        6,
+        0
+      ],
+      "existing": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "required": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "S3_gauge_test": false,
+    "S4_conflict": {
+      "edge": [
+        6,
+        0
+      ],
+      "existing": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "required": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "S4_gauge_test": false,
+    "added_dual_edges": [
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        9
+      ]
+    ],
+    "boundary_constraints": [
+      {
+        "S3_required": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "S4_required": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "edge": [
+          4,
+          0
+        ],
+        "geometry_flag": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "path_flag": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "S3_required": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "S4_required": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "edge": [
+          6,
+          0
+        ],
+        "geometry_flag": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "path_flag": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "new_cells": [
+      [
+        0,
+        4,
+        5,
+        6
+      ],
+      [
+        0,
+        4,
+        5,
+        7
+      ],
+      [
+        2,
+        4,
+        5,
+        6
+      ],
+      [
+        2,
+        4,
+        5,
+        7
+      ]
+    ],
+    "new_edge": [
+      4,
+      5
+    ],
+    "old_cells": [
+      [
+        0,
+        2,
+        4,
+        6
+      ],
+      [
+        0,
+        2,
+        4,
+        7
+      ],
+      [
+        0,
+        2,
+        5,
+        6
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ]
+    ],
+    "old_edge": [
+      0,
+      2
+    ],
+    "patch_labels": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "removed_dual_edges": [
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "switches": [
+      [
+        8,
+        0,
+        2,
+        6
+      ],
+      [
+        9,
+        1,
+        3,
+        7
+      ]
+    ]
+  },
+  "removed_edge_cost_histogram": {
+    "4": 96,
+    "6": 288,
+    "8": 672,
+    "10": 96
+  },
+  "scope": "degree-four edge-star 4-4 moves; 16-cell fixed exterior; abstract PL vs original spherical embedding; flag tests conditional on REC-002B path comparison and all length-two factorizations modulo path reversal, fixed exterior frames"
+}

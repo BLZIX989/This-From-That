@@ -211,3 +211,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT-REC-002A — original switch and spatial obstruction](../research/REC/002A/README.md) · [Equation register](../registers/rec/equation-register.csv).
 
 - [TFT–REC–002B: frozen tetrahedral lift obstruction](../research/REC/002B/README.md) — analytical and exact computational result; eight scoped Lean declarations verified.
+
+- [TFT–REC–002C: collective octahedral lift](../research/REC/002C/README.md) — abstract 4–4 construction, minimum switch factorization and scoped fixed-coordinate/flag obstructions.

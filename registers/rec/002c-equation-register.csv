@@ -1,0 +1,8 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002C.01,K_P=[P]*Q*R; K_Q=P*[Q]*R,REC-002B; simplicial join,degree-four edge star; absent new diagonal,abstract 4-4 construction,manuscript
+REC.002C.02,boundary(K_P)=boundary(K_Q)=P*Q*R,REC.002C.01,three disjoint vertex pairs,boundary identity,manuscript; Lean canonical boundary
+REC.002C.03,|E(G) minus E(Gprime)|>=4; d_sw>=2,REC.002C.02; REC-002A,eight distinct exterior tetrahedra; fixed labels outside,minimum switch cost lower bound,manuscript; finite overlap/deletion certificate
+REC.002C.04,"G ->_(8,0,2,6) G1 ->_(9,1,3,7) Gprime",REC.002C.03,canonical signed-coordinate 16-cell,two original admissible graph switches,Lean; exact replay
+REC.002C.05,"w+(-w)=0; det[w,-w,a,b]=0",REC.002C.01; original coordinates,antipodal diagonal; fixed coordinates,radial spherical degeneracy,manuscript; Lean linear relation; exact replay
+REC.002C.06,q_ij=g_j p_ij g_i^-1; g_j=q_ij g_i p_ij^-1,REC.002B.03-05; archived projectivity,boundary-fixed frames; same target graph,connection-level frame compatibility,manuscript; exact propagation
+REC.002C.07,g_0=(1 2) and g_0=I,REC.002C.06; canonical 16-cell witness,fixed exterior flags; shortest path comparison,incompatible S4 and residual automorphism,exact replay; Lean scalar conflict
