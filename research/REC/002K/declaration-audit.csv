@@ -1,0 +1,9 @@
+declaration,scope,axioms,status
+TFT.REC.Source.shift_pair,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Source.square_completion,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Source.residual_shift_invariant,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Source.residual_nonnegative,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Source.optimizer_bound,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Source.window_lower,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Source.edge_lower,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified
+TFT.REC.Source.mixed_current_norm,scoped algebraic inequality or identity,"propext, Classical.choice, Quot.sound",local-kernel-verified

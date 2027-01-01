@@ -1,0 +1,14 @@
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002k/Source.lean:10:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002k/Source.lean:15:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002k/Source.lean:50:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.REC.Source.shift_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Source.square_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Source.residual_shift_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Source.residual_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Source.optimizer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Source.window_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Source.edge_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Source.mixed_current_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

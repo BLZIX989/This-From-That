@@ -1,0 +1,163 @@
+{
+  "cases": {
+    "16-cell/m=1": {
+      "cells": 64,
+      "exterior_links": 32,
+      "unique_mixed_pairs": 192
+    },
+    "16-cell/m=2": {
+      "cells": 512,
+      "exterior_links": 256,
+      "unique_mixed_pairs": 1536
+    },
+    "16-cell/m=4": {
+      "cells": 4096,
+      "exterior_links": 2048,
+      "unique_mixed_pairs": 12288
+    },
+    "5-cell/m=1": {
+      "cells": 20,
+      "exterior_links": 10,
+      "unique_mixed_pairs": 60
+    },
+    "5-cell/m=2": {
+      "cells": 160,
+      "exterior_links": 80,
+      "unique_mixed_pairs": 480
+    },
+    "5-cell/m=3": {
+      "cells": 540,
+      "exterior_links": 270,
+      "unique_mixed_pairs": 1620
+    },
+    "5-cell/m=4": {
+      "cells": 1280,
+      "exterior_links": 640,
+      "unique_mixed_pairs": 3840
+    },
+    "5-cell/m=8": {
+      "cells": 10240,
+      "exterior_links": 5120,
+      "unique_mixed_pairs": 30720
+    },
+    "600-cell/m=1": {
+      "cells": 2400,
+      "exterior_links": 1200,
+      "unique_mixed_pairs": 7200
+    },
+    "600-cell/m=2": {
+      "cells": 19200,
+      "exterior_links": 9600,
+      "unique_mixed_pairs": 57600
+    }
+  },
+  "local": {
+    "composed_projectivities": 24,
+    "current_trial_squared_norm": "3*a^4/hbar^2",
+    "endpoint_state_coefficients": 1152,
+    "three_site_exact_CAR_cases": 69,
+    "unscaled_squared_norm": 48
+  },
+  "residuals": [
+    {
+      "gram": [
+        "45",
+        "5",
+        "15",
+        "0"
+      ],
+      "kind": "parallel",
+      "moment": 0,
+      "window_residual_at_1_to_2": "0"
+    },
+    {
+      "gram": [
+        "81",
+        "9",
+        "27",
+        "0"
+      ],
+      "kind": "parallel",
+      "moment": 1,
+      "window_residual_at_1_to_2": "0"
+    },
+    {
+      "gram": [
+        "153",
+        "17",
+        "51",
+        "0"
+      ],
+      "kind": "parallel",
+      "moment": 2,
+      "window_residual_at_1_to_2": "0"
+    },
+    {
+      "gram": [
+        "10",
+        "5",
+        "5",
+        "5"
+      ],
+      "kind": "independent",
+      "moment": 0,
+      "window_residual_at_1_to_2": "5"
+    },
+    {
+      "gram": [
+        "11",
+        "9",
+        "7",
+        "50/9"
+      ],
+      "kind": "independent",
+      "moment": 1,
+      "window_residual_at_1_to_2": "50/9"
+    },
+    {
+      "gram": [
+        "13",
+        "17",
+        "11",
+        "100/17"
+      ],
+      "kind": "independent",
+      "moment": 2,
+      "window_residual_at_1_to_2": "100/17"
+    },
+    {
+      "gram": [
+        "10",
+        "1",
+        "3",
+        "1"
+      ],
+      "kind": "soft_independent",
+      "moment": 0,
+      "window_residual_at_1_to_2": "0"
+    },
+    {
+      "gram": [
+        "577/64",
+        "1",
+        "3",
+        "1/64"
+      ],
+      "kind": "soft_independent",
+      "moment": 1,
+      "window_residual_at_1_to_2": "0"
+    },
+    {
+      "gram": [
+        "36865/4096",
+        "1",
+        "3",
+        "1/4096"
+      ],
+      "kind": "soft_independent",
+      "moment": 2,
+      "window_residual_at_1_to_2": "0"
+    }
+  ],
+  "scope": "Exact graph counts, identity-spin trial CAR checks and toy rational spectral Gram comparisons; no true many-body ground spectrum computed."
+}

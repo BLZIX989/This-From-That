@@ -227,3 +227,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002I: microscopic scale reconstruction and energy transport](../research/REC/002I/README.md) — smooth cross-response obstruction, exact local energy continuity and averaged-energy freezing, common-scale incompatibility for REC-F benchmark sectors; scoped local Lean verification.
 
 - [TFT–REC–002J: collective normalization and emergent physical transport](../research/REC/002J/README.md) — positive local number-current divergence, total smooth energy-current spectral collapse and variance-dependent normalization obstruction; scoped local Lean verification.
+
+- [TFT–REC–002K: ground-state energy-current survival and physical source reconstruction](../research/REC/002K/README.md) — edge number-current lower bound, uniform energy-reference shift ambiguity, invariant Schur window criterion, and exact mixed-path energy current trial activity; scoped local Lean verification.

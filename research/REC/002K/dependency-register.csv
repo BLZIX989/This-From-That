@@ -1,0 +1,8 @@
+order,obligation,depends_on,status,evidence
+1,Recover original canonical action and predecessor,FM.14-19; REC-002I-J,unchanged; REC-J scoped remote passed,source-map.csv
+2,Energy-reference shift and edge number-current lower bound,REC.002I.07-10; REC.002J.03; REC.002K.01-06,analytic; scoped arithmetic,manuscript
+3,Real Gram residual and weighted counterpart,REC.002K.04-08,analytic; exact toy Gram replay and scoped algebra,manuscript
+4,Uniform moment control and window equivalence,REC.002K.05-13,analytic conditional equivalence; no ground residual lower bound,manuscript; scoped Lean
+5,Unique mixed-path energy operator and physical trial witness,REC.002E; REC.002K.14-16,analytic arbitrary spin; exact identity-spin replay,manuscript
+6,Actual ground energy-current lower bound and physical source normalization,REC.002K.08-16,open,not physical identification
+7,Macroscopic propagation and common causal tensor,SLR-DIM-003,open,not physical identification
