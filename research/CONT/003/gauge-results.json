@@ -1,0 +1,7 @@
+{
+  "cases": 8,
+  "constant_pure_gram": "1/2",
+  "gram_psd_checks": 24,
+  "mixed_diagonal_floor": "13/60",
+  "scope": "eight exact rational quaternion regression cases; arbitrary-frame Gram covariance; not actual CAL mixed spectrum"
+}

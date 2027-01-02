@@ -1,0 +1,99 @@
+{
+  "interval_checks": {
+    "defect_squared_enclosure_width_less_than": "1/1000000000000",
+    "link_unit_interval_checks": 912,
+    "representative_actual_parent_blocks": 16,
+    "triangle_interval_checks": 576
+  },
+  "local": {
+    "arbitrary_temporal_fan_norm_floor_squared": "2-sqrt(3)",
+    "direct_CAL_mixed_norm_defect_squared": "2",
+    "gram_diagonal": "43/60",
+    "gram_lower_from_pure_rows": "1/2",
+    "links": 56,
+    "mixed_mass_floor": "13/60",
+    "mixed_triangles": 32,
+    "pure_rows_per_coarse_face": [
+      [
+        3,
+        11,
+        15,
+        27
+      ],
+      [
+        2,
+        5,
+        14,
+        30
+      ],
+      [
+        1,
+        18,
+        25,
+        29
+      ],
+      [
+        12,
+        20,
+        24,
+        28
+      ]
+    ],
+    "support_histogram": {
+      "1": 16,
+      "2": 8,
+      "3": 8
+    }
+  },
+  "meshes": {
+    "1": {
+      "coarse_cells": 64,
+      "coarse_exterior_faces": 32,
+      "fine_cells": 512,
+      "fine_exterior_edges": 128,
+      "local_distinct_center_checks": 576,
+      "mixed_triangles": 512,
+      "overlap_links": 896,
+      "parents": 16,
+      "pure_interface_checks": 256,
+      "triple_overlap_fans": 128
+    },
+    "2": {
+      "coarse_cells": 512,
+      "coarse_exterior_faces": 256,
+      "fine_cells": 4096,
+      "fine_exterior_edges": 1024,
+      "local_distinct_center_checks": 4608,
+      "mixed_triangles": 4096,
+      "overlap_links": 7168,
+      "parents": 128,
+      "pure_interface_checks": 2048,
+      "triple_overlap_fans": 1024
+    },
+    "3": {
+      "coarse_cells": 1728,
+      "coarse_exterior_faces": 864,
+      "fine_cells": 13824,
+      "fine_exterior_edges": 3456,
+      "local_distinct_center_checks": 15552,
+      "mixed_triangles": 13824,
+      "overlap_links": 24192,
+      "parents": 432,
+      "pure_interface_checks": 6912,
+      "triple_overlap_fans": 3456
+    },
+    "4": {
+      "coarse_cells": 4096,
+      "coarse_exterior_faces": 2048,
+      "fine_cells": 32768,
+      "fine_exterior_edges": 8192,
+      "local_distinct_center_checks": 36864,
+      "mixed_triangles": 32768,
+      "overlap_links": 57344,
+      "parents": 1024,
+      "pure_interface_checks": 16384,
+      "triple_overlap_fans": 8192
+    }
+  },
+  "scope": "Affine overlap topology and CAL.524 direct mixed-link diagnostic; arbitrary temporal choices obey analytical fan obstruction. No physical Hamiltonian identification."
+}
