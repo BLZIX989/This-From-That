@@ -1,5 +1,7 @@
 # This From That
 
+**TFT–CONT–002 (2 Jan 2027):** [conforming spacetime slabs and dyadic gluing](research/CONT/002/README.md); exact orientation and volume checks, local scalar Gram eigenvalues and conditional physical transfer bound. Physical count-changing dynamics remain open.
+
 **Unity Without Degeneracy**  
 *A mathematical physics research program for relational dynamics, spectral reconstruction, and the independent recovery of established physical structure.*
 

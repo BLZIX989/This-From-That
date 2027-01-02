@@ -1,5 +1,7 @@
 # Research and reproducibility index
 
+- [CONT–002: Conforming spacetime slabs and dyadic gluing](../research/CONT/002/README.md) — geometric construction, exact mesh/overlap replay, conditional physical transfer.
+
 This catalog is a curated proof checkpoint, not a dump of the full archive. It retains documents with a recorded analytical result, a reproducible certificate, formal statements, or a concrete dependency on the proof campaign. The PDFs, LaTeX sources and self-contained ZIPs retain original bytes. The filename or presence of a paper does not establish its claims; check its hypotheses, evidence and scope. See [canonical equations](canonical-equations.md), [formal verification](../formal/README.md), and [archive import and migration ledger](archive-import-manifest.csv).
 
 **Important:** The gauge-theory collection retains finite and conditional results, with continuum-gap obligations explicitly open. No proof of the continuum Yang–Mills mass gap is certified by this repository organization.

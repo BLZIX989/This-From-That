@@ -53,7 +53,7 @@ def main():
                 add('REV-foundation',path,line,'Order '+c[0],c[1],c[3],'reference foundation phase',notes=c[2])
             elif path.endswith('ROADMAP.md') and len(c)==4 and c[0].startswith('IPR.'):
                 add('IPR',path,line,c[0],c[2],'roadmap gate; not recertified','independent reference gate',c[1],c[3])
-    for tree in ('REC','MID','DYN','REV'):
+    for tree in ('REC','MID','DYN','REV','CONT'):
         for p in sorted((ROOT/'research'/tree).glob('*/dependency-register.csv')):
             rel=p.relative_to(ROOT).as_posix()
             for r,line in read(rel):
@@ -67,6 +67,7 @@ def main():
         ns=r['namespace']; id=r['identifier']
         if ns=='GRSM': route=grsm[int(id.split('B')[-1])]
         elif ns=='COSMO': route='22;23;24;07;33;37;40'
+        elif ns=='CONT-dependency': route='02;04;05;06'
         elif ns=='REV-dependency': route='25;28;29;40'
         elif ns=='DYN-dependency': route='02;03;25'
         elif ns.startswith('REV') or ns=='IPR': route='28;29;30;31;32'

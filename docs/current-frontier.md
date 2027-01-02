@@ -1,5 +1,7 @@
 # Current research frontier
 
+**2 January 2027 — [CONT–002](../research/CONT/002/README.md):** conforming count-changing spacetime slab construction and scalar transfer across nonnested decorations; next construct gauge-compatible CAL.524 temporal transport and physical-state lift, while retaining MID–001K soft-cluster obligations.
+
 
 **2 January 2027 — [MID–001K](../research/MID/001K/README.md):** eight spatial localization regions, at least sixteen soft modes in the standard copy, an explicit sufficient mesh onset, and conditional strictly positive infrared mass of every fixed unit linear coordinate source. MID–001L must resolve complete asymptotic cluster rank and projector transport, fixed positive continuum windows, and physical source matching.
 
