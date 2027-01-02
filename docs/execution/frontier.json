@@ -3,7 +3,7 @@
   "scope": "Planning and scoped evidence; not proven theorem count or closure. Source routes overlap.",
   "package_count": 51,
   "edge_count": 98,
-  "source_row_count": 1418,
+  "source_row_count": 1447,
   "source_status_counts": {
     "active": 2,
     "literature benchmark": 1,
@@ -315,7 +315,7 @@
         "MAP.42"
       ],
       "depth": 1,
-      "source_context_count": 107,
+      "source_context_count": 136,
       "evidence_ids": [
         "EXEC.E009",
         "EXEC.E010",
@@ -490,7 +490,7 @@
         "MAP.42"
       ],
       "depth": 2,
-      "source_context_count": 90,
+      "source_context_count": 119,
       "evidence_ids": [
         "EXEC.E022",
         "EXEC.E023",
@@ -783,7 +783,7 @@
         "MAP.42"
       ],
       "depth": 3,
-      "source_context_count": 174,
+      "source_context_count": 203,
       "evidence_ids": [
         "EXEC.E022",
         "EXEC.E023",
@@ -802,7 +802,10 @@
         "EXEC.E036",
         "EXEC.E037",
         "EXEC.E038",
-        "EXEC.E039"
+        "EXEC.E039",
+        "EXEC.E040",
+        "EXEC.E041",
+        "EXEC.E042"
       ]
     },
     {
@@ -1127,7 +1130,7 @@
         "MAP.42"
       ],
       "depth": 4,
-      "source_context_count": 216,
+      "source_context_count": 245,
       "evidence_ids": [
         "EXEC.E005",
         "EXEC.E006",
@@ -1156,7 +1159,10 @@
         "EXEC.E036",
         "EXEC.E037",
         "EXEC.E038",
-        "EXEC.E039"
+        "EXEC.E039",
+        "EXEC.E040",
+        "EXEC.E041",
+        "EXEC.E042"
       ]
     },
     {
@@ -1253,7 +1259,9 @@
         "EXEC.E019",
         "EXEC.E020",
         "EXEC.E021",
-        "EXEC.E032"
+        "EXEC.E032",
+        "EXEC.E040",
+        "EXEC.E041"
       ]
     },
     {
@@ -3292,6 +3300,65 @@
         "formal/lean-4.19/cont-005/FaceKernels.lean": "13c03b44f0be40d740a2e65600985709f09528dead9e8f1eb6fe9d6dd5dadab3",
         "research/CONT/005/lean-axioms.log": "48c328bfd7612ce1b759f52aa9e7949165ddc9dadb13ab3f74786d0dc0df8c46",
         "research/CONT/005/verification-result.json": "e9752450d3ae2c53802d39182bd9252f9a97d4766363622a8c69638c1fcda82c"
+      }
+    },
+    {
+      "id": "EXEC.E040",
+      "packages": [
+        "MAP.05",
+        "MAP.06",
+        "MAP.11"
+      ],
+      "scope": "analytical",
+      "statement": "All-mesh full strong-port eliminated adjacency upper edge <67/20 and exact global Schur reconstruction",
+      "quantified_domain": "All dyadic REC-E parents and inter-parent links under unchanged CAL triangle holonomy; z>=17/5",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_006_Global_Collective_Reduction.tex",
+        "registers/cont/006-equation-register.csv"
+      ],
+      "limit": "Different retained space from original CONT-005 projector; not original coarse generator equality.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_006_Global_Collective_Reduction.tex": "ff25e8f2269d213a643feb336dccd67b5824d221cdd04e9642d76f7229e9b69e",
+        "registers/cont/006-equation-register.csv": "ee05d8831d6f731c711e51219138d37fb7e326fa62f9fc221294c7352806fc34"
+      }
+    },
+    {
+      "id": "EXEC.E041",
+      "packages": [
+        "MAP.05",
+        "MAP.06",
+        "MAP.11"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Metric-normalized energy-independent reference comparator; isometric whole-band transfer defect <=14000 M^2/A",
+      "quantified_domain": "Reference band [0,M], A>=40M, beta>=17/5; fixed reference clock scaling",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_006_Global_Collective_Reduction.tex",
+        "registers/cont/006-equation-register.csv"
+      ],
+      "limit": "Derived effective comparator, not interacting continuum or common-space convergence.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_006_Global_Collective_Reduction.tex": "ff25e8f2269d213a643feb336dccd67b5824d221cdd04e9642d76f7229e9b69e",
+        "registers/cont/006-equation-register.csv": "ee05d8831d6f731c711e51219138d37fb7e326fa62f9fc221294c7352806fc34"
+      }
+    },
+    {
+      "id": "EXEC.E042",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "finite-exact",
+      "statement": "9,216 rounded interval edge blocks, complete finite assembly, 144 original face-projector complement certificates and two non-neighbor induced self-energy witnesses",
+      "quantified_domain": "Actual standard sector m=1,2; fixed z0=34421/10000",
+      "artifacts": [
+        "reproducibility/cont-006/replay.py",
+        "research/CONT/006/results.json"
+      ],
+      "limit": "Original face projector complement and non-neighbor lower witness are finite only.",
+      "sha256": {
+        "reproducibility/cont-006/replay.py": "c2c228b3e9d74a3de137e0876a26bcee8acee3fde5765ca64eab18e403ed2db5",
+        "research/CONT/006/results.json": "491fd92c0fbf9f4ecfd0805664e4b2aa8a9ae718499eb4e96b10626f33641f1d"
       }
     }
   ]

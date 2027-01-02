@@ -1,0 +1,122 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\title{TFT--CONT--006: Global Complementary Elimination and Collective Dynamics}
+\author{This From That --- Research Program}
+\date{2 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+We retain the strong pure port at the central subtriangle of each coarse face rather than the diagonal face-self-energy eigenspace of CONT--005. On all dyadic REC--E meshes with the unchanged CAL.524 holonomy, the complete eliminated adjacency has upper edge strictly below $67/20$, including inter-parent links. The exact Schur pencil therefore reconstructs every reference state above this edge with one fiber per coarse face. A uniformly stable metric-normalized, energy-independent coarse comparator approximates an entire fixed physical-energy reference band with an explicit $O(A^{-1})$ defect as the reference clock $A$ grows. Exact interval calculations on the complete $m=1,2$ assemblies certify both the original diagonal face-projector complementary bound at fixed $z_0$ and non-neighbor-parent induced interactions. This is not a proof of equivalence to the original coarse generator or interacting FM.18 dynamics.
+\end{abstract}
+\section{Geometric choice and complete complementary bound}
+Use CONT--004/005 notation. Per parent there are four strong pure cells, twelve weak pure cells, and sixteen mixed cells. Each strong port is attached to the central midpoint triangle of its coarse face; the other three ports are attached to corner triangles. This follows by exact affine template enumeration (the replay checks the three barycentric midpoint vectors on each strong face). The central triangle is intrinsic to the shared face, independent of vertex order, so exterior matching pairs strong to strong and weak to weak on every mesh. Strong ports belong to distinct small tetrahedra, and each has three mixed neighbors. In the global strong/rest decomposition write
+\[
+ B=\begin{pmatrix} B_{cc}&F^*\\F&D\end{pmatrix},\quad
+ F^*F=3I,\qquad \|B_{cc}\|=1.
+\]
+The equality for $F$ holds because the three-edge stars have disjoint mixed targets and unitary links. The retained dimension is precisely that of the original coarse decorated space, not a claim that its generators agree.
+\begin{theorem}
+On every dyadic transition under the stated unitary CAL triangle-holonomy law,
+\[
+\lambda_{\max}(D)<\zeta:=67/20.
+\]
+In particular for $z\in[17/5,4]$, $zI-D\succeq I/20$ and $\|(zI-D)^{-1}\|\le20$.
+\end{theorem}
+\begin{proof}
+In $D$ keep the weak pure sites and eliminate the mixed block $Q$ of CONT--004. Its norm is at most $1+\sqrt3<11/4$. The CONT--005 mixed decomposition into four leaves $L$, four attached triangle vertices $A$ and eight other triangle vertices yields, at $z=\zeta$,
+\[
+ R_{LL}\preceq t I,\quad
+ t=\left(\zeta-\frac1{\zeta-2/(\zeta-2)}\right)^{-1}
+ =\frac{20180}{56803}.
+\]
+Here the last eight vertices have adjacency norm at most two and their coupling to the four attached vertices has squared norm two; the leaves are joined to attached vertices by a unitary matching.
+
+The weak pure internal graph is four disjoint triangles per parent. Let $T$ be their internal adjacency and $C_w$ the coupling from weak ports to singleton leaves. Every weak triangle couples by three unitary links to its own leaf, so $C_wC_w^*=3I_L$ and $P_0=C_w^*C_w/3$ is an orthogonal projection. The triangle norm is at most $\sqrt3$. Crucially,
+\[
+ P_0TP_0=0.
+\]
+To see this, use leaf frames to make all three star links identity. Every remaining triangle edge is a based holonomy of a triangle containing the leaf. Its square is $-I$; unitarity makes it skew-adjoint, so the sum of the opposite directed edge matrices is zero. The compression of $T$ to diagonal equal-value vectors in these three frames is therefore zero. This reasoning uses the actual triangle law, not flatness.
+
+For any $\xi>\sqrt3$, the scalar inequality on $[-\sqrt3,\sqrt3]$ gives by functional calculus
+\[
+ (\xi I-T)^{-1}\preceq \frac{\xi I+T}{\xi^2-3},\quad
+ P_0(\xi I-T)^{-1}P_0\preceq\frac{\xi}{\xi^2-3}P_0 .
+\]
+Indeed the difference is $(3I-T^2)(\xi I-T)^{-1}/(\xi^2-3)\succeq0$. With $\xi=\zeta-1=47/20$,
+\[
+ \xi^2-3-3t\xi=\frac{406627}{22721200}>0.
+\]
+It follows that $T+3tP_0\prec\xi I$: congruence by $(\xi I-T)^{-1/2}$ reduces the inequality to $3t\|(\xi I-T)^{-1/2}P_0(\xi I-T)^{-1/2}\|<1$, and this norm equals that of $P_0(\xi I-T)^{-1}P_0$. The eliminated mixed self-energy on the weak ports is bounded above by $tC_w^*C_w=3tP_0$. The weak exterior matching has norm at most one globally, hence the assembled weak Schur complement at $\zeta$ is strictly positive. Together with $\zeta I-Q\succ0$, triangular Schur congruence proves $\zeta I-D\succ0$. Finally $17/5-\zeta=1/20$.
+\end{proof}
+This result does not prove the original spectral-projector complement bound uniformly: it uses a different geometrically selected, gauge-covariant retained subspace.
+\section{Exact global reduction and locality}
+For $z\in[17/5,4]$, set
+\[
+ R=(zI-D)^{-1},\quad W=\binom I{RF},\quad
+ S_c=zI-B_{cc}-F^*RF.
+\]
+Then $(zI-B)W=(S_c,0)^T$, and $zI-B$ is congruent to $S_c\oplus(zI-D)$. Kernel multiplicities and negative inertia are preserved exactly. The induced metric and normalized embedding obey
+\[
+ G=W^*W=S_c'=I+F^*R^2F,\quad
+ \tfrac{67}{64}I\preceq G\preceq1201I,\quad
+ (WG^{-1/2})^*WG^{-1/2}=I.
+\]
+The lower bound uses $-4I\preceq D$ (degree-four unitary adjacency) and $z+4\le8$, hence $R^2\succeq I/64$. The upper bound uses $F^*F=3I$ and $\|R\|\le20$. The effective interactions have a uniform path expansion. Since $0\preceq D+4I\preceq(147/20)I$,
+\[
+ R=\frac1{z+4}\sum_{j=0}^{\infty}\left(\frac{D+4I}{z+4}\right)^j,
+ \quad
+ \left\|F^*RF-\frac{F^*}{z+4}\sum_{j=0}^{N}\left(\frac{D+4I}{z+4}\right)^j F\right\|
+ \le60(147/148)^{N+1}.
+\]
+The truncated term vanishes between retained cells of fine graph distance greater than $N+2$, so the induced interaction is exponentially local in fine graph distance (conservative constants). Its exact support is not limited to original coarse neighbors.
+\section{Metric-normalized energy-independent band dynamics}
+Let $\beta$ be the largest fine reference adjacency eigenvalue and $A>0$ a reference energy conversion (not a derived physical clock). Eventually $\beta\in[17/5,4]$ by MID--001E's limiting lower bound and degree four. Use $R_*=R(\beta)$, $S_*=S_c(\beta)$, $G_*=G(\beta)$ and define
+\[
+ K_c=A G_*^{-1/2} S_* G_*^{-1/2}.
+\]
+This operator is positive; it is exactly the compression of $K=A(\beta I-B)$ to the dressed isometry $W_*G_*^{-1/2}$, since $(\beta I-B)W_*=(S_*,0)^T$. For $z=\beta-E/A\in[17/5,4]$, $S_c''=-2F^*R^3 F$ yields the Taylor estimate
+\[
+ \|A G_*^{-1/2}S_c(z)G_*^{-1/2}-(K_c-EI)\|
+ \le24000 E^2/A .
+\]
+More importantly, an entire fine spectral band has a uniform operator-norm intertwining estimate without summing over its eigenvectors. Let $\mathcal E$ be $K$ restricted to its spectral subspace for $[0,M]$. Write $X,Y$ for the strong and complementary coordinate maps of the inclusion, with $X^*X+Y^*Y=I$. The lower eigenoperator equation gives
+\[
+ Y-R_*FX=R_*Y\mathcal E/A,\qquad
+ \|Y-R_*FX\|\le20M/A.
+\]
+The upper equation gives $AS_* X=(X+F^*R_*Y)\mathcal E$. Substituting the lower equation yields
+\[
+ AS_* X-G_*X\mathcal E=F^*R_*^2Y\mathcal E^2/A .
+\]
+For $T_*=G_*^{1/2}X$, therefore,
+\[
+ \|K_cT_*-T_*\mathcal E\|\le400\sqrt3 M^2/A\le700M^2/A=:\epsilon,
+ \quad
+ |\|T_* v\|-\|v\||\le20M\|v\|/A .
+\]
+The latter follows by comparing the inclusion to $W_*X$ and noting $\|W_*Xv\|=\|T_*v\|$. For $A\ge40M$ and $A>0$, set $N=T_*^*T_*$ and $U=T_*N^{-1/2}$. Then $N\succeq I/4$, $\|T_*\|\le3/2$, and $U$ is isometric. Writing $\Delta=K_cT_*-T_*\mathcal E$, self-adjointness gives $\|[\mathcal E,N]\|\le2\|T_*\|\|\Delta\|\le3\epsilon$. The integral formula $N^{-1/2}=\pi^{-1}\int_0^\infty t^{-1/2}(N+tI)^{-1}\,dt$ implies $\|[\mathcal E,N^{-1/2}]\|\le4\|[\mathcal E,N]\|$, since the integral of $(1/4+t)^{-2}t^{-1/2}/\pi$ is four. Consequently
+\[
+ \boxed{\|K_cU-U\mathcal E\|\le20\epsilon\le14000M^2/A.}
+\]
+This is an isometric bounded-band comparison to a newly derived effective operator, independent of mesh and band multiplicity. Duhamel gives time-evolution error at most $14000|t|M^2/(A\hbar)$. It controls fixed finite windows when $A\to\infty$ and retains the actual MID--001K soft cluster under polynomial growing reference clocks. It does not establish common-space convergence of these effective generators or comparison to the original $B_m$. In particular, reference clock choices remain conditional.
+\section{Exact complete finite assembly certificates}
+The replay constructs the full actual CAL standard spin--flag realified matrices for $m=1,2$. For each of the 9,216 undirected edge blocks, interval quaternion arithmetic checks entry rounding error at most $1/10^7$; degree four bounds total matrix norm error by $e=32/10^7$. The global $D$ Rayleigh quotient of a rational proposed vector is strictly above three in both cases. The upper bound is analytical.
+\begin{center}
+\begin{tabular}{rrrrr}\toprule
+$m$ & fine dimension & retained & eliminated & parent checks\\\midrule
+1&4096&512&3584&16\\
+2&32768&4096&28672&128\\\bottomrule
+\end{tabular}
+\end{center}
+For the original CONT--005 face self-energy projector, at $z_0=34421/10000$ we also verify every parent. A rounded local inverse $R_0$ has certified error $\delta_R$ as in CONT--004. Rounding two integer matrix products and symmetrizing contributes at most $256/10^7$ additional norm error, so the local interface adjacency proposal $H_0$ has error $h\le9e+4\delta_R+256/10^7$. Face eigenvector proposals $V_0$ and diagonal eigenvalues have Gram error $g$ and residual bound $r$ as in CONT--005. For the direct sum true complement, $\|V_0^*x\|\le k\|x\|$ with $k=\max_f(3r+g)$ by polar correction and Sylvester separation. The checker proposes a Cholesky factor for $(23/10)I+16V_0V_0^*-H_0-I/100$, verifies its squared-product residual in exact integer arithmetic below $1/100$, and checks $23/10+16k^2+h<47/20$. Thus the exact original face-projector complement of each local $H$ has upper bound $47/20$. The full exterior matching adds at most one, giving $67/20$ on the complete original face-projector complement for these two finite meshes. This does not extend that particular projector bound to every mesh.
+ 
+We further certify nonzero self-energy entries between a retained port in the first parent and a port in a different, non-neighbor parent at $z_0$. The original coarse adjacency has no such coupling. For one basis column $f=F e_i$ let $x_0$ be a rational approximate solution of $(z_0I-D)x=f$. Exact interval rounding gives
+\[
+ \|x-x_0\|\le 11(\|f_0-(z_0I-D_0)x_0\|+e(1+\|x_0\|)),
+\]
+since $(z_0-67/20)^{-1}<11$. Multiplying by $F^*$ contributes at most twice this error plus $e\|x_0\|$. The exact integer witness gives a non-neighbor entry greater than $10^{-4}$ in magnitude for both meshes. This is a finite support obstruction to identifying the exact effective pencil with a nearest-neighbor coarse adjacency by local frame changes. No asymptotic non-neighbor lower bound is claimed. All solver outputs are proposals checked by exact integer residuals and certified interval entries.
+\section{Next obligation}
+The global reference complementary elimination is closed for the geometrically selected strong-port space. Next compare the new $K_c$ to the original $K_m$ on the common low-energy core, with the induced metric, nonlocal interaction tail, and correct physical clock; determine projector and source convergence and then lift to the original interacting gauge-constrained Hilbert space. No FM.18 or CAL.524 change, physical mass gap or GCI milestone is claimed.
+\end{document}

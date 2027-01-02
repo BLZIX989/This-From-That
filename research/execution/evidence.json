@@ -640,5 +640,52 @@
       "research/CONT/005/verification-result.json"
     ],
     "limit": "Scoped scalar/count proofs and exact replay, not complete operator formalization or physical continuum reconstruction."
+  },
+  {
+    "id": "EXEC.E040",
+    "packages": [
+      "MAP.05",
+      "MAP.06",
+      "MAP.11"
+    ],
+    "scope": "analytical",
+    "statement": "All-mesh full strong-port eliminated adjacency upper edge <67/20 and exact global Schur reconstruction",
+    "quantified_domain": "All dyadic REC-E parents and inter-parent links under unchanged CAL triangle holonomy; z>=17/5",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_006_Global_Collective_Reduction.tex",
+      "registers/cont/006-equation-register.csv"
+    ],
+    "limit": "Different retained space from original CONT-005 projector; not original coarse generator equality."
+  },
+  {
+    "id": "EXEC.E041",
+    "packages": [
+      "MAP.05",
+      "MAP.06",
+      "MAP.11"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Metric-normalized energy-independent reference comparator; isometric whole-band transfer defect <=14000 M^2/A",
+    "quantified_domain": "Reference band [0,M], A>=40M, beta>=17/5; fixed reference clock scaling",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_006_Global_Collective_Reduction.tex",
+      "registers/cont/006-equation-register.csv"
+    ],
+    "limit": "Derived effective comparator, not interacting continuum or common-space convergence."
+  },
+  {
+    "id": "EXEC.E042",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "finite-exact",
+    "statement": "9,216 rounded interval edge blocks, complete finite assembly, 144 original face-projector complement certificates and two non-neighbor induced self-energy witnesses",
+    "quantified_domain": "Actual standard sector m=1,2; fixed z0=34421/10000",
+    "artifacts": [
+      "reproducibility/cont-006/replay.py",
+      "research/CONT/006/results.json"
+    ],
+    "limit": "Original face projector complement and non-neighbor lower witness are finite only."
   }
 ]
