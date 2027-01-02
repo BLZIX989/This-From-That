@@ -163,3 +163,4 @@ formal/lean-4.19/cont-005/FaceKernels.lean,repository-root,formal/lean-4.19/cont
 formal/lean-4.19/cont-006/CollectiveKernels.lean,repository-root,formal/lean-4.19/cont-006/CollectiveKernels.lean,c778e3248088d54181bda0e4f222ed5358825f53683e561d16a6639e8ad1911c
 formal/lean-4.19/cont-007/MatchingKernels.lean,repository-root,formal/lean-4.19/cont-007/MatchingKernels.lean,e24c3a0d90d42b84accf745516eff2edacf50caa34e00fbe49bead1368ee6847
 formal/lean-4.19/cont-008/SpectralMetricKernels.lean,repository-root,formal/lean-4.19/cont-008/SpectralMetricKernels.lean,713ba57062648333a41a7746e854d75a2cc1b6842ab31d75769e443c8ced149e
+formal/lean-4.19/cont-009/FoldingKernels.lean,repository-root,formal/lean-4.19/cont-009/FoldingKernels.lean,77d506eeb48082084bdebf1fb8958b2798bf33aa33a40d124bc971b90e68ee42

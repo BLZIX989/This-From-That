@@ -1,0 +1,115 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\title{TFT--CONT--009: Tangent self-energy convergence, dyadic momentum folding and repaired spectral lift}
+\author{This From That research program}
+\date{2 January 2027}
+\begin{document}
+\maketitle
+\paragraph{Scope.} Unchanged CAL.524 radial-affine regular 16-cell REC--E reference and CONT--006 strong ports. FM.18 remains untouched. We prove pointed tangent convergence of the eliminated operators, a translation-character obstruction in two actual recurrent periodic tangent fibers, and a repaired spectral lift with a locally quadratic tangent band. These are not original global ground-space convergence, dimensional selection, a physically chosen clock, or an interacting continuum theorem.
+
+\section{Pointed convergence of the two eliminated operators}
+Keep the CONT--006 decomposition $B_m=\left(\begin{smallmatrix}P_m&F_m^*\\F_m&D_m\end{smallmatrix}\right)$ on the fine dyadic mesh, with $F_m^*F_m=3I$, $-4I\preceq D_m\preceq(67/20)I$. A recurrent pointed dyadic tangent is a marked, locally finite graph and edge-coefficient limit of these graphs on every fixed rooted ball, preserving strong/rest labels and chosen local frames. The bounded degree allows diagonal subsequence extraction of finite rooted types and unitary edge blocks; existing MID--D/E interior recurrence specifies actual periodic limits. For every finitely supported vector the inherited inequalities pass by local convergence. Thus the bounded tangent operators $D_\infty,F_\infty$ satisfy the same inequalities (density), not just estimates on finite subblocks.
+
+Let $z_m\to z$ in $[17/5,4]$; this includes the actual spectral edges eventually by MID--D/E. Denote $R_m=(z_m-D_m)^{-1}$, $\Sigma_m=F_m^*R_mF_m$, $G_m=I+F_m^*R_m^2F_m$. For fixed $n$ the CONT--008 Chebyshev polynomials in $z_m-D_m$ converge on each fixed local vector to the corresponding tangent polynomial: their coefficients depend continuously on $z$ and only finite paths up to $2n$ edges are needed. Their operator errors are bounded uniformly by $120(6/7)^n$ and $4800((6/7)^n+(6/7)^{2n})$. For finite support vectors in common growing rooted balls, take $m\to\infty$ first, then $n\to\infty$. This proves pointed strong convergence (including all fixed local matrix entries)
+\[
+ \Sigma_m\longrightarrow\Sigma_\infty=F_\infty^*(z-D_\infty)^{-1}F_\infty,
+ \quad G_m\longrightarrow G_\infty=I+F_\infty^*(z-D_\infty)^{-2}F_\infty.
+\]
+Tails are uniformly small outside the corresponding path neighborhoods, so convergence is in vector norm under the local identification, not merely entrywise. No global operator norm or global projector assertion follows.
+
+For a fixed signed facet and periodic interior ball there is also a quantitative local coefficient estimate. The affine centers lie on $\sigma\cdot x=1$ with $1/2\le|x|\le1$. For $n(x)=x/|x|$, $\|Dn\|\le2$, $\|D^2 n\|\le24$. For $d=x-y$ tangent to the facet and anchor $a$, $|Dn(a)d|\ge |d|/2$ (the normal component of the radial unit direction along $\sigma/2$ is at least $1/2$). If $x,y$ are within $\eta$ of $a$, then
+\[
+ |n(x)-n(y)-Dn(a)d|\le24\eta|d|,\quad
+ \left|\frac{n(x)-n(y)}{|n(x)-n(y)|}-\frac{Dn(a)d}{|Dn(a)d|}\right|\le96\eta .
+\]
+The last is the elementary normalized-vector difference bound. Multiplying by $\overline{n(y)}$ gives spin-link defect $\le98\eta$. The tangent spin block is the unit imaginary part of $\bar a d$, exactly the MID--E convention. Flag maps are fixed after chain-frame relabeling.
+
+For matching neighborhoods extending at least $2n$ graph edges from a fixed test ball, extend the actual weights by tangent weights outside whole dyadic parents (cross-parent links may be either unitary choice). CONT--006's complementary bound depends only on internal triangle holonomy and exterior matching norm, so it holds for this hybrid. If the maximum included link defect is $\epsilon$, the hybrid/limit full adjacency norm difference is $\le4\epsilon$. Resolvent identity gives $\|R-R'\|\le400(\|D-D'\|+|z-z'|)$; expanding $F^*RF$ and $F^*R^2F$, with $\|F\|=\sqrt3$, gives
+\[
+ \|\Sigma-\Sigma'\|\le80\|F-F'\|+1200(\|D-D'\|+|z-z'|),
+\]
+\[
+ \|G-G'\|\le1400\|F-F'\|+48000(\|D-D'\|+|z-z'|).
+\]
+Using the exact agreement of the polynomial compressions on the matched neighborhoods gives local compression errors
+\[
+ 240u+5120\epsilon+1200|z_m-z|,\qquad
+ 9600(u+u^2)+197600\epsilon+48000|z_m-z|,
+ \quad u=(6/7)^n .
+\]
+These bounds need the indicated periodic interior neighborhood; for general clipped tangents use the preceding fixed-path argument. In recurrent interior patches with seam distance in mesh units tending to infinity, take $n\to\infty$, $n/m\to0$ slowly within the matching radius. This is actual geometry convergence, not an assumption about smoothly varying connections.
+
+\section{Exact Fourier folding and spectral barrier}
+The periodic tangent has six ordered tetrahedra, 24 decorated terminals, 48 edge orbits and four complex spin--flag components per terminal. Each edge orbit connects $(r,x)$ to $(r+s,y)$ for $r,s\in\mathbb Z^3$. Define the fiber with phase $e^{ik\cdot s}$, corresponding to wave $e^{-ik\cdot r}v$. Doubling the primitive periods gives eight fine cells $r\in\{0,1\}^3$ within one supercell. The exact maps
+\[
+ (V_k v)_r=e^{-ik\cdot r}v,\quad V_k^*V_k=8I,\quad
+ B_f^{\rm super}(q)V_k=V_k B_{\rm tan}(k),\quad 2k=q\pmod{2\pi}
+\]
+give eight orthogonal images by geometric sums. Their dimensions exhaust the fine supercell. Thus the supercell fiber is unitarily equivalent to the direct sum of the eight aliases. The replay verifies the matrix identities in Gaussian integer arithmetic for $q=0$ and $q=\pi\mathbf1$ (32 total at two anchors).
+
+At each of $a=(1,0,1,0)$ and $a=(64,1,64,1)$ (direction, not normalized coordinates), use $k_*=\pi\mathbf1$. The first is approached by MID--E interior patches with second/fourth barycentric indices growing like $\sqrt m$; the second is an interior recurrent tangent. Exact rounded block and Cholesky residual certificates at each anchor prove:
+\[
+ 34421/10000<\lambda_*(a)<3443/1000,
+ \quad\lambda_3(B_{\rm tan}(k_*))<3,
+\]
+where here $\lambda_3$ is the third largest complex eigenvalue. Every fine half-angle alias of $q=k_*$ has upper edge $<10/3$; every non-$k_*$ alias of $q=0$ has upper edge $<33/10$. Hence at any allowed fine spectral parameter $z\ge34421/10000$,
+\[
+ zI-B_f^{\rm super}(k_*)\succeq(3263/30000)I.
+\]
+Taking the Schur graph $W=(I,RF)^T$ gives
+$S=W^*(zI-B_f)W\succeq(3263/30000)G$. In consequence the normalized comparator $A G^{-1/2}S G^{-1/2}$ has a strictly positive lower floor $A(3263/30000)$ on that entire character. The original top eigenspace at $k_*$ has zero energy after subtraction of its own tangent edge, not necessarily the actual global edge. This excludes a translation-character preserving soft-to-soft tangent map there. It does not establish that the true global low-energy sequence occupies these fibers.
+
+\section{Repaired tangent lift and failed simple phase remedy}
+The exact fine target for the $k_*$ coarse tangent is the $q=0$ supercell alias $k_*$. The seven other aliases lie below $33/10$. Thus at $z=\lambda_*(a)$ the isometry $T=V_{k_*}/\sqrt8$ maps the coarse top eigenspace exactly onto the fine top eigenspace. Let $X=P_s T$ be restriction to the geometrically distinguished strong ports, $P_s$ here denotes coordinate restriction. For every coarse top vector $v$ the exact eigen-equations imply $W Xv=Tv$ and $X^* G X=I$ on the top subspace. Therefore
+\[
+ U_*=G^{1/2} X,\quad U_*^*U_*=I,\quad K_c U_*=0 .
+\]
+This is a repaired tangent spectral isometry with induced internal channel mixing; no local gauge frame change or physical state projection is assumed. The staggered coarse phase alone with the old midpoint flag/port identification does not yield this $X$. At fixed test $z=3443/1000$, exact metric-adapted original top-vector response enclosures at both anchors are:
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Quantity & canonical $q=k_*$ & simple phase $q=0$\\\midrule
+$x^*\Sigma x$ & $(1.080,1.105)$ & $(.990,1.020)$\\
+$x^*Gx$ & $(2.480,2.510)$ & $(1.530,1.570)$\\
+$x^*Sx$ & $(1.340,1.370)$ & $(2.420,2.460)$\\
+$x^*Sx/(x^*Gx)$ & $(.530,.550)$ & $(1.550,1.600)$\\\bottomrule
+\end{tabular}
+\end{center}
+These are one true top vector per anchor (rounded vector projected to top space), not whole-band defect estimates. The shifted response also stays nonzero at the local edge itself. In fact $0<\delta=z-\lambda_*<9/10000$, and $R_{z-\delta}=R_z(I-\delta R_z)^{-1}$ implies $R_{z-\delta}^2\preceq(500/491)^2R_z^2$. For the phase-only probe,
+\[
+ x^*G_{\lambda_*}x<1+(500/491)^2(57/100)<8/5,
+ \quad x^*S_{\lambda_*}x>121/50-(9/10000)(8/5).
+\]
+Here the second follows by integrating $S'=G$, which decreases as $z$ increases. Thus the generalized Rayleigh at the local edge is $>3/2$, even after changing the character by the simple phase. The exact Fourier reconstruction avoids this mismatch at the local edge. The full graph with varying anchors/seams requires new analysis of the carrier phase and physical maps.
+
+\section{A rigorously local quadratic dispersion branch}
+We also verify the exact symmetry of the 96 directed edge orbits. Inversion $\mathcal I$ sends each chain permutation to its reverse and terminal index $i$ to $3-i$, and maps shift $s$ to $-s$. The reverse vertex permutation lies in the Klein four kernel of the standard pair-partition action. Tangent displacements reverse sign, hence $\mathcal I B(k)\mathcal I^*=-B(-k)$. Let $C$ multiply each flag fiber by $o_p J$, where $o_p$ is the sign of the chain step permutation, and $J$ is the real 90-degree rotation on the two-dimensional real standard representation. Orthogonality gives $J\rho(f)J^{-1}=\operatorname{sgn}(f)\rho(f)$. The exact flag parity identity $\operatorname{sgn}(f)=-o_x o_y$ proves $C B(k)C^*=-B(k)$. Also $\mathcal I C=-C\mathcal I$, $C^2=-I$, $\mathcal I^2=I$. Thus $C\mathcal I$ is a real involution intertwining $B(k)$ with $B(-k)$. Spin time reversal $\mathcal T$ (spin $i\sigma_y$ followed by conjugation; flag real) also intertwines these fibers and squares to $-I$. Their composite commutes with $B(k)$ and squares to $-I$. Hence all eigenvalues have even complex multiplicity at every $k$.
+
+At $k_*$ the two largest complex eigenvalues equal $\lambda_*$, separated from the complement by $>0.4421$. For nearby $k$ the isolated spectral projection is analytic by a fixed contour resolvent integral and has rank two. Even multiplicity forces a single analytic eigenvalue $\lambda(k)=\operatorname{Tr}(B(k)P(k))/2$. Inversion gives $\lambda(k_*+\xi)=\lambda(k_*-\xi)$; all odd Taylor derivatives vanish at $k_*$. For any real direction $d$, differentiating the eigen-equation yields
+\[
+ \partial_d^2\lambda=\langle v,B''_d v\rangle+2\operatorname{Re}\langle B'_d v, (\lambda_*-B+P_*)^{-1}B'_d v\rangle,
+\]
+with $v$ any normalized true top vector; the first derivative zero implies $P_*B'_dP_*=0$. In the replay the rank-two complement upper $<3$ is certified by subtracting twice a rounded rank-two outer product and verifying an integer Cholesky residual. Kramers degeneracy and a top Rayleigh witness certify rank two. Rounded eigenvectors have exact residuals $\rho$ and Gram error $g$. With gap from each proposal to the complement $>2/5$, a polar projector comparison gives projector error $\le10\rho+g$ before outer-product rounding. The inverse of $\lambda_*-B+P_*$ has norm $<3$. The directional derivative matrices have norm bounds $2,4$ (only the exterior matching carries momentum, shifts satisfy $|d\cdot s|\le2$). A rounded solve and rational residual bound for the last displayed expression certify at both anchors
+\[
+ -.053<H_{ii}<-.048,\qquad -.154<(e_i+e_j)^TH(e_i+e_j)<-.148\quad(i\ne j).
+\]
+Consequently $-.029<H_{ij}<-.021$. Comparing $H$ with $-.025(I+\mathbf1\mathbf1^T)$, the operator error is at most $.003+2(.004)=.011$ by row sum. We obtain
+\[
+ \boxed{(7/500)I\preceq-H\preceq(111/1000)I}.
+\]
+This certifies strict local momentum maxima at the two anchor fibers, not global spatial maximizers. Analyticity and parity imply
+\[
+ 4[\lambda_* -\lambda(k_*+\xi/2)]-[\lambda_* -\lambda(k_*+\xi)]=O(|\xi|^4).
+\]
+Here the fine primitive momentum $k_*+\xi/2$ has doubled-cell character $q=\xi$, while the coarse character is $k_*+\xi$. They are related by the staggered carrier with the Fourier-channel reconstruction just described. For fixed $\kappa$ and $\xi=\kappa/m$ the quadratic reference energy factors $m^2,4m^2$ match the local tangent dispersions with discrepancy $O(m^{-2})$; not a derived interacting physical clock, and no quartic uniform-in-anchor remainder asserted.
+
+\section{Actual local link sequence; epistemic status}
+The replay independently evaluates 48 edge-orbit quaternion transports at each of coarse and fine resolutions for the recurrent integer anchor $b=(m/2-\sqrt m,\sqrt m,m/2-\sqrt m,\sqrt m)$. All affine centers satisfy the positive facet constraint; this is an actual subset of the radial-affine mesh, not a finite whole-mesh spectrum. Exact rational interval upper defects against the alternating tangent are:
+\begin{center}\begin{tabular}{rrr}\toprule
+$m$ & tested coarse/fine links & strict upper\\\midrule
+64&96&.33\\256&96&.15\\1024&96&.07\\4096&96&.034\\\bottomrule\end{tabular}\end{center}
+Pointed self-energy and metric convergence is proved above independently of these finite samples. For global original-core convergence, must show the actual ground/soft projectors select compatible recurrent patches and momenta, control seams, construct the staggered/channel-reconstructed physical lift and compare the scaled errors, not merely local tangent eigenvalues. Interacting gauge-constrained refinement, physical clock and continuum gap remain open.
+
+TFT--RP--001 (experimental, attribution to Seth Robins / Recursive Intelligence in the repository) is used as a calculation contract: separate local operator convergence, alias obstruction, failed phase-only test, constructive spectral repair, and local dispersion from unproved global assertions. No validation of model-performance claims, no new GCI milestone.
+\end{document}

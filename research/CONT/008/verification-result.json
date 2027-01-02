@@ -1,0 +1,20 @@
+{
+  "checkpoint": "TFT-CONT-008",
+  "verified_commit": "0ccd3be898b542ce7946bf945f64c92944ec97fa",
+  "github_actions_run": 53347419501,
+  "jobs": [
+    {
+      "id": 165213794932,
+      "name": "lean",
+      "conclusion": "success"
+    },
+    {
+      "id": 165213795184,
+      "name": "exact",
+      "conclusion": "success"
+    }
+  ],
+  "lean_declarations": 12,
+  "axiom_report": "research/CONT/008/lean-axioms.log",
+  "scope_limit": "Scoped scalar proofs and exact replay; full operator analytical. Previous aggregate and MID-J/K boundary jobs failed manifest checksum references (not mathematical replay); repaired in CONT-009."
+}

@@ -1,5 +1,7 @@
 # This From That
 
+**TFT–CONT–009 (2 Jan 2027):** [Tangent self-energy convergence, momentum folding and repaired spectral lift](research/CONT/009/README.md); pointed convergence, exact tangent-sector obstruction, rank-two Fourier lift and certified local quadratic dispersion. Global physical core matching remains open.
+
 **TFT–CONT–008 (2 Jan 2027):** [Separate induced self-energy and metric normalization](research/CONT/008/README.md); uniform Chebyshev truncation, 40 E²/A derived eigenvalue bound, exact metric-adapted core criterion and finite decompositions. [Experimental research feedback protocol](research/methodology/README.md), with attribution to Seth Robins.
 
 **TFT–CONT–007 (2 Jan 2027):** [Coarse transport, metric defect and dressed sources](research/CONT/007/README.md); exact exterior affine/flag compatibility, first-order direct spin transport, finite normalized original-ground core defect, and conditional derived-band projector/source/current transfer. Asymptotic original coarse matching remains open.

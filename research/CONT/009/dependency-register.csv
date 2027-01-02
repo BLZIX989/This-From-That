@@ -1,0 +1,33 @@
+result,depends_on,scope
+CONT.009.01,CONT.006.03; CONT.006.10,marked recurrent tangent; pass local forms by density
+CONT.009.02,CONT.009.01; CONT.008.10; CONT.008.11,convergent z_m in allowed resolvent window; finite support and uniform tails
+CONT.009.03,CONT.007.05,same signed affine facet; d tangent
+CONT.009.04,CONT.009.03,both centers within eta of a
+CONT.009.05,CONT.009.04; MID-001E,common radial spin frame and chain flag labels
+CONT.009.06,CONT.008.02; CONT.009.01,common marked graph; uniform complement
+CONT.009.07,CONT.009.06,difference of squares of resolvents
+CONT.009.08,CONT.009.06; CONT.008.10,periodic interior matched path neighborhood; hybrid whole parents
+CONT.009.09,CONT.009.07; CONT.008.11,same; u=(6/7)^n
+CONT.009.10,MID-001E; CONT.006.01,periodic dyadic supercell eight primitive cells
+CONT.009.11,CONT.009.10,exact finite Fourier identity
+CONT.009.12,CONT.009.11,all eight aliases; exact completeness
+CONT.009.13,CONT.009.12; MID-001E,two recorded anchors; exact Rayleigh and rank-two subtraction
+CONT.009.14,CONT.009.12,"eight aliases, two anchors; exact Cholesky cert"
+CONT.009.15,CONT.009.14,z>=34421/10000
+CONT.009.16,CONT.009.15; CONT.006.14,complete tangent character; not global ground
+CONT.009.17,CONT.009.12; CONT.009.13,seven alias fibers per anchor
+CONT.009.18,CONT.009.11; CONT.009.17; CONT.006.12,top eigenspace at local tangent edge; X strong restriction
+CONT.009.19,CONT.009.18,local repaired spectral isometry
+CONT.009.20,CONT.009.13; CONT.008.27,one true top vector per anchor at z=3443/1000; exact finite tangent probes
+CONT.009.21,CONT.009.11; MID-001D,periodic inversion and orientation sign-twist; exact directed orbit checks
+CONT.009.22,CONT.009.21,antiunitary commutes with B(k); even multiplicity
+CONT.009.23,CONT.009.13; CONT.009.22,local analytic rank-two branch
+CONT.009.24,CONT.009.23,isolated top pair; first derivative zero
+CONT.009.25,CONT.009.13; CONT.009.24,certified gap; rounded eigenvector and polar residual
+CONT.009.26,CONT.009.24; CONT.009.25,six exact residual directional tests per anchor
+CONT.009.27,CONT.009.26,row sum from directional intervals
+CONT.009.28,CONT.009.27,strict local momentum maximum; not spatial maximum
+CONT.009.29,CONT.009.23; CONT.009.28,at each fixed anchor; analytic even branch; local spectral matching only
+CONT.009.30,CONT.009.05; MID-001E,384 exact radial-affine interval comparisons on recurrent interior neighborhoods
+CONT.009.31,CONT.009.20; CONT.008.06,phase-only probe; z-lambda<9/10000
+CONT.009.32,CONT.009.31; CONT.009.20,"phase-only at local edge, both anchors; one top probe each"

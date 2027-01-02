@@ -1,0 +1,49 @@
+{
+  "protocol": "TFT-RP-001 (experimental)",
+  "baseline": "CONT-008 0ccd3be898b542ce7946bf945f64c92944ec97fa; FM.18 and CAL.524 unchanged",
+  "gates": [
+    {
+      "id": "pointed",
+      "hypothesis": "recurrent marked edge limit; uniform complement; convergent spectral parameter",
+      "acceptance": "fixed-path convergence and uniform tail bounds",
+      "status": "analytical-proved"
+    },
+    {
+      "id": "folding",
+      "hypothesis": "actual periodic tangent at two recorded anchors",
+      "acceptance": "exact alias identities, strict rational bounds",
+      "status": "canonical translation-character obstruction"
+    },
+    {
+      "id": "phase-only",
+      "hypothesis": "old strong-port alignment with staggered phase",
+      "acceptance": "zero local response at relevant edge would be needed",
+      "status": "nonzero generalized response >3/2 at local edge for each tested true top vector; no general no-go claimed"
+    },
+    {
+      "id": "repair",
+      "hypothesis": "exact Fourier reconstruction at local tangent edge",
+      "acceptance": "graph metric isometry and zero normalized generator on top tangent eigenspace",
+      "status": "analytical-proved"
+    },
+    {
+      "id": "dispersion",
+      "hypothesis": "local isolated rank-two branch at two anchors",
+      "acceptance": "symmetry and exact rational Hessian enclosures",
+      "status": "analytical and finite-exact local"
+    },
+    {
+      "id": "global",
+      "hypothesis": "actual global low-energy projectors select these compatible tangents",
+      "acceptance": "uniform physically normalized global lift with projector/source convergence",
+      "status": "open"
+    },
+    {
+      "id": "interacting",
+      "hypothesis": "unchanged FM.18 gauge-projected dynamics",
+      "acceptance": "physical count-changing Gauss-compatible lift and independently selected scale",
+      "status": "open"
+    }
+  ],
+  "limitations": "No randomized model experiment; no global original-core or physical continuum closure."
+}

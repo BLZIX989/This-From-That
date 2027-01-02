@@ -1,0 +1,33 @@
+identifier,formula,dependencies,hypotheses,evidence
+CONT.009.01,"D_inf in [-4,67/20]; F_inf*F_inf=3I",CONT.006.03; CONT.006.10,marked recurrent tangent; pass local forms by density,scoped analytical or exact replay
+CONT.009.02,"Sigma_m -> Sigma_inf, G_m -> G_inf pointed strongly",CONT.009.01; CONT.008.10; CONT.008.11,convergent z_m in allowed resolvent window; finite support and uniform tails,scoped analytical or exact replay
+CONT.009.03,||Dn||<=2; ||D²n||<=24; |Dn(a)d|>=|d|/2,CONT.007.05,same signed affine facet; d tangent,scoped analytical or exact replay
+CONT.009.04,|normalized chord - normalized Dn(a)d|<=96 eta,CONT.009.03,both centers within eta of a,scoped analytical or exact replay
+CONT.009.05,||U_actual-U_tan||<=98 eta,CONT.009.04; MID-001E,common radial spin frame and chain flag labels,scoped analytical or exact replay
+CONT.009.06,||Sigma-Sigma_prime||<=80||F-F_prime||+1200(||D-D_prime||+|z-z_prime|),CONT.008.02; CONT.009.01,common marked graph; uniform complement,scoped analytical or exact replay
+CONT.009.07,||G-G_prime||<=1400||F-F_prime||+48000(||D-D_prime||+|z-z_prime|),CONT.009.06,difference of squares of resolvents,scoped analytical or exact replay
+CONT.009.08,local Sigma error<=240u+5120eps+1200|delta_z|,CONT.009.06; CONT.008.10,periodic interior matched path neighborhood; hybrid whole parents,scoped analytical or exact replay
+CONT.009.09,local G error<=9600(u+u²)+197600eps+48000|delta_z|,CONT.009.07; CONT.008.11,same; u=(6/7)^n,scoped analytical or exact replay
+CONT.009.10,V_k v=(exp(-ik.r) v)_r; V_k*V_k=8I,MID-001E; CONT.006.01,periodic dyadic supercell eight primitive cells,scoped analytical or exact replay
+CONT.009.11,"B_f^super(q)V_k=V_k B_tan(k), 2k=q mod 2pi",CONT.009.10,exact finite Fourier identity,scoped analytical or exact replay
+CONT.009.12,B_f^super(q) unitary equivalent direct sum B_tan(q/2+pi r),CONT.009.11,all eight aliases; exact completeness,scoped analytical or exact replay
+CONT.009.13,34421/10000<lambda_star<3443/1000; lambda_3<3,CONT.009.12; MID-001E,two recorded anchors; exact Rayleigh and rank-two subtraction,scoped analytical or exact replay
+CONT.009.14,lambda_max(B_f^super(pi))<10/3,CONT.009.12,"eight aliases, two anchors; exact Cholesky cert",scoped analytical or exact replay
+CONT.009.15,zI-B_f^super(pi)>=3263/30000 I,CONT.009.14,z>=34421/10000,scoped analytical or exact replay
+CONT.009.16,S_pi>=3263/30000 G_pi; Kc_pi>=A*3263/30000 I,CONT.009.15; CONT.006.14,complete tangent character; not global ground,scoped analytical or exact replay
+CONT.009.17,q=0 non-pi aliases upper <33/10,CONT.009.12; CONT.009.13,seven alias fibers per anchor,scoped analytical or exact replay
+CONT.009.18,T=V_pi/sqrt8; W X=T; X* G X=I,CONT.009.11; CONT.009.17; CONT.006.12,top eigenspace at local tangent edge; X strong restriction,scoped analytical or exact replay
+CONT.009.19,U_star=G^1/2 X; U_star*U_star=I; Kc U_star=0,CONT.009.18,local repaired spectral isometry,scoped analytical or exact replay
+CONT.009.20,"canonical generalized response in (.530,.550); phase-only response in (1.550,1.600)",CONT.009.13; CONT.008.27,one true top vector per anchor at z=3443/1000; exact finite tangent probes,scoped analytical or exact replay
+CONT.009.21,I B(k) I*=-B(-k); C B(k) C*=-B(k),CONT.009.11; MID-001D,periodic inversion and orientation sign-twist; exact directed orbit checks,scoped analytical or exact replay
+CONT.009.22,CI real involution; (CI T_spin)^2=-I,CONT.009.21,antiunitary commutes with B(k); even multiplicity,scoped analytical or exact replay
+CONT.009.23,lambda(k)=Tr(B(k)P(k))/2; lambda(pi+xi)=lambda(pi-xi),CONT.009.13; CONT.009.22,local analytic rank-two branch,scoped analytical or exact replay
+CONT.009.24,"lambda_dd=<v,B_dd v>+2 Re <B_d v,(lambda-B+P)^(-1)B_d v>",CONT.009.23,isolated top pair; first derivative zero,scoped analytical or exact replay
+CONT.009.25,||P-P_proposal||<=10rho+g; ||(lambda-B+P)^(-1)||<3,CONT.009.13; CONT.009.24,certified gap; rounded eigenvector and polar residual,scoped analytical or exact replay
+CONT.009.26,-.053<H_ii<-.048; -.154<(ei+ej)^T H(ei+ej)<-.148,CONT.009.24; CONT.009.25,six exact residual directional tests per anchor,scoped analytical or exact replay
+CONT.009.27,-.029<H_ij<-.021; ||H+.025(I+11^T)||<=.011,CONT.009.26,row sum from directional intervals,scoped analytical or exact replay
+CONT.009.28,(7/500)I<=-H<=111/1000 I,CONT.009.27,strict local momentum maximum; not spatial maximum,scoped analytical or exact replay
+CONT.009.29,4[lambda_star-lambda(pi+xi/2)]-[lambda_star-lambda(pi+xi)]=O(|xi|^4),CONT.009.23; CONT.009.28,at each fixed anchor; analytic even branch; local spectral matching only,scoped analytical or exact replay
+CONT.009.30,"actual max spin link defect <.33,.15,.07,.034 at m=64,256,1024,4096",CONT.009.05; MID-001E,384 exact radial-affine interval comparisons on recurrent interior neighborhoods,scoped analytical or exact replay
+CONT.009.31,G_lambda expectation <1+(500/491)^2*57/100<8/5,CONT.009.20; CONT.008.06,phase-only probe; z-lambda<9/10000,scoped analytical or exact replay
+CONT.009.32,x*S_lambda x/(x*G_lambda x)>3/2,CONT.009.31; CONT.009.20,"phase-only at local edge, both anchors; one top probe each",scoped analytical or exact replay
