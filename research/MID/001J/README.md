@@ -16,7 +16,7 @@ A fixed bounded Lipschitz source F=f₊−f₋ also obeys PFP=0 at rank four, wi
 
 - [Proof manuscript LaTeX](../../../manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex), [PDF](../../../manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.pdf).
 - [Exact replay](../../../reproducibility/mid-001j/separator_replay.py), [pinned results](../../../reproducibility/mid-001j/results.json).
-- [Lean 4.19 scalar/quantified closure kernels](../../../formal/lean-4.19/mid-001j/SeparatorObstruction.lean), [verification](verification-result.json).
+- [Lean 4.19 scalar/quantified closure kernels](../../../formal/lean-4.19/mid-001j/SeparatorObstruction.lean), [verification](verification-result.json), [archived axiom reports](lean-axioms.log). Both [scoped GitHub jobs](https://github.com/BLZIX989/This-From-That/actions/runs/53305336310) passed, including all 11 Lean declarations.
 - [Equation registry](../../../registers/mid/001j-equation-register.csv), [dependency registry](dependency-register.csv).
 
 ## Next phase MID–001K

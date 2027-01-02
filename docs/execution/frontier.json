@@ -1106,7 +1106,8 @@
         "EXEC.E008",
         "EXEC.E012",
         "EXEC.E013",
-        "EXEC.E014"
+        "EXEC.E014",
+        "EXEC.E016"
       ]
     },
     {
@@ -1196,7 +1197,8 @@
         "EXEC.E008",
         "EXEC.E013",
         "EXEC.E014",
-        "EXEC.E015"
+        "EXEC.E015",
+        "EXEC.E016"
       ]
     },
     {
@@ -1414,7 +1416,8 @@
         "EXEC.E012",
         "EXEC.E013",
         "EXEC.E014",
-        "EXEC.E015"
+        "EXEC.E015",
+        "EXEC.E016"
       ]
     },
     {
@@ -2715,7 +2718,7 @@
       "sha256": {
         "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex": "6697faba00564bdc77611696bb23706b7074d4ee98f3e7fc611d134df5b72c2c",
         "research/MID/001J/dependency-register.csv": "38f97b2981d3553fa986764c9ffffcaece28d6ab6cfaec13039874a0495021dc",
-        "research/MID/001J/README.md": "0821b2d6436378234a86ef76927e59be1ed9d15e8a9cd215abba13ebe5b4f942"
+        "research/MID/001J/README.md": "b699ea05e9bb0a64876eddd555ddb30b72f42482fb4a24fbeb101577197db332"
       }
     },
     {
@@ -2736,6 +2739,28 @@
       "sha256": {
         "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex": "6697faba00564bdc77611696bb23706b7074d4ee98f3e7fc611d134df5b72c2c",
         "registers/mid/001j-equation-register.csv": "5750b165fb522065dd6be792187c30a87e8a3851a724618068013fec49d73e1b"
+      }
+    },
+    {
+      "id": "EXEC.E016",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "Eleven kernel-verified scalar and quantified closure lemmas for separator interpolation, localization contraction, no positive floor and soft source bounds",
+      "quantified_domain": "Real/rational inequalities, scalar recursion and quantified epsilon-tail closure under explicit hypotheses",
+      "artifacts": [
+        "formal/lean-4.19/mid-001j/SeparatorObstruction.lean",
+        "research/MID/001J/lean-axioms.log",
+        "research/MID/001J/verification-result.json"
+      ],
+      "limit": "Does not formalize geometric template coverage, finite matrix certificates, spatial symmetries or the full operator/min-max/continuum theorem in Lean.",
+      "sha256": {
+        "formal/lean-4.19/mid-001j/SeparatorObstruction.lean": "ecd10027e921efdf304fe6736071b22b39542f8dda0ada748039072e4633e2a7",
+        "research/MID/001J/lean-axioms.log": "e6f206438d5e7149ba98936ac9d8c8e65f7eea1af14f9cde4bb688f48fb65e54",
+        "research/MID/001J/verification-result.json": "9c4ca78d3216f29cc18f13f74131a9745473c0b12d0ec2501e0f349fae6b0a57"
       }
     }
   ]

@@ -255,5 +255,22 @@
       "registers/mid/001j-equation-register.csv"
     ],
     "limit": "Not the fixed linear coordinate sources or actual interacting source dictionary; not proven at higher rank."
+  },
+  {
+    "id": "EXEC.E016",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "Eleven kernel-verified scalar and quantified closure lemmas for separator interpolation, localization contraction, no positive floor and soft source bounds",
+    "quantified_domain": "Real/rational inequalities, scalar recursion and quantified epsilon-tail closure under explicit hypotheses",
+    "artifacts": [
+      "formal/lean-4.19/mid-001j/SeparatorObstruction.lean",
+      "research/MID/001J/lean-axioms.log",
+      "research/MID/001J/verification-result.json"
+    ],
+    "limit": "Does not formalize geometric template coverage, finite matrix certificates, spatial symmetries or the full operator/min-max/continuum theorem in Lean."
   }
 ]
