@@ -1,5 +1,7 @@
 # Current research frontier
 
+**2 January 2027 — [CONT–005](../research/CONT/005/README.md):** one fiber selected per face uniformly; certified tangent leakage obstructs independent face dynamics. Both dedicated CI jobs passed; [verification record](../research/CONT/005/verification-result.json). Next global complementary Schur bound.
+
 **2 January 2027 — [CONT–004](../research/CONT/004/README.md):** uniform complementary resolvent, exact Schur spectral reconstruction, frozen-band dressing, and four-channel port rank mismatch. Next collective interface compression and physical core transfer.
 
 **2 January 2027 — [CONT–003](../research/CONT/003/README.md):** exact mixed-interface holonomy obstruction, covariant isometric lift, and mesh-independent full-space generator defect lower bound for parent-local transfer. Next: collective/inter-parent dressing and low-energy core transfer preserving the original physical constraint; MID–001K soft sector retained.

@@ -1,0 +1,23 @@
+result,depends_on,scope
+CONT.005.01,CONT.004.01; CONT.004.02,exact local adjacency enumeration
+CONT.005.02,CONT.005.01,unitary matchings and 2-edge stars
+CONT.005.03,CONT.005.01; CONT.004.03,exact local face enumeration
+CONT.005.04,CONT.005.02,Schur elimination z>=13/4
+CONT.005.05,CONT.005.04,z>=13/4; analytic
+CONT.005.06,CONT.005.05,z>=13/4; analytic
+CONT.005.07,CONT.005.03; CONT.005.06,weak couplings isometric into L
+CONT.005.08,CONT.004.05; CONT.005.03,13/4<=z<=4
+CONT.005.09,CONT.005.07; CONT.005.08,min-max; all dyadic meshes
+CONT.005.10,CONT.005.09,all dyadic meshes
+CONT.005.11,CONT.005.09; CONT.005.10,unnormalized face self-energy; local gauge covariance
+CONT.005.12,CONT.004.14; CONT.005.03,pure within-parent degree <=2
+CONT.005.13,CONT.004.19; CONT.004.20,interval-rounded blocks
+CONT.005.14,CONT.004.12; CONT.004.19,norm residual estimate
+CONT.005.15,CONT.005.09,polar correction; g<1
+CONT.005.16,CONT.005.13; CONT.005.15,"residual bound, D0 eigenvalues in [4/5,6]"
+CONT.005.17,CONT.005.09; CONT.005.16,Sylvester separation >1/3; equal rank
+CONT.005.18,CONT.005.12; CONT.005.17,direct-sum residual bound
+CONT.005.19,CONT.005.18,8 actual parents and 1 tangent; exact integer witness
+CONT.005.20,CONT.005.01; MID-001B,"translated ordered affine template; u=(-1,0,-1,0)/sqrt(2)"
+CONT.005.21,CONT.005.11; CONT.005.19; CONT.005.20,fixed z0; parent compression and tangent limit; analytic computer-assisted
+CONT.005.22,CONT.005.21; CONT.004.09,conditional second Schur reduction; full complement invertibility open

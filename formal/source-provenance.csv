@@ -159,3 +159,4 @@ formal/lean-4.19/mid-001k/SoftClusters.lean,repository-root,formal/lean-4.19/mid
 formal/lean-4.19/cont-002/SlabKernels.lean,repository-root,formal/lean-4.19/cont-002/SlabKernels.lean,8ae8272c5794df71e26f344472a77a5fb8a8eda0799feab9a3c82f2a6817cffe
 formal/lean-4.19/cont-003/CovariantGluing.lean,repository-root,formal/lean-4.19/cont-003/CovariantGluing.lean,6f3d0e998800bf49d0ab6e84ce15264300f24e9f67a0ae7e98565d9a3837fe4e
 formal/lean-4.19/cont-004/InterfaceKernels.lean,repository-root,formal/lean-4.19/cont-004/InterfaceKernels.lean,bed2e789a018c3183c0dc10b0cccc827766531a05cddba55e27716138a38fa25
+formal/lean-4.19/cont-005/FaceKernels.lean,repository-root,formal/lean-4.19/cont-005/FaceKernels.lean,13c03b44f0be40d740a2e65600985709f09528dead9e8f1eb6fe9d6dd5dadab3

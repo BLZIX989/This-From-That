@@ -562,5 +562,83 @@
       "manuscripts/refinement/TFT_CONT_004_Interface_Reduction.tex"
     ],
     "limit": "Only direct local frame identification obstructed; compressed collective transfer open."
+  },
+  {
+    "id": "EXEC.E035",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "12 CONT-004 declarations independently kernel-verified",
+    "quantified_domain": "Push workflow 53338060208",
+    "artifacts": [
+      "formal/lean-4.19/cont-004/InterfaceKernels.lean",
+      "research/CONT/004/lean-axioms.log"
+    ],
+    "limit": "Scoped algebra, not full operator formalization."
+  },
+  {
+    "id": "EXEC.E036",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "analytical",
+    "statement": "Uniform d-dimensional diagonal face self-energy selection, gap >=208/3141",
+    "quantified_domain": "All dyadic parent templates, z in [13/4,4]",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_005_Face_Compression.tex",
+      "registers/cont/005-equation-register.csv"
+    ],
+    "limit": "Unnormalized face response, not full metric-normalized Schur eigenmodes."
+  },
+  {
+    "id": "EXEC.E037",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "finite-exact",
+    "statement": "36 certified complete face response/metric matrix pairs; 9 exact leakage certificates >1/4",
+    "quantified_domain": "m=1,2 four actual parents each and alternating-coordinate tangent; fixed z=34421/10000",
+    "artifacts": [
+      "reproducibility/cont-005/replay.py",
+      "research/CONT/005/results.json",
+      "research/CONT/005/face-matrices.json.gz"
+    ],
+    "limit": "Exact interval residuals, not physical interactions or complete normalized pencil."
+  },
+  {
+    "id": "EXEC.E038",
+    "packages": [
+      "MAP.02",
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "counterexample",
+    "statement": "Full-space direct-sum local face projector leakage liminf >=1/4",
+    "quantified_domain": "Fixed adjacency z0=34421/10000; unchanged CAL reference, translated ordered tangent parent",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_005_Face_Compression.tex",
+      "research/CONT/005/results.json"
+    ],
+    "limit": "Does not refute other projectors, global dressing, or low-energy-core or interacting convergence."
+  },
+  {
+    "id": "EXEC.E039",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "12 CONT-005 declarations independently kernel-verified; exact certificate workflow passed",
+    "quantified_domain": "Push workflow 53339943965, commit b5c2645d5b38d5fbe2dfabbe3e4343bcd65bb710",
+    "artifacts": [
+      "formal/lean-4.19/cont-005/FaceKernels.lean",
+      "research/CONT/005/lean-axioms.log",
+      "research/CONT/005/verification-result.json"
+    ],
+    "limit": "Scoped scalar/count proofs and exact replay, not complete operator formalization or physical continuum reconstruction."
   }
 ]

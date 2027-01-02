@@ -1,0 +1,90 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\title{TFT--CONT--005: Uniform Face Selection and Its Dynamical Obstruction}
+\author{This From That --- Research Program}
+\date{2 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the unchanged CAL.524 reference on dyadic REC--E refinement, each of the four pure face groups admits a uniform rank-$d$ spectral selection (one internal fiber) in the unnormalized diagonal Schur self-energy. The gap is at least $208/3141$ for every $z\in[13/4,4]$. However, rational residual certificates on eight actual parents and one alternating-coordinate tangent block show that the selected face modes do not form an invariant subspace of the assembled interface adjacency at fixed $z_0=34421/10000$. This gives a nonvanishing full-space leakage in the refinement limit. It does not exclude dressed collective dynamics on an appropriate common core.
+\end{abstract}
+\section{Template and complementary elimination}
+Use the CONT--004 fine adjacency $B=\left(\begin{smallmatrix}P&C^*\\ C&Q\end{smallmatrix}\right)$ and $R=(zI-Q)^{-1}$, $\Sigma=C^*RC$, $H=P+\Sigma$, $G=I+C^*R^2C$. Here $d$ is the dimension of one internal fiber; the realified standard spin--flag fiber has $d=8$. CONT--004 proves $\|C\|=\sqrt3$, $\|Q\|<11/4$, $\|R\|\le2$, $\|\Sigma\|\le6$, $I\preceq G\preceq13I$ for $z\ge13/4$. The new exact enumeration of each parent template partitions its sixteen mixed cells into sets $L,A,B'$ of sizes $4,4,8$. The four singletons in $L$ connect by unitary matching $D$ to one vertex in each mixed triangle, namely $A$. The remaining vertices $B'$ connect to $A$ by four disjoint two-edge stars $E$; each vertex in $B'$ has two neighbors within $B'$. There are no other edges incident to $L$ or within $A$. Thus in this ordering
+\[
+Q=\begin{pmatrix}0&D^*&0\\ D&0&E^*\\0&E&F\end{pmatrix},\quad
+D^*D=I,\quad E^*E=2I,\quad \|F\|\le2.
+\]
+These properties are combinatorial and invariant under all local frame changes. At each coarse face, of its four pure ports exactly one (strong) joins the three vertices of a mixed triangle; the other three (weak) join three distinct singleton vertices in $L$. The diagonal block of $P$ on any one face vanishes.
+\begin{theorem}
+For every dyadic refinement parent and $13/4\le z\le4$, the decreasing eigenvalues of its diagonal face self-energy $\Sigma_f$ obey
+\[
+\lambda_d(\Sigma_f)\ge4/9,\qquad
+\lambda_{d+1}(\Sigma_f)\le132/349.
+\]
+Its spectral projector $\Pi_f=\mathbf 1_{(2/5,\infty)}(\Sigma_f)$ has rank $d$ with separation at least $208/3141$.
+\end{theorem}
+\begin{proof}
+Eliminating $B'$ from $zI-Q$ gives the effective resolvent in the $A$ block before coupling to $L$:
+\[
+R_A=[zI-E^*(zI-F)^{-1}E]^{-1}.
+\]
+The bracket is bounded below by $z-2/(z-2)\ge33/20$, so $0\prec R_A\preceq20I/33$. Eliminating $A$ then gives
+\[
+R_{LL}=[zI-D^*R_A D]^{-1}\preceq
+(13/4-20/33)^{-1}I=132I/349.
+\]
+The weak port coupling is isometric into three distinct $L$ vertices; its compressed response is at most $132I/349$. On the strong port $C_s^*C_s=3I$, and $R\succeq I/(4+11/4)=4I/27$, giving compression at least $4I/9$. The min--max principle on these complementary coordinate spaces of dimensions $d$ and $3d$ gives the result. Since $132/349<2/5<4/9$, rank follows without assuming nondegeneracy inside the upper cluster. The numerical separation is $4/9-132/349=208/3141$.
+\end{proof}
+In particular $\Pi_f$ is equivariant under independent unitary local frame transformations. This is a local selection by diagonal self-energy, not by the metric-normalized Schur pencil $G^{-1/2}(zI-H)G^{-1/2}$. Applying $G^{-1/2}$ or allowing couplings to other faces can change the selected subspace.
+\section{Exact certificates for the assembled face dynamics}
+Let $\Pi$ denote the direct sum of the face projectors. In a single parent use $H_{\rm loc}$, the parent diagonal block of $H$, with $\|H_{\rm loc}\|\le8$ (pure within-parent triangles have degree at most two). We test
+\[
+\ell=\|(I-\Pi)H_{\rm loc}\Pi\|.
+\]
+The calculation at $z_0=34421/10000$ uses four deterministically selected actual parents at each $m=1,2$ plus a tangent template defined below. The standard sector is realified; each face has dimension 32. Rounded interval adjacency entries have error $\le1/S$, $S=10^7$, hence block norm error $e=32/S$. Rational proposals $R_0$ with denominator $T=10^7$ satisfy exact residual bounds
+\[
+\delta_R=2(\|I-M_0R_0\|+e\|R_0\|),\quad
+\|H-H_0\|\le h=9e+4\delta_R.
+\]
+All matrix norms in the numerical residual upper bounds are bounded by the maximum of absolute row and column sums. The metric proposal $G_0=I+(R_0C_0)^*(R_0C_0)$ satisfies
+\[
+\|G-G_0\|\le9(2e+2\delta_R)
+\]
+because the norms of $RC$ and $R_0C_0$ are below four and five, respectively. The archive records all diagonal face self-energies and metrics, rounded to denominator $10^6$, with errors below $10^{-3}$ and $10^{-2}$.
+For each face, a rational matrix $V_0$ of eight proposed upper eigenvectors and real diagonal $D_0$ (entries in $[4/5,6]$) have Gram error $g=\|V_0^*V_0-I\|<10^{-4}$. The polar isometry $V=V_0(V_0^*V_0)^{-1/2}$ satisfies $\|V-V_0\|\le g$ by singular values. Its exact-operator residual satisfies
+\[
+\|\Sigma_fV-VD_0\|\le r
+=\|H_{0,f}V_0-V_0D_0\|+2h+12g.
+\]
+Indeed $\|\Sigma_f\|,\|D_0\|\le6$. On the true complementary space the spectrum is at most $132/349$, so the Sylvester equation projected onto it has separation greater than $1/3$; integrating its exponentially decaying semigroups yields $\|(I-\Pi_f)V\|\le3r$. Equal ranks imply $\|\Pi_f-VV^*\|=\|(I-\Pi_f)V\|$ by the principal-angle identity. Hence $\|\Pi_f-V_0V_0^*\|\le3r+3g$.
+Assemble the direct sum $W_0$ of rational $V_0$ columns and its polar-corrected isometry $W$. With $p$ the maximum projector error bound and $g$ the maximum Gram error,
+\[
+\|(I-\Pi)H_{\rm loc}W-(I-W_0W_0^*)H_0W_0\|
+\le h+9g+10p.
+\]
+This follows by adding and subtracting $(I-\Pi)H_0 W$ and $(I-\Pi)H_0W_0$; $\|H_0\|<9$ and $\|W_0\|\le1+g$. For each block the replay verifies by exact integer arithmetic that a column of $(I-W_0W_0^*)H_0W_0$ has squared norm greater than $(1/4+h+9g+10p)^2$. Consequently $\ell>1/4$ in each of the nine cases. The proposals (including eigenvectors and inverse) are floating point, but the residual and witness inequalities and the entries of actual quaternion transport are certified by rational arithmetic. No unverified numerical eigenvalue is used.
+\section{Tangent obstruction at the alternating-coordinate support}
+In the all-negative facet take the ordered Freudenthal parent with chamber base $(k-1,k-1,m-1)$ and increment order $(3,2,1)$, where $k=\lfloor m/2\rfloor$ and $m\ge2$. The four unnormalized parent vertices, in units with facet scale $m$, differ from those of the first $m=1$ template by a common translation; the first vertex has coordinates $-(k-1,0,m-k,1)$. Thus their normalized radial directions approach $u=(-1,0,-1,0)/\sqrt2$. The decorated affine centers have the same fixed offsets as the first template. Writing the difference of two such unnormalized centers as $v$, radial differentiation gives the limiting CAL link
+\[
+U^{\rm tan}_{ji}=\frac{\bar u(I-uu^T)v}{\|(I-uu^T)v\|}.
+\]
+Indeed the common large radial vector is of order $m$, and the differential of radial normalization at unit $u$ is the orthogonal tangent projection. The denominator is nonzero because $v$ lies in the zero-sum facet tangent plane whereas $u$ has nonzero coordinate sum. The flag projectivity depends only on the adjacencies of local vertex labels, so affine translation preserves it up to independent permutations of vertex frames, which act unitarily in the standard representation. This is precisely the tangent certificate in the replay (the common scale of $v$ cancels).
+\begin{theorem}
+For the full retained reference interface $H_m(z_0)$ and the direct sum $\Pi_m(z_0)$ of local face self-energy projectors,
+\[
+\liminf_{m\to\infty}\|(I-\Pi_m)H_m(z_0)\Pi_m\|\ge 1/4.
+\]
+\end{theorem}
+\begin{proof}
+The parent block matrices just described converge to the certified tangent block after local frame identification. The uniform complementary resolvent and the uniform face separation imply norm continuity of $H_{\rm loc}$ and each face projector in these fixed-dimensional blocks (e.g. contour resolvent identity). Their local leakage therefore converges to its tangent value, greater than $1/4$. The global norm is no smaller than that of any parent diagonal compression: $\Pi_m$ is block parent local, and inter-parent terms cannot cancel the same-parent component for input supported in that parent. Taking the lower limit gives the bound.
+\end{proof}
+This refutes full-space invariance of this particular local face selection even at arbitrarily fine scales. It is at a fixed adjacency parameter $z_0$, not a claim for every energy, not the physical clock-scaled generator defect, and not a claim about the actual low-energy states or the original FM.18 Gauss-law-constrained Hamiltonian.
+\section{Next mathematical obligation}
+A second, global complementary elimination is needed, with $P_c=\Pi_m$ and $Q_c=I-P_c$. If $Q_c S(z)Q_c$ is invertible on its range, then the exact reduced pencil is
+\[
+S_c=P_c S P_c-P_c S Q_c(Q_c S Q_c)^{-1}Q_c S P_c .
+\]
+A uniform inverse bound on this new complement\emph{ is not} implied by diagonal face gaps. It must be established for the assembled operator, including inter-parent coupling and its induced metric. Preserve the MID--001K soft cluster. The ultimate tests remain full physical gauge-state transfer, common-core normalized generator matching, and causal interacting continuum reconstruction. No new GCI milestone is claimed.
+\end{document}
