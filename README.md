@@ -7,13 +7,13 @@
 
 **Author:** Keith Blaze · **Status:** Active research · **Reference checkpoint:** 2 January 2027
 
-[MID–001J separator obstruction](research/MID/001J/README.md) · [Three-track scientific expansion](research/frontier/002/README.md) · [Executable research frontier](docs/execution/README.md) · [Proof-obligation DAG and calculation roadmap](docs/proof-obligations/README.md) · [Research status & historical logs](docs/research-status-log.md) · [Current frontier](docs/current-frontier.md) · [Proof & manuscript index](docs/research-index.md) · [Reproducibility](computational/README.md)
+[MID–001K soft clusters](research/MID/001K/README.md) · [MID–001J separator obstruction](research/MID/001J/README.md) · [Three-track scientific expansion](research/frontier/002/README.md) · [Executable research frontier](docs/execution/README.md) · [Proof-obligation DAG and calculation roadmap](docs/proof-obligations/README.md) · [Research status & historical logs](docs/research-status-log.md) · [Current frontier](docs/current-frontier.md) · [Proof & manuscript index](docs/research-index.md) · [Reproducibility](computational/README.md)
 
 ---
 
 ## Current result — 2 January 2027
 
-[MID–001J](research/MID/001J/README.md) refutes the stronger quadratically normalized reference top-two gap: exact all-stratum separator certificates plus ground localization and Clifford symmetry give m²(β₁−β₂) → 0 (eigenvalues with multiplicity). The distinct-level and interacting physical mass gaps remain open. Next: MID–001K soft-cluster source survival and physically justified sector matching.
+[MID–001J](research/MID/001J/README.md) refutes the stronger quadratically normalized reference top-two gap: exact all-stratum separator certificates plus ground localization and Clifford symmetry give m²(β₁−β₂) → 0 (eigenvalues with multiplicity). The distinct-level and interacting physical mass gaps remain open. [MID–001K](research/MID/001K/README.md) certifies eight localization regions, four reduced soft levels at the quadratic reference clock, explicit conservative onset and conditional linear-coordinate infrared mass. Next: MID–001L soft-cluster upper rank and common-space projector convergence.
 
 ## Consolidated research checkpoint — 1 January 2027
 

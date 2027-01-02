@@ -352,6 +352,100 @@
         "research/MID/001J/lean-axioms.log": "e6f206438d5e7149ba98936ac9d8c8e65f7eea1af14f9cde4bb688f48fb65e54",
         "research/MID/001J/verification-result.json": "9c4ca78d3216f29cc18f13f74131a9745473c0b12d0ec2501e0f349fae6b0a57"
       }
+    },
+    {
+      "id": "EXEC.E017",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12",
+        "MAP.13"
+      ],
+      "scope": "finite-exact",
+      "statement": "Exact dominant-coordinate sign boundary certificate over 32 strata and 48,992 signed ring matrices",
+      "quantified_domain": "Complete dominant sign-boundary tangent parameter sets of the unchanged CAL.524 reference",
+      "artifacts": [
+        "reproducibility/mid-001k/boundaries.py",
+        "reproducibility/mid-001k/boundaries-results.json",
+        "registers/mid/001k-equation-register.csv"
+      ],
+      "limit": "Local tangent upper bound, not physical mass spectrum.",
+      "sha256": {
+        "reproducibility/mid-001k/boundaries.py": "c3f7c6fe8f47d925e0011850fe8d1e48333752daa250f6f7ade97924d373bbb1",
+        "reproducibility/mid-001k/boundaries-results.json": "411021a86199594a1403214c1ef383cde0600e8efeb24d64db7bc1f07af2bffa",
+        "registers/mid/001k-equation-register.csv": "a5f694895759c09539d6fff0c36cac679a6f875c6729208f7f1454838780a549"
+      }
+    },
+    {
+      "id": "EXEC.E018",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12",
+        "MAP.13"
+      ],
+      "scope": "analytical",
+      "statement": "Explicit localization strip and finite mesh onset; four reduced levels collapse at quadratic clock, with soft projector rank at least sixteen and trial-space leakage bound",
+      "quantified_domain": "All sufficiently fine reference meshes, all ground ranks",
+      "artifacts": [
+        "manuscripts/refinement/TFT_MID_001K_Eight_Region_Soft_Clusters.tex",
+        "reproducibility/mid-001k/constants-results.json",
+        "research/MID/001K/README.md"
+      ],
+      "limit": "No uniform upper rank or common-space projector convergence, no interacting or physical mass gap.",
+      "sha256": {
+        "manuscripts/refinement/TFT_MID_001K_Eight_Region_Soft_Clusters.tex": "3fe9fc7db6ec8dd2b996c4618ae4ca47ee6808222a400a3b8f59e701bf4264fe",
+        "reproducibility/mid-001k/constants-results.json": "90ecd84d28e47b6f899959ccb32919d4530be9a6536581a6769189e8913a3c06",
+        "research/MID/001K/README.md": "929c08eab2a5865617d1d4764864ac7081d71ca57fcf2a01a4e517b62a05a89c"
+      }
+    },
+    {
+      "id": "EXEC.E019",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12",
+        "MAP.13"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Strictly positive infrared mass for every fixed unit real linear coordinate combination, along unbounded rank-four subsequences",
+      "quantified_domain": "All positive fixed epsilon at rank four; all-rank bound including ground atom",
+      "artifacts": [
+        "manuscripts/refinement/TFT_MID_001K_Eight_Region_Soft_Clusters.tex",
+        "registers/mid/001k-equation-register.csv"
+      ],
+      "limit": "No assertion of absence of additional finite positive-energy weight; physical source matching remains open.",
+      "sha256": {
+        "manuscripts/refinement/TFT_MID_001K_Eight_Region_Soft_Clusters.tex": "3fe9fc7db6ec8dd2b996c4618ae4ca47ee6808222a400a3b8f59e701bf4264fe",
+        "registers/mid/001k-equation-register.csv": "a5f694895759c09539d6fff0c36cac679a6f875c6729208f7f1454838780a549"
+      }
+    },
+    {
+      "id": "EXEC.E020",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12",
+        "MAP.13"
+      ],
+      "scope": "finite-exact",
+      "statement": "Certified linear-coordinate source window lower bounds on finite meshes and complete soft-cluster rank at cutoff 1/2 for meshes 1–7",
+      "quantified_domain": "Meshes 1–8; windows [1/10,3] and [1/2,3] with inherited certified ground bounds",
+      "artifacts": [
+        "reproducibility/mid-001k/windows.py",
+        "reproducibility/mid-001k/windows-results.json",
+        "registers/mid/001k-equation-register.csv",
+        "reproducibility/mid-001k/cluster_rank.py",
+        "reproducibility/mid-001k/cluster-rank-results.json"
+      ],
+      "limit": "Finite residual/overlap and complete rank certificates; neither an asymptotic positive window nor an asymptotic upper rank.",
+      "sha256": {
+        "reproducibility/mid-001k/windows.py": "a17ab878d87dfa4446e79fe9dca7575f1871fb96b85d9a66b40ef1f6a531377f",
+        "reproducibility/mid-001k/windows-results.json": "34855245b0a4140dc939ec20d285f24026005bb0f77e3fdc8ffc02baa8c2f020",
+        "registers/mid/001k-equation-register.csv": "a5f694895759c09539d6fff0c36cac679a6f875c6729208f7f1454838780a549",
+        "reproducibility/mid-001k/cluster_rank.py": "e98f13adf0f9783ce7e390a24c26c87d54846b744b42a021d77725bf79c350f8",
+        "reproducibility/mid-001k/cluster-rank-results.json": "2a29dae67a24f04e259ee91521aec64c3bd428fc47e1160a6fb5112cc969d90c"
+      }
     }
   ]
 }

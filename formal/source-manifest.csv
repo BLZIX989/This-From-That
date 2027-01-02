@@ -141,3 +141,4 @@ formal/lean-4.19/mid-001h/GapCoherence.lean,30ccc6c58f8123bdbdcc31bd99119997ea6f
 formal/lean-4.19/execution-001a/ExactCertificate.lean,eb5e57cef0eaf2b35704e4d06d587cfb426232917914855a27d29bcee254bc96,archived-check,research/execution/lean-axioms.log
 formal/lean-4.19/frontier-002/FrontierKernels.lean,550f435a335e777ac21f5dd33fc564505b1d1e1772ad86a9223c69c8decb2aa0,archived-check,research/frontier/002/lean-axioms.log
 formal/lean-4.19/mid-001j/SeparatorObstruction.lean,ecd10027e921efdf304fe6736071b22b39542f8dda0ada748039072e4633e2a7,archived-check,research/MID/001J/lean-axioms.log
+formal/lean-4.19/mid-001k/SoftClusters.lean,f7553a78befc181292987e3ddf0903e91dc85e63dd28e7d2af686fc73041dba3,pending-check,

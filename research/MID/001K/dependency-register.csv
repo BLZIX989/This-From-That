@@ -1,0 +1,25 @@
+result,depends_on,scope
+MID.001K.01,MID.001F.09; MID.001J.01,unchanged reference; quadratic clock normalization; definition
+MID.001K.02,MID.001J.03,eight complement labels; sign and cyclic invariance; analytic
+MID.001K.03,MID.001E.05–09; MID.001K.02,all 32 clipped support-boundary pairs; exact enumeration
+MID.001K.04,MID.001E.10–12; MID.001K.03,dyadic simplex interpolation; analytic
+MID.001K.05,MID.001K.03–04; MID.001J.09,all 32 sign strata and prior balanced strata; 48992 exact new matrices
+MID.001K.06,CAL.524; MID.001E.08,"nonzero comparator, |A_d z|>=|d|/2, finite close centers; analytic"
+MID.001K.07,MID.001E.04–05; MID.001H.08; MID.001K.06,clipped ring geometry and nondegenerate tangent; analytic
+MID.001K.08,MID.001K.05–07,h(p_x)<=4δ; h=min of |s| and active coordinates; analytic
+MID.001K.09,MID.001E.17–18,finite sine envelope of Bloch vector; analytic
+MID.001K.10,MID.001K.06; MID.001K.09,m>=32L and comparison close; shifted-degree one; analytic; exact orbit replay
+MID.001K.11,MID.001K.08; MID.001K.10,conservative explicit constants; exact rational; Lean
+MID.001K.12,MID.001K.08–11,m>=m0; analytic
+MID.001K.13,MID.001J.11–14; MID.001K.12,taper and degree four; every ground vector; analytic; scalar Lean
+MID.001K.14,MID.001K.13,m>=m0; analytic; exact constants
+MID.001K.15,MID.001F.09; MID.001G; MID.001K.14,eight localized Kramers doublets; any rank; analytic minmax
+MID.001K.16,MID.001K.15; spectral theorem,16-dimensional trial subspace; ε>0; analytic; scalar Lean
+MID.001K.17,MID.001K.02; MID.001K.14,fixed supported Lipschitz sources; definition
+MID.001K.18,MID.001K.13–14; MID.001K.17,all ranks; normalized trace; analytic
+MID.001K.19,MID.001K.17–18,active norm lower and cyclic symmetry; analytic
+MID.001K.20,MID.001K.18–19; spectral theorem,all ranks; fixed ε>0; analytic
+MID.001K.21,MID.001H.06; MID.001K.20,unbounded rank-four subsequence; unit real linear source; analytic; exact rational; Lean
+MID.001K.22,MID.001H.17; MID.001I.09,certified rank-one reduced ground and λ>u2; analytic residual
+MID.001K.23,MID.001K.22; MID.001F.10–11,certified window interior and rational residuals; finite rank four; exact finite replay
+MID.001K.24,MID.001H.17; MID.001I.09; MID.001K.01,m=1–7; strict signed-factor margins and inherited ground brackets; exact finite rank replay
