@@ -42,7 +42,7 @@ flowchart TD
 
 - [Work packages and acceptance criteria](work-packages.csv): 51 packages, each with source locator, scope, proposed dependency IDs, computational upgrade and stop condition.
 - [Full package edge list](dependency-edges.csv) and [topologically sorted execution order](execution-order.csv): detailed DAG, not a prescribed serial schedule.
-- [Source-indexed obligation register](obligation-source-index.csv): 1,305 rows with native source statuses, native prerequisites (if recorded), one or more candidate packages, exact source files and CSV/Markdown row locations.
+- [Source-indexed obligation register](obligation-source-index.csv): 1,329 rows with native source statuses, native prerequisites (if recorded), one or more candidate packages, exact source files and CSV/Markdown row locations.
 - [Native dependency graph edges](native-dependency-edges.csv): source-level dependencies and problem-specific execution edges, retaining their distinct meaning. The generated strategic map never overwrites native dependencies.
 
 The index intentionally retains closed/scoped/conditional/reference rows as context rather than counting them as unresolved theorems. 309 unresolved SLR registry positions are archival recovery slots, not 309 independently formulated proofs. The 93 Millennium matrix rows and 71 execution rows overlap by design; Poincare is a solved literature benchmark. GRSM.B22 is a finite theorem, not a passed continuum gate. No count of work packages or register rows is a percentage of physical unification.
@@ -63,7 +63,7 @@ The index intentionally retains closed/scoped/conditional/reference rows as cont
 | SLR canonical registry | 650 | all canonical/topic/extension records, including 309 unresolved slots |
 | Millennium master matrix | 93 | all inherited problem-specific obligations |
 | Millennium execution register | 71 | all investigation proposals |
-| **Source rows** | **1,305** | overlapping provenance rows, not unique open theorem count |
+| **Source rows** | **1,329** | overlapping provenance rows, not unique open theorem count |
 
 The work-package layer reconciles the current frontier, the scoped physical-matching gates, gauge/SEL/BRIDGE/COSMO/PCV notes, the SLR local stability program, the REV/IPR reference roadmap and independent Millennium closure targets. It is exhaustive **relative to the enumerated active registers and these current frontier gates**, not a semantic claim that every historical manuscript/ZIP contains no additional open conjecture. New obligations must have a source locator and enter the map without renumbering canonical IDs. Older next-target headings may be superseded by the latest scoped result, rather than reopening them verbatim.
 
@@ -110,3 +110,5 @@ The [executable research frontier](../execution/README.md) extends the existing 
 [FRONTIER–002](../../research/frontier/002/README.md) advances MAP.02–03, 06, 11–12, 25, 28–29 and 40 with the corresponding separate scopes; no package is promoted to closed.
 
 [MID–001J](../../research/MID/001J/README.md) resolves the optional stronger MAP.12 top-two floor negatively; MAP.11 actual rank, MAP.12 fixed positive source window, MAP.06 physical coercivity and MAP.13 interacting transfer remain open.
+
+[MID–001K](../../research/MID/001K/README.md) extends the reference obstruction to four soft reduced levels and a conditional linear-source infrared floor; complete finite soft-cluster count at cutoff 1/2 through mesh 7. MAP.11 asymptotic rank, MAP.12 positive continuum window, MAP.06 physical coercivity and MAP.13 interacting transfer remain open.

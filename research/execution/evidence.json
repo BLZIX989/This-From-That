@@ -272,5 +272,95 @@
       "research/MID/001J/verification-result.json"
     ],
     "limit": "Does not formalize geometric template coverage, finite matrix certificates, spatial symmetries or the full operator/min-max/continuum theorem in Lean."
+  },
+  {
+    "id": "EXEC.E017",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12",
+      "MAP.13"
+    ],
+    "scope": "finite-exact",
+    "statement": "Exact dominant-coordinate sign boundary certificate over 32 strata and 48,992 signed ring matrices",
+    "quantified_domain": "Complete dominant sign-boundary tangent parameter sets of the unchanged CAL.524 reference",
+    "artifacts": [
+      "reproducibility/mid-001k/boundaries.py",
+      "reproducibility/mid-001k/boundaries-results.json",
+      "registers/mid/001k-equation-register.csv"
+    ],
+    "limit": "Local tangent upper bound, not physical mass spectrum."
+  },
+  {
+    "id": "EXEC.E018",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12",
+      "MAP.13"
+    ],
+    "scope": "analytical",
+    "statement": "Explicit localization strip and finite mesh onset; four reduced levels collapse at quadratic clock, with soft projector rank at least sixteen and trial-space leakage bound",
+    "quantified_domain": "All sufficiently fine reference meshes, all ground ranks",
+    "artifacts": [
+      "manuscripts/refinement/TFT_MID_001K_Eight_Region_Soft_Clusters.tex",
+      "reproducibility/mid-001k/constants-results.json",
+      "research/MID/001K/README.md"
+    ],
+    "limit": "No uniform upper rank or common-space projector convergence, no interacting or physical mass gap."
+  },
+  {
+    "id": "EXEC.E019",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12",
+      "MAP.13"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Strictly positive infrared mass for every fixed unit real linear coordinate combination, along unbounded rank-four subsequences",
+    "quantified_domain": "All positive fixed epsilon at rank four; all-rank bound including ground atom",
+    "artifacts": [
+      "manuscripts/refinement/TFT_MID_001K_Eight_Region_Soft_Clusters.tex",
+      "registers/mid/001k-equation-register.csv"
+    ],
+    "limit": "No assertion of absence of additional finite positive-energy weight; physical source matching remains open."
+  },
+  {
+    "id": "EXEC.E020",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12",
+      "MAP.13"
+    ],
+    "scope": "finite-exact",
+    "statement": "Certified linear-coordinate source window lower bounds on finite meshes and complete soft-cluster rank at cutoff 1/2 for meshes 1\u20137",
+    "quantified_domain": "Meshes 1\u20138; windows [1/10,3] and [1/2,3] with inherited certified ground bounds",
+    "artifacts": [
+      "reproducibility/mid-001k/windows.py",
+      "reproducibility/mid-001k/windows-results.json",
+      "registers/mid/001k-equation-register.csv",
+      "reproducibility/mid-001k/cluster_rank.py",
+      "reproducibility/mid-001k/cluster-rank-results.json"
+    ],
+    "limit": "Finite residual/overlap and complete rank certificates; neither an asymptotic positive window nor an asymptotic upper rank."
+  },
+  {
+    "id": "EXEC.E021",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "Sixteen Lean 4.19 kernel-verified rational, real and quantified localization/soft-mass lemmas",
+    "quantified_domain": "Scalar inequalities, exact constants, recurrence, counting and witness transfer under explicit hypotheses",
+    "artifacts": [
+      "formal/lean-4.19/mid-001k/SoftClusters.lean",
+      "research/MID/001K/lean-axioms.log",
+      "research/MID/001K/verification-result.json"
+    ],
+    "limit": "Does not formalize the full geometric template and operator min\u2013max theorem or exact integer matrix computation."
   }
 ]

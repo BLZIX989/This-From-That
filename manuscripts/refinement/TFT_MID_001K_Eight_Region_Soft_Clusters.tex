@@ -1,0 +1,213 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry,hyperref,booktabs}
+\geometry{margin=1in}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\tag{MID.001K.#1}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\rank}{\operatorname{rank}}
+\title{TFT--MID--001K: Eight-Region Spectral Localization, Explicit Onset and Coordinate-Source Soft Mass}
+\author{This From That --- Unity Without Degeneracy}
+\date{January 2, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the unchanged CAL.524 radial-affine regular 16-cell reference family, we certify all dominant-coordinate sign boundaries by 48,992 exact signed ring matrices and dyadic simplex interpolation. Combined with MID-J's balanced separator, the forbidden set separates eight symmetry-related open regions. We derive explicit (conservative) finite-mesh constants: strip width $\delta=1/10240000$, form barrier $\gamma=1/40000$, onset $m\ge28800000000$. A sine-envelope Bloch witness gives the lower reference edge at this onset without numerical extrapolation. Ground localization and site-local quaternionic symmetry yield a 16-dimensional soft trial space and exponential collapse of the first four reduced levels counted with multiplicity, for every sufficiently fine mesh, independently of actual ground rank. At rank four every fixed real unit linear coordinate source has strictly positive asymptotic mass arbitrarily close to zero at the quadratic reference clock, not just the nonlinear separator source of MID-J. We also certify finite positive source-window witness bounds using rational residuals and prior verified ground-edge intervals. The complete soft-cluster upper rank, fixed positive continuum energy window, actual physical source dictionary, and interacting mass gap remain open.
+\end{abstract}
+
+\section{Preserved reference and new boundary}
+Use one standard flag representation $B_m^{\rm std}\simeq I_4\otimes B_m$ of dimension $256m^3$, reducing to $64m^3$ by MID-F. The eigenvalues $\beta_{1,m}\ge\beta_{2,m}\ge\cdots$ include multiplicities in the reduced representation. Let
+\begin{equation}
+ L_m=\beta_{1,m} I-B_m^{\rm std},\quad K_m=m^2L_m,\quad P_m=\mathbf1_{\{0\}}(L_m),\quad r_m=\rank P_m .
+ \id{01}
+\end{equation}
+The quadratic clock is a reference normalization, not a derived physical scale. MID-E's limiting tangent Bloch lower witness is $b_0=34421/10000$, and MID-J's balanced separator upper bound is $u_0=344205/100000$. Set $u(p)=p/\|p\|_1$, $z=|u|$, $s=z_0+z_2-z_1-z_3$. For $s>0$ the active pair is $\{0,2\}$, and for $s<0$ it is $\{1,3\}$. Define the forbidden set in $S^3$ by
+\begin{equation}
+ \mathcal Z=\{s=0\}\cup
+ \bigcup_{i=0}^3 \{z_i=0,\ z_{i+2}\ge1/2\},
+ \id{02}
+\end{equation}
+with subscripts modulo four. The complement has eight regions labeled by the active parity and the two active coordinate signs; the inactive signs do not matter. No assumed eigenfunction shape is involved.
+
+The inherited exhaustive clipped ring templates of MID-E carry all support subsets $F$ and both tangent orientation signs. For each $i$ the relevant parameter face has $i+2\in F$, $z_i=0$, $z_{i+2}=1-\sum_{j\ne i,i+2}z_j\ge1/2$, $z_j=0$ off $F$. For $d_F=|F\cap\{j:j\not\equiv i\pmod2\}|$, this face is the simplex
+\begin{equation}
+ z_j=t_j/2,\quad j\in F\text{ of opposite parity},\qquad t_j\ge0,\quad \sum_j t_j\le1.
+ \id{03}
+\end{equation}
+This covers all 32 support-boundary pairs (eight per coordinate). Dyadically subdivide points, segments and triangles. In a terminal simplex of mesh $1/N$ all pairwise squared barycentric distances are at most $1/(2N^2)$, since subdivision uses the original right triangle and its translated or reflected half-size copies. For corner weights $\theta_j$, variance is bounded by $d_F/[4(d_F+1)N^2]$ by Cauchy--Schwarz. MID-E's Taylor interpolation bound $48/5$ times that variance gives
+\begin{equation}
+ \epsilon_{F,N}=\frac{12d_F}{5(d_F+1)N^2}.
+ \id{04}
+\end{equation}
+The exact midpoint subdivision covers each parent, with disjoint interiors and checked final total volume one. The MID-J integer tangent enclosures and MID-E rounded Cholesky residual verifier are reused without altering their constants. Each signed ring node checks integer vector squares, rational tensor-entry error $96/10^7$, exact integer matrix products and residual row bounds. All floating computations propose, not certify. A leaf is accepted only if the maximum certified corner two-ring average plus (04) is at most $34419/10000$.
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Type & Strata & Signed ring matrices & Max accepted upper\\\midrule
+Points &8&104&$687703/200000$ or lower\\
+Segments &16&4128&$1376669/400000$ or lower\\
+Triangles &8&44760&$275349/80000$\\\midrule
+Total&32&48992&$275349/80000$\\\bottomrule
+\end{tabular}
+\end{center}
+The exact replay covers every relevant template even on lower-dimensional faces of a larger support. Thus
+\begin{equation}
+ \sup_{\mathcal Z} d_\infty\le u_0,\qquad
+ \sup_{\mathcal Z\setminus\{s=0\}} d_\infty\le34419/10000,
+ \quad b_0-34419/10000=1/5000.
+ \id{05}
+\end{equation}
+The suprema are over the appropriate recurrent template parameters; the balanced portion uses the unchanged MID-J certificate.
+
+\section{Quantitative transport comparison and finite-mesh onset}
+For an edge with signed affine centers $v,u$ and displacement $d=u-v$, the exact CAL.524 quaternion is $(\bar p_v p_u-1)/|p_v-p_u|$. Its real part is $-|p_v-p_u|/2$, and its imaginary direction is $n(A_dv)$ with $A_dv=\operatorname{Im}(\bar v d)$ and $n(w)=w/|w|$. If $|A_dz|\ge|d|/2$, the normalized-vector difference bound gives
+\begin{equation}
+ \|q(v,u)-n(A_dz)\|\le |p_v-p_u|+4\|v-z\|.
+ \id{06}
+\end{equation}
+Indeed the imaginary modulus is $\sqrt{1-|p_v-p_u|^2/4}$; the real plus imaginary-length error has norm at most the chord. Also $\|n(a)-n(b)\|\le2\|a-b\|/\|b\|$, $\|A_d\|\le|d|$. All comparisons below have $\|v-z\|<1/2$, so the direction exists. The signed basis/orientation conversion for tangent ring matrices is the exact MID-E conversion.
+
+For an actual root cell with lower barycentric anchor $a$, MID-E clips to $\widehat a_i=\min(a_i,3)$. Let $A=\sum_i\widehat a_i\le12$ and set $z=(a-\widehat a)/(m-A)$ in the root signs. Every center in either ring is $v=(a-\widehat a+\widetilde v)/m$, in signed coordinates, with $\|\widetilde v\|_1=A$. This holds because clipping preserves candidate incidences and only common positive-throughout coordinates translate; signs at the zero coordinates cannot affect that translation. Hence
+\begin{equation}
+ \|v-z\|_1\le2A/m\le24/m,\qquad
+ \|H_{R,m}-H_{R,\infty}(z)\|\le400/m.
+ \id{07}
+\end{equation}
+Use (06), MID-H's chord bound $3/(2m)$ and at most four blocks in a row. The normal witness $n\cdot d=0$, $n_i=1$ on the free support, $|n|\le2$, ensures the denominator bound, as checked in the template verifier. This is a bound on the actual matrices, including coarse seams.
+
+For a point in the positive unsigned simplex let $h$ be the minimum of $|s|$ and the two active coordinates; set $h=0$ on $s=0$. Its value is nonnegative and globally 1-Lipschitz in the $\ell^1$ coordinate norm: within either parity region it is a minimum of three 1-Lipschitz functions, and across the balanced separator the difference is at most $|s-s'|$. On the sphere this function uses $|u(p)|$; signed $u$ and unsigned $|u|$ have $\ell^1$ difference at most $4|p-q|$. Thus $|h_x-h_y|\le c/m$ for $c=6$. A point in a clipped free-support simplex with $h$ small can be moved to the forbidden set within the same simplex at $\ell^1$ distance at most $2h$: if the minimum is $|s|$, rescale both positive parity sums to $1/2$ (distance $|s|$); if it is an active coordinate, transfer its mass to the other active coordinate (distance $2h$). For $h<1/4$ the other active coordinate is nonzero, so belongs to the same support. MID-E's derivative estimate for $q$ gives Lipschitz constant 2 per block and 8 for the two-ring upper average. For a terminal site with $h(p_x)\le4\delta$, (07) and this projection show
+\begin{equation}
+ d_m(C_x)\le u_0+64\delta+784/m .
+ \id{08}
+\end{equation}
+The constant includes $16\cdot24/m+400/m$; all tangent comparisons remain inside the applicable support face.
+
+To bound the true top edge from below at a finite onset, use the independently verified MID-E periodic tangent standard Bloch vector $v$ at $z_*=(1,0,1,0)/2$, phase $(\pi,\pi,\pi)$. Its Rayleigh quotient exceeds $b_0$. There are 48 undirected periodic edge orbits: 42 zero shift, six shifts of a single unit coordinate; the shifted edges have maximal vertex degree one, verified by integer face matching in the replay. Take the finite patch of $L^3$ cubes with coordinates $k\in\{0,\ldots,L-1\}^3$, multiplying the Bloch vector by the real sine envelope
+\begin{equation}
+ w(k)=\prod_{j=1}^3\sin\big(\pi(k_j+1)/(L+1)\big)
+ \id{09}
+\end{equation}
+and the phase $(-1)^{\sum k_j}$. Extend the envelope by zero. A unit-coordinate shifted overlap divided by its squared norm is $\cos(\pi/(L+1))$ by the three-term sine identity; the zero shift ratio is one. The lost tangent Rayleigh contribution in absolute value is bounded by $1-\cos(\pi/(L+1))<5/(L+1)^2$, since $2\sum_{\text{shifted edges}}\|v_x\|\|v_y\|\le\|v\|^2$ by the degree-one bound.
+
+Embed this patch in the all-positive coarse orthant with anchor
+\[
+ a=(\lfloor(m-4L)/2\rfloor,2L,\lceil(m-4L)/2\rceil,2L).
+\]
+For $m\ge32L$ all intermediate vertices are strictly positive, are of the form $a+D(k+\text{prefix})$ with coordinates of $k+\text{prefix}$ in $[0,L]$, and $\|a/m-z_*\|_1\le8L/m$, $\|D(k+\text{prefix})\|_1\le4L$. The terminal centers are convex combinations of these vertices. Thus $\|v_{\rm center}-z_*\|\le12L/m$; every edge has coordinate sum zero, so the denominator bound in (06) holds with normal $(1,1,1,1)$. The actual restricted matrix differs by at most $200L/m$ (four-block row bound). Consequently
+\begin{equation}
+ \beta_{1,m}\ge b_0-\frac5{(L+1)^2}-\frac{200L}{m}.
+ \id{10}
+\end{equation}
+The gauge flag frames of the translated cubes are those of MID-E's periodic quotient, up to local flag basis changes. No outside-patch edges contribute to this trial vector.
+
+Choose explicit rational constants
+\begin{equation}
+ \eta=1/80000,\quad \delta=1/10240000,\quad\gamma=1/40000,
+ \quad L=900,\quad m_0=28800000000.
+ \id{11}
+\end{equation}
+The exact constants replay checks $5/(L+1)^2+200L/m_0\le\eta$, $64\delta+784/m_0\le\eta$, $c/m_0<\delta$, and the periodic shifted-degree bound. Thus for every $m\ge m_0$,
+\begin{equation}
+ \langle v,L_m v\rangle\ge\gamma\|v\|^2
+ \qquad(\operatorname{supp}v\subset\{h\le4\delta\}).
+ \id{12}
+\end{equation}
+These constants are intentionally very conservative; the onset is a rigorously sufficient mesh, not a predicted crossover.
+
+\section{Unconditional 16-mode soft cluster}
+For a normalized ground vector $\psi$ of $L_m$ let $M(r)=\sum_{h_x\le r}\|\psi_x\|^2$. Apply the exact ground-state form identity (MID-E/J) to the cutoff $f=1$ for $h\le r$, decreasing linearly to zero at $r+w$. All changing edges lie in $h\le r+w+c/m$. By degree four, (12) yields
+\begin{equation}
+ M(r)\le\frac{2c^2}{\gamma m^2w^2}M(r+w+c/m),\quad r+w\le4\delta.
+ \id{13}
+\end{equation}
+Take $w=2400/m=2c/(m\sqrt\gamma)$, $a=2406$, $n_m=\lfloor\delta m/a\rfloor$. Iteration gives, uniformly for every ground vector,
+\begin{equation}
+ M(3\delta)\le t_m:=2^{-n_m},\qquad n_m=\left\lfloor\frac{m}{24637440000}\right\rfloor.
+ \id{14}
+\end{equation}
+Write $\phi(h)$ for the cutoff zero at $h\le\delta$, one at $h\ge2\delta$, linear in between. On each labeled region $\ell$, let $f_\ell=\phi(h)$ there and zero elsewhere. An edge crossing region labels has either a parity switch, hence both $|s|\le c/m$, or an active sign switch, hence the corresponding absolute coordinates $\le c/m$. In either case both cutoffs vanish when $m\ge m_0$. All nonzero differences for these multipliers occur inside $h\le3\delta$, are bounded by $c/(m\delta)$, and no edge connects distinct nonzero supports.
+
+The exact sign and cyclic lifts commute with $P_m$ and permute the eight labeled regions transitively. Thus every $r_m^{-1}\tr P_m f_\ell^2P_m$ equals $\tfrac18 r_m^{-1}\tr P_m\phi(h)^2P_m\ge(1-t_m)/8\ge1/16$. Some unit ground vector has that squared localized norm in one region. Its normalized localized trial vector has $K_m$ Rayleigh quotient at most $32c^2t_m/\delta^2$. MID-F/G's site-local quaternionic antiunitary $\Theta$, with $\Theta^2=-I$, commutes with $K_m$ and real multipliers; the trial vector and its image under $\Theta$ are orthogonal with equal energy and vanishing cross energy (skew bilinear form and self-adjointness). The symmetry lifts transport this doublet to all eight separated supports. Cross energies between regions vanish by locality, hence their 16-dimensional span $T_m$ has the same uniform bound. No upper rank assumption is made.
+\begin{theorem}
+Let $b_m=32c^2t_m/\delta^2$. For all $m\ge m_0$,
+\begin{equation}
+ 0\le m^2(\beta_{1,m}-\beta_{4,m})\le b_m,\qquad
+ b_m=120795955200000000\;2^{-n_m}\longrightarrow0.
+ \id{15}
+\end{equation}
+In particular at any fixed $\varepsilon>0$ the full one-standard-copy soft projector $\Pi_{m,\varepsilon}=\mathbf1_{[0,\varepsilon]}(K_m)$ eventually has rank at least 16 (four reduced levels, with multiplicities).
+\end{theorem}
+\begin{proof}
+Min--max on $T_m$ bounds the 16th ascending eigenvalue of $K_m$; Clifford reduction repeats each reduced level four times. The spectral theorem also gives the quantitative trial-to-projector transfer
+\begin{equation}
+ \|(I-\Pi_{m,\varepsilon})|_{T_m}\|\le\sqrt{b_m/\varepsilon}.
+ \id{16}
+\end{equation}
+For $b_m<\varepsilon$ the projection is injective on $T_m$. This establishes lower rank and leakage, not a complete projector or its convergence in a common Hilbert space.
+\end{proof}
+The first strictly positive reference gap collapses along any unbounded subsequence with $r_m<16$. At higher rank (15) concerns levels counted with multiplicity, not the distinct-level gap.
+
+\section{Soft mass of every linear coordinate source}
+Use the normalized Hilbert--Schmidt inner product on operators with domain $\operatorname{ran}P_m$, $\langle U,V\rangle=r_m^{-1}\tr(U^*V)$. Define bounded real multipliers
+\begin{equation}
+ F_i(p)=\operatorname{sgn}(p_i)\phi(h(p))\mathbf1_{\{i\ \mathrm{active}\}}.
+ \id{17}
+\end{equation}
+They are fixed functions independent of $m$; their activation boundaries are in the forbidden set, and the taper makes them Lipschitz. By the same edge calculation used in (15),
+\begin{equation}
+ \|F_iP_m\|_{\rm HS,n}^2\le1/2,\qquad
+ r_m^{-1}\tr(P_m F_i K_m F_iP_m)\le(2c^2/\delta^2)t_m .
+ \id{18}
+\end{equation}
+The first inequality follows since the sum of the four squared functions is $2\phi^2$ and cyclic symmetry gives equal traces. For $X_i(p)=p_i$, the squared normalized HS norm of $X_iP_m$ is $1/4$ by the same cyclic symmetry.
+
+At $h\ge3\delta$, the active sum $A=\sum_{i\ \mathrm{active}}|p_i|$ and inactive sum $B$ obey $B/A\le (1-\delta)/(1+\delta)$, and $1=\|p\|^2\le A^2+B^2$. Thus
+\begin{equation}
+ A\ge A_*:=\frac{1+\delta}{\sqrt{2(1+\delta^2)}},\qquad
+ \langle X_iP_m,F_iP_m\rangle\ge A_*(1-t_m)/4.
+ \id{19}
+\end{equation}
+For the second bound sum the four cross inner products, use the ground mass outside $h\le3\delta$ and symmetry. For fixed $\varepsilon>0$ let $Q=\mathbf1_{[0,\varepsilon)}(K_m)$. The tail norm of $F_iP_m$ is at most $\sqrt{2c^2t_m/(\delta^2\varepsilon)}$ by (18). Decompose (19) across $Q$ and its complement, apply Cauchy--Schwarz, and use $\|X_iP_m\|_{\rm HS,n}=1/2$. Writing $\nu_i(W)=r_m^{-1}\tr(P_mX_i\mathbf1_W(K_m)X_iP_m)$ gives
+\begin{equation}
+ \nu_i([0,\varepsilon))\ge 2\left[\frac{A_*(1-t_m)}4
+ -\frac12\sqrt{\frac{2c^2t_m}{\delta^2\varepsilon}}\right]_+^2.
+ \id{20}
+\end{equation}
+This bound includes ground weight and holds at all ranks. At rank four MID-H proves $\nu_i(\{0\})\le1/16$. Hence along every unbounded rank-four subsequence,
+\begin{equation}
+ \boxed{\liminf_m\nu_i((0,\varepsilon))\ge
+ \frac{A_*^2}{8}-\frac1{16}
+ =\frac{\delta}{8(1+\delta^2)}
+ =\frac{1280000}{104857600000001}>0.}
+ \id{21}
+\end{equation}
+For any fixed real unit linear coordinate combination the same result follows from MID-F's scalar spectral Gram covariance. This is a positive infrared concentration theorem for the original four reference coordinate sources, not a proof that their entire weight collapses. A positive window away from zero in the same measure is still possible. A continuum positive gap is incompatible with retaining these soft spectral components as connected physical states under the quadratic clock (and controlled spectral transfer). This does not assert that the whole coordinate-source correlator fails every one-time scalar contraction.
+
+\section{Finite positive-window certificates}
+The exact finite verifier uses the MID-F joint Clifford sectors $E_{++}$ and $E_{-+}$. Relative to the same pair-sign orbit representatives, the $E_{-+}$ matrix uses the extra factor $(-1)^a$ in each orbit column with first pair-sign flip index $a$. Multiplication by $X_0$ maps $E_{++}$ into $E_{-+}$ and is represented by the representative coordinate diagonal. All four ground lines are unitarily equivalent by the sign lifts, and the cyclic lift equalizes the four coordinate weights. The certified MID-H/I ground-edge intervals imply rank four at the tested meshes. Both reduced integer matrices are enclosed in operator norm by $32/10^7$; each coordinate rounding error is at most $1/10^7$.
+
+Let $u$ be a normalized integer-rounded ground Ritz vector for the first sector with rational Ritz value $\lambda$, certified residual norm at most $\rho$, and true $\beta_2\le u_2<\lambda$. The true ground vector $\psi$ can be aligned so
+\begin{equation}
+ \|u-\psi\|\le2\rho/(\lambda-u_2).
+ \id{22}
+\end{equation}
+This follows from the spectral theorem on the ground complement and the normalized one-dimensional projection. Let $v$ be a normalized integer-rounded Ritz witness in the second sector with value $\mu$, residual $\rho_v$. For the energy window $[\varepsilon,R]$, given $\beta_1\in[\ell_1,u_1]$, its adjacency interval contains $[u_1-R/m^2,\ell_1-\varepsilon/m^2]$. If $\mu$ is inside this smaller interval at distance $d>0$ from its endpoints, then $\|(I-\mathbf1_{[\varepsilon,R]}(K_m))v\|\le\rho_v/d$. For the rounded coordinate diagonal $\widetilde X_0$,
+\begin{equation}
+ \nu_i([\varepsilon,R])\ge
+ \left[|\langle v,\widetilde X_0 u\rangle|
+ -\frac{2\rho}{\lambda-u_2}-\frac1{10^7}-\frac{\rho_v}{d}\right]_+^2 .
+ \id{23}
+\end{equation}
+The verifier checks the Ritz norm and residual by integer matrices with $2^{53}$ guards, exact arbitrary-precision integer squared norms and rational square-root bounds. Complex overlap is computed by arbitrary-precision integer scalar sums. Floating eigensolvers only propose the vectors. These are finite lower witness bounds, not full spectral-projector rank certificates. The pinned lower endpoints are $1/30$ on $[1/10,3]$ for all $m=1,\ldots,8$, and $1/2000$ on $[1/2,3]$ for $m=2,\ldots,8$. At $m=1$ the latter experiment certifies only the trivial zero bound; this is not a certified vanishing result. The finite exact witness values from the initial local replay are archived separately. These lower bounds do not prove an all-mesh strictly positive window.
+
+\section{Complete finite soft-cluster counts}
+For each of the meshes $1$ through $7$, two exact signed-factor certificates bracket the adjacency threshold for the normalized energy $1/2$. Let $\tau_m=\beta_{1,m}-1/(2m^2)$. The earlier edge bounds give $\ell_1-1/(2m^2)\le\tau_m\le u_1-1/(2m^2)$. Choose rational cuts $s,t$ with strict error margins $e_s,e_t>0$ so that $s+e_s\le\ell_1-1/(2m^2)$ and $t-e_t\ge u_1-1/(2m^2)$. The signed triangular congruence certificate (MID-H) gives four negative directions at each cut and a strictly smaller residual than the margin. Its positive subspace implies $\#\{\beta_j\ge s+e_s\}\le4$; the negative subspace at the upper cut implies $\#\{\beta_j>t-e_t\}\ge4$. Thus the count at $\tau_m$ is exactly four, including endpoints:
+\begin{equation}
+ \rank\mathbf1_{[0,1/2]}(K_m)=16\qquad(m=1,\ldots,7).
+ \id{24}
+\end{equation}
+There is no eigenvalue at the cut. Hence the actual finite positive-window witnesses on $[1/2,3]$ for meshes 2 through 7 are outside the complete soft cluster. These certificates rely on the existing checked ground-edge brackets and exact residual/signature arithmetic, not on counting proposed Ritz eigenvalues. They do not provide a uniform upper rank as $m$ tends to infinity; mesh 8 has a separate finite window witness but is not covered by (24).
+
+\section{Scientific decision}
+The stronger normalized top-two floor is already refuted by MID-J; now four reduced levels collapse at quadratic scaling, with explicit onset, and every fixed real linear coordinate source has a strictly positive soft mass at minimal rank. Neither the exact eventual rank nor an upper bound on the soft-cluster rank is proved. A fixed positive-energy window and even softness of all remaining spectral mass are independent questions. The current source obstruction is conditional on an unbounded rank-four subsequence; no inference at larger rank is made. The full interacting FM.18 source map, physical clock, uniform dressing, continuum state and physical superselection criteria remain open. No gauge-invariant physical mode may be removed solely by imposing a desired spectral gap.
+
+The next phase should sharpen the local tangent spectral edge beyond ring majorants, determine whether the eight localization regions each carry exactly one Kramers doublet near the normalized ground edge, certify stable soft-cluster rank and transport its full spectral projector through common embedding maps. Source weight outside this cluster must then be calculated without assuming a positive gap. Lean verifies scalar and quantified closure kernels separately; the geometric and operator arguments are analytical with exact computational certificates, not a full kernel formalization of CAL.524.
+\end{document}

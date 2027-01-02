@@ -1,0 +1,135 @@
+{
+  "1": {
+    "dimension": 64,
+    "factor_scales": [
+      1000000,
+      1000000
+    ],
+    "lower_cut": "28519/10000",
+    "negative_counts": [
+      4,
+      4
+    ],
+    "reduced_cluster_rank": 4,
+    "standard_copy_cluster_rank": 16,
+    "strict_residual_margins": [
+      "1/1000",
+      "1/1000"
+    ],
+    "upper_cut": "3569/1250"
+  },
+  "2": {
+    "dimension": 512,
+    "factor_scales": [
+      1000000,
+      1000000
+    ],
+    "lower_cut": "32887/10000",
+    "negative_counts": [
+      4,
+      4
+    ],
+    "reduced_cluster_rank": 4,
+    "standard_copy_cluster_rank": 16,
+    "strict_residual_margins": [
+      "1/1000",
+      "1/1000"
+    ],
+    "upper_cut": "823/250"
+  },
+  "3": {
+    "dimension": 1728,
+    "factor_scales": [
+      2000000,
+      1000000
+    ],
+    "lower_cut": "84261/25000",
+    "negative_counts": [
+      4,
+      4
+    ],
+    "reduced_cluster_rank": 4,
+    "standard_copy_cluster_rank": 16,
+    "strict_residual_margins": [
+      "1/1000",
+      "1/1000"
+    ],
+    "upper_cut": "2699/800"
+  },
+  "4": {
+    "dimension": 4096,
+    "factor_scales": [
+      1000000,
+      2000000
+    ],
+    "lower_cut": "67981/20000",
+    "negative_counts": [
+      4,
+      4
+    ],
+    "reduced_cluster_rank": 4,
+    "standard_copy_cluster_rank": 16,
+    "strict_residual_margins": [
+      "1/1000",
+      "1/1000"
+    ],
+    "upper_cut": "68049/20000"
+  },
+  "5": {
+    "dimension": 8000,
+    "factor_scales": [
+      2000000,
+      2000000
+    ],
+    "lower_cut": "8531/2500",
+    "negative_counts": [
+      4,
+      4
+    ],
+    "reduced_cluster_rank": 4,
+    "standard_copy_cluster_rank": 16,
+    "strict_residual_margins": [
+      "1/1000",
+      "1/1000"
+    ],
+    "upper_cut": "17079/5000"
+  },
+  "6": {
+    "dimension": 13824,
+    "factor_scales": [
+      4000000,
+      2000000
+    ],
+    "lower_cut": "341981/100000",
+    "negative_counts": [
+      4,
+      4
+    ],
+    "reduced_cluster_rank": 4,
+    "standard_copy_cluster_rank": 16,
+    "strict_residual_margins": [
+      "1/1000",
+      "1/1000"
+    ],
+    "upper_cut": "171151/50000"
+  },
+  "7": {
+    "dimension": 21952,
+    "factor_scales": [
+      4000000,
+      2000000
+    ],
+    "lower_cut": "342411/100000",
+    "negative_counts": [
+      4,
+      4
+    ],
+    "reduced_cluster_rank": 4,
+    "standard_copy_cluster_rank": 16,
+    "strict_residual_margins": [
+      "1/1000",
+      "1/1000"
+    ],
+    "upper_cut": "68551/20000"
+  }
+}

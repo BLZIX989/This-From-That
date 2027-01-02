@@ -267,3 +267,4 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–FRONTIER–002: three executable scientific tracks](../research/frontier/002/README.md) — MID–001I, DYN–002 and REV–QUOTIENT; new finite and conditional analytical certificates.
 
 - [TFT–MID–001J: separator obstruction](../research/MID/001J/README.md) — exact continuous separator coverage and all-mesh top-two collapse, with formal scalar companion.
+- [TFT–MID–001K: eight-region soft clusters](../research/MID/001K/README.md) — explicit localization, four reduced soft modes, conditional coordinate soft mass, finite exact window certificates.

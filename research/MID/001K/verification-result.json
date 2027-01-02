@@ -1,0 +1,22 @@
+{
+  "checkpoint": "MID-001K",
+  "base_verified_commit": "d8244063daf3df810be9a5668cc5a266bb029f2d",
+  "base_scoped_push_run": 53305625280,
+  "exact_local_boundary": "passed; 48,992 signed matrices, 32 parameter strata",
+  "exact_local_constants": "passed; explicit sine patch, strip and onset constants",
+  "exact_local_source": "initial integer residual and overlap replay passed at meshes 1\u20138; pinned lower bounds",
+  "lean": "passed; 16 Lean 4.19 scoped declarations; allowed axiom audit, no sorry",
+  "pdf": "compiled twice and visually inspected seven pages",
+  "open": [
+    "eventual ground rank",
+    "soft cluster upper rank and common-space projector convergence",
+    "fixed positive continuum coordinate-source window",
+    "physical source matching and clock",
+    "original interacting mass gap"
+  ],
+  "exact_local_rank": "passed search at meshes 1\u20137; complete rank 16 at cutoff 1/2; mesh 8 not yet certified",
+  "lean_run": 53324677659,
+  "lean_job": 165141200410,
+  "ci_verified_commit": "4a684a73fc82d2f72989bc6dc56bbdefd50f8123",
+  "ci_remaining": "boundary and finite replay jobs pending at archival time"
+}

@@ -1,0 +1,92 @@
+name: MID-001K eight-region localization and soft clusters
+on:
+  push:
+    paths:
+      - 'reproducibility/mid-001k/**'
+      - 'formal/lean-4.19/mid-001k/**'
+      - 'research/MID/001K/**'
+      - 'registers/mid/001k-equation-register.csv'
+      - 'manuscripts/refinement/TFT_MID_001K*'
+      - '.github/workflows/mid-001k.yml'
+  pull_request:
+    paths:
+      - 'reproducibility/mid-001k/**'
+      - 'formal/lean-4.19/mid-001k/**'
+      - 'research/MID/001K/**'
+      - 'registers/mid/001k-equation-register.csv'
+      - 'manuscripts/refinement/TFT_MID_001K*'
+      - '.github/workflows/mid-001k.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  boundary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r reproducibility/mid-001h/requirements.txt
+      - run: |
+          set -euo pipefail
+          python reproducibility/mid-001k/boundaries.py | cmp - reproducibility/mid-001k/boundaries-results.json
+          python reproducibility/mid-001k/constants.py | cmp - reproducibility/mid-001k/constants-results.json
+          python scripts/check_consolidated_rec_mid.py
+          python scripts/build_proof_obligation_map.py --check
+          python scripts/research_frontier.py --check
+          sha256sum -c research/MID/001K/SHA256SUMS
+  finite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      matrix:
+        mesh: ['1 2 3 4', '5 6', '7', '8']
+      fail-fast: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r reproducibility/mid-001h/requirements.txt
+      - run: |
+          set -euo pipefail
+          python reproducibility/mid-001k/windows.py --check ${{ matrix.mesh }}
+          python reproducibility/mid-001k/cluster_rank.py --check ${{ matrix.mesh }}
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compile and audit sixteen scoped declarations
+        working-directory: formal/lean-4.19
+        run: |
+          set -euo pipefail
+          lake env lean mid-001k/SoftClusters.lean | tee mid-001k-lean.log
+          python - mid-001k-lean.log <<'PY'
+          import pathlib,sys,re
+          sys.path.insert(0,'../../scripts')
+          from check_repository import reports,expected_reports
+          source=pathlib.Path('mid-001k/SoftClusters.lean').read_text()
+          log=pathlib.Path(sys.argv[1]).read_text()
+          assert not re.search(r'\bsorryAx\b|declaration uses .?sorry|\badmitted\b',log)
+          actual=reports(log)
+          expected=expected_reports(source)
+          assert len(actual)==len(expected)==16
+          assert all(a=='TFT.MID.SoftClusters.'+e for a,e in zip(actual,expected))
+          print('Verified 16 scoped declarations and allowed axiom reports.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mid-001k-lean
+          path: formal/lean-4.19/mid-001k-lean.log

@@ -1,0 +1,25 @@
+identifier,formula,dependencies,hypotheses,evidence
+MID.001K.01,"K_m=m²(β1,m I−B_std,m); P_m=1_{0}(K_m)",MID.001F.09; MID.001J.01,unchanged reference; quadratic clock normalization,definition
+MID.001K.02,"Z={s=0} union_i {z_i=0,z_(i+2)>=1/2}",MID.001J.03,eight complement labels; sign and cyclic invariance,analytic
+MID.001K.03,z_j=t_j/2; t_j>=0; sum t_j<=1,MID.001E.05–09; MID.001K.02,all 32 clipped support-boundary pairs,exact enumeration
+MID.001K.04,"ε_F,N=12 d_F/[5(d_F+1)N²]",MID.001E.10–12; MID.001K.03,dyadic simplex interpolation,analytic
+MID.001K.05,sup_Z d∞<=344205/100000; sign bound<=34419/10000,MID.001K.03–04; MID.001J.09,all 32 sign strata and prior balanced strata,48992 exact new matrices
+MID.001K.06,"||q(v,u)−n(A_d z)||<=chord+4||v−z||",CAL.524; MID.001E.08,"nonzero comparator, |A_d z|>=|d|/2, finite close centers",analytic
+MID.001K.07,"||v−z||_1<=24/m; ||H_R,m−H_R,∞||<=400/m",MID.001E.04–05; MID.001H.08; MID.001K.06,clipped ring geometry and nondegenerate tangent,analytic
+MID.001K.08,d_m(C_x)<=u0+64δ+784/m,MID.001K.05–07,h(p_x)<=4δ; h=min of |s| and active coordinates,analytic
+MID.001K.09,w(k)=prod_j sin(pi(k_j+1)/(L+1)),MID.001E.17–18,finite sine envelope of Bloch vector,analytic
+MID.001K.10,"β1,m>=b0−5/(L+1)²−200L/m",MID.001K.06; MID.001K.09,m>=32L and comparison close; shifted-degree one,analytic; exact orbit replay
+MID.001K.11,δ=1/10240000; γ=1/40000; m0=28800000000; L=900,MID.001K.08; MID.001K.10,conservative explicit constants,exact rational; Lean
+MID.001K.12,"<v,L_m v>>=γ||v||² on h<=4δ",MID.001K.08–11,m>=m0,analytic
+MID.001K.13,M(r)<=2c²/(γm²w²) M(r+w+c/m),MID.001J.11–14; MID.001K.12,taper and degree four; every ground vector,analytic; scalar Lean
+MID.001K.14,M(3δ)<=t_m=2^(-floor(m/24637440000)),MID.001K.13,m>=m0,analytic; exact constants
+MID.001K.15,"0<=m²(β1,m−β4,m)<=120795955200000000 t_m",MID.001F.09; MID.001G; MID.001K.14,eight localized Kramers doublets; any rank,analytic minmax
+MID.001K.16,"||(I−Π_[0,ε])|T_m||<=sqrt(b_m/ε)",MID.001K.15; spectral theorem,16-dimensional trial subspace; ε>0,analytic; scalar Lean
+MID.001K.17,F_i=sgn(p_i) φ(h) 1_{i active},MID.001K.02; MID.001K.14,fixed supported Lipschitz sources,definition
+MID.001K.18,"||F_i P||_HS,n²<=1/2; <F_iP,K_mF_iP><=2c²t_m/δ²",MID.001K.13–14; MID.001K.17,all ranks; normalized trace,analytic
+MID.001K.19,"A_*=(1+δ)/sqrt(2(1+δ²)); <X_iP,F_iP>>=A_*(1−t_m)/4",MID.001K.17–18,active norm lower and cyclic symmetry,analytic
+MID.001K.20,"ν_i([0,ε))>=2[A_*(1−t_m)/4−sqrt(2c²t_m/(δ² ε))/2]_+²",MID.001K.18–19; spectral theorem,all ranks; fixed ε>0,analytic
+MID.001K.21,"liminf ν_i((0,ε))>=δ/(8(1+δ²))=1280000/104857600000001",MID.001H.06; MID.001K.20,unbounded rank-four subsequence; unit real linear source,analytic; exact rational; Lean
+MID.001K.22,||u−ψ||<=2ρ/(λ−u2),MID.001H.17; MID.001I.09,certified rank-one reduced ground and λ>u2,analytic residual
+MID.001K.23,"ν_i([ε,R])>=[|<v,Xtilde u>|−2ρ/(λ−u2)−1/10^7−ρ_v/d]_+²",MID.001K.22; MID.001F.10–11,certified window interior and rational residuals; finite rank four,exact finite replay
+MID.001K.24,"rank 1_[0,1/2](K_m)=16",MID.001H.17; MID.001I.09; MID.001K.01,m=1–7; strict signed-factor margins and inherited ground brackets,exact finite rank replay
