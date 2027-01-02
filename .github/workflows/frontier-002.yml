@@ -1,0 +1,107 @@
+name: TFT FRONTIER-002 three-track certificates
+on:
+  push:
+    paths:
+      - 'research/frontier/002/**'
+      - 'research/MID/001I/**'
+      - 'research/DYN/002/**'
+      - 'research/REV/QUOTIENT/**'
+      - 'reproducibility/mid-001i/**'
+      - 'reproducibility/dyn-002/**'
+      - 'computational/frontier-kernels/**'
+      - 'formal/lean-4.19/frontier-002/**'
+      - '.github/workflows/frontier-002.yml'
+  pull_request:
+    paths:
+      - 'research/frontier/002/**'
+      - 'research/MID/001I/**'
+      - 'research/DYN/002/**'
+      - 'research/REV/QUOTIENT/**'
+      - 'reproducibility/mid-001i/**'
+      - 'reproducibility/dyn-002/**'
+      - 'computational/frontier-kernels/**'
+      - 'formal/lean-4.19/frontier-002/**'
+      - '.github/workflows/frontier-002.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Exact Schur, gauge quotient and projected transfer kernels
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s computational/frontier-kernels -v
+          python computational/frontier-kernels/replay.py | cmp - computational/frontier-kernels/results.json
+          python reproducibility/dyn-002/replay.py | cmp - reproducibility/dyn-002/results.json
+          python scripts/research_frontier.py --check
+          sha256sum -c research/frontier/002/SHA256SUMS
+  mesh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      matrix:
+        mesh: [6, 7, 8]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r reproducibility/mid-001h/requirements.txt
+      - name: Verify pinned exact finite normalized gap
+        env:
+          MESH: ${{ matrix.mesh }}
+        run: |
+          set -euo pipefail
+          python reproducibility/mid-001i/replay.py "$MESH" > mesh-result.json
+          python - "$MESH" <<'PY'
+          import json,sys
+          m=sys.argv[1]
+          actual=json.load(open('mesh-result.json'))
+          expected=json.load(open('reproducibility/mid-001i/results.json'))
+          assert actual=={m:expected[m]}
+          print('Verified pinned rational mesh',m)
+          PY
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compile and audit nine scoped declarations
+        working-directory: formal/lean-4.19
+        run: |
+          set -euo pipefail
+          lake env lean frontier-002/FrontierKernels.lean | tee frontier-002-lean.log
+          python - frontier-002-lean.log <<'PY'
+          import pathlib,sys,re
+          sys.path.insert(0,'../../scripts')
+          from check_repository import reports,expected_reports
+          source=pathlib.Path('frontier-002/FrontierKernels.lean').read_text()
+          log=pathlib.Path(sys.argv[1]).read_text()
+          assert not re.search(r'\bsorryAx\b|declaration uses .?sorry|\badmitted\b',log)
+          actual=reports(log)
+          expected=expected_reports(source)
+          assert len(actual)==len(expected)==9
+          assert all(a=='TFT.Frontier002.'+e for a,e in zip(actual,expected))
+          print('Verified 9 scoped declarations and allowed axiom reports.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frontier-002-lean
+          path: formal/lean-4.19/frontier-002-lean.log

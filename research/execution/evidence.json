@@ -99,5 +99,89 @@
       "research/execution/verification-result.json"
     ],
     "limit": "Not a formalization of the full matrix induction, all-size operator convergence, or continuum mass gap."
+  },
+  {
+    "id": "EXEC.E007",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "finite-exact",
+    "statement": "MID-001I exact normalized upper-edge gap intervals at m=6,7,8",
+    "quantified_domain": "one standard reduced reference copy of CAL.524 at stated resolutions",
+    "artifacts": [
+      "reproducibility/mid-001i/results.json",
+      "reproducibility/mid-001i/replay.py",
+      "registers/mid/001i-equation-register.csv"
+    ],
+    "limit": "Not an eventual simplicity or all-resolution positive lower bound; physical clock not derived."
+  },
+  {
+    "id": "EXEC.E008",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12",
+      "MAP.26"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Two-sided residual Schur inertia enclosure and rank-stable norm-resolvent transfer",
+    "quantified_domain": "finite block barrier with positive complement; independent compact embedded resolvent and stable rank for transfer",
+    "artifacts": [
+      "manuscripts/execution/TFT_FRONTIER_002_Three_Track_Expansion.tex",
+      "computational/frontier-kernels/results.json",
+      "research/MID/001I/dependency-register.csv"
+    ],
+    "limit": "Actual uniform complement, compact convergence and rank not proved."
+  },
+  {
+    "id": "EXEC.E009",
+    "packages": [
+      "MAP.02",
+      "MAP.03"
+    ],
+    "scope": "finite-exact",
+    "statement": "DYN-002 projected commutator error coefficients and atomic ground rank",
+    "quantified_domain": "archived residual V4 four-flag identity-spin two-cell at half filling; U=kappa=1; given hopping",
+    "artifacts": [
+      "reproducibility/dyn-002/replay.py",
+      "reproducibility/dyn-002/results.json",
+      "registers/dyn/002-equation-register.csv"
+    ],
+    "limit": "Not the full 24-flag model or physical continuum; not independent discrete master-action equivalence."
+  },
+  {
+    "id": "EXEC.E010",
+    "packages": [
+      "MAP.02",
+      "MAP.03"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Finite projected transfer convergence and whole-band bounded dressing",
+    "quantified_domain": "finite gauge-invariant H0 and T; stated positive shift and atomic band separation",
+    "artifacts": [
+      "manuscripts/execution/TFT_FRONTIER_002_Three_Track_Expansion.tex",
+      "research/DYN/002/dependency-register.csv"
+    ],
+    "limit": "Uniform local fixed-hopping dressing and defect control remain open."
+  },
+  {
+    "id": "EXEC.E011",
+    "packages": [
+      "MAP.25",
+      "MAP.28",
+      "MAP.29",
+      "MAP.40"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Singular source Hessian compatibility, reduced Ward kernel and unbounded witness",
+    "quantified_domain": "finite real Hessian; eliminated C PSD; complete range/kernel decomposition",
+    "artifacts": [
+      "computational/frontier-kernels/schur.py",
+      "computational/frontier-kernels/results.json",
+      "registers/rev/quotient-equation-register.csv"
+    ],
+    "limit": "Actual continuum SM/GR source dictionary and anomaly/positivity identities not inferred."
   }
 ]

@@ -1,0 +1,15 @@
+{
+  "checkpoint": "FRONTIER-002",
+  "local_finite_proposal_certificates": "passed; exact m=6,7,8 pinned replay matched all rational results byte-for-byte",
+  "local_DYN": "passed exact integer replay; 12870 kinematic, 3270 physical, atomic 49",
+  "local_Schur": "343 exact inertia comparisons and 6 tests passed",
+  "lean": "9 scoped scalar declarations; remote check pending",
+  "open": [
+    "uniform reference gap",
+    "actual discrete master-action equivalence",
+    "uniform dressing",
+    "physical Hessian source matching",
+    "continuum existence and mass gap"
+  ],
+  "local_pdf": "compiled and inspected 5 pages"
+}

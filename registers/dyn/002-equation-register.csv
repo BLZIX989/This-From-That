@@ -1,0 +1,9 @@
+identifier,formula,dependencies,hypotheses,evidence
+DYN.002.01,Pi exp(-tau H)Pi=exp(tau c) Pi exp(-tau(A+B))Pi,FM.18–19,A=H0>=0; B=aT+cI>=0; invariant physical space,finite analytical
+DYN.002.02,"Sprime+(A+B)S=EA[A,EB]EA/2+[B,EA]EBEA",DYN.002.01,S=EA(t/2) EB(t) EA(t/2),finite analytical
+DYN.002.03,"defect norm <= t^2(||[A,C]||/8+||[B,C]||/4)",DYN.002.02,"C=[A,B]; contraction factors",finite analytical
+DYN.002.04,"Strang error <= tau^3/n^2 (||[A,C]||/24+||[B,C]||/12)",DYN.002.03,positive shifted time slicing,finite analytical; scalar Lean drafted
+DYN.002.05,projected commutator norm bounds 6; 66/5; 396/25,FM.14–19; DYN.002.04,archived four-flag two-cell half-filled identity-spin; U=kappa=1 a=3/10,exact signed integer sparse replay
+DYN.002.06,shifted physical error <=187 tau^3/(100 n^2),DYN.002.04–05,same finite benchmark,analytic and exact coefficients
+DYN.002.07,DX-XE=-QHP PW; X=-integral exp(-sD)QHP PW exp(sE)ds,FM.18; perturbation gap and Sylvester identity,"zero atomic band, v<Delta/2",finite conditional analytical
+DYN.002.08,||QW||<=v/(Delta-2v),DYN.002.07,whole low band; v<Delta/2,finite analytical; no uniform volume assertion

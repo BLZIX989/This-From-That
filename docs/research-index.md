@@ -263,3 +263,5 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–MID–001G: uniform low-energy cluster multiplicity](../research/MID/001G/README.md) — eight separated local Kramers doublets imply a sixteen-mode min–max bound at the quadratic-scale energy, with conditional gap collapse under subquadratic scaling; analytical, synthetic exact replay only.
 - [TFT–MID–001H: sharp Clifford source floor and finite gap certificates](../research/MID/001H/README.md) — six exact finite gap intervals; rank-conditioned reference bounds and conditional dense-source continuum criterion.
 - [TFT–SEL–002: exact holonomy census record](../computational/sel-002/README.md) — recovered historical census, not newly replayed.
+
+- [TFT–FRONTIER–002: three executable scientific tracks](../research/frontier/002/README.md) — MID–001I, DYN–002 and REV–QUOTIENT; new finite and conditional analytical certificates.

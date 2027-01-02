@@ -1,0 +1,9 @@
+result,depends_on,scope
+DYN.002.01,FM.18–19,A=H0>=0; B=aT+cI>=0; invariant physical space; finite analytical
+DYN.002.02,DYN.002.01,S=EA(t/2) EB(t) EA(t/2); finite analytical
+DYN.002.03,DYN.002.02,"C=[A,B]; contraction factors; finite analytical"
+DYN.002.04,DYN.002.03,positive shifted time slicing; finite analytical; scalar Lean drafted
+DYN.002.05,FM.14–19; DYN.002.04,archived four-flag two-cell half-filled identity-spin; U=kappa=1 a=3/10; exact signed integer sparse replay
+DYN.002.06,DYN.002.04–05,same finite benchmark; analytic and exact coefficients
+DYN.002.07,FM.18; perturbation gap and Sylvester identity,"zero atomic band, v<Delta/2; finite conditional analytical"
+DYN.002.08,DYN.002.07,whole low band; v<Delta/2; finite analytical; no uniform volume assertion
