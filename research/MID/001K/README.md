@@ -14,7 +14,7 @@
 - [LaTeX proof](../../../manuscripts/refinement/TFT_MID_001K_Eight_Region_Soft_Clusters.tex) and [PDF](../../../manuscripts/refinement/TFT_MID_001K_Eight_Region_Soft_Clusters.pdf).
 - [Exact boundary replay](../../../reproducibility/mid-001k/boundaries.py), [results](../../../reproducibility/mid-001k/boundaries-results.json); [constants](../../../reproducibility/mid-001k/constants-results.json); [finite source verifier](../../../reproducibility/mid-001k/windows.py), [pinned lower bounds](../../../reproducibility/mid-001k/windows-results.json).
 - [Complete finite rank replay](../../../reproducibility/mid-001k/cluster_rank.py), [pinned rank results](../../../reproducibility/mid-001k/cluster-rank-results.json).
-- [Lean 4.19 companion](../../../formal/lean-4.19/mid-001k/SoftClusters.lean), [verification](verification-result.json).
+- [Lean 4.19 companion](../../../formal/lean-4.19/mid-001k/SoftClusters.lean), [verification](verification-result.json), [16 kernel-verified axiom reports](lean-axioms.log).
 - [Equation register](../../../registers/mid/001k-equation-register.csv), [dependencies](dependency-register.csv).
 
 ## What remains open

@@ -1111,7 +1111,8 @@
         "EXEC.E017",
         "EXEC.E018",
         "EXEC.E019",
-        "EXEC.E020"
+        "EXEC.E020",
+        "EXEC.E021"
       ]
     },
     {
@@ -1206,7 +1207,8 @@
         "EXEC.E017",
         "EXEC.E018",
         "EXEC.E019",
-        "EXEC.E020"
+        "EXEC.E020",
+        "EXEC.E021"
       ]
     },
     {
@@ -1429,7 +1431,8 @@
         "EXEC.E017",
         "EXEC.E018",
         "EXEC.E019",
-        "EXEC.E020"
+        "EXEC.E020",
+        "EXEC.E021"
       ]
     },
     {
@@ -2822,7 +2825,7 @@
       "sha256": {
         "manuscripts/refinement/TFT_MID_001K_Eight_Region_Soft_Clusters.tex": "3fe9fc7db6ec8dd2b996c4618ae4ca47ee6808222a400a3b8f59e701bf4264fe",
         "reproducibility/mid-001k/constants-results.json": "90ecd84d28e47b6f899959ccb32919d4530be9a6536581a6769189e8913a3c06",
-        "research/MID/001K/README.md": "929c08eab2a5865617d1d4764864ac7081d71ca57fcf2a01a4e517b62a05a89c"
+        "research/MID/001K/README.md": "e8a97065cc60eb08e7537867c48bf5378ba60371ed83f430d8141d7c607972ae"
       }
     },
     {
@@ -2871,6 +2874,28 @@
         "registers/mid/001k-equation-register.csv": "a5f694895759c09539d6fff0c36cac679a6f875c6729208f7f1454838780a549",
         "reproducibility/mid-001k/cluster_rank.py": "e98f13adf0f9783ce7e390a24c26c87d54846b744b42a021d77725bf79c350f8",
         "reproducibility/mid-001k/cluster-rank-results.json": "2a29dae67a24f04e259ee91521aec64c3bd428fc47e1160a6fb5112cc969d90c"
+      }
+    },
+    {
+      "id": "EXEC.E021",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "Sixteen Lean 4.19 kernel-verified rational, real and quantified localization/soft-mass lemmas",
+      "quantified_domain": "Scalar inequalities, exact constants, recurrence, counting and witness transfer under explicit hypotheses",
+      "artifacts": [
+        "formal/lean-4.19/mid-001k/SoftClusters.lean",
+        "research/MID/001K/lean-axioms.log",
+        "research/MID/001K/verification-result.json"
+      ],
+      "limit": "Does not formalize the full geometric template and operator min–max theorem or exact integer matrix computation.",
+      "sha256": {
+        "formal/lean-4.19/mid-001k/SoftClusters.lean": "f7553a78befc181292987e3ddf0903e91dc85e63dd28e7d2af686fc73041dba3",
+        "research/MID/001K/lean-axioms.log": "c4a645a503b1b983f65a6d4fcd1b8963e67a17a7045a6172aceddea88ce8dffd",
+        "research/MID/001K/verification-result.json": "1c505042dcb7a2b93723f91907f25f77457c39c25f18f1d8a94b496088ca4a58"
       }
     }
   ]

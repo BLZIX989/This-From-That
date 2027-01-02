@@ -345,5 +345,22 @@
       "reproducibility/mid-001k/cluster-rank-results.json"
     ],
     "limit": "Finite residual/overlap and complete rank certificates; neither an asymptotic positive window nor an asymptotic upper rank."
+  },
+  {
+    "id": "EXEC.E021",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "Sixteen Lean 4.19 kernel-verified rational, real and quantified localization/soft-mass lemmas",
+    "quantified_domain": "Scalar inequalities, exact constants, recurrence, counting and witness transfer under explicit hypotheses",
+    "artifacts": [
+      "formal/lean-4.19/mid-001k/SoftClusters.lean",
+      "research/MID/001K/lean-axioms.log",
+      "research/MID/001K/verification-result.json"
+    ],
+    "limit": "Does not formalize the full geometric template and operator min\u2013max theorem or exact integer matrix computation."
   }
 ]
