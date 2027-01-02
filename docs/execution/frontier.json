@@ -3,7 +3,7 @@
   "scope": "Planning and scoped evidence; not proven theorem count or closure. Source routes overlap.",
   "package_count": 51,
   "edge_count": 98,
-  "source_row_count": 1264,
+  "source_row_count": 1284,
   "source_status_counts": {
     "active": 2,
     "literature benchmark": 1,
@@ -315,8 +315,12 @@
         "MAP.42"
       ],
       "depth": 1,
-      "source_context_count": 10,
-      "evidence_ids": []
+      "source_context_count": 18,
+      "evidence_ids": [
+        "EXEC.E009",
+        "EXEC.E010",
+        "EXEC.E012"
+      ]
     },
     {
       "id": "MAP.08",
@@ -428,8 +432,12 @@
         "MAP.42"
       ],
       "depth": 2,
-      "source_context_count": 1,
-      "evidence_ids": []
+      "source_context_count": 9,
+      "evidence_ids": [
+        "EXEC.E009",
+        "EXEC.E010",
+        "EXEC.E012"
+      ]
     },
     {
       "id": "MAP.04",
@@ -544,8 +552,11 @@
         "MAP.42"
       ],
       "depth": 2,
-      "source_context_count": 125,
-      "evidence_ids": []
+      "source_context_count": 128,
+      "evidence_ids": [
+        "EXEC.E011",
+        "EXEC.E012"
+      ]
     },
     {
       "id": "MAP.43",
@@ -957,8 +968,11 @@
         "MAP.42"
       ],
       "depth": 3,
-      "source_context_count": 125,
-      "evidence_ids": []
+      "source_context_count": 128,
+      "evidence_ids": [
+        "EXEC.E011",
+        "EXEC.E012"
+      ]
     },
     {
       "id": "MAP.30",
@@ -1084,10 +1098,13 @@
         "MAP.42"
       ],
       "depth": 4,
-      "source_context_count": 73,
+      "source_context_count": 82,
       "evidence_ids": [
         "EXEC.E005",
-        "EXEC.E006"
+        "EXEC.E006",
+        "EXEC.E007",
+        "EXEC.E008",
+        "EXEC.E012"
       ]
     },
     {
@@ -1168,11 +1185,13 @@
         "MAP.42"
       ],
       "depth": 4,
-      "source_context_count": 75,
+      "source_context_count": 84,
       "evidence_ids": [
         "EXEC.E001",
         "EXEC.E002",
-        "EXEC.E003"
+        "EXEC.E003",
+        "EXEC.E007",
+        "EXEC.E008"
       ]
     },
     {
@@ -1378,13 +1397,16 @@
         "MAP.42"
       ],
       "depth": 5,
-      "source_context_count": 33,
+      "source_context_count": 42,
       "evidence_ids": [
         "EXEC.E001",
         "EXEC.E002",
         "EXEC.E003",
         "EXEC.E005",
-        "EXEC.E006"
+        "EXEC.E006",
+        "EXEC.E007",
+        "EXEC.E008",
+        "EXEC.E012"
       ]
     },
     {
@@ -1553,7 +1575,7 @@
         "MAP.42"
       ],
       "depth": 6,
-      "source_context_count": 85,
+      "source_context_count": 94,
       "evidence_ids": []
     },
     {
@@ -1657,10 +1679,12 @@
         "MAP.42"
       ],
       "depth": 7,
-      "source_context_count": 56,
+      "source_context_count": 67,
       "evidence_ids": [
         "EXEC.E004",
-        "EXEC.E005"
+        "EXEC.E005",
+        "EXEC.E011",
+        "EXEC.E012"
       ]
     },
     {
@@ -1720,7 +1744,8 @@
       "evidence_ids": [
         "EXEC.E004",
         "EXEC.E005",
-        "EXEC.E006"
+        "EXEC.E006",
+        "EXEC.E008"
       ]
     },
     {
@@ -2239,8 +2264,10 @@
         "MAP.42"
       ],
       "depth": 13,
-      "source_context_count": 15,
-      "evidence_ids": []
+      "source_context_count": 18,
+      "evidence_ids": [
+        "EXEC.E011"
+      ]
     },
     {
       "id": "MAP.41",
@@ -2499,6 +2526,140 @@
         "formal/lean-4.19/execution-001a/ExactCertificate.lean": "eb5e57cef0eaf2b35704e4d06d587cfb426232917914855a27d29bcee254bc96",
         "research/execution/lean-axioms.log": "89e2a0b0b6dfb0f24bb78df67cf79f34d6e5765dae54deacc22db245f37420ad",
         "research/execution/verification-result.json": "8d9cba0990050443304d85549f2c46426d32b4cc61dcffc90e8d6392df6276b2"
+      }
+    },
+    {
+      "id": "EXEC.E007",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12"
+      ],
+      "scope": "finite-exact",
+      "statement": "MID-001I exact normalized upper-edge gap intervals at m=6,7,8",
+      "quantified_domain": "one standard reduced reference copy of CAL.524 at stated resolutions",
+      "artifacts": [
+        "reproducibility/mid-001i/results.json",
+        "reproducibility/mid-001i/replay.py",
+        "registers/mid/001i-equation-register.csv"
+      ],
+      "limit": "Not an eventual simplicity or all-resolution positive lower bound; physical clock not derived.",
+      "sha256": {
+        "reproducibility/mid-001i/results.json": "4d2e13c9c73727b5c530dc7f6dbdf33352be9a33e0967f2d8c8fdbad57a71fc9",
+        "reproducibility/mid-001i/replay.py": "a1cb82d869d558b9295a949aae52ab09e62b9d2fe448f44021b8a8328f169966",
+        "registers/mid/001i-equation-register.csv": "049eca37e17c67c97b88298ac6a83a4ed0ccdcacc5855b94bfe13a20b03bd3ba"
+      }
+    },
+    {
+      "id": "EXEC.E008",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12",
+        "MAP.26"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Two-sided residual Schur inertia enclosure and rank-stable norm-resolvent transfer",
+      "quantified_domain": "finite block barrier with positive complement; independent compact embedded resolvent and stable rank for transfer",
+      "artifacts": [
+        "manuscripts/execution/TFT_FRONTIER_002_Three_Track_Expansion.tex",
+        "computational/frontier-kernels/results.json",
+        "research/MID/001I/dependency-register.csv"
+      ],
+      "limit": "Actual uniform complement, compact convergence and rank not proved.",
+      "sha256": {
+        "manuscripts/execution/TFT_FRONTIER_002_Three_Track_Expansion.tex": "54a65f9206e49777a8b7aaf2c8b71b7cd47d2931f24a47d311a83a9c00d75f5a",
+        "computational/frontier-kernels/results.json": "9b74d0814f19e5414cd1d93dc09b3cf799f777ffa5ea68ba4be627fbc50ecb8f",
+        "research/MID/001I/dependency-register.csv": "4986eb5df55e2433a25afbf1ee2ff7cac1c5193a4fc135220725477f6effc341"
+      }
+    },
+    {
+      "id": "EXEC.E009",
+      "packages": [
+        "MAP.02",
+        "MAP.03"
+      ],
+      "scope": "finite-exact",
+      "statement": "DYN-002 projected commutator error coefficients and atomic ground rank",
+      "quantified_domain": "archived residual V4 four-flag identity-spin two-cell at half filling; U=kappa=1; given hopping",
+      "artifacts": [
+        "reproducibility/dyn-002/replay.py",
+        "reproducibility/dyn-002/results.json",
+        "registers/dyn/002-equation-register.csv"
+      ],
+      "limit": "Not the full 24-flag model or physical continuum; not independent discrete master-action equivalence.",
+      "sha256": {
+        "reproducibility/dyn-002/replay.py": "9f1225dc8629ba8b982faafc8d0d98f2ce31bb7e6baefe3b41127e4ea9bd92e7",
+        "reproducibility/dyn-002/results.json": "10dce1748294782dbca91df02635feb8e587c8babe62171e919f03e35139940e",
+        "registers/dyn/002-equation-register.csv": "466fd0ef1bfc558cce28f6413bffedad8a89f2698f6c22e311ab82faf86a04b9"
+      }
+    },
+    {
+      "id": "EXEC.E010",
+      "packages": [
+        "MAP.02",
+        "MAP.03"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Finite projected transfer convergence and whole-band bounded dressing",
+      "quantified_domain": "finite gauge-invariant H0 and T; stated positive shift and atomic band separation",
+      "artifacts": [
+        "manuscripts/execution/TFT_FRONTIER_002_Three_Track_Expansion.tex",
+        "research/DYN/002/dependency-register.csv"
+      ],
+      "limit": "Uniform local fixed-hopping dressing and defect control remain open.",
+      "sha256": {
+        "manuscripts/execution/TFT_FRONTIER_002_Three_Track_Expansion.tex": "54a65f9206e49777a8b7aaf2c8b71b7cd47d2931f24a47d311a83a9c00d75f5a",
+        "research/DYN/002/dependency-register.csv": "2776e8c532e7429988b50ad77a543dbe3b8abbc1e74a967c3f1e7386e32988d4"
+      }
+    },
+    {
+      "id": "EXEC.E011",
+      "packages": [
+        "MAP.25",
+        "MAP.28",
+        "MAP.29",
+        "MAP.40"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Singular source Hessian compatibility, reduced Ward kernel and unbounded witness",
+      "quantified_domain": "finite real Hessian; eliminated C PSD; complete range/kernel decomposition",
+      "artifacts": [
+        "computational/frontier-kernels/schur.py",
+        "computational/frontier-kernels/results.json",
+        "registers/rev/quotient-equation-register.csv"
+      ],
+      "limit": "Actual continuum SM/GR source dictionary and anomaly/positivity identities not inferred.",
+      "sha256": {
+        "computational/frontier-kernels/schur.py": "f08258821b24f992612bd9c6eba01644a2356986173a4e07eca604850eb4f306",
+        "computational/frontier-kernels/results.json": "9b74d0814f19e5414cd1d93dc09b3cf799f777ffa5ea68ba4be627fbc50ecb8f",
+        "registers/rev/quotient-equation-register.csv": "98ba4909a9175e21f514741fb6d0ae14fca74693246f6185bdf37dab5c37e198"
+      }
+    },
+    {
+      "id": "EXEC.E012",
+      "packages": [
+        "MAP.02",
+        "MAP.03",
+        "MAP.06",
+        "MAP.12",
+        "MAP.25",
+        "MAP.28",
+        "MAP.29"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "Nine Lean 4.19 kernel-verified residual, transfer, normalization, gauge descent, Ward lift, splitting and dressing scalar identities or inequalities",
+      "quantified_domain": "Real scalar algebra under the stated explicit hypotheses; standard Lean axioms only",
+      "artifacts": [
+        "formal/lean-4.19/frontier-002/FrontierKernels.lean",
+        "research/frontier/002/lean-axioms.log",
+        "research/frontier/002/verification-result.json"
+      ],
+      "limit": "No formal proof of the full operator, continuum or physical mass-gap theorem is asserted.",
+      "sha256": {
+        "formal/lean-4.19/frontier-002/FrontierKernels.lean": "550f435a335e777ac21f5dd33fc564505b1d1e1772ad86a9223c69c8decb2aa0",
+        "research/frontier/002/lean-axioms.log": "fd4c2deeff7faddfd483b4b2107f3ac45d334086ae02bf4494a01d9c00380ad3",
+        "research/frontier/002/verification-result.json": "fe4455591f2dfa308ae873775a9cfb0c7c1b7efe8c4118a5ef0445cd788426dc"
       }
     }
   ]

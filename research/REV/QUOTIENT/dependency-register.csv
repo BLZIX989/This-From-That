@@ -1,0 +1,4 @@
+result,depends_on,scope
+RQ.01,generalized Schur complement,C PSD; finite real Hessian; analytic and exact unbounded witness
+RQ.02,RQ.01,C PSD and null compatibility; analytic and exact quotient replay
+RQ.03,RQ.01–02,complete range and kernel; gauge-null compatibility; analytic and exact Ward lift

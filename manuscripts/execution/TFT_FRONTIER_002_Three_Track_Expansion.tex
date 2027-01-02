@@ -1,0 +1,133 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\title{TFT--FRONTIER--002: Three executable derivation tracks}
+\author{TFT Research Program}
+\date{1 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+Building on MID--001H and EXEC--001, we establish certified residual enclosures for the Schur spectral barrier; a rank-stable resolvent gap-transfer condition; exact gauge-projected commutator bounds for a four-flag two-cell Hamiltonian benchmark; and a null-compatible quadratic variational reduction preserving Ward null directions. The reference mesh family, canonical FM.18 Hamiltonian and reverse GR/SM targets are not changed. These results isolate uniform estimates still needed rather than claim an interacting continuum mass gap.
+\end{abstract}
+\section{MID--001I: finite and all-mesh spectral barriers}
+Write a Hermitian shifted operator in an orthogonal splitting as $M=\left(\begin{smallmatrix}A&B\\B^*&C\end{smallmatrix}\right)$, with $0<\gamma I\preceq C\preceq\Gamma I$. A trial rectangular matrix $Z$ approximates $C^{-1}B^*$. Let
+\begin{equation}
+ R=B^*-CZ,\qquad U=BZ+Z^*B^*-Z^*CZ.\tag{MID.001I.01}
+\end{equation}
+By expanding $R^*C^{-1}R$, one obtains the exact identity
+\begin{equation}
+ BC^{-1}B^*=U+R^*C^{-1}R.\tag{MID.001I.02}
+\end{equation}
+The spectral theorem gives $\Gamma^{-1}I\preceq C^{-1}\preceq\gamma^{-1}I$. Thus, for $S=A-BC^{-1}B^*$,
+\begin{equation}
+ S_-:=A-U-\gamma^{-1}R^*R\preceq S\preceq
+ S_+:=A-U-\Gamma^{-1}R^*R.\tag{MID.001I.03}
+\end{equation}
+The change of variables $(x,y)\mapsto(x,y+C^{-1}B^*x)$ is invertible, and the quadratic form of $M$ becomes that of $S\oplus C$. If $n_-$ counts strictly negative eigenvalues with multiplicity, the min--max principle gives
+\begin{equation}
+ n_-(S_+)\le n_-(M)=n_-(S)\le n_-(S_-).\tag{MID.001I.04}
+\end{equation}
+The entire complement is accounted for, unlike a Ritz value confined to a selected probe. Exact rational realification can be used for Hermitian blocks (then inertia counts double). The new replay checks every symmetric integer $2\times2$ matrix with entries from $-3$ to $3$, including zero-pivot blocks, against determinant and trace signs. In a separate deliberately inexact trial solve, $C=\left(\begin{smallmatrix}4&1\\1&3\end{smallmatrix}\right)$, $A=\operatorname{diag}(1,2)$, $B=\left(\begin{smallmatrix}2&0\\1&1\end{smallmatrix}\right)$, $Z=\left(\begin{smallmatrix}1/2&1/4\\0&1/4\end{smallmatrix}\right)$, with $2I\preceq C\preceq5I$. The enclosure and exact Schur matrix are
+\begin{align*}
+ S_-&=\begin{pmatrix}-1/8&-3/8\\-3/8&49/32\end{pmatrix},&
+ S&=\begin{pmatrix}-1/11&-4/11\\-4/11&17/11\end{pmatrix},&
+ S_+&=\begin{pmatrix}-1/20&-3/8\\-3/8&31/20\end{pmatrix}.
+\end{align*}
+Both enclosures have one negative direction, independently certifying the full block count. The exact checker validates the actual $C$ bounds by PSD tests; for large sparse systems an independent complement bound is required.
+\begin{theorem}[All-resolution certificate target]
+Let $B_m$ be the unchanged MID--F standard reduced adjacency, with ordered upper edges $\beta_{1,m}\ge\beta_{2,m}$. Suppose $\ell_m\le\beta_{1,m}$ is a validated Rayleigh bound and $g>0$ is fixed. Form
+\begin{equation}
+ M_m=m^2(\ell_m I-B_m)-gI.\tag{MID.001I.05}
+\end{equation}
+If for every sufficiently fine mesh an orthogonal splitting and certificate (01)--(04) yield $C_m\succeq\gamma_m I$, $\gamma_m>0$, and $n_-(S_{-,m})\le1$, then
+\begin{equation}
+ \boxed{m^2(\beta_{1,m}-\beta_{2,m})\ge g.}\tag{MID.001I.06}
+\end{equation}
+\end{theorem}
+\begin{proof}
+The first eigenvalue of $M_m$ is at most $-g<0$. Formula (04) excludes a second negative eigenvalue. Consequently $m^2(\ell_m-\beta_{2,m})\ge g$, and the Rayleigh lower endpoint proves the claim. This also gives simplicity of the reduced upper edge. The existence of such uniformly successful splittings for the actual CAL.524 family is not shown.
+\end{proof}
+\paragraph{Reference mesh replay.} We independently tighten the lower endpoint at $m=6$ and extend MID--H to additional resolution. Using the same integer adjacency enclosure $S=10^7$, error $32/S$, and signed factor checker with factor scale enlarged from $10^6$ to $4\cdot10^6$, every reported residual is checked below $1/1000$ including entry error. A binary64 integer-product bound below $2^{53}$ is enforced. Floating eigenvectors and permutations merely propose witnesses. The following certified intervals are derived by subtracting upper/lower endpoints of the first two eigenvalues:
+\input{TFT_FRONTIER_002_gap_table.tex}
+The normalized endpoint subtraction is recorded as MID.001I.09. They are finite evidence only; the reference clock $A_m=m^2$ is not inferred as physical. The larger reduced matrices use the inherited sparse signed-factor route, not the synthetic dense Schur demonstration.
+\section{Rank-stable spectral convergence}
+Let $K_m\ge0$ on finite Hilbert spaces and $K\ge0$ on a common Hilbert space, with isometric embeddings $J_m$. Assume $K$ has compact resolvent, finite vacuum rank $r$, positive first nonzero eigenvalue $d$, and the finite ground ranks are eventually exactly $r$. Set $R=(I+K)^{-1}$ and $R_m=J_m(I+K_m)^{-1}J_m^*$. If $\|R_m-R\|\le\epsilon_m\to0$, the compact self-adjoint min--max inequality gives
+\begin{equation}
+ \lambda_{r+1}(R_m)\le(1+d)^{-1}+\epsilon_m.\tag{MID.001I.07}
+\end{equation}
+Provided each finite dimension exceeds $r$, inversion yields
+\begin{equation}
+ \delta_m\ge\frac1{(1+d)^{-1}+\epsilon_m}-1>0
+ \quad\text{when }\epsilon_m<d/(1+d).\tag{MID.001I.08}
+\end{equation}
+For $d=1$, $\epsilon_m=1/10$, the certified lower expression is $2/3$. Ground-rank stability cannot be omitted: $K_m=\operatorname{diag}(0,1/m,1)$ converges in norm to $\operatorname{diag}(0,0,1)$ with positive limit gap after its two-dimensional kernel, while the finite gap tends to zero. Strong convergence alone also permits an escaping slow orthogonal sector. Actual common embeddings, compact convergence with normalized energies and eventual rank require separate proofs. Kuwae--Shioya's framework is relevant, but the hypotheses for TFT are not yet established.
+\section{DYN--002: projected transfer and finite dressing}
+Take FM.18 exactly on a fixed finite physical space: $H=H_0+aT$, $H_0=H_E+H_U\ge0$. By FM.19 and the separate covariance of $H_0,T$, $[\Pi,H_0]=[\Pi,T]=0$. Write $A=H_0$, $B=aT+cI\ge0$ for $c\ge |a|\|T\|$. The additive identity shift is bookkeeping, not an extra physical interaction. Then
+\begin{equation}
+ \Pi e^{-\tau H}\Pi=e^{\tau c}\Pi e^{-\tau(A+B)}\Pi.\tag{DYN.002.01}
+\end{equation}
+The physical finite-space Schr\"odinger variational action
+$\int [i\hbar(\langle\psi,\dot\psi\rangle-\langle\dot\psi,\psi\rangle)/2-\langle\psi,H\psi\rangle]dt$, with variations in $\operatorname{ran}\Pi$, yields $i\hbar\dot\psi=H\psi$. This exact constructed action has the finite Hamiltonian as generator; it does not identify the independently archived discrete master action, its field measure or its continuum limit.
+\paragraph{Symmetric transfer with explicit error.}
+Let $C=[A,B]$, $E_A(s)=e^{-sA}$, $E_B(s)=e^{-sB}$, and $S(s)=E_A(s/2)E_B(s)E_A(s/2)$. All factors are contractions for $s\ge0$; they commute with $\Pi$. Differentiation gives
+\begin{equation}
+ S'(s)+(A+B)S(s)=\tfrac12 E_A(s/2)[A,E_B(s)]E_A(s/2)
+       +[B,E_A(s/2)]E_B(s)E_A(s/2).\tag{DYN.002.02}
+\end{equation}
+Use $[A,E_B(s)]=-\int_0^s E_B(s-u) C E_B(u)du$ and
+$[B,E_A(s/2)]=\int_0^{s/2}E_A(s/2-u) C E_A(u)du$.
+The leading terms cancel by comparison with $E_A(s/2)CE_B(s)E_A(s/2)$. The remaining integrands have norm bounded by $(s-u)\|[B,C]\|$ and $u\|[A,C]\|$, respectively, by the same integral commutator identity. Therefore
+\begin{equation}
+ \|S'(s)+(A+B)S(s)\|\le s^2(\|[A,C]\|/8+\|[B,C]\|/4).\tag{DYN.002.03}
+\end{equation}
+Variation of constants, followed by integration and telescoping of contraction powers, gives
+\begin{equation}
+ \left\|e^{-\tau(A+B)}-S(\tau/n)^n\right\|
+ \le\frac{\tau^3}{n^2}\left(\frac{\|[A,[A,B]]\|}{24}
+   +\frac{\|[B,[A,B]]\|}{12}\right).\tag{DYN.002.04}
+\end{equation}
+The corresponding first-order product error is at most $\tau^2\|[A,B]\|/(2n)$ by the single commutator integral. Both hold on the invariant physical subspace, and the unshifted bound is multiplied by $e^{\tau c}$. Here $\tau$ has inverse-energy units ($t_E/\hbar$ if time is in seconds). Inserting physical basis resolutions between factors constructs an exact limiting transfer path sum; matrix elements need not form nonnegative scalar path probabilities.
+\paragraph{New exact finite calculation.}
+Reproduce the archived four-flag residual-$V_4$ two-cell, identity-spin benchmark using all $\binom{16}{8}=12870$ half-filled CAR states. The physical projector is $P_4/4$ from signed diagonal translations, and $H_0=A_4/4$ at $U=\kappa=1$. Verify integer $P_4^2=4P_4$ and $[A_4,P_4]=[T,P_4]=0$. The projected dimension is 3270. At $a=3/10$, $c=12/5$ is valid since each of the eight mode-pair hopping terms has norm at most one. Integer sparse products, with checked absolute row-norm product bounds, give
+\begin{equation}
+ \|[A,B]\|_{\rm phys}\le6,\quad
+ \|[A,[A,B]]\|_{\rm phys}\le66/5,\quad
+ \|[B,[A,B]]\|_{\rm phys}\le396/25.\tag{DYN.002.05}
+\end{equation}
+A real symmetric or skew-symmetric matrix has operator norm bounded by its maximum absolute row sum; the projected products are such matrices. Thus the shifted physical transfer error is at most
+\begin{equation}
+ \boxed{(187/100)\,\tau^3/n^2},\tag{DYN.002.06}
+\end{equation}
+e.g. $187/25600$ at $\tau=1,n=16$. The first-order coefficient is $3$. This is a rigorous finite estimate on the archived four-flag subset, not the entire 24-flag model, arbitrary spin connection or a uniform thermodynamic estimate.
+\paragraph{Finite low-band dressing.}
+Assume on the physical space $P$ is the full zero-energy projector of $H_0$, $QH_0Q\succeq\Delta Q$, and $v=\|aT\|<\Delta/2$. Weyl's inequality separates the $r=\operatorname{rank}P$ low eigenvalues of $H$ (at most $v$) from the rest (at least $\Delta-v$). Write an isometry $W$ onto that low spectral subspace, $HW=WE$, $D=QHQ$, $X=QW$. Then
+\begin{equation}
+ DX-XE=-QHP\,PW,\qquad
+ X=-\int_0^\infty e^{-sD}QHP\,PW e^{sE}\,ds.\tag{DYN.002.07}
+\end{equation}
+The derivative of the integrand verifies the equation, uniqueness follows from the positive spectral separation, and the operator norm bound is
+\begin{equation}
+ \|QW\|\le \frac{v}{\Delta-2v}.\tag{DYN.002.08}
+\end{equation}
+This holds for the whole low subspace, not just individual eigenvectors. If $v<\Delta/3$, the graph over $P$ is invertible and its polar alignment gives a finite gauge-compatible dressing on the physical sector. In the benchmark the exact atomic ground rank is 49: zero Hubbard defects and zero electric energy require separate residual translations on both cells; each four-flag spin space has invariant rank $(16+3\cdot4)/4=7$. The commuting energy projectors give $\Delta\ge1$. At $a=1/32$, $v\le1/4$, the separation is at least $1/2$ and leakage at most $1/2$. This global-norm criterion is not uniform in volume at fixed hopping; local linked-cluster estimates, state dressing and defect-density control remain open.
+\section{REV--QUOTIENT: gauge-null-compatible response reduction}
+Let a real symmetric response Hessian be $\mathcal H=\left(\begin{smallmatrix}A&B\\B^T&C\end{smallmatrix}\right)$ with $C\succeq0$, where $x$ is retained and $y$ eliminated. Suppose $N=\ker C$. A necessary condition for the quadratic variational problem to be bounded below in $y$ for every $x$ is
+\begin{equation}
+ B N=0.\tag{RQ.01}
+\end{equation}
+Indeed, if $Bn\ne0$, choose $x=Bn$ and $y=-sn$; the cross term tends to minus infinity with $s\to\infty$. Under (RQ.01), solve on $N^\perp$, so $C^+$ is the inverse there and zero on $N$. Completion gives
+\begin{equation}
+ \begin{pmatrix}x\\y\end{pmatrix}^T\mathcal H\binom{x}{y}
+ =x^T Sx+(y+C^+B^Tx)^T C(y+C^+B^Tx),\quad
+ S=A-BC^+B^T.\tag{RQ.02}
+\end{equation}
+Consequently the infimum for fixed $x$ is $x^TSx$ attained exactly at $y=-C^+B^Tx+n$ for $n\in N$. Also
+\begin{equation}
+ \mathcal H\succeq0\iff S\succeq0,\qquad
+ \ker\mathcal H=\{(x,-C^+B^Tx+n):x\in\ker S,\ n\in N\}.\tag{RQ.03}
+\end{equation}
+The kernel formula follows directly from the two block equations, including when $S$ is indefinite. Hence a full Ward null direction projects into the reduced kernel, and every reduced null direction has an exact lift; one cannot simply invert a singular gauge block or delete a physical constraint. The example $C=\operatorname{diag}(2,4,0)$, $B=\left(\begin{smallmatrix}2&0&0\\1&0&0\end{smallmatrix}\right)$, $A=\left(\begin{smallmatrix}3&1\\1&1\end{smallmatrix}\right)$ has reduced $S=\operatorname{diag}(1,1/2)$. Taking $A=BC^+B^T$ makes both retained directions null and admits exact lifts. Changing $B_{13}$ to 1 produces an unbounded direction immediately. All examples verified in rational arithmetic. This establishes a reusable conditional finite quotient identity; the actual physical SM/GR source Hessians, common gauge constraints, anomaly conditions and continuum matching are not constructed by it.
+\section{Evidence boundaries and research order}
+The literature supports these methods (Feshbach--Schur, spectral structure convergence, commutator-scaled product formulas, many-body Schrieffer--Wolff, generalized Schur criteria); see the source ledger. Their assumptions are not automatically true of CAL.524 or FM.18. The next required calculation is an all-mesh complement lower bound and coarse residual control, plus local gauge-compatible dressing at fixed hopping and physical source Ward compatibility. Finite operator claims and exact calculations above are independent of the unresolved interacting continuum state; the nine Lean declarations cover scalar identities and implications, not full operator theory. No unification, parameter determination or Millennium proof is asserted.
+\end{document}

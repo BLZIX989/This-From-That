@@ -1,0 +1,10 @@
+result,depends_on,scope
+MID.001I.01,EXEC.001A.01; Feshbach-Schur,positive complement; analytic; exact replay
+MID.001I.02,MID.001I.01,C positive; analytic; scoped scalar Lean drafted
+MID.001I.03,MID.001I.02,0<gamma I<=C<=Gamma I; analytic; exact replay
+MID.001I.04,MID.001I.03,complete orthogonal split; C positive; analytic; exact inertia replay
+MID.001I.05,MID.001H.01; MID.001I.04,"ell_m<=beta1,m; g>0; conditional definition"
+MID.001I.06,MID.001I.04–05,at most one negative direction at every sufficiently fine mesh; conditional theorem; hypothesis open
+MID.001I.07,compact self-adjoint minmax,rank stable; norm-resolvent embedding; conditional theorem
+MID.001I.08,MID.001I.07,compact resolvent and stable rank; eps_m<d/(1+d); conditional theorem; scalar Lean drafted
+MID.001I.09,MID.001H.14–17,"m=6,7,8; same reference matrix; exact finite replay"

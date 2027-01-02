@@ -1,0 +1,4 @@
+identifier,formula,dependencies,hypotheses,evidence
+RQ.01,B ker C=0 iff eliminated infimum finite for all retained x,generalized Schur complement,C PSD; finite real Hessian,analytic and exact unbounded witness
+RQ.02,S=A-B C+ B^T; y=-C+ B^T x+n,RQ.01,C PSD and null compatibility,analytic and exact quotient replay
+RQ.03,"H PSD iff S PSD; ker H={(x,-C+ B^T x+n):x in ker S,n in ker C}",RQ.01–02,complete range and kernel; gauge-null compatibility,analytic and exact Ward lift

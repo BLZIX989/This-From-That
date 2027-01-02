@@ -1,0 +1,10 @@
+identifier,formula,dependencies,hypotheses,evidence
+MID.001I.01,R=B*-CZ; U=BZ+Z*B*-Z*CZ,EXEC.001A.01; Feshbach-Schur,positive complement,analytic; exact replay
+MID.001I.02,BC^-1B*=U+R*C^-1R,MID.001I.01,C positive,analytic; scoped scalar Lean drafted
+MID.001I.03,S_-=A-U-R*R/gamma <= S <= S_+=A-U-R*R/Gamma,MID.001I.02,0<gamma I<=C<=Gamma I,analytic; exact replay
+MID.001I.04,n_-(S_+)<=n_-(M)=n_-(S)<=n_-(S_-),MID.001I.03,complete orthogonal split; C positive,analytic; exact inertia replay
+MID.001I.05,M_m=m^2(ell_m I-B_m)-gI,MID.001H.01; MID.001I.04,"ell_m<=beta1,m; g>0",conditional definition
+MID.001I.06,"m^2(beta1,m-beta2,m)>=g",MID.001I.04–05,at most one negative direction at every sufficiently fine mesh,conditional theorem; hypothesis open
+MID.001I.07,lambda_{r+1}(R_m)<=(1+d)^-1+eps_m,compact self-adjoint minmax,rank stable; norm-resolvent embedding,conditional theorem
+MID.001I.08,delta_m>=1/((1+d)^-1+eps_m)-1,MID.001I.07,compact resolvent and stable rank; eps_m<d/(1+d),conditional theorem; scalar Lean drafted
+MID.001I.09,m^2(l1-u2)<=normalized_gap<=m^2(u1-l2),MID.001H.14–17,"m=6,7,8; same reference matrix",exact finite replay

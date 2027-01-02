@@ -1,5 +1,7 @@
 # Current research frontier
 
+**1 January 2027 — [FRONTIER–002](../research/frontier/002/README.md):** MID–001I extends finite gap certificates through m=8 and establishes a conditional residual Schur criterion for uniform coercivity; DYN–002 certifies finite projected transfer and low-band bounds; REV–QUOTIENT derives null-compatible Hessian reduction. Uniform all-mesh gap, original master-action equivalence, uniform local dressing, actual joint sources and continuum existence remain open.
+
 **1 January 2027 — next continuum gap checkpoint:** [MID–001H](../research/MID/001H/README.md) proves a sharp rank-four 3/16 source floor, an all-mesh first moment bound and a conditional quadratic-scale gap upper bound; certified normalized gap intervals hold on m=1–6. Next: prove or disprove an all-mesh lower bound and eventual rank, then construct the actual interacting source dictionary and continuum state. REC–002N/Q/R/T and physical-clock matching remain independent gates; the dense-source Gram criterion is conditional. No physical mass gap is established.
 
 **TFT-UG-001 (December 31, 2026):** [Reverse-first strategy](invariant-governance/README.md). Begin with independently established GR + SM reference physical principal symbols, Ward identities and anomaly constraints (TFT-REV-001), then meet the forward LSR–RTR program at normalized, projected connected response. The following is the preserved forward frontier; none of its scientific obligations is dropped.

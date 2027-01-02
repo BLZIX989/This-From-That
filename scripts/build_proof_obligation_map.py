@@ -53,7 +53,7 @@ def main():
                 add('REV-foundation',path,line,'Order '+c[0],c[1],c[3],'reference foundation phase',notes=c[2])
             elif path.endswith('ROADMAP.md') and len(c)==4 and c[0].startswith('IPR.'):
                 add('IPR',path,line,c[0],c[2],'roadmap gate; not recertified','independent reference gate',c[1],c[3])
-    for tree in ('REC','MID'):
+    for tree in ('REC','MID','DYN','REV'):
         for p in sorted((ROOT/'research'/tree).glob('*/dependency-register.csv')):
             rel=p.relative_to(ROOT).as_posix()
             for r,line in read(rel):
@@ -67,6 +67,8 @@ def main():
         ns=r['namespace']; id=r['identifier']
         if ns=='GRSM': route=grsm[int(id.split('B')[-1])]
         elif ns=='COSMO': route='22;23;24;07;33;37;40'
+        elif ns=='REV-dependency': route='25;28;29;40'
+        elif ns=='DYN-dependency': route='02;03;25'
         elif ns.startswith('REV') or ns=='IPR': route='28;29;30;31;32'
         elif ns=='UG': route='00;01;06;25;26;27;41'
         elif ns.startswith('MILL'):
@@ -77,7 +79,7 @@ def main():
         elif ns=='REC-dependency':
             step=r['source'].split('/')[2][-1]
             route={'A':'02;05','B':'05','C':'05','D':'05;06','E':'05;06','F':'13;14','G':'14','H':'17;18','I':'17','J':'17;18','K':'14;16','L':'14','M':'15','N':'15;17','O':'17','P':'16;18','Q':'16','R':'14','S':'17;18','T':'18'}[step]
-        elif ns=='MID-dependency': route='11;12;13' if '/001F/' in r['source'] or '/001G/' in r['source'] or '/001H/' in r['source'] else '05;11;13'
+        elif ns=='MID-dependency': route='06;11;12;13' if '/001I/' in r['source'] else '11;12;13' if '/001F/' in r['source'] or '/001G/' in r['source'] or '/001H/' in r['source'] else '05;11;13'
         else: raise ValueError(ns)
         r['candidate_packages']=';'.join('MAP.'+x for x in route.split(';'))
         assert all(x in ids for x in r['candidate_packages'].split(';'))

@@ -1,0 +1,37 @@
+{
+  "U": "1",
+  "a": "3/10",
+  "arithmetic": "signed Fock permutations exact integer sparse; bounded products and row sums",
+  "atomic_physical_ground_rank": 49,
+  "atomic_positive_gap_lower_bound": "1 (integer spectrum from commuting half-filled Hubbard and electric projectors)",
+  "commutator_row_norm_bounds": {
+    "AA": "66/5",
+    "BB": "396/25",
+    "first": "6"
+  },
+  "kappa": "1",
+  "kinematic_dimension": 12870,
+  "lie_trotter_coefficient": "3",
+  "model": "archived residual V4 four-flag two-cell half-filled identity-spin benchmark; finite subset, not full FM.18",
+  "physical_dimension": 3270,
+  "positive_shift": "12/5",
+  "scaled_matrix_nnz": {
+    "H0_times4": 47326,
+    "Pi_times4": 51078,
+    "T": 54912
+  },
+  "shifted_error_tau_one": {
+    "16": "187/25600",
+    "32": "187/102400",
+    "4": "187/1600",
+    "64": "187/409600",
+    "8": "187/6400"
+  },
+  "small_hopping_dressing_example": {
+    "a": "1/32",
+    "band_separation_lower": "1/2",
+    "leakage_operator_norm_upper": "1/2",
+    "v_upper": "1/4"
+  },
+  "strang_coefficient": "187/100"
+}
