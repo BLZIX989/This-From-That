@@ -148,10 +148,38 @@ In particular there is no $g>0$ with this normalized top-two separation bounded 
 At rank four apply the min--max principle to the eight-dimensional trial subspace. By (01), the fifth through eighth eigenvalues of $L_m$ equal $\beta_{1,m}-\beta_{2,m}$; (16) proves (17). At higher rank the left side is zero. The integer sequence $n_m$ tends to infinity. Equivalently, even the weaker one-layer bound in (13) proves $m^4(\beta_{1,m}-\beta_{2,m})\le16c^4/(\gamma\delta^4)$ for all sufficiently large $m$. Both arguments exclude a positive asymptotic top-two lower bound. The eight-mode proof does not require eventual rank four.
 \end{proof}
 
+\section{A fixed connected separator source: soft spectral weight}
+The same geometry gives an explicit connected source obstruction conditional on minimal ground rank, with no variable test profile. Define the fixed real, bounded, chord-Lipschitz site multiplier $F=f_+-f_-$. It is invariant under single-coordinate sign flips, and the cyclic lift sends it to $-F$. These properties are geometric and independent of $m$. At rank four the compression $P_m FP_m$ is scalar by Clifford irreducibility; cyclic conjugation reverses that scalar. Hence for every normalized ground vector,
+\begin{equation}
+ P_m FP_m=0,\qquad
+ \|F\psi\|^2=2t_m\in[1-2^{-n_m},1].
+ \id{18}
+\end{equation}
+The two images have vanishing cross energy, and (12)--(14) give the exact bound
+\begin{equation}
+ 0\le\langle F\psi,m^2L_m F\psi\rangle
+ \le\frac{4c^2}{\delta^2}2^{-n_m}.
+ \id{19}
+\end{equation}
+Let $\nu_{m,F}$ be the spectral measure of $m^2L_m$ in $F\psi$ (unnormalized). Equation (18) excludes its finite-mesh zero atom when $r_m=4$. For fixed $\epsilon>0$ the spectral theorem and (19) imply
+\begin{equation}
+ \nu_{m,F}([\epsilon,\infty))\le
+ \frac{4c^2}{\epsilon\delta^2}2^{-n_m},\qquad
+ \nu_{m,F}((0,\infty))\ge1-2^{-n_m}.
+ \id{20}
+\end{equation}
+Thus along any unbounded rank-four subsequence the actual positive spectral measure for this fixed source converges weakly to the unit point mass at zero: it has asymptotically full total positive-energy weight but no fixed positive-energy window. For each fixed $\tau\ge0$, $e^{-x}\ge1-x$ further yields
+\begin{equation}
+ 1-\left(1+\frac{4\tau c^2}{\delta^2}\right)2^{-n_m}
+ \le\langle F\psi,e^{-\tau m^2L_m}F\psi\rangle\le1.
+ \id{21}
+\end{equation}
+The normalized connected Euclidean correlation therefore tends to one for every fixed time on that subsequence. This rules out a positive one-time uniform contraction for a continuum source system that actually retains this connected separator source and the quadratic reference clock. It does not prove those hypotheses for the original interacting model, nor does it establish the fate of the four fixed linear coordinate sources. If rank exceeds four, $P_mFP_m=0$ is not inferred; the higher-rank distinct-level and source questions remain independent.
+
 \section{Scientific decision and next gate}
 This closes the stronger MID-I acceptance question \emph{negatively}. In particular, no uniform residual-Schur certificate proving one negative direction at a fixed positive normalized cut can succeed for the unchanged reduced family with a valid lower ground-edge enclosure: eventually $\ell_m\le\beta_{1,m}$ and $m^2(\beta_{1,m}-\beta_{2,m})<g$ imply both top eigenvalues yield strictly negative directions. The finite MID-H/I positive intervals are consistent with the asymptotic result; no crossover mesh is claimed. At eventual rank four this is actual collapse of the first positive standard reference gap at the quadratic clock. If ground rank is larger, (17) tracks the repeated top edge, not the first strictly positive eigenvalue above the complete ground eigenspace. Thus no unconditional claim about the distinct-level gap is made. The original FM.18 interacting spectrum and physical clock remain independently unresolved.
 
-Next phase MID--001K: distinguish tunneling/cluster modes from genuine connected local physical excitations without deleting physical states by fiat. Establish actual low-cluster projector convergence and stable rank, then test fixed coordinate-source spectral mass inside and outside that cluster. For the present full-reference ground at rank four the sign-invariant cutoffs already indicate soft collective modes, but their fixed smooth coordinate-source residues have not been calculated. Preserve the nontrivial continuum-state, physical source dictionary, interacting dressing and dense-probe obligations. If a cluster quotient is proposed, prove it arises from a physical symmetry or superselection rule and controls sources; a mathematical projection alone cannot recover a physical mass gap. No Millennium Yang--Mills theorem or GCI upgrade follows.
+Next phase MID--001K: distinguish tunneling/cluster modes from genuine connected local physical excitations without deleting physical states by fiat. Establish actual low-cluster projector convergence and stable rank, then test fixed coordinate-source spectral mass inside and outside that cluster. At rank four (18)--(21) prove that one fixed Lipschitz separator source has a collapsing positive spectral measure. The fixed linear coordinate-source residues and the fate of the separator source at higher rank remain uncalculated. Preserve the nontrivial continuum-state, physical source dictionary, interacting dressing and dense-probe obligations. If a cluster quotient is proposed, prove it arises from a physical symmetry or superselection rule and controls sources; a mathematical projection alone cannot recover a physical mass gap. No Millennium Yang--Mills theorem or GCI upgrade follows.
 
-\paragraph{Reproducibility.} The pinned result JSON includes all nine parameter strata, integer matrix counts, and exact leaf bounds. The Lean 4.19 companion checks nine scalar and quantified closure kernels, not the full geometric enumeration, finite matrix operator proof or min--max theorem. A passing scope-specific GitHub Actions run is to be archived separately; the manuscript does not claim local Lean compilation.
+\paragraph{Reproducibility.} The pinned result JSON includes all nine parameter strata, integer matrix counts, and exact leaf bounds. The Lean 4.19 companion checks eleven scalar and quantified closure kernels, not the full geometric enumeration, finite matrix operator proof or min--max theorem. A passing scope-specific GitHub Actions run is to be archived separately; the manuscript does not claim local Lean compilation.
 \end{document}

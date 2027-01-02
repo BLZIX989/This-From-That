@@ -1,6 +1,6 @@
 # Current research frontier
 
-**2 January 2027 — [MID–001J](../research/MID/001J/README.md):** the stronger fixed quadratic-clock top-two lower gap for the unchanged reference is refuted by the exact separator and localized Clifford trial spaces. The limit is zero with multiplicity. MID–001K must resolve actual soft-cluster rank, connected source residues, and physical sector matching; full distinct-level and interacting gap remain open.
+**2 January 2027 — [MID–001J](../research/MID/001J/README.md):** the stronger fixed quadratic-clock top-two lower gap for the unchanged reference is refuted by the exact separator and localized Clifford trial spaces. The limit is zero with multiplicity. At rank four a fixed Lipschitz separator source carries asymptotically unit soft mass with no fixed positive-energy window. MID–001K must resolve actual soft-cluster rank, connected source residues, and physical sector matching; full distinct-level and interacting gap remain open.
 
 **1 January 2027 — [FRONTIER–002](../research/frontier/002/README.md):** MID–001I extends finite gap certificates through m=8 and establishes a conditional residual Schur criterion for uniform coercivity; DYN–002 certifies finite projected transfer and low-band bounds; REV–QUOTIENT derives null-compatible Hessian reduction. Uniform all-mesh gap, original master-action equivalence, uniform local dressing, actual joint sources and continuum existence remain open.
 

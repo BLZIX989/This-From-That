@@ -285,7 +285,7 @@
       "sha256": {
         "reproducibility/mid-001j/separator_replay.py": "f93cb2b91d2648c21fb16cd0b7e0db86e6bdbef7b7ff4cf20b90bb327ff0c6e2",
         "reproducibility/mid-001j/results.json": "c7293e91f227f05ca0943ddec91fb9d013d2f72ec90812a3027fc1b6af31e4b3",
-        "registers/mid/001j-equation-register.csv": "7ae95ddeb206dc65ddc11df5535030dbc8300eb0d39f90e45cc6b23337f380a5"
+        "registers/mid/001j-equation-register.csv": "5750b165fb522065dd6be792187c30a87e8a3851a724618068013fec49d73e1b"
       }
     },
     {
@@ -306,9 +306,29 @@
       ],
       "limit": "No eventual rank or first distinct-level gap at higher ground rank, actual interacting mass gap, physical clock or fixed positive-window source survival established.",
       "sha256": {
-        "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex": "a03a1c45fa19502fab049f3a6a3f0875a5c5c8d75b9bae26a3252b858528fade",
-        "research/MID/001J/dependency-register.csv": "0eb771553255b99a41ecbd42a3f0f27719b2a741b08eff8d3bda8ff120af8fab",
-        "research/MID/001J/README.md": "18e0fa3f00d7b4ed35d74b3e74bd65feb5810c887fd1d30ed2e266160c575685"
+        "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex": "6697faba00564bdc77611696bb23706b7074d4ee98f3e7fc611d134df5b72c2c",
+        "research/MID/001J/dependency-register.csv": "38f97b2981d3553fa986764c9ffffcaece28d6ab6cfaec13039874a0495021dc",
+        "research/MID/001J/README.md": "0821b2d6436378234a86ef76927e59be1ed9d15e8a9cd215abba13ebe5b4f942"
+      }
+    },
+    {
+      "id": "EXEC.E015",
+      "packages": [
+        "MAP.11",
+        "MAP.12",
+        "MAP.13"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Fixed cyclic-odd separator source has complete positive-energy soft mass and fixed-time Euclidean correlation tending to one at rank four",
+      "quantified_domain": "Unbounded rank-four reference subsequence; fixed Lipschitz sign-invariant separator multiplier, specified quadratic clock",
+      "artifacts": [
+        "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex",
+        "registers/mid/001j-equation-register.csv"
+      ],
+      "limit": "Not the fixed linear coordinate sources or actual interacting source dictionary; not proven at higher rank.",
+      "sha256": {
+        "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex": "6697faba00564bdc77611696bb23706b7074d4ee98f3e7fc611d134df5b72c2c",
+        "registers/mid/001j-equation-register.csv": "5750b165fb522065dd6be792187c30a87e8a3851a724618068013fec49d73e1b"
       }
     }
   ]

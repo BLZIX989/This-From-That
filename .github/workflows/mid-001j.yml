@@ -50,7 +50,7 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Compile and audit nine scalar and quantified closure declarations
+      - name: Compile and audit eleven scalar and quantified closure declarations
         working-directory: formal/lean-4.19
         run: |
           set -euo pipefail
@@ -64,9 +64,9 @@ jobs:
           assert not re.search(r'\bsorryAx\b|declaration uses .?sorry|\badmitted\b',log)
           actual=reports(log)
           expected=expected_reports(source)
-          assert len(actual)==len(expected)==9
+          assert len(actual)==len(expected)==11
           assert all(a=='TFT.MID.SeparatorObstruction.'+e for a,e in zip(actual,expected))
-          print('Verified 9 scoped declarations and allowed axiom reports.')
+          print('Verified 11 scoped declarations and allowed axiom reports.')
           PY
       - uses: actions/upload-artifact@v4
         if: always()

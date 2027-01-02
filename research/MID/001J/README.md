@@ -10,6 +10,8 @@ Compactness and actual finite-mesh tangent recurrence give a fixed barred strip 
 
 This is a computer-assisted analytical all-mesh theorem for the reference top-two gap, **not** a proof of the physical interacting gap. If the reduced upper edge is eventually simple, the first positive reference gap collapses at quadratic scaling. Otherwise the result concerns top-edge multiplicity, not the gap above the entire ground space. The actual rank, positive-energy source residues, onset mesh, physical clock, and interacting dynamics remain open. Prior finite positive gap certificates are consistent with this theorem.
 
+A fixed bounded Lipschitz source F=f₊−f₋ also obeys PFP=0 at rank four, with its entire positive-energy spectral mass tending to unit mass at zero for the quadratic reference clock along any unbounded rank-four subsequence. In particular every fixed-time connected Euclidean correlation tends to one. This does not apply to arbitrary rank, the four linear coordinate sources, or the original interacting model.
+
 ## Deliverables
 
 - [Proof manuscript LaTeX](../../../manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex), [PDF](../../../manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.pdf).

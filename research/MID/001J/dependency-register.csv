@@ -16,3 +16,7 @@ MID.001J.14,MID.001J.13,w=2c/(m sqrtγ); sufficiently fine m; analytic; scalar L
 MID.001J.15,MID.001F.05–09; MID.001J.14,rank four; cyclic and sign symmetry; analytic; scalar Lean norm
 MID.001J.16,MID.001J.12; MID.001J.14–15,v in either injective cutoff image; sufficiently fine m; analytic; scalar Lean
 MID.001J.17,MID.001J.01; MID.001J.14–16,all sufficiently fine m; eigenvalues with multiplicity; rank four minmax or repeated top; computer-assisted analytic obstruction; quantified scalar closure Lean
+MID.001J.18,MID.001J.15; MID.001F.05–09,fixed F=f_+−f_−; rank four; cyclic odd and sign invariant; analytic connected source
+MID.001J.19,MID.001J.12; MID.001J.14; MID.001J.18,rank four (connection); disjoint cutoff supports; analytic
+MID.001J.20,MID.001J.18–19; spectral theorem,"fixed ε>0, rank-four subsequence, quadratic reference clock; analytic; scalar Lean tail"
+MID.001J.21,MID.001J.18–20; exp inequality,"fixed τ≥0; rank-four subsequence, quadratic clock; analytic; scalar Lean floor"

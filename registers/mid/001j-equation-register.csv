@@ -16,3 +16,7 @@ MID.001J.14,M(3δ)<=2^(-floor(δ m/(2c/sqrt(γ)+c))),MID.001J.13,w=2c/(m sqrtγ)
 MID.001J.15,P f_+² P=P f_-² P=t_m P; 2t_m>=1−2^(-n_m),MID.001F.05–09; MID.001J.14,rank four; cyclic and sign symmetry,analytic; scalar Lean norm
 MID.001J.16,Rayleigh(v)<=8c²/(δ² m²) 2^(-n_m),MID.001J.12; MID.001J.14–15,v in either injective cutoff image; sufficiently fine m,analytic; scalar Lean
 MID.001J.17,"0<=m²(β1,m−β2,m)<=8c²/δ² 2^(-n_m) -> 0",MID.001J.01; MID.001J.14–16,all sufficiently fine m; eigenvalues with multiplicity; rank four minmax or repeated top,computer-assisted analytic obstruction; quantified scalar closure Lean
+MID.001J.18,"P F P=0; ||Fψ||²=2t_m∈[1−2^(-n_m),1]",MID.001J.15; MID.001F.05–09,fixed F=f_+−f_−; rank four; cyclic odd and sign invariant,analytic connected source
+MID.001J.19,"0<=<Fψ,m² L_m Fψ><=4c²/δ² 2^(-n_m)",MID.001J.12; MID.001J.14; MID.001J.18,rank four (connection); disjoint cutoff supports,analytic
+MID.001J.20,"ν_F([ε,∞))<=4c²/(εδ²)2^(-n_m); ν_F((0,∞))>=1−2^(-n_m)",MID.001J.18–19; spectral theorem,"fixed ε>0, rank-four subsequence, quadratic reference clock",analytic; scalar Lean tail
+MID.001J.21,"1−(1+4τc²/δ²)2^(-n_m)<=<Fψ,exp(−τ m² L_m)Fψ><=1",MID.001J.18–20; exp inequality,"fixed τ≥0; rank-four subsequence, quadratic clock",analytic; scalar Lean floor

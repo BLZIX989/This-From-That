@@ -75,6 +75,18 @@ theorem no_positive_uniform_floor (gap : ℕ → ℝ) (C : ℝ) (m₀ : ℕ)
   exact normalized_gap_small (m : ℝ) C (gap m) ε (by linarith) hε
     (h m (le_trans (le_max_left _ _) hm)) (lt_of_lt_of_le hce hbound)
 
+-- A spectral-tail estimate after the spectral theorem supplies ε*weight ≤ moment.
+theorem spectral_tail (ε weight moment cap : ℝ) (hε : 0 < ε)
+    (h₁ : ε * weight ≤ moment) (h₂ : moment ≤ cap) : weight ≤ cap/ε := by
+  exact strip_mass weight moment cap ε hε h₁ h₂
+
+theorem euclidean_soft_floor (mass corr moment error τ cap : ℝ)
+    (ht : 0 ≤ τ) (hm : 1-error ≤ mass) (he : moment ≤ cap*error)
+    (hc : mass-τ*moment ≤ corr) :
+    1-(1+τ*cap)*error ≤ corr := by
+  have h := mul_le_mul_of_nonneg_left he ht
+  nlinarith
+
 #print axioms certified_margin
 #print axioms interpolation_full
 #print axioms strip_mass
@@ -84,5 +96,7 @@ theorem no_positive_uniform_floor (gap : ℕ → ℝ) (C : ℝ) (m₀ : ℕ)
 #print axioms rayleigh_bound
 #print axioms normalized_gap_small
 #print axioms no_positive_uniform_floor
+#print axioms spectral_tail
+#print axioms euclidean_soft_floor
 
 end TFT.MID.SeparatorObstruction

@@ -239,5 +239,21 @@
       "research/MID/001J/README.md"
     ],
     "limit": "No eventual rank or first distinct-level gap at higher ground rank, actual interacting mass gap, physical clock or fixed positive-window source survival established."
+  },
+  {
+    "id": "EXEC.E015",
+    "packages": [
+      "MAP.11",
+      "MAP.12",
+      "MAP.13"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Fixed cyclic-odd separator source has complete positive-energy soft mass and fixed-time Euclidean correlation tending to one at rank four",
+    "quantified_domain": "Unbounded rank-four reference subsequence; fixed Lipschitz sign-invariant separator multiplier, specified quadratic clock",
+    "artifacts": [
+      "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex",
+      "registers/mid/001j-equation-register.csv"
+    ],
+    "limit": "Not the fixed linear coordinate sources or actual interacting source dictionary; not proven at higher rank."
   }
 ]
