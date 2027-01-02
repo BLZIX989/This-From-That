@@ -1,0 +1,14 @@
+declaration,scope,status
+TFT.MID.GroundMultiplicity.quartet_rank,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.orbit_quantum,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.collapse_rank,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.rank_four_excluded,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.rank_eight_excluded,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.rank_twelve_excluded,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.rank_sixteen_unit,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.rounding_margin,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.residual_slack,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.overlap_lower,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.rank_coefficient,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.coherence_constant,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19
+TFT.MID.GroundMultiplicity.compact_cover_coefficient,scalar arithmetic or inequality; not full transport theorem,pending remote Lean 4.19

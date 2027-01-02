@@ -1,0 +1,23 @@
+{
+  "parent": "3209bd6856e4ee642b694be8ba74edd8645b242d",
+  "parent_remote_scoped_and_aggregate_success": [
+    53210746316,
+    53210746297,
+    53210750092,
+    53210750073
+  ],
+  "finite_local_replay": "passed; six tested standard top ranks",
+  "tested_cells": 28224,
+  "directed_symmetry_checks": 677376,
+  "registered_equations": 25,
+  "lean_declarations": 13,
+  "lean_status": "denominator side condition repaired; fresh remote scoped check pending",
+  "all_resolution_proofs": "analytical",
+  "compiled_pdf": false,
+  "initial_scoped_remote_runs": [
+    53213480741,
+    53213506330
+  ],
+  "initial_remote_exact_replay": "success, both triggers",
+  "initial_lean_failure": "compact_cover_coefficient: unfinished True or d = 0 side goal; other twelve declarations emitted allowed axiom reports"
+}

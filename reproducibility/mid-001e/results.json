@@ -1,0 +1,122 @@
+{
+  "axis": {
+    "coordinate_axes": {
+      "0": 14,
+      "1": 14,
+      "2": 14,
+      "3": 14
+    },
+    "signed_ring_matrices": 56,
+    "standard_axis_pair_upper": "3439/1000"
+  },
+  "gap_lower": "121/160000",
+  "interpolation_operator_error": "3/1280",
+  "lower_bloch": {
+    "affine_anchor_direction": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "edge_orbits": 48,
+    "periodic_terminal_cells": 24,
+    "phase": "all pi",
+    "standard_bloch_lower": "34421/10000"
+  },
+  "nonalternating_edges": {
+    "interpolation_error": "3/2560",
+    "signed_ring_matrices": 2600,
+    "standard_grid_pair_upper": "34397/10000",
+    "standard_nonalternating_limit_local_upper": "1101079/320000",
+    "strata": {
+      "(0, 1)": 650,
+      "(0, 3)": 650,
+      "(1, 2)": 650,
+      "(2, 3)": 650
+    }
+  },
+  "trivial_sign_limit_upper": "110123/32000",
+  "upper_grid": {
+    "grid_denominator": 64,
+    "grid_pair_upper": "3439/1000",
+    "parameter_strata": {
+      "(0, 1)": {
+        "grid_nodes": 65,
+        "signed_ring_matrices": 650,
+        "templates": 8
+      },
+      "(0, 1, 2)": {
+        "grid_nodes": 2145,
+        "signed_ring_matrices": 17160,
+        "templates": 5
+      },
+      "(0, 1, 2, 3)": {
+        "grid_nodes": 47905,
+        "signed_ring_matrices": 287430,
+        "templates": 3
+      },
+      "(0, 1, 3)": {
+        "grid_nodes": 2145,
+        "signed_ring_matrices": 17160,
+        "templates": 5
+      },
+      "(0, 2)": {
+        "grid_nodes": 65,
+        "signed_ring_matrices": 780,
+        "templates": 8
+      },
+      "(0, 2, 3)": {
+        "grid_nodes": 2145,
+        "signed_ring_matrices": 17160,
+        "templates": 5
+      },
+      "(0, 3)": {
+        "grid_nodes": 65,
+        "signed_ring_matrices": 650,
+        "templates": 8
+      },
+      "(0,)": {
+        "grid_nodes": 1,
+        "signed_ring_matrices": 14,
+        "templates": 13
+      },
+      "(1, 2)": {
+        "grid_nodes": 65,
+        "signed_ring_matrices": 650,
+        "templates": 8
+      },
+      "(1, 2, 3)": {
+        "grid_nodes": 2145,
+        "signed_ring_matrices": 17160,
+        "templates": 5
+      },
+      "(1, 3)": {
+        "grid_nodes": 65,
+        "signed_ring_matrices": 780,
+        "templates": 8
+      },
+      "(1,)": {
+        "grid_nodes": 1,
+        "signed_ring_matrices": 14,
+        "templates": 13
+      },
+      "(2, 3)": {
+        "grid_nodes": 65,
+        "signed_ring_matrices": 650,
+        "templates": 8
+      },
+      "(2,)": {
+        "grid_nodes": 1,
+        "signed_ring_matrices": 14,
+        "templates": 13
+      },
+      "(3,)": {
+        "grid_nodes": 1,
+        "signed_ring_matrices": 14,
+        "templates": 13
+      }
+    },
+    "signed_ring_matrices": 360286,
+    "templates": 123
+  }
+}
