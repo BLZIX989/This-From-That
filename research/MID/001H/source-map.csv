@@ -1,0 +1,19 @@
+source,use,track
+research/LSR-MILL/Canonical_Derivation.md,fixed-graph covariant coercivity vs continuum,LSR-MILL
+research/MILL/Execution_Plan.md,YM regulator to continuum gates,MILL
+research/MILL/sources/Source_Manifest.csv,supplied Millennium texts and PDF,user-provided archive
+docs/cosmo/README.md,fixed-regulator separate model and residue,COSMO
+computational/physical-continuum/README.md,physical matching and continuum validation,PCV
+research/REC/002N/README.md,interacting normalized infrared control,REC
+research/REC/002Q/README.md,interacting source weight,REC
+research/REC/002R/README.md,sufficient-coupling window,REC
+research/REC/002T/README.md,causal scale prerequisites,REC
+reproducibility/slr-615/README.md,finite interacting spectral reconstruction,SLR
+manuscripts/spectral-universality/tft-slr-2026-12-31/TFT_SLR_Consolidated.tex,SLR consolidated proof manuscript and recovered findings,SLR
+manuscripts/spectral-universality/TFT_Universal_Causal_Geometry.tex,common clock and physical-cone requirements,LSR
+research/MID/001D/README.md,geometry and source moments,MID
+research/MID/001E/README.md,limiting standard-sector selection and ground identity,MID
+research/MID/001F/README.md,Clifford reduction and finite top simplicity,MID
+research/MID/001G/README.md,low-cluster multiplicity,MID
+reproducibility/mid-001f/replay.py,exact reduced interval matrix construction,MID
+docs/proof-obligations/work-packages.csv,"MAP.11–13, 25–26, 43",MAP

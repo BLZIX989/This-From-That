@@ -1,0 +1,20 @@
+{
+  "aggregate_first_moment_coefficient": "9/8",
+  "aggregate_mass": "3/4",
+  "clifford_pairs": 16,
+  "countermodel": "epsilon*(I-P), same source weight at energy epsilon; not CAL.524",
+  "degree_weighted_chord_squared_coefficient": "9/4",
+  "gap_upper_coefficient": "3/2",
+  "geometry_vertex_rows": 24,
+  "individual_positive_energy_mass": [
+    "3/16",
+    "3/16",
+    "3/16",
+    "3/16"
+  ],
+  "max_affine_vertex_pair_squared": 4,
+  "max_affine_vertex_row_squared": 8,
+  "sharpness_ground_rank": 4,
+  "sharpness_povm_outcomes": 8,
+  "unit_coordinate_first_moment_coefficient": "9/32"
+}

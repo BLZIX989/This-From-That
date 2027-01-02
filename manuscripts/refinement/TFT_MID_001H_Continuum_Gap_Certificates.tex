@@ -1,0 +1,181 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\id}[1]{\tag{MID.001H.#1}}
+\title{This From That: Unity Without Degeneracy\\
+TFT--MID--001H: Exact Clifford source coercivity and certified continuum gap tests}
+\author{TFT Research Program}
+\date{1 January 2027}
+\begin{document}
+\sloppy
+\maketitle
+\begin{abstract}
+For the unchanged CAL.524 radial-affine regular 16-cell one-fermion standard reference, rank four of the ground projector implies an explicit and sharp aggregate coordinate-source weight at least $3/4$ and weight at least $3/16$ for every fixed real unit coordinate source. The geometry yields an all-mesh weighted chord bound, hence first moment at most $9A_m/(32m^2)$ per unit source and positive gap at most $3A_m/(2m^2)$ under rank four. This replaces the existential coherence constant in MID-F at minimal rank. Certified reduced-matrix Rayleigh and signed-inertia intervals resolve the first two eigenvalues on the tested finite meshes. A one-time dense-source Euclidean matrix criterion gives an exact conditional transfer to a continuum mass gap, but the original interacting FM.18 source dictionary, continuum state, eventual rank, and uniform lower gap remain open. No Yang--Mills existence or mass-gap solution is claimed.
+\end{abstract}
+
+\section{Reconciliation of the gap questions}
+The source checkpoint is \texttt{ae051932d8ad0b2743a947b3c793b5db646fa3eb}. We use the canonical FM.14--19 dynamics without alteration, the original CAL.524 law and conditional REC-E/MID-C radial-affine reference family. The following are distinct mathematical statements.
+\begin{enumerate}
+\item LSR--MILL.002 gives fixed-graph coercivity for the covariant connection Laplacian away from its kernel. REC-D/E examine geometric switches and mesh normalization. An absolute connection floor for $4I-B_m$ is not the gap after subtracting the actual ground energy.
+\item COSMO-022 proves a volume-uniform $93/32$ dimensionless fixed-regulator gap under an existential small coupling threshold in its distinct SU(2) rotor model. COSMO-023 proves nonzero local residue in a specified small-coupling window. Neither provides RG scale setting, original FM.18 operator equivalence, or a four-dimensional continuum interacting theory.
+\item SLR/SPG recover visible spectral edges, conditional survival and moment inequalities; REC-R proves an interacting local current strict-window theorem in a sufficient coupling wedge. Neither a single-probe window nor a relative isotype gap is a lower bound on every physical excitation. REC-N/Q/R/T and MAP.14--21 remain independent actual interacting obligations.
+\item MID-E establishes limiting reference standard/trivial separation; MID-F proves exact Clifford reduction and finite reduced top simplicity through six resolutions; MID-G proves low-cluster multiplicity. Here we address the selected-sector internal gap and coordinate positive-energy weight. These are MAP.11--12, not MAP.26/43 closure.
+\end{enumerate}
+The supplied Millennium plan (YM.006--016), the SLR consolidated/recovered manuscripts, original-law REC sequence, reverse GR/SM reference and universal causal geometry all retain distinct inputs. The fixed-regulator gap, ground-shifted one-fermion reference gap, full interacting physical Hamiltonian gap, and mass gap of a nontrivial continuum pure gauge theory are not interchangeable.
+
+\section{Exact minimal-rank Clifford source theorem}
+Work in one standard copy on $\mathcal H_m=\bigoplus_x\mathbb C^4$ with unitary edge blocks and self-adjoint adjacency $B_m$. Write
+\begin{equation}
+ K_m=A_m(\beta_m I-B_m),\quad \beta_m=\lambda_{\max}(B_m),
+ \quad P=\mathbf 1_{\{0\}}(K_m),\quad A_m>0.\id{01}
+\end{equation}
+The finite reference block is not the half-filled electronic Hamiltonian. Let $r=\rank P$, $X_i$ be real multiplication by coordinate $p_{x,i}$ of unit centers $p_x\in S^3$, and define
+\begin{equation}
+ \nu_v(W)=r^{-1}\tr(PX_v\mathbf 1_W(K_m)X_vP),\quad
+ X_v=\sum_{i=0}^3 v_iX_i,\quad |v|=1,\ W\subset (0,\infty).\id{02}
+\end{equation}
+MID-F supplies exact commuting unitary lifts of single-coordinate reflections $S_i$, satisfying $S_i^*=-S_i$ and $S_iS_j+S_jS_i=-2\delta_{ij}I$. The lifts commute with $P$, and $S_j X_i S_j^{-1}=(-1)^{\delta_{ij}}X_i$. A commuting cyclic lift permutes the coordinates. Assume only $r=4$ at the given resolution.
+
+\begin{lemma}
+On $\mathcal G=\operatorname{ran}P$, the generators span the full complex matrix algebra. For each $i$, the product $\Gamma_i$ of the three $S_j$ with $j\ne i$, in increasing order, is a Hermitian involution. They mutually anticommute and transform under $S_j$ with the same sign as $X_i$. The compressed coordinate satisfies
+\begin{equation}
+ Y_i=PX_iP|_{\mathcal G}=a_i\Gamma_i,\qquad a_i\in\mathbb R,\qquad |a_i|=t\ge0.\id{03}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Every nonidentity ordered Clifford monomial has trace zero: conjugation by a generator in its support for even degree, or outside its support for odd degree, reverses its sign. Distinct monomials have trace-orthogonal products, so the 16 monomials are linearly independent in $M_4(\mathbb C)$ and span it. Reversing three skew-adjoint factors gives $\Gamma_i^*=\Gamma_i$ and squaring gives $\Gamma_i^2=I$. Equivalently each $\Gamma_i$ is a signed $S_i$ times the four-generator volume element, which anticommutes with each $S_i$; the resulting $\Gamma_i$ anticommute pairwise. Conjugation by $S_j$ preserves $\Gamma_i$ if $j\ne i$ and negates it if $j=i$. Thus $Y_i\Gamma_i$ commutes with every $S_j$ and is scalar. Hermiticity makes that scalar real. The cyclic lift conjugates the $Y_i$ to each other, so their normalized squared traces coincide. This proves (03), including the case $t=0$.
+\end{proof}
+
+\begin{theorem}
+For rank four, each $|a_i|\le1/4$. Consequently
+\begin{equation}
+ \boxed{\nu_v((0,\infty))\ge3/16,\qquad
+ \sum_{i=0}^3\nu_{e_i}((0,\infty))\ge3/4.}\id{04}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Compress the site projectors: $E_x=P\mathbf 1_xP|_{\mathcal G}\succeq0$, $\sum_x E_x=I_4$, and $\sum_xp_{x,i}E_x=Y_i$. Choose signs $s_i$ so $s_i a_i=|a_i|$ (arbitrary if zero). For each $x$, $Z_x=\sum_i s_i p_{x,i}\Gamma_i$ is Hermitian and $Z_x^2=I$, so $Z_x\preceq I$. Since $E_x\succeq0$, $\tr(E_x Z_x)\le\tr E_x$. Summing gives the exact inequality
+\begin{equation}
+ 16t=\sum_i\tr(s_i\Gamma_iY_i)
+    =\sum_x\tr(E_x Z_x)\le\sum_x\tr E_x=4.\id{05}
+\end{equation}
+This uses no ground-state localization or estimated covering constants. MID-F's sign and cyclic spatial covariance of the spectral Gram gives $\tr(PX_v^2P)/4=1/4$ for real unit $v$. Alternatively the diagonal entries equal $1/4$ because $\sum_i X_i^2=I$ and sign symmetry cancels the off-diagonal entries. The ground contribution is $\tr((\sum_i v_i a_i\Gamma_i)^2)/4=t^2$. Therefore
+\begin{equation}
+ \nu_v((0,\infty))=\frac14-t^2\ \in\ [3/16,1/4].\id{06}
+\end{equation}
+Summing over the four coordinate axes proves (04).
+\end{proof}
+
+\paragraph{Sharpness within this algebraic class.}
+Use the Hermitian Pauli Clifford generators $\sigma_x\otimes I,\sigma_y\otimes I,\sigma_z\otimes\sigma_x,\sigma_z\otimes\sigma_y$. At points $p=\pm e_i$ let $E_{\pm i}=(I\pm\Gamma_i)/8$ and embed $\mathbb C^4$ by blocks $V_{\pm i}=(I\pm\Gamma_i)/4$. Then $V^*V=I_4$, $V^*X_iV=\Gamma_i/4$, $P=VV^*$ and $\nu_{e_i}((0,\infty))=3/16$ for a positive Hamiltonian with this kernel. The exact integer/rational matrix example is replayed independently. If $K_\epsilon=\epsilon(I-P)$ with $\epsilon\downarrow0$, all this positive-energy weight tends to zero energy. Thus even sharp source mass and an ultraviolet bound do not imply a positive gap or a fixed window. This is a countermodel to the inference, not an instance of the CAL Hamiltonian.
+
+\section{Explicit physical normalization of the first moment}
+In the REC-E/MID-D ordered Freudenthal refinement the planar intermediate vertices are integral barycentric vectors $w_j$ of $\ell^1$ norm $m$ in a common signed orthant. A terminal center before radial projection is
+\begin{equation}
+ u_i=(5\textstyle\sum_{j=0}^3w_j-4w_i)/(16m),\quad
+ \|u_i\|_1=1,\quad p_i=u_i/\|u_i\|.\id{07}
+\end{equation}
+The norm is at least $1/2$ by Cauchy--Schwarz. For any two such vectors across any seam,
+$\|u-v\|^2=(\|u\|-\|v\|)^2+\|u\|\|v\|\|p-q\|^2$; hence $\|p-q\|\le2\|u-v\|$ with no same-orthant requirement.
+
+The affine step vectors in unsigned coordinates are
+$D_1=(1,-1,0,0),D_2=(0,1,-1,0),D_3=(0,0,1,-1)$. The ordered unit-simplex vertices are cumulative sums in any permutation. Signed orthants preserve squared distances. A consecutive sequence of steps gives squared displacement $2$, while the two nonadjacent steps $D_1+D_3$ give $4$. Among the two length-two displacements in any simplex, at most one is nonadjacent. Thus the sum of squared displacements from each vertex to the other three is at most $8$; maximum pair distance is $2$. This can also be checked exactly on the 24 vertex rows of the six permutations. Internal terminal adjacency gives $u_i-u_j=(w_j-w_i)/(4m)$, so the sum of the three internal chord squares is at most $8/(4m^2)=2/m^2$. For the unique exterior link across the shared face, the three common vertices cancel and $u_i-u'_j=(w_i-w'_j)/(16m)$; the opposite vertices are at most distance $4$ via a shared vertex. The exterior chord square is at most $1/(4m^2)$. Together
+\begin{equation}
+ \boxed{\sum_{y\sim x}|p_x-p_y|^2\le\frac{9}{4m^2}.}\id{08}
+\end{equation}
+This is an all-mesh geometric bound, not extrapolation.
+
+For each normalized ground vector $\psi$ the edge-wise ground equation gives
+\begin{equation}
+ \sum_i\langle X_i\psi,K_m X_i\psi\rangle
+  = A_m\sum_{\{x,y\}}|p_x-p_y|^2
+                   \operatorname{Re}\langle\psi_y,W_{yx}\psi_x\rangle.\id{09}
+\end{equation}
+To verify the identity, expand each $\langle X_i\psi, K_m X_i\psi\rangle$ and use
+$\beta_m\psi_x=\sum_{y\sim x}W_{xy}\psi_y$ on the diagonal term. Every edge overlap is at most $(\|\psi_x\|^2+\|\psi_y\|^2)/2$ regardless of its sign. Averaging over a ground basis, substituting (08) and using spectral Gram covariance yields
+\begin{equation}
+ M_{1,\mathrm{agg}}\le\frac{9 A_m}{8m^2},\qquad
+ \boxed{M_{1,v}\le\frac{9 A_m}{32m^2}.}\id{10}
+\end{equation}
+The moment bound holds for all ranks, while (06) assumes rank four. Let $\delta_m$ denote the smallest strictly positive eigenvalue of $K_m$. By the spectral theorem $\delta_m\nu_v((0,\infty))\le M_{1,v}$. With (06) and (10),
+\begin{equation}
+ \boxed{\delta_m\le\frac{3 A_m}{2m^2}.}\id{11}
+\end{equation}
+Thus a rank-four subsequence at subquadratic clock-scaled hopping has gap tending to zero. At $A_m/m^2\to D>0$ this gives an upper bound $3D/2$, not the lower bound needed for a mass gap.
+
+For $a_m=A_m/m^2>0$, Markov's inequality $\nu_v((3a_m,\infty))\le (9a_m/32)/(3a_m)=3/32$ and (06) give
+\begin{equation}
+ \boxed{\nu_v((0,3a_m])\ge3/32.}\id{12}
+\end{equation}
+The endpoint zero is excluded at each finite mesh, but weight may accumulate there in the limit. On rank-four subsequences with bounded $a_m$, ultraviolet tightness and nonzero total weight now follow with explicit constants. The normalized Euclidean connected correlator $C_v(t)=\int e^{-tE}\,d\nu_v(E)$ satisfies, by Jensen for the probability measure $d\nu_v/M_0$ at $t\ge0$,
+\begin{equation}
+ C_v(t)\ge M_0 e^{-tM_1/M_0}\ge(3/16)e^{-3a_mt/2}.\id{13}
+\end{equation}
+If a positive lower gap $g$ were independently proved, one would also have
+$C_v(t)\le (1/4)e^{-gt}$ and the interval in (12) could be replaced by $[g,3a_m]$. This does not prove such a lower bound.
+
+\section{Certified finite reduced spectral gaps}
+MID-F gives $B_m\simeq I_4\otimes B_m^{\rm red}$. Write the top two reduced eigenvalues $\beta_1\ge\beta_2$. Where $\beta_1>\beta_2$ the ground rank is four and $\delta_m=A_m(\beta_1-\beta_2)$ in this copy. We compute bounds using the archived exact interval entry construction, which returns an integer complex sparse matrix $B$ with scale $S=10^7$ and
+\begin{equation}
+ \|B/S-B_m^{\rm red}\|\le \varepsilon=32/S.\id{14}
+\end{equation}
+This explicit entry conversion and norm bound are inherited from MID-F; our verifier independently reconstructs them for each mesh. Floating eigenvectors and LU factors only propose certificates.
+
+\paragraph{Lower endpoints.} For $j=1,2$, round the proposed eigenvector columns to integer complex $V$; verify $V^*V\succ0$ and
+\begin{equation}
+ V^*(B/S)V - (\ell+\varepsilon)V^*V\succ0.\id{15}
+\end{equation}
+The Gram quantities are computed exactly with integer inner products, using a separately checked $2^{53}$ bound for the sparse integer matrix-vector product. Positivity is checked by positive diagonal and the exact $2\times2$ Hermitian determinant (or positive scalar if $j=1$). By the operator-norm error and min--max, $\beta_j>\ell$.
+
+\paragraph{Upper endpoints.} At a rational cut $s$, use sparse symmetric permutation $\Pi$, integer-rounded triangular factor $C$ at scale $T=10^6$, and signature $J$ (entries $\pm1$). Verify a nonzero triangular diagonal, and verify by integer row products
+\begin{equation}
+ \left\|sI-\Pi(B/S)\Pi^* - CJC^*/T^2\right\|
+    \le \max_i\sum_j|R_{ij}|\le b-\varepsilon.\id{16}
+\end{equation}
+In implementation the absolute real and imaginary parts bound complex modulus. An exact row norm product bound checks each real and imaginary partial sum is representable in binary64; integer residual row sums are accumulated with arbitrary precision. A signed factor with $k$ negative columns is nonnegative on the kernel of those columns' adjoint, of codimension at most $k$. Adding the residual and entry error implies at most $k$ eigenvalues of the actual reduced operator exceed $s+b$. If $k<j$ then $\beta_j\le s+b$. (Invertibility also certifies a negative subspace of dimension $k$; it is not necessary for this upper direction.) No trust in solver ordering or floating eigenvalues is required beyond the verified comparisons.
+\begin{equation}
+ \ell_1-u_2\le\beta_1-\beta_2\le u_1-\ell_2,\qquad
+ m^2(\ell_1-u_2)\le m^2(\beta_1-\beta_2)\le m^2(u_1-\ell_2).\id{17}
+\end{equation}
+The result is a finite certificate at each tested resolution. The choice $A_m=m^2$ is a reference normalization, not a derived clock or physical unit. See the exact rational endpoints in the bundled JSON.
+\input{TFT_MID_001H_gap_table.tex}
+
+\section{A precise continuum gap closure test}
+Let an independently reconstructed positive self-adjoint continuum Hamiltonian $K$ have vacuum projector $P_0$. Let $\mathcal D$ be a linear set of connected physical source vectors dense in $(I-P_0)\mathcal H$. Fix one physical Euclidean time $t_*>0$. The following condition is necessary and sufficient for a gap at least $g>0$:
+\begin{equation}
+ \forall v\in\mathcal D:\quad
+ \langle v,e^{-t_*K}v\rangle\le e^{-t_*g}\|v\|^2.\id{18}
+\end{equation}
+This is not an assumption of a gap disguised as finite-source positivity: it is a specific all-source matrix inequality that a certified microscopic argument may aim to prove, provided the limiting dense-source dictionary is constructed.
+
+\begin{proof}
+If the gap holds, integrate the scalar inequality over the spectral measure of each connected vector. Conversely, by density and boundedness of $e^{-t_* K}$ the bound extends to the full vacuum complement. If a spectral projection onto an interval $[0,g-\eta]$ in that complement were nonzero, a nonzero vector in its range would give normalized quadratic form at least $e^{-t_*(g-\eta)}>e^{-t_*g}$, contradiction. The intervals for $\eta>0$ exhaust $[0,g)$. This proves the assertion. All claims are on the complement of the full vacuum projector; an extra unresolved zero sector must also be treated.
+\end{proof}
+For any finite source set with Gram matrices $G_h(0),G_h(t_*)$ the operational uniform target is the Loewner inequality
+\begin{equation}
+ G_h(t_*)\preceq e^{-t_*g}G_h(0)+o(1)I,\id{19}
+\end{equation}
+for every fixed finite family in a limiting dense set, with convergence of both matrices under the same physical clock and source dictionary. Passing to the limit, then using (18) on all finite linear combinations, proves the continuum gap. It does not prove existence of the continuum or density, and must not be tested on just the four coordinate probes. A hidden orthogonal slow state leaves any given incomplete probe Gram unchanged. The source-specific estimates (04), (10), (12), (13) yield a nontrivial finite-energy target, but not (19). The alternative direct uniform lower bound on the complete ground complement plus controlled form convergence remains valid.
+
+\section{Precise remaining obligations}
+\begin{itemize}
+\item Reference: demonstrate eventual reduced upper-edge simplicity (or a separate unconditional coherence theorem), $\liminf_{m\to\infty}m^2(\beta_1-\beta_2)>0$ or demonstrate its failure, and characterize the limiting state/response. The finite intervals do not establish this infimum. Use an all-mesh spectral comparison with controlled complement and physically normalized errors, or a proven dense-source Gram bound (19).
+\item Original interacting dynamics: apply REC-N/Q/R/T and SLR explicitly to FM.18, including uniform dressing, arbitrary positive coupling outside the proven wedge, signed cross sources and common clock. No equivalence to the neutral reference block has been assumed.
+\item Continuum gauge problem: construct the positive, nontrivial continuum state under prescribed regulators, gauge group universality, locality, covariance, renormalization and infinite-volume control; prove a dense physical source dictionary and positive mass gap in physical units. In particular, YM.006--016 and GRSM.B01--05 are not closed.
+\end{itemize}
+The Lean companion proves the complete finite weighted-scalar source-floor theorem from explicit normalized trace and coordinate inequalities, and the associated moment, gap, window, and Euclidean scalar inequalities. The complex Clifford/POVM and continuum spectral-theorem steps above are analytical proofs with exact finite matrix replay as appropriate; they are not represented as fully kernel-checked operator theory. No GCI milestone, fundamental constant or physical mass is newly determined.
+
+\section*{Source and reproducibility map}
+\small
+\begin{itemize}
+\item \texttt{research/LSR-MILL/Canonical\_Derivation.md}; \texttt{research/MILL/Execution\_Plan.md}; supplied Millennium YM source and conditional closure target.
+\item \texttt{docs/cosmo/README.md} (COSMO-022/023), \texttt{computational/physical-continuum/README.md}.
+\item \texttt{research/REC/002N}, \texttt{002Q}, \texttt{002R}, \texttt{002T}; \texttt{reproducibility/slr-615/README.md}; consolidated SLR and universal causal geometry manuscripts.
+\item MID-D through G exact geometry, projector identity, limiting selection, Clifford decomposition and rank-conditioned source mass; \texttt{reproducibility/mid-001f/replay.py}.
+\item \texttt{formal/lean-4.19/mid-001h/GapCoherence.lean}; \texttt{reproducibility/mid-001h/gap\_replay.py}; \texttt{coherence\_replay.py}; exact JSON results and equation/dependency registers.
+\end{itemize}
+\end{document}

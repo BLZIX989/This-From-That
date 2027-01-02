@@ -1,0 +1,20 @@
+result,depends_on,scope
+MID.001H.01,CAL.524; MID-E/F,finite single standard copy; inherited definition
+MID.001H.02,MID.001F.20–22; MID.001H.01,unit real v; W positive; definition
+MID.001H.03,MID-F Clifford and cyclic symmetry; MID.001H.01,rank P=4; analytic Clifford matrix lemma
+MID.001H.04,MID.001H.03; MID.001H.05–06,rank P=4; analytic; exact sharpness replay; scoped Lean scalar
+MID.001H.05,MID.001H.03,rank P=4; site POVM; analytic; scoped Lean trace inequality
+MID.001H.06,MID.001H.02–05,rank P=4; analytic; exact sharpness replay; scoped Lean scalar
+MID.001H.07,REC-E; MID-D,radial-affine reference geometry; inherited center formula
+MID.001H.08,MID.001H.07,all reference meshes; analytic; exact 24-row affine replay; scoped Lean coefficient
+MID.001H.09,MID.001E.22; MID.001H.01,normalized ground vector; analytic identity
+MID.001H.10,MID.001H.08–09; MID-F source Gram,all ground ranks; unit v; analytic; scoped Lean coefficient
+MID.001H.11,MID.001H.04; MID.001H.10,rank P=4; analytic; scoped Lean scalar
+MID.001H.12,MID.001H.04; MID.001H.10,rank P=4; analytic Markov; scoped Lean scalar
+MID.001H.13,MID.001H.04; MID.001H.10,rank P=4; t>=0; analytic Jensen
+MID.001H.14,MID-F exact entry enclosure,S=10^7; finite reference meshes; inherited and replayed
+MID.001H.15,MID.001H.14,exact integer Rayleigh certificate; exact replay m=1..6
+MID.001H.16,MID.001H.14,T=10^6; signed integer factor; exact replay m=1..6
+MID.001H.17,MID.001H.15–16,tested m=1..6 only; exact replay; scoped Lean interval
+MID.001H.18,spectral theorem,positive self-adjoint continuum K; full vacuum complement; dense sources; fixed t*>0; analytic conditional iff
+MID.001H.19,MID.001H.18; MAP.25–26,"convergence for every fixed family of dense limiting sources; common clock; conditional sufficient criterion, unverified hypothesis"

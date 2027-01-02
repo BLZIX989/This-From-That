@@ -1,0 +1,15 @@
+{
+  "checkpoint": "MID-001H",
+  "base": "ae051932d8ad0b2743a947b3c793b5db646fa3eb",
+  "exact_finite_replay": "passed locally for m=1..6; fixed rational targets retained",
+  "sharpness_replay": "passed locally",
+  "lean": "14 scoped declarations; remote check pending, no local Lean executable",
+  "analytic_scope": "rank-conditioned reference source floor and gap upper; all-rank reference moment; conditional continuum criterion",
+  "open": [
+    "eventual rank",
+    "uniform normalized lower gap",
+    "actual interacting source dictionary",
+    "nontrivial reconstructed continuum state",
+    "full physical mass gap"
+  ]
+}
