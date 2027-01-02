@@ -147,4 +147,5 @@ formal/lean-4.19/cont-003/CovariantGluing.lean,6f3d0e998800bf49d0ab6e84ce1526430
 formal/lean-4.19/cont-004/InterfaceKernels.lean,bed2e789a018c3183c0dc10b0cccc827766531a05cddba55e27716138a38fa25,archived-check,research/CONT/004/lean-axioms.log
 formal/lean-4.19/cont-005/FaceKernels.lean,13c03b44f0be40d740a2e65600985709f09528dead9e8f1eb6fe9d6dd5dadab3,archived-check,research/CONT/005/lean-axioms.log
 formal/lean-4.19/cont-006/CollectiveKernels.lean,c778e3248088d54181bda0e4f222ed5358825f53683e561d16a6639e8ad1911c,archived-check,research/CONT/006/lean-axioms.log
-formal/lean-4.19/cont-007/MatchingKernels.lean,e24c3a0d90d42b84accf745516eff2edacf50caa34e00fbe49bead1368ee6847,pending-check,
+formal/lean-4.19/cont-007/MatchingKernels.lean,e24c3a0d90d42b84accf745516eff2edacf50caa34e00fbe49bead1368ee6847,archived-check,research/CONT/007/lean-axioms.log
+formal/lean-4.19/cont-008/SpectralMetricKernels.lean,713ba57062648333a41a7746e854d75a2cc1b6842ab31d75769e443c8ced149e,pending-check,

@@ -1,5 +1,7 @@
 # This From That
 
+**TFT–CONT–008 (2 Jan 2027):** [Separate induced self-energy and metric normalization](research/CONT/008/README.md); uniform Chebyshev truncation, 40 E²/A derived eigenvalue bound, exact metric-adapted core criterion and finite decompositions. [Experimental research feedback protocol](research/methodology/README.md), with attribution to Seth Robins.
+
 **TFT–CONT–007 (2 Jan 2027):** [Coarse transport, metric defect and dressed sources](research/CONT/007/README.md); exact exterior affine/flag compatibility, first-order direct spin transport, finite normalized original-ground core defect, and conditional derived-band projector/source/current transfer. Asymptotic original coarse matching remains open.
 
 **TFT–CONT–006 (2 Jan 2027):** [Global complementary elimination and collective dynamics](research/CONT/006/README.md); uniform full strong-port complement edge <67/20, exact global Schur reconstruction and metric-normalized whole-band isometric transfer to a derived effective generator. Original coarse matching remains open.

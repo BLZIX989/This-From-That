@@ -1,0 +1,20 @@
+{
+  "checkpoint": "TFT-CONT-007",
+  "verified_commit": "9a9137d4980e4a604ec7a1cbae04f097f7d84805",
+  "github_actions_run": 53345448608,
+  "jobs": [
+    {
+      "id": 165207533553,
+      "name": "lean",
+      "conclusion": "success"
+    },
+    {
+      "id": 165207533264,
+      "name": "exact",
+      "conclusion": "success"
+    }
+  ],
+  "lean_declarations": 16,
+  "axiom_report": "research/CONT/007/lean-axioms.log",
+  "scope_limit": "Scoped scalar/count proofs and exact replay; full analytical operator proof not kernel formalized."
+}

@@ -1,0 +1,29 @@
+identifier,formula,dependencies,hypotheses,evidence
+CONT.008.01,Sigma=F*R F; G=I+F*R²F,CONT.006.11; CONT.006.14,"uniform z in [17/5,4]",scoped analytical or exact replay
+CONT.008.02,I/8<=R<=20 I,CONT.008.01; CONT.006.10,"z in [17/5,4]; D>=-4I",scoped analytical or exact replay
+CONT.008.03,3I/8<=Sigma<=60 I,CONT.008.02; CONT.006.03,uniform all mesh reference,scoped analytical or exact replay
+CONT.008.04,67/64 I<=G<=1201I,CONT.008.02; CONT.006.03,uniform all mesh reference,scoped analytical or exact replay
+CONT.008.05,Sigma/(z+4)<=G-I<=Sigma/(z-67/20),CONT.008.01; CONT.008.02,spectral order,scoped analytical or exact replay
+CONT.008.06,S_prime=G; Sigma_prime=-(G-I),CONT.008.01,energy dependent Schur pencil,scoped analytical or exact replay
+CONT.008.07,||Sigma(z)-Sigma(z_prime)||<=1200|z-z_prime|; ||G(z)-G(z_prime)||<=48000|z-z_prime|,CONT.008.02; CONT.008.06,both spectral parameters in allowed window,scoped analytical or exact replay
+CONT.008.08,p_(n-1)(x)=(1-r_n(x))/x; r_n=T_n((a+b-2x)/(b-a))/T_n((a+b)/(b-a)),CONT.008.02,"Chebyshev residual polynomial a=z-67/20,b=z+4",scoped analytical or exact replay
+CONT.008.09,q=(sqrt(b/a)-1)/(sqrt(b/a)+1)<6/7; u=(6/7)^n,CONT.008.08,b/a<=148,scoped analytical or exact replay
+CONT.008.10,||R-p||<=40u; ||Sigma-Sigma_tilde||<=120u,CONT.008.08; CONT.008.09,n>=1,scoped analytical or exact replay
+CONT.008.11,||G-G_tilde||<=4800(u+u²),CONT.008.10,G_tilde=I+F*p²F,scoped analytical or exact replay
+CONT.008.12,(1-2u)^2(G-I)<=G_tilde-I<=(1+2u)^2(G-I),CONT.008.08; CONT.008.09,2u<=1,scoped analytical or exact replay
+CONT.008.13,n=ceil((k+1) log(m)/log(7/6)); A=O(m^k),CONT.008.10; CONT.008.11,n logarithmic for polynomial clock k>=0,scoped analytical or exact replay
+CONT.008.14,||G^(-1/2)-G_tilde^(-1/2)||<=||G-G_tilde||/2,CONT.008.04; CONT.008.11,both metrics >=I; Sylvester,scoped analytical or exact replay
+CONT.008.15,||Kc-Kc_tilde||<=A(120u+65*4800(u+u²)),CONT.008.10; CONT.008.11; CONT.008.14,z=beta_f; ||S||<=65,scoped analytical or exact replay
+CONT.008.16,R_(beta-t)=R_beta+tR_beta²+t² R_beta² R_(beta-t),CONT.008.02,t=E/A<1/20,scoped analytical or exact replay
+CONT.008.17,S_(beta-t)=S_beta-tG_beta-t² F*R_beta² R_(beta-t)F,CONT.008.16; CONT.008.06,exact Schur expansion,scoped analytical or exact replay
+CONT.008.18,0<=Remainder_E<=d(E)I; d(E)=E²/[A(1/20-E/A)],CONT.008.17; CONT.008.04,metric normalized; t<1/20,scoped analytical or exact replay
+CONT.008.19,N_Kc(E)<=N_Kf(E)<=N_Kc(E+d(E)),CONT.008.18,block congruence nonpositive inertia; multiplicities,scoped analytical or exact replay
+CONT.008.20,E_j<=lambda_j(Kc)<=E_j+40 E_j²/A,CONT.008.19; CONT.007.19,"A>=40M>0; fine E_j<=M; derived, not original",scoped analytical or exact replay
+CONT.008.21,Delta=(beta_f-beta_o)I+(E_o-P)+T_o-Sigma,CONT.007.03; CONT.007.07; CONT.008.01,canonical common frame,scoped analytical or exact replay
+CONT.008.22,U=G^(1/2) P_o G_o^(-1/2); U*U=I,CONT.008.04,G_o compression on original core,scoped analytical or exact replay
+CONT.008.23,D=A Delta P_o+(A/A_o)P_o H_o-G P_o G_o^(-1/2)H_o G_o^(1/2),CONT.008.21; CONT.008.22,original band H_o on range P_o,scoped analytical or exact replay
+CONT.008.24,Kc U-U H_o=G^(-1/2) D G_o^(-1/2),CONT.008.23,exact metric-adapted residual,scoped analytical or exact replay
+CONT.008.25,||D||/1201<=||Kc U-UH_o||<=(64/67)||D||,CONT.008.24; CONT.008.04,uniform norm equivalence,scoped analytical or exact replay
+CONT.008.26,||Kc U||->0 iff A||Delta P_o||->0,CONT.008.25,original ground space; only chosen metric-adapted U,scoped analytical or exact replay
+CONT.008.27,dy<=20(r+2dx+e||x_hat||+(e+delta_beta)||y_hat||),CONT.007.10; CONT.008.02,rounded rational residual; inherited distinct ground gap,scoped analytical or exact replay
+CONT.008.28,q=x*S_beta x/(x*G x)>0.58 at m=1; >0.50 at m=2,CONT.008.27; CONT.008.21,finite actual original-ground probes under normalized metric-adapted U,scoped analytical or exact replay

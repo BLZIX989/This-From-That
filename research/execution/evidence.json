@@ -750,5 +750,67 @@
       "registers/cont/007-equation-register.csv"
     ],
     "limit": "Not original coarse spectral convergence, physical clock or measured coupling."
+  },
+  {
+    "id": "EXEC.E047",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "CONT-007 sixteen scoped declarations and exact replay independently verified",
+    "quantified_domain": "push 53345448608",
+    "artifacts": [
+      "research/CONT/007/lean-axioms.log",
+      "research/CONT/007/verification-result.json"
+    ],
+    "limit": "Not complete operator proof in Lean."
+  },
+  {
+    "id": "EXEC.E048",
+    "packages": [
+      "MAP.05",
+      "MAP.06",
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Separate self-energy and metric floors, Chebyshev path truncation and sharper 40 E\u00b2/A derived-band eigenvalue enclosure",
+    "quantified_domain": "strong-port complementary window; positive clocks A>=40M for band",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_008_Self_Energy_and_Metric.tex",
+      "registers/cont/008-equation-register.csv"
+    ],
+    "limit": "Not convergence of tangent coefficients, operator projector error or original coarse matching."
+  },
+  {
+    "id": "EXEC.E049",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "analytical",
+    "statement": "Exact metric-adapted original core residual and ground-core equivalence",
+    "quantified_domain": "canonical coarse-to-strong identification; selected original spectral core",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_008_Self_Energy_and_Metric.tex",
+      "registers/cont/008-equation-register.csv"
+    ],
+    "limit": "No proof residual vanishes."
+  },
+  {
+    "id": "EXEC.E050",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "finite-exact",
+    "statement": "Actual mesh 1\u21922 and 2\u21924 separate original ground-core response; generalized Rayleigh >0.58 and >0.50",
+    "quantified_domain": "finite standard spin/flag reference; exact rational residual",
+    "artifacts": [
+      "reproducibility/cont-008/replay.py",
+      "research/CONT/008/results.json"
+    ],
+    "limit": "No uniform lower bound or general lift obstruction."
   }
 ]

@@ -1,5 +1,7 @@
 # Research and reproducibility index
 
+- [CONT–008: Separate induced self-energy and metric normalization](../research/CONT/008/README.md) — exact Schur expansion, Chebyshev error, metric-adapted core criterion and finite tests.
+
 - [CONT–007: Coarse transport, metric defect and dressed sources](../research/CONT/007/README.md) — all-mesh direct transport estimates, exact finite metric defect and derived-band source/current transfer.
 
 - [CONT–006: Global complementary elimination and collective dynamics](../research/CONT/006/README.md) — analytical uniform global strong-port Schur bound, whole-band isometric transfer, complete finite mesh certificates.
