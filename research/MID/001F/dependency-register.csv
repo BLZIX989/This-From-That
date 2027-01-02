@@ -1,0 +1,8 @@
+result,depends_on,scope
+MID.001F.01–04,REC.002E; MID.001D.04–06; MID.001D.26–27,all-resolution coordinate arrangement and standard commuting lifts
+MID.001F.05–12,MID.001D.05; MID.001D.26; MID.001C quaternionic symmetry; MID.001F.03,exact Clifford symmetry and reduced operator
+MID.001F.13–16,MID.001D.14–16; MID.001F.09–11,finite quotient interval rounding and signed-factor inertia certificate
+MID.001F.17–19,MID.001D.17–20; MID.001E.23–28; MID.001F.04,atomic orbit rank divisibility and rank-16 localization necessity
+MID.001F.20–22,MID.001E.23; MID.001E.29–31; MID.001F.04; MID.001F.17,uniform conditional separated-orbit coherence
+physical matching,REC.002N; REC.002Q; REC.002R; REC.002T; MID.001F.09; MID.001F.22,open
+MID.001F.23–25,MID.001D.17–20; MID.001F.04; MID.001F.22,exact fixed coordinate-source Gram covariance and conditional total positive-energy bound
