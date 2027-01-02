@@ -30,6 +30,7 @@ jobs:
       - name: Verify consolidated REC/MID register and MID-001G replay
         run: |
           python scripts/check_consolidated_rec_mid.py
+          python scripts/build_proof_obligation_map.py --check
           python reproducibility/mid-001g/replay.py | cmp - reproducibility/mid-001g/results.json
       - name: Verify cumulative reverse-reconstruction SHA-256 ledger
         run: sha256sum -c docs/reverse-reconstruction/SHA256SUMS

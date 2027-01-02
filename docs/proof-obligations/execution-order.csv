@@ -1,0 +1,52 @@
+order,id,track,obligation
+1,MAP.00,Governance,Freeze canonical assumptions and source provenance
+2,MAP.01,Governance,Executable evidence and full-domain proof coverage
+3,MAP.02,Microscopic,Original Hamiltonian versus discrete action equivalence
+4,MAP.08,Gauge selection,SEL-002 exact census reproducibility and transport-dependent response
+5,MAP.50,Governance,Recover unresolved SLR registry positions and disambiguate proof vs duplicate/formula slot
+6,MAP.03,Microscopic,Uniform physical-state dressing and gauge projection
+7,MAP.04,Geometry,Dynamically select a geometry and intrinsic dimension
+8,MAP.22,COSMO/PCV,Full smearing frame and nonperturbative spectral diagnostics
+9,MAP.28,Reverse reference,Reference mathematical analysis foundations
+10,MAP.43,Millennium,Yang–Mills existence and mass gap
+11,MAP.44,Millennium,Navier–Stokes global regularity or admissible breakdown
+12,MAP.45,Millennium,P versus NP
+13,MAP.46,Millennium,Riemann hypothesis
+14,MAP.47,Millennium,Hodge conjecture
+15,MAP.48,Millennium,Birch and Swinnerton-Dyer
+16,MAP.49,Millennium,Poincare reconstruction (already solved)
+17,MAP.05,Geometry,Actual microscopic transporter lift and refinement compatibility
+18,MAP.07,Geometry,Reciprocal matter–geometry evolution and metric source selection
+19,MAP.09,Gauge selection,Spin-inclusive paired-sector energy and source selection
+20,MAP.14,REC interacting,Ground-state local witness and arbitrary-coupling extension REC-R
+21,MAP.19,SLR,"Uniform electronic first moment, scalar floor and local ground-state stability"
+22,MAP.29,Reverse reference,Full graded constrained coupled GR–YM–chiral action and boundary closure
+23,MAP.30,Reverse reference,"Independent SM quantum reference, global anomaly and renormalized targets"
+24,MAP.31,Reverse reference,"Reference empirical catalog, GR solutions/EFT and thermal benchmarks"
+25,MAP.32,Reverse reference,Conditional NCG and spectral-action route
+26,MAP.06,Geometry,Physically normalized uniform coercivity and form convergence
+27,MAP.10,Gauge selection,Physical collective Lie algebra and dynamical gauge transport
+28,MAP.11,MID reference,Eventual reduced upper-edge simplicity or alternate rank/coherence theorem
+29,MAP.15,REC interacting,REC-N infrared susceptibility for actual projected sources
+30,MAP.17,REC interacting,Microscopic common physical clock and length/source scaling REC-O/S
+31,MAP.20,SLR,All-size scalar/vector paired separation and spectral survival
+32,MAP.23,COSMO/PCV,"SU2 voxel candidate vs original FM.18, metric-source dynamics"
+33,MAP.12,MID reference,MID-001H uniform infrared source control and fixed positive window
+34,MAP.16,REC interacting,REC-Q signed cross-spectral interior witness and fixed smooth-source mass
+35,MAP.21,SLR,"Three-dimensional extension, finite-density criticality and positive stiffness/compressibility"
+36,MAP.24,COSMO/PCV,Renormalized continuum and independently calibrated validation
+37,MAP.13,MID reference,Reference-to-original interacting spectral transfer
+38,MAP.18,REC interacting,REC-T physically selected collective source and retarded response
+39,MAP.25,Meeting point,One joint physical source dictionary and effective functional
+40,MAP.26,Meeting point,Positive nontrivial continuum quantum state and local unitary evolution
+41,MAP.27,Meeting point,"Common Lorentzian dimension, causal pole and normalized principal symbol"
+42,MAP.35,SM matching,"Emergent continuous gauge group, local constraints, chiral reps and families"
+43,MAP.33,GR matching,Two physical graviton polarizations and nonlinear local Lorentz/diffeomorphism constraints
+44,MAP.36,SM matching,Gauge kinetic residues and physical couplings
+45,MAP.34,GR matching,Einstein-Hilbert limit and Newton/cosmological normalization
+46,MAP.37,SM matching,"Two-doublet scalar alignment, collective instability, EW Higgs sector"
+47,MAP.38,SM matching,"Yukawa matrices, flavor/CP, three generations and neutrino extension"
+48,MAP.39,SM matching,"Interacting chiral quantum continuum, RG and confinement"
+49,MAP.40,Joint validation,"One action, mixed Ward and EFT consistency"
+50,MAP.41,Joint validation,Parameter identifiability and independent predictions
+51,MAP.42,Joint validation,"Weak field, gravitational waves, cosmology and particle observables"

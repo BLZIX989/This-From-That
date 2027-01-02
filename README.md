@@ -7,7 +7,7 @@
 
 **Author:** Keith Blaze · **Status:** Active research · **Reference checkpoint:** 1 January 2027
 
-[Research status & historical logs](docs/research-status-log.md) · [Current frontier](docs/current-frontier.md) · [Proof & manuscript index](docs/research-index.md) · [Reproducibility](computational/README.md)
+[Proof-obligation DAG and calculation roadmap](docs/proof-obligations/README.md) · [Research status & historical logs](docs/research-status-log.md) · [Current frontier](docs/current-frontier.md) · [Proof & manuscript index](docs/research-index.md) · [Reproducibility](computational/README.md)
 
 ---
 
