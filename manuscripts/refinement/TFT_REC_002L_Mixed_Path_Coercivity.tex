@@ -1,0 +1,98 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002L: Mixed-Path Ground-State Energy-Current Coercivity}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\section{Setting and ground-state trace}
+Retain FM.14--19 on the closed REC--002E four-regular family, in the physical sector of exactly $24N_m$ fermions; $U,\kappa>0$, $a\ne0$ and $\hbar>0$ are fixed. Write $K_m=H_m-E_{0,m}$ and $P_{0,m}$ for the entire physical ground projector. To avoid silently assuming a unique ground vector, use the normalized ground-state trace
+\begin{equation}
+\rho_m=P_{0,m}/\operatorname{rank}(P_{0,m}),\qquad
+\nu_A(W)=\operatorname{Tr}(\rho_m A P_{K_m}(W) A),\quad W\subset(0,\infty)
+\tag{REC.002L.01}
+\end{equation}
+for self-adjoint number-conserving physical observables $A$. These are unnormalized source spectra; their average is also the average of the true ground-vector spectra over any orthonormal ground basis. No trial-state replacement is made. When the ground state is unique, $\rho_m$ is that pure ground state. REC.002G.07 gives $-a\operatorname{Tr}(\rho_m T)/N_m\ge c>0$ with $c=(\sqrt{(U+3\kappa/4)^2+192a^2}-(U+3\kappa/4))/4$. This bound holds for every true ground vector as well.
+\section{Exact mixed-path commutator reconstruction}
+Orient each unique mixed internal/exterior path $p=(x,y,z)$ with $xy$ internal and $yz$ exterior, and denote $J_p=J^E_{xz}$ as in REC.002K.14. Put $\alpha=a^2/(4\hbar)>0$. The directed notation chooses the internal endpoint first, so orientation ambiguities do not enter the identities. In every link-coordinate fiber the CAR identity $[c^\dagger A c,c^\dagger B c]=c^\dagger[A,B]c$ and unitary transport cancellation on a two-link tree give
+\begin{equation}
+\boxed{[J_p,T_{yz}]=i\alpha T_{xy},\qquad
+[J_p,T_{xy}]=-i\alpha T_{yz}.}
+\tag{REC.002L.02}
+\end{equation}
+For example one can transport the one-body basis along this tree to set both link unitaries to the identity, reducing to the three-site matrices $J_p=i\alpha(E_{xz}-E_{zx})\otimes I_{48}$, $T_{xy}=(E_{xy}+E_{yx})\otimes I_{48}$ and similarly for $T_{yz}$. This is a fiberwise change of basis, not an assumption of global flatness. Since the coordinate multipliers commute and all observables preserve the physical sector, the identities hold before and after restriction.
+Define the companion observable
+\begin{equation}
+B_p=\tfrac12 T_{yz}-\tfrac16 T_{xy},\qquad
+[J_p,B_p]=i\alpha(\tfrac12 T_{xy}+\tfrac16 T_{yz}).
+\tag{REC.002L.03}
+\end{equation}
+Each internal edge occurs in exactly two such oriented paths and each exterior edge in exactly six (three choices at either of its endpoints); there are $3N_m$ paths by REC.002K.14. Thus the following extensive commutator identity is exact:
+\begin{equation}
+\boxed{\sum_p[J_p,B_p]=i\alpha T.}
+\tag{REC.002L.04}
+\end{equation}
+These operators are the original gauge-dressed hopping terms and the original energy currents; $B_p$ is an algebraic test observable, not a perturbation fitted into the Hamiltonian. In the tree basis the one-body matrix for $B_p$ is a weighted two-leaf star with nonzero eigenvalues $\pm\sqrt{(1/2)^2+(1/6)^2}=\pm\sqrt{10}/6$, each with multiplicity 48. Fermionic second quantization therefore bounds the many-body norm by $b=8\sqrt{10}$. The current norm is bounded by $j=12a^2/\hbar$ (REC.002K.14).
+\section{Unconditional positive-energy weight in actual ground states}
+For $A=J_p,B_p$, let
+\begin{equation}
+W_A=\frac1{N_m}\sum_p\nu_{A_p}((0,\infty)),\qquad
+F_* =\frac{\alpha c}{2|a|}>0.
+\tag{REC.002L.05}
+\end{equation}
+In the normalized ground trace the expectation of the ground-block commutator vanishes exactly by finite-dimensional trace cyclicity:
+\begin{equation}
+\operatorname{Tr}(\rho_m[J_p,B_p])
+=\operatorname{Tr}(\rho_m J_p(1-P_0)B_p)
+-\operatorname{Tr}(\rho_m B_p(1-P_0)J_p).
+\tag{REC.002L.06}
+\end{equation}
+This cancellation is not asserted for arbitrary pure vectors in a degenerate ground space. Hilbert--Schmidt Cauchy--Schwarz first per pair and then across pairs, (REC.002L.04), and the kinetic bound imply
+\begin{equation}
+\boxed{\sqrt{W_J W_B}\ge F_*.}
+\tag{REC.002L.07}
+\end{equation}
+Since $W_B\le3b^2=1920$,
+\begin{equation}
+\boxed{W_J\ge w_*:=\frac{F_*^2}{3b^2}
+=\frac{a^2 c^2}{122880\hbar^2}>0.}
+\tag{REC.002L.08}
+\end{equation}
+This is a strictly positive size-uniform averaged \emph{positive-energy} spectral weight for the actual ground-state ensemble of the number-reference-invariant mixed-path energy current. It excludes a purely ground-block response. It is unconditional at fixed couplings and does not assume a spectral gap. For every $m$ at least one normalized pure ground vector has the same lower bound on its per-cell summed weight, by linearity. If the ground state is unique it is that vector. In a degenerate sector no such uniform lower bound for every vector is proved. Since each pure-state weight is at most $B_0=3j^2$, at least fraction $w_* /(2 B_0)$ of the vectors of any orthonormal ground basis has per-cell weight $\ge w_*/2$: the average is at most $w_*/2+pB_0$. These are actual ground vectors, not polarized product trial states.
+For a single path the support of $J_p$ lies within the union of endpoint stars, hence within radius three of its chosen endpoint; local energy terms meeting it have centers within radius four. With $D=12U+2\kappa$, $A_0=96|a|$, and $L=2(2\cdot3^4-1)(D+A_0)$, the REC.002K.09 commutator bound gives $\|[H,J_p]\|\le Lj$. Thus the per-cell positive spectral measure $\overline\nu_J=N_m^{-1}\sum_p\nu_{J_p}$ satisfies
+\begin{equation}
+\boxed{\overline\nu_J((0,\infty))\le B_0,\qquad
+\int E^2d\overline\nu_J(E)\le B_2:=L^2 B_0.}
+\tag{REC.002L.09}
+\end{equation}
+For $R_*=\sqrt{2B_2/w_*}$, the positive-energy window with no positive lower endpoint has the unconditional bound
+\begin{equation}
+\boxed{\overline\nu_J((0,R_*])\ge w_*/2.}
+\tag{REC.002L.10}
+\end{equation}
+Exactly the same weight and upper-tail statement holds for a chosen pure ground vector with $W_J\ge w_*$ by the state-independent norm budgets. This is not a fixed window $[\delta,R_*]$ with $\delta>0$; spectral mass may approach zero energy.
+\section{First-moment coercivity and the remaining dichotomy}
+Write $Q_m=\int E\,d\overline\nu_J(E)$ and
+$\Xi_m=N_m^{-1}\sum_p\int_{(0,\infty)}E^{-1}\,d\nu_{B_p}(E)$, finite at each finite size because the positive spectrum is finite and separated from zero at that size (zero terms have no contribution). Weighting the spectral Cauchy--Schwarz proof of (REC.002L.07) by $E^{1/2}$ on $J$ and $E^{-1/2}$ on $B$ yields the sharper conditional constraint
+\begin{equation}
+\boxed{Q_m\,\Xi_m\ge F_*^2.}
+\tag{REC.002L.11}
+\end{equation}
+Thus $Q_m>0$ for every finite $m$ in the actual ground-state trace, but the desired positive \emph{liminf} remains open. A size-uniform upper bound $\Xi_m\le X$ would yield $\liminf Q_m\ge F_*^2/X>0$; no such upper bound is assumed or derived here. A uniform positive spectral gap for the relevant current spectral support would also suffice: if $\operatorname{supp}\overline\nu_J\subset[\Delta,\infty)$, then $Q_m\ge\Delta w_*$. Neither hypothesis is an established physical mass gap or a continuum limit.
+If $\liminf_m Q_m=0$, there is a subsequence with $Q_m\to0$. Along it, for every fixed $\eta>0$,
+\begin{equation}
+\boxed{\overline\nu_J((0,\eta))\ge w_* - Q_m/\eta,\qquad
+\Xi_m\ge F_*^2/Q_m\longrightarrow\infty.}
+\tag{REC.002L.12}
+\end{equation}
+Hence failure of first-moment coercivity in this ensemble cannot mean disappearance of the current amplitude: it requires positive current spectral weight becoming arbitrarily soft and a diverging companion inverse-energy moment on that subsequence. In particular the finite-volume physical-sector positive spectral gap then closes along it; this is not yet a statement about a continuum massless propagating excitation. If instead $Q_m\ge q>0$ for all sufficiently large $m$, choose $\delta=q/(4B_0)$ and $R\ge\max(2\delta,4B_2/q)$; by first-moment splitting
+\begin{equation}
+\boxed{\overline\nu_J([\delta,R])\ge q/(2R)>0.}
+\tag{REC.002L.13}
+\end{equation}
+Since $J_p^N=0$ for these mixed paths, this lower-bounds the shift-invariant residual of REC.002K.16 in the same ensemble. The argument also gives existence of pure ground vectors with positive per-cell first moment if the trace lower bound holds, and the same fixed window via the uniform budgets.
+\section{Scope and sharpness}
+The ground-trace cancellation, exact CAR reconstruction, counting, and spectral inequalities establish a new unconditional microscopic energy-current weight lower bound. They do not derive $\liminf Q_m>0$, an independently normalized physical source, a macroscopic transport coefficient, finite-speed propagation, or a common causal principal symbol. In a degenerate ground space, the ground-block term of a pure-state commutator need not vanish; the stated scope is intentional. A finite-dimensional two-level illustration with $H=\operatorname{diag}(0,\epsilon)$, $J=\sigma_y$, $B=\sigma_x$ has a nonzero ground commutator, fixed positive spectral norm, first moment $\epsilon$ and inverse moment $1/\epsilon$. It shows that the established type of commutator and norm estimates alone do not imply first-moment coercivity. This example is not a TFT ground-state calculation. Replay checks mixed-path incidences, one-body transport commutator matrices, and rational witnesses; the arbitrary-spin and ground-state trace theorems are analytical. The next proof obligation is to bound the actual companion inverse moment uniformly, or directly establish or obstruct $\liminf Q_m>0$ with genuine ground-state estimates.
+\end{document}

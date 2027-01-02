@@ -1,0 +1,35 @@
+{
+  "3": {
+    "directed_reflection_checks": 6912,
+    "edges": 3456,
+    "fine_cells": 1728,
+    "relative_gap_lower": "1/100",
+    "standard_lower": "1713/500",
+    "trivial_and_sign_enclosure": [
+      "3413/1000",
+      "427/125"
+    ]
+  },
+  "4": {
+    "directed_reflection_checks": 16384,
+    "edges": 8192,
+    "fine_cells": 4096,
+    "relative_gap_lower": "9/1000",
+    "standard_lower": "343/100",
+    "trivial_and_sign_enclosure": [
+      "1709/500",
+      "3421/1000"
+    ]
+  },
+  "5": {
+    "directed_reflection_checks": 32000,
+    "edges": 16000,
+    "fine_cells": 8000,
+    "relative_gap_lower": "1/125",
+    "standard_lower": "429/125",
+    "trivial_and_sign_enclosure": [
+      "171/50",
+      "428/125"
+    ]
+  }
+}

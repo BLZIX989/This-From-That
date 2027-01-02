@@ -1,0 +1,17 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002M.01,mu_A(W)=N^-1 sum_p Tr(rho A_p P_W A_p); Z(W)=N^-1 sum_p Tr(rho J_p P_W B_p),REC.002L.01-05,positive energies; true normalized ground trace,diagonal and complex cross spectra,definition
+REC.002M.02,"-sgn(a) Im Z((0,infty))= -sgn(a) alpha Tr(rho T)/(2N)>=F",REC.002G.07; REC.002L.04-07,fixed nonzero hopping; ground trace,uniform signed cross spectral coercivity,analytic
+REC.002M.03,"F<=sqrt(U_J mu_B((0,eta)))+sqrt(U_B Q/eta)",REC.002M.01-02; REC.002L.09,eta>0; uniform total budgets,split cross-spectrum bound,analytic
+REC.002M.04,"Q>=eta/U_B (F-sqrt(U_J mu_B((0,eta))))_+^2",REC.002M.03,eta>0,cutoff first-moment coercivity,analytic; scoped Lean
+REC.002M.05,"limsup mu_B((0,eta))<=b_IR<F^2/U_J",REC.002M.04,fixed eta>0; threshold must be verified,weaker sufficient coercivity criterion; open for FM.18,analytic conditional
+REC.002M.06,eta_m=4 U_B Q/F^2; signed low cross>=F/2; low J>=F^2/(4U_B); low B>=F^2/(4U_J),REC.002M.02-03; REC.002L.11,Q>0 at finite size,joint soft accumulation if Q tends to zero,analytic; scoped Lean
+REC.002M.07,"liminf mu_B((0,eta))>=F^2/U_J",REC.002M.03,fixed eta>0 along Q->0 subsequence,necessary companion soft mass,analytic conditional
+REC.002M.08,chi(eps)=int dmu_B/(E+eps)=N^-1 sum Tr(rho B Q0 (K+eps)^-1 Q0 B),REC.002M.01,eps>0; excludes entire ground block,regularized positive companion susceptibility,definition
+REC.002M.09,(Q+eps W_J)chi>=F^2; Q>=F^2/chi-eps U_J,"REC.002M.02,08",positive chi and fixed eps,regularized coercivity,analytic; scoped Lean
+REC.002M.10,exists eps>0: limsup eps chi(eps)<F^2/U_J,REC.002M.09,eps fixed before refinement,sufficient test; open for FM.18,analytic conditional
+REC.002M.11,"eps/(eps+r) mu_B((0,r))<=eps chi<=mu_B((0,r))+eps/(eps+r)U_B",REC.002M.08,"eps,r>0",uniform regulator bounds,analytic; scoped factor inequality; replay
+REC.002M.12,"lim_eps->0 limsup_m eps chi=lim_r->0 limsup_m mu_B((0,r))",REC.002M.11,uniform B mass budget; ordered limits,asymptotic infrared pile-up identity,analytic
+REC.002M.13,v_e=w(K)^1/2 Q0 T_e rho^1/2; norm^2=int w dnu_Te,REC.002M.01,nonnegative spectral weight on positive energies,edge-source Hilbert-Schmidt vectors,definition
+REC.002M.14,int w dmu_B= sum_internal ||v_i-3(v_ex+v_ey)/2||^2/(18N)+sum_internal ||v_ex-v_ey||^2/(8N),REC.002L.03; REC.002M.13,two internal and six exterior incidences,exact nonnegative companion source decomposition,analytic; scoped Lean; replay
+REC.002M.15,int w dmu_B<=14/(9N) sum_e ||v_e||^2,REC.002M.14,abstract source frame; sharp pattern internal=-external/9,sharp source norm upper bound,analytic; scoped Lean; replay
+REC.002M.16,"-D^2 E_cluster(0)[v,v]=2/N Tr(rho V K^+ V); Xi=-1/2 sum_p D^2 E_cluster[b_p,b_p]","REC.002M.01,13; REC.002L.03",fixed finite size; isolated lowest ground cluster; diagnostic sources,exact susceptibility curvature; no uniform bound,analytic; rational illustrative replay

@@ -1,0 +1,218 @@
+{
+  "cases": {
+    "16-cell/m=1": {
+      "cells": 64,
+      "exterior_edges": 32,
+      "exterior_line_degree": 6,
+      "exterior_line_edges": 96,
+      "internal_edges": 96,
+      "mixed_paths": 192,
+      "null_pattern": "internal=3 exterior",
+      "sharp_pattern": "internal=-exterior/9",
+      "source_frame_bound": "14/9",
+      "two_coordinate_rational_decomposition_checks": 192
+    },
+    "16-cell/m=2": {
+      "cells": 512,
+      "exterior_edges": 256,
+      "exterior_line_degree": 6,
+      "exterior_line_edges": 768,
+      "internal_edges": 768,
+      "mixed_paths": 1536,
+      "null_pattern": "internal=3 exterior",
+      "sharp_pattern": "internal=-exterior/9",
+      "source_frame_bound": "14/9",
+      "two_coordinate_rational_decomposition_checks": 1536
+    },
+    "16-cell/m=4": {
+      "cells": 4096,
+      "exterior_edges": 2048,
+      "exterior_line_degree": 6,
+      "exterior_line_edges": 6144,
+      "internal_edges": 6144,
+      "mixed_paths": 12288,
+      "null_pattern": "internal=3 exterior",
+      "sharp_pattern": "internal=-exterior/9",
+      "source_frame_bound": "14/9",
+      "two_coordinate_rational_decomposition_checks": 12288
+    },
+    "5-cell/m=1": {
+      "cells": 20,
+      "exterior_edges": 10,
+      "exterior_line_degree": 6,
+      "exterior_line_edges": 30,
+      "internal_edges": 30,
+      "mixed_paths": 60,
+      "null_pattern": "internal=3 exterior",
+      "sharp_pattern": "internal=-exterior/9",
+      "source_frame_bound": "14/9",
+      "two_coordinate_rational_decomposition_checks": 60
+    },
+    "5-cell/m=2": {
+      "cells": 160,
+      "exterior_edges": 80,
+      "exterior_line_degree": 6,
+      "exterior_line_edges": 240,
+      "internal_edges": 240,
+      "mixed_paths": 480,
+      "null_pattern": "internal=3 exterior",
+      "sharp_pattern": "internal=-exterior/9",
+      "source_frame_bound": "14/9",
+      "two_coordinate_rational_decomposition_checks": 480
+    },
+    "5-cell/m=3": {
+      "cells": 540,
+      "exterior_edges": 270,
+      "exterior_line_degree": 6,
+      "exterior_line_edges": 810,
+      "internal_edges": 810,
+      "mixed_paths": 1620,
+      "null_pattern": "internal=3 exterior",
+      "sharp_pattern": "internal=-exterior/9",
+      "source_frame_bound": "14/9",
+      "two_coordinate_rational_decomposition_checks": 1620
+    },
+    "5-cell/m=4": {
+      "cells": 1280,
+      "exterior_edges": 640,
+      "exterior_line_degree": 6,
+      "exterior_line_edges": 1920,
+      "internal_edges": 1920,
+      "mixed_paths": 3840,
+      "null_pattern": "internal=3 exterior",
+      "sharp_pattern": "internal=-exterior/9",
+      "source_frame_bound": "14/9",
+      "two_coordinate_rational_decomposition_checks": 3840
+    },
+    "5-cell/m=8": {
+      "cells": 10240,
+      "exterior_edges": 5120,
+      "exterior_line_degree": 6,
+      "exterior_line_edges": 15360,
+      "internal_edges": 15360,
+      "mixed_paths": 30720,
+      "null_pattern": "internal=3 exterior",
+      "sharp_pattern": "internal=-exterior/9",
+      "source_frame_bound": "14/9",
+      "two_coordinate_rational_decomposition_checks": 30720
+    },
+    "600-cell/m=1": {
+      "cells": 2400,
+      "exterior_edges": 1200,
+      "exterior_line_degree": 6,
+      "exterior_line_edges": 3600,
+      "internal_edges": 3600,
+      "mixed_paths": 7200,
+      "null_pattern": "internal=3 exterior",
+      "sharp_pattern": "internal=-exterior/9",
+      "source_frame_bound": "14/9",
+      "two_coordinate_rational_decomposition_checks": 7200
+    },
+    "600-cell/m=2": {
+      "cells": 19200,
+      "exterior_edges": 9600,
+      "exterior_line_degree": 6,
+      "exterior_line_edges": 28800,
+      "internal_edges": 28800,
+      "mixed_paths": 57600,
+      "null_pattern": "internal=3 exterior",
+      "sharp_pattern": "internal=-exterior/9",
+      "source_frame_bound": "14/9",
+      "two_coordinate_rational_decomposition_checks": 57600
+    }
+  },
+  "examples": {
+    "spectral_examples": [
+      {
+        "epsilon": "1/2",
+        "fixed_regulator_times_chi": "27/170",
+        "low_B_mass": "1/2",
+        "mild_divergence_Q": "1",
+        "mild_divergence_Xi": "3",
+        "shared_soft_B_mass": "1",
+        "shared_soft_J_mass": "1",
+        "shared_soft_Q": "1/2",
+        "shared_soft_cross_mass": "1",
+        "shared_soft_cutoff": "2"
+      },
+      {
+        "epsilon": "1/4",
+        "fixed_regulator_times_chi": "25/136",
+        "low_B_mass": "1/4",
+        "mild_divergence_Q": "1",
+        "mild_divergence_Xi": "5",
+        "shared_soft_B_mass": "1",
+        "shared_soft_J_mass": "1",
+        "shared_soft_Q": "1/4",
+        "shared_soft_cross_mass": "1",
+        "shared_soft_cutoff": "1"
+      },
+      {
+        "epsilon": "1/16",
+        "fixed_regulator_times_chi": "2/17",
+        "low_B_mass": "1/16",
+        "mild_divergence_Q": "1",
+        "mild_divergence_Xi": "17",
+        "shared_soft_B_mass": "1",
+        "shared_soft_J_mass": "1",
+        "shared_soft_Q": "1/16",
+        "shared_soft_cross_mass": "1",
+        "shared_soft_cutoff": "1/4"
+      },
+      {
+        "epsilon": "1/64",
+        "fixed_regulator_times_chi": "325/4369",
+        "low_B_mass": "1/64",
+        "mild_divergence_Q": "1",
+        "mild_divergence_Xi": "65",
+        "shared_soft_B_mass": "1",
+        "shared_soft_J_mass": "1",
+        "shared_soft_Q": "1/64",
+        "shared_soft_cross_mass": "1",
+        "shared_soft_cutoff": "1/16"
+      },
+      {
+        "epsilon": "1/256",
+        "fixed_regulator_times_chi": "257/4097",
+        "low_B_mass": "1/256",
+        "mild_divergence_Q": "1",
+        "mild_divergence_Xi": "257",
+        "shared_soft_B_mass": "1",
+        "shared_soft_J_mass": "1",
+        "shared_soft_Q": "1/256",
+        "shared_soft_cross_mass": "1",
+        "shared_soft_cutoff": "1/64"
+      },
+      {
+        "epsilon": "1/1024",
+        "fixed_regulator_times_chi": "66625/1114129",
+        "low_B_mass": "1/1024",
+        "mild_divergence_Q": "1",
+        "mild_divergence_Xi": "1025",
+        "shared_soft_B_mass": "1",
+        "shared_soft_J_mass": "1",
+        "shared_soft_Q": "1/1024",
+        "shared_soft_cross_mass": "1",
+        "shared_soft_cutoff": "1/256"
+      }
+    ],
+    "two_level_curvature_identities": [
+      {
+        "gap": "1/3",
+        "inverse_moment": "3",
+        "second_derivative": "-6"
+      },
+      {
+        "gap": "1",
+        "inverse_moment": "1",
+        "second_derivative": "-2"
+      },
+      {
+        "gap": "5/2",
+        "inverse_moment": "2/5",
+        "second_derivative": "-4/5"
+      }
+    ]
+  },
+  "scope": "Exact source-space geometry and rational illustrative identities, not numerical TFT interacting ground spectra."
+}

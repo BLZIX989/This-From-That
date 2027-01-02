@@ -1,0 +1,14 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002L.01,rho=P0/rank P0; nu_A(W)=Tr(rho A P_W A),FM.18; REC.002G.08,physical half-filled ground trace,positive energy spectral measure,definition
+REC.002L.02,"[J_p,T_yz]=i alpha T_xy; [J_p,T_xy]=-i alpha T_yz",REC.002K.14; FM.17,unique mixed path; alpha=a²/(4hbar),exact local commutator reconstruction,analytic; one-body replay
+REC.002L.03,"B_p=T_yz/2-T_xy/6; [J_p,B_p]=i alpha(T_xy/2+T_yz/6)",REC.002L.02,oriented mixed internal then exterior path,fixed diagnostic companion,analytic
+REC.002L.04,"sum_p [J_p,B_p]=i alpha T",REC.002L.03; REC.002K.14,two internal and six exterior incidences,exact extensive reconstruction,analytic; replay; scoped Lean
+REC.002L.05,"W_A=N^-1 sum nu_Ap((0,infty)); F*=alpha c/(2|a|)",REC.002G.07; REC.002L.01,fixed nonzero hopping,per-cell source mass,definition
+REC.002L.06,"Tr(rho[J,B])=Tr(rho J(1-P0)B)-Tr(rho B(1-P0)J)",REC.002L.01,normalized trace on entire ground space,ground-block cancellation,analytic
+REC.002L.07,sqrt(W_J W_B)>=F*,REC.002L.04-06,ground trace; REC-G kinetic bound,unconditional mixed-current product coercivity,analytic
+REC.002L.08,W_J>=w*=a²c²/(122880 hbar²)>0,"REC.002L.03,07",norm B<=8 sqrt 10; 3N paths,uniform positive-energy ground-trace weight and existential pure ground,analytic; scoped Lean
+REC.002L.09,nu_J total<=B0=3j²; M2<=B2=L²B0,REC.002K.09; REC.002L.05,fixed couplings; averaged mixed paths,uniform moment budgets,analytic
+REC.002L.10,"nu_J((0,R_*])>=w*/2; R_*=sqrt(2B2/w*)",REC.002L.08-09,no fixed positive lower endpoint,bounded positive-energy weight,analytic
+REC.002L.11,Q_m Xi_m>=F*²,REC.002L.04-07,positive energies; Xi companion inverse moment,conditional first-moment coercivity,analytic; scoped Lean
+REC.002L.12,"nu_J((0,eta))>=w*-Q_m/eta; Xi>=F*²/Q_m","REC.002L.08,11",subsequence Q→0,soft accumulation and inverse moment divergence,analytic; scoped Lean; illustrative replay
+REC.002L.13,"Q_m>=q implies nu_J([delta,R])>=q/(2R)","REC.002L.09,11",uniform q>0; delta=q/(4B0); R>=4B2/q,conditional positive finite-window residual,analytic; scoped Lean

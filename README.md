@@ -5,11 +5,15 @@
 
 > The unifying principle of everything is unified in its rules, precisely so that the universe can remain diverse in its outcomes.
 
-**Author:** Keith Blaze · **Status:** Active research · **Reference checkpoint:** 31 December 2026
+**Author:** Keith Blaze · **Status:** Active research · **Reference checkpoint:** 1 January 2027
 
 [Research status & historical logs](docs/research-status-log.md) · [Current frontier](docs/current-frontier.md) · [Proof & manuscript index](docs/research-index.md) · [Reproducibility](computational/README.md)
 
 ---
+
+## Consolidated research checkpoint — 1 January 2027
+
+All original research branch histories are reconciled into the main-line baseline (see [branch-tip ledger](docs/consolidation/branch-tips-2027-01-01.csv)). REC–002A–T and MID–001A–G retain their individual assumptions, identifiers and verification records. [Consolidation and evidence boundaries](docs/consolidation/README.md) summarize the current results. MID–001E certifies limiting standard reference-sector ordering; MID–001F proves exact Clifford reduction and finite reduced simplicity through m=6; [MID–001G](research/MID/001G/README.md) establishes an all-resolution low-energy cluster count of at least sixteen per standard copy at the A_m/m² scale. Eventual rank, strictly positive-energy source weight, interacting propagation, physical normalization and SM/GR matching remain open. No GCI or Millennium milestone is promoted.
 
 ## Abstract
 

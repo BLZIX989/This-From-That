@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic exact trial-space illustration only",
+  "trial_dimension": 16,
+  "gram_diagonal": 6,
+  "energy_diagonal": 4,
+  "rayleigh": "2/3",
+  "exact_pair_checks": 256
+}

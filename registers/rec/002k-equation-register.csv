@@ -1,0 +1,17 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002K.01,"J_N,xy=ia[n_x,T_xy]/hbar; zero off edges",FM.17-19; REC.002J.03,outgoing orientation,edge number current,definition; CAR
+REC.002K.02,e_x^lambda=e_x+lambda(n_x-24); sum=H,REC.002I.07; FM.19,physical half-filled sector,uniform energy-reference comparison,analytic
+REC.002K.03,J_E^lambda=J_E+lambda J_N,REC.002K.01-02; REC.002I.09,real lambda; symmetric allocation,uniform shift transformation,analytic
+REC.002K.04,"G_AB(W)=N^-1 sum Re<P_W J_A Omega,P_W J_B Omega>",REC.002J.01; REC.002K.01,positive-energy window; pairs within two,per-cell spectral Gram,definition
+REC.002K.05,G_NN(W0)>=beta=d^2 w/(8 hbar^2),"REC.002J.03; REC.002K.01,04",degree four; fixed window,intensive individual edge number-current lower bound,analytic; scoped Lean
+REC.002K.06,(G_EE^lambda+G_EE^-lambda)/2=G_EE+lambda^2 G_NN>=lambda^2 beta,REC.002K.03-05,uniform reference shift comparison,imported number response obstruction,analytic; Lean; toy replay
+REC.002K.07,"R(W)=inf_lambda G_E-lambda N,E-lambda N=G_EE-G_EN^2/G_NN",REC.002K.04-06,W contains W0; real shifts,nonnegative shift-invariant diagnostic residual,analytic; Lean; rational replay
+REC.002K.08,"S_m=inf_lambda M1(E-lambda N)=M1(E)-M1(E,N)^2/M1(N)","REC.002K.05,07",positive-energy first moments,weighted diagnostic residual,analytic
+REC.002K.09,M0(E)<=B_E; M0(N)<=B_N; M2(E)<=L^2 B_E; M2(N)<=L^2 B_N,"REC.002I.08-10; REC.002K.01,04",fixed couplings; finite degree,uniform moment upper bounds,analytic
+REC.002K.10,abs(lambda_*(W))<=sqrt(B_E/beta)=Lambda,"REC.002K.05,07,09",W contains W0,uniform window optimizer bound,analytic; scoped Lean
+REC.002K.11,M0(E-lambda N)<=B_*; M2(E-lambda N)<=L^2 B_*,REC.002K.09-10,abs(lambda)<=Lambda,uniform residual moment budgets,analytic
+REC.002K.12,"R_m([delta,R_*])>=gamma/(2R_*) if S_m>=gamma",REC.002K.08-11,positive first-moment residual; fixed cutoff comparison,conditional finite-window lower bound,analytic; scoped Lean
+REC.002K.13,liminf S_m>0 iff fixed finite W with liminf R_m(W)>0,REC.002K.12,fixed couplings and uniform bounds,equivalent positivity obligations; not proved positive,analytic
+REC.002K.14,"J_E,xz=(ia^2/4hbar)(c_x^dag W_xy^dag W_yz^dag c_z-c_z^dag W_yz W_xy c_x); J_N,xz=0",REC.002E; REC.002I.09,unique mixed internal/exterior two-link path,exact canonical energy operator,analytic; identity-spin CAR replay
+REC.002K.15,"||J_E,xz u_xz||^2=3a^4/hbar^2",REC.002K.14,physical half-filled polarized trial; arbitrary spin,nonzero operator activity not ground spectrum,analytic; exact replay; scoped Lean
+REC.002K.16,"R_m(W)>=N^-1 sum_mixed nu_JE,xz(W)","REC.002K.07,14",positive-energy window,conditional mixed-path ground-state target,analytic

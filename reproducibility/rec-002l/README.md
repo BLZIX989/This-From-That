@@ -1,0 +1,3 @@
+# REC-002L replay
+
+From repository root run `python reproducibility/rec-002l/replay.py | cmp - reproducibility/rec-002l/results.json`. The exact inherited mesh builder checks all mixed-path pairs and two/six edge incidence multiplicities on all tested sites. Signed one-body permutation matrices check both reconstruction commutators for every ordered pair of the 24 projectivities (identity spin; arbitrary unitary tree transport is proved analytically). Rational two-level examples illustrate soft spectral survival and why a pure degenerate ground commutator does not automatically exclude its ground-block contribution. No interacting numerical ground spectrum is computed; the ground-state trace lower bound is analytical.

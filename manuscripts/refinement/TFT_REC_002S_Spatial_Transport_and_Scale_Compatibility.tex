@@ -1,0 +1,244 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry}
+\geometry{margin=1in}
+\newtheorem{theorem}{Theorem}
+\newcommand{\tr}{\operatorname{Tr}}
+\title{This From That --- Unity Without Degeneracy\\TFT--REC--002S: Collective Spatial Transport and Physical Scale Compatibility}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+In the actual interacting half-filled ground space, the ultraviolet band identified in REC-R has a positive density of eigenvalues in the mixed-current source Gram matrix, not just a positive trace. Uniformly well-conditioned real source mixing, or discarding only a subextensive number of source directions, cannot retain tight nonzero finite-energy spectral weight under a diverging common hopping scale. Conversely any such source family with bounded total weight, tightness at infinity and positive fixed-window mass must have a hopping scale bounded above and below; separated local source responses then vanish by the microscopic locality bound. Smooth normalized number and divided-energy densities also lose finite-window response at bounded microscopic speed scale. Independently, in the exact scalar periodic affine benchmark, we derive quantitative strong convergence to the anisotropic Schr\"odinger evolution using the canonical corrector tensor and a counting-to-volume identification. It transports amplitude across fixed physical distances at positive times, but has no finite causal cone. This is a periodic one-fermion reference theorem rather than an actual half-filled spatial response or a global closed-mesh continuum limit. No clock/coupling flow or physical source normalization is selected.
+\end{abstract}
+
+\section{Canonical scope}
+Retain FM.14--19 on the closed REC-E degree-four family in the physical $24N_m$-fermion sector. Use a common diagnostic clock conversion $\widetilde H_m=\tau_m H_m$, $A_m=\tau_m|a_m|>0$, $u_m=\tau_mU_m$, $b_m=\tau_m\kappa_m$ and $K=\widetilde H-E_0$. The trace state $\rho$ is either an actual normalized pure ground-state density matrix or the normalized trace over the full physical ground space. Write $P_K(W)$ for spectral projection onto a positive-energy Borel set. No variable ratio or clock law is derived. For the first three sections below, suppose the REC-R sufficient wedge $48u_m+2304 b_m\le A_m$ eventually. This includes fixed positive couplings in that wedge, but results do not concern all parameter ratios. Use the REC-K/L/R original mixed-path energy currents $J_p$ constructed with the clock-scaled Hamiltonian. There are $P_m=3N_m$ of them, and exactly three anchored at each internal endpoint. To distinguish the affine benchmark from the closed family, $h_m$ denotes the closed-family geometric mesh and $\epsilon$ later denotes the affine period spacing. When both are compared, only their proposed asymptotic comparability is assumed. REC-R PR \#83 was open and unmerged at retrieval; this draft is stacked on its actual head \texttt{2d83ae102373a51dd2f3a6188d7ef8a7051ae476}. Scoped remote verification run 53186697586 passed.
+
+\section{A true ground-state spatial source Gram}
+For each positive window define the real symmetric source Gram on the real coefficient space $\mathbb R^{P_m}$ by
+\begin{equation}
+ G_m(W)_{pq}=\Re\tr(\rho J_p P_K(W)J_q),\qquad
+ v^T G_m(W)v=\nu_{\sum_p v_pJ_p}(W)\ge0 .
+ \tag{REC.002S.01}
+\end{equation}
+Its trace per cell is exactly the REC-R intensive diagonal source measure; no spatial covariance or clustering hypothesis is needed. We only use real mixing coefficients, so all sources remain Hermitian. The real energy-weighted source Gram is
+\begin{equation}
+ F_{m,pq}:=\int E\,dG_m(E)_{pq}
+ =\tfrac12\tr(\rho[J_p,[\widetilde H_m,J_q]]) .
+ \tag{REC.002S.02}
+\end{equation}
+The double commutator expectation is real and symmetric because $\rho$ is a ground-state density matrix; expand it and use $\rho\widetilde H=\widetilde H\rho=E_0\rho$. It gives exactly the two cross terms averaged in the real part. Ground-block matrix elements vanish after multiplication by $K$. The matrix $F_m$ is positive semidefinite on real vectors; its entries need not be nonnegative.
+
+Use REC-J/K/L/R local support estimates: each mixed current is even and supported within graph radius three of its anchor, its first commutator with $\widetilde H$ is supported within radius five, and
+\[
+ j_m=12 A_m^2/\hbar,\qquad \|J_p\|\le j_m,\quad
+ \|[\widetilde H,J_q]\|\le L_* A_m j_m,\qquad L_*=31234 .
+\]
+Here $L_*$ is REC.002R.23's bound, using $b_4=2\cdot3^4-1=161$. Disjoint even operators commute before restricting to the physical sector. Hence
+\begin{equation}
+ F_{m,pq}=0\quad(d_G(x_p,x_q)>8),\qquad |F_{m,pq}|\le L_* A_m j_m^2 .
+ \tag{REC.002S.03}
+\end{equation}
+A degree-four ball of radius eight contains at most $B_8=2\cdot3^8-1$ vertices; each anchor has exactly three currents. For a real symmetric matrix its norm is at most its maximum absolute row sum (Cauchy--Schwarz or the standard row/column norm bound), giving the positive operator bound
+\begin{equation}
+ 0\preceq F_m\preceq
+ 3 B_8 j_m^2 L_* A_m I
+ =\frac{432 B_8 L_* A_m^5}{\hbar^2}I .
+ \tag{REC.002S.04}
+\end{equation}
+This is a spatial source-frame bound, not a bound on the entire many-body Hamiltonian or a long-distance cross response.
+
+\section{Extensive ultraviolet source rank}
+By REC-R for $d=1/2304$ and $r=2304L_*^2$, the high-scale window $W_m=[dA_m,rA_m]$ satisfies
+\begin{equation}
+ \frac1{N_m}\tr G_m(W_m)\ge\frac{3}{8r}\frac{A_m^4}{\hbar^2}.
+ \tag{REC.002S.05}
+\end{equation}
+The statement holds pointwise in $m$ for the wedge, not only for $A_m\to\infty$. Define the dimensionless real matrix $\Gamma_m=\hbar^2G_m(W_m)/A_m^4$ and constants
+\begin{equation}
+ \beta=1/(8r),\qquad C_\Gamma=432 B_8 L_*/d,\qquad
+ \tr\Gamma_m\ge P_m\beta,\qquad
+ 0\preceq\Gamma_m\preceq C_\Gamma I .
+ \tag{REC.002S.06}
+\end{equation}
+The last inequality follows from $d A_m G_m(W_m)\preceq F_m$ by spectral integration and (S.04). A sharper rank estimate uses the energy-weighted window matrix $\Theta_m=\hbar^2 A_m^{-5}\int_{W_m} E\,dG_m(E)$. By the same first-moment split in REC-R that proves (S.05), its trace is at least $P_m/8$ (interior first moment at least $3N_m A_m^5/(8\hbar^2)$). Also $0\preceq\Theta_m\preceq C_F I$ with $C_F=432B_8 L_*=d C_\Gamma$, and $\Theta_m\preceq r\Gamma_m$. These bounds are obtained without diagonalizing a many-body ground state. Thus the trace is not concentrated in arbitrarily few coherent source directions.
+\begin{theorem}
+The number $n_m$ of eigenvalues of $\Gamma_m$ at least $\beta/2$ satisfies
+\begin{equation}
+ \boxed{n_m\ge \frac{P_m}{16 C_F}.}
+ \tag{REC.002S.07}
+\end{equation}
+This grows linearly with $N_m$. It counts source-space eigenvalues, not individual energy eigenstates, propagating branches or representation multiplets.
+\end{theorem}
+\begin{proof}
+At least $P_m/(16C_F)$ eigenvalues of $\Theta_m$ are at least $1/16$, since its trace is at least $P_m/8$ and its ceiling is $C_F$. By the min-max principle and $\Theta_m\preceq r\Gamma_m$, at least the same number of eigenvalues of $\Gamma_m$ are at least $1/(16r)=\beta/2$. All estimates apply to each actual pure ground state and to the normalized true ground-space trace.
+\end{proof}
+For any real orthogonal coefficient projection $\mathcal P_m$ of discarded rank $k_m=\operatorname{rank}(I-\mathcal P_m)$, no locality of the projection assumed, trace cyclicity and (S.06) give
+\begin{equation}
+ \boxed{\tr(\mathcal P_m\Gamma_m\mathcal P_m)\ge
+ (P_m/8-C_F k_m)/r.}
+ \tag{REC.002S.08}
+\end{equation}
+In particular discarding $o(N_m)$ source directions cannot remove this high-scale trace. For any real source mixing matrix $S_m$ (possibly rectangular) we define the mixed, scalar-amplitude-normalized intensive measure
+\begin{equation}
+ \nu^{S,z}_m(W)=\frac{z_m^2}{N_m}\tr(S_m G_m(W)S_m^T).
+ \tag{REC.002S.09}
+\end{equation}
+The normalization counts per original microscopic cell. We do not identify $S_m$ or $z_m$ as physical. If $\ell I\preceq S_m^TS_m\preceq uI$ with fixed $0<\ell\le u<\infty$, positivity gives
+\begin{equation}
+ \ell z_m^2\overline\nu_{J,m}(W)\le\nu^{S,z}_m(W)
+ \le u z_m^2\overline\nu_{J,m}(W).
+ \tag{REC.002S.10}
+\end{equation}
+This is a full-column frame condition, not a condition on just the nonzero singular values after a projection. Genuine singular source selection is not ruled out.
+
+\section{A common-scale impossibility theorem for local full-rank sources}
+Suppose $\nu^{S,z}_m$ has bounded total mass, is tight at infinity (for each positive tolerance the tails beyond a single finite $R$ are eventually smaller than that tolerance), and has positive uniform mass on some fixed $[\delta,R]$ with $0<\delta<R<\infty$. Assume either the frame condition (S.10) or $S_m=\mathcal P_m$ of discarded rank $o(N_m)$. In the first case, (S.05) and (S.10) give a lower bound proportional to $z_m^2 A_m^4/\hbar^2$ on $\nu^{S,z}_m(W_m)$; in the projection case (S.08) gives the same for sufficiently large $m$. The upper trace from REC.002R.23 is $\overline\nu_J((0,\infty))\le432 A_m^4/\hbar^2$, and both mixings have uniformly bounded operator norm. Consequently there are constants $0<c_1<c_2<\infty$ independent of resolution such that
+\begin{equation}
+ c_1\le z_m^2 A_m^4/\hbar^2\le c_2.
+ \tag{REC.002S.11}
+\end{equation}
+If $A_m\to\infty$ on any subsequence, the lower mass in $W_m$ contradicts high-energy tightness because its lower endpoint $dA_m$ diverges. If $A_m\to0$ on any subsequence, the inherited second moment bound $432 L_*^2 A_m^6/\hbar^2$ gives, by positivity and Markov,
+\begin{equation}
+ \nu^{S,z}_m([\delta,\infty))\le
+ \|S_m\|^2\frac{432 L_*^2}{\delta^2}
+ \left(z_m^2 A_m^4/\hbar^2\right)A_m^2\longrightarrow0,
+ \tag{REC.002S.12}
+\end{equation}
+contradicting the positive fixed-window mass. Thus
+\begin{equation}
+ \boxed{0<\liminf_m A_m\le\limsup_m A_m<\infty.}
+ \tag{REC.002S.13}
+\end{equation}
+The same conclusion holds along any proposed responding subsequence with the stated uniform properties. This is an actual ground-state spectral result within the coupling wedge; no choice of common clock or continuum flow is being derived.
+
+If the mixed sources are supported in two fixed separated physical regions, each formed from currents anchored within its own region with coefficient absolute sums bounded by a polynomial in $h_m^{-1}$, then the REC-N locality envelope for even bounded-support currents gives
+\begin{equation}
+ \sup_{0\le t\le T}|\chi_{X,Y,m}^{\rm ret}(t)|
+ \le C h_m^{-p}\exp\left(-\frac{\mu r_{XY}}{2 C_g h_m}
+                 +672e^\mu A_m T/\hbar\right)
+ \longrightarrow0 .
+ \tag{REC.002S.14}
+\end{equation}
+Here $r_{XY}>0$ is the fixed separation, $C_g$ the REC-E geometric adjacency constant, and bounded current support is absorbed by the factor $1/2$ for small mesh. From (S.11)--(S.13) the scalar amplitude and current norms are bounded, and all remaining sums are polynomial; the clock-scaled hopping norm controls the exact interaction-picture Lieb--Robinson estimate independently of on-site/electric norms. For example each row of a uniformly bounded matrix has $\ell^1$ norm at most $\sqrt{3N_m}\|S_m\|$, hence polynomial. A nonlocal mixing with rows spanning both regions cannot count as a local propagation measurement; (S.14) is only for spatially separated supports. In particular no full-rank uniformly well-conditioned mixing or subextensive source-direction deletion of this local mixed-current family can simultaneously achieve the three spectral properties and a nonzero such separated finite-time response. This is not a no-go theorem for an independently justified collective field.
+
+A sharper necessary condition in the diverging-scale case follows for contractions $S_m=\mathcal P_m$ that may discard extensively many directions. If $A_m\to\infty$ and the projected scalar-normalized measure has bounded total, tightness at infinity and positive fixed-window mass, then the total upper bound still forces $z_m^2 A_m^4/\hbar^2$ to be bounded below. Tightness and (S.08) therefore require
+\begin{equation}
+ \boxed{\liminf_m k_m/P_m\ge 1/(8 C_F)>0.}
+ \tag{REC.002S.15}
+\end{equation}
+This is a necessary extensive source-selection bound, not sufficient for physical survival, and the constants are deliberately conservative. It does not preclude a full-rank energy-dependent filter with a vanishing lower frame bound, a singular collective source map, or non-linear renormalization.
+
+\section{Smooth normalized conserved density and the microscopic speed scale}
+Under the same wedge, the clock-scaled local energy allocation $e_x$ of REC-I/J obeys $\|e_x\|\le97 A_m$ and $\|J_{xy}^{E}\|\le18816 A_m^2/\hbar$ for the full allocation current (since $12u+2b\le A_m$ and $96A_m$ bounds hopping). In addition to the canonical normalized smooth number density $O_f=N^{-1/2}\sum f_x(n_x-24)$, define the diagnostic dimensionless energy density $Y_f=(A_m\sqrt N)^{-1}\sum f_x e_x$. Dividing by $A_m$ is a specified mathematical comparison, not identified physical calibration. From REC-I/J,
+\begin{equation}
+ M_1(O_f)\le48 C_g^2 L_f^2 A_m h_m^2,\qquad
+ M_1(Y_f)\le C_Y C_g^2 L_f^2 A_m h_m^2,\quad C_Y=20480\cdot97\cdot18816 ,
+ \tag{REC.002S.16}
+\end{equation}
+where $L_f$ is a fixed Lipschitz constant. The energy estimate divides REC-J.08 by $A_m^2$ and holds pointwise in the couplings. Thus for either such source $Z$ and its exact derivative $\dot Z$,
+\begin{equation}
+ \sigma_Z([\delta,R])\le M_1(Z),\quad
+ W^Z_m(\lambda)\le M_1(Z)/3,\quad
+ \nu_{\dot Z}([\delta,R])\le R M_1(Z)/\hbar^2 .
+ \tag{REC.002S.17}
+\end{equation}
+If $A_m h_m=O(1)$ (bounded microscopic velocity coefficient in the REC-H/N upper envelope), then $A_m h_m^2\to0$ and all three responses vanish at fixed finite energies even with bounded extra scalar amplitudes. Conversely, a positive interior liminf for one of the specified sources requires $\liminf A_m h_m^2>0$ on the responding sequence; the microscopic velocity coefficient $A_mh_m$ then diverges there. This is not a proof that the actual low-energy limiting signal velocity diverges: the microscopic envelope is an upper bound, not the actual propagation law. Neither a different source dictionary nor a different dynamical exponent is excluded. The actual fixed smooth-source interior witness remains open where the candidate quadratic scale is nonzero.
+
+\section{Independent scalar affine benchmark: controlled amplitude propagation}
+We now deliberately leave the interacting half-filled ground-state problem and return to REC-F's exact neutral zero-electric, identity-spin, negative-hopping scalar reduction on the infinite periodic affine reference graph. The 24 fine cells per period and their 48 edge orbits are exactly the REC-F construction. This is an infinite affine periodic comparator, not a proof of the continuum limit of the closed tetrahedral mesh. Let $\epsilon\to0$ denote its proposed physical period spacing, $A_\epsilon>0$ its clock-scaled hopping energy, and suppose $A_\epsilon\epsilon^2\to D_0>0$ as a candidate condition from REC-O. The shifted one-particle scalar generator is $K_\epsilon=A_\epsilon L$, acting on $\ell^2(\mathbb Z^3;\mathbb C^{24})$. Its Bloch symbol $L(k)$ and even lowest eigenvalue $\lambda(k)$ have the exact REC-F tensor:
+\begin{equation}
+ \lambda(k)=k^T\mathsf D_* k+O(|k|^4),\qquad
+ \mathsf D_*=(I+\mathbf1\mathbf1^T)/72 .
+ \tag{REC.002S.18}
+\end{equation}
+The corrector derives this coefficient from the unchanged scalar adjacency, not by fitting a propagation law.
+
+We make the convergence bounds explicit. The quotient graph has 24 vertices and diameter four (exact replay), all nonzero edge displacements have Euclidean length one, and every vertex has degree four with multiplicity. For a complex mean-zero vector $v$,
+$24\|v\|^2=\sum_{i<j}|v_i-v_j|^2$; each difference along a quotient path of length at most four is bounded by four times the total edge quadratic form. This proves the gap at zero
+\begin{equation}
+ \lambda_2(L(0))\ge g=\frac{2}{23\cdot4}=\frac1{46}.
+ \tag{REC.002S.19}
+\end{equation}
+For real $k$, $\|L(k)-L(0)\|\le4|k|$ by the phase difference bound and the row/column absolute-sum norm estimate. For any real unit direction $\theta$, continue the symbol to complex $z$ by replacing phases by $e^{\pm iz\theta\cdot d}$ in its finite matrix entries. For $|z|\le1$, $\|L(z\theta)-L(0)\|\le4(e^{|z|}-1)\le8|z|$. Set $r_0=g/32$. The resolvent contour $|w|=g/2$ stays invertible for $|z|\le r_0$ since the perturbation norm is at most $g/4$ and the unperturbed inverse norm is at most $2/g$. The Riesz projection has rank one by continuity from zero, and its eigenvalue is analytic inside this disk and bounded in modulus by $g/2$. For real $k$ with $|k|\le r_0/2$, the resolvent identity integrated on the circle gives
+\begin{equation}
+ \|P(k)-P(0)\|\le\frac{16}{g}|k|=:C_P|k|.
+ \tag{REC.002S.20}
+\end{equation}
+Indeed the two resolvent norms are bounded by $4/g$ and $2/g$, the circle radius is $g/2$, and the perturbation is bounded by $4|k|$. The branch is even because $L(-z\theta)=L(z\theta)^T$ and the isolated eigenvalue is unique. The quadratic coefficient is REC-F's exact $\mathsf D_*$. Applying the elementary Cauchy coefficient bound on radius $r_0$ and summing all orders at least four for $|z|\le r_0/2$ gives a uniform directional bound
+\begin{equation}
+ |\lambda(k)-k^T\mathsf D_*k|\le C_4 |k|^4,\qquad
+ C_4=g/r_0^4 .
+ \tag{REC.002S.21}
+\end{equation}
+No numerical Bloch fitting is used.
+
+\section{Counting-to-volume identification and strong convergence}
+Let $e_0=(1,\ldots,1)/\sqrt{24}$, and use the Fourier convention with norm measure $dk/(2\pi)^3$ on the Brillouin torus and $d\xi/(2\pi)^3$ in the continuum. For a scalar continuum wavepacket band-limited to $|\xi|\le M$, define the discrete comparison $\mathcal J_\epsilon f$ by its Bloch transform
+\begin{equation}
+ (\widehat{\mathcal J_\epsilon f})(k)=
+ \epsilon^{-3/2}\widehat f(k/\epsilon)e_0 .
+ \tag{REC.002S.22}
+\end{equation}
+For $\epsilon M<\pi$, it is an isometry on this band-limited subspace by change of variables; equivalently $(\mathcal J_\epsilon f)_n=\epsilon^{3/2} f(\epsilon n)e_0$. The amplitude factor follows from counting and the physical cell volume; it is a mathematical isometric dictionary for this sector only, not a choice of many-body physical source.
+
+Let $E_\epsilon$ embed the lattice into $L^2(\mathbb R^3;\mathbb C^{24})$ by $E_\epsilon\psi(x)=\epsilon^{-3/2}\psi_n$ in the half-open cube $\epsilon(n+[0,1)^3)$. This is an exact isometry, with adjoint $E_\epsilon^*$ given by the correspondingly normalized cell integral. Sampling Parseval on the band-limited difference $f(x+s)-f(x)$ and $|e^{i\xi\cdot s}-1|\le M|s|$ give
+\begin{equation}
+ \|E_\epsilon\mathcal J_\epsilon f-f e_0\|\le\epsilon M\|f\| .
+ \tag{REC.002S.23}
+\end{equation}
+Indeed its squared norm equals $\epsilon^{-3}\int_{[0,\epsilon)^3}\|f(\cdot+s)-f\|^2ds$ and the mean of $|s|^2$ on that cube is $\epsilon^2$. In particular $\|E_\epsilon^*(f e_0)-\mathcal J_\epsilon f\|\le\epsilon M\|f\|$ since $E_\epsilon^*E_\epsilon=I$.
+
+The limiting continuum Hamiltonian on scalar amplitudes, with its self-adjoint Fourier-multiplier realization, is
+\begin{equation}
+ H_*=-D_0\sum_{i,j}(\mathsf D_*)^{ij}\partial_i\partial_j,
+ \qquad \widehat{H_* f}(\xi)=D_0\xi^T\mathsf D_*\xi\widehat f(\xi).
+ \tag{REC.002S.24}
+\end{equation}
+Let $U_*(t)=e^{-itH_*/\hbar}$. The exact Bloch dynamics applied to $e_0$ differs from the scalar lowest-band phase by at most $2\|(I-P(k))e_0\|\le2C_P|k|$ in norm, by decomposing into the lowest band and its orthogonal complement. Furthermore (S.21) gives on $k=\epsilon\xi$
+\begin{equation}
+ |A_\epsilon\lambda(\epsilon\xi)-D_0\xi^T\mathsf D_*\xi|
+ \le |A_\epsilon\epsilon^2-D_0|\|\mathsf D_*\| M^2+
+ C_4 A_\epsilon\epsilon^4 M^4.
+ \tag{REC.002S.25}
+\end{equation}
+Since $|e^{ix}-e^{iy}|\le|x-y|$, we obtain
+\begin{theorem}
+For band-limited $f$, $\epsilon M\le r_0/2$, and any fixed $T>0$,
+\begin{align}
+ &\sup_{|t|\le T}\|E_\epsilon e^{-it K_\epsilon/\hbar}E_\epsilon^*(f e_0)
+                  -(U_*(t)f)e_0\|\nonumber\\
+ &\quad\le\Big[(2+2C_P)\epsilon M+
+ \frac{T}{\hbar}\big(|A_\epsilon\epsilon^2-D_0|\|\mathsf D_*\| M^2+
+ C_4 A_\epsilon\epsilon^4 M^4\big)\Big]\|f\|.
+ \tag{REC.002S.26}
+\end{align}
+For arbitrary $f\in L^2(\mathbb R^3)$ the same evolution converges strongly, uniformly on bounded time intervals, by approximating $f$ by its Fourier cutoff and adding twice the $L^2$ norm of the omitted tail.
+\end{theorem}
+\begin{proof}
+Apply (S.23) initially, compare the two Bloch evolutions via (S.20), (S.25) and Plancherel, and apply (S.23) finally to the continuum-evolved band-limited profile. Both embedded evolutions are contractions/isometries on their respective spaces so the tail estimate follows. For each fixed $M$, $A_\epsilon\epsilon^4=(A_\epsilon\epsilon^2)\epsilon^2\to0$; all coefficient errors vanish in the assumed scale. Then take $M\to\infty$. This proves time-dependent convergence in a specified common Hilbert-space embedding, not a claim of global homogenization or convergence of the full interacting model.
+\end{proof}
+
+\section{Macroscopic transfer and causal obstruction in the scalar comparator}
+For positive $t$, the anisotropic Schr\"odinger kernel obtained by Fourier Gaussian integration is
+\begin{equation}
+ (U_*(t)f)(x)=\frac{\int e^{i(x-y)^T\mathsf D_*^{-1}(x-y)/(4s)} f(y)\,dy}
+                     {(4\pi i s)^{3/2}\sqrt{\det\mathsf D_*}},
+ \qquad s=D_0t/\hbar>0 .
+ \tag{REC.002S.27}
+\end{equation}
+For nonzero smooth compactly supported $f$, this function is real analytic in $x$: remove the nonzero quadratic phase in $x$, leaving a Fourier transform of $e^{iy^T\mathsf D_*^{-1}y/(4s)}f(y)$ with compact support, which extends entire by differentiating under the integral. It cannot vanish on any nonempty open region, since an analytic function vanishing on an open set vanishes identically on connected $\mathbb R^3$, contradicting unitarity. Thus choose any nonempty bounded open $V$ at strictly positive distance from $\operatorname{supp} f$, and let $\Pi_{V,\epsilon}$ project onto period cells contained in $V$. Then
+\begin{equation}
+ \boxed{\lim_{\epsilon\to0}\|\Pi_{V,\epsilon}e^{-itK_\epsilon/\hbar}
+                 E_\epsilon^*(f e_0)\|^2
+          =\|\mathbf1_V U_*(t)f\|^2>0\qquad(t>0).}
+ \tag{REC.002S.28}
+\end{equation}
+The initial discrete state is supported only in cells meeting the support of $f$, while the final cells lie in $V$. Their distances remain positive for sufficiently small $\epsilon$. The strong convergence (S.26) and cell-union indicator converging pointwise almost everywhere to $\mathbf1_V$ prove (S.28) by dominated convergence. If $\|f\|=1$, the initial discrete norm tends to one; unit-preparing it does not change the limiting probability. This is actual nonzero macroscopic one-particle amplitude transport in the exact periodic scalar benchmark under the candidate scale, not an interacting ground-state retarded energy-flux measurement.
+
+It also obstructs finite causal propagation for this comparator under that same dictionary: for every finite proposed speed choose $t>0$ and a nonempty open $V$ beyond its cone from the support of $f$; (S.28) remains strictly positive. Equivalently the quadratic limiting generator has group velocity $2D_0\mathsf D_*\xi/\hbar$, unbounded as $|\xi|\to\infty$. This does not contradict a discrete finite-velocity envelope at each fixed resolution; its coefficient need not stay bounded under the chosen scaling. Nor does it rule out a distinct emergent relativistic sector. It gives a constructive continuum propagation result that fails the required common finite causal geometry.
+
+\section{Acceptance}
+The actual many-body result is an extensive UV source-frame obstruction and a common-scale incompatibility for the explicitly defined local mixed-current family within the REC-R coupling wedge, including smoothly normalized conserved densities at bounded microscopic velocity coefficient. The scalar periodic reference yields a quantitative, nonrelativistic amplitude-transfer limit only. The half-filled fixed smooth-source positive interior witness, nonzero separated physical collective response, independently derived clock and source normalization, and extension of REC-R coercivity outside its sufficient region are still open; neither REC-N companion infrared control nor REC-Q signed cross criterion is inferred. The full SM/GR gates, including SLR-DIM-003, remain open. A physical low-energy source must be constructed with an intrinsically scale-selective or singular source map and satisfy independently derived conserved flux, spectral and spatial response obligations; the present necessary rank bound alone does not supply such a map. Replay checks the geometry, corrector and exact finite algebra. The operator, analytic perturbation, convergence and ground-state theorems remain analytical; Lean checks scoped scalar/finite algebra, and no numerical interacting ground state or a physical clock is claimed.
+\end{document}

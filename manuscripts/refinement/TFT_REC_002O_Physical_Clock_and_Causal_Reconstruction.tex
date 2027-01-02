@@ -1,0 +1,160 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{This From That --- Unity Without Degeneracy\\
+\large TFT--REC--002O: Physical Clock, Geometric Scale and Causal Reconstruction}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\section{Canonical setting and scale conventions}
+Continue directly from verified, unmerged REC--002N head
+\texttt{0316f11f8abebff163b2d7b650dad43890bf3080}.
+Retain exactly FM.14--19 on the closed four-regular REC--002E graph family with $N_m$ sites and $2N_m$ edges. The original couplings are fixed; to test what a possible derived scale law would have to do, allow $a_m\ne0,U_m,\kappa_m>0$ as diagnostic variables in the same Hamiltonian form, not as a claimed canonical flow. For a common clock $t_{\rm micro}=\tau_m t_{\rm phys}$, $\tau_m>0$, define
+\begin{equation}
+\boxed{\widetilde H_m=\tau_m H_m,\quad
+A_m=\tau_m|a_m|,\quad u_m=\tau_m U_m,\quad b_m=\tau_m\kappa_m,\quad
+\widetilde K_m=\tau_m(H_m-E_{0,m}).}
+\tag{REC.002O.01}
+\end{equation}
+Here $b_m$ is the electric coupling in clock units, not REC--002F's extensive one-particle Hubbard shift. Units of $\hbar$ are preserved; the generator of the common clock is $\widetilde H_m$. A clock alone cannot alter dimensionless coupling ratios. No separate clock is assigned to different sectors.
+
+\section{Necessary joint scale for the exact benchmark sectors}
+In the REC--002F identity-spin negative-hopping periodic affine comparator, let $\epsilon_m=\lambda_m/m$ be the physical period spacing for a common positive length conversion $\lambda_m$. For fixed physical covector $\xi$, $k=\epsilon_m\xi$, and assume $\epsilon_m\to0$. This is a local affine comparison, not a global identification of the curved domain. The exact triangular electric excitation (zero- or specified one-fermion ground reference) and the scalar bulk dispersion above its own reference give
+\begin{equation}
+\boxed{B_m=3 b_m,\qquad
+\Delta\widetilde E_m(\xi)=A_m\epsilon_m^2\xi^T\mathsf D_*\xi+
+O(A_m\epsilon_m^4|\xi|^4),\qquad
+\mathsf D_*=\tfrac1{72}(I+\mathbf1\mathbf1^T).}
+\tag{REC.002O.02}
+\end{equation}
+The eigenvalue expansion is analytic and even as in REC.002F.13--16. For any fixed nonzero $\xi$, the relative remainder is $O(\epsilon_m^2|\xi|^2)$ by strict positivity of $\mathsf D_*$. Therefore retaining both a strictly positive finite flux energy $B_*$ and a strictly positive finite quadratic coefficient $D_0$ requires and is sufficient for these two benchmark energy scales alone that
+\begin{equation}
+\boxed{b_m\to B_*/3,\qquad A_m\epsilon_m^2\to D_0,\qquad
+\frac{\kappa_m}{|a_m|\epsilon_m^2}\to\frac{B_*}{3D_0}.}
+\tag{REC.002O.03}
+\end{equation}
+In particular $A_m\to\infty$ and $b_m/A_m\to0$, independently of the choice of $u_m$. A fixed original coupling ratio cannot satisfy this result for any common clock and vanishing period spacing; the special uniform-scaling obstruction of REC.002I.14--15 is recovered. For a fixed length conversion, the required relative electric-to-hopping ratio is of order $m^{-2}$. One can choose an algebraic nonuniform coupling sequence meeting (03), but that is an assumption, not a derivation from FM.18. No common sector energy reference is imposed across different conserved particle numbers.
+
+\section{Actual half-filled ground state: coercivity of the second density moment}
+At each size in the actual half-filled physical sector use the entire ground projector $P_0$ and the ground trace $\rho=P_0/\operatorname{rank}P_0$ (the following estimates also apply to each true ground vector). Let $\bar\nu_n$ be the per-site averaged positive-energy spectral measure of $n_x-24$ for $\widetilde K_m$, and let $M_j=\int E^j d\bar\nu_n$; all symbols below refer to this size. REC.002G.07--10 apply pointwise to the clock couplings, for arbitrary prescribed unitary spin transports:
+\begin{equation}
+\begin{gathered}
+M_1=-\tau a\operatorname{Tr}(\rho T)/N\ge c,quad
+c=\frac{\sqrt{D^2+192A^2}-D}{4}>0,\
+ D=u+3b/4,\quad c^2+Dc/2=12A^2,\quad
+M_0\le576,\quad M_2\le9216A^2 .
+\end{gathered}
+\tag{REC.002O.04}
+\end{equation}
+Here and below suppress the index $m$. The variational upper bound $\widetilde E_0\le0$ and nonnegativity of electric and Hubbard energies imply $\operatorname{Tr}(\rho\widetilde H_U)/N\le M_1$. Introduce the flag defects $d_{xf}=(n_{xf\uparrow}+n_{xf\downarrow}-1)^2$ (commuting projections) and $d=N^{-1}\sum_{x,f}\operatorname{Tr}(\rho d_{xf})=2\operatorname{Tr}(\rho\widetilde H_U)/(Nu)$. Since $(n_x-24)^2\le24\sum_f d_{xf}$, removal of the full ground block can only decrease the preparation norm. Thus
+\begin{equation}
+\boxed{M_0\le24d\le48M_1/u.}
+\tag{REC.002O.05}
+\end{equation}
+Cauchy--Schwarz for the averaged positive measure gives $M_1^2\le M_0M_2$. With $M_1>0$ this implies the two independent estimates
+\begin{equation}
+\boxed{c^2\le576 M_2,\qquad uc\le48 M_2.}
+\tag{REC.002O.06}
+\end{equation}
+Taking $x=\sqrt{M_2}/A$ and $k=b/A$, use (04),(06) and $c\le24\sqrt{M_2}$:
+\begin{equation}
+\boxed{12\le600x^2+9kx.}
+\tag{REC.002O.07}
+\end{equation}
+Hence if $0<b\le A$ (in particular eventually along (03)), $x\ge1/8$: if $x<1/8$, the right side is at most $600/64+9/8=10.5<12$. We obtain the size- and Hubbard-independent lower bound
+\begin{equation}
+\boxed{\frac{A_m^2}{64}\le M_2\le9216A_m^2\quad(b_m\le A_m).}
+\tag{REC.002O.08}
+\end{equation}
+This is a true interacting half-filled ground-state result, without a gap or perturbation hypothesis. Neither number-density first-moment uniformity under arbitrary parameter flow nor a many-body dispersion is inferred. The numerical constant is a nonsharp derived bound.
+
+\section{High-energy escape and a no-go for scalar current normalization}
+Use the exact dynamical derivative in the common clock, $\widetilde j_x=i[\widetilde H,n_x]/\hbar$ (a local number-current divergence, not an energy flux or electromagnetic field). REC.002J.02 gives $d\bar\nu_{\widetilde j}=E^2d\bar\nu_n/\hbar^2$. For $R_m=A_m/384$ the contribution below $R_m$ is at most $576R_m^2/\hbar^2=A_m^2/(256\hbar^2)$. Thus
+\begin{equation}
+\boxed{\bar\nu_{\widetilde j}([A_m/384,\infty))
+\ge\frac{3A_m^2}{256\hbar^2},\qquad
+\bar\nu_{\widetilde j}((0,\infty))\le\frac{9216A_m^2}{\hbar^2}.}
+\tag{REC.002O.09}
+\end{equation}
+This is high-energy spectral weight, not merely a divergent upper moment. For any scalar source amplitude $z_m$ applied to the local divergence (or inherited by differentiating the same scaled local density), suppose the positive-energy total spectral weight is bounded by $J_\mathrm{max}<\infty$. Then
+\begin{equation}
+\boxed{z_m^2\le\frac{64\hbar^2 J_\mathrm{max}}{A_m^2},\qquad
+\bar\nu_{z_m\widetilde j}((0,R])\le
+\frac{36864 J_\mathrm{max}R^2}{A_m^2}\quad\text{for every fixed }R>0.}
+\tag{REC.002O.10}
+\end{equation}
+On a sequence with $A_m\to\infty$ and $b_m\le A_m$, any such bounded family has zero measure on every fixed bounded energy interval in the limit. There is no scalar amplitude (even chosen independently of the clock) yielding a finite tight limit with nonzero positive-energy current mass. If $z_m A_m\to0$ all weight vanishes by (09); if $|z_m|A_m$ is bounded below along a subsequence, (09) yields weight escaping to infinity. Tight here means uniformly negligible positive-energy tails at large fixed cutoffs, including the full positive measure, not just vague convergence on compact intervals. In particular any sequence meeting both benchmark scales (03) cannot simultaneously retain a nonzero finite tight local number-current spectral measure, for \emph{any} positive Hubbard coupling sequence. The result does not rule out a finite-energy component of an unbounded measure, a justified subtraction/projection of the high-energy component, or a different collective source.
+
+\section{Independent density-weight dichotomy and strong-Hubbard estimate}
+A stronger direct estimate on $M_0$ uses the local defect projections. For edge $e=xy$, let $P_e$ project onto configurations where every flag at both endpoints is singly occupied, $Q_e=1-P_e$. Regardless of spin and projectivity, a hop changes two site numbers and $P_eT_eP_e=0$. The projectors commute with the gauge projection; equivalently the estimates hold before restricting. By Cauchy--Schwarz in the state and $\|T_e\|\le48$,
+\begin{equation}
+|\langle T_e\rangle|\le 2\|T_e\|\sqrt{\langle Q_e\rangle},\qquad
+\sum_e\langle Q_e\rangle\le4Nd.
+\tag{REC.002O.11}
+\end{equation}
+The first inequality follows from $T_e=Q_eT_e+P_e T_e Q_e$. The second follows from commuting defect projections, $Q_e\le\sum_{v=x,y;f}d_{vf}$ and degree four. Sum with Cauchy--Schwarz over $2N$ edges and apply $d\le2M_1/u$ from (05):
+\begin{equation}
+\boxed{M_1\le96 A\sqrt{8d}\le384A\sqrt{M_1/u},
+\quad M_1\le147456 A^2/u,
+\quad M_0\le7077888(A/u)^2.}
+\tag{REC.002O.12}
+\end{equation}
+The constants are not sharp. This is a nonperturbative uniform charge-fluctuation upper bound for the actual half-filled ground state, with no small extensive hopping assumption. If $u_m/A_m\to\infty$, the entire unscaled positive-energy density weight collapses; its current's fixed-window weight also collapses by $E^2/\hbar^2$ on bounded energies, despite (09) when $b_m\le A_m$.
+
+Conversely on any subsequence with $u_m/A_m\le L<\infty$ and $b_m/A_m\le1$, set
+\begin{equation}
+\begin{gathered}
+c_L=\frac{\sqrt{(L+3/4)^2+192}-(L+3/4)}4,\quad
+d_L=c_L/(4\cdot576),\quad R_L=4\cdot9216/c_L,\quad
+w_L=c_L^2/(8\cdot9216),\\
+\boxed{\bar\nu_n([d_L A_m,R_L A_m])\ge w_L>0.}
+\end{gathered}
+\tag{REC.002O.13}
+\end{equation}
+Indeed $M_1\ge c_L A_m$, and the spectral split of REC.002G.11--13, with $M_2\le9216 A_m^2$, gives (13). If $A_m\to\infty$, any unscaled density measure with a tight limit must therefore have $u_m/A_m\to\infty$ (otherwise a bounded-ratio subsequence contradicts tightness). But in that case (12) forces zero total weight. This establishes a separate unscaled density tightness obstruction. No assumption about the actual behavior at fixed positive energy on bounded-ratio subsequences is made.
+
+\section{Scale-free dispersion test against gapless relativistic reference}
+For fixed nonzero $\xi$ in the local affine comparator, use (02) at $\xi$ and $2\xi$:
+\begin{equation}
+\boxed{\frac{\Delta\widetilde E_m(2\xi)}
+{\Delta\widetilde E_m(\xi)}\longrightarrow4.}
+\tag{REC.002O.14}
+\end{equation}
+This limit is independent of the common clock and positive hopping amplitude, for any vanishing period spacing. A massless relativistic reference branch has $E_{\rm ref}(\xi)=\hbar c_*\sqrt{g^{ij}\xi_i\xi_j}$ in a positive spatial metric at a local inertial point; the corresponding ratio is two. This is a scale-free obstruction to identifying THIS scalar gapless dispersion with an independently reconstructed photon or transverse-traceless massless gravitational branch through the same linear covector dictionary. If (03) holds, the gapless squared frequency is proportional to $(\xi^T\mathsf D_*\xi)^2$, quartic rather than quadratic in $\xi$, so the specified continuum scalar branch cannot furnish the finite universal hyperbolic principal symbol SLR--DIM--003. This is not a test of actual SM/GR sources in the unknown many-body continuum; different sectors, different derived dynamics or a justified source dictionary remain necessary. A gapped nonrelativistic approximation is not the massless reference used here.
+
+\section{REC--002N infrared obligation under clock changes}
+Under a homogeneous positive factor $s_m$ multiplying an entire fixed-ratio Hamiltonian, the physical projectors and ground trace are unchanged. Each allocated local energy multiplies by $s_m$, so the mixed-path energy current $J$ of REC--002L multiplies by $s_m^2$, while its dimensionless hopping companion $B$ is unchanged. For a positive energy set $W$ and all sizes,
+\begin{equation}
+\boxed{\mu_{B,s}(W)=\mu_B(W/s),\qquad
+\mu_{J,s}(W)=s^4\mu_J(W/s),\qquad Q_s=s^5Q,\quad \Xi_s=\Xi/s.}
+\tag{REC.002O.15}
+\end{equation}
+In this notation $Q$ is the mixed-path current first moment, not a Hubbard or source projector. The dimensionless threshold from REC--002M/N is unchanged under such a scaling, and for general parameter choices pointwise equals
+\begin{equation}
+\boxed{\frac{F^2}{U_J}=\frac{(c/A)^2}{27648},\qquad
+\gamma=\frac{(c/A)^2}{27648\cdot8\cdot4608}.}
+\tag{REC.002O.16}
+\end{equation}
+Here $F=Ac/(8\hbar)$, $U_J=432A^4/\hbar^2$, $\gamma$ is REC.002N.10's source-frame threshold; no confusion with the physical Hubbard energy $u$ is intended. For $u/A\to\infty$ and bounded $b/A$, the threshold shrinks to zero. The actual low-energy companion weight and uniform mixed-current first moment at fixed canonical couplings remain open. A homogeneous clock change merely moves the energy window; changing ratios changes the actual vacuum and requires new infrared estimates. No bound on the mixed-path companion is inferred from the number-density bounds.
+
+\section{Strong-Hubbard obstruction for smooth collective density response}
+The local defect argument also improves the previously established smooth first-moment bound in the strong-Hubbard regime. Indeed (11),(12) and $d\le2M_1/u$ imply
+$N^{-1}\sum_e|\langle T_e\rangle|\le96\sqrt{8d}\le147456 A/u$.
+For a real Lipschitz sample $f$ in the common geometric conversion with $|f_x-f_y|\le L_f^*\epsilon_m$ along an edge, let $O_{f,m}=N_m^{-1/2}\sum_x f_x(n_x-24)$ as in REC.002G.15. The exact signed first-moment rule REC.002G.16 in clock units, with no assumption that individual bond weights are positive, yields
+\begin{equation}
+\boxed{0\le M_1(O_{f,m})\le (L_f^*)^2
+\min(48A_m\epsilon_m^2,\,73728 A_m^2\epsilon_m^2/u_m).}
+\tag{REC.002O.17}
+\end{equation}
+The geometric edge bound follows from the same uniformly shape-controlled cell family and common length conversion; no physical source normalization is inferred. By commutativity of the densities at time zero and weighted spectral Cauchy--Schwarz as in REC.002I.04--05,
+\begin{equation}
+\boxed{\sup_{0\le t\le T}|\chi^{\rm ret}_{fg,m}(t)|
+\le\frac{147456T L_f^* L_g^*}{\hbar^2}
+\frac{A_m^2\epsilon_m^2}{u_m}.}
+\tag{REC.002O.18}
+\end{equation}
+If $A_m\epsilon_m^2$ stays bounded, increasing $u_m/A_m$ without bound forces this entire smooth density retarded response to freeze on every finite time interval. In particular, under the scalar/flux scaling (03), a nonzero such smooth response bounded below on a subsequence forces $u_m/A_m$ to remain bounded on that subsequence. Equation (13) then guarantees a positive ultraviolet-escaping unscaled local density measure on that subsequence. This does not exclude smooth response when the ratio is bounded; its finite-energy spectral weight and spacetime propagation remain open. Nor does it exclude different, independently derived collective normalizations or a source map projecting away escaping local weight.
+\section{Conclusion}
+The common scale comparison now has a three-sector obstruction: if both exact benchmark scalar and flux energies survive, the half-filled local number-current measure cannot converge to a nonzero finite tight measure by scalar normalization. There is also an independent massless-dispersion ratio obstruction and quantitative strong-Hubbard local and smooth density bounds. These are scoped tests of specified observables and sector references, not a proof that all continuum routes fail. No physical clock or geometric normalization has been independently selected. FM.18 does not specify a parameter-flow rule on the externally refined geometry; candidate laws remain hypotheses rather than physical constants. See the matching gate document for the next physical and reverse reconstruction obligations. Operator and spectral proofs here are analytical. Scoped Lean verifies scalar identities/inequalities; exact replay checks underlying local occupation identities, rational comparisons and the periodic corrector, not an interacting ground-state eigensolver or a continuum propagation computation.
+\end{document}

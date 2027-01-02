@@ -1,0 +1,215 @@
+{
+  "filters": {
+    "equal_first_moment_examples": [
+      {
+        "UV": {
+          "density_mass": "1",
+          "energy": "1",
+          "filtered_current_mass": "1/4",
+          "first_moment": "1"
+        },
+        "interior": {
+          "density_mass": "1",
+          "energy": "1",
+          "filtered_current_mass": "1/4",
+          "first_moment": "1"
+        },
+        "m": 1,
+        "soft": {
+          "density_mass": "1",
+          "energy": "1",
+          "filtered_current_mass": "1/4",
+          "first_moment": "1"
+        }
+      },
+      {
+        "UV": {
+          "density_mass": "1/2",
+          "energy": "2",
+          "filtered_current_mass": "2/25",
+          "first_moment": "1"
+        },
+        "interior": {
+          "density_mass": "1",
+          "energy": "1",
+          "filtered_current_mass": "1/4",
+          "first_moment": "1"
+        },
+        "m": 2,
+        "soft": {
+          "density_mass": "2",
+          "energy": "1/2",
+          "filtered_current_mass": "8/25",
+          "first_moment": "1"
+        }
+      },
+      {
+        "UV": {
+          "density_mass": "1/4",
+          "energy": "4",
+          "filtered_current_mass": "4/289",
+          "first_moment": "1"
+        },
+        "interior": {
+          "density_mass": "1",
+          "energy": "1",
+          "filtered_current_mass": "1/4",
+          "first_moment": "1"
+        },
+        "m": 4,
+        "soft": {
+          "density_mass": "4",
+          "energy": "1/4",
+          "filtered_current_mass": "64/289",
+          "first_moment": "1"
+        }
+      },
+      {
+        "UV": {
+          "density_mass": "1/16",
+          "energy": "16",
+          "filtered_current_mass": "16/66049",
+          "first_moment": "1"
+        },
+        "interior": {
+          "density_mass": "1",
+          "energy": "1",
+          "filtered_current_mass": "1/4",
+          "first_moment": "1"
+        },
+        "m": 16,
+        "soft": {
+          "density_mass": "16",
+          "energy": "1/16",
+          "filtered_current_mass": "4096/66049",
+          "first_moment": "1"
+        }
+      },
+      {
+        "UV": {
+          "density_mass": "1/64",
+          "energy": "64",
+          "filtered_current_mass": "64/16785409",
+          "first_moment": "1"
+        },
+        "interior": {
+          "density_mass": "1",
+          "energy": "1",
+          "filtered_current_mass": "1/4",
+          "first_moment": "1"
+        },
+        "m": 64,
+        "soft": {
+          "density_mass": "64",
+          "energy": "1/64",
+          "filtered_current_mass": "262144/16785409",
+          "first_moment": "1"
+        }
+      },
+      {
+        "UV": {
+          "density_mass": "1/256",
+          "energy": "256",
+          "filtered_current_mass": "256/4295098369",
+          "first_moment": "1"
+        },
+        "interior": {
+          "density_mass": "1",
+          "energy": "1",
+          "filtered_current_mass": "1/4",
+          "first_moment": "1"
+        },
+        "m": 256,
+        "soft": {
+          "density_mass": "256",
+          "energy": "1/256",
+          "filtered_current_mass": "16777216/4295098369",
+          "first_moment": "1"
+        }
+      }
+    ],
+    "exact_filter_inequalities": 144
+  },
+  "geometries": {
+    "16-cell/m=1": {
+      "cells": 64,
+      "illustrative_first_moment": "57/16384",
+      "links": 128,
+      "sample_edge_L": "1/16"
+    },
+    "16-cell/m=2": {
+      "cells": 512,
+      "illustrative_first_moment": "2223/65536",
+      "links": 1024,
+      "sample_edge_L": "1/4"
+    },
+    "16-cell/m=4": {
+      "cells": 4096,
+      "illustrative_first_moment": "20561/524288",
+      "links": 8192,
+      "sample_edge_L": "1/4"
+    },
+    "5-cell/m=1": {
+      "cells": 20,
+      "illustrative_first_moment": "57/5120",
+      "links": 40,
+      "sample_edge_L": "1/16"
+    },
+    "5-cell/m=2": {
+      "cells": 160,
+      "illustrative_first_moment": "2223/20480",
+      "links": 320,
+      "sample_edge_L": "1/4"
+    },
+    "5-cell/m=3": {
+      "cells": 540,
+      "illustrative_first_moment": "16267/138240",
+      "links": 1080,
+      "sample_edge_L": "1/4"
+    },
+    "5-cell/m=4": {
+      "cells": 1280,
+      "illustrative_first_moment": "20561/163840",
+      "links": 2560,
+      "sample_edge_L": "1/4"
+    },
+    "5-cell/m=8": {
+      "cells": 10240,
+      "illustrative_first_moment": "311389/2621440",
+      "links": 20480,
+      "sample_edge_L": "1/4"
+    },
+    "600-cell/m=1": {
+      "cells": 2400,
+      "illustrative_first_moment": "19/204800",
+      "links": 4800,
+      "sample_edge_L": "1/16"
+    },
+    "600-cell/m=2": {
+      "cells": 19200,
+      "illustrative_first_moment": "741/819200",
+      "links": 38400,
+      "sample_edge_L": "1/4"
+    }
+  },
+  "matrix": {
+    "compressed_commutator_01": "3",
+    "compressed_commutator_nonzero": true,
+    "compressed_first_moment": "1",
+    "discarded_contact": "4",
+    "filtered_transition_checks": 16,
+    "full_first_moment": "5",
+    "scope": "finite illustrative matrices; commutator without i/hbar for rational replay"
+  },
+  "moment_cases": {
+    "concentration_checks": 9,
+    "finite_time_constant": "1/19200",
+    "mean_ratio": "2",
+    "one_atom_variance": "0",
+    "variances": [
+      "1",
+      "4"
+    ]
+  },
+  "scope": "Exact illustrative spectral/compression matrices, rational low/high filter bounds, moment concentration and sampled geometry; no actual interacting spectra, physical projection or dispersion computed."
+}

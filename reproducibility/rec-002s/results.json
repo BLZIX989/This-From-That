@@ -1,0 +1,242 @@
+{
+  "geometry": {
+    "16-cell/m=1": {
+      "anchors_with_three_sources": 64,
+      "edges": 128,
+      "endpoint_incidences": 384,
+      "hopping_edge_incidences": 1536,
+      "link_coordinate_incidences": 384,
+      "mixed_paths": 192,
+      "tetrahedra": 64
+    },
+    "16-cell/m=2": {
+      "anchors_with_three_sources": 512,
+      "edges": 1024,
+      "endpoint_incidences": 3072,
+      "hopping_edge_incidences": 12288,
+      "link_coordinate_incidences": 3072,
+      "mixed_paths": 1536,
+      "tetrahedra": 512
+    },
+    "16-cell/m=4": {
+      "anchors_with_three_sources": 4096,
+      "edges": 8192,
+      "endpoint_incidences": 24576,
+      "hopping_edge_incidences": 98304,
+      "link_coordinate_incidences": 24576,
+      "mixed_paths": 12288,
+      "tetrahedra": 4096
+    },
+    "5-cell/m=1": {
+      "anchors_with_three_sources": 20,
+      "edges": 40,
+      "endpoint_incidences": 120,
+      "hopping_edge_incidences": 480,
+      "link_coordinate_incidences": 120,
+      "mixed_paths": 60,
+      "tetrahedra": 20
+    },
+    "5-cell/m=2": {
+      "anchors_with_three_sources": 160,
+      "edges": 320,
+      "endpoint_incidences": 960,
+      "hopping_edge_incidences": 3840,
+      "link_coordinate_incidences": 960,
+      "mixed_paths": 480,
+      "tetrahedra": 160
+    },
+    "5-cell/m=3": {
+      "anchors_with_three_sources": 540,
+      "edges": 1080,
+      "endpoint_incidences": 3240,
+      "hopping_edge_incidences": 12960,
+      "link_coordinate_incidences": 3240,
+      "mixed_paths": 1620,
+      "tetrahedra": 540
+    },
+    "5-cell/m=4": {
+      "anchors_with_three_sources": 1280,
+      "edges": 2560,
+      "endpoint_incidences": 7680,
+      "hopping_edge_incidences": 30720,
+      "link_coordinate_incidences": 7680,
+      "mixed_paths": 3840,
+      "tetrahedra": 1280
+    },
+    "5-cell/m=8": {
+      "anchors_with_three_sources": 10240,
+      "edges": 20480,
+      "endpoint_incidences": 61440,
+      "hopping_edge_incidences": 245760,
+      "link_coordinate_incidences": 61440,
+      "mixed_paths": 30720,
+      "tetrahedra": 10240
+    },
+    "600-cell/m=1": {
+      "anchors_with_three_sources": 2400,
+      "edges": 4800,
+      "endpoint_incidences": 14400,
+      "hopping_edge_incidences": 57600,
+      "link_coordinate_incidences": 14400,
+      "mixed_paths": 7200,
+      "tetrahedra": 2400
+    },
+    "600-cell/m=2": {
+      "anchors_with_three_sources": 19200,
+      "edges": 38400,
+      "endpoint_incidences": 115200,
+      "hopping_edge_incidences": 460800,
+      "link_coordinate_incidences": 115200,
+      "mixed_paths": 57600,
+      "tetrahedra": 19200
+    }
+  },
+  "periodic": {
+    "D_star": [
+      [
+        "1/36",
+        "1/72",
+        "1/72"
+      ],
+      [
+        "1/72",
+        "1/36",
+        "1/72"
+      ],
+      [
+        "1/72",
+        "1/72",
+        "1/36"
+      ]
+    ],
+    "determinant": "1/93312",
+    "diameter": 4,
+    "edge_displacements": [
+      [
+        [
+          0,
+          -1,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          0,
+          -1
+        ],
+        2
+      ],
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        42
+      ],
+      [
+        [
+          0,
+          1,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        2
+      ]
+    ],
+    "edge_orbits": 48,
+    "gap_floor": "1/46",
+    "nonzero_displacement_norm_squared": 1,
+    "projection_Lipschitz_constant": "736",
+    "quadratic_form_cases": 125,
+    "quartic_remainder_constant": "102064193536",
+    "r0": "1/1472",
+    "unordered_pairs_checked": 276,
+    "vertices": 24
+  },
+  "rank": {
+    "B8": 13121,
+    "Gram_cap": "407906628820992",
+    "L_star": 31234,
+    "band_d": "1/2304",
+    "band_r": 2247696589824,
+    "beta": "1/17981572718592",
+    "energy_weighted_Gram_cap": 177042807648,
+    "illustrative_rank_tests": 191,
+    "illustrative_spectra": [
+      {
+        "N": 2,
+        "source_dimension": 6,
+        "threshold_count": 2,
+        "trace": "49/8"
+      },
+      {
+        "N": 4,
+        "source_dimension": 12,
+        "threshold_count": 3,
+        "trace": "297/32"
+      },
+      {
+        "N": 8,
+        "source_dimension": 24,
+        "threshold_count": 6,
+        "trace": "297/16"
+      },
+      {
+        "N": 16,
+        "source_dimension": 48,
+        "threshold_count": 12,
+        "trace": "297/8"
+      },
+      {
+        "N": 32,
+        "source_dimension": 96,
+        "threshold_count": 24,
+        "trace": "297/4"
+      }
+    ],
+    "necessary_discarded_fraction": "1/1416342461184",
+    "soft_scale_examples": [
+      {
+        "m": 1,
+        "normalized_moment_factor": "1",
+        "soft_bound_factor": "1"
+      },
+      {
+        "m": 2,
+        "normalized_moment_factor": "1",
+        "soft_bound_factor": "1/4"
+      },
+      {
+        "m": 4,
+        "normalized_moment_factor": "1",
+        "soft_bound_factor": "1/16"
+      },
+      {
+        "m": 8,
+        "normalized_moment_factor": "1",
+        "soft_bound_factor": "1/64"
+      },
+      {
+        "m": 16,
+        "normalized_moment_factor": "1",
+        "soft_bound_factor": "1/256"
+      },
+      {
+        "m": 32,
+        "normalized_moment_factor": "1",
+        "soft_bound_factor": "1/1024"
+      }
+    ]
+  },
+  "scope": "Exact canonical mesh and periodic corrector replay, exact rational Gram rank inequalities on illustrative spectra. No actual interacting Gram diagonalization or numerical evolution."
+}

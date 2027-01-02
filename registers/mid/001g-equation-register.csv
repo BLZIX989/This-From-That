@@ -1,0 +1,8 @@
+identifier,formula,dependencies,hypotheses,evidence
+MID.001G.01,finite eight-orbit cutoff cover with mass at least 1/(2L),MID.001E.22–23; MID.001F.04; MID.001F.20–22,standard reference fine mesh and excluded region,analytic
+MID.001G.02,localized ground Rayleigh quotient <= 4LC^2 ell^2 A_m/m^2,MID.001G.01; MID.001E.22; MID.001D.23,degree four and adjacent chord bound,analytic
+MID.001G.03,quaternionic doublet has scalar compressed energy,MID.001G.02; MID.001F.20,site-local antiunitary square minus identity commuting with K_m,analytic
+MID.001G.04,16-dimensional orthonormal trial space with energy <= D A_m/m^2,MID.001G.01–03; MID.001F.04,separated supports and nearest-neighbor adjacency,analytic
+MID.001G.05,lambda_16(K_m) <= D A_m/m^2 and closed cluster count >= 16,MID.001G.04,one standard copy; min-max,analytic
+MID.001G.06,positive cluster count >= 16-r_m when r_m<16,MID.001G.05,ground rank less than sixteen,analytic
+MID.001G.07,reduced cluster count >= 4 and subquadratic gap collapse if r_m<16,MID.001G.05–06; MID.001F.09,A_m/m^2 tends to zero for gap conclusion,analytic

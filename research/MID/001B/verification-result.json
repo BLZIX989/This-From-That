@@ -1,0 +1,20 @@
+{
+  "investigation": "TFT-MID-001B",
+  "base_head": "8701b547ccef50cf6543155cd2e7177211aec41e",
+  "base_pull_request": 86,
+  "predecessor_scoped_pass": 53198160328,
+  "equations_registered": 16,
+  "finite_exact_replay": "passed locally",
+  "oriented_triangle_checks": 96,
+  "flag_triangle_checks": 24,
+  "adjoint_nullity_checks": 12,
+  "lean_declarations_staged": 10,
+  "lean_kernel_status": "10 scalar declarations compiled and audited without sorryAx",
+  "all_size_proofs": "analytical; not fully mechanized",
+  "interacting_ground_state_diagonalization": false,
+  "compiled_pdf": false,
+  "physical_identification": false,
+  "successful_scoped_pull_request_run": 53198990718,
+  "verified_source_commit": "1cb8c186d5ce0011a8a5963ae41ab843ee6b08cc",
+  "repository_integrity_job": "passed, pull-request run 53198990640"
+}

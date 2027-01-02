@@ -1,0 +1,53 @@
+{
+  "id": "TFT-SEL-002",
+  "provenance": "Recorded from prior independent exact arithmetic computation; not a new execution",
+  "vertices": 120,
+  "tetrahedra": 600,
+  "lift_vertices": 3600,
+  "lift_edges": 7200,
+  "cycle_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    45360
+  ],
+  "cycle_lengths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "identity": 23760,
+  "half_turn": 21600,
+  "other": 0,
+  "obstruction_sum": 86400,
+  "nontrivial_fraction": [
+    10,
+    21
+  ],
+  "obstruction_per_bond": 12,
+  "spin": 2,
+  "first_differing_moment": 10,
+  "moment_difference_coefficient": "-321052999680000",
+  "witness_zero_based": [
+    0,
+    44,
+    34,
+    111,
+    57,
+    51,
+    45,
+    213,
+    121,
+    900,
+    0
+  ]
+}

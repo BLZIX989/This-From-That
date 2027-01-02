@@ -1,0 +1,11 @@
+/workspace/scratch/91ad77517719/repo/formal/lean-4.19/rec-002q/Interior.lean:9:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TFT.REC.Interior.kernel_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Interior.kernel_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Interior.kernel_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Interior.kernel_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Interior.kernel_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Interior.interior_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Interior.penalty_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Interior.commutator_moment_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TFT.REC.Interior.even_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

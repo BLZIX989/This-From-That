@@ -1,0 +1,8 @@
+result,depends_on,scope
+MID.001G.01,MID-D geometry; MID-E exclusion; MID-F orbit symmetry,finite cover
+MID.001G.02,MID.001G.01; MID.001E.22,ground localization
+MID.001G.03,MID.001G.02; MID-F quaternionic symmetry,doublet
+MID.001G.04,MID.001G.01–03; MID.001F.04,orthogonal separated trial space
+MID.001G.05,MID.001G.04,min-max
+MID.001G.06–07,MID.001G.05; MID.001F.09,cluster count and conditional gap obstruction
+physical matching,REC.002N; REC.002Q; REC.002R; REC.002T; MID.001F.25,open

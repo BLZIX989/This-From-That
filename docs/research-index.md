@@ -227,3 +227,38 @@ The [combined SLR source index](../registers/slr/combined-source-index.csv) reco
 - [TFT–REC–002I: microscopic scale reconstruction and energy transport](../research/REC/002I/README.md) — smooth cross-response obstruction, exact local energy continuity and averaged-energy freezing, common-scale incompatibility for REC-F benchmark sectors; scoped local Lean verification.
 
 - [TFT–REC–002J: collective normalization and emergent physical transport](../research/REC/002J/README.md) — positive local number-current divergence, total smooth energy-current spectral collapse and variance-dependent normalization obstruction; scoped local Lean verification.
+
+- [TFT–REC–002K: ground-state energy-current survival and physical source reconstruction](../research/REC/002K/README.md) — edge number-current lower bound, uniform energy-reference shift ambiguity, invariant Schur window criterion, and exact mixed-path energy current trial activity; scoped local Lean verification.
+
+- [TFT–REC–002L: mixed-path energy-current ground-state coercivity](../research/REC/002L/README.md) — exact hopping reconstruction, uniform positive ground-trace mixed-current positive-energy weight, conditional first-moment coercivity and soft-weight alternative; scoped local Lean verification.
+
+- [TFT–REC–002M: inverse-energy susceptibility and spectral softness classification](../research/REC/002M/README.md) — cutoff and fixed-regulator coercivity tests, joint softness classification, exact companion source decomposition and ground-cluster curvature; scoped local Lean verification.
+
+- [TFT–REC–002N: ground-state infrared source control and energetic coercivity](../research/REC/002N/README.md) — exact source-frame spectrum, conditional joint infrared criterion, collective local-source transport obstruction and SM/GR matching audit; scoped local Lean verification.
+
+- [TFT–REC–002O: physical clock, geometric scale and causal reconstruction](../research/REC/002O/README.md) — joint benchmark scale constraints, true ground-state UV escape, strong-Hubbard charge and smooth-response bounds, massless dispersion rejection and physical matching gates; scoped local Lean verification.
+
+- [TFT–REC–002P: low-energy collective source transfer and dynamical exponent selection](../research/REC/002P/README.md) — continuity-preserving energy filter, contact defects and weighted response compactness, pole/residue tests and finite-time mixed-current criterion; scoped local Lean verification.
+
+- [TFT–REC–002Q: interior spectral weight and finite-time ground-state witnesses](../research/REC/002Q/README.md) — endpoint-blind Abel test, actual UV saturation of diagnostic mesh-dependent density sources, bounded-patch mixed-current criterion and scoped local Lean verification. Fixed smooth-source positivity and mixed-current coercivity remain open.
+
+- [TFT–REC–002R: local ground-state expectation certification and collective spectral coercivity](../research/REC/002R/README.md) — exact kinetic and Hubbard curvature, actual first-moment and fixed finite-energy window theorem in a sufficient coupling regime, local finite-time witness and clock-scaled UV obstruction; arbitrary ratios, signed cross and fixed smooth collective sources remain open.
+
+- [TFT–REC–002S: collective spatial transport and physical scale compatibility](../research/REC/002S/README.md) — extensive UV source rank and common-scale local response incompatibility in the REC-R wedge; quantitative scalar periodic Schrödinger propagation comparator without a finite causal cone; actual interacting macroscopic response and physical scale remain open.
+
+- [TFT–REC–002T: microscopic collective source selection and emergent causal dynamics](../research/REC/002T/README.md) — exact diagnostic filter transfer and suppression of the extensive REC-S band; analytic-strip causal no-go, bounded-time locality obstruction, and abstract delayed spectral comparator; actual positive-window, separated interacting response and physical scale remain open.
+
+- [TFT–MID–001A: microscopic physical-sector selection and common source dictionary](../research/MID/001/README.md) — exact right flag symmetry, extensive positive-energy density source rank in every isotype at fixed couplings, common external density/flux Ward identities, and identity-spin relative-sector exclusion under scalar comparator scaling. Intrinsic spin, physical dimensions, interacting transport and physical identification remain open.
+
+- [TFT–MID–001B: intrinsic spin transport, holonomy and representation selection](../research/MID/001B/README.md) — exact CAL.524 triangle half-turns, uniform absolute combined spinor connection floor, stereographic adjoint selection and local trivial/sign spinor conjugacy; actual band-edge dynamics, physical representation and refined spin-law selection remain open.
+
+- [TFT–MID–001C: global holonomy compatibility and relative spectral selection](../research/MID/001C/README.md) — exact reflection gluing criterion, certified loss of sign-adjoint compatibility and actual standard spinor relative spectral selection on the closed 16-cell second refinement, microscopic source weights and conditional smooth-source tightness. Higher-resolution and interacting transport gates remain open.
+
+- [TFT–MID–001D: refinement-stable spectral selection and physical source survival](../research/MID/001D/README.md) — all-resolution global trivial/sign isospectrality and dimensionless band-edge limit existence, exact standard antipodal doublet multiplicity, certified finite standard selection at m=3–5, exact ground-projector pair coherence criterion and smooth-source ultraviolet tightness. Limiting ordering, infrared survival and actual transport remain open.
+
+- [TFT–MID–001E: certified limiting spectral selection and macroscopic ground-projector coherence](../research/MID/001E/README.md) — complete recurrent-patch upper cover and certified positive limiting standard/trivial separation, selected ground exclusion from nonalternating coarse edges, bounded-rank collapse quantization and quantitative conditional minimal-rank source survival. Actual uniform rank, infrared survival and interacting transport remain open.
+
+- [TFT–MID–001F: ground multiplicity classification and collective source survival](../research/MID/001F/README.md) — all-resolution signed dihedral and Clifford symmetries, exact fourfold reduction, certified finite rank four at m=1–6, stronger rank-divisibility obstruction to macroscopic source collapse, exact scalar coordinate-source spectral Gram matrix and conditional uniform coherence at ranks at most twelve. Eventual rank, infrared and interacting transport remain open.
+
+- [TFT–MID–001G: uniform low-energy cluster multiplicity](../research/MID/001G/README.md) — eight separated local Kramers doublets imply a sixteen-mode min–max bound at the quadratic-scale energy, with conditional gap collapse under subquadratic scaling; analytical, synthetic exact replay only.
+- [TFT–SEL–002: exact holonomy census record](../computational/sel-002/README.md) — recovered historical census, not newly replayed.

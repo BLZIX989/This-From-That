@@ -1,0 +1,249 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry,hyperref}
+\geometry{margin=1in}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\id}[1]{\tag{MID.001D.#1}}
+\newcommand{\R}{\mathbb R}
+\title{TFT--MID--001D: Refinement-Stable Spectral Selection and Physical Source Survival}
+\author{Keith Blaze --- This From That: Unity Without Degeneracy}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the closed regular 16-cell ordered REC-E family with the specified radial-affine extension of CAL.524, a global quaternion reflection yields exact adjacency spectral symmetry in every flag isotype and exact trivial/sign spinor isospectrality at every resolution. A finite-patch localization and recurrence argument proves existence of each dimensionless upper band-edge limit without an assumption of a translation-invariant continuum or eigenvector delocalization. Exact-entry, integer-Rayleigh and integer-factor-residual certificates extend finite standard-isotype selection beyond MID-C. We derive a ground-projector pair-measure identity characterizing nonvanishing total positive-energy smooth collective preparation weight and its ultraviolet tightness. A second exact symmetry doubles standard-sector antipodal multiplicities and precludes a single-parity shortcut to source survival. These results do not establish the sign of the limiting standard/trivial separation, an infrared bound, fixed-distance response or the physical clock.
+\end{abstract}
+\section{Scope and microscopic operator}
+The Hamiltonian FM.14--19 is unchanged. Use the exact reducing neutral, zero-electric-flux, one-fermion block of REC-F with negative hopping, the MID-B direct CAL.524 radial-affine extension and the same closed regular 16-cell ordered REC-E mesh as MID-C. Its coarse vertices are $\{\pm e_i:0\le i<4\}$, with one from each coordinate in every coarse tetrahedron. Each ordered barycentric lattice is indexed by nonnegative integers $a_0+\cdots+a_3=m$, with cumulative coordinates $x=(a_0,a_0+a_1,a_0+a_1+a_2)$. The fine intermediate simplices are the chains of unit positive coordinate steps in $0\le x_1\le x_2\le x_3\le m$. Their terminal four-cell splits have affine child centers
+\begin{equation}
+ z_{T,i}={5\sum_{j=0}^3 v_{T,j}-4v_{T,i}\over16},\qquad p_{T,i}=z_{T,i}/|z_{T,i}|.
+ \id{01}
+\end{equation}
+Here $v_{T,j}$ are actual affine lattice vertices (scaled by $1/m$). Radial normalization cancels the common denominator. This is a specified geometric extension, not a dynamically derived spin law. With flag projectivity $\pi_{yx}$, honest unitary flag representation $\rho_\lambda$ and fundamental spinor representation of unit quaternions, write
+\begin{equation}
+ q_{yx}={\bar p_y p_x-1\over|p_x-p_y|},\quad
+ W^\lambda_{yx}=\rho_\lambda(\pi_{yx})\otimes q_{yx},\quad
+ L_{\lambda,m}=4I-B_{\lambda,m}.
+ \id{02}
+\end{equation}
+$B$ is the block adjacency with these unitary blocks; $B=B^*$ and $\|B\|\le4$ by degree four. As in MID-C, define
+\begin{equation}
+ \beta_{\lambda,m}=\max\sigma(B_{\lambda,m}),\quad
+ \beta_m=\max_\lambda\beta_{\lambda,m},\quad
+ K_m=A_m(\beta_m I-B_m),\quad A_m>0.
+ \id{03}
+\end{equation}
+The full neutral flag fiber is the regular representation of the S3 flag quotient (the three pair partitions), with trivial, sign and two copies of the standard plane. All relative energies refer to the true block ground, not the absolute CAL spectral floor.
+\section{All-resolution spatial reflection theorem}
+\begin{theorem}
+For every positive integer $m$, every flag isotype has adjacency spectral symmetry about zero. In particular the trivial and sign Laplacians are unitarily equivalent.
+\end{theorem}
+\begin{proof}
+Let $r$ be quaternion conjugation, the ambient diagonal map $(p_0,p_1,p_2,p_3)\mapsto(p_0,-p_1,-p_2,-p_3)$. It maps each ordered coarse parent to its coordinate-ordered image, preserves its integer barycentric coordinates, its Freudenthal chains and the affine terminal child construction. Shared coarse-face lattice keys map consistently, so this is an automorphism of the closed refined graph. In each intermediate chain, color the four vertices by $\sum_i x_i\pmod4$; a unit step increases this color by one, hence all four labels are distinct. Under $r$ the colors and the inherited terminal flag frames are preserved. Every shared-face matching and internal transposition therefore has identical permutation in the transported frames. Different initial flag frames merely give block unitary gauge equivalence. For every edge, using $d=|p_x-p_y|$,
+\begin{equation}
+ q_{r(y)r(x)}={p_y\bar p_x-1\over d}
+ =-p_yq_{yx}\bar p_x,\qquad
+ \pi_{r(y)r(x)}=\pi_{yx}.
+ \id{04}
+\end{equation}
+Set $(U_\lambda f)_{r(x)}=(I_\lambda\otimes p_x)f_x$. This is unitary because $r$ is a permutation and $p_x$ has unit norm. On each edge the last identity implies $W_{r(y)r(x)}(I\otimes p_x)=-(I\otimes p_y)W_{yx}$. Summing all incoming edges gives
+\begin{equation}
+ B_{\lambda,m}U_\lambda=-U_\lambda B_{\lambda,m},
+ \qquad \sigma(B_{\lambda,m})=-\sigma(B_{\lambda,m})
+ \id{05}
+\end{equation}
+with multiplicity. In the orientation gauge of MID.001C.03, $B_{\mathrm{sgn},m}$ is unitarily conjugate to $-B_{\mathrm{triv},m}$. Composing these two unitaries proves
+\begin{equation}
+ L_{\mathrm{triv},m}\simeq L_{\mathrm{sgn},m},\qquad
+ \beta_{\mathrm{triv},m}=\beta_{\mathrm{sgn},m}
+ \id{06}
+\end{equation}
+for every resolution. $U$ is not a vertex-local spin-only conjugation; it moves the base location. The MID-C obstruction to the latter is therefore preserved.
+\end{proof}
+\section{Existence of band-edge limits}
+\begin{lemma}[Uniform metric estimates]
+There are constants $c,C>0$, independent of $m$, such that
+\begin{equation}
+ |p_x-p_y|\ge c/m\ (x\ne y),\qquad |p_x-p_y|\le C/m\ (x\sim y).\id{07}
+\end{equation}
+\end{lemma}
+\begin{proof}
+In each planar ordered coarse tetrahedron the finitely many affine unit-step simplex shapes, including their four fixed terminal children, are nondegenerate and scale by $1/m$. Each terminal center in (01) is the centroid of its terminal tetrahedron, with strictly positive barycentric weights and distance at least $c_1/m$ from its boundary. Radial projection on a coarse face is a smooth bijection onto its spherical octant; its inverse there is $p\mapsto p/(\sum |p_i|)$, with uniformly bounded derivative on the closed face. Each planar terminal child therefore maps to a spherical tetrahedron containing a spherical ball of radius $c_2/m$ about its center. These interiors are disjoint even across coarse faces, giving the pair separation (spherical and chord metrics are uniformly comparable on the sphere). The projected diameter is at most $C_1/m$ by the bounded radial derivative. Adjacent cells share a face, so their two diameters bound the edge chord. This proves the assertions without a spin smoothness assumption.
+\end{proof}
+\begin{lemma}[Near-maximizers on bounded patches]
+For $R>0$, each $m,\lambda$ admits a connected vertex patch with at most $N_R$ vertices, independent of $m$, whose compressed adjacency maximum is at least
+\begin{equation}
+ \beta_{\lambda,m}-8C/R.
+ \id{08}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Partition ambient $\R^4$ into cubes of side $R/m$ with shift uniformly distributed on a fundamental cube, and restrict a normalized maximum eigenvector $\psi$ to each cube. Each edge is cut with probability at most $m\|p_x-p_y\|_1/R\le2C/R$ (the union bound is valid even when this exceeds one). The absolute change caused by deleting its two directed quadratic terms is at most $\|\psi_x\|^2+\|\psi_y\|^2$. The expected sum of localized quadratic forms is thus at least $\beta-8C/R$, since degree four gives a sum of endpoint squared norms equal to four. Norm squares of the restrictions sum to one, so at least one nonzero restriction and then one connected component of its induced graph has Rayleigh quotient at least this number. The separated-center estimate (07) bounds the number of points in a cube by disjoint Euclidean balls of radius $c/(2m)$ in the enlarged cube, e.g. $N_R=\lceil (1+4\sqrt{4}R/c)^4\rceil$ after enlarging the constant if necessary. This bound is independent of resolution. The component has graph radius at most $N_R$ about its root.
+\end{proof}
+\begin{lemma}[Recurrence of finite limiting patches]
+Given any sequence of connected induced patches of bounded cardinality at $m_j\to\infty$, a subsequence has a limiting matrix that is approximated by induced patches at every sufficiently large integer $m$.
+\end{lemma}
+\begin{proof}
+Use the eight coarse vertex labels for global integer barycentric keys, setting absent coefficients to zero. Choose one intermediate lattice vertex of the root terminal cell as anchor $a^{(j)}$; pass to a subsequence with the root coarse parent fixed. Every intermediate simplex vertex differs in key from a shared vertex by a bounded integer offset (a chain has three steps). Along any bounded connected patch path, neighboring intermediate simplices either coincide or share their three face vertices. Therefore all its intermediate vertex keys differ from $a^{(j)}$ by bounded integer vectors in the eight labels. After relabeling the bounded number of cells, pass to a subsequence where the coarse parents, the integer offsets, terminal omitted-vertex choices, all internal adjacencies and face identifications are fixed. This finite combinatorial selection does not assume the same arbitrary numeric flag labels: choose frames by the ordered chain vertices for this proof; projectivities depend only on the matched keys.
+
+Pass further so every anchor coordinate either stays at a fixed nonnegative integer or tends to infinity, and $a^{(j)}/m_j\to\lambda^*$ with nonnegative entries summing to one. Let $F$ be the nonempty set of diverging coordinates. Every intermediate coarse parent touched contains $F$, since each of those coordinates is positive at every patch vertex eventually. The bounded anchor coordinates are fixed, and every nonzero component of $\lambda^*$ lies in $F$. For each sufficiently large integer $m$, construct a nonnegative integer anchor $a^{(m)}$ of sum $m$ with the fixed bounded coordinates and with all entries in $F$ diverging and $a^{(m)}/m\to\lambda^*$. For example, allocate $\lfloor\sqrt m\rfloor$ to the zero-limit entries of $F$, distribute the remainder in the positive proportions of $\lambda^*$ and round with an integer correction at one positive entry. Translate each original patch key by the common integer vector $a^{(m)}-a^{(j)}$ supported in $F$; equivalently use $a^{(m)}$ plus its fixed offset. Each translated key is nonnegative, its sum is $m$, and its support lies in the corresponding coarse parent. Within that parent the cumulative coordinates are translated by constant integers, preserving all unit-step chain types; thus each translated intermediate simplex exists in the chamber at resolution $m$. Common-key equality is preserved and reflected by translation. Internal terminal adjacency and shared-face projectivity, including absence of adjacency between distinct non-neighbor patch cells, are consequently unchanged.
+
+Write $v_i$ for the eight original unit coarse vertices and set $z_m=\sum_i a_i^{(m)}v_i/m$. The common limit $z_*=\sum_i\lambda_i^*v_i$ is nonzero since the anchor lies in a single coarse simplex. Every affine terminal center is $z_m+b_x/m$ for a fixed rational vector $b_x$. With $F_0(z)=z/|z|$, Taylor's formula gives
+\begin{equation}
+ m(p_x-p_y)\longrightarrow DF_0(z_*)(b_x-b_y),\qquad
+ q_{yx}\longrightarrow {\bar p_* DF_0(z_*)(b_x-b_y)\over|DF_0(z_*)(b_x-b_y)|},\quad p_*=F_0(z_*).
+ \id{09}
+\end{equation}
+The denominator is nonzero by (07); the same statement applies along the original subsequence. The flag matrices are fixed in matching frames. Since each compressed adjacency has fixed finite dimension, convergence holds in operator norm. This constructs recurring approximants at every large $m$, not just a further subsequence.
+\end{proof}
+\begin{theorem}
+Each of the dimensionless spectral edges converges as $m\to\infty$. In particular,
+\begin{equation}
+ \beta_{\lambda,m}\to b_\lambda,\qquad
+ \Delta_m=\beta_{\mathrm{std},m}-\beta_{\mathrm{triv},m}
+ \longrightarrow\Delta_\infty=b_{\mathrm{std}}-b_{\mathrm{triv}}.
+ \id{10}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Choose a subsequence realizing the limsup of $\beta_{\lambda,m}$. For fixed $R$, select patches by (08). By recurrence, a limiting patch matrix is approximated at every sufficiently large resolution. The maximum eigenvalue of a Hermitian compression is at most the global maximum and is continuous in its entries. Consequently the liminf of the global maxima is at least the limsup minus $8C/R$. Let $R\to\infty$. The proof also yields the variational characterization
+\begin{equation}
+ b_\lambda=\sup\{\lambda_{\max}(H):H\text{ is a finite recurrent limiting patch compression}\}.
+ \id{11}
+\end{equation}
+The upper inequality follows from compression along the recurrent family; the reverse follows from (08) and arbitrary $R$. This proof covers coarse interior, seam, edge and vertex limits, including anchors approaching a coarse boundary on scales intermediate between $1/m$ and unity. It gives no rate and no sign for $\Delta_\infty$. If $\Delta_\infty>0$, eventually $\Delta_m\ge\Delta_\infty/2$ and, for $A_m\to\infty$, the nonstandard sector minima escape every bounded window:
+\begin{equation}
+ K_m|_{\mathrm{triv}\oplus\mathrm{sgn}}\succeq
+ A_m\Delta_\infty I/2.
+ \id{12}
+\end{equation}
+If $\Delta_\infty<0$ the standard sector instead escapes. If zero, the scaled separation $A_m\Delta_m$ remains to be studied. A finite positive sequence of certificates cannot decide these cases.
+\end{proof}
+\section{Further finite spectral selection}
+The earlier MID-C finite certificate at $m=2$ gives $\Delta_2\ge1/125$. The present replay certifies the following additional enclosures (one standard plane copy). No numerical extrapolation is used:
+\begin{equation}
+\begin{array}{c|c|c|c}
+m&\beta_{\mathrm{triv}}=\beta_{\mathrm{sgn}}&\beta_{\mathrm{std}}\text{ lower}&\Delta_m\text{ lower}\\\hline
+3 &[3.413,3.416]&3.426&0.010\\
+4 &[3.418,3.421]&3.430&0.009\\
+5 &[3.420,3.424]&3.432&0.008
+\end{array}
+\id{13}
+\end{equation}
+The true ground at each of these resolutions is standard, with at least the Kramers and regular-representation multiplicities of MID-C. Every adjacency block is enclosed by rational interval arithmetic on integer raw centers. For integer complex sparse entry approximation $B^{(S)}/S$, with at most $k$ entries per row and real and imaginary errors at most $1/S$, Hermiticity gives
+\begin{equation}
+ \|B-B^{(S)}/S\|\le 2k/S=:\epsilon.
+ \id{14}
+\end{equation}
+An eigensolver proposes an integer complex Rayleigh vector $v$; the actual certificate uses the exact integer quadratic form
+\begin{equation}
+ \beta\ge {v^* B^{(S)}v\over S v^*v}-\epsilon > l.
+ \id{15}
+\end{equation}
+For a proposed upper endpoint $h$, sparse factorization proposes an integer complex matrix $D$ scaled by $T$. With symmetric permutation $P$, the replay verifies the exact integer residual and its absolute row sums,
+\begin{equation}
+ R=(h-\eta)T^2 I-(T^2/S)P B^{(S)}P^*-DD^*,\qquad
+ \|R\|_{\infty}/T^2+\epsilon<\eta.
+ \id{16}
+\end{equation}
+Then $hI-PBP^*\succeq (\eta-\epsilon-\|R\|_\infty/T^2)I>0$. Solver output is merely a proposal. Integer complex matrix products using binary64 are exact here: the verifier checks each input component is an integer and the sum of absolute elementary products in each real or imaginary component of each product is bounded by the largest squared row norm of $D$, by Cauchy--Schwarz. It checks this bound plus the integer target bound is strictly below $2^{53}$. Rayleigh matvec products have a separately checked integer bound. Final residual row sums and Rayleigh scalar products use arbitrary-precision Python integers. The certificate depends on standard exact small-integer IEEE binary64 arithmetic, not floating eigenvalue accuracy. The strict interval margins are replayed, not inferred from rounded eigenvalues. The sign result transfers by (06).
+\section{Exact ground-projector source geometry}
+Let $P_m=\mathbf1_{\{0\}}(K_m)$ in the full neutral block, $r_m=\operatorname{rank}P_m>0$ and $\rho_m=P_m/r_m$. For each real fixed scalar profile $f$ sampled at the unit centers, let $X_f$ be site multiplication acting identically on flag and spin. It commutes with right flag symmetry. Define the positive-energy measure $\nu_{f,m}(W)=\operatorname{Tr}(\rho_m X_f P_{K_m}(W)X_f)$ for $W\subset(0,\infty)$. Its total mass satisfies
+\begin{equation}
+ W_m(f)=\frac{\|(I-P_m)X_fP_m\|_{\rm HS}^2}{r_m}
+ =\frac{\|[X_f,P_m]\|_{\rm HS}^2}{2r_m}
+ =\frac1{2r_m}\sum_{x,y}|f(p_x)-f(p_y)|^2\|(P_m)_{xy}\|_{\rm HS}^2.
+ \id{17}
+\end{equation}
+Indeed the first identity is the spectral theorem; the commutator has the two off-diagonal ground/complement blocks, adjoint up to sign, giving the second. Its site blocks give the third. Set
+\begin{equation}
+ \pi_m(x,y)=\|(P_m)_{xy}\|_{\rm HS}^2/r_m,quad
+ \sum_{xy}\pi_m(x,y)=1,\quad \sum_y\pi_m(x,y)=\operatorname{tr}(P_m)_{xx}/r_m.
+ \id{18}
+\end{equation}
+The projection identity $P_m^2=P_m=P_m^*$ proves the normalization, marginal and symmetry. This is a probability on pairs of sites, not a probability of dynamical signals. Summing the four fixed coordinate multipliers $f_i(p)=p_i$ yields
+\begin{equation}
+ \mathcal W_m=\sum_{i=0}^3W_m(f_i)
+ =\tfrac12\sum_{xy}|p_x-p_y|^2\pi_m(x,y),\qquad 0\le\mathcal W_m\le2.
+ \id{19}
+\end{equation}
+At every finite resolution $\mathcal W_m>0$: if zero then distinct centers force $P_m$ block diagonal in sites. Since $B_m P_m=\beta_m P_m$, each off-diagonal edge block would then give $W_{yx}(P_m)_{xx}=0$, hence $(P_m)_{xx}=0$ by unitary transport and degree four, contradicting nonzero rank. Quantitatively, $\beta_m(P_m)_{xx}=\sum_{y\sim x}B_{xy}(P_m)_{yx}$ gives by Cauchy--Schwarz
+\begin{equation}
+ \beta_m^2\sum_x\|(P_m)_{xx}\|_{\rm HS}^2
+ \le4\sum_{x\ne y}\|(P_m)_{xy}\|_{\rm HS}^2,
+ \quad
+ \mathcal W_m\ge {c^2\over2m^2}{\beta_m^2\over4+\beta_m^2}.
+ \id{20}
+\end{equation}
+An edge compression has maximum one, so $\beta_m\ge1$ by the variational principle; the lower bound is therefore at least $c^2/(10m^2)$. It is a microscopic lower bound, not a uniform macroscopic one. If $f$ is chord-Lipschitz, (17) yields
+\begin{equation}
+ W_m(f)\le \operatorname{Lip}(f)^2\mathcal W_m.
+ \id{21}
+\end{equation}
+Thus collapse of the coordinate sum excludes all fixed chord-Lipschitz scalar source preparations without rescaling.
+
+Let $d=|p_x-p_y|\le2$. For $0<\delta\le2$,
+\begin{equation}
+ \tfrac12\delta^2\,\pi_m(d\ge\delta)\le\mathcal W_m
+ \le\tfrac12\delta^2+2\pi_m(d\ge\delta).
+ \id{22}
+\end{equation}
+It follows that $\liminf_m\mathcal W_m>0$ if and only if there exist $\delta,b>0$ with $\liminf_m\pi_m(d\ge\delta)\ge b$. For the reverse implication use the lower bound; for the forward implication choose $\delta^2$ smaller than the eventual lower bound of $\mathcal W_m$ and use the upper bound. The four-coordinate family is a single fixed aggregate source dictionary; this equivalence does not say one predetermined coordinate alone has uniform survival.
+
+Let $\nu_m=\sum_i\nu_{f_i,m}$. Summing the MID-C ground-shifted Dirichlet identity over coordinates and averaging over an orthonormal basis of the ground space gives
+\begin{equation}
+ \int_{(0,\infty)}E\,d\nu_m(E)
+ =A_m\sum_{\{x,y\}}d_{xy}^2\operatorname{Re}\operatorname{tr}((\rho_m)_{xy} W_{yx})
+ \le2A_m C^2/m^2,\qquad
+ \nu_m([R,\infty))\le {2A_m C^2\over m^2 R}.
+ \id{23}
+\end{equation}
+The trace notation is the fiber trace of the indicated product. Each edge overlap in a ground vector is bounded above by half the sum of endpoint squared norms; the four-regular graph gives the last bounds even if an individual overlap is negative. At candidate $A_m/m^2\to D_0>0$ this proves ultraviolet tightness but neither macroscopic pair coherence nor infrared control. If $\mathcal W_m\ge b>0$ eventually, $\int E^{-1}d\nu_m\le C_-$ and $\int E d\nu_m\le C_+$ uniformly, choose $\delta=b/(4C_-)$ and $R=4C_+/b$ (positive constants) to obtain
+\begin{equation}
+ \nu_m([\delta,R])\ge b/2.
+ \id{24}
+\end{equation}
+The window is nonempty since the moment inequalities and positive mass ensure $C_+ C_-\ge b^2$. More generally under tightness a uniform positive window is equivalent to $\liminf_m\nu_m([\delta,\infty))>0$ for some $\delta>0$. The proof is tail subtraction, not an assumption that finite positive-energy mass prevents infrared collapse.
+
+All scalar multipliers commute with flag-sector projectors. If the true ground is entirely standard they excite only the standard isotype. General bounded cross-isotype source maps into trivial/sign have exactly zero fixed-window spectral mass when $A_m\Delta_m$ eventually exceeds the window's upper endpoint. This is energetic exclusion, not erasure of the representation. Pair coherence is not retarded susceptibility, nor does a fixed positive window establish a causal cone.
+
+\section{Antipodal standard-sector degeneracy and a source obstruction}
+The antipodal map $a:p\mapsto-p$ is another coordinate-sign automorphism of the ordered mesh, preserving flag color frames. Here $q_{a(y)a(x)}=q_{yx}$ exactly, so with $(Vf)_{a(x)}=f_x$,
+\begin{equation}
+ V^2=I,\qquad [B_{\lambda,m},V]=0,\qquad V X_{p_i}V^{-1}=-X_{p_i}.
+ \id{25}
+\end{equation}
+The standard flag plane is real orthogonal. Let $J_F$ be rotation by $\pi/2$ in the two-dimensional plane. For every orthogonal matrix $M$, $J_F M J_F^{-1}=\det(M)M$: it commutes with rotations and anticommutes with reflections. The determinant of the standard flag permutation is its sign (also for the three-pair quotient of $S_4$). In the oriented color frames let $\eta_x$ be the sign of the determinant of the four intermediate ambient vertices in their frame (the same at each of its terminal children). Thus $\eta_y\eta_x\operatorname{sgn}\pi_{yx}=-1$ by MID-C. Set $(Tf)_x=\eta_x(J_F\otimes I)f_x$. On the standard sector,
+\begin{equation}
+ T^2=-I,\qquad TB_{\mathrm{std},m}T^{-1}=-B_{\mathrm{std},m}.
+ \id{26}
+\end{equation}
+Since $a$ has ambient determinant $+1$ and $r$ determinant $-1$, $\eta_{a(x)}=\eta_x$ and $\eta_{r(x)}=-\eta_x$. Consequently $TV=VT$, $TU=-UT$. The quaternion factor $p_x$ in (05) gives $U^2=I$ and $UV=-VU$. Hence $S=TU$ obeys
+\begin{equation}
+ S^2=I,\qquad [S,B_{\mathrm{std},m}]=0,\qquad SV=-VS.
+ \id{27}
+\end{equation}
+This proves that the two antipodal parities in the standard spinor adjacency are exactly isospectral, including multiplicities at every $m$. The antiunitary quaternionic symmetry of MID-C commutes with $V$ (the flag representation is real and $V$ only permutes vertices), so the complex dimension of each nonzero energy eigenspace in each parity is even. The bijection $S$ therefore forces
+\begin{equation}
+ \dim_{\mathbb C}\ker(B_{\mathrm{std},m}-\beta I)\in4\mathbb N
+ \quad\text{per irreducible copy}.
+ \id{28}
+\end{equation}
+Here $\beta$ is any standard-sector eigenvalue. Including the two regular-representation standard copies, the ground-space dimension at each certified selected resolution $m=2,3,4,5$ is at least eight. This strengthens the earlier lower bound of four. It does not identify a physical spin or particle multiplet.
+
+The actual aggregate source mass also has the sharper upper bound
+\begin{equation}
+ \mathcal W_m
+ =1-\frac1{r_m}\sum_{i=0}^3\|P_m X_{p_i}P_m\|_{\rm HS}^2\le1.
+ \id{29}
+\end{equation}
+Indeed $\sum_i X_{p_i}^2=I$; decompose $X_{p_i}P_m$ into the ground and off-ground blocks. The parity relation (25) makes $P_\pm X_{p_i}P_\pm=0$, where $P_\pm=P_m(I\pm V)/2$. Thus
+\begin{equation}
+ \mathcal W_m
+ =1-\frac2{r_m}\sum_i\|P_-X_{p_i}P_+\|_{\rm HS}^2.
+ \id{30}
+\end{equation}
+For a ground space wholly in one antipodal parity this would imply unit aggregate mass. However (27)--(28) rule out this shortcut precisely when the standard isotype is selected: both parities necessarily occur in the actual ground space, and ground-to-ground coordinate transitions must be controlled rather than discarded by symmetry. Neither their vanishing nor their saturation is established.
+\section{Open proof obligations and provenance}
+The nonselection symmetry and existence of the relative dimensionless limit are closed analytically within this specified geometry. The sign or vanishing rate of that limit remains open; its finite samples do not settle it. Need a uniform upper envelope over recurrent tangent patches and a certified competing standard lower bound, or a proof reversing or collapsing separation. Need an actual ground-projector macroscopic pair lower bound (or proof of its failure), then infrared spectral control, fixed-distance retarded response and normalized causal principal symbol. The REC-N infrared problem, REC-Q signed criterion, REC-R arbitrary-coupling extension and REC-T interacting source-selection problem remain independent active gates. The one-fermion result does not settle the interacting half-filled ground state, dimension selection or a physical representation assignment. The original microscopic Hamiltonian is not tuned, and no independent physical scale or GCI milestone upgrade is claimed. Scoped Lean declarations check scalar inequalities only; the operator and geometric proofs are analytical. The replay and source registry accompany this manuscript; no compiled PDF is claimed.
+\end{document}

@@ -1,0 +1,28 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002R.01,"Q=N^-1 sum Tr rho J K J=(2N)^-1 sum Tr rho [J,[H,J]]","REC.002L.01,11; FM.18",actual pure or normalized ground trace; fixed couplings,exact first moment via double commutator,analytic; scoped Lean
+REC.002R.02,j_p²=alpha²(P_x+P_z),REC.002K.14; FM.16,one-body current in link-coordinate fiber,not many-body current square,analytic; replay
+REC.002R.03,"[j_p,[j_p,t_e]]=alpha² t_e if one endpoint incident, else 0",REC.002R.02; REC.002K.14,nonadjacent mixed endpoints; arbitrary unitary transports,exact incident-edge curvature,analytic; Lean algebra; replay
+REC.002R.04,"sum_p[J_p,[aT,J_p]]=-12 alpha² aT",REC.002R.03; REC.002L.04,six endpoint incidences per site; no adjacent endpoints; CAR,extensive hopping curvature,analytic; replay
+REC.002R.05,k=-a Tr rho T/N>=c=(sqrt((U+3kappa/4)^2+192|a|²)-(U+3kappa/4))/4,REC.002G.07,actual half-filled physical ground,inherited kinetic energy lower bound,analytic inherited
+REC.002R.06,Q_T=6 alpha² k>=6 alpha² c,"REC.002R.01,04-05",actual ground; unchanged H,positive kinetic first moment,analytic
+REC.002R.07,V0=((n_x-1)^2+(n_z-1)^2)/2; I=i sum_s(c_xs^dag c_zs-c_zs^dag c_xs),FM.15-16; REC.002K.14,single paired flag; fiber unitary alignment,four-mode dimensionless objects,definition
+REC.002R.08,"C0=[I,[V0,I]]/2=4(P_S-P_D); S=(|6>-|9>)/sqrt2; D=(|3>-|12>)/sqrt2",REC.002R.07,four ordered fermion modes; bit masks decimal,"exact curvature spectrum -4,0^14,4",analytic; Fock replay; Lean active block
+REC.002R.09,"Q_U=4 alpha² U(s-d); 0<=s,d<=72",REC.002R.08; REC.002L.03,24 paired flags per path; 3N paths,exact local projector expectations,analytic
+REC.002R.10,Q_U>=-288 alpha² U,REC.002R.09,state-independent projector bounds,uniform Hubbard curvature floor,analytic; scoped Lean
+REC.002R.11,d<=6e_U/U; Q_U>=-24 alpha² e_U,REC.002R.08-09,e_U=Tr rho H_U/N; six endpoint incidences,defect-sensitive Hubbard floor,analytic; scoped Lean algebra
+REC.002R.12,"||[J,[kappa Pi_e,J]]/2||<=kappa j²",FM.14; REC.002K.14,path link electric projector; j=48alpha,centered projector curvature bound,analytic; Lean scalar shift
+REC.002R.13,Q_E>=-6 kappa j²=-13824 alpha² kappa,REC.002R.12,two path links; 3N paths,uniform electric curvature floor,analytic; replay incidence
+REC.002R.14,"Q_E=kappa/N sum_{p,e in p}(Tr rho J Pi_e J-Re Tr rho J² Pi_e)","REC.002R.01,12",actual ground; unchanged electric terms,exact electric local expectation,analytic; Lean commutator
+REC.002R.15,"Q_E>=-6 kappa j² min(1,sqrt(e_E/kappa))",REC.002R.12-14; REC.002L.04,e_E=Tr rho H_E/N; at most six incidences per edge,defect-sensitive electric floor,analytic
+REC.002R.16,g=c-48U-2304kappa>0,"REC.002R.05,10,13",fixed positive canonical couplings,"sufficient nonempty coupling region, not derived values",definition
+REC.002R.17,Q_m>=q=6 alpha² g>0,"REC.002R.06,10,13,16",every actual pure ground or normalized trace; g>0,uniform first-moment theorem in sufficient region,analytic; scoped Lean
+REC.002R.18,g>0 iff b²+D b/2<12A²; b=48U+2304kappa; D=U+3kappa/4; A=|a|,"REC.002R.05,16",positive parameters,equivalent rational coupling test,analytic; replay
+REC.002R.19,if 48U+2304kappa<=A then Q>=12 alpha² A=3A^5/(4hbar²),REC.002R.17-18,conservative weak-coupling wedge,explicit uniform first moment,analytic; Lean; replay
+REC.002R.20,"delta=q/(4B0); R=max(2delta,4B2/q); nu_J([delta,R])>=q/(2R)","REC.002L.09,13; REC.002R.17",fixed positive couplings in sufficient region,finite-energy local spectral survival every ground state,analytic; Lean window algebra
+REC.002R.21,"Q>=6 alpha²[k-min(48U,4e_U)-2304kappa min(1,sqrt(e_E/kappa))]","REC.002R.06,10-11,13,15",actual ground; arbitrary fixed positive couplings,"state-dependent sufficient lower, sign open outside region",analytic
+REC.002R.22,Q_U+Q_E=Q-6 alpha² k<=Q-6 alpha² c,"REC.002R.01,06",arbitrary fixed positive couplings,potential cancellation necessary if collapse,analytic
+REC.002R.23,B0=432A_m^4/hbar²; B2<=432 L_*² A_m^6/hbar²; q_m=3A_m^5/(4hbar²); L_*=31234,REC.002R.19-20; REC.002O.01,diagnostic clock-scaled wedge; A_m=scaled hopping,uniform scaled moment budgets; no scale law,analytic; replay
+REC.002R.24,"nu_scaledJ([d A_m,r A_m])>=3 A_m^4/(8r hbar²); d=1/2304; r=2304L_*²",REC.002R.23,same; A_m->infty for UV consequence,high-energy escape lower bound,analytic; replay
+REC.002R.25,tight scalar-normalized measure implies z_m² A_m^4/hbar²->0 implies total mass->0,REC.002R.23-24,A_m->infty; scaled wedge; tight at infinity,no nonzero tight scalar-normalized local response,analytic
+REC.002R.26,C(0)-C(T)>=q/(2R)(1-cos(pi delta/(2R)))>0; T=pi hbar/(2R),REC.002R.20,fixed wedge or sufficient regime; positive-energy self-correlator,actual local finite-time self-response; not signed J/B cross,analytic
+REC.002R.27,W^J(lambda)>=q/2*3(delta/lambda)^2/((4+(R/lambda)^2)(1+(R/lambda)^2)),"REC.002Q.03,07-08; REC.002R.20",fixed sufficient regime; fixed lambda,actual local Abel witness; fixed smooth source remains open,analytic

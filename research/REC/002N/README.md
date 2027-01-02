@@ -1,0 +1,9 @@
+# REC–002N — Ground-State Infrared Source Control and Energetic Coercivity
+
+Continues from verified but unmerged REC–002M head f932dbba885de93407e28f846e4ce68d68e74108; scoped remote run 53154758313 succeeded. This is a stacked draft, not a direct main update. FM.18 remains unchanged.
+
+Exact Gram spectrum of the mixed companion source frame is determined by the parent dual line graph. The two roots have product ell/144, and the small root lies between ell/224 and ell/216. A fixed geometry-filtered quantum infrared weight suffices for first-moment coercivity. If Q_m collapses, a positive intensive spatial-source-active weight remains below an O(Q_m) quantum-energy cutoff. This excludes softness confined solely to the near-null spatial-source sector; it does not identify physical spatial momentum. The actual ground-state infrared bound, Q_m liminf and whether collapse occurs remain open.
+
+A support-uniform extension of the earlier Lieb–Robinson argument proves that polynomially normalized sums of bounded-support local observables in separated regions have vanishing finite-time retarded response if h_m |a_m| tau_m -> 0. No normalization or physical time law is derived. At fixed scales this obstructs local-source recovery of nontrivial causal SM/GR transport, independently of first-moment coercivity.
+
+See [physical matching audit](physical-matching-audit.md), [manuscript](../../../manuscripts/refinement/TFT_REC_002N_Infrared_Source_Control.tex), [registry](../../../registers/rec/002n-equation-register.csv), [Lean](../../../formal/lean-4.19/rec-002n/Infrared.lean), [replay](../../../reproducibility/rec-002n/replay.py) and [verification](verification-result.json). Full spectral/operator and locality proofs analytical; no full ground diagonalization or compiled PDF. No GRSM gate or GCI milestone promoted.

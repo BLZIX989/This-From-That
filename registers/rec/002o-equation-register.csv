@@ -1,0 +1,19 @@
+identifier,formula,dependencies,hypotheses,scope,evidence
+REC.002O.01,H_tilde=tau H; A=tau|a|; u=tau U; b=tau kappa; K_tilde=tau K,FM.14-19; REC.002I.13,common clock tau>0; diagnostic variable ratios,clock conversion; no canonical refinement law,definition
+REC.002O.02,B=3b; Delta E=A eps^2 xi^T D* xi+O(A eps^4 |xi|^4),REC.002F.15-17,identity-spin negative hopping; local periodic affine chart; common period eps->0,benchmark scales under common spatial and clock conversion,analytic; exact corrector replay
+REC.002O.03,b->B*/3; A eps^2->D0; kappa/(|a| eps^2)->B*/(3D0),REC.002O.01-02; REC.002I.15,both benchmark scales finite and positive,necessary joint scale conditions; sufficient for two energy scales only,analytic; scoped Lean algebra; illustrative replay
+REC.002O.04,M1>=c; c=(sqrt(D^2+192A^2)-D)/4; D=u+3b/4; c^2+Dc/2=12A^2; M0<=576; M2<=9216A^2,REC.002G.07-10,physical half-filled true ground trace or pure ground; arbitrary spin transport,pointwise inherited number moments and kinetic identity,analytic; scoped Lean
+REC.002O.05,M0<=24d<=48M1/u,FM.15; REC.002O.04,d intensive flag defects; true ground; remove entire ground block,Hubbard energy and density weight control,analytic; exact count replay
+REC.002O.06,c^2<=576M2; uc<=48M2,REC.002O.04-05,M1>0; spectral Cauchy-Schwarz,two independent density second-moment lower bounds,analytic; scoped Lean
+REC.002O.07,12<=600x^2+9kx; x=sqrt(M2)/A; k=b/A,REC.002O.04-06,A>0; positive couplings,dimensionless lower bound,analytic
+REC.002O.08,A^2/64<=M2<=9216A^2,REC.002O.07; REC.002G.10,0<b<=A; arbitrary u>0,uniform actual ground-trace density second moment,analytic; scoped Lean; illustrative replay
+REC.002O.09,"bar nu_j([A/384,infty))>=3 A^2/(256 hbar^2); total<=9216A^2/hbar^2",REC.002J.02; REC.002O.08,clock local number-current divergence; b<=A,high-energy current weight escape for A->infty,analytic; scoped Lean
+REC.002O.10,"z^2<=64 hbar^2 Jmax/A^2; nu_zj((0,R])<=36864 Jmax R^2/A^2",REC.002O.08-09,uniform total Jmax; b<=A; fixed R>0,no nonzero finite tight local divergence by scalar rescaling if A->infty,analytic; scoped Lean; illustrative replay
+REC.002O.11,|<T_e>|<=2||T_e||sqrt(<Q_e>); sum_e<Q_e><=4Nd,FM.15-17; REC.002H.05-07,local all-single-occupancy projection P_e; Q_e=1-P_e,local defect form and incidence bound,analytic; exact occupation/degree replay
+REC.002O.12,M1<=96A sqrt(8d)<=384A sqrt(M1/u); M1<=147456A^2/u; M0<=7077888(A/u)^2,"REC.002O.05,11",actual half-filled ground; arbitrary u>0,uniform nonperturbative strong-Hubbard upper bound,analytic; scoped Lean
+REC.002O.13,"nu_n([d_L A,R_L A])>=w_L; c_L=(sqrt((L+3/4)^2+192)-(L+3/4))/4",REC.002G.11-13; REC.002O.04,u/A<=L; b/A<=1,density UV band; no nonzero unscaled tight limit with A->infty,analytic
+REC.002O.14,Delta E_m(2xi)/Delta E_m(xi)->4,REC.002F.16; REC.002O.02,nonzero fixed covector; local affine comparator; eps->0,reject massless reference ratio 2 for this branch,analytic; scoped Lean leading tensor; exact replay
+REC.002O.15,"mu_B,s(W)=mu_B(W/s); mu_J,s(W)=s^4 mu_J(W/s); Q_s=s^5 Q; Xi_s=Xi/s",REC.002L.11; REC.002M.01; REC.002I.13,homogeneous multiplier s>0; unchanged ratios and ground projectors,clock scaling of mixed energy-current companion measures,analytic; scoped Lean; replay
+REC.002O.16,F^2/U_J=(c/A)^2/27648; gamma=(c/A)^2/(27648*8*4608),REC.002M.02-05; REC.002N.10,clock couplings; pointwise constants,dimensionless infrared threshold; actual mass bound still open,analytic; scoped Lean
+REC.002O.17,"M1(O_f)<=L_f^2 min(48A eps^2,73728 A^2 eps^2/u)",REC.002G.16; REC.002O.11-12,smooth counting normalization; edge Lipschitz bound,strong-Hubbard smooth spectral-moment suppression,analytic; scoped Lean; replay
+REC.002O.18,sup_{0<=t<=T}|chi_fg^ret|<=147456 T L_f L_g A^2 eps^2/(hbar^2 u),REC.002I.04-05; REC.002O.17,smooth number-density sources; common clock,response freezes if bounded A eps² and u/A->infty; no uniform lower bound,analytic

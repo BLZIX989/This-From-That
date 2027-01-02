@@ -1,0 +1,8 @@
+order,obligation,depends_on,status,evidence
+1,Recover canonical action and merged predecessor,FM.14-19; REC-002G,K,unchanged; REC-K scoped remote passed,source-map.csv
+2,Mixed-path commutator reconstruction,REC.002K.14; REC.002L.02-04,analytical arbitrary spin; exact identity-spin replay,manuscript
+3,Ground-block trace cancellation and positive spectral weight,REC.002G.07; REC.002L.01-08,analytic; actual ground trace and existential pure ground,manuscript
+4,Finite upper cutoff and moment budgets,REC.002K.09; REC.002L.09-10,analytic; positive lower endpoint still open,manuscript
+5,First-moment/inverse-moment constraint and conditional fixed window,REC.002L.11-13,analytic; conditional first-moment liminf,manuscript
+6,Uniform inverse-energy moment upper bound or direct first-moment lower bound,REC.002L.11-13,open,no uniform coercivity claimed
+7,Physical source normalization and causal propagation,SLR-DIM-003,open,no physical identification

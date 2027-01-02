@@ -1,0 +1,214 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry}
+\geometry{margin=1in}
+\newtheorem{theorem}{Theorem}
+\newcommand{\tr}{\operatorname{Tr}}
+\title{This From That --- Unity Without Degeneracy\\TFT--REC--002R: Local Ground-State Expectation Certification and Collective Spectral Coercivity}
+\author{TFT Research Program}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+The original mixed-path energy currents have an exact extensive double-commutator identity with the hopping Hamiltonian. The resulting positive kinetic-energy contribution to the current first moment is size uniform in every actual half-filled ground state. Exact four-mode Hubbard curvature and an electric-projector bound yield a strictly positive first-moment lower bound in an explicit nonempty open coupling regime, with positive spectral weight in a fixed compact energy window separated from zero. This directly bypasses the conditional signed second cross-moment witness of REC-Q, whose separate lower bound remains open. The proof uses no inferred ground-state marginals, fitted interaction, spectral gap or numerical simulation of the interacting ground state. Outside the derived sufficient regime, the unresolved problem reduces to explicitly identified opposing local interaction curvatures; a positive Hamiltonian term need not have positive current curvature. Under a diagnostic diverging common-clock hopping scale within the same weak-coupling wedge, mixed-current spectral weight necessarily escapes to high energy, obstructing any nonzero tight scalar-amplitude-normalized limit of these local sources. Physical source normalization, smooth-source interior positivity and propagating field identification remain open.
+\end{abstract}
+
+\section{Canonical scope and reduction}
+Use the closed degree-four REC-E refinement family with $N=N_m$ fine tetrahedra, terminal $K_4$ clusters and one exterior link per vertex. Use FM.14--19 exactly: $H=H_U+H_E+aT$, $H_U=\frac U2\sum_{x,f}(n_{xf\uparrow}+n_{xf\downarrow}-1)^2$, and $H_E=\kappa\sum_e\Pi_e$ with $\Pi_e$ the projector on the nontrivial electric characters of that link. $T=\sum_e T_e$ is the original hopping with flag permutation and arbitrary unitary spin transporter FM.16. Restrict to the gauge-physical half-filled sector $24N$, at fixed $U,\kappa>0,a\ne0,\hbar>0$. No added dynamics is used. Let $\rho$ denote either an actual normalized pure ground-state density matrix or the normalized trace over the entire true ground space, and $K=H-E_0$. All results below on the first moment hold for either choice, including degenerate ground spaces.
+
+Let $p=(x,y,z)$ denote the unique mixed path with internal $xy$ and exterior $yz$; REC-K established $x,z$ are nonadjacent and the path is unique. Use its original current $J_p$ from REC.002K.14, with $\alpha=a^2/(4\hbar)$ and $\|J_p\|\le j=48\alpha$. The intensive first moment is exactly
+\begin{equation}
+ Q_m=\frac1N\sum_p\tr(\rho J_p KJ_p)
+     =\frac1{2N}\sum_p\tr(\rho[J_p,[H,J_p]]).
+ \tag{REC.002R.01}
+\end{equation}
+This follows from $H\rho=E_0\rho$ and cyclicity. Ground-to-ground matrix elements make zero contribution even for a pure degenerate ground vector. We do not assume that the signed second cross moment $D_{2,m}$ of REC-Q is nonzero. Instead we estimate the target $Q_m$ directly. REC-Q is still an open draft at retrieval; this investigation is stacked on its verified corrected head \texttt{edf2673aa4b92f181c2259664cae6870ed5189cf}, not an assumed merger into the integration branch. Its scoped remote verification passed.
+
+\section{An exact kinetic curvature}
+In each fixed link-coordinate fiber let $V=W_{yz}W_{xy}$ and use the one-body Hermitian matrix $j_p=i\alpha(E_{xz}\otimes V^\dagger-E_{zx}\otimes V)$. Then
+\begin{equation}
+ j_p^2=\alpha^2(P_x+P_z),
+ \tag{REC.002R.02}
+\end{equation}
+where $P_x,P_z$ are one-body site projectors. For an edge one-body hopping $t_e$ and the ordinary matrix commutator,
+\begin{equation}
+ [j_p,[j_p,t_e]]=j_p^2t_e+t_ej_p^2-2j_pt_ej_p
+ =\begin{cases}\alpha^2t_e,&e\text{ incident to exactly one of }x,z,\\
+ 0,&e\text{ disjoint from both}.
+ \end{cases}
+ \tag{REC.002R.03}
+\end{equation}
+Indeed $t_e$ connects distinct adjacent sites, $x,z$ are nonadjacent, so there is no edge incident to both. For one incident endpoint the sandwich $j_pt_ej_p$ vanishes, while the anticommutator with $P_x+P_z$ is $t_e$. If disjoint all terms vanish. This does not require flatness of transports or any particular spin representation beyond FM.16. The CAR identity $[d\Gamma(A),d\Gamma(B)]=d\Gamma([A,B])$ lifts this relation exactly to the fermion operators fiberwise. It is not a statement about squaring the many-body current; (R.02) is one-body only.
+
+Every vertex is the internal endpoint of three mixed paths (one for each internal neighbor serving as midpoint), and the exterior endpoint of three (through its unique exterior neighbor). Hence it is an endpoint of six, and there are $3N$ paths. Since an edge cannot have both endpoints in a given current's endpoint pair, each edge is counted exactly 12 times in (R.03). Thus the exact canonical operator identity is
+\begin{equation}
+ \boxed{\sum_p[J_p,[aT,J_p]]=-12\alpha^2 aT.}
+ \tag{REC.002R.04}
+\end{equation}
+Define the actual intensive kinetic energy magnitude $k_m=-a\tr(\rho T)/N$; by REC-G it is at least
+\begin{equation}
+ c=\frac{\sqrt{(U+3\kappa/4)^2+192|a|^2}-(U+3\kappa/4)}4>0.
+ \tag{REC.002R.05}
+\end{equation}
+No ground-state approximation enters the hopping curvature:
+\begin{equation}
+ Q_{T,m}=\frac1{2N}\sum_p\tr(\rho[J_p,[aT,J_p]])=6\alpha^2 k_m\ge6\alpha^2c.
+ \tag{REC.002R.06}
+\end{equation}
+
+\section{Exact Hubbard curvature on paired flags}
+Only the two endpoint Hubbard terms fail to commute with $J_p$. In each fixed link-coordinate fiber, the transporter product permutes the 24 flags and applies a unitary spin rotation. Align the paired endpoint flags and rotate the spin basis at one endpoint in that fiber. The Hubbard term is invariant under these transformations because it depends only on total occupation of each flag, and the two-site current separates into 24 commuting even four-mode currents, one for each paired flag. This is a fiberwise calculation of $H_U$ and $J_p$, not a change of the electric Hamiltonian or of the physical Hamiltonian.
+
+For one paired flag, order the modes $(x\uparrow,x\downarrow,z\uparrow,z\downarrow)$, use the integer bit-mask Fock basis $|b\rangle$ with creation operators in this order, and define
+\begin{equation}
+ V_0=\tfrac12((n_x-1)^2+(n_z-1)^2),\qquad
+ I=i\sum_{s=\uparrow,\downarrow}(c_{xs}^\dagger c_{zs}-c_{zs}^\dagger c_{xs}).
+ \tag{REC.002R.07}
+\end{equation}
+Here $n_x,n_z$ count the two modes of the selected flag. The exact curvature of dimensionless $V_0$ is
+\begin{equation}
+ C_0=\tfrac12[I,[V_0,I]]
+ =4(P_S-P_D),\quad
+ |S\rangle=(|6\rangle-|9\rangle)/\sqrt2,\quad
+ |D\rangle=(|3\rangle-|12\rangle)/\sqrt2 .
+ \tag{REC.002R.08}
+\end{equation}
+The bit masks are decimal; e.g. $3$ has both $x$ spins occupied whereas $12$ has both $z$ spins occupied. An overall sign in either vector is immaterial. For clarity, the only nonzero blocks in $C_0$ are on $(3,12)$, with matrix $\left(\begin{smallmatrix}-2&2\\2&-2\end{smallmatrix}\right)$, and $(6,9)$, with matrix $\left(\begin{smallmatrix}2&-2\\-2&2\end{smallmatrix}\right)$. This follows by applying the CAR creation/annihilation signs to the 16 Fock states (exact replay), or directly using $\frac12(2IV_0I-I^2V_0-V_0I^2)$. The blocks have eigenvalues $(-4,0)$ and $(4,0)$ respectively, and all other entries are zero. In particular $\operatorname{Spec}(C_0)=\{-4,0^{(14)},4\}$ with multiplicities. The Hubbard term is positive but its curvature is not necessarily positive.
+
+Let $s_m,d_m$ be the intensive sums over paths and paired flags of the true-state expectations of $P_S,P_D$ respectively, with the fiberwise projectors defined by (R.08) and then transformed back to original coordinates. Their sums are gauge invariant; the operator bounds also hold before restricting gauge and number. Since distinct paired flags are even and disjoint in the aligned basis, their cross commutators vanish. The original Hubbard contribution is therefore exactly
+\begin{equation}
+ Q_{U,m}=4\alpha^2 U(s_m-d_m),\qquad
+ 0\le s_m,d_m\le72 .
+ \tag{REC.002R.09}
+\end{equation}
+It obeys
+\begin{equation}
+ Q_{U,m}\ge-288\alpha^2 U.
+ \tag{REC.002R.10}
+\end{equation}
+There is a distinct state-dependent improvement: $P_D\preceq[(n_x-1)^2+(n_z-1)^2]/2$ on the four-mode sector because the two doubly-occupied/empty states lie in its eigenvalue-one block and the latter operator is nonnegative elsewhere. Summing over paired flags and six endpoint incidences gives
+\begin{equation}
+ d_m\le 6e_{U,m}/U,\qquad
+ Q_{U,m}\ge-24\alpha^2 e_{U,m},\qquad e_{U,m}=\tr(\rho H_U)/N .
+ \tag{REC.002R.11}
+\end{equation}
+This is a local ground-state expectation certificate, using a positive operator inequality rather than assuming that the ground-state Hubbard curvature is favorable.
+
+\section{Electric curvature}
+In the original link-coordinate representation $J_p$ depends on just the two link coordinates of its own path. The electric term on every other link commutes with it before and after physical restriction. For a path link, $\Pi_e$ is a projector, so $\|\kappa(\Pi_e-\tfrac12I)\|=\kappa/2$ on the full link space. The commutator norm inequality and the unchanged scalar identity term give
+\begin{equation}
+ \left\|\tfrac12[J_p,[\kappa\Pi_e,J_p]]\right\|\le\kappa j^2 .
+ \tag{REC.002R.12}
+\end{equation}
+There are two links for each of $3N$ paths, so
+\begin{equation}
+ Q_{E,m}\ge-6\kappa j^2=-13824\alpha^2\kappa .
+ \tag{REC.002R.13}
+\end{equation}
+This is a conservative bound for the original electric operator, not a replacement by a flat or zero-electric theory. A state-dependent alternative follows directly from
+\begin{equation}
+ Q_{E,m}=\frac\kappa N\sum_{p,e\in p}
+ \left(\tr(\rho J_p\Pi_e J_p)-\Re\tr(\rho J_p^2\Pi_e)\right).
+ \tag{REC.002R.14}
+\end{equation}
+The first summand is nonnegative, and by trace Cauchy--Schwarz the magnitude of the second is at most $j^2\sqrt{\tr(\rho\Pi_e)}$. Every edge occurs in at most six mixed paths (internal twice and exterior six times, REC-L). Thus Cauchy--Schwarz over the $6N$ incidences yields
+\begin{equation}
+ Q_{E,m}\ge-6\kappa j^2\min(1,\sqrt{e_{E,m}/\kappa}),
+ \qquad e_{E,m}=\tr(\rho H_E)/N .
+ \tag{REC.002R.15}
+\end{equation}
+The two positive interaction energies cannot automatically be treated as positive curvatures. For instance (R.08) has a negative eigenvalue despite $V_0\succeq0$. This local four-mode obstruction is exact but its extremal vector is not asserted to be a physical interacting ground state.
+
+\section{An actual ground-state coercivity theorem}
+\begin{theorem}
+Under the exact original Hamiltonian at any fixed positive couplings satisfying
+\begin{equation}
+ g:=c-48U-2304\kappa>0,
+ \tag{REC.002R.16}
+\end{equation}
+the intensive mixed-path energy-current first moment in every actual pure ground state and in the normalized true ground-state ensemble satisfies
+\begin{equation}
+ \boxed{Q_m\ge q:=6\alpha^2g>0\qquad\text{for all }m.}
+ \tag{REC.002R.17}
+\end{equation}
+No assumption of a many-body gap, inverse susceptibility bound or second cross-moment witness is needed.
+\end{theorem}
+\begin{proof}
+By linearity in $H$ of (R.01), add (R.06), (R.10), and (R.13). The result is $Q_m\ge6\alpha^2(k_m-48U-2304\kappa)$, and $k_m\ge c$ by the previously proved ground-state estimate, valid for every pure ground state. All operator bounds are independent of size. The theorem applies to the whole normalized ground-space trace by linearity as well.
+\end{proof}
+The regime is nonempty and can be specified without square roots. With $A=|a|$, $D=U+3\kappa/4$, $b=48U+2304\kappa$, one has $c^2+Dc/2=12A^2$ and the exact equivalent condition
+\begin{equation}
+ g>0\ \Longleftrightarrow\ b^2+Db/2<12A^2.
+ \tag{REC.002R.18}
+\end{equation}
+This follows from strict increase of $x^2+Dx/2$ on $x\ge0$. A convenient conservative wedge is $48U+2304\kappa\le A$, which implies $D\le A$ and $c\ge3A$ (if $c<3A$, $c^2+Dc/2<10.5A^2$, a contradiction). In that wedge,
+\begin{equation}
+ \boxed{Q_m\ge12\alpha^2 A=\frac{3A^5}{4\hbar^2}.}
+ \tag{REC.002R.19}
+\end{equation}
+For example $U=A/100$, $\kappa=A/10000$ are strictly positive and satisfy the wedge; these are illustrative sufficient ratios, not selected physical couplings.
+
+The inherited uniform budgets $B_0=3j^2$, $B_2=B_0L^2$, $L=2(2\cdot3^4-1)(12U+2\kappa+96|a|)$ from REC-L give, with $q$ from (R.17) or (R.19),
+\begin{equation}
+ \delta=\frac q{4B_0},\quad R=\max(2\delta,4B_2/q),\qquad
+ \boxed{\overline\nu_{J,m}([\delta,R])\ge\frac q{2R}>0.}
+ \tag{REC.002R.20}
+\end{equation}
+The lower and upper tails of the first moment are each at most $q/4$, so the interior first moment is at least $q/2$ and its mass is at least $q/(2R)$. These are fixed finite positive microscopic energies at fixed couplings; the mixed-path observables have $J^N=0$, so their weight is a contribution to the number-reference invariant residual of REC-K. In a degenerate ground space this bound holds for each normalized pure ground vector, beyond the earlier averaged weight guarantee of REC-L. No macroscopic distance or propagation is implied.
+
+Outside (R.16), the exact local reduction still supplies the sufficient state-dependent criterion
+\begin{equation}
+ Q_m\ge6\alpha^2\left[k_m-\min(48U,4e_{U,m})
+   -2304\kappa\min(1,\sqrt{e_{E,m}/\kappa})\right].
+ \tag{REC.002R.21}
+\end{equation}
+If $Q_m\to0$ at fixed couplings then, by (R.06) and the exact additive decomposition,
+\begin{equation}
+ Q_{U,m}+Q_{E,m}=Q_m-6\alpha^2 k_m\le Q_m-6\alpha^2c,
+ \tag{REC.002R.22}
+\end{equation}
+so potential curvatures must cancel a uniformly positive kinetic contribution; in particular (R.16) cannot hold on such a subsequence. This does not imply actual collapse outside the sufficient region. It localizes the remaining problem to explicit ground-state reduced expectations $s_m,d_m$ and electric terms (R.14). The signed second cross-moment lower bound $D_{2,m}$ remains open even where $Q_m$ is now controlled: the direct proof is not an inference from its positivity.
+
+\section{A clock-scaled incompatibility}
+For a separate diagnostic sequence of clock-scaled Hamiltonians, write $A_m=\tau_m|a_m|$, $u_m=\tau_m U_m$, $b_m=\tau_m\kappa_m$, $\alpha_m=A_m^2/(4\hbar)$ and use the original energy-current definition with the clock-scaled Hamiltonian (the current scales quadratically under a common Hamiltonian multiplier). Assume the sufficient wedge $48u_m+2304b_m\le A_m$ eventually and $A_m\to\infty$ as in the candidate joint-scale regime. These are hypotheses, not an independently derived scale flow. Then (R.19)--(R.20) apply at each mesh with clock-scaled quantities. In this wedge $L_m\le L_*A_m$ with $L_*=322\cdot97=31234$, since $12u_m+2b_m+96A_m\le97A_m$. Also
+\begin{equation}
+ B_{0,m}=432A_m^4/\hbar^2,\qquad
+ B_{2,m}\le432L_*^2 A_m^6/\hbar^2,\quad q_m=3A_m^5/(4\hbar^2).
+ \tag{REC.002R.23}
+\end{equation}
+Taking $d=1/2304$ and $r=2304L_*^2$ gives
+\begin{equation}
+ \boxed{\overline\nu_{\widetilde J,m}([d A_m,r A_m])
+ \ge\frac{3}{8r}\frac{A_m^4}{\hbar^2}.}
+ \tag{REC.002R.24}
+\end{equation}
+The same low/high first-moment split proves this with the upper bound on $B_{2,m}$; the chosen $r>2d$. Thus no scalar-amplitude sequence $z_m$ can produce both a tight finite positive-energy measure $z_m^2\overline\nu_{\widetilde J,m}$ on $(0,\infty)$ and a nonzero finite limiting mass. Indeed bounded total mass enforces no growth of $z_m^2 A_m^4/\hbar^2$ by (R.24), and tightness at infinity forces
+\begin{equation}
+ z_m^2 A_m^4/\hbar^2\longrightarrow0
+ \quad\Longrightarrow\quad
+ z_m^2\overline\nu_{\widetilde J,m}((0,\infty))\longrightarrow0
+ \tag{REC.002R.25}
+\end{equation}
+by (R.23). Conversely a nonzero tight limit would require nonvanishing total mass. This result neither establishes loss of all finite-window weight before normalization nor excludes source mixing, filtered collective fields or a different physical dictionary. It is an additional incompatibility of the proposed scale with bare local-current normalization in a stated weak-coupling regime.
+
+\section{Actual finite-time local response in the coercive region}
+At fixed couplings satisfying (R.16), let $\mathcal C_m(t)=N^{-1}\sum_p
+\Re\tr(\rho J_p(t)(1-P_0)J_p)$ be the positive-energy self-correlation, where $P_0$ projects onto the entire ground space. Since $\mathcal C_m(t)=\int\cos(Et/\hbar)d\overline\nu_J$, choose the fixed time $T=\pi\hbar/(2R)$ from (R.20). The full cosine deficit is nonnegative on all energies; on $[\delta,R]$ it is at least $1-\cos(\pi\delta/(2R))>0$. Consequently,
+\begin{equation}
+ \boxed{\mathcal C_m(0)-\mathcal C_m(T)\ge
+ \frac q{2R}\left(1-\cos\frac{\pi\delta}{2R}\right)>0.}
+ \tag{REC.002R.26}
+\end{equation}
+This is a finite-time variation in an actual local self-response, not the signed mixed $J/B$ cross-response criterion of REC-P/Q.
+
+The intensive $J$ energy-weighted measure has total at most $\sqrt{B_0B_2}$ by Cauchy--Schwarz and interior mass at least $q/2$. Applying REC-Q's endpoint-blind Abel kernel at any fixed diagnostic $\lambda>0$ gives
+\begin{equation}
+ \boxed{W^J_m(\lambda)\ge
+ \frac q2 \frac{3(\delta/\lambda)^2}
+ {(4+(R/\lambda)^2)(1+(R/\lambda)^2)}>0.}
+ \tag{REC.002R.27}
+\end{equation}
+Together with REC.002Q.08 this guarantees a fixed finite-time Abel witness for the intensive local mixed-current family, with a truncation time independent of refinement. The fixed smooth macroscopic density-source Abel witness remains open. Neither this local self-correlation nor this local Abel measurement relates two distinct physical spatial locations.
+
+\section{Acceptance and remaining obligations}
+The weak-coupling theorem is an actual ground-state result derived from the unchanged canonical Hamiltonian: the previously open intensive first moment and fixed energy-window survival are now resolved in the explicit sufficient coupling region. For arbitrary positive couplings they remain open; the companion infrared threshold and inverse susceptibility are not inferred from a positive $Q_m$, and the REC-Q signed $D_{2,m}$ witness is not established. A positive interior Abel witness for any specified fixed smooth source remains unproved. The local first-moment identity and positivity certificate do not provide physical current area or clock normalization, spatial transport, isolated relativistic poles, connected gauge/chiral generators, anomaly constraints, metric tensor degrees of freedom, nonlinear coupled graded constraint closure, or the common SLR-DIM-003 principal symbol. Replay checks exact integer/dyadic Fock curvature, incidence multiplicities and finite algebra; Lean checks scoped algebra, not the full operator or ground-state proofs. No interacting ground state is numerically solved and no additional equation is inserted in FM.18.
+\end{document}
