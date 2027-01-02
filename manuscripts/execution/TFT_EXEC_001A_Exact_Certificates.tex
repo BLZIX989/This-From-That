@@ -1,0 +1,70 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newcommand{\eid}[1]{\tag{EXEC.001A.#1}}
+\title{This From That: exact certificate kernels for a research execution framework}
+\author{TFT Research Program}
+\date{1 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a rational-arithmetic decision procedure for finite symmetric positive semidefiniteness, including exact negative-form witnesses; a complete-complement spectral-gap certificate; and a three-way rational bound for the Euclidean Gram test introduced in MID--001H. These are reusable verification kernels, not proofs of an interacting continuum mass gap. The accompanying program exhaustively checks all 343 symmetric integer two-by-two matrices with entries in $[-3,3]$, and demonstrates certified, refuted, and undecided response inequalities.
+\end{abstract}
+\section{Exact finite positivity and witnesses}
+Let $A$ be an $n\times n$ real symmetric rational matrix. If a diagonal entry is negative, its coordinate vector is a negative witness. If $a_{ii}=0$ and $a_{ij}\ne0$, let $v_i=-(a_{jj}+1)/(2a_{ij})$, $v_j=1$ and all remaining entries vanish. Then $v^TAv=-1$. Otherwise a zero diagonal has zero row and column. When some positive diagonal entry exists, permute it to the first position and write $A=\left(\begin{smallmatrix}p&c^T\\c&B\end{smallmatrix}\right)$, $p>0$. Direct expansion gives
+\begin{equation}
+\begin{pmatrix}x\\y\end{pmatrix}^{T} A\begin{pmatrix}x\\y\end{pmatrix}
+=p(x+c^Ty/p)^2+y^TSy,\qquad S=B-cc^T/p.\eid{01}
+\end{equation}
+\begin{theorem}
+The following exact test terminates, returns the rank if $A\succeq0$, and otherwise returns a rational vector $v$ whose quadratic form is strictly negative.
+\end{theorem}
+\begin{proof}
+If every diagonal vanishes and no negative witness has been found, every entry vanishes. Otherwise, in the positive-pivot case the invertible change of coordinates $(x,y)\mapsto(x+c^Ty/p,y)$ yields a congruence to $\operatorname{diag}(p,S)$. Hence
+\begin{equation}
+ A\succeq0\iff S\succeq0,\qquad \operatorname{rank}A=1+\operatorname{rank}S.\eid{02}
+\end{equation}
+An exact negative witness $y$ of $S$ lifts to
+\begin{equation}
+ x=-c^Ty/p,\quad v=(x,y),\quad v^TAv=y^TSy<0.\eid{03}
+\end{equation}
+Induction applies because $S$ has dimension $n-1$. The zero-pivot witness in the opening paragraph has
+\begin{equation}
+ 2 a_{ij}v_i+a_{jj}=-1.\eid{04}
+\end{equation}
+Every returned negative witness is re-evaluated with rational arithmetic. The empty Schur complement has rank zero, so the recursion terminates.
+\end{proof}
+For complex Hermitian $H=R+iI$ with real symmetric $R$ and skew-symmetric $I$, $z=x+iy$ gives
+\begin{equation}
+ z^*Hz=\binom{x}{y}^T
+ \begin{pmatrix}R&-I\\I&R\end{pmatrix}\binom{x}{y}.\eid{05}
+\end{equation}
+If $R,I$ have rational entries, this reduces complex PSD to rational real PSD. The realification doubles the complex rank. The implementation makes no exactness claim for binary floating input: it rejects it.
+\section{Complete-complement spectral gap certificate}
+Let $U,V$ be real matrices with independent columns, $U^TV=0$ and the sum of their column counts equal the full dimension $n$. Take $H=H^T$ and $g>0$. If
+\begin{equation}
+ HU=0,\quad U^TU\succ0,\quad V^TV\succ0,
+ \qquad V^THV-gV^TV\succeq0,\eid{06}
+\end{equation}
+then every vector decomposes uniquely as $Ua+Vb$. The energy is $b^TV^THVb\ge g\|Vb\|^2$. Therefore $\ker H=\operatorname{ran}U$ and $H\succeq g(I-P_U)$. Conversely, violation of the last PSD test yields a complement trial vector $Vb$ refuting that candidate bound. Completeness and independence are checked, not inferred from a selected probe set. The synthetic test $H=0\oplus\left(\begin{smallmatrix}2&1\\1&2\end{smallmatrix}\right)$ verifies $g=1$ and rejects $g=11/10$ by a negative rational form of $-19/90$ on the complement coordinates $(-10/9,1)$.
+\section{Three-way Euclidean Gram certificate}
+In MID--001H, the continuum target is $G_t\preceq e^{-gt}G_0+\epsilon I$ in a fixed source dictionary, common physical clock and separately justified error $\epsilon\ge0$. Suppose the finite Gram matrices are rational symmetric PSD. For $x=gt\ge0$ and integer $n>x$, $1-u\le e^{-u}$ and $1+u\le e^u$ with $u=x/n$ imply
+\begin{equation}
+ L_n=(1-x/n)^n\le e^{-x}\le U_n=(1+x/n)^{-n}.\eid{07}
+\end{equation}
+Both endpoints are positive rational numbers for rational $x$. We can test exact positivity with the preceding theorem:
+\begin{equation}
+ \begin{aligned}
+ L_nG_0+\epsilon I-G_t\succeq0&\Longrightarrow\text{certified},\\
+ U_nG_0+\epsilon I-G_t\not\succeq0&\Longrightarrow\text{refuted}.
+ \end{aligned}\eid{08}
+\end{equation}
+The second implication follows using the negative witness of the upper comparison, since $G_0\succeq0$. Otherwise report uncertain (the implemented label is \emph{inconclusive}). A failure of the stronger lower comparison is not alone a refutation. Further, the elementary identities
+\begin{equation}
+ (1\pm u/2)^2=1\pm u+u^2/4\eid{09}
+\end{equation}
+imply $L_{2n}\ge L_n$ and $U_{2n}\le U_n$. The usual exponential limits squeeze both to $e^{-x}$. Adaptive doubling yields nested rational brackets until decision or a declared cap. An exactly saturated inequality need not be decided in finitely many rounds. Neither the finite check nor increasing bracket precision supplies the convergence of $G_t$, the source density, or the required physical clock.
+\section{Verification scope}
+The replay finds 44 PSD and 299 non-PSD matrices among the 343 exhaustive two-by-two cases, with every negative witness verified. At $g=t=1$, the coordinate-only synthetic Gram $G_0=(1),G_t=(1/4)$ is certified. The full $G_0=I_2,G_t=\operatorname{diag}(1/4,9/10)$ is refuted: the added orthogonal source detects a slow sector. At $n=16$ the test with $G_t=(9/25)$ is inconclusive but adaptive doubling certifies it. This is a demonstration of the independent source-completeness obligation, not a TFT physical spectrum. Six Lean declarations formalize the scalar Schur, zero-pivot, and bracket-doubling relations; the matrix induction and exponential enclosure are analytical. The full physical continuum and all-mesh coercivity remain open.
+\end{document}

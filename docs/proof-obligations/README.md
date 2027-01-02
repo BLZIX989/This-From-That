@@ -102,3 +102,5 @@ Each research result records (1) source and exact hypotheses, (2) dependency nod
 Rebuild/check: `python scripts/build_proof_obligation_map.py [--check]`. The script checks canonical work-package IDs, source paths, graph acyclicity and candidate routing, then regenerates the source and edge indexes deterministically. The topological order is one strategic sequencing, not a theorem proof order.
 
 MID–001H advances MAP.11–12 through explicit rank-conditioned source coherence and exact finite gap intervals, but the uniform continuum lower bound and original interacting source transfer (MAP.13, 25–26) remain open.
+
+The [executable research frontier](../execution/README.md) extends the existing graph with distinct calculation contracts, explicit falsifiers, and content-hashed scoped evidence. See [EXEC–001](../../research/execution/README.md) for the workflow; native statuses remain authoritative.

@@ -1,0 +1,103 @@
+[
+  {
+    "id": "EXEC.E001",
+    "packages": [
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "finite-exact",
+    "statement": "MID-001H positive normalized reference-gap intervals at m=1,...,6",
+    "quantified_domain": "six stated CAL.524 reduced matrices, one standard copy; not every mesh",
+    "artifacts": [
+      "reproducibility/mid-001h/gap-results.json",
+      "reproducibility/mid-001h/gap_replay.py",
+      "research/MID/001H/verification-result.json"
+    ],
+    "limit": "No uniform positive liminf, eventual simplicity or interacting gap follows."
+  },
+  {
+    "id": "EXEC.E002",
+    "packages": [
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "MID-001H sharp 3/16 unit-coordinate positive source floor and all-rank first moment upper bound",
+    "quantified_domain": "CAL.524 radial-affine standard copy; source floor assumes rank four",
+    "artifacts": [
+      "manuscripts/refinement/TFT_MID_001H_Continuum_Gap_Certificates.tex",
+      "reproducibility/mid-001h/coherence-results.json"
+    ],
+    "limit": "Positive-energy weights can tend to energy zero; gap upper bound not lower bound."
+  },
+  {
+    "id": "EXEC.E003",
+    "packages": [
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "14 Lean 4.19 MID-001H inequality declarations compiled and axiom audited",
+    "quantified_domain": "exact declarations of GapCoherence.lean; explicit scalar hypotheses",
+    "artifacts": [
+      "formal/lean-4.19/mid-001h/GapCoherence.lean",
+      "research/MID/001H/lean-axioms.log"
+    ],
+    "limit": "Not kernel verification of the complex operator proof or continuum existence."
+  },
+  {
+    "id": "EXEC.E004",
+    "packages": [
+      "MAP.25",
+      "MAP.26",
+      "MAP.43"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Dense-source one-time Euclidean Gram inequality characterizes positive continuum gap",
+    "quantified_domain": "independently reconstructed positive self-adjoint K on full vacuum complement; dense connected sources",
+    "artifacts": [
+      "manuscripts/refinement/TFT_MID_001H_Continuum_Gap_Certificates.tex",
+      "research/MID/001H/dependency-register.csv"
+    ],
+    "limit": "No proof of dense source dictionary, reconstructed continuum or uniform microscopic inequality."
+  },
+  {
+    "id": "EXEC.E005",
+    "packages": [
+      "MAP.06",
+      "MAP.12",
+      "MAP.25",
+      "MAP.26"
+    ],
+    "scope": "finite-exact",
+    "statement": "Exact rational finite PSD, full-complement and Gram decay checker, including negative quadratic-form witnesses",
+    "quantified_domain": "finite real symmetric rational matrices; rational Hermitian via realification; stated finite hypotheses",
+    "artifacts": [
+      "computational/exact-certificates/exact.py",
+      "computational/exact-certificates/test_exact.py",
+      "computational/exact-certificates/README.md",
+      "computational/exact-certificates/results.json",
+      "registers/execution/001a-equation-register.csv",
+      "manuscripts/execution/TFT_EXEC_001A_Exact_Certificates.tex"
+    ],
+    "limit": "A dense finite checker is not an all-mesh proof; its supplied bases and matrix enclosures must be independently justified."
+  },
+  {
+    "id": "EXEC.E006",
+    "packages": [
+      "MAP.01",
+      "MAP.06",
+      "MAP.12",
+      "MAP.26"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "Six EXEC-001A Lean 4.19 scalar identities compiled and audited in GitHub Actions",
+    "quantified_domain": "Real scalar Schur pivot identities, zero-pivot witness, bracket-doubling step; explicit hypotheses",
+    "artifacts": [
+      "formal/lean-4.19/execution-001a/ExactCertificate.lean",
+      "research/execution/lean-axioms.log",
+      "research/execution/verification-result.json"
+    ],
+    "limit": "Not a formalization of the full matrix induction, all-size operator convergence, or continuum mass gap."
+  }
+]

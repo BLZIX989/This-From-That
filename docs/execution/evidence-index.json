@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "evidence": [
+    {
+      "id": "EXEC.E001",
+      "packages": [
+        "MAP.11",
+        "MAP.12"
+      ],
+      "scope": "finite-exact",
+      "statement": "MID-001H positive normalized reference-gap intervals at m=1,...,6",
+      "quantified_domain": "six stated CAL.524 reduced matrices, one standard copy; not every mesh",
+      "artifacts": [
+        "reproducibility/mid-001h/gap-results.json",
+        "reproducibility/mid-001h/gap_replay.py",
+        "research/MID/001H/verification-result.json"
+      ],
+      "limit": "No uniform positive liminf, eventual simplicity or interacting gap follows.",
+      "sha256": {
+        "reproducibility/mid-001h/gap-results.json": "3f8dbd092e8ff3882cde6b36b5d25e47625fab9423de17dab0899e056b786872",
+        "reproducibility/mid-001h/gap_replay.py": "66774e38375949261e4efd6125b838f597083926cce47dd6c0bce2e43caff698",
+        "research/MID/001H/verification-result.json": "ad2a161898bb863c966d6ec3486f0c8b765a5e4d9fbf54b9e34ff19da764e793"
+      }
+    },
+    {
+      "id": "EXEC.E002",
+      "packages": [
+        "MAP.11",
+        "MAP.12"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "MID-001H sharp 3/16 unit-coordinate positive source floor and all-rank first moment upper bound",
+      "quantified_domain": "CAL.524 radial-affine standard copy; source floor assumes rank four",
+      "artifacts": [
+        "manuscripts/refinement/TFT_MID_001H_Continuum_Gap_Certificates.tex",
+        "reproducibility/mid-001h/coherence-results.json"
+      ],
+      "limit": "Positive-energy weights can tend to energy zero; gap upper bound not lower bound.",
+      "sha256": {
+        "manuscripts/refinement/TFT_MID_001H_Continuum_Gap_Certificates.tex": "73fb759430fbf582be15eabfdd01f96e43125799ac1b095c4f10cbd765bfc6f5",
+        "reproducibility/mid-001h/coherence-results.json": "a14254b05c74e3873db837e216adeb0e376602964431e7e9316cf8c6b5bea26b"
+      }
+    },
+    {
+      "id": "EXEC.E003",
+      "packages": [
+        "MAP.11",
+        "MAP.12"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "14 Lean 4.19 MID-001H inequality declarations compiled and axiom audited",
+      "quantified_domain": "exact declarations of GapCoherence.lean; explicit scalar hypotheses",
+      "artifacts": [
+        "formal/lean-4.19/mid-001h/GapCoherence.lean",
+        "research/MID/001H/lean-axioms.log"
+      ],
+      "limit": "Not kernel verification of the complex operator proof or continuum existence.",
+      "sha256": {
+        "formal/lean-4.19/mid-001h/GapCoherence.lean": "30ccc6c58f8123bdbdcc31bd99119997ea6feeb37c5152640690ceaffde8dcae",
+        "research/MID/001H/lean-axioms.log": "c23715b52fb2089444799f27c4e278a9d7f8d9df6e859262b1480aa8c81cf641"
+      }
+    },
+    {
+      "id": "EXEC.E004",
+      "packages": [
+        "MAP.25",
+        "MAP.26",
+        "MAP.43"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Dense-source one-time Euclidean Gram inequality characterizes positive continuum gap",
+      "quantified_domain": "independently reconstructed positive self-adjoint K on full vacuum complement; dense connected sources",
+      "artifacts": [
+        "manuscripts/refinement/TFT_MID_001H_Continuum_Gap_Certificates.tex",
+        "research/MID/001H/dependency-register.csv"
+      ],
+      "limit": "No proof of dense source dictionary, reconstructed continuum or uniform microscopic inequality.",
+      "sha256": {
+        "manuscripts/refinement/TFT_MID_001H_Continuum_Gap_Certificates.tex": "73fb759430fbf582be15eabfdd01f96e43125799ac1b095c4f10cbd765bfc6f5",
+        "research/MID/001H/dependency-register.csv": "418c7292bcc85279c9b15fd042b8c3ea58791490f57b4282a2696c9f46273926"
+      }
+    },
+    {
+      "id": "EXEC.E005",
+      "packages": [
+        "MAP.06",
+        "MAP.12",
+        "MAP.25",
+        "MAP.26"
+      ],
+      "scope": "finite-exact",
+      "statement": "Exact rational finite PSD, full-complement and Gram decay checker, including negative quadratic-form witnesses",
+      "quantified_domain": "finite real symmetric rational matrices; rational Hermitian via realification; stated finite hypotheses",
+      "artifacts": [
+        "computational/exact-certificates/exact.py",
+        "computational/exact-certificates/test_exact.py",
+        "computational/exact-certificates/README.md",
+        "computational/exact-certificates/results.json",
+        "registers/execution/001a-equation-register.csv",
+        "manuscripts/execution/TFT_EXEC_001A_Exact_Certificates.tex"
+      ],
+      "limit": "A dense finite checker is not an all-mesh proof; its supplied bases and matrix enclosures must be independently justified.",
+      "sha256": {
+        "computational/exact-certificates/exact.py": "39914c37cfc5c4d8021a611aa61abed3c1c126260065902d3afe13aab9861873",
+        "computational/exact-certificates/test_exact.py": "e0ed4baa75dd6bdf837788c742e317223f60cd6455cb5c64d8927a88d36c5de6",
+        "computational/exact-certificates/README.md": "a95e7b98bfe06d69f3c73899e9ef5d4b75460df52812d749f062e79024b93528",
+        "computational/exact-certificates/results.json": "51fc95e692de7a69362f8855ba566386926c1ec538df740e26aeac8caf4b2e55",
+        "registers/execution/001a-equation-register.csv": "e09327f09fb7e5efaae824f85e01bfd5832bf77fcb8148f9ef4a71e03eafcfa2",
+        "manuscripts/execution/TFT_EXEC_001A_Exact_Certificates.tex": "39eba5fa642aa73384a41a27056ffd0303f0f84eccacbb40fa87ff63d8f064f5"
+      }
+    },
+    {
+      "id": "EXEC.E006",
+      "packages": [
+        "MAP.01",
+        "MAP.06",
+        "MAP.12",
+        "MAP.26"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "Six EXEC-001A Lean 4.19 scalar identities compiled and audited in GitHub Actions",
+      "quantified_domain": "Real scalar Schur pivot identities, zero-pivot witness, bracket-doubling step; explicit hypotheses",
+      "artifacts": [
+        "formal/lean-4.19/execution-001a/ExactCertificate.lean",
+        "research/execution/lean-axioms.log",
+        "research/execution/verification-result.json"
+      ],
+      "limit": "Not a formalization of the full matrix induction, all-size operator convergence, or continuum mass gap.",
+      "sha256": {
+        "formal/lean-4.19/execution-001a/ExactCertificate.lean": "eb5e57cef0eaf2b35704e4d06d587cfb426232917914855a27d29bcee254bc96",
+        "research/execution/lean-axioms.log": "89e2a0b0b6dfb0f24bb78df67cf79f34d6e5765dae54deacc22db245f37420ad",
+        "research/execution/verification-result.json": "8d9cba0990050443304d85549f2c46426d32b4cc61dcffc90e8d6392df6276b2"
+      }
+    }
+  ]
+}

@@ -138,3 +138,4 @@ formal/lean-4.19/mid-001d/RefinementSurvival.lean,9e6a5561123e3d758719fa209b6f55
 formal/lean-4.19/mid-001e/LimitingSelection.lean,ccb9e1972b682b06d21e49072687f7d122ab07ed7b56c3801575693d8cb0ea3b,pending-check,
 formal/lean-4.19/mid-001f/GroundMultiplicity.lean,02353071a848c9416d25523ecf16dc9b108cfc3e655e55c2604c95e756a49fa0,pending-check,
 formal/lean-4.19/mid-001h/GapCoherence.lean,30ccc6c58f8123bdbdcc31bd99119997ea6feeb37c5152640690ceaffde8dcae,archived-check,research/MID/001H/lean-axioms.log
+formal/lean-4.19/execution-001a/ExactCertificate.lean,eb5e57cef0eaf2b35704e4d06d587cfb426232917914855a27d29bcee254bc96,archived-check,research/execution/lean-axioms.log

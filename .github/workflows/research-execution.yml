@@ -1,0 +1,78 @@
+name: TFT research execution and exact certificates
+on:
+  push:
+    paths:
+      - 'research/execution/**'
+      - 'docs/execution/**'
+      - 'docs/proof-obligations/**'
+      - 'scripts/research_frontier.py'
+      - 'computational/exact-certificates/**'
+      - 'formal/lean-4.19/execution-001a/**'
+      - 'registers/execution/**'
+      - 'tests/test_research_frontier.py'
+      - '.github/workflows/research-execution.yml'
+  pull_request:
+    paths:
+      - 'research/execution/**'
+      - 'docs/execution/**'
+      - 'docs/proof-obligations/**'
+      - 'scripts/research_frontier.py'
+      - 'computational/exact-certificates/**'
+      - 'formal/lean-4.19/execution-001a/**'
+      - 'registers/execution/**'
+      - 'tests/test_research_frontier.py'
+      - '.github/workflows/research-execution.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          set -euo pipefail
+          python scripts/research_frontier.py --check
+          python -m unittest discover -s tests -v
+          cd computational/exact-certificates
+          python -m unittest -v
+          python replay.py | cmp - results.json
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compile and audit scoped certificate algebra
+        working-directory: formal/lean-4.19
+        run: |
+          set -euo pipefail
+          lake env lean execution-001a/ExactCertificate.lean | tee execution-001a-lean.log
+          python - execution-001a-lean.log <<'PY'
+          import pathlib,sys,re
+          sys.path.insert(0,'../../scripts')
+          from check_repository import reports,expected_reports
+          source=pathlib.Path('execution-001a/ExactCertificate.lean').read_text()
+          log=pathlib.Path(sys.argv[1]).read_text()
+          assert not re.search(r'\bsorryAx\b|declaration uses .?sorry|\badmitted\b',log)
+          actual=reports(log)
+          expected=expected_reports(source)
+          assert len(actual)==len(expected)==6
+          assert all(a=='TFT.Execution.ExactCertificate.'+e for a,e in zip(actual,expected))
+          print('Verified 6 scoped declarations and allowed axiom reports.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: execution-001a-lean
+          path: formal/lean-4.19/execution-001a-lean.log
