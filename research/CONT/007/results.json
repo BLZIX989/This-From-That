@@ -1,0 +1,44 @@
+{
+  "ground": {
+    "coarse_dimension": 512,
+    "fine_dimension": 4096,
+    "mesh": 1,
+    "metric_ground_rayleigh_lower": "3/10",
+    "quadratic_clock_defect_lower": "6/5"
+  },
+  "scope": "common radial spin frame and opposite-midpoint flag identification; direct exterior links; exact finite original ground metric test",
+  "transport": [
+    {
+      "exact_affine_half_displacements": 32,
+      "exact_flag_intertwiners": 32,
+      "exterior_pairs": 32,
+      "mesh": 1,
+      "spin_defect_lower": "37/500",
+      "spin_defect_upper": "3/40"
+    },
+    {
+      "exact_affine_half_displacements": 256,
+      "exact_flag_intertwiners": 256,
+      "exterior_pairs": 256,
+      "mesh": 2,
+      "spin_defect_lower": "53/1000",
+      "spin_defect_upper": "27/500"
+    },
+    {
+      "exact_affine_half_displacements": 864,
+      "exact_flag_intertwiners": 864,
+      "exterior_pairs": 864,
+      "mesh": 3,
+      "spin_defect_lower": "17/500",
+      "spin_defect_upper": "7/200"
+    },
+    {
+      "exact_affine_half_displacements": 2048,
+      "exact_flag_intertwiners": 2048,
+      "exterior_pairs": 2048,
+      "mesh": 4,
+      "spin_defect_lower": "1/40",
+      "spin_defect_upper": "13/500"
+    }
+  ]
+}

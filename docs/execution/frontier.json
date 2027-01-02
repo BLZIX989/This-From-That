@@ -3,7 +3,7 @@
   "scope": "Planning and scoped evidence; not proven theorem count or closure. Source routes overlap.",
   "package_count": 51,
   "edge_count": 98,
-  "source_row_count": 1447,
+  "source_row_count": 1477,
   "source_status_counts": {
     "active": 2,
     "literature benchmark": 1,
@@ -315,7 +315,7 @@
         "MAP.42"
       ],
       "depth": 1,
-      "source_context_count": 136,
+      "source_context_count": 166,
       "evidence_ids": [
         "EXEC.E009",
         "EXEC.E010",
@@ -490,7 +490,7 @@
         "MAP.42"
       ],
       "depth": 2,
-      "source_context_count": 119,
+      "source_context_count": 149,
       "evidence_ids": [
         "EXEC.E022",
         "EXEC.E023",
@@ -783,7 +783,7 @@
         "MAP.42"
       ],
       "depth": 3,
-      "source_context_count": 203,
+      "source_context_count": 233,
       "evidence_ids": [
         "EXEC.E022",
         "EXEC.E023",
@@ -805,7 +805,11 @@
         "EXEC.E039",
         "EXEC.E040",
         "EXEC.E041",
-        "EXEC.E042"
+        "EXEC.E042",
+        "EXEC.E043",
+        "EXEC.E044",
+        "EXEC.E045",
+        "EXEC.E046"
       ]
     },
     {
@@ -1130,7 +1134,7 @@
         "MAP.42"
       ],
       "depth": 4,
-      "source_context_count": 245,
+      "source_context_count": 275,
       "evidence_ids": [
         "EXEC.E005",
         "EXEC.E006",
@@ -1162,7 +1166,11 @@
         "EXEC.E039",
         "EXEC.E040",
         "EXEC.E041",
-        "EXEC.E042"
+        "EXEC.E042",
+        "EXEC.E043",
+        "EXEC.E044",
+        "EXEC.E045",
+        "EXEC.E046"
       ]
     },
     {
@@ -1261,7 +1269,8 @@
         "EXEC.E021",
         "EXEC.E032",
         "EXEC.E040",
-        "EXEC.E041"
+        "EXEC.E041",
+        "EXEC.E046"
       ]
     },
     {
@@ -1485,7 +1494,8 @@
         "EXEC.E018",
         "EXEC.E019",
         "EXEC.E020",
-        "EXEC.E021"
+        "EXEC.E021",
+        "EXEC.E046"
       ]
     },
     {
@@ -3359,6 +3369,86 @@
       "sha256": {
         "reproducibility/cont-006/replay.py": "c2c228b3e9d74a3de137e0876a26bcee8acee3fde5765ca64eab18e403ed2db5",
         "research/CONT/006/results.json": "491fd92c0fbf9f4ecfd0805664e4b2aa8a9ae718499eb4e96b10626f33641f1d"
+      }
+    },
+    {
+      "id": "EXEC.E043",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "17 CONT-006 declarations and exact replay independently verified",
+      "quantified_domain": "Push workflow 53343342498",
+      "artifacts": [
+        "formal/lean-4.19/cont-006/CollectiveKernels.lean",
+        "research/CONT/006/lean-axioms.log",
+        "research/CONT/006/verification-result.json"
+      ],
+      "limit": "Scoped proofs, not full operator formalization.",
+      "sha256": {
+        "formal/lean-4.19/cont-006/CollectiveKernels.lean": "c778e3248088d54181bda0e4f222ed5358825f53683e561d16a6639e8ad1911c",
+        "research/CONT/006/lean-axioms.log": "b7f40027424bdc9d445645f02ff65a7e11ccc782393bea0bed96fd64285aae33",
+        "research/CONT/006/verification-result.json": "6102058cfdd3b5fb463982fee53413445f43f1d45b1e9c11a0c3a408d0b68c43"
+      }
+    },
+    {
+      "id": "EXEC.E044",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "analytical",
+      "statement": "Exact exterior affine half-displacement and flag intertwiner; direct spin transport defect O(1/m) with frame-dependent lower 1/(384m)",
+      "quantified_domain": "Dyadic reference, common radial frame",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_007_Coarse_Transport_and_Sources.tex",
+        "registers/cont/007-equation-register.csv"
+      ],
+      "limit": "Not complete scaled generator defect or gauge-invariant obstruction.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_007_Coarse_Transport_and_Sources.tex": "8c7aeb9338709bc701dac51a517b3302871e7855f0c0e055b24ea77f55c93179",
+        "registers/cont/007-equation-register.csv": "f2f3eeece97f12c3ef2de4d82a31a324e3ffda5cea74af3cbd6cc9e8cc660f7d"
+      }
+    },
+    {
+      "id": "EXEC.E045",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "finite-exact",
+      "statement": "3,200 exact exterior link comparisons and metric-normalized original ground-core generator defect > (3/10) A_2 at m=1",
+      "quantified_domain": "Actual standard sector exterior m=1..4; ground witness m=1->2; explicit midpoint flag mapping/common spin frame",
+      "artifacts": [
+        "reproducibility/cont-007/replay.py",
+        "research/CONT/007/results.json"
+      ],
+      "limit": "Finite defect, not asymptotic or every frame identification.",
+      "sha256": {
+        "reproducibility/cont-007/replay.py": "772615cb1119cf9b0a6cef8fc4a4caf702115403a7265cfb752200f06e2daa96",
+        "research/CONT/007/results.json": "6d2ab4bd634004fadff27b9befeeb405b0728e4e0bbf7d1aa26a6e47cecf6f34"
+      }
+    },
+    {
+      "id": "EXEC.E046",
+      "packages": [
+        "MAP.05",
+        "MAP.06",
+        "MAP.11",
+        "MAP.12"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Derived collective eigenvalue/rank brackets, conditional spectral projector comparison, uniform bounded-band scalar/current and transported residue transfer",
+      "quantified_domain": "Strong-port reference reduction; fixed M, A>=40M; separated cuts for projectors",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_007_Coarse_Transport_and_Sources.tex",
+        "registers/cont/007-equation-register.csv"
+      ],
+      "limit": "Not original coarse spectral convergence, physical clock or measured coupling.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_007_Coarse_Transport_and_Sources.tex": "8c7aeb9338709bc701dac51a517b3302871e7855f0c0e055b24ea77f55c93179",
+        "registers/cont/007-equation-register.csv": "f2f3eeece97f12c3ef2de4d82a31a324e3ffda5cea74af3cbd6cc9e8cc660f7d"
       }
     }
   ]

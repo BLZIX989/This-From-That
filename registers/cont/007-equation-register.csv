@@ -1,0 +1,31 @@
+identifier,formula,dependencies,hypotheses,evidence
+CONT.007.01,s_i=c_i+(v_(i+2)-v_i)/32,CONT.006.01; CONT.005.03,ordered dyadic affine centers,scoped analytic or exact replay
+CONT.007.02,s_i-s_j=(c_i-c_j)/2,CONT.007.01; MID-001E,global four-color chain; complementary and opposite shared colors,scoped analytic or exact replay
+CONT.007.03,g_f pi_i=pi_j g_c,CONT.006.01; CONT.007.02,opposite-midpoint flag labels; exact exterior relation,scoped analytic or exact replay
+CONT.007.04,1/(16m)<=|c_i-c_j|<=5/(8m); |s_i-c_i|<=5/(32m),CONT.007.01; REC-002E,lattice distinct missing vertices; parent diameter,scoped analytic or exact replay
+CONT.007.05,|n(x)-n(y)|>=|x-y|/3; ||D²n||<=6/|x|²,CONT.007.04,unit signed L1 facets and radial map,scoped analytic or exact replay
+CONT.007.06,|n(x')-n(y')-(n(x)-n(y))/2|<=(25/8)|x-y|/m,CONT.007.02; CONT.007.04; CONT.007.05,m>=8; integrate radial derivative,scoped analytic or exact replay
+CONT.007.07,||U_s-U_c||<=38/m,CONT.007.06; CONT.007.03,all meshes; matched common radial spin frame,scoped analytic or exact replay
+CONT.007.08,||U_s-U_c||>=1/(384m),CONT.007.06; CONT.007.04,m>=40; real part equals negative half chord; frame dependent,scoped analytic or exact replay
+CONT.007.09,"maximum direct spin defects in (74,75)/1000,(53,54)/1000,(34,35)/1000,(25,26)/1000",CONT.007.03; CONT.007.07,all 3200 actual exterior links m=1..4; interval exact,scoped analytic or exact replay
+CONT.007.10,rho=||(B0-tI)v0||+e||v0||; beta_error<=2rho_f,MID-001H; CONT.006.27,finite ground vector; inherited next-distinct-level enclosures,scoped analytic or exact replay
+CONT.007.11,||v_true-v0||<=6rho+| ||v0||²-1 |,CONT.007.10,m=1; complement separation >1/3,scoped analytic or exact replay
+CONT.007.12,dy<=16(||F0-(bI-D0)Y0||+e+(e+b_e)||Y0||),CONT.006.10; CONT.007.10,m=1 transition; actual upper edge minus cut >1/16,scoped analytic or exact replay
+CONT.007.13,ge<=(2||Y0||+dy)dy+n/(2S); se<=b_e+e+2dy+e||Y0||+n/S,CONT.007.12; CONT.006.14,rounded Gram and self-energy products; finite exact,scoped analytic or exact replay
+CONT.007.14,||G^(1/2)-H0||<=(2/3)(ge+||H0²-G0||),CONT.007.13; CONT.006.14,H0>=I/2; Sylvester inverse square-root certificate,scoped analytic or exact replay
+CONT.007.15,we<=||H0 w0-x0||+xe+he||w0||,CONT.007.11; CONT.007.14,"true w=G^(-1/2) Jv, ||w||<=1",scoped analytic or exact replay
+CONT.007.16,w* S w>=w0* S0 w0-se-||S0|| we(2+we),CONT.007.13; CONT.007.15,exact rational quadratic witness,scoped analytic or exact replay
+CONT.007.17,||(K_c J_m-J_m K_m)P_m||>(3/10)A_2,CONT.007.16; CONT.006.17,m=1 only; canonical identification; positive clocks,scoped analytic or exact replay
+CONT.007.18,||L U-V||<=40M/A,CONT.006.19; CONT.006.22; CONT.006.23,fine band inclusion V; A>=40M,scoped analytic or exact replay
+CONT.007.19,lambda_j(K)<=lambda_j(K_c)<=lambda_j(K)+eps,CONT.006.17; CONT.006.25,lambda_j(K)<=M; eps=14000 M²/A,scoped analytic or exact replay
+CONT.007.20,N_K(M-eps)<=N_Kc(M)<=N_K(M),CONT.007.19,counting with multiplicity at fixed cutoff,scoped analytic or exact replay
+CONT.007.21,||P_c-UU*||<=eps/eta,CONT.007.19; CONT.006.25,"eta>=eps>0 and no fine eigenvalue in (M,M+eta]; projector cutoff M+eta",scoped analytic or exact replay
+CONT.007.22,"||X_s-X_o||<=5 Lip(f)/(16m); ||[X_D,D]||<=80 Lip(f)/m",CONT.007.05; CONT.006.10,bounded Lipschitz scalar; fine edge chord <=20/m,scoped analytic or exact replay
+CONT.007.23,||X_D F-F X_s||<=20 sqrt(3) Lip(f)/m,CONT.006.03; CONT.007.22,disjoint star coupling,scoped analytic or exact replay
+CONT.007.24,||X_fW-WX_o||<=57000 Lip(f)/m,CONT.006.11; CONT.006.14; CONT.007.22; CONT.007.23,"uniform graph source defect; z in [17/5,4]",scoped analytic or exact replay
+CONT.007.25,QH+HQ=L* Z+Z* L,CONT.006.15; CONT.007.24,"H=G^1/2, Q=L*X_f L-X_o, Z=X_f W-W X_o",scoped analytic or exact replay
+CONT.007.26,||L* X_f L-X_o||<=57000 Lip(f)/m; ||X_f L-LX_o||<=114000 Lip(f)/m,CONT.007.25; CONT.007.24,Sylvester and perpendicular source bounds,scoped analytic or exact replay
+CONT.007.27,||U* X_o U-V* X_f V||<=b_m=57000 Lip(f)/m+80||f||_inf M/A,CONT.007.18; CONT.007.26,band source transfer,scoped analytic or exact replay
+CONT.007.28,||U* J_c U-V* J_f V||<=(2M b_m+2||f||_inf eps)/hbar,CONT.006.25; CONT.007.27,band current commutators,scoped analytic or exact replay
+CONT.007.29,|Z_m|(1/m+1/A)->0,CONT.007.27; CONT.007.28,sufficient conditional scaled source transfer,scoped analytic or exact replay
+CONT.007.30,|sqrt(W_prime)-sqrt(W)|<=b_m,CONT.007.27,Hilbert-Schmidt weight /rank on transported subspaces; sharp cuts require spectral matching,scoped analytic or exact replay

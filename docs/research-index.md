@@ -1,5 +1,7 @@
 # Research and reproducibility index
 
+- [CONT–007: Coarse transport, metric defect and dressed sources](../research/CONT/007/README.md) — all-mesh direct transport estimates, exact finite metric defect and derived-band source/current transfer.
+
 - [CONT–006: Global complementary elimination and collective dynamics](../research/CONT/006/README.md) — analytical uniform global strong-port Schur bound, whole-band isometric transfer, complete finite mesh certificates.
 
 - [CONT–005: Uniform face selection and dynamical obstruction](../research/CONT/005/README.md) — analytic face separation, complete face-response and metric matrices, exact residual and tangent obstruction; [verification record](../research/CONT/005/verification-result.json).
