@@ -1,5 +1,7 @@
 # This From That
 
+**TFT–CONT–006 (2 Jan 2027):** [Global complementary elimination and collective dynamics](research/CONT/006/README.md); uniform full strong-port complement edge <67/20, exact global Schur reconstruction and metric-normalized whole-band isometric transfer to a derived effective generator. Original coarse matching remains open.
+
 **TFT–CONT–005 (2 Jan 2027):** [uniform face selection and dynamical obstruction](research/CONT/005/README.md); all-mesh rank-one-fiber selection with a certified uniform face response separation, but nonvanishing assembled leakage at fixed reference parameter. Both dedicated CI jobs passed; [verification record](research/CONT/005/verification-result.json). Next global complementary elimination.
 
 **TFT–CONT–004 (2 Jan 2027):** [uniform interior elimination and dressed interface dynamics](research/CONT/004/README.md); all-mesh complementary resolvent, certified actual CAL self-energy and dimension-independent soft-band dressing. Four-port compression and physical transfer remain open.

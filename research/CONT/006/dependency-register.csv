@@ -1,0 +1,30 @@
+result,depends_on,scope
+CONT.006.01,CONT.005.03; CONT.002.05,all dyadic affine parent faces
+CONT.006.02,CONT.006.01; CONT.004.01,"fine spatial cells, 32 per parent"
+CONT.006.03,CONT.006.01; CONT.004.03,disjoint mixed stars and strong matching
+CONT.006.04,CONT.005.04; CONT.005.06,second interior Schur bound at zeta=67/20
+CONT.006.05,CONT.005.03; CONT.006.01,weak stars to distinct singleton leaves
+CONT.006.06,CONT.006.05; CONT.004.04,triangle holonomy skew-adjoint in leaf frames
+CONT.006.07,CONT.006.06,xi>sqrt(3); scalar functional calculus
+CONT.006.08,CONT.006.04; CONT.006.07,xi=47/20
+CONT.006.09,CONT.006.05; CONT.006.07; CONT.006.08,positive operator congruence
+CONT.006.10,CONT.006.09; CONT.004.05,assembled weak matching norm<=1; Schur congruence; all meshes
+CONT.006.11,CONT.006.10,17/5<=z<=4
+CONT.006.12,CONT.006.03; CONT.006.11,definition and block identity
+CONT.006.13,CONT.006.12,Schur congruence; exact multiplicity above complement
+CONT.006.14,CONT.006.03; CONT.006.11; CONT.006.12,"z in [17/5,4]; D>=-4I"
+CONT.006.15,CONT.006.14,dressed isometry
+CONT.006.16,CONT.006.10; CONT.006.11; CONT.006.03,path expansion; z>=17/5
+CONT.006.17,CONT.006.12; CONT.006.15,"z*=beta, A>0, eventual beta>=17/5; compression uses L_*^* K L_*"
+CONT.006.18,CONT.006.14; CONT.006.17,spectral parameter within certified window
+CONT.006.19,CONT.006.11; CONT.006.12,"fine spectral band [0,M]"
+CONT.006.20,CONT.006.19; CONT.006.14,upper eigenoperator equation
+CONT.006.21,CONT.006.17; CONT.006.20,whole-band bound
+CONT.006.22,CONT.006.19; CONT.006.14,norm comparison
+CONT.006.23,CONT.006.22,"A>=40M, A>0"
+CONT.006.24,CONT.006.23,integral resolvent commutator identity
+CONT.006.25,CONT.006.21; CONT.006.23; CONT.006.24,whole band isometric intertwiner
+CONT.006.26,CONT.006.25; CONT.002.20,conditional reference evolution
+CONT.006.27,CONT.006.10,"exact rational Rayleigh witnesses m=1,2"
+CONT.006.28,CONT.005.17; CONT.006.10,"original spectral-projector complement, finite m=1,2 only; exact Cholesky residual"
+CONT.006.29,CONT.006.11; CONT.006.12,two assembled meshes; interval residual certificate

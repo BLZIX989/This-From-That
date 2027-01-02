@@ -1,0 +1,37 @@
+{
+  "certificates": [
+    {
+      "D_rayleigh_lower": "3",
+      "D_uniform_upper": "67/20",
+      "actual_unitary_edge_blocks": 1024,
+      "eliminated_real_dimension": 3584,
+      "fine_real_dimension": 4096,
+      "mesh": 1,
+      "nonneighbor_self_energy_entry_lower": "1/10000",
+      "old_projector_assembled_upper_at_z0": "67/20",
+      "old_projector_parent_checks": 16,
+      "retained_real_dimension": 512,
+      "strong_edges": 32,
+      "weak_edges": 96
+    },
+    {
+      "D_rayleigh_lower": "3",
+      "D_uniform_upper": "67/20",
+      "actual_unitary_edge_blocks": 8192,
+      "eliminated_real_dimension": 28672,
+      "fine_real_dimension": 32768,
+      "mesh": 2,
+      "nonneighbor_self_energy_entry_lower": "1/10000",
+      "old_projector_assembled_upper_at_z0": "67/20",
+      "old_projector_parent_checks": 128,
+      "retained_real_dimension": 4096,
+      "strong_edges": 256,
+      "weak_edges": 768
+    }
+  ],
+  "local_leaf_bound": "20180/56803",
+  "positive_polynomial_margin": "406627/22721200",
+  "scope": "unchanged radial-affine CAL standard spin-flag reference; all-mesh strong-port analytic bound; old face projector finite certificates only",
+  "uniform_D_upper": "67/20",
+  "z0": "34421/10000"
+}

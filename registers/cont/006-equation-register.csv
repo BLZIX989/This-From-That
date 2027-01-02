@@ -1,0 +1,30 @@
+identifier,formula,dependencies,hypotheses,evidence
+CONT.006.01,central face port is the midpoint triangle; strong-to-strong and weak-to-weak exterior matching,CONT.005.03; CONT.002.05,all dyadic affine parent faces,scoped analytic or exact replay
+CONT.006.02,N_strong=64m^3; N_rest=448m^3,CONT.006.01; CONT.004.01,"fine spatial cells, 32 per parent",scoped analytic or exact replay
+CONT.006.03,F*F=3I; ||B_cc||=1,CONT.006.01; CONT.004.03,disjoint mixed stars and strong matching,scoped analytic or exact replay
+CONT.006.04,R_LL(67/20)<=t I; t=20180/56803,CONT.005.04; CONT.005.06,second interior Schur bound at zeta=67/20,scoped analytic or exact replay
+CONT.006.05,C_w C_w*=3I; P0=C_w*C_w/3; P0^2=P0,CONT.005.03; CONT.006.01,weak stars to distinct singleton leaves,scoped analytic or exact replay
+CONT.006.06,||T||<=sqrt(3); P0 T P0=0,CONT.006.05; CONT.004.04,triangle holonomy skew-adjoint in leaf frames,scoped analytic or exact replay
+CONT.006.07,(xi I-T)^(-1)<=(xi I+T)/(xi^2-3),CONT.006.06,xi>sqrt(3); scalar functional calculus,scoped analytic or exact replay
+CONT.006.08,xi^2-3-3t xi=406627/22721200>0,CONT.006.04; CONT.006.07,xi=47/20,scoped analytic or exact replay
+CONT.006.09,T+3t P0 < xi I,CONT.006.05; CONT.006.07; CONT.006.08,positive operator congruence,scoped analytic or exact replay
+CONT.006.10,lambda_max(D)<67/20,CONT.006.09; CONT.004.05,assembled weak matching norm<=1; Schur congruence; all meshes,scoped analytic or exact replay
+CONT.006.11,zI-D>=I/20; ||R||<=20,CONT.006.10,17/5<=z<=4,scoped analytic or exact replay
+CONT.006.12,"S_c=zI-B_cc-F*RF; W=(I,RF)^T; (zI-B)W=(S_c,0)^T",CONT.006.03; CONT.006.11,definition and block identity,scoped analytic or exact replay
+CONT.006.13,inertia(zI-B)=inertia(S_c)+inertia(zI-D),CONT.006.12,Schur congruence; exact multiplicity above complement,scoped analytic or exact replay
+CONT.006.14,G=W*W=S_c'=I+F*R^2F; 67I/64<=G<=1201I,CONT.006.03; CONT.006.11; CONT.006.12,"z in [17/5,4]; D>=-4I",scoped analytic or exact replay
+CONT.006.15,L=W G^(-1/2); L*L=I,CONT.006.14,dressed isometry,scoped analytic or exact replay
+CONT.006.16,||F*RF-F*(sum_0^N ((D+4I)/(z+4))^j)F/(z+4)||<=60(147/148)^(N+1),CONT.006.10; CONT.006.11; CONT.006.03,path expansion; z>=17/5,scoped analytic or exact replay
+CONT.006.17,K_c=A G_*^(-1/2) S_* G_*^(-1/2)=L_*^* K L_*; K_c>=0,CONT.006.12; CONT.006.15,"z*=beta, A>0, eventual beta>=17/5; compression uses L_*^* K L_*",scoped analytic or exact replay
+CONT.006.18,||A G_*^(-1/2) S_c(beta-E/A) G_*^(-1/2)-(K_c-EI)||<=24000 E^2/A,CONT.006.14; CONT.006.17,spectral parameter within certified window,scoped analytic or exact replay
+CONT.006.19,Y-R_*FX=R_*Y E_band/A; ||Y-R_*FX||<=20M/A,CONT.006.11; CONT.006.12,"fine spectral band [0,M]",scoped analytic or exact replay
+CONT.006.20,A S_*X-G_*X E_band=F* R_*^2 Y E_band^2/A,CONT.006.19; CONT.006.14,upper eigenoperator equation,scoped analytic or exact replay
+CONT.006.21,T_*=G_*^(1/2) X; ||K_c T_*-T_* E_band||<=700M^2/A,CONT.006.17; CONT.006.20,whole-band bound,scoped analytic or exact replay
+CONT.006.22,| ||T_*v||-||v|| |<=20M||v||/A,CONT.006.19; CONT.006.14,norm comparison,scoped analytic or exact replay
+CONT.006.23,N=T_*^*T_*>=I/4; U=T_*N^(-1/2); U*U=I,CONT.006.22,"A>=40M, A>0",scoped analytic or exact replay
+CONT.006.24,"||[E_band,N^(-1/2)]||<=4||[E_band,N]||",CONT.006.23,integral resolvent commutator identity,scoped analytic or exact replay
+CONT.006.25,||K_c U-U E_band||<=14000 M^2/A,CONT.006.21; CONT.006.23; CONT.006.24,whole band isometric intertwiner,scoped analytic or exact replay
+CONT.006.26,||exp(-itK_c/hbar)U-U exp(-it E_band/hbar)||<=14000 |t| M^2/(A hbar),CONT.006.25; CONT.002.20,conditional reference evolution,scoped analytic or exact replay
+CONT.006.27,3<lambda_max(D)<67/20,CONT.006.10,"exact rational Rayleigh witnesses m=1,2",scoped analytic or exact replay
+CONT.006.28,Q_c H(z0) Q_c<=67/20 Q_c,CONT.005.17; CONT.006.10,"original spectral-projector complement, finite m=1,2 only; exact Cholesky residual",scoped analytic or exact replay
+CONT.006.29,non-neighbor parent induced self-energy entry magnitude>1/10000,CONT.006.11; CONT.006.12,two assembled meshes; interval residual certificate,scoped analytic or exact replay
