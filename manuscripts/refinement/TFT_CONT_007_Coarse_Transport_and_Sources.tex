@@ -1,0 +1,136 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\title{TFT--CONT--007: Coarse Transport, Metric Defect and Dressed Sources}
+\author{This From That --- Research Program}
+\date{2 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+On the unchanged dyadic REC--E/CAL.524 reference, the coarse and retained strong exterior face transports have exactly compatible flag projectivities under opposite-midpoint labels. Their affine center displacements differ by a factor one half. In a common radial quaternion frame the spin-link discrepancy is $O(m^{-1})$ with a first-order lower bound. A full metric-normalized finite test nevertheless certifies a nonzero generator defect on the actual original coarse ground space at $m=1$. For the derived collective generator (not the original coarse generator) we prove uniform bounded-band eigenvalue comparisons, conditional sharp-projector comparison, and coordinate and current-source transfer bounds. These are reference-only results: neither the physical clock, interacting state lift nor continuum equivalence of the original coarse Hamiltonians follows.
+\end{abstract}
+\section{Canonical exterior interface identification}
+In an ordered coarse affine tetrahedron $(v_0,v_1,v_2,v_3)$ its decorated center opposite vertex $i$ is $c_i=(5\sum_jv_j-4v_i)/16$. The strong port of CONT--006 is the fine cell whose boundary face is the midpoint triangle. Using the exact ordered dyadic template, its center is
+\[
+ s_i=c_i+(v_{i+2}-v_i)/32
+\]
+with indices modulo four. Direct substitution in the four barycentric templates gives respectively the offset $e_{i+2}-e_i$ divided by 32. For two parents with a common face, the three shared lattice vertices have the same global chain colors (sum of absolute cumulative coordinates modulo four, as in MID--001E). Their missing vertices have the same remaining color, hence their opposite-color vertex $v_{i+2}$ is the same shared vertex. It follows for their exterior links that
+\[
+ s_i-s_j=(c_i-c_j)/2.
+\]
+The fine midpoint triangle has its three vertices canonically labeled by the opposite coarse face vertices; its exterior fourth vertex carries the missing coarse label. Across the common face this identification intertwines the projectivities exactly: it preserves shared labels and maps the missing label to the missing label. It defines a direct sum of orthogonal flag maps $J_m$ from coarse to retained strong fibers, with identity in the common radial quaternion spin frames. This is a chosen, explicit identification, not a derived temporal dynamical lift.
+\begin{theorem}
+In this frame, the direct exterior CAL spin matrices satisfy
+\[
+ \|U_s-U_c\|\le38/m,\qquad
+ \|U_s-U_c\|\ge1/(384m)\quad(m\ge40).
+\]
+The corresponding exterior matching operator norm equals the largest edge defect. The bounds concern only the direct exterior blocks and are frame dependent.
+\end{theorem}
+\begin{proof}
+Let $x,y$ be the two coarse affine centers, $x',y'$ the strong centers on the signed unit $\ell^1$ facet(s), and let $d=x-y$. The coarse ordered tetrahedron diameter is at most $3\sqrt2/m<5/m$ (three consecutive unit-coordinate increments). Thus
+\[
+ |x'-x|,|y'-y|\le5/(32m),\qquad
+ 1/(16m)\le |d|\le5/(8m).
+\]
+The second bound follows because $d$ is $1/16$ times the difference of the distinct missing lattice vertices, each within $5/m$ of any common vertex; the first lower bound follows from the lattice spacing. Write $n(x)=x/|x|$. On the unit $\ell^1$ sphere, $|n(x)-n(y)|\ge|x-y|/3$ by the inverse $p\mapsto p/\|p\|_1$, which has Lipschitz constant at most three on unit Euclidean vectors. Within each signed facet, $|x|\ge1/2$, and $|n(x')-n(x)|\le2|x'-x|\le5/(16m)$ by integrating the derivative along that facet. For $m\ge8$ all corresponding coarse/strong chord segments and interpolations lie within $25/(32m)$ of $y$, so their norms exceed $2/5$. The explicit radial Hessian satisfies $\|D^2n\|\le6/|x|^2<40$ there. Integrating $Dn$ along the two segments and using $x'-y'=d/2$ gives
+\[
+ |n(x')-n(y')-(n(x)-n(y))/2|
+ \le(25/8)|d|/m.
+\]
+For nonzero $a,b$, $|a/|a|-b/|b||\le2|a-b|/|b|$. Use $b=(n(x)-n(y))/2$ with $|b|\ge |d|/6$; the difference of normalized chord directions is at most $75/(2m)$. Since $U_{yx}=\overline{n(y)}(n(x)-n(y))/|n(x)-n(y)|$, the spin matrices differ in norm by at most $(75/2+5/16)/m<38/m$. For $m<8$ use the trivial unitary norm bound two.
+For $m\ge40$, the strong chord length is at most $[1/2+75/(8m)]$ times the coarse chord, less than $3/4$. The real part of each CAL quaternion is minus half its chord length. Their real parts differ by at least $|n(x)-n(y)|/8\ge1/(384m)$, giving the lower bound. Quaternion left multiplication is isometric in operator norm, and common unitary flag factors preserve it. The direct exterior matching has disjoint pairs, so its block norm is the maximum. Independent endpoint gauge changes can remove a discrepancy on a matching: this is not a gauge-invariant obstruction or a bound on the total generator.
+\end{proof}
+\section{Exact finite transport and metric-normalized core certificate}
+The actual standard spin--flag frames are recovered from the stored integer affine centers: the four intermediate vertices are reconstructed by $v_j=(5\sum r_i/16-r_j)/(4m)$ when $r_j=5\sum v_i^{\rm raw}-4v_j^{\rm raw}$. Matching coarse/strong centers by their rational radial directions and the midpoint labels, the interval replay checks all 3,200 exterior face pairs:
+\begin{center}
+\begin{tabular}{rrcc}\toprule
+$m$ & face pairs & lower max defect & upper max defect\\\midrule
+1&32&0.074&0.075\\
+2&256&0.053&0.054\\
+3&864&0.034&0.035\\
+4&2048&0.025&0.026\\\bottomrule
+\end{tabular}
+\end{center}
+These are exact rational enclosures of the maximum direct spin discrepancy, not measured physical energies.
+
+For the first dyadic transition we further certify a defect on the original coarse ground core in the specified frame identification $J_m$. Let $B_m$ be the original coarse reference adjacency, $K_m=A_m(\beta_m I-B_m)$, and $K_c=A_{2m}G(\beta_{2m})^{-1/2} S_c(\beta_{2m})G(\beta_{2m})^{-1/2}$ the CONT--006 derived operator. The target is an actual unit vector $v$ in the original maximal eigenspace. We use the MID--001H certified upper bounds on the next distinct eigenvalues, $29877/10000$ and $16767/5000$ at $m=1$ and $m=2$. The matrices are the same standard copy, realified.
+
+Let $S=10^7$ be the exact entry rounding scale, $e=32/S$. Adjacency proposals $B_0$ obey $\|B-B_0\|\le e$ by degree four. A rounded vector $v_0$ and rational eigenvalue $t$ have residual $\rho=\|(B_0-tI)v_0\|+e\|v_0\|$, with norm squared within $10^{-3}$ of one. For the coarse proposal, the separation from the rest is at least $1/3$; hence the normalized exact ground projection differs by at most $6\rho+|\|v_0\|^2-1|$. For the fine proposal, the residual locates the exact upper edge within $2\rho_f$ since the next eigenvalue is at least $1/20$ below the proposal. These facts use the archived upper bounds, not an assumed eigensolver multiplicity.
+
+Map $v_0$ to the strong space by the interval-rounded flag representation of midpoint labels. The rounding adds at most $2\|v_0\|/S+\sqrt{n}/S$ in vector norm; let $x_0$ be the proposal, with error $x_e$ to $x=J_mv$. Let $b$ be the proposed fine upper edge, $b_e=2\rho_f$. A rational matrix $Y_0$ proposes $(\beta_{2m}I-D)^{-1}F$. Since $b-b_e-67/20>1/16$, residual verification gives
+\[
+ d_y=16(\|F_0-(bI-D_0)Y_0\|+e+(e+b_e)\|Y_0\|).
+\]
+Here $\|Y_0\|$ is bounded by the square root of the maximum absolute row/column sum of its exact Gram matrix. Rounded Gram and self-energy products give proposals $G_0,S_0$ with errors
+\[
+ g_e\le(2\|Y_0\|+d_y)d_y+n/(2S),\quad
+ s_e\le b_e+e+2d_y+e\|Y_0\|+n/S .
+\]
+A symmetric rounded square-root proposal $H_0$ for $G_0$ has $H_0\succeq I/2$ by rational Cholesky residual. As $G^{1/2}\succeq I$, the Sylvester equation for $G^{1/2}-H_0$ gives
+\[
+ h_e\le(2/3)(g_e+\|H_0^2-G_0\|).
+\]
+For a rounded solution $w_0$ of $H_0w=x_0$, the error to the true $w=G^{-1/2}x$ is at most $w_e=\|H_0 w_0-x_0\|+x_e+h_e\|w_0\|$. Since $\|w\|\le1$, its quadratic form is bounded below by
+\[
+ w_0^*S_0w_0-s_e-\|S_0\|w_e(2+w_e).
+\]
+The replay checks all products and residual inequalities using exact integers with overflow bounds and interval entries. The resulting bound is strictly above $3/10$. Thus, on a true original coarse ground vector at $m=1$,
+\[
+ \langle J_mv,K_c J_mv\rangle>(3/10)A_2,\qquad
+ \|(K_cJ_m-J_mK_m)P_m\|>(3/10)A_2.
+\]
+At the conditional quadratic reference conversion $A_2=4$ the defect is greater than $6/5$. This is a finite, metric-normalized lower bound for the specified frame identification. It rules out exact ground-core equivalence at this transition; it does not prove an asymptotic obstruction or refute other identifications. Direct exterior transport compatibility cannot by itself determine the effective collective dynamics.
+\section{Derived spectral projector and eigenvalue comparison}
+Return to CONT--006 with $A=A_{2m}$, $K=A(\beta_{2m}I-B_{2m})$ and the derived collective $K_c=L^* K L$. On the fine band $[0,M]$ let $V$ be its inclusion, $E$ the exact band generator, and $U$ the isometric transfer of CONT--006. For $A\ge40M$ and $A>0$,
+\[
+ \Delta=K_cU-UE,\quad \|\Delta\|\le\epsilon=14000M^2/A,\quad
+ \|LU-V\|\le40M/A .
+\]
+The last follows from the frozen graph error $20M/A$ and the polar correction of the metric-normalized coordinate map, whose singular values differ from one by at most $20M/A$.
+
+By Ritz min--max, ordered eigenvalues satisfy $\lambda_j(K)\le\lambda_j(K_c)$. On every fine low-energy subspace of rank $j$ with $\lambda_j(K)\le M$, the isometry $U$ gives $\lambda_j(K_c)\le\lambda_j(K)+\epsilon$. Thus
+\[
+ N_K(M-\epsilon)\le N_{K_c}(M)\le N_K(M)
+\]
+where $N$ counts eigenvalues at or below the cutoff (zero below zero energy). If $\eta\ge\epsilon$, $\eta>0$, and $K$ has no eigenvalues in $(M,M+\eta]$, then $P_c=\mathbf1_{[0,M+\eta]}(K_c)$ and $UU^*$ have equal rank. Project the defect equation onto the complement of $P_c$. The complementary derived spectrum is above $M+\eta$ while $E\le M$, so the Sylvester estimate and equal-rank principal-angle identity give
+\[
+ \|P_c-UU^*\|\le\epsilon/\eta .
+\]
+This is a conditional spectral-projector comparison within the derived space, not to the original coarse spectrum. A sharp-cut limit requires a verified separation with $\epsilon/\eta\to0$. The exponentially collapsing MID--001K soft cluster must be retained as a band; no individual positive gap is presumed.
+\section{Uniform dressed scalar sources and band currents}
+Let $f:S^3\to\mathbb R$ be bounded and Lipschitz in Euclidean chord distance with constant $L_f$, $X_f$ its fine diagonal multiplication operator, $X_s$ its restriction to the retained strong centers, and $X_o$ original coarse multiplication transported by $J_m$. Scalar multiplication commutes with the flag change. The fine decorated centers joined by an edge lie in intermediate tetrahedra each of diameter at most $5/(2m)$ sharing a vertex (or in the same tetrahedron). Global radial normalization on the unit signed $\ell^1$ facets has Lipschitz constant at most four, hence the fine edge chord is $\le20/m$. The coarse to retained strong distance is at most $5/(16m)$ by the facet derivative bound. Consequently
+\[
+ \|X_s-X_o\|\le 5L_f/(16m),\quad
+ \|[X_D,D]\|\le80L_f/m,\quad
+ \|X_DF-FX_s\|\le20\sqrt3 L_f/m .
+\]
+The last inequality uses disjoint three-edge stars, not a dimension-dependent entry sum.
+
+At $z\in[17/5,4]$ let $W=(I,RF)^T$, $G=W^*W$, $L=WG^{-1/2}$. Since $[X_D,R]=R[X_D,D]R$, the graph-map source defect satisfies
+\[
+ \|X_fW-WX_o\|\le
+ (35\cdot5/16+400\cdot80\sqrt3+20\cdot20\sqrt3)L_f/m
+ <57000 L_f/m=:a_m.
+\]
+Here $\|W\|<35$, $\|R\|\le20$. For the polar map write $W=L H$, $H=G^{1/2}\succeq I$, and $Z=X_fW-WX_o$. With $Q=L^*X_fL-X_o$, the exact Sylvester equation $QH+HQ=L^*Z+Z^*L$ gives $\|Q\|\le\|Z\|$ by the semigroup integral. The perpendicular component $(I-LL^*)X_fL=(I-LL^*)ZH^{-1}$ has norm at most $\|Z\|$. Therefore
+\[
+ \|L^*X_fL-X_o\|\le a_m,\qquad
+ \|X_fL-LX_o\|\le2a_m.
+\]
+At $z=\beta_{2m}$ combine this estimate with the whole-band isometry:
+\[
+ \|U^* X_o U-V^*X_fV\|\le a_m+80\|f\|_\infty M/A=:b_m.
+\]
+For the compressed fine and derived current operators $J_f=(i/\hbar)[K,X_f]$, $J_c=(i/\hbar)[K_c,X_o]$, self-adjointness and $\Delta=K_cU-UE$ imply
+\[
+ \|U^*J_cU-V^*J_fV\|
+ \le \hbar^{-1}(2Mb_m+2\|f\|_\infty\epsilon).
+\]
+Thus for fixed bounded reference bands and $A\to\infty$ these unrenormalized coordinate and current matrix elements transfer asymptotically between the fine and derived band spaces. For a scalar renormalization $Z_m$ the source/current estimates are multiplied by $|Z_m|$; a sufficient condition is $|Z_m|(1/m+1/A)\to0$. In particular $A\asymp m$, $|Z_m|\asymp\sqrt m$ is consistent with this transfer estimate, not a derivation of that physical clock or source normalization.
+
+For any two projectors $P,Q$ in the fine band with $r=\operatorname{rank}P>0$, let $\mathcal W=\|Q V^*X_fVP\|_{\rm HS}^2/r$ and let $\mathcal W'$ use $U^*X_oU$ instead. The Hilbert--Schmidt triangle inequality and rank bound give $|\sqrt{\mathcal W'}-\sqrt{\mathcal W}|\le b_m$. These are weights on transported subspaces, not necessarily sharp spectral projectors of $K_c$. When the relevant spectral cuts satisfy the preceding separation criterion, corresponding spectral projectors are controlled. This does not prove a new positive continuum residue.
+\section{Outstanding physical conditions}
+Direct transport agreement of order $1/m$ does not suffice at a growing physical clock: the complete scaled generator and low-energy projectors require cancellation, dressing and common-core analysis. The finite $m=1$ ground-core obstruction gives a falsifiable benchmark for alternative identifications. Next determine the limiting common-core defect as $m\to\infty$, rather than fitting the finite transport discrepancy or imposing nearest-neighbor dynamics. Then compare actual source windows and temporal/spatial response tensors at one clock. The original interacting FM.18 Gauss-law lift, count-changing physical dynamics, continuum mass gap and SM--GR matching are not proved. No coupling change or GCI milestone is claimed.
+\end{document}

@@ -1,5 +1,7 @@
 # Current research frontier
 
+**2 January 2027 — [CONT–007](../research/CONT/007/README.md):** direct transport compatibility, finite original-ground metric defect, and conditional derived-band spectral/source comparisons. Next asymptotic original core matching.
+
 **2 January 2027 — [CONT–006](../research/CONT/006/README.md):** full strong-port complementary elimination, exact Schur reconstruction, and conditional bounded-band dynamics. Next original coarse-generator and source matching.
 
 **2 January 2027 — [CONT–005](../research/CONT/005/README.md):** one fiber selected per face uniformly; certified tangent leakage obstructs independent face dynamics. Both dedicated CI jobs passed; [verification record](../research/CONT/005/verification-result.json). Next global complementary Schur bound.

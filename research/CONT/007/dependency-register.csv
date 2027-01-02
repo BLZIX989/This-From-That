@@ -1,0 +1,31 @@
+result,depends_on,scope
+CONT.007.01,CONT.006.01; CONT.005.03,ordered dyadic affine centers
+CONT.007.02,CONT.007.01; MID-001E,global four-color chain; complementary and opposite shared colors
+CONT.007.03,CONT.006.01; CONT.007.02,opposite-midpoint flag labels; exact exterior relation
+CONT.007.04,CONT.007.01; REC-002E,lattice distinct missing vertices; parent diameter
+CONT.007.05,CONT.007.04,unit signed L1 facets and radial map
+CONT.007.06,CONT.007.02; CONT.007.04; CONT.007.05,m>=8; integrate radial derivative
+CONT.007.07,CONT.007.06; CONT.007.03,all meshes; matched common radial spin frame
+CONT.007.08,CONT.007.06; CONT.007.04,m>=40; real part equals negative half chord; frame dependent
+CONT.007.09,CONT.007.03; CONT.007.07,all 3200 actual exterior links m=1..4; interval exact
+CONT.007.10,MID-001H; CONT.006.27,finite ground vector; inherited next-distinct-level enclosures
+CONT.007.11,CONT.007.10,m=1; complement separation >1/3
+CONT.007.12,CONT.006.10; CONT.007.10,m=1 transition; actual upper edge minus cut >1/16
+CONT.007.13,CONT.007.12; CONT.006.14,rounded Gram and self-energy products; finite exact
+CONT.007.14,CONT.007.13; CONT.006.14,H0>=I/2; Sylvester inverse square-root certificate
+CONT.007.15,CONT.007.11; CONT.007.14,"true w=G^(-1/2) Jv, ||w||<=1"
+CONT.007.16,CONT.007.13; CONT.007.15,exact rational quadratic witness
+CONT.007.17,CONT.007.16; CONT.006.17,m=1 only; canonical identification; positive clocks
+CONT.007.18,CONT.006.19; CONT.006.22; CONT.006.23,fine band inclusion V; A>=40M
+CONT.007.19,CONT.006.17; CONT.006.25,lambda_j(K)<=M; eps=14000 M²/A
+CONT.007.20,CONT.007.19,counting with multiplicity at fixed cutoff
+CONT.007.21,CONT.007.19; CONT.006.25,"eta>=eps>0 and no fine eigenvalue in (M,M+eta]; projector cutoff M+eta"
+CONT.007.22,CONT.007.05; CONT.006.10,bounded Lipschitz scalar; fine edge chord <=20/m
+CONT.007.23,CONT.006.03; CONT.007.22,disjoint star coupling
+CONT.007.24,CONT.006.11; CONT.006.14; CONT.007.22; CONT.007.23,"uniform graph source defect; z in [17/5,4]"
+CONT.007.25,CONT.006.15; CONT.007.24,"H=G^1/2, Q=L*X_f L-X_o, Z=X_f W-W X_o"
+CONT.007.26,CONT.007.25; CONT.007.24,Sylvester and perpendicular source bounds
+CONT.007.27,CONT.007.18; CONT.007.26,band source transfer
+CONT.007.28,CONT.006.25; CONT.007.27,band current commutators
+CONT.007.29,CONT.007.27; CONT.007.28,sufficient conditional scaled source transfer
+CONT.007.30,CONT.007.27,Hilbert-Schmidt weight /rank on transported subspaces; sharp cuts require spectral matching
