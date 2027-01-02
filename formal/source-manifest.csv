@@ -144,4 +144,5 @@ formal/lean-4.19/mid-001j/SeparatorObstruction.lean,ecd10027e921efdf304fe6736071
 formal/lean-4.19/mid-001k/SoftClusters.lean,f7553a78befc181292987e3ddf0903e91dc85e63dd28e7d2af686fc73041dba3,archived-check,research/MID/001K/lean-axioms.log
 formal/lean-4.19/cont-002/SlabKernels.lean,8ae8272c5794df71e26f344472a77a5fb8a8eda0799feab9a3c82f2a6817cffe,archived-check,research/CONT/002/lean-axioms.log
 formal/lean-4.19/cont-003/CovariantGluing.lean,6f3d0e998800bf49d0ab6e84ce15264300f24e9f67a0ae7e98565d9a3837fe4e,archived-check,research/CONT/003/lean-axioms.log
-formal/lean-4.19/cont-004/InterfaceKernels.lean,bed2e789a018c3183c0dc10b0cccc827766531a05cddba55e27716138a38fa25,pending-check,
+formal/lean-4.19/cont-004/InterfaceKernels.lean,bed2e789a018c3183c0dc10b0cccc827766531a05cddba55e27716138a38fa25,archived-check,research/CONT/004/lean-axioms.log
+formal/lean-4.19/cont-005/FaceKernels.lean,13c03b44f0be40d740a2e65600985709f09528dead9e8f1eb6fe9d6dd5dadab3,pending-check,

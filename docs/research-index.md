@@ -1,5 +1,7 @@
 # Research and reproducibility index
 
+- [CONT–005: Uniform face selection and dynamical obstruction](../research/CONT/005/README.md) — analytic face separation, complete face-response and metric matrices, exact residual and tangent obstruction.
+
 - [CONT–004: Uniform interior elimination and dressed interface dynamics](../research/CONT/004/README.md) — exact template, rational inverse certificates, analytical Schur and band estimates.
 
 - [CONT–003: Covariant spacetime gluing and local transfer obstruction](../research/CONT/003/README.md) — analytical fan curvature, covariant polar isometry, reference generator counterexample, exact topology and interval spin replay.

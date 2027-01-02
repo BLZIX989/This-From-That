@@ -1,0 +1,97 @@
+{
+  "archived_faces": 36,
+  "certificates": [
+    {
+      "archived_graph_metric_error_upper": "1/100",
+      "archived_self_energy_error_upper": "1/1000",
+      "case": "m1-parent0",
+      "face_count": 4,
+      "face_rank_real": 8,
+      "inverse_error_upper": "1/10000",
+      "leakage_lower": "1/4"
+    },
+    {
+      "archived_graph_metric_error_upper": "1/100",
+      "archived_self_energy_error_upper": "1/1000",
+      "case": "tangent-alternating-support",
+      "face_count": 4,
+      "face_rank_real": 8,
+      "inverse_error_upper": "1/10000",
+      "leakage_lower": "1/4"
+    },
+    {
+      "archived_graph_metric_error_upper": "1/100",
+      "archived_self_energy_error_upper": "1/1000",
+      "case": "m1-parent5",
+      "face_count": 4,
+      "face_rank_real": 8,
+      "inverse_error_upper": "1/10000",
+      "leakage_lower": "1/4"
+    },
+    {
+      "archived_graph_metric_error_upper": "1/100",
+      "archived_self_energy_error_upper": "1/1000",
+      "case": "m1-parent8",
+      "face_count": 4,
+      "face_rank_real": 8,
+      "inverse_error_upper": "1/10000",
+      "leakage_lower": "1/4"
+    },
+    {
+      "archived_graph_metric_error_upper": "1/100",
+      "archived_self_energy_error_upper": "1/1000",
+      "case": "m1-parent15",
+      "face_count": 4,
+      "face_rank_real": 8,
+      "inverse_error_upper": "1/10000",
+      "leakage_lower": "1/4"
+    },
+    {
+      "archived_graph_metric_error_upper": "1/100",
+      "archived_self_energy_error_upper": "1/1000",
+      "case": "m2-parent0",
+      "face_count": 4,
+      "face_rank_real": 8,
+      "inverse_error_upper": "1/10000",
+      "leakage_lower": "1/4"
+    },
+    {
+      "archived_graph_metric_error_upper": "1/100",
+      "archived_self_energy_error_upper": "1/1000",
+      "case": "m2-parent42",
+      "face_count": 4,
+      "face_rank_real": 8,
+      "inverse_error_upper": "1/10000",
+      "leakage_lower": "1/4"
+    },
+    {
+      "archived_graph_metric_error_upper": "1/100",
+      "archived_self_energy_error_upper": "1/1000",
+      "case": "m2-parent64",
+      "face_count": 4,
+      "face_rank_real": 8,
+      "inverse_error_upper": "1/10000",
+      "leakage_lower": "1/4"
+    },
+    {
+      "archived_graph_metric_error_upper": "1/100",
+      "archived_self_energy_error_upper": "1/1000",
+      "case": "m2-parent127",
+      "face_count": 4,
+      "face_rank_real": 8,
+      "inverse_error_upper": "1/10000",
+      "leakage_lower": "1/4"
+    }
+  ],
+  "rank_gap": "208/3141",
+  "scope": "standard reference; unnormalized face self-energy selection at fixed z; not physical low-energy closure",
+  "template": {
+    "A": 4,
+    "B": 8,
+    "leaves": 4,
+    "strong_per_face": 1,
+    "weak_per_face": 3
+  },
+  "threshold": "2/5",
+  "z": "34421/10000"
+}

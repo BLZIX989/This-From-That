@@ -3,7 +3,7 @@
   "scope": "Planning and scoped evidence; not proven theorem count or closure. Source routes overlap.",
   "package_count": 51,
   "edge_count": 98,
-  "source_row_count": 1396,
+  "source_row_count": 1418,
   "source_status_counts": {
     "active": 2,
     "literature benchmark": 1,
@@ -315,14 +315,15 @@
         "MAP.42"
       ],
       "depth": 1,
-      "source_context_count": 85,
+      "source_context_count": 107,
       "evidence_ids": [
         "EXEC.E009",
         "EXEC.E010",
         "EXEC.E012",
         "EXEC.E025",
         "EXEC.E030",
-        "EXEC.E034"
+        "EXEC.E034",
+        "EXEC.E038"
       ]
     },
     {
@@ -489,7 +490,7 @@
         "MAP.42"
       ],
       "depth": 2,
-      "source_context_count": 68,
+      "source_context_count": 90,
       "evidence_ids": [
         "EXEC.E022",
         "EXEC.E023",
@@ -782,7 +783,7 @@
         "MAP.42"
       ],
       "depth": 3,
-      "source_context_count": 152,
+      "source_context_count": 174,
       "evidence_ids": [
         "EXEC.E022",
         "EXEC.E023",
@@ -796,7 +797,11 @@
         "EXEC.E031",
         "EXEC.E032",
         "EXEC.E033",
-        "EXEC.E034"
+        "EXEC.E034",
+        "EXEC.E035",
+        "EXEC.E036",
+        "EXEC.E037",
+        "EXEC.E038"
       ]
     },
     {
@@ -1121,7 +1126,7 @@
         "MAP.42"
       ],
       "depth": 4,
-      "source_context_count": 194,
+      "source_context_count": 216,
       "evidence_ids": [
         "EXEC.E005",
         "EXEC.E006",
@@ -1145,7 +1150,11 @@
         "EXEC.E031",
         "EXEC.E032",
         "EXEC.E033",
-        "EXEC.E034"
+        "EXEC.E034",
+        "EXEC.E035",
+        "EXEC.E036",
+        "EXEC.E037",
+        "EXEC.E038"
       ]
     },
     {
@@ -3181,6 +3190,85 @@
       "limit": "Only direct local frame identification obstructed; compressed collective transfer open.",
       "sha256": {
         "manuscripts/refinement/TFT_CONT_004_Interface_Reduction.tex": "feca3cc41c6bee8da13211e00e8086f75fe95733e6f15fc61bb539807f13d87f"
+      }
+    },
+    {
+      "id": "EXEC.E035",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "12 CONT-004 declarations independently kernel-verified",
+      "quantified_domain": "Push workflow 53338060208",
+      "artifacts": [
+        "formal/lean-4.19/cont-004/InterfaceKernels.lean",
+        "research/CONT/004/lean-axioms.log"
+      ],
+      "limit": "Scoped algebra, not full operator formalization.",
+      "sha256": {
+        "formal/lean-4.19/cont-004/InterfaceKernels.lean": "bed2e789a018c3183c0dc10b0cccc827766531a05cddba55e27716138a38fa25",
+        "research/CONT/004/lean-axioms.log": "d26345f7684d3f22890dc381eef59c5b564475c325ed215183f5a243ef25ae10"
+      }
+    },
+    {
+      "id": "EXEC.E036",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "analytical",
+      "statement": "Uniform d-dimensional diagonal face self-energy selection, gap >=208/3141",
+      "quantified_domain": "All dyadic parent templates, z in [13/4,4]",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_005_Face_Compression.tex",
+        "registers/cont/005-equation-register.csv"
+      ],
+      "limit": "Unnormalized face response, not full metric-normalized Schur eigenmodes.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_005_Face_Compression.tex": "c27a4737aa0ae2fbb08717c07d0135f1022f1dcaa09979a1f9a49094a06b52b8",
+        "registers/cont/005-equation-register.csv": "4da1f22d909c5d9a51e42b1c6e827b691d91d2e183b30c36a219f8663a6600e0"
+      }
+    },
+    {
+      "id": "EXEC.E037",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "finite-exact",
+      "statement": "36 certified complete face response/metric matrix pairs; 9 exact leakage certificates >1/4",
+      "quantified_domain": "m=1,2 four actual parents each and alternating-coordinate tangent; fixed z=34421/10000",
+      "artifacts": [
+        "reproducibility/cont-005/replay.py",
+        "research/CONT/005/results.json",
+        "research/CONT/005/face-matrices.json.gz"
+      ],
+      "limit": "Exact interval residuals, not physical interactions or complete normalized pencil.",
+      "sha256": {
+        "reproducibility/cont-005/replay.py": "cca01dff0c04c59b5a7192a69d0ab34218fb1ed81264ebbcceca3a0888082f54",
+        "research/CONT/005/results.json": "b2f7592c076dca6cfa47abe6b6a8bfa542a15758a1d05b686664925b8bb048fc",
+        "research/CONT/005/face-matrices.json.gz": "b5491a6da9e8d2237aaf5da7caa55c720f194ba9b18b1ffbf7cbc46ebdbba85a"
+      }
+    },
+    {
+      "id": "EXEC.E038",
+      "packages": [
+        "MAP.02",
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "counterexample",
+      "statement": "Full-space direct-sum local face projector leakage liminf >=1/4",
+      "quantified_domain": "Fixed adjacency z0=34421/10000; unchanged CAL reference, translated ordered tangent parent",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_005_Face_Compression.tex",
+        "research/CONT/005/results.json"
+      ],
+      "limit": "Does not refute other projectors, global dressing, or low-energy-core or interacting convergence.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_005_Face_Compression.tex": "c27a4737aa0ae2fbb08717c07d0135f1022f1dcaa09979a1f9a49094a06b52b8",
+        "research/CONT/005/results.json": "b2f7592c076dca6cfa47abe6b6a8bfa542a15758a1d05b686664925b8bb048fc"
       }
     }
   ]
