@@ -1,0 +1,19 @@
+{
+  "checkpoint": "MID-001H",
+  "base": "ae051932d8ad0b2743a947b3c793b5db646fa3eb",
+  "exact_finite_replay": "passed locally and in both GitHub push and PR jobs for m=1..6 with fixed rational targets",
+  "sharpness_replay": "passed locally",
+  "lean": "passed on Lean 4.19.0; 14 scoped declarations; only propext, Classical.choice, Quot.sound; archived reports",
+  "analytic_scope": "rank-conditioned reference source floor and gap upper; all-rank reference moment; conditional continuum criterion",
+  "open": [
+    "eventual rank",
+    "uniform normalized lower gap",
+    "actual interacting source dictionary",
+    "nontrivial reconstructed continuum state",
+    "full physical mass gap"
+  ],
+  "github_verified_commit": "14b3e23973d4e8394502b42c07c1cfa481abe91e",
+  "github_workflow_run": "https://github.com/BLZIX989/This-From-That/actions/runs/53232336798",
+  "github_lean_job": 164848088496,
+  "github_exact_job": 164848088747
+}

@@ -1,0 +1,188 @@
+{
+  "1": {
+    "beta1_interval": [
+      "33529/10000",
+      "16771/5000"
+    ],
+    "beta2_interval": [
+      "3733/1250",
+      "29877/10000"
+    ],
+    "dimensionless_gap_interval": [
+      "913/2500",
+      "1839/5000"
+    ],
+    "m_squared_gap_interval": [
+      "913/2500",
+      "1839/5000"
+    ],
+    "reduced_dimension": 64,
+    "upper_cuts": [
+      {
+        "error_bound": "1/1000",
+        "negative_count": 0,
+        "t": "8383/2500"
+      },
+      {
+        "error_bound": "1/1000",
+        "negative_count": 1,
+        "t": "29867/10000"
+      }
+    ]
+  },
+  "2": {
+    "beta1_interval": [
+      "34147/10000",
+      "427/125"
+    ],
+    "beta2_interval": [
+      "33521/10000",
+      "16767/5000"
+    ],
+    "dimensionless_gap_interval": [
+      "613/10000",
+      "639/10000"
+    ],
+    "m_squared_gap_interval": [
+      "613/2500",
+      "639/2500"
+    ],
+    "reduced_dimension": 512,
+    "upper_cuts": [
+      {
+        "error_bound": "1/1000",
+        "negative_count": 0,
+        "t": "683/200"
+      },
+      {
+        "error_bound": "1/1000",
+        "negative_count": 1,
+        "t": "8381/2500"
+      }
+    ]
+  },
+  "3": {
+    "beta1_interval": [
+      "3427/1000",
+      "34283/10000"
+    ],
+    "beta2_interval": [
+      "4247/1250",
+      "33989/10000"
+    ],
+    "dimensionless_gap_interval": [
+      "281/10000",
+      "307/10000"
+    ],
+    "m_squared_gap_interval": [
+      "2529/10000",
+      "2763/10000"
+    ],
+    "reduced_dimension": 1728,
+    "upper_cuts": [
+      {
+        "error_bound": "1/1000",
+        "negative_count": 0,
+        "t": "34273/10000"
+      },
+      {
+        "error_bound": "1/1000",
+        "negative_count": 1,
+        "t": "33979/10000"
+      }
+    ]
+  },
+  "4": {
+    "beta1_interval": [
+      "17157/5000",
+      "34327/10000"
+    ],
+    "beta2_interval": [
+      "2134/625",
+      "34157/10000"
+    ],
+    "dimensionless_gap_interval": [
+      "157/10000",
+      "183/10000"
+    ],
+    "m_squared_gap_interval": [
+      "157/625",
+      "183/625"
+    ],
+    "reduced_dimension": 4096,
+    "upper_cuts": [
+      {
+        "error_bound": "1/1000",
+        "negative_count": 0,
+        "t": "34317/10000"
+      },
+      {
+        "error_bound": "1/1000",
+        "negative_count": 1,
+        "t": "34147/10000"
+      }
+    ]
+  },
+  "5": {
+    "beta1_interval": [
+      "17167/5000",
+      "34347/10000"
+    ],
+    "beta2_interval": [
+      "34223/10000",
+      "6849/2000"
+    ],
+    "dimensionless_gap_interval": [
+      "89/10000",
+      "31/2500"
+    ],
+    "m_squared_gap_interval": [
+      "89/400",
+      "31/100"
+    ],
+    "reduced_dimension": 8000,
+    "upper_cuts": [
+      {
+        "error_bound": "1/1000",
+        "negative_count": 0,
+        "t": "34337/10000"
+      },
+      {
+        "error_bound": "1/1000",
+        "negative_count": 1,
+        "t": "6847/2000"
+      }
+    ]
+  },
+  "6": {
+    "beta1_interval": [
+      "17173/5000",
+      "34359/10000"
+    ],
+    "beta2_interval": [
+      "34267/10000",
+      "3433/1000"
+    ],
+    "dimensionless_gap_interval": [
+      "1/625",
+      "23/2500"
+    ],
+    "m_squared_gap_interval": [
+      "36/625",
+      "207/625"
+    ],
+    "reduced_dimension": 13824,
+    "upper_cuts": [
+      {
+        "error_bound": "1/1000",
+        "negative_count": 0,
+        "t": "34349/10000"
+      },
+      {
+        "error_bound": "3/1000",
+        "negative_count": 1,
+        "t": "343/100"
+      }
+    ]
+  }
+}

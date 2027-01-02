@@ -1,6 +1,6 @@
 # Current research frontier
 
-**1 January 2027 — consolidated priority:** [MID–001G](../research/MID/001G/README.md) proves a sixteen-dimensional fine-mesh low-energy trial space and subquadratic gap-collapse obstruction under rank below sixteen. Next: control infrared source weight at candidate quadratic scale, or directly certify a fixed positive-energy window. Eventual reduced upper-edge simplicity, REC–002N/Q/R/T interacting source and transport gates, and independent reverse GR/SM matching remain open. See [consolidated boundaries](consolidation/README.md).
+**1 January 2027 — next continuum gap checkpoint:** [MID–001H](../research/MID/001H/README.md) proves a sharp rank-four 3/16 source floor, an all-mesh first moment bound and a conditional quadratic-scale gap upper bound; certified normalized gap intervals hold on m=1–6. Next: prove or disprove an all-mesh lower bound and eventual rank, then construct the actual interacting source dictionary and continuum state. REC–002N/Q/R/T and physical-clock matching remain independent gates; the dense-source Gram criterion is conditional. No physical mass gap is established.
 
 **TFT-UG-001 (December 31, 2026):** [Reverse-first strategy](invariant-governance/README.md). Begin with independently established GR + SM reference physical principal symbols, Ward identities and anomaly constraints (TFT-REV-001), then meet the forward LSR–RTR program at normalized, projected connected response. The following is the preserved forward frontier; none of its scientific obligations is dropped.
 
