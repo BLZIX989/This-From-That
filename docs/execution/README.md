@@ -66,7 +66,7 @@ MAP.06 and MAP.11–13 remain independent of actual interacting MAP.14–21. The
 | MAP.47 | Millennium | open independent | 2 | 0 | See native records |
 | MAP.48 | Millennium | open independent | 2 | 0 | See native records |
 | MAP.49 | Millennium | literature benchmark | 2 | 0 | See native records |
-| MAP.05 | Geometry | open | 3 | 20 | EXEC.E022, EXEC.E023, EXEC.E024, EXEC.E025, EXEC.E026, EXEC.E027, EXEC.E028, EXEC.E029, EXEC.E030, EXEC.E031, EXEC.E032, EXEC.E033, EXEC.E034, EXEC.E035, EXEC.E036, EXEC.E037, EXEC.E038 |
+| MAP.05 | Geometry | open | 3 | 20 | EXEC.E022, EXEC.E023, EXEC.E024, EXEC.E025, EXEC.E026, EXEC.E027, EXEC.E028, EXEC.E029, EXEC.E030, EXEC.E031, EXEC.E032, EXEC.E033, EXEC.E034, EXEC.E035, EXEC.E036, EXEC.E037, EXEC.E038, EXEC.E039 |
 | MAP.07 | Geometry | open | 3 | 15 | See native records |
 | MAP.09 | Gauge selection | open | 3 | 9 | See native records |
 | MAP.14 | REC interacting | open | 3 | 16 | See native records |
@@ -75,7 +75,7 @@ MAP.06 and MAP.11–13 remain independent of actual interacting MAP.14–21. The
 | MAP.30 | Reverse reference | open | 3 | 8 | See native records |
 | MAP.31 | Reverse reference | open | 3 | 2 | See native records |
 | MAP.32 | Reverse reference | open | 3 | 0 | See native records |
-| MAP.06 | Geometry | open | 4 | 12 | EXEC.E005, EXEC.E006, EXEC.E007, EXEC.E008, EXEC.E012, EXEC.E013, EXEC.E014, EXEC.E016, EXEC.E017, EXEC.E018, EXEC.E019, EXEC.E020, EXEC.E021, EXEC.E024, EXEC.E025, EXEC.E026, EXEC.E028, EXEC.E029, EXEC.E030, EXEC.E031, EXEC.E032, EXEC.E033, EXEC.E034, EXEC.E035, EXEC.E036, EXEC.E037, EXEC.E038 |
+| MAP.06 | Geometry | open | 4 | 12 | EXEC.E005, EXEC.E006, EXEC.E007, EXEC.E008, EXEC.E012, EXEC.E013, EXEC.E014, EXEC.E016, EXEC.E017, EXEC.E018, EXEC.E019, EXEC.E020, EXEC.E021, EXEC.E024, EXEC.E025, EXEC.E026, EXEC.E028, EXEC.E029, EXEC.E030, EXEC.E031, EXEC.E032, EXEC.E033, EXEC.E034, EXEC.E035, EXEC.E036, EXEC.E037, EXEC.E038, EXEC.E039 |
 | MAP.10 | Gauge selection | open | 4 | 8 | See native records |
 | MAP.11 | MID reference | open | 4 | 15 | EXEC.E001, EXEC.E002, EXEC.E003, EXEC.E007, EXEC.E008, EXEC.E013, EXEC.E014, EXEC.E015, EXEC.E016, EXEC.E017, EXEC.E018, EXEC.E019, EXEC.E020, EXEC.E021, EXEC.E032 |
 | MAP.15 | REC interacting | open | 4 | 15 | See native records |

@@ -1,6 +1,6 @@
 # Current research frontier
 
-**2 January 2027 — [CONT–005](../research/CONT/005/README.md):** one fiber selected per face uniformly; certified tangent leakage obstructs independent face dynamics. Next global complementary Schur bound.
+**2 January 2027 — [CONT–005](../research/CONT/005/README.md):** one fiber selected per face uniformly; certified tangent leakage obstructs independent face dynamics. Both dedicated CI jobs passed; [verification record](../research/CONT/005/verification-result.json). Next global complementary Schur bound.
 
 **2 January 2027 — [CONT–004](../research/CONT/004/README.md):** uniform complementary resolvent, exact Schur spectral reconstruction, frozen-band dressing, and four-channel port rank mismatch. Next collective interface compression and physical core transfer.
 

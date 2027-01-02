@@ -1,0 +1,28 @@
+{
+  "checkpoint": "TFT-CONT-005",
+  "verified_commit": "b5c2645d5b38d5fbe2dfabbe3e4343bcd65bb710",
+  "github_actions_run": 53339943965,
+  "jobs": [
+    {
+      "id": 165189866946,
+      "name": "exact",
+      "conclusion": "success",
+      "scope": "9 exact leakage certificates; archived face matrices; dependency indexes and checksums"
+    },
+    {
+      "id": 165189867127,
+      "name": "lean",
+      "conclusion": "success",
+      "scope": "12 scoped scalar/count declarations; explicit axiom audit"
+    }
+  ],
+  "lean_version": "4.19.0",
+  "lean_declarations": 12,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axiom_report": "research/CONT/005/lean-axioms.log",
+  "scope_limit": "Verification does not formalize the complete operator theorem or establish physical interacting transfer."
+}

@@ -798,6 +798,27 @@
         "manuscripts/refinement/TFT_CONT_005_Face_Compression.tex": "c27a4737aa0ae2fbb08717c07d0135f1022f1dcaa09979a1f9a49094a06b52b8",
         "research/CONT/005/results.json": "b2f7592c076dca6cfa47abe6b6a8bfa542a15758a1d05b686664925b8bb048fc"
       }
+    },
+    {
+      "id": "EXEC.E039",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "12 CONT-005 declarations independently kernel-verified; exact certificate workflow passed",
+      "quantified_domain": "Push workflow 53339943965, commit b5c2645d5b38d5fbe2dfabbe3e4343bcd65bb710",
+      "artifacts": [
+        "formal/lean-4.19/cont-005/FaceKernels.lean",
+        "research/CONT/005/lean-axioms.log",
+        "research/CONT/005/verification-result.json"
+      ],
+      "limit": "Scoped scalar/count proofs and exact replay, not complete operator formalization or physical continuum reconstruction.",
+      "sha256": {
+        "formal/lean-4.19/cont-005/FaceKernels.lean": "13c03b44f0be40d740a2e65600985709f09528dead9e8f1eb6fe9d6dd5dadab3",
+        "research/CONT/005/lean-axioms.log": "48c328bfd7612ce1b759f52aa9e7949165ddc9dadb13ab3f74786d0dc0df8c46",
+        "research/CONT/005/verification-result.json": "e9752450d3ae2c53802d39182bd9252f9a97d4766363622a8c69638c1fcda82c"
+      }
     }
   ]
 }
