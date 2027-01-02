@@ -20,7 +20,7 @@ finitely many meshes. Eventual rank four is not established.
 
 ## Deliverables
 - [Manuscript PDF](../../../manuscripts/refinement/TFT_MID_001H_Continuum_Gap_Certificates.pdf) and [LaTeX](../../../manuscripts/refinement/TFT_MID_001H_Continuum_Gap_Certificates.tex), with [table source](../../../manuscripts/refinement/TFT_MID_001H_gap_table.tex).
-- [Lean 4 companion](../../../formal/lean-4.19/mid-001h/GapCoherence.lean): 14 scoped algebraic and scalar inequality declarations; no sorry placeholders. Complex operator steps and continuum spectral theorem argument are analytical, not formalized here. Local Lean executable unavailable; remote workflow compiles/audits.
+- [Lean 4 companion](../../../formal/lean-4.19/mid-001h/GapCoherence.lean): 14 scoped algebraic and scalar inequality declarations; no sorry placeholders. Complex operator steps and continuum spectral theorem argument are analytical, not formalized here. The [scoped GitHub Actions run](https://github.com/BLZIX989/This-From-That/actions/runs/53232336798) passed Lean 4.19 compilation and all 14 axiom reports; the exact m=1–6 replay passed independently. See [archived reports](lean-axioms.log).
 - [Exact sharpness replay](../../../reproducibility/mid-001h/coherence_replay.py) and [matrix certificates](../../../reproducibility/mid-001h/gap_replay.py); [exact gap intervals](../../../reproducibility/mid-001h/gap-results.json).
 - [Equation register](../../../registers/mid/001h-equation-register.csv), [dependency register](dependency-register.csv), [source map](source-map.csv) and [verification status](verification-result.json).
 
