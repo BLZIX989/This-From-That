@@ -1,0 +1,15 @@
+{
+  "checkpoint": "MID-001J",
+  "base": "FRONTIER-002, remote 094c8bdd9be2eaac013fa0e4eb5270077e962427",
+  "exact_local": "passed: all 9 separator strata, 41606 signed ring matrices, exact adaptive cover and independently replayed Bloch lower witness",
+  "analytical": "all-mesh top-two obstruction for specified reference family; no actual distinct-level or interacting mass gap claim",
+  "lean": "nine scalar and quantified closure declarations; remote check pending",
+  "pdf": "compiled locally, 5 pages",
+  "open": [
+    "eventual reduced simplicity",
+    "distinct-level gap above full ground space",
+    "soft cluster source weights and rank stability",
+    "actual interacting source transfer",
+    "physical clock and continuum existence"
+  ]
+}

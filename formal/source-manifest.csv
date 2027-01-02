@@ -140,3 +140,4 @@ formal/lean-4.19/mid-001f/GroundMultiplicity.lean,02353071a848c9416d25523ecf16dc
 formal/lean-4.19/mid-001h/GapCoherence.lean,30ccc6c58f8123bdbdcc31bd99119997ea6feeb37c5152640690ceaffde8dcae,archived-check,research/MID/001H/lean-axioms.log
 formal/lean-4.19/execution-001a/ExactCertificate.lean,eb5e57cef0eaf2b35704e4d06d587cfb426232917914855a27d29bcee254bc96,archived-check,research/execution/lean-axioms.log
 formal/lean-4.19/frontier-002/FrontierKernels.lean,550f435a335e777ac21f5dd33fc564505b1d1e1772ad86a9223c69c8decb2aa0,archived-check,research/frontier/002/lean-axioms.log
+formal/lean-4.19/mid-001j/SeparatorObstruction.lean,70cfc6ffa7011c76ccc431028e6416a12fdcabd331d6d1aa9469ab29b5cc0a6c,pending-check,

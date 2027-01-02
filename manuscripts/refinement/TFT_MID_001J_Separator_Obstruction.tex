@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry,hyperref,booktabs}
+\geometry{margin=1in}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\id}[1]{\tag{MID.001J.#1}}
+\title{TFT--MID--001J: A Certified Separator Obstruction to the Quadratically Normalized Reference Spectral Gap}
+\author{This From That --- Unity Without Degeneracy}
+\date{January 2, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+We resolve negatively the stronger top-two spectral separation question for the unchanged CAL.524 radial-affine regular 16-cell reference family. An exhaustive adaptive rational certificate bounds all limiting standard ring majorants on the balanced alternating-coordinate separator by $3.44205$, below the independently certified limiting standard edge $3.44210$. A compactness argument extends this barrier to a fixed open strip of all sufficiently fine actual meshes. Ground-state localization and the exact spatial and Clifford symmetries give eight separated low-energy trial vectors when the ground rank is four. If the rank exceeds four, the reduced top-two separation is already zero. Consequently $m^2(\beta_{1,m}-\beta_{2,m})\to0$ with multiplicities, and in fact the difference has an exponential upper bound. The positive physical gap above the complete ground eigenspace at higher multiplicity, fixed positive-energy source survival, and the original interacting continuum theory remain open. This is a computer-assisted analytical obstruction, not a fully kernel-formalized operator theorem.
+\end{abstract}
+
+\section{Unchanged scope and prior dependencies}
+Let $B_m^{\mathrm{std}}$ denote the Hermitian adjacency in one standard flag copy (dimension $256m^3$), with the original CAL.524 quaternion transport on the conditional regular 16-cell ordered REC-E radial-affine family. MID-F proves
+\begin{equation}
+ B_m^{\mathrm{std}}\simeq I_4\otimes B_m,\qquad
+ \beta_m=\beta_{1,m}\ge\beta_{2,m}\ge\cdots,
+ \id{01}
+\end{equation}
+where $B_m$ has dimension $64m^3$, and eigenvalues are listed with complex multiplicity. Write $L_m=\beta_m I-B_m^{\mathrm{std}}\succeq0$ and $P_m=\mathbf1_{\{0\}}(L_m)$, $r_m=\operatorname{rank}P_m$. MID-D proves existence of the limiting edge; MID-E's independent periodic tangent Rayleigh witness proves
+\begin{equation}
+ b:=\lim_m\beta_m\ge b_0=34421/10000.
+ \id{02}
+\end{equation}
+We use MID-E's exact two-ring operator majorants, clipping completeness ($a_i\mapsto\min(a_i,3)$), tangent convergence including seams, and MID-F's cyclic coordinate and corrected single-coordinate sign lifts. These are inherited analytical theorems with executable certificates, not assumptions of the desired gap. MID-H bounds adjacent chord distance by a constant times $1/m$; for example its summed squared chord bound $9/(4m^2)$ gives $|p_x-p_y|\le 3/(2m)$ for every edge. The graph has degree four and unitary edge blocks. Neither geometry, transporter, reference sector nor clock is redefined.
+
+\section{Separator and exact all-parameter certificate}
+For unit radial center $p\in S^3$, set
+\begin{equation}
+ s(p)=\frac{|p_0|+|p_2|-|p_1|-|p_3|}{\sum_i |p_i|},
+ \qquad \Sigma=\{p:s(p)=0\}.
+ \id{03}
+\end{equation}
+Each individual sign flip fixes $s$; a cyclic shift reverses it. The denominator is $\ge1$. By triangle inequality the $\ell^1$ difference of the absolute coordinate vectors is at most $2|p-q|$, and $|s|\le1$; writing the difference of quotients gives $|s(p)-s(q)|\le4|p-q|$. Thus
+\begin{equation}
+ |s_x-s_y|\le c/m,\qquad c=6.
+ \id{04}
+\end{equation}
+
+Recall MID.001E.03: on each intermediate cell $C$, the diagonal majorant $d_m(C)$ is the average of the two opposite-color edge-ring maximal eigenvalues. The two ring constructions include omitted-link diagonal penalties, so $B_m^{\rm std}\preceq\bigoplus_C d_m(C) I_C$. The clipped templates carry both tangent orientation signs and all exact flag permutations. For a limiting unsigned barycentric vector $z$, $\sum z_i=1$, the separator condition is $z_0+z_2=z_1+z_3=1/2$. For each free-support set $F$ in the MID-E enumeration, the intersection with the separator is the product
+\begin{equation}
+ \Sigma_F\cap\Sigma
+ =\tfrac12\Delta(F\cap\{0,2\})\times\tfrac12\Delta(F\cap\{1,3\}),
+ \id{05}
+\end{equation}
+interpreted in the corresponding coordinate slots. Empty factors give no points; each nonempty factor is a point or interval. This yields four point, four interval, and one square strata. All templates with these free supports are included, even where a free coordinate has zero limiting value.
+
+For tangent transport $q(z,d)=\operatorname{Im}(\bar z d)/|\operatorname{Im}(\bar z d)|$, the verifier checks the MID-E integer normal witness for every template displacement: $n\cdot d=0$, $n_i=1$ on $F$, $n_i\in\{-1,0,1\}$. Therefore $|\operatorname{Im}(\bar z d)|\ge |d|/2$. MID.001E.10--12 give the second-derivative and row sum interpolation bound $\|H(z)-\sum\theta_i H(z_i)\|\le(48/5)\sum\theta_i|z_i-z|^2$. In each free parameter interval of rational dyadic length $1/N$ the two barycentric coordinates vary by $1/(2N)$, so the variance per free factor is at most $1/(8N^2)$ (the variance of a Bernoulli variable times the squared length of the segment). Product affine interpolation uses the product corner weights, including the dimensional-zero case. If $d_F\in\{0,1,2\}$ is the number of free factors, then the interpolation bound is
+\begin{equation}
+ \epsilon_{F,N}=\frac{6d_F}{5N^2}.
+ \id{06}
+\end{equation}
+The variational maximum eigenvalue of a convex combination is bounded by the combination of the maximum eigenvalues. Use the same interpolation weights for both rings; hence any certified corner maximum of the two-ring average plus (06) bounds the entire dyadic cell.
+
+\paragraph{Exact evaluation.} The script \texttt{reproducibility/mid-001j/separator\_replay.py} enumerates all relevant templates using the unchanged MID-E combinatorial code. For each rational corner use primitive nonnegative integer $z$. For each edge the integer vector $v=\operatorname{Im}(\bar z d)$ has squared norm $Q>0$. With $S=10^7$, accepted magnitude proposals $k_j$ obey
+\begin{equation}
+ \max(k_j-1,0)^2 Q\le S^2v_j^2\le(k_j+1)^2Q.
+ \id{07}
+\end{equation}
+Products use checked int64 or arbitrary-precision integers. Rounded flags and tensor products have component error at most $3/S$, hence full Hermitian row error at most $96/S$ (degree four, four fiber entries, two components). Diagonal penalties are exact. For an integer Hermitian enclosure $B/S$ of a ring at a node, the unchanged MID-E \texttt{upper} verifier proposes $h$ and a rounded lower triangular factor $C$ at scale $T=10^7$. It checks the integer residual
+\begin{equation}
+ R=(h-2)T^2I/10^5-T^2B/S-CC^*,\quad
+ \|R\|_{\infty,1}/T^2+96/S<2/10^5.
+ \id{08}
+\end{equation}
+The exact squared-row-norm and target-entry bounds are below $2^{53}$, guaranteeing exact complex integer accumulation in binary64; the residual row sums are checked as int64. Thus $h/10^5$ strictly exceeds the true upper edge. All corner bounds use both tangent signs and the maximum over every pair of rings for their template support. Floating-point eigensolvers only propose rounded factors and never certify an inequality.
+
+Start with the whole parameter cube; accept each cell only if the largest certified corner average plus (06) is at most $u_0=344205/100000$, otherwise subdivide all free coordinates. Parent-to-children subdivision covers the parent with disjoint interiors, and the exact sum of final normalized leaf volumes is one on each stratum. The pinned replay gives:
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Support type & Strata & Signed ring matrices & Max leaf bound\\\midrule
+Point &4&40&$343893/100000$\\
+Interval &4&1312&$220291/64000$\\
+Square &1&40254&$8811639/2560000$\\\midrule
+Total &9&41606&$220291/64000$\\\bottomrule
+\end{tabular}
+\end{center}
+The square has 72, 2940 and 3472 accepted cells at $N=32,64,128$; each interval has 24 and 16 accepted cells at $N=32,64$. Each point is a single cell. The largest certified bound is $220291/64000=3.442046875$. In particular
+\begin{equation}
+ \sup_{\Sigma,\,\text{recurrent types, signs}} d_{\infty}\le u_0,
+ \qquad b_0-u_0=1/20000>0.
+ \id{09}
+\end{equation}
+The independent MID-E periodic Bloch lower certificate at $(1,0,1,0)$, phase $(\pi,\pi,\pi)$, is replayed as well. All limits in (09) are covered, not inferred from finite physical-mesh eigenvalues.
+
+\section{Fixed finite-mesh forbidden strip}
+Let $\eta=(b_0-u_0)/4=1/80000$. There exist $\delta\in(0,1/8)$ and $m_0$ such that for $m\ge m_0$, every terminal vertex $x$ with $|s_x|\le4\delta$ belongs to a cell whose majorant is at most $u_0+\eta$, and $\beta_m\ge b_0-\eta$. Indeed, otherwise a sequence with $m\to\infty$ and $s_x\to0$ would, by compactness and MID-E's finite clipped type recurrence, have a subsequence with fixed type and sign and a limiting separator anchor; tangent ring convergence contradicts (09). The limit of a terminal center is also the radial anchor because its affine offset is $O(1/m)$; this includes all boundary limits. Define $\gamma=2\eta=1/40000$. For every vector $v$ supported in that strip, the full diagonal ring majorant gives
+\begin{equation}
+ \langle v,L_m v\rangle\ge\gamma\|v\|^2.
+ \id{10}
+\end{equation}
+The radius and onset mesh here are existential, not numerical estimates. In particular (10) is a local form barrier, not a global lower gap.
+
+\section{Ground localization: exact mass and exponential decay}
+For any normalized $\psi\in\ker L_m$ and real site multiplier $f$, the inherited MID-E ground equation identity is
+\begin{equation}
+ E(f):=\langle f\psi,L_m f\psi\rangle
+ =\sum_{\{x,y\}}(f_x-f_y)^2\operatorname{Re}\langle\psi_y,W_{yx}\psi_x\rangle .
+ \id{11}
+\end{equation}
+If $f(x)$ is $1/w$-Lipschitz as a function of $s_x$, and every edge where it changes has both endpoints in a set $U$, degree four and $2ab\le a^2+b^2$ imply
+\begin{equation}
+ 0\le E(f)\le\frac{2c^2}{m^2w^2}\sum_{x\in U}\|\psi_x\|^2 .
+ \id{12}
+\end{equation}
+Put $M(r)=\sum_{|s_x|\le r}\|\psi_x\|^2$. For $f=1$ on $|s|\le r$, taper linearly to zero over width $w$ and vanish for $|s|\ge r+w$. If $r+w\le4\delta$, then the changing edges have both endpoints in $|s|\le r+w+c/m$, and (10)--(12) yield
+\begin{equation}
+ M(r)\le\frac{2c^2}{\gamma m^2w^2}M(r+w+c/m).
+ \id{13}
+\end{equation}
+This holds for every normalized ground vector, independently of rank. Taking $r=3\delta,w=\delta$ yields $M(3\delta)\le 2c^2/(\gamma\delta^2 m^2)$. For stronger localization choose $w=k/m$ with $k=2c/\sqrt\gamma$ and $a=k+c$. One step of (13) contracts the mass by $1/2$ for radii whose next layer is at most $4\delta$. Iterating from $3\delta$ for $n_m=\lfloor\delta m/a\rfloor$ steps gives
+\begin{equation}
+ M(3\delta)\le 2^{-n_m},\qquad n_m=\left\lfloor\frac{\delta m}{2c/\sqrt\gamma+c}\right\rfloor.
+ \id{14}
+\end{equation}
+The constants are independent of $m$ and of the ground vector, even though $\delta$ and the onset mesh are not evaluated.
+
+\section{Eight orthogonal trial modes and obstruction}
+If $r_m\ge8$ then $\beta_{1,m}=\beta_{2,m}$ by (01), so the claimed top-two separation is already zero. Otherwise $r_m=4$ and the Clifford generators act irreducibly on the ground space: the four joint eigenspaces of the two commuting Clifford involutions each have dimension one, and the two sign-exchanging generators connect them. Every operator commuting with all generators on this space is scalar (it is diagonal in these four lines with identical eigenvalues).
+
+Choose $f_+(s)=0$ for $s\le\delta$, $f_+(s)=1$ for $s\ge2\delta$, linear in between, and $f_-(s)=f_+(-s)$. They commute with all corrected single-coordinate sign lifts, since $s$ is sign-invariant. Their squared compressions to the ground space are scalar; the cyclic coordinate unitary exchanges them and commutes with $P_m$. Therefore the scalars coincide:
+\begin{equation}
+ P_m f_+^2 P_m=P_m f_-^2P_m=t_m P_m,
+ \quad 2t_m\ge 1-M(3\delta)\ge1-2^{-n_m}.
+ \id{15}
+\end{equation}
+Here the middle bound holds for each unit ground vector; off the central strip one cutoff is exactly one. For all sufficiently fine meshes $t_m\ge1/4$. Each $f_\pm P_m$ is thus injective and has a four-dimensional image, with the norm square of each image vector equal to $t_m$ times that of its preimage. By (04), if $c/m<\delta$, all edges where either cutoff changes lie wholly within $|s|\le3\delta$. Equations (12)--(15) give for every nonzero vector $v$ in either image
+\begin{equation}
+ \frac{\langle v,L_m v\rangle}{\|v\|^2}
+ \le \frac{8c^2}{\delta^2m^2}2^{-n_m}.
+ \id{16}
+\end{equation}
+The images have disjoint spatial supports with $s>\delta$ and $s<-\delta$ respectively; for $c/m<2\delta$ there are no nearest-neighbor edges joining them. Their cross inner products and cross energies are exactly zero. Their direct sum thus has dimension eight with the same uniform Rayleigh bound, without assuming simplicity or localization of individual eigenvectors.
+
+\begin{theorem}[Resolution of the stronger top-two question]
+For all sufficiently large $m$, with the eigenvalues counted with multiplicity as in MID-F/I,
+\begin{equation}
+ 0\le m^2(\beta_{1,m}-\beta_{2,m})
+ \le \frac{8c^2}{\delta^2}2^{-n_m}\longrightarrow0.
+ \id{17}
+\end{equation}
+In particular there is no $g>0$ with this normalized top-two separation bounded below by $g$ at all sufficiently fine meshes.
+\end{theorem}
+\begin{proof}
+At rank four apply the min--max principle to the eight-dimensional trial subspace. By (01), the fifth through eighth eigenvalues of $L_m$ equal $\beta_{1,m}-\beta_{2,m}$; (16) proves (17). At higher rank the left side is zero. The integer sequence $n_m$ tends to infinity. Equivalently, even the weaker one-layer bound in (13) proves $m^4(\beta_{1,m}-\beta_{2,m})\le16c^4/(\gamma\delta^4)$ for all sufficiently large $m$. Both arguments exclude a positive asymptotic top-two lower bound. The eight-mode proof does not require eventual rank four.
+\end{proof}
+
+\section{Scientific decision and next gate}
+This closes the stronger MID-I acceptance question \emph{negatively}. In particular, no uniform residual-Schur certificate proving one negative direction at a fixed positive normalized cut can succeed for the unchanged reduced family with a valid lower ground-edge enclosure: eventually $\ell_m\le\beta_{1,m}$ and $m^2(\beta_{1,m}-\beta_{2,m})<g$ imply both top eigenvalues yield strictly negative directions. The finite MID-H/I positive intervals are consistent with the asymptotic result; no crossover mesh is claimed. At eventual rank four this is actual collapse of the first positive standard reference gap at the quadratic clock. If ground rank is larger, (17) tracks the repeated top edge, not the first strictly positive eigenvalue above the complete ground eigenspace. Thus no unconditional claim about the distinct-level gap is made. The original FM.18 interacting spectrum and physical clock remain independently unresolved.
+
+Next phase MID--001K: distinguish tunneling/cluster modes from genuine connected local physical excitations without deleting physical states by fiat. Establish actual low-cluster projector convergence and stable rank, then test fixed coordinate-source spectral mass inside and outside that cluster. For the present full-reference ground at rank four the sign-invariant cutoffs already indicate soft collective modes, but their fixed smooth coordinate-source residues have not been calculated. Preserve the nontrivial continuum-state, physical source dictionary, interacting dressing and dense-probe obligations. If a cluster quotient is proposed, prove it arises from a physical symmetry or superselection rule and controls sources; a mathematical projection alone cannot recover a physical mass gap. No Millennium Yang--Mills theorem or GCI upgrade follows.
+
+\paragraph{Reproducibility.} The pinned result JSON includes all nine parameter strata, integer matrix counts, and exact leaf bounds. The Lean 4.19 companion checks nine scalar and quantified closure kernels, not the full geometric enumeration, finite matrix operator proof or min--max theorem. A passing scope-specific GitHub Actions run is to be archived separately; the manuscript does not claim local Lean compilation.
+\end{document}
