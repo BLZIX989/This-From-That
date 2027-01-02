@@ -1,0 +1,164 @@
+{
+  "actual_links": [
+    {
+      "coarse_and_fine_links": 96,
+      "mesh": 64,
+      "strict_spin_defect_upper": "33/100"
+    },
+    {
+      "coarse_and_fine_links": 96,
+      "mesh": 256,
+      "strict_spin_defect_upper": "3/20"
+    },
+    {
+      "coarse_and_fine_links": 96,
+      "mesh": 1024,
+      "strict_spin_defect_upper": "7/100"
+    },
+    {
+      "coarse_and_fine_links": 96,
+      "mesh": 4096,
+      "strict_spin_defect_upper": "17/500"
+    }
+  ],
+  "alias_matrix_identities": 32,
+  "directed_symmetry_checks": 96,
+  "phase_only_local_edge_rayleigh_lower": "3/2",
+  "scope": "two actual recurrent periodic tangent anchors; local actual link sequences; no physical global ground-core theorem",
+  "tangent_fibers": [
+    {
+      "anchor": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "anti_periodic_fine_upper": "10/3",
+      "coarse_complement_upper": "3",
+      "coarse_edge_interval": [
+        "34421/10000",
+        "3443/1000"
+      ],
+      "coarse_top_rank_complex": 2,
+      "diagonal_hessian_interval": [
+        "-53/1000",
+        "-48/1000"
+      ],
+      "folding_gap_lower": "3263/30000",
+      "generalized_responses_at_z_3443_1000": {
+        "canonical": {
+          "metric": [
+            "62/25",
+            "251/100"
+          ],
+          "quotient": [
+            "53/100",
+            "11/20"
+          ],
+          "schur": [
+            "67/50",
+            "137/100"
+          ],
+          "self_energy": [
+            "27/25",
+            "221/200"
+          ]
+        },
+        "staggered": {
+          "metric": [
+            "153/100",
+            "157/100"
+          ],
+          "quotient": [
+            "31/20",
+            "8/5"
+          ],
+          "schur": [
+            "121/50",
+            "123/50"
+          ],
+          "self_energy": [
+            "99/100",
+            "51/50"
+          ]
+        }
+      },
+      "negative_hessian_form_bounds": [
+        "7/500",
+        "111/1000"
+      ],
+      "pair_sum_contraction_interval": [
+        "-154/1000",
+        "-148/1000"
+      ],
+      "periodic_non_pi_alias_upper": "33/10"
+    },
+    {
+      "anchor": [
+        64,
+        1,
+        64,
+        1
+      ],
+      "anti_periodic_fine_upper": "10/3",
+      "coarse_complement_upper": "3",
+      "coarse_edge_interval": [
+        "34421/10000",
+        "3443/1000"
+      ],
+      "coarse_top_rank_complex": 2,
+      "diagonal_hessian_interval": [
+        "-53/1000",
+        "-48/1000"
+      ],
+      "folding_gap_lower": "3263/30000",
+      "generalized_responses_at_z_3443_1000": {
+        "canonical": {
+          "metric": [
+            "62/25",
+            "251/100"
+          ],
+          "quotient": [
+            "53/100",
+            "11/20"
+          ],
+          "schur": [
+            "67/50",
+            "137/100"
+          ],
+          "self_energy": [
+            "27/25",
+            "221/200"
+          ]
+        },
+        "staggered": {
+          "metric": [
+            "153/100",
+            "157/100"
+          ],
+          "quotient": [
+            "31/20",
+            "8/5"
+          ],
+          "schur": [
+            "121/50",
+            "123/50"
+          ],
+          "self_energy": [
+            "99/100",
+            "51/50"
+          ]
+        }
+      },
+      "negative_hessian_form_bounds": [
+        "7/500",
+        "111/1000"
+      ],
+      "pair_sum_contraction_interval": [
+        "-154/1000",
+        "-148/1000"
+      ],
+      "periodic_non_pi_alias_upper": "33/10"
+    }
+  ]
+}

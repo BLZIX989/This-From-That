@@ -1,5 +1,7 @@
 # Research and reproducibility index
 
+- [CONT–009: Tangent folding and core matching](../research/CONT/009/README.md) — actual recurrent tangent convergence, alias obstruction, repaired lift and Hessian enclosure.
+
 - [CONT–008: Separate induced self-energy and metric normalization](../research/CONT/008/README.md) — exact Schur expansion, Chebyshev error, metric-adapted core criterion and finite tests.
 
 - [CONT–007: Coarse transport, metric defect and dressed sources](../research/CONT/007/README.md) — all-mesh direct transport estimates, exact finite metric defect and derived-band source/current transfer.

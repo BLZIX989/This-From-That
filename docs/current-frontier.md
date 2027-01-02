@@ -1,5 +1,7 @@
 # Current research frontier
 
+**2 January 2027 — [CONT–009](../research/CONT/009/README.md):** pointed Schur/metric convergence and exact tangent momentum folding, repaired local core and quadratic branch; next actual global localization and scaled lift.
+
 **2 January 2027 — [CONT–008](../research/CONT/008/README.md):** separate Schur/metric truncation, improved band eigenvalue bound; next actual original-core tangent matching, not closed.
 
 **2 January 2027 — [CONT–007](../research/CONT/007/README.md):** direct transport compatibility, finite original-ground metric defect, and conditional derived-band spectral/source comparisons. Next asymptotic original core matching.

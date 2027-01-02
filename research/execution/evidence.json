@@ -812,5 +812,69 @@
       "research/CONT/008/results.json"
     ],
     "limit": "No uniform lower bound or general lift obstruction."
+  },
+  {
+    "id": "EXEC.E051",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "CONT-008 twelve scoped declarations and exact replay independently verified",
+    "quantified_domain": "push 53347419501",
+    "artifacts": [
+      "research/CONT/008/lean-axioms.log",
+      "research/CONT/008/verification-result.json"
+    ],
+    "limit": "Full operator proof analytical; other workflows had manifest errors."
+  },
+  {
+    "id": "EXEC.E052",
+    "packages": [
+      "MAP.05",
+      "MAP.06",
+      "MAP.11"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Pointed self-energy and metric convergence for every recurrent marked edge limit with convergent z; quantitative matched interior neighborhoods",
+    "quantified_domain": "CONT-006 complement and CONT-008 uniform polynomial tails",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_009_Tangent_Folding_and_Core.tex",
+      "registers/cont/009-equation-register.csv"
+    ],
+    "limit": "Not global norm or physically scaled convergence."
+  },
+  {
+    "id": "EXEC.E053",
+    "packages": [
+      "MAP.05",
+      "MAP.06",
+      "MAP.11"
+    ],
+    "scope": "finite-exact",
+    "statement": "Two actual recurrent tangent anchors, exact alias identity and incompatible anti-periodic fine tangent floor >0.1087 A; phase-only mismatch",
+    "quantified_domain": "periodic tangent; canonical port mapping; complete alias upper bounds",
+    "artifacts": [
+      "reproducibility/cont-009/replay.py",
+      "research/CONT/009/results.json"
+    ],
+    "limit": "Not obstruction on global ground projector."
+  },
+  {
+    "id": "EXEC.E054",
+    "packages": [
+      "MAP.05",
+      "MAP.06",
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Exact local top-pair Fourier-channel repaired metric lift and quadratic tangent band matching; negative Hessian certified",
+    "quantified_domain": "two actual anchors and isolated rank-two branch; conditional local quadratic reference clock",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_009_Tangent_Folding_and_Core.tex",
+      "research/CONT/009/results.json"
+    ],
+    "limit": "Not physical clock, spatial maximizers or global interacting lift."
   }
 ]
