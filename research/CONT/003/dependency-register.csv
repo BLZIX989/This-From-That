@@ -1,0 +1,25 @@
+result,depends_on,scope
+CONT.003.01,CONT.002.14–15,affine cell measure; inherited exact
+CONT.003.02,CONT.003.01,"16 single, 8 double, 8 triple rows; exact; scalar Lean pending"
+CONT.003.03,CONT.003.02,auxiliary overlap graph; not primal triangles; exact; scalar Lean pending
+CONT.003.04,CONT.003.02,each fine triple row; exact
+CONT.003.05,CONT.003.01; REC-002E,ordered dyadic reference; affine invariance; exact local table; finite mesh replay
+CONT.003.06,CAL.524; CONT.002.04,static fixed-resolution auxiliary reference; constructive conditional
+CONT.003.07,CONT.003.06,fixed static frame transports; analytic; group Lean pending
+CONT.003.08,MID.001B.04; MID.001B.06,spin or spin–flag spatial triangle; distinct centers; inherited analytic
+CONT.003.09,CONT.003.04; CONT.003.08,arbitrary unitary cross-links of one triple fan; analytic
+CONT.003.10,CONT.003.09,nontrivial spatial holonomy; analytic; group Lean pending
+CONT.003.11,CONT.003.09,unitary fiber; H²=−I; spherical angle triangle inequality; analytic sharp single-spin-fan bound
+CONT.003.12,CONT.003.08,direct CAL spin extension on distinct coarse/fine positions; analytic; 576 interval checks
+CONT.003.13,CONT.003.01; CONT.003.05,unitary temporal overlap maps on finite equal fibers; definition
+CONT.003.14,CONT.003.05; CONT.003.13,four pure rows per coarse cell; analytic; exact regression
+CONT.003.15,CONT.003.01; CONT.003.14,Jensen upper bound and exact diagonal; analytic; exact regression
+CONT.003.16,CONT.003.15,arbitrary unitary links; parent-local; analytic
+CONT.003.17,CONT.003.16,independent local frame changes; analytic; exact covariance regression
+CONT.003.18,CONT.003.14–16,"spectral calculus on [1/2,1]; analytic; exact regression; scalar Lean pending"
+CONT.003.19,CONT.003.15; CONT.003.18,single coarse cell support; analytic; rational regression
+CONT.003.20,CONT.003.05; CONT.003.16,fine inter-parent adjacency reaches pure rows only; analytic
+CONT.003.21,CONT.003.19–20,unweighted reference generator with scalar shifts; local polar lift; any fine clock; analytical counterexample to full-norm compatibility
+CONT.003.22,CONT.003.08,locally ordered triangle; endpoint fiber convention; definition
+CONT.003.23,CONT.003.22,covariant not ordinary incidence differential; analytic; ring Lean pending
+CONT.003.24,CONT.003.23; CONT.002.22,if compatible degree-wise transfers exist; physical dressing open; analytic conditional

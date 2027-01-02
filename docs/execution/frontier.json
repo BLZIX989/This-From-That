@@ -3,7 +3,7 @@
   "scope": "Planning and scoped evidence; not proven theorem count or closure. Source routes overlap.",
   "package_count": 51,
   "edge_count": 98,
-  "source_row_count": 1351,
+  "source_row_count": 1375,
   "source_status_counts": {
     "active": 2,
     "literature benchmark": 1,
@@ -315,12 +315,13 @@
         "MAP.42"
       ],
       "depth": 1,
-      "source_context_count": 40,
+      "source_context_count": 64,
       "evidence_ids": [
         "EXEC.E009",
         "EXEC.E010",
         "EXEC.E012",
-        "EXEC.E025"
+        "EXEC.E025",
+        "EXEC.E030"
       ]
     },
     {
@@ -437,7 +438,8 @@
       "evidence_ids": [
         "EXEC.E009",
         "EXEC.E010",
-        "EXEC.E012"
+        "EXEC.E012",
+        "EXEC.E030"
       ]
     },
     {
@@ -486,10 +488,12 @@
         "MAP.42"
       ],
       "depth": 2,
-      "source_context_count": 23,
+      "source_context_count": 47,
       "evidence_ids": [
         "EXEC.E022",
-        "EXEC.E023"
+        "EXEC.E023",
+        "EXEC.E026",
+        "EXEC.E027"
       ]
     },
     {
@@ -777,12 +781,17 @@
         "MAP.42"
       ],
       "depth": 3,
-      "source_context_count": 107,
+      "source_context_count": 131,
       "evidence_ids": [
         "EXEC.E022",
         "EXEC.E023",
         "EXEC.E024",
-        "EXEC.E025"
+        "EXEC.E025",
+        "EXEC.E026",
+        "EXEC.E027",
+        "EXEC.E028",
+        "EXEC.E029",
+        "EXEC.E030"
       ]
     },
     {
@@ -1107,7 +1116,7 @@
         "MAP.42"
       ],
       "depth": 4,
-      "source_context_count": 149,
+      "source_context_count": 173,
       "evidence_ids": [
         "EXEC.E005",
         "EXEC.E006",
@@ -1123,7 +1132,11 @@
         "EXEC.E020",
         "EXEC.E021",
         "EXEC.E024",
-        "EXEC.E025"
+        "EXEC.E025",
+        "EXEC.E026",
+        "EXEC.E028",
+        "EXEC.E029",
+        "EXEC.E030"
       ]
     },
     {
@@ -2982,6 +2995,106 @@
       "limit": "Physical isometry, normalized generators and summability remain to be established.",
       "sha256": {
         "manuscripts/refinement/TFT_CONT_002_Spacetime_Slabs.tex": "c12b0573955f09da2ceb09d43c98e3215e927a74f34ce80ae43ec2f74d1a5f81"
+      }
+    },
+    {
+      "id": "EXEC.E026",
+      "packages": [
+        "MAP.04",
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "Ten CONT-002 scalar/count Lean declarations independently kernel-verified and axiom-audited",
+      "quantified_domain": "Push workflow 53331396636, actual archived reports",
+      "artifacts": [
+        "formal/lean-4.19/cont-002/SlabKernels.lean",
+        "research/CONT/002/lean-axioms.log"
+      ],
+      "limit": "Not a formal proof of the full spacetime geometric theorem.",
+      "sha256": {
+        "formal/lean-4.19/cont-002/SlabKernels.lean": "8ae8272c5794df71e26f344472a77a5fb8a8eda0799feab9a3c82f2a6817cffe",
+        "research/CONT/002/lean-axioms.log": "42fbe73f97634cd261c69a80aa8b6664d8543d705dd33eee57070da7e186e1a9"
+      }
+    },
+    {
+      "id": "EXEC.E027",
+      "packages": [
+        "MAP.04",
+        "MAP.05"
+      ],
+      "scope": "finite-exact",
+      "statement": "Exact affine overlap support and exterior adjacency replays through m=4; representative radial CAL interval holonomy checks",
+      "quantified_domain": "89,600 links; 51,200 mixed loops in geometry; 576 actual representative spin triangle intervals",
+      "artifacts": [
+        "research/CONT/003/results.json",
+        "reproducibility/cont-003/replay.py"
+      ],
+      "limit": "Auxiliary cell-center overlap graph, not original physical temporal connection.",
+      "sha256": {
+        "research/CONT/003/results.json": "3f243063a8d576e800df5d8da8aa5df9824b8e847b889d8e9bf35e147334fed1",
+        "reproducibility/cont-003/replay.py": "3d6a3d4bbf6f30a74b74f8e62bfe5b02ea7e50c8d3f14b3aaa62db562aeac6b9"
+      }
+    },
+    {
+      "id": "EXEC.E028",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "counterexample",
+      "statement": "Triple overlap fan forces mixed-loop norm defect at least sqrt(2−sqrt(3)) for arbitrary temporal unitaries",
+      "quantified_domain": "All dyadic affine parents; spatial reference spin or spin–flag H²=−I",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_003_Covariant_Gluing.tex",
+        "registers/cont/003-equation-register.csv"
+      ],
+      "limit": "Mixed-flat temporal transfer is obstructed; curved transfer not excluded.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_003_Covariant_Gluing.tex": "5bd325e4a062f0bf6a8e43a03abe269a4fd8874bb68ff43d9a08b9bad74f74e6",
+        "registers/cont/003-equation-register.csv": "652f2442388483730ae39ed654131dc391716ec59f5b96c42a215d1db1f60441"
+      }
+    },
+    {
+      "id": "EXEC.E029",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "analytical",
+      "statement": "Uniform unitary-independent covariant polar lift and mixed projection mass at least 13/60 for unit single-cell vectors",
+      "quantified_domain": "Finite equal-dimensional fibers; affine cell overlap; 8 rational quaternion regression cases",
+      "artifacts": [
+        "research/CONT/003/gauge-results.json",
+        "reproducibility/cont-003/gauge_replay.py",
+        "manuscripts/refinement/TFT_CONT_003_Covariant_Gluing.tex"
+      ],
+      "limit": "Frame covariance is not physical Gauss law or electronic dressing.",
+      "sha256": {
+        "research/CONT/003/gauge-results.json": "8228d8762133b1b14314c5e0fc1497cad8584a14a25796b4af22cc101bbe7c6e",
+        "reproducibility/cont-003/gauge_replay.py": "c4bdd668c0d371b03436bb85e711440c06bae3faf17f42ee5f12951d9c6d2b12",
+        "manuscripts/refinement/TFT_CONT_003_Covariant_Gluing.tex": "5bd325e4a062f0bf6a8e43a03abe269a4fd8874bb68ff43d9a08b9bad74f74e6"
+      }
+    },
+    {
+      "id": "EXEC.E030",
+      "packages": [
+        "MAP.02",
+        "MAP.03",
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "counterexample",
+      "statement": "Reference full-norm generator defect at least A_m sqrt(13/60) for every parent-local polar lift",
+      "quantified_domain": "All dyadic transitions, unitary adjacency blocks, scalar shifts and arbitrary fine scale",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_003_Covariant_Gluing.tex",
+        "registers/cont/003-equation-register.csv"
+      ],
+      "limit": "Does not refute low-energy-core convergence, inter-parent-dressed lift, or original interacting dynamics.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_003_Covariant_Gluing.tex": "5bd325e4a062f0bf6a8e43a03abe269a4fd8874bb68ff43d9a08b9bad74f74e6",
+        "registers/cont/003-equation-register.csv": "652f2442388483730ae39ed654131dc391716ec59f5b96c42a215d1db1f60441"
       }
     }
   ]

@@ -1,0 +1,73 @@
+name: CONT-003 covariant spacetime gluing
+on:
+  push:
+    paths:
+      - 'reproducibility/cont-003/**'
+      - 'formal/lean-4.19/cont-003/**'
+      - 'research/CONT/003/**'
+      - 'registers/cont/003-equation-register.csv'
+      - 'manuscripts/refinement/TFT_CONT_003*'
+      - '.github/workflows/cont-003.yml'
+  pull_request:
+    paths:
+      - 'reproducibility/cont-003/**'
+      - 'formal/lean-4.19/cont-003/**'
+      - 'research/CONT/003/**'
+      - 'registers/cont/003-equation-register.csv'
+      - 'manuscripts/refinement/TFT_CONT_003*'
+      - '.github/workflows/cont-003.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r reproducibility/mid-001c/requirements.txt
+      - run: |
+          set -euo pipefail
+          python reproducibility/cont-003/replay.py | cmp - research/CONT/003/results.json
+          python reproducibility/cont-003/gauge_replay.py | cmp - research/CONT/003/gauge-results.json
+          python scripts/build_proof_obligation_map.py --check
+          python scripts/research_frontier.py --check
+          sha256sum -c research/CONT/003/SHA256SUMS
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/lean-4.19
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compile and audit twelve scoped declarations
+        working-directory: formal/lean-4.19
+        run: |
+          set -euo pipefail
+          lake env lean cont-003/CovariantGluing.lean | tee cont-003-lean.log
+          python - cont-003-lean.log <<'PY'
+          import pathlib,sys,re
+          sys.path.insert(0,'../../scripts')
+          from check_repository import reports,expected_reports
+          source=pathlib.Path('cont-003/CovariantGluing.lean').read_text()
+          log=pathlib.Path(sys.argv[1]).read_text()
+          assert not re.search(r'\bsorryAx\b|declaration uses .?sorry|\badmitted\b',log)
+          actual=reports(log)
+          expected=expected_reports(source)
+          assert len(actual)==len(expected)==12
+          assert all(a=='TFT.CONT.CovariantGluing.'+e for a,e in zip(actual,expected))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cont-003-lean
+          path: formal/lean-4.19/cont-003-lean.log

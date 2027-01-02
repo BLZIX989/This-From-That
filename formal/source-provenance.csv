@@ -157,3 +157,4 @@ formal/lean-4.19/frontier-002/FrontierKernels.lean,repository-root,formal/lean-4
 formal/lean-4.19/mid-001j/SeparatorObstruction.lean,repository-root,formal/lean-4.19/mid-001j/SeparatorObstruction.lean,ecd10027e921efdf304fe6736071b22b39542f8dda0ada748039072e4633e2a7
 formal/lean-4.19/mid-001k/SoftClusters.lean,repository-root,formal/lean-4.19/mid-001k/SoftClusters.lean,f7553a78befc181292987e3ddf0903e91dc85e63dd28e7d2af686fc73041dba3
 formal/lean-4.19/cont-002/SlabKernels.lean,repository-root,formal/lean-4.19/cont-002/SlabKernels.lean,8ae8272c5794df71e26f344472a77a5fb8a8eda0799feab9a3c82f2a6817cffe
+formal/lean-4.19/cont-003/CovariantGluing.lean,repository-root,formal/lean-4.19/cont-003/CovariantGluing.lean,6f3d0e998800bf49d0ab6e84ce15264300f24e9f67a0ae7e98565d9a3837fe4e

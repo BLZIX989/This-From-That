@@ -9,7 +9,7 @@ On the REC–002E radial-affine 16-cell mesh, use the intermediate ordered edgew
 - `python reproducibility/cont-002/replay.py` — fixed m=1–4, dyadic m=1–3, three-slab chains m=1–2. All integer nondegeneracy, incidence, exterior orientation, boundary-square, volume and face-count tests pass; archived in mesh-results.json.
 - `python reproducibility/cont-002/overlap.py` — all 128 rational coarse/fine overlap fractions for a single intermediate reference tetrahedron. Sixteen fine decorated cells straddle coarse decorated interfaces. The normalized scalar transfer has exact Gram eigenvalues 1, 151/225 (twice), 118/225; polar correction restores isometry preserving constants, not gauge transport. Archived in overlap-results.json.
 - [Manuscript (LaTeX)](../../../manuscripts/refinement/TFT_CONT_002_Spacetime_Slabs.tex) · [PDF](../../../manuscripts/refinement/TFT_CONT_002_Spacetime_Slabs.pdf)
-- [Lean companion](../../../formal/lean-4.19/cont-002/SlabKernels.lean): ten scoped scalar/count identities; kernel check pending CI, not a full formalization.
+- [Lean companion](../../../formal/lean-4.19/cont-002/SlabKernels.lean): ten scoped scalar/count identities; all kernel-verified in push workflow 53331396636 (both jobs passed); not a full formalization. The actual [axiom reports](lean-axioms.log) are preserved.
 - [Equation register](../../../registers/cont/002-equation-register.csv)
 - [Proof dependencies](dependency-register.csv)
 

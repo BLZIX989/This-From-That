@@ -1,0 +1,25 @@
+identifier,formula,dependencies,hypotheses,evidence
+CONT.003.01,p_ai=vol(D_a intersect C_i)/vol(D_a); sum_i p_ai=1; sum_a p_ai=8,CONT.002.14–15,affine cell measure,inherited exact
+CONT.003.02,N_support=56 per parent; 896m^3 overall,CONT.003.01,"16 single, 8 double, 8 triple rows",exact; scalar Lean pending
+CONT.003.03,N_mixed_triangles=32 per parent; 512m^3 overall,CONT.003.02,auxiliary overlap graph; not primal triangles,exact; scalar Lean pending
+CONT.003.04,N_triple_fans=8 per parent; 128m^3 overall,CONT.003.02,each fine triple row,exact
+CONT.003.05,p_ai=1 iff fine cell a meets original parent face i in a triangle; 4 such rows per i,CONT.003.01; REC-002E,ordered dyadic reference; affine invariance,exact local table; finite mesh replay
+CONT.003.06,"V_i(t,t+τ)=I; temporal diagonal=U_ji",CAL.524; CONT.002.04,static fixed-resolution auxiliary reference,constructive conditional
+CONT.003.07,"V(t2,t1)V(t1,t0)=V(t2,t0)",CONT.003.06,fixed static frame transports,analytic; group Lean pending
+CONT.003.08,H_ijk=U_ik U_kj U_ji; H²=−I; H*=−H,MID.001B.04; MID.001B.06,spin or spin–flag spatial triangle; distinct centers,inherited analytic
+CONT.003.09,F_ji=V_j U_ji V_i*; F_ik F_kj F_ji=V_i H V_i*,CONT.003.04; CONT.003.08,arbitrary unitary cross-links of one triple fan,analytic
+CONT.003.10,not (F_ji=F_kj=F_ik=I),CONT.003.09,nontrivial spatial holonomy,analytic; group Lean pending
+CONT.003.11,max ||F−I|| ≥ 2 sin(π/12)=sqrt(2−sqrt(3)),CONT.003.09,unitary fiber; H²=−I; spherical angle triangle inequality,analytic sharp single-spin-fan bound
+CONT.003.12,||H_direct−I||²=2,CONT.003.08,direct CAL spin extension on distinct coarse/fine positions,analytic; 576 interval checks
+CONT.003.13,J_ai=p_ai V_ai/sqrt(8); G=J*J,CONT.003.01; CONT.003.05,unitary temporal overlap maps on finite equal fibers,definition
+CONT.003.14,J*P_pure J=I/2,CONT.003.05; CONT.003.13,four pure rows per coarse cell,analytic; exact regression
+CONT.003.15,I/2 <= G <= I; G_ii=43 I/60,CONT.003.01; CONT.003.14,Jensen upper bound and exact diagonal,analytic; exact regression
+CONT.003.16,L=JG^(-1/2); L*L=I; ||G^(-1/2)||<=sqrt(2),CONT.003.15,arbitrary unitary links; parent-local,analytic
+CONT.003.17,J’=g_f Jg_c*; G’=g_c Gg_c*; L’=g_f Lg_c*,CONT.003.16,independent local frame changes,analytic; exact covariance regression
+CONT.003.18,L*P_mix L=I−G^(-1)/2 >= G−I/2,CONT.003.14–16,"spectral calculus on [1/2,1]",analytic; exact regression; scalar Lean pending
+CONT.003.19,||P_mix L e_i v||²>=13/60 for unit v,CONT.003.15; CONT.003.18,single coarse cell support,analytic; rational regression
+CONT.003.20,"P_B,mix K_2m L e_i v=0 for i in adjacent parent A",CONT.003.05; CONT.003.16,fine inter-parent adjacency reaches pure rows only,analytic
+CONT.003.21,||K_2m L−L K_m||>=A_m sqrt(13/60),CONT.003.19–20,unweighted reference generator with scalar shifts; local polar lift; any fine clock,analytical counterexample to full-norm compatibility
+CONT.003.22,d_U^0 f_ij=f_j−U_ji f_i; d_U^1 a_ijk=a_jk−a_ik+U_kj a_ij,CONT.003.08,locally ordered triangle; endpoint fiber convention,definition
+CONT.003.23,d_U^1 d_U^0 f=(U_ki−U_kj U_ji)f_i,CONT.003.22,covariant not ordinary incidence differential,analytic; ring Lean pending
+CONT.003.24,d_f^k L^k=L^(k+1)d_c^k implies curvature_f L^0=L^2 curvature_c,CONT.003.23; CONT.002.22,if compatible degree-wise transfers exist; physical dressing open,analytic conditional

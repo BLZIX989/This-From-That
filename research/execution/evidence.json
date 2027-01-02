@@ -422,5 +422,84 @@
       "manuscripts/refinement/TFT_CONT_002_Spacetime_Slabs.tex"
     ],
     "limit": "Physical isometry, normalized generators and summability remain to be established."
+  },
+  {
+    "id": "EXEC.E026",
+    "packages": [
+      "MAP.04",
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "Ten CONT-002 scalar/count Lean declarations independently kernel-verified and axiom-audited",
+    "quantified_domain": "Push workflow 53331396636, actual archived reports",
+    "artifacts": [
+      "formal/lean-4.19/cont-002/SlabKernels.lean",
+      "research/CONT/002/lean-axioms.log"
+    ],
+    "limit": "Not a formal proof of the full spacetime geometric theorem."
+  },
+  {
+    "id": "EXEC.E027",
+    "packages": [
+      "MAP.04",
+      "MAP.05"
+    ],
+    "scope": "finite-exact",
+    "statement": "Exact affine overlap support and exterior adjacency replays through m=4; representative radial CAL interval holonomy checks",
+    "quantified_domain": "89,600 links; 51,200 mixed loops in geometry; 576 actual representative spin triangle intervals",
+    "artifacts": [
+      "research/CONT/003/results.json",
+      "reproducibility/cont-003/replay.py"
+    ],
+    "limit": "Auxiliary cell-center overlap graph, not original physical temporal connection."
+  },
+  {
+    "id": "EXEC.E028",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "counterexample",
+    "statement": "Triple overlap fan forces mixed-loop norm defect at least sqrt(2\u2212sqrt(3)) for arbitrary temporal unitaries",
+    "quantified_domain": "All dyadic affine parents; spatial reference spin or spin\u2013flag H\u00b2=\u2212I",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_003_Covariant_Gluing.tex",
+      "registers/cont/003-equation-register.csv"
+    ],
+    "limit": "Mixed-flat temporal transfer is obstructed; curved transfer not excluded."
+  },
+  {
+    "id": "EXEC.E029",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "analytical",
+    "statement": "Uniform unitary-independent covariant polar lift and mixed projection mass at least 13/60 for unit single-cell vectors",
+    "quantified_domain": "Finite equal-dimensional fibers; affine cell overlap; 8 rational quaternion regression cases",
+    "artifacts": [
+      "research/CONT/003/gauge-results.json",
+      "reproducibility/cont-003/gauge_replay.py",
+      "manuscripts/refinement/TFT_CONT_003_Covariant_Gluing.tex"
+    ],
+    "limit": "Frame covariance is not physical Gauss law or electronic dressing."
+  },
+  {
+    "id": "EXEC.E030",
+    "packages": [
+      "MAP.02",
+      "MAP.03",
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "counterexample",
+    "statement": "Reference full-norm generator defect at least A_m sqrt(13/60) for every parent-local polar lift",
+    "quantified_domain": "All dyadic transitions, unitary adjacency blocks, scalar shifts and arbitrary fine scale",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_003_Covariant_Gluing.tex",
+      "registers/cont/003-equation-register.csv"
+    ],
+    "limit": "Does not refute low-energy-core convergence, inter-parent-dressed lift, or original interacting dynamics."
   }
 ]
