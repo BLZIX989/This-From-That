@@ -501,5 +501,66 @@
       "registers/cont/003-equation-register.csv"
     ],
     "limit": "Does not refute low-energy-core convergence, inter-parent-dressed lift, or original interacting dynamics."
+  },
+  {
+    "id": "EXEC.E031",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "12 CONT-003 declarations independently kernel-verified",
+    "quantified_domain": "Push workflow 53336349954",
+    "artifacts": [
+      "formal/lean-4.19/cont-003/CovariantGluing.lean",
+      "research/CONT/003/lean-axioms.log"
+    ],
+    "limit": "Scoped algebra, not full operator formalization."
+  },
+  {
+    "id": "EXEC.E032",
+    "packages": [
+      "MAP.05",
+      "MAP.06",
+      "MAP.11"
+    ],
+    "scope": "analytical",
+    "statement": "Uniform pure/mixed complementary norm and Schur bounds, exact spectral graph and whole-band frozen dressing",
+    "quantified_domain": "All dyadic reference meshes; adjacency z>=13/4 or frozen z0>=13/4; spin-flag holonomy",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_004_Interface_Reduction.tex",
+      "registers/cont/004-equation-register.csv"
+    ],
+    "limit": "Within fine mesh, not coarse-generator equivalence or interacting physical lift."
+  },
+  {
+    "id": "EXEC.E033",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "finite-exact",
+    "statement": "Eight actual standard-sector radial CAL parent block inverse and self-energy residual certificates",
+    "quantified_domain": "m=1,2 four deterministic parents each; 128 realified complement; z=13/4",
+    "artifacts": [
+      "research/CONT/004/results.json",
+      "reproducibility/cont-004/replay.py"
+    ],
+    "limit": "Basis-dependent cross-face witness; not physical coupling."
+  },
+  {
+    "id": "EXEC.E034",
+    "packages": [
+      "MAP.02",
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "counterexample",
+    "statement": "Four fine unitary ports per coarse face versus one coarse port: rank 4d versus d",
+    "quantified_domain": "All dyadic parents; full retained interface",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_004_Interface_Reduction.tex"
+    ],
+    "limit": "Only direct local frame identification obstructed; compressed collective transfer open."
   }
 ]

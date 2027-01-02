@@ -1,5 +1,7 @@
 # This From That
 
+**TFT–CONT–004 (2 Jan 2027):** [uniform interior elimination and dressed interface dynamics](research/CONT/004/README.md); all-mesh complementary resolvent, certified actual CAL self-energy and dimension-independent soft-band dressing. Four-port compression and physical transfer remain open.
+
 **TFT–CONT–003 (2 Jan 2027):** [covariant spacetime gluing and local transfer obstruction](research/CONT/003/README.md); uniform mixed curvature and covariant polar isometry, but a full-norm reference generator obstruction for every block-parent-local polar lift. Physical dressing is open.
 
 **TFT–CONT–002 (2 Jan 2027):** [conforming spacetime slabs and dyadic gluing](research/CONT/002/README.md); exact orientation and volume checks, local scalar Gram eigenvalues and conditional physical transfer bound. Physical count-changing dynamics remain open.

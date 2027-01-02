@@ -1,0 +1,80 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\title{TFT--CONT--004: Uniform Interior Elimination and Dressed Interface Dynamics}
+\author{This From That --- Research Program}
+\date{2 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+The unchanged CAL.524 reference on the dyadic decorated REC--E mesh admits a uniform pure/mixed Schur reduction near the upper spectral edge. The mixed graph is a disjoint union of four holonomy triangles and four singletons with a matching; the pure--mixed graph is eight three-edge stars. Thus its complementary adjacency norm is at most $1+\sqrt3$ and the coupling norm is exactly $\sqrt3$. This yields uniform resolvent and induced metric bounds, exact energy-dependent spectral reconstruction and a dimension-independent frozen dressing bound on an entire edge band. Eight actual radial CAL standard-sector parent blocks have independently certified rational inverse residuals and nonzero cross-face self-energy. The interface retains four channels per coarse face; identification with the original coarse generator or gauge-constrained interacting Hamiltonian remains open.
+\end{abstract}
+\section{Exact graph decomposition}
+Use the CONT--002/003 affine parent and exact overlaps. The 16 pure cells comprise the four children attached to each coarse parent exterior facet, and the 16 mixed cells are all others. The affine template has eight intermediate small tetrahedra, with mixed counts $1,3,3,1,3,3,1,1$ in the archived order. Each small tetrahedron is decorated by a four-cell clique. Its exterior edge per cell is a matching, either across another small tetrahedron in the same parent (both mixed) or across a coarse parent facet (both pure). There are eight internal matching edges per parent, all mixed, using every mixed vertex exactly once. There are 16 exterior ports per parent.
+With the pure cells first, write the actual unweighted reference adjacency
+\[
+B=\begin{pmatrix}P&C^*\\ C&Q\end{pmatrix}.
+\]
+All blocks use the original unitary CAL spin and flag transports. $Q$ is block diagonal across coarse intermediate parents. Within a parent its four mixed three-cell cliques are triangles, with four singleton mixed vertices. The coupling $C$ is a direct sum of eight three-edge stars: four maps from one pure vertex to three mixed vertices, four maps from three pure vertices to one mixed vertex. Each star has norm $\sqrt3$ because each of its edge blocks is unitary.
+\begin{theorem}
+For every dyadic transition and every supported spin/flag reference sector satisfying MID--001B's triangle holonomy $H^2=-I$,
+\[
+\|Q\|\le1+\sqrt3<11/4,\qquad \|C\|=\sqrt3.
+\]
+\end{theorem}
+\begin{proof}
+On a triangle let $T$ be the oriented cyclic unitary shift. Its cube acts by the based holonomies, so $T^6=-I$. For each eigenvalue of $T$ we have $\lambda^6=-1$. Hence $|2\operatorname{Re}\lambda|\le\sqrt3$, bounding the triangle adjacency $T+T^*$. The matching on the mixed cells is a self-adjoint unitary, so its norm is one. The triangle sum and matching sum give the claimed bound. The separate stars establish the second equality. Exact local face enumeration proves the template statements; affine order-preserving refinement replicates this template at every resolution, and the original MID--001B triangle identity holds for arbitrary distinct unit centers.
+\end{proof}
+\section{Uniform Schur resolution}
+Use an adjacency spectral parameter $z$ (not a physical energy). For $z\ge13/4$, define
+\[
+R(z)=(zI-Q)^{-1},\quad
+W(z)x=(x,R(z)Cx),\quad
+S(z)=zI-P-C^*R(z)C .
+\]
+Then $R(z)$ is positive, $\|R(z)\|\le2$, by the exact margin $13/4-11/4=1/2$. This target interval contains the upper edge eventually because MID--001E establishes $\liminf\beta_{1,n}\ge34421/10000>13/4$ for the standard reference. No uniform physical mass gap is inferred.
+Direct block multiplication gives
+\[
+(zI-B)W(z)x=(S(z)x,0).
+\]
+Consequently the kernel of $S(z)$ is isomorphic to the eigenspace of $B$ at $z$, including multiplicity; the complementary block is invertible. More generally the invertible triangular congruence of $zI-B$ to $S(z)\oplus(zI-Q)$ preserves its inertia. Thus counting negative eigenvalues of $S(z)$ counts eigenvalues of $B$ strictly above $z$. In physical units $K=A(\beta I-B)$ with $A>0$, the parameter is $z=\beta-E/A$ and the physical Schur equation is $A S(z)x=0$. It is energy dependent and cannot simply be a constant coarse Hamiltonian.
+The induced interface norm, also the derivative of the Schur pencil, is
+\[
+G(z)=W(z)^*W(z)=I+C^*R(z)^2C=S'(z),\qquad
+I\preceq G(z)\preceq13I.
+\]
+Here $R'=-R^2$ and $\|C\|^2=3$. The normalized graph map $W(z)G(z)^{-1/2}$ is an exact isometry. Under independent unitary frame changes all blocks, resolvents and graph maps transform by their endpoint frames. No original temporal link or gauge projection has been modified.
+The self-energy $\Sigma(z)=C^*R(z)C\succeq0$ satisfies $\|\Sigma(z)\|\le6$. For $z,z'\ge13/4$, the resolvent identity gives $\|\Sigma(z)-\Sigma(z')\|\le12|z-z'|$. The Neumann series gives a controlled finite-path approximation:
+\[
+\Sigma(z)=\sum_{k=0}^{\infty}z^{-k-1}C^*Q^kC,\qquad
+\left\|\Sigma(z)-\sum_{k=0}^{N}z^{-k-1}C^*Q^kC\right\|
+\le6(11/13)^{N+1}.
+\]
+This is uniform, even at the clustered upper reference edge.
+\section{Frozen dressing on a whole spectral band}
+Let $E$ be a spectral projector of $B$ onto a band contained in $[z_0-\varepsilon,z_0+\varepsilon]$ where $z_0\ge13/4$. Write $B_E$ for the restriction, and $X=p|_{\operatorname{Ran}E}$, $Y=q|_{\operatorname{Ran}E}$. The eigenoperator equation, without selecting individual eigenvectors, reads $YB_E=CX+QY$. Hence
+\[
+Y-R(z_0)CX=R(z_0)Y(z_0I-B_E),\qquad
+\|Y-R(z_0)CX\|\le2\varepsilon .
+\]
+If $\varepsilon<1/2$, it follows that
+\[
+\|Xv\|\ge \frac{1-2\varepsilon}{\sqrt{13}}\|v\|
+\quad(v\in\operatorname{Ran}E).
+\]
+Indeed $\|v-W(z_0)Xv\|\le2\varepsilon\|v\|$ and $\|W\|\le\sqrt{13}$. This is a full-band norm estimate, independent of band rank; it avoids eigenvector-by-eigenvector summation. The graph subspace contains a uniform approximation of the soft spectral band of MID--001K when $z_0=\beta_{1,n}$ and its dimensionless width tends to zero. For polynomial clocks the exponentially collapsing relative-energy widths also vanish. The claim is approximation within one fine reference mesh, not an intertwiner from the old coarse generator. It does not by itself control finite positive-energy windows or determine the exact soft-cluster rank.
+\section{Certified actual radial interface blocks}
+For $m=1,2$ choose four deterministic actual parents per mesh, using the independent MID-C radial-affine center keys and inherited flag projectivities. In the standard spin--flag sector $Q$ is realified to dimension 128. Rational intervals round each true adjacency entry to an integer multiple of $1/10^7$ with error at most $1/10^7$; at most 32 entries per row or column contribute, giving norm error $e=32/10^7$ for each block. At $z=13/4$ the solver proposes $R_0$ rounded to multiples of $1/10^7$. Integer matrix products check the residual $I-M_0R_0$ exactly, with overflow bound. With $M=zI-Q$, and $M_0$ its rational approximation,
+\[
+\|R-R_0\|\le 2(\|I-M_0R_0\|+e\|R_0\|).
+\]
+For the rounded coupling $C_0$ both $\|C_0\|,\|C\|\le2$; exact product checks then give
+\[
+\|C^*RC-C_0^*R_0C_0\|\le8e+4\|R-R_0\|.
+\]
+All eight certify inverse error below $10^{-4}$ and self-energy error below $10^{-3}$. The exact rational product gives a cross-face entry of magnitude greater than $1/4$ in each actual tested block. These are basis-dependent entry witnesses for nonzero cross-face operator blocks, not measured physical couplings. The residual certificate validates numeric proposals, not their unverified floating eigenvalues.
+\section{What the reduction cannot yet do}
+The induced self-energy is parent local because $Q$ and $C$ have no inter-parent edges. Inter-parent links remain the four original unitary fine edges across each coarse parent facet. Between the two interface spaces this block has rank $4d$ for a fiber of dimension $d$, whereas the original coarse decorated cross-edge block has rank $d$. Rank is invariant under local invertible frame changes. Thus no mere local frame change of the whole retained interface identifies its dynamics with the old coarse cells. The reduction keeps 16 pure channels per parent, not four. A further dynamical port compression must be justified on a specified spectral core. This does not refute a compressed, dressed low-energy transfer.
+The Feshbach--Schur method (e.g. Dusson, Sigal and Stamm, \emph{The Feshbach--Schur map and perturbation theory}, arXiv:2105.02058) organizes the spectral reduction. Next derive a four-port collective core or prove an obstruction, bound the projected normalized generator defect, then address the original electronic and gauge-field physical-state lift. Neither the original FM.18 interacting model, physical clock, relativistic principal symbol, nor mass gap has been closed.
+\end{document}

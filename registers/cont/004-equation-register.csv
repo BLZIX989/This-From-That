@@ -1,0 +1,22 @@
+identifier,formula,dependencies,hypotheses,evidence
+CONT.004.01,"P,Q each 16 cells per parent; 256m^3 each",CONT.003.02; CONT.003.05,exact affine template,scoped analytic or exact replay
+CONT.004.02,"mixed graph four triangles, four singletons and eight matching edges",CONT.004.01,exact face enumeration,scoped analytic or exact replay
+CONT.004.03,C is eight three-edge stars; ||C||=sqrt(3),CONT.004.02,unitary star blocks; analytic,scoped analytic or exact replay
+CONT.004.04,T^6=-I; ||T+T*||<=sqrt(3),MID.001B.04; MID.001B.06,cyclic triangle shift; analytic,scoped analytic or exact replay
+CONT.004.05,||Q||<=1+sqrt(3)<11/4,CONT.004.02; CONT.004.04,all dyadic meshes; analytic,scoped analytic or exact replay
+CONT.004.06,R(z)=(zI-Q)^(-1); 0<=R; ||R||<=2,CONT.004.05,z>=13/4; analytic,scoped analytic or exact replay
+CONT.004.07,liminf beta>=34421/10000>13/4,MID-001E; CONT.004.06,standard reference; inherited eventual edge,scoped analytic or exact replay
+CONT.004.08,"W(z)x=(x,R(z)Cx); S(z)=zI-P-C*RC",CONT.004.06,definition,scoped analytic or exact replay
+CONT.004.09,"(zI-B)W(z)x=(S(z)x,0)",CONT.004.08,Schur kernel equivalence; analytic,scoped analytic or exact replay
+CONT.004.10,n_-(zI-B)=n_-(S(z)),CONT.004.06; CONT.004.09,invertible triangular congruence; analytic,scoped analytic or exact replay
+CONT.004.11,z=beta-E/A; physical Schur=A S(z),CONT.004.09,positive reference clock A,scoped analytic or exact replay
+CONT.004.12,G=W*W=I+C*R^2 C=S’(z); I<=G<=13I,CONT.004.03; CONT.004.06,analytic,scoped analytic or exact replay
+CONT.004.13,L=W G^(-1/2); L*L=I,CONT.004.12,covariant graph isometry,scoped analytic or exact replay
+CONT.004.14,0<=Sigma=C*RC<=6I,CONT.004.03; CONT.004.06,analytic,scoped analytic or exact replay
+CONT.004.15,||Sigma(z)-Sigma(z’)||<=12|z-z’|,CONT.004.14,"z,z’>=13/4; resolvent identity",scoped analytic or exact replay
+CONT.004.16,||Sigma−sum_(k=0)^N z^(-k-1)C*Q^k C||<=6(11/13)^(N+1),CONT.004.05; CONT.004.14,Neumann remainder; analytic,scoped analytic or exact replay
+CONT.004.17,Y-R(z0)CX=R(z0)Y(z0I-B_E),CONT.004.08,spectral band projector; analytic,scoped analytic or exact replay
+CONT.004.18,||Y-R(z0)CX||<=2eps; ||Xv||>=(1−2eps)||v||/sqrt(13),CONT.004.12; CONT.004.17,whole band; eps<1/2 for lower bound,scoped analytic or exact replay
+CONT.004.19,||R−R0||<=2(||I−M0 R0||+e||R0||),CONT.004.06,actual rounded reference; checked residual,scoped analytic or exact replay
+CONT.004.20,||Sigma−C0*R0 C0||<=8e+4||R−R0||,CONT.004.19,eight actual standard-sector blocks; exact interval residual,scoped analytic or exact replay
+CONT.004.21,rank exterior fine block=4d; rank coarse= d,CONT.003.05; CONT.004.01,matching of four unitary fine ports; analytic obstruction to frame equality,scoped analytic or exact replay

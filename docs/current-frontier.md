@@ -1,5 +1,7 @@
 # Current research frontier
 
+**2 January 2027 — [CONT–004](../research/CONT/004/README.md):** uniform complementary resolvent, exact Schur spectral reconstruction, frozen-band dressing, and four-channel port rank mismatch. Next collective interface compression and physical core transfer.
+
 **2 January 2027 — [CONT–003](../research/CONT/003/README.md):** exact mixed-interface holonomy obstruction, covariant isometric lift, and mesh-independent full-space generator defect lower bound for parent-local transfer. Next: collective/inter-parent dressing and low-energy core transfer preserving the original physical constraint; MID–001K soft sector retained.
 
 **2 January 2027 — [CONT–002](../research/CONT/002/README.md):** conforming count-changing spacetime slab construction and scalar transfer across nonnested decorations; next construct gauge-compatible CAL.524 temporal transport and physical-state lift, while retaining MID–001K soft-cluster obligations.

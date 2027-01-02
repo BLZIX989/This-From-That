@@ -1,0 +1,22 @@
+result,depends_on,scope
+CONT.004.01,CONT.003.02; CONT.003.05,exact affine template
+CONT.004.02,CONT.004.01,exact face enumeration
+CONT.004.03,CONT.004.02,unitary star blocks; analytic
+CONT.004.04,MID.001B.04; MID.001B.06,cyclic triangle shift; analytic
+CONT.004.05,CONT.004.02; CONT.004.04,all dyadic meshes; analytic
+CONT.004.06,CONT.004.05,z>=13/4; analytic
+CONT.004.07,MID-001E; CONT.004.06,standard reference; inherited eventual edge
+CONT.004.08,CONT.004.06,definition
+CONT.004.09,CONT.004.08,Schur kernel equivalence; analytic
+CONT.004.10,CONT.004.06; CONT.004.09,invertible triangular congruence; analytic
+CONT.004.11,CONT.004.09,positive reference clock A
+CONT.004.12,CONT.004.03; CONT.004.06,analytic
+CONT.004.13,CONT.004.12,covariant graph isometry
+CONT.004.14,CONT.004.03; CONT.004.06,analytic
+CONT.004.15,CONT.004.14,"z,z’>=13/4; resolvent identity"
+CONT.004.16,CONT.004.05; CONT.004.14,Neumann remainder; analytic
+CONT.004.17,CONT.004.08,spectral band projector; analytic
+CONT.004.18,CONT.004.12; CONT.004.17,whole band; eps<1/2 for lower bound
+CONT.004.19,CONT.004.06,actual rounded reference; checked residual
+CONT.004.20,CONT.004.19,eight actual standard-sector blocks; exact interval residual
+CONT.004.21,CONT.003.05; CONT.004.01,matching of four unitary fine ports; analytic obstruction to frame equality

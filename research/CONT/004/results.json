@@ -1,0 +1,81 @@
+{
+  "certificates": [
+    {
+      "cross_face_entry_lower": "263/1000",
+      "inverse_error_upper": "1/10000",
+      "mesh": 1,
+      "parent": 0,
+      "q_real_dimension": 128,
+      "self_energy_error_upper": "1/1000"
+    },
+    {
+      "cross_face_entry_lower": "263/1000",
+      "inverse_error_upper": "1/10000",
+      "mesh": 1,
+      "parent": 5,
+      "q_real_dimension": 128,
+      "self_energy_error_upper": "1/1000"
+    },
+    {
+      "cross_face_entry_lower": "263/1000",
+      "inverse_error_upper": "1/10000",
+      "mesh": 1,
+      "parent": 8,
+      "q_real_dimension": 128,
+      "self_energy_error_upper": "1/1000"
+    },
+    {
+      "cross_face_entry_lower": "263/1000",
+      "inverse_error_upper": "1/10000",
+      "mesh": 1,
+      "parent": 15,
+      "q_real_dimension": 128,
+      "self_energy_error_upper": "1/1000"
+    },
+    {
+      "cross_face_entry_lower": "37/125",
+      "inverse_error_upper": "1/10000",
+      "mesh": 2,
+      "parent": 0,
+      "q_real_dimension": 128,
+      "self_energy_error_upper": "1/1000"
+    },
+    {
+      "cross_face_entry_lower": "251/1000",
+      "inverse_error_upper": "1/10000",
+      "mesh": 2,
+      "parent": 42,
+      "q_real_dimension": 128,
+      "self_energy_error_upper": "1/1000"
+    },
+    {
+      "cross_face_entry_lower": "37/125",
+      "inverse_error_upper": "1/10000",
+      "mesh": 2,
+      "parent": 64,
+      "q_real_dimension": 128,
+      "self_energy_error_upper": "1/1000"
+    },
+    {
+      "cross_face_entry_lower": "37/125",
+      "inverse_error_upper": "1/10000",
+      "mesh": 2,
+      "parent": 127,
+      "q_real_dimension": 128,
+      "self_energy_error_upper": "1/1000"
+    }
+  ],
+  "scope": "unchanged CAL standard flag-spin reference; actual local blocks; no physical coarse matching",
+  "template": {
+    "cross_coupling_norm_squared": "3",
+    "mixed": 16,
+    "mixed_matching_edges": 8,
+    "mixed_singletons": 4,
+    "mixed_spectrum_norm_upper": "11/4",
+    "mixed_triangles": 4,
+    "per_parent_exterior_ports": 16,
+    "pure": 16,
+    "pure_mixed_star_edges": 24,
+    "resolvent_bound_at_13/4": "2"
+  }
+}
