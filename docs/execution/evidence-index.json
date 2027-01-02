@@ -468,6 +468,81 @@
         "research/MID/001K/lean-axioms.log": "c4a645a503b1b983f65a6d4fcd1b8963e67a17a7045a6172aceddea88ce8dffd",
         "research/MID/001K/verification-result.json": "1c505042dcb7a2b93723f91907f25f77457c39c25f18f1d8a94b496088ca4a58"
       }
+    },
+    {
+      "id": "EXEC.E022",
+      "packages": [
+        "MAP.04",
+        "MAP.05"
+      ],
+      "scope": "finite-exact",
+      "statement": "Exact affine fixed and dyadic slab gluing; nonzero integer determinants, orientation, face counts, chain boundary and volume checks",
+      "quantified_domain": "Fixed m=1–4; transition m=1–3; glued m=1–2",
+      "artifacts": [
+        "research/CONT/002/mesh-results.json",
+        "reproducibility/cont-002/replay.py"
+      ],
+      "limit": "Geometric existence; does not construct original count-changing dynamics.",
+      "sha256": {
+        "research/CONT/002/mesh-results.json": "38e57e84921c6efa1b8015b51b8e58bb315cbbeee5158d9ed2a4d99fac1ffbed",
+        "reproducibility/cont-002/replay.py": "b021a8120721256432c92f5d38f5ec7630d73cb15a92f69535e63b42f5f58702"
+      }
+    },
+    {
+      "id": "EXEC.E023",
+      "packages": [
+        "MAP.04",
+        "MAP.05"
+      ],
+      "scope": "analytical",
+      "statement": "Conforming all-mesh affine fixed and dyadic spacetime slab construction with oriented boundary cancellation",
+      "quantified_domain": "Ordered REC-E regular 16-cell dyadic spatial meshes, positive finite time intervals",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_002_Spacetime_Slabs.tex",
+        "registers/cont/002-equation-register.csv"
+      ],
+      "limit": "No Lorentzian metric or physical clock derived.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_002_Spacetime_Slabs.tex": "c12b0573955f09da2ceb09d43c98e3215e927a74f34ce80ae43ec2f74d1a5f81",
+        "registers/cont/002-equation-register.csv": "350cd082c177c0b267f9b7d0690d6c5f56942dd3e19eafd3ca9dde3326f15d10"
+      }
+    },
+    {
+      "id": "EXEC.E024",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "finite-exact",
+      "statement": "Exact local affine scalar overlap Gram spectrum and stable polar-corrected transfer",
+      "quantified_domain": "Decorated intermediate parent tetrahedron, 32 by 4 overlap matrix",
+      "artifacts": [
+        "research/CONT/002/overlap-results.json",
+        "reproducibility/cont-002/overlap.py"
+      ],
+      "limit": "Scalar affine measure; not gauge or physical electronic lift.",
+      "sha256": {
+        "research/CONT/002/overlap-results.json": "9560c1d843be191a5a011e8a804ef54793c8a8ec817c4c797743a5206ef9bd69",
+        "reproducibility/cont-002/overlap.py": "ec9746167a0086a30fbb102d88e7cfec200b6620b2ee64294cd5806107d946c4"
+      }
+    },
+    {
+      "id": "EXEC.E025",
+      "packages": [
+        "MAP.02",
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Duhamel interresolution transfer and accumulated slab-chain error bound",
+      "quantified_domain": "Given isometric physical transfers and bounded generator defects; self-adjoint finite generators",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_002_Spacetime_Slabs.tex"
+      ],
+      "limit": "Physical isometry, normalized generators and summability remain to be established.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_002_Spacetime_Slabs.tex": "c12b0573955f09da2ceb09d43c98e3215e927a74f34ce80ae43ec2f74d1a5f81"
+      }
     }
   ]
 }

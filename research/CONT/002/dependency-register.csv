@@ -1,0 +1,23 @@
+result,depends_on,scope
+CONT.002.01,REC-002E,16-cell ordered intermediate and centroid decoration; analytic
+CONT.002.02,CONT.002.01,integer barycentric support count; analytic
+CONT.002.03,CONT.002.01–02,closed affine 3-complex; analytic; exact replay
+CONT.002.04,CONT.002.03,global vertex order; positive time duration; constructive
+CONT.002.05,CONT.002.04,L fixed slabs; f_-1=f_4=0; analytic; exact replay
+CONT.002.06,CONT.002.04–05,fixed resolution; analytic; scalar Lean pending
+CONT.002.07,REC-002E; CONT.002.01,dyadic chamber arrangement; constructive
+CONT.002.08,CONT.002.07,compatible centroid cones; constructive; exact replay
+CONT.002.09,CONT.002.08,dyadic affine transition; analytic; scalar Lean pending
+CONT.002.10,CONT.002.03; CONT.002.08,prism interior face count table; analytic; exact replay
+CONT.002.11,CONT.002.04; CONT.002.08,time-first orientation; closed space; analytic; exact replay
+CONT.002.12,CONT.002.06; CONT.002.09; CONT.002.11,"one coarse fixed, one transition, one fine fixed; analytic; exact replay"
+CONT.002.13,CONT.002.11,integer chart coordinates; D=24m; analytic; exact replay
+CONT.002.14,CONT.002.07,affine cell-average transfer; no gauge; exact rational
+CONT.002.15,CONT.002.14,32 by 4 rational overlaps per parent; exact rational
+CONT.002.16,CONT.002.14–15,orthonormal scalar cell indicators; exact rational
+CONT.002.17,CONT.002.16,cycle symmetry; positive Gram; analytic; scalar Lean pending
+CONT.002.18,CONT.002.16–17,scalar only; constant and integral preserved; analytic
+CONT.002.19,REC-002E; DYN-002; CONT.002.18,physical isometry remains to construct; open criterion
+CONT.002.20,CONT.002.19,conditional finite self-adjoint generators; Euclidean nonnegative; analytic conditional
+CONT.002.21,CONT.002.20,contractions/isometries; compatible chain; additional approximation error separate; analytic conditional
+CONT.002.22,CONT.002.11; CONT.002.19,derivative-compatible transport; temporal holonomies open; open criterion

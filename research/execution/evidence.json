@@ -362,5 +362,65 @@
       "research/MID/001K/verification-result.json"
     ],
     "limit": "Does not formalize the full geometric template and operator min\u2013max theorem or exact integer matrix computation."
+  },
+  {
+    "id": "EXEC.E022",
+    "packages": [
+      "MAP.04",
+      "MAP.05"
+    ],
+    "scope": "finite-exact",
+    "statement": "Exact affine fixed and dyadic slab gluing; nonzero integer determinants, orientation, face counts, chain boundary and volume checks",
+    "quantified_domain": "Fixed m=1\u20134; transition m=1\u20133; glued m=1\u20132",
+    "artifacts": [
+      "research/CONT/002/mesh-results.json",
+      "reproducibility/cont-002/replay.py"
+    ],
+    "limit": "Geometric existence; does not construct original count-changing dynamics."
+  },
+  {
+    "id": "EXEC.E023",
+    "packages": [
+      "MAP.04",
+      "MAP.05"
+    ],
+    "scope": "analytical",
+    "statement": "Conforming all-mesh affine fixed and dyadic spacetime slab construction with oriented boundary cancellation",
+    "quantified_domain": "Ordered REC-E regular 16-cell dyadic spatial meshes, positive finite time intervals",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_002_Spacetime_Slabs.tex",
+      "registers/cont/002-equation-register.csv"
+    ],
+    "limit": "No Lorentzian metric or physical clock derived."
+  },
+  {
+    "id": "EXEC.E024",
+    "packages": [
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "finite-exact",
+    "statement": "Exact local affine scalar overlap Gram spectrum and stable polar-corrected transfer",
+    "quantified_domain": "Decorated intermediate parent tetrahedron, 32 by 4 overlap matrix",
+    "artifacts": [
+      "research/CONT/002/overlap-results.json",
+      "reproducibility/cont-002/overlap.py"
+    ],
+    "limit": "Scalar affine measure; not gauge or physical electronic lift."
+  },
+  {
+    "id": "EXEC.E025",
+    "packages": [
+      "MAP.02",
+      "MAP.05",
+      "MAP.06"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Duhamel interresolution transfer and accumulated slab-chain error bound",
+    "quantified_domain": "Given isometric physical transfers and bounded generator defects; self-adjoint finite generators",
+    "artifacts": [
+      "manuscripts/refinement/TFT_CONT_002_Spacetime_Slabs.tex"
+    ],
+    "limit": "Physical isometry, normalized generators and summability remain to be established."
   }
 ]

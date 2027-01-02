@@ -1,0 +1,23 @@
+identifier,formula,dependencies,hypotheses,evidence
+CONT.002.01,N_m=64m^3; p_m=16m^3,REC-002E,16-cell ordered intermediate and centroid decoration,analytic
+CONT.002.02,"v_m=sum_(d=0)^3 f_d binom(m-1,d); f=(8,24,32,16)",CONT.002.01,integer barycentric support count,analytic
+CONT.002.03,"f(P_m)=(v,v+p,2p,p); f(T_m)=(v+p,v+5p,8p,4p)",CONT.002.01–02,closed affine 3-complex,analytic; exact replay
+CONT.002.04,"W_m=[v_0^-,...,v_j^-,v_j^+,...,v_3^+], j=0,...,3",CONT.002.03,global vertex order; positive time duration,constructive
+CONT.002.05,F_k=(1+L(k+1)) f_k+Lk f_(k-1),CONT.002.04,L fixed slabs; f_-1=f_4=0,analytic; exact replay
+CONT.002.06,N_4^fixed=256 L m^3,CONT.002.04–05,fixed resolution,analytic; scalar Lean pending
+CONT.002.07,P_(2m) refines P_m by eight tetrahedra per parent,REC-002E; CONT.002.01,dyadic chamber arrangement,constructive
+CONT.002.08,N_2^edge prism=5; N_3^triangle prism=20; N_4^tet prism=116,CONT.002.07,compatible centroid cones,constructive; exact replay
+CONT.002.09,N_4^dyadic=1856m^3,CONT.002.08,dyadic affine transition,analytic; scalar Lean pending
+CONT.002.10,F_j=f_j(T_m)+f_j(T_2m)+sum_d f_d(P_m)b_dj,CONT.002.03; CONT.002.08,prism interior face count table,analytic; exact replay
+CONT.002.11,boundary[W]=[T_top]-[T_bottom]; boundary^2[W]=0,CONT.002.04; CONT.002.08,time-first orientation; closed space,analytic; exact replay
+CONT.002.12,N_4^glued=4160m^3,CONT.002.06; CONT.002.09; CONT.002.11,"one coarse fixed, one transition, one fine fixed",analytic; exact replay
+CONT.002.13,sum_s |det_s|=64D^3(b-a),CONT.002.11,integer chart coordinates; D=24m,analytic; exact replay
+CONT.002.14,P_ai=vol(D_a intersect C_i)/vol(D_a); J=P/sqrt(8),CONT.002.07,affine cell-average transfer; no gauge,exact rational
+CONT.002.15,sum_i P_ai=1; sum_a P_ai=8; mixed rows=16,CONT.002.14,32 by 4 rational overlaps per parent,exact rational
+CONT.002.16,"G=J^*J=circulant(645,107,41,107)/900",CONT.002.14–15,orthonormal scalar cell indicators,exact rational
+CONT.002.17,"spec(G)={1,151/225,151/225,118/225}",CONT.002.16,cycle symmetry; positive Gram,analytic; scalar Lean pending
+CONT.002.18,J_iso=JG^(-1/2); J_iso^*J_iso=I,CONT.002.16–17,scalar only; constant and integral preserved,analytic
+CONT.002.19,P_f L=L P_c; D=K_f L-L K_c,REC-002E; DYN-002; CONT.002.18,physical isometry remains to construct,open criterion
+CONT.002.20,||U_f(t)L-LU_c(t)||<=|t| ||D||/hbar,CONT.002.19,conditional finite self-adjoint generators; Euclidean nonnegative,analytic conditional
+CONT.002.21,chain error <= sum_j |t_j| ||D_j||/hbar,CONT.002.20,contractions/isometries; compatible chain; additional approximation error separate,analytic conditional
+CONT.002.22,d_f^k L^k=L^(k+1)d_c^k,CONT.002.11; CONT.002.19,derivative-compatible transport; temporal holonomies open,open criterion

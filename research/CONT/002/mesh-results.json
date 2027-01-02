@@ -1,0 +1,184 @@
+{
+  "dyadic": {
+    "1": {
+      "boundary_squared_zero": true,
+      "exterior_tets": 576,
+      "f_vector": [
+        256,
+        1800,
+        4616,
+        4928,
+        1856
+      ],
+      "integer_determinant_histogram": {
+        "432": 512,
+        "576": 384,
+        "864": 256,
+        "1152": 576,
+        "3456": 128
+      },
+      "interior_tets": 4352,
+      "oriented_interface": true,
+      "total_absolute_determinant": 1769472
+    },
+    "2": {
+      "boundary_squared_zero": true,
+      "exterior_tets": 4608,
+      "f_vector": [
+        1920,
+        14112,
+        36768,
+        39424,
+        14848
+      ],
+      "integer_determinant_histogram": {
+        "432": 4096,
+        "576": 3072,
+        "864": 2048,
+        "1152": 4608,
+        "3456": 1024
+      },
+      "interior_tets": 34816,
+      "oriented_interface": true,
+      "total_absolute_determinant": 14155776
+    },
+    "3": {
+      "boundary_squared_zero": true,
+      "exterior_tets": 15552,
+      "f_vector": [
+        6400,
+        47448,
+        123992,
+        133056,
+        50112
+      ],
+      "integer_determinant_histogram": {
+        "432": 13824,
+        "576": 10368,
+        "864": 6912,
+        "1152": 15552,
+        "3456": 3456
+      },
+      "interior_tets": 117504,
+      "oriented_interface": true,
+      "total_absolute_determinant": 47775744
+    }
+  },
+  "fixed": {
+    "1": {
+      "boundary_squared_zero": true,
+      "exterior_tets": 128,
+      "f_vector": [
+        48,
+        288,
+        688,
+        704,
+        256
+      ],
+      "integer_determinant_histogram": {
+        "6912": 256
+      },
+      "interior_tets": 576,
+      "oriented_interface": true,
+      "total_absolute_determinant": 1769472
+    },
+    "2": {
+      "boundary_squared_zero": true,
+      "exterior_tets": 1024,
+      "f_vector": [
+        320,
+        2176,
+        5440,
+        5632,
+        2048
+      ],
+      "integer_determinant_histogram": {
+        "6912": 2048
+      },
+      "interior_tets": 4608,
+      "oriented_interface": true,
+      "total_absolute_determinant": 14155776
+    },
+    "3": {
+      "boundary_squared_zero": true,
+      "exterior_tets": 3456,
+      "f_vector": [
+        1040,
+        7264,
+        18320,
+        19008,
+        6912
+      ],
+      "integer_determinant_histogram": {
+        "6912": 6912
+      },
+      "interior_tets": 15552,
+      "oriented_interface": true,
+      "total_absolute_determinant": 47775744
+    },
+    "4": {
+      "boundary_squared_zero": true,
+      "exterior_tets": 8192,
+      "f_vector": [
+        2432,
+        17152,
+        43392,
+        45056,
+        16384
+      ],
+      "integer_determinant_histogram": {
+        "6912": 16384
+      },
+      "interior_tets": 36864,
+      "oriented_interface": true,
+      "total_absolute_determinant": 113246208
+    }
+  },
+  "glued": {
+    "1": {
+      "boundary_squared_zero": true,
+      "exterior_tets": 576,
+      "f_vector": [
+        440,
+        3504,
+        9592,
+        10688,
+        4160
+      ],
+      "integer_determinant_histogram": {
+        "432": 512,
+        "576": 384,
+        "864": 2304,
+        "1152": 576,
+        "3456": 128,
+        "6912": 256
+      },
+      "interior_tets": 10112,
+      "oriented_interface": true,
+      "total_absolute_determinant": 5308416
+    },
+    "2": {
+      "boundary_squared_zero": true,
+      "exterior_tets": 4608,
+      "f_vector": [
+        3296,
+        27456,
+        76384,
+        85504,
+        33280
+      ],
+      "integer_determinant_histogram": {
+        "432": 4096,
+        "576": 3072,
+        "864": 18432,
+        "1152": 4608,
+        "3456": 1024,
+        "6912": 2048
+      },
+      "interior_tets": 80896,
+      "oriented_interface": true,
+      "total_absolute_determinant": 42467328
+    }
+  },
+  "scope": "REC-E 16-cell spatial slices; exact oriented affine product and dyadic transition slabs; radial chart maps; no physical dynamics assumed"
+}

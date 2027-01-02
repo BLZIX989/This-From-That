@@ -1,0 +1,89 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\title{TFT--CONT--002: Conforming Spacetime Slabs and Dyadic Gluing}
+\author{This From That --- Research Program}
+\date{2 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+The unchanged REC--002E radial-affine 16-cell spatial complex admits a conforming four-dimensional simplicial slab at fixed resolution and a dyadic count-changing slab. We construct both, prove oriented gluing and count all top cells. Exact integer replay checks nondegeneracy, incidence, exterior orientation and chart volume. Exact rational scalar overlaps across the decorated mesh show that the naive transfer is not an isometry, but has a uniformly invertible Gram matrix. Physical gauge-compatible evolution, Lorentzian selection and the interacting continuum remain separate obligations.
+\end{abstract}
+\section{Spatial geometry and nested intermediate complex}
+Write the affine boundary of the regular 16-cell as $\sum_i |x_i|=1$ in $\mathbb R^4$. Its 16 facets are tetrahedra. In each facet use the ordered chamber $0\le x_1\le x_2\le x_3\le m$ and integer Freudenthal simplices; differences of successive chamber coordinates give barycentric coordinates divided by $m$. Restriction to a facet gives the ordered lower-dimensional construction, so shared faces conform. The arrangement $x_i=k$, $x_i-x_j=k$ at integer $k$ cuts this chamber into the unit staircase simplices. Halving its grid refines the arrangement. In the affine coordinates of each parent ordered simplex the local dyadic subdivision is the same monotone chamber construction (the chain increments permute the coordinates). Thus it has eight equal-volume tetrahedra, and the parent triangular faces have the four-triangle midpoint refinement.
+Let $P_m$ be this intermediate complex and $T_m$ its terminal subdivision by coning each tetrahedral boundary from its centroid. This is the original REC-E affine decoration. The radial projection $x\mapsto x/|x|$ is a homeomorphism to the round $S^3$, with uniformly bi-Lipschitz charts on the 16 compact facets. The triangulations refer to affine charts, not straight Euclidean chords between projected centers. With $p=16m^3$ and $v=\sum_{d=0}^3 f_d(\partial C_{16})\binom{m-1}{d}$, where $f=(8,24,32,16)$ and impossible binomials are zero,
+\[
+f(P_m)=(v,v+p,2p,p),\quad f(T_m)=(v+p,v+5p,8p,4p).
+\]
+The vertex formula counts the integer points in the relative interior of each original $d$-face. The remaining entries follow from closed 3-manifold face incidence and Euler characteristic zero; centroid insertion adds one vertex, four edges, six triangles and three net tetrahedra per parent.
+\section{Fixed spatial resolution: a staircase slab}
+Globally order the spatial vertices. An ordered tetrahedron $[v_0,v_1,v_2,v_3]$ times $[a,b]$ is partitioned into four pentachora
+\[
+[(v_0,a),\ldots,(v_j,a),(v_j,b),\ldots,(v_3,b)],\qquad j=0,1,2,3.
+\]
+In barycentric coordinates $\lambda$ the four regions are separated by the partial sums of $\lambda$ in the normalized time coordinate. These regions cover the prism with disjoint interiors; their common faces coincide, and restricting the order to any common face yields the same staircase. Each has one quarter the prism volume. There are $256m^3$ pentachora in each fixed slab. For $L$ equal-resolution slabs and spatial face counts $f_k$, set $f_{-1}=f_4=0$; then
+\[
+F_k=(1+L(k+1))f_k+Lk f_{k-1}.
+\]
+Indeed each spatial $k$-simplex contributes a copy at each of $L+1$ times and $k$ cross-time $k$-simplices per slab supported on that simplex. A spatial $(k-1)$-simplex contributes $k$ cross-time $k$-simplices per slab.
+\section{Dyadic transition}
+The terminal decorated meshes themselves are not assumed nested. Use the parent intermediate $P_m$ as the common prism decomposition. The bottom of an edge prism is one edge, the top two edges; its two vertical sides give a pentagonal boundary. Cone from the rectangle center to obtain five triangles. The boundary of a triangle prism has one bottom triangle, four top triangles and three five-triangle side rectangles. Cone from its interior center to obtain twenty tetrahedra. The boundary of a tetrahedron prism has four bottom decorated tetrahedra, 32 top decorated tetrahedra and four twenty-tetrahedron side prisms. Cone from its interior center, yielding
+\[
+4+32+4(1+4+3\cdot5)=116
+\]
+pentachora. For every convex prism, the rays from the interior center meet its boundary exactly once; the cones therefore cover it with disjoint interiors and are nondegenerate. All side constructions depend only on their shared face and time interval, not the adjacent parent, so they agree exactly. This gives $1856m^3$ pentachora and a geometric triangulation of $S^3\times[a,b]$ with boundary meshes $T_m,T_{2m}$.
+The contributions to internal simplices of dimensions 0 through 4 from one spatial parent face of dimension $d$ are:
+\[
+\begin{array}{c|rrrrr}
+d&0&1&2&3&4\\\hline
+0&0&1&0&0&0\\
+1&1&5&5&0&0\\
+2&1&12&30&20&0\\
+3&1&33&149&232&116
+\end{array}
+\]
+For each cone the interior faces correspond to the apex joined to each boundary face, including the empty face. (For a vertex prism there is only the vertical edge.) For the tetrahedron prism, the boundary has 33 vertices: five bottom, 10 refined top grid vertices plus 8 top centroids, and 6 edge-side and 4 triangle-side centers. Its 116 tetrahedra imply 232 triangles and 149 edges by Euler zero. The triangle-prism boundary has 12 vertices, 20 triangles and 30 edges. The edge prism has five vertices and edges. Summing this table over the intermediate face vector and adding both horizontal face vectors yields the entire transition face vector.
+\section{Oriented gluing and validation}
+Orient spacetime time-first, and spatial facets outward. The boundary chain of a finite slab $W$ is
+\[
+\partial[W]=[T_{\rm top}]-[T_{\rm bottom}],\qquad \partial^2[W]=0 .
+\]
+Every internal tetrahedron is shared by two pentachora with opposite induced orientation. On gluing identical interface triangulations the interface chains cancel. A coarse fixed slab followed by the transition and a fine fixed slab has $256m^3+1856m^3+256(2m)^3=4160m^3$ pentachora.
+The replay uses integer coordinates with common denominator $D=24m$ and time levels separated by two units. Each simplex is tested by its nonzero determinant in the original facet chart (first three spatial coordinates and time). The total absolute determinant is $64D^3(b-a)$: each original facet projects to a tetrahedron of volume $D^3/6$ and the four-dimensional determinant is 24 times coordinate volume. This is chart volume, not measured spherical or Lorentzian volume. Euler characteristic zero and complete boundary incidence are also checked.
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+$m$&fixed&dyadic&three slabs\\\midrule
+1&256&1856&4160\\
+2&2048&14848&33280\\
+3&6912&50112&--\\
+4&16384&--&--\\\bottomrule
+\end{tabular}
+\end{center}
+With slab duration comparable to spatial mesh scale in the product chart, the fixed finite shape families and dyadic affine templates give uniform shape regularity. This is a geometric choice of meshing units, not a derived physical clock.
+\section{Exact scalar transfer across nonnested decoration}
+For a parent tetrahedron, its four coarse decorated cells are $C_i=\{\lambda_i\le\lambda_j\ \forall j\}$. Let $D_\alpha$ be the 32 fine decorated cells. All volumes are affine chart volumes; the fine cells have one eighth the volume of each coarse cell. Define
+\[
+P_{\alpha i}=|D_\alpha\cap C_i|/|D_\alpha|,\qquad J=P/\sqrt8.
+\]
+This is orthogonal cell-average projection in orthonormal indicator coordinates, hence a contraction. Rows of $P$ sum to one; columns sum to eight by partition of the parent. For each intersection the replay enumerates vertices by intersecting triples of rational bounding planes in local fine barycentric coordinates, rejects infeasible intersections, constructs each planar convex face, and sums the determinants of the tetrahedra from the vertex centroid to its boundary triangles. This gives its exact volume fraction.
+Sixteen of 32 rows have multiple positive entries. In the local ordered corner indexing the exact Gram matrix is circulant:
+\[
+G=J^*J=\frac1{900}
+\begin{pmatrix}645&107&41&107\\107&645&107&41\\41&107&645&107\\107&41&107&645\end{pmatrix}.
+\]
+The constant vector, alternating vector and two orthogonal cycle modes give eigenvalues
+\[1,\quad 118/225,\quad 151/225,\quad 151/225.\]
+Thus $118I/225\preceq G\preceq I$, while $G\ne I$. The naive cell averaging is not an isometry. Its polar correction
+\[
+J_{\rm iso}=JG^{-1/2},\quad J_{\rm iso}^*J_{\rm iso}=I
+\]
+is an isometric embedding of the affine scalar cell space, preserving the normalized constant because $G\mathbf1=\mathbf1$ and $J\mathbf1=\mathbf1/\sqrt8$. It preserves total scalar integral by its adjoint and constant preservation. Applying the same block per parent gives a mesh-independent bound. It is not an original electronic, gauge or transporter lift.
+\section{Physical transfer gates}
+Let $P_c,P_f$ be physical-state projections at the two resolutions; a genuine isometric transfer $L$ must obey $P_fL=LP_c$. Define shifted, physically normalized self-adjoint generators $K_c,K_f$. If $D=K_fL-LK_c$, differentiating $U_f(t-s)LU_c(s)$ and integrating implies
+\[
+\|U_f(t)L-LU_c(t)\|\le |t|\|D\|/\hbar.
+\]
+For nonnegative $K$, the analogous Euclidean bound follows from contraction semigroups. Products of isometries and contractions have norm at most one, so a telescoping expansion controls the defect of a finite chain by the sum $\sum_j |t_j|\|D_j\|/\hbar$ (plus separate approximate evolution errors). A consistent physical refinement needs those accumulated errors controlled in the desired limit, not just single-edge compatibility.
+In a derivative-compatible discretization one additionally seeks cochain transfers $d_f^k L^k=L^{k+1}d_c^k$. This is the finite element exterior calculus principle of Arnold, Falk and Winther, \emph{Acta Numerica} 15 (2006), DOI 10.1017/S0962492906210018. For spacetime adaptive meshing see Erickson et al., \emph{Spacetime Meshing with Adaptive Refinement and Coarsening}, SoCG 2004. The present constructions have not established compatible CAL.524 temporal holonomies or microscopic gauge cochains. The fixed reference soft-cluster obstruction of MID--001J/K is unaffected. No causal cone, physical dynamics of count change, SM/GR reconstruction, or interacting continuum mass gap is proved.
+\end{document}
