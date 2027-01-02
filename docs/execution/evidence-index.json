@@ -643,6 +643,82 @@
         "manuscripts/refinement/TFT_CONT_003_Covariant_Gluing.tex": "5bd325e4a062f0bf6a8e43a03abe269a4fd8874bb68ff43d9a08b9bad74f74e6",
         "registers/cont/003-equation-register.csv": "652f2442388483730ae39ed654131dc391716ec59f5b96c42a215d1db1f60441"
       }
+    },
+    {
+      "id": "EXEC.E031",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "12 CONT-003 declarations independently kernel-verified",
+      "quantified_domain": "Push workflow 53336349954",
+      "artifacts": [
+        "formal/lean-4.19/cont-003/CovariantGluing.lean",
+        "research/CONT/003/lean-axioms.log"
+      ],
+      "limit": "Scoped algebra, not full operator formalization.",
+      "sha256": {
+        "formal/lean-4.19/cont-003/CovariantGluing.lean": "6f3d0e998800bf49d0ab6e84ce15264300f24e9f67a0ae7e98565d9a3837fe4e",
+        "research/CONT/003/lean-axioms.log": "9b9e418ecd3bff681cb505156f0b3b33956609b37c0ae3c8108f49f2b6e6d2ac"
+      }
+    },
+    {
+      "id": "EXEC.E032",
+      "packages": [
+        "MAP.05",
+        "MAP.06",
+        "MAP.11"
+      ],
+      "scope": "analytical",
+      "statement": "Uniform pure/mixed complementary norm and Schur bounds, exact spectral graph and whole-band frozen dressing",
+      "quantified_domain": "All dyadic reference meshes; adjacency z>=13/4 or frozen z0>=13/4; spin-flag holonomy",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_004_Interface_Reduction.tex",
+        "registers/cont/004-equation-register.csv"
+      ],
+      "limit": "Within fine mesh, not coarse-generator equivalence or interacting physical lift.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_004_Interface_Reduction.tex": "feca3cc41c6bee8da13211e00e8086f75fe95733e6f15fc61bb539807f13d87f",
+        "registers/cont/004-equation-register.csv": "ddc4f0c185d39da638814076aab92d8f6a8a5c7b946a232dff7016329a948b3c"
+      }
+    },
+    {
+      "id": "EXEC.E033",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "finite-exact",
+      "statement": "Eight actual standard-sector radial CAL parent block inverse and self-energy residual certificates",
+      "quantified_domain": "m=1,2 four deterministic parents each; 128 realified complement; z=13/4",
+      "artifacts": [
+        "research/CONT/004/results.json",
+        "reproducibility/cont-004/replay.py"
+      ],
+      "limit": "Basis-dependent cross-face witness; not physical coupling.",
+      "sha256": {
+        "research/CONT/004/results.json": "627752742f4bec756448459ad880af4ab6444504fe2430407b47dd09b59e8baa",
+        "reproducibility/cont-004/replay.py": "d5539a57c83184a41bab0af224289ac1153a4b1ab6622061f5cbeae4784c89e9"
+      }
+    },
+    {
+      "id": "EXEC.E034",
+      "packages": [
+        "MAP.02",
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "counterexample",
+      "statement": "Four fine unitary ports per coarse face versus one coarse port: rank 4d versus d",
+      "quantified_domain": "All dyadic parents; full retained interface",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_004_Interface_Reduction.tex"
+      ],
+      "limit": "Only direct local frame identification obstructed; compressed collective transfer open.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_004_Interface_Reduction.tex": "feca3cc41c6bee8da13211e00e8086f75fe95733e6f15fc61bb539807f13d87f"
+      }
     }
   ]
 }

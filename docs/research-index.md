@@ -1,5 +1,7 @@
 # Research and reproducibility index
 
+- [CONT–004: Uniform interior elimination and dressed interface dynamics](../research/CONT/004/README.md) — exact template, rational inverse certificates, analytical Schur and band estimates.
+
 - [CONT–003: Covariant spacetime gluing and local transfer obstruction](../research/CONT/003/README.md) — analytical fan curvature, covariant polar isometry, reference generator counterexample, exact topology and interval spin replay.
 
 - [CONT–002: Conforming spacetime slabs and dyadic gluing](../research/CONT/002/README.md) — geometric construction, exact mesh/overlap replay, conditional physical transfer.
