@@ -1,0 +1,33 @@
+{
+  "checkpoint": "TFT-EXEC-001 / EXEC-001A",
+  "verified_commit": "6d81c21d700b4b2de5aa656dec5cc0fad51f4386",
+  "workflow": "https://github.com/BLZIX989/This-From-That/actions/runs/53233867700",
+  "exact_job": {
+    "id": 164853080889,
+    "status": "success",
+    "tests": 14,
+    "exhaustive_matrix_cases": 343,
+    "positive_semidefinite": 44,
+    "negative_witnesses": 299
+  },
+  "lean_job": {
+    "id": 164853081050,
+    "status": "success",
+    "toolchain": "Lean 4.19.0",
+    "scoped_declarations": 6,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "local_checks": [
+    "repository provenance",
+    "REC/MID navigation",
+    "source crosswalk",
+    "research dashboard",
+    "registry indexes",
+    "cumulative SHA256 ledger"
+  ],
+  "scope": "Finite rational verifier experiments and Lean scalar identities; no continuum, original Hamiltonian or mass-gap closure."
+}

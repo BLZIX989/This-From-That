@@ -257,7 +257,9 @@
       ],
       "depth": 1,
       "source_context_count": 53,
-      "evidence_ids": []
+      "evidence_ids": [
+        "EXEC.E006"
+      ]
     },
     {
       "id": "MAP.02",
@@ -1084,7 +1086,8 @@
       "depth": 4,
       "source_context_count": 73,
       "evidence_ids": [
-        "EXEC.E005"
+        "EXEC.E005",
+        "EXEC.E006"
       ]
     },
     {
@@ -1380,7 +1383,8 @@
         "EXEC.E001",
         "EXEC.E002",
         "EXEC.E003",
-        "EXEC.E005"
+        "EXEC.E005",
+        "EXEC.E006"
       ]
     },
     {
@@ -1715,7 +1719,8 @@
       "source_context_count": 55,
       "evidence_ids": [
         "EXEC.E004",
-        "EXEC.E005"
+        "EXEC.E005",
+        "EXEC.E006"
       ]
     },
     {
@@ -2471,6 +2476,29 @@
         "computational/exact-certificates/results.json": "51fc95e692de7a69362f8855ba566386926c1ec538df740e26aeac8caf4b2e55",
         "registers/execution/001a-equation-register.csv": "e09327f09fb7e5efaae824f85e01bfd5832bf77fcb8148f9ef4a71e03eafcfa2",
         "manuscripts/execution/TFT_EXEC_001A_Exact_Certificates.tex": "39eba5fa642aa73384a41a27056ffd0303f0f84eccacbb40fa87ff63d8f064f5"
+      }
+    },
+    {
+      "id": "EXEC.E006",
+      "packages": [
+        "MAP.01",
+        "MAP.06",
+        "MAP.12",
+        "MAP.26"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "Six EXEC-001A Lean 4.19 scalar identities compiled and audited in GitHub Actions",
+      "quantified_domain": "Real scalar Schur pivot identities, zero-pivot witness, bracket-doubling step; explicit hypotheses",
+      "artifacts": [
+        "formal/lean-4.19/execution-001a/ExactCertificate.lean",
+        "research/execution/lean-axioms.log",
+        "research/execution/verification-result.json"
+      ],
+      "limit": "Not a formalization of the full matrix induction, all-size operator convergence, or continuum mass gap.",
+      "sha256": {
+        "formal/lean-4.19/execution-001a/ExactCertificate.lean": "eb5e57cef0eaf2b35704e4d06d587cfb426232917914855a27d29bcee254bc96",
+        "research/execution/lean-axioms.log": "89e2a0b0b6dfb0f24bb78df67cf79f34d6e5765dae54deacc22db245f37420ad",
+        "research/execution/verification-result.json": "8d9cba0990050443304d85549f2c46426d32b4cc61dcffc90e8d6392df6276b2"
       }
     }
   ]

@@ -51,7 +51,7 @@ MAP.06 and MAP.11–13 remain independent of actual interacting MAP.14–21. The
 | Package | Track | Source status | Depth | Downstream | Scoped evidence |
 |---|---|---|---:|---:|---|
 | MAP.00 | Governance | active | 0 | 50 | See native records |
-| MAP.01 | Governance | active | 1 | 31 | See native records |
+| MAP.01 | Governance | active | 1 | 31 | EXEC.E006 |
 | MAP.02 | Microscopic | open | 1 | 33 | See native records |
 | MAP.08 | Gauge selection | open | 1 | 10 | See native records |
 | MAP.50 | Governance | open archival queue | 1 | 0 | See native records |
@@ -75,21 +75,21 @@ MAP.06 and MAP.11–13 remain independent of actual interacting MAP.14–21. The
 | MAP.30 | Reverse reference | open | 3 | 8 | See native records |
 | MAP.31 | Reverse reference | open | 3 | 2 | See native records |
 | MAP.32 | Reverse reference | open | 3 | 0 | See native records |
-| MAP.06 | Geometry | open | 4 | 12 | EXEC.E005 |
+| MAP.06 | Geometry | open | 4 | 12 | EXEC.E005, EXEC.E006 |
 | MAP.10 | Gauge selection | open | 4 | 8 | See native records |
 | MAP.11 | MID reference | open | 4 | 15 | EXEC.E001, EXEC.E002, EXEC.E003 |
 | MAP.15 | REC interacting | open | 4 | 15 | See native records |
 | MAP.17 | REC interacting | open | 4 | 15 | See native records |
 | MAP.20 | SLR | open | 4 | 14 | See native records |
 | MAP.23 | COSMO/PCV | open | 4 | 2 | See native records |
-| MAP.12 | MID reference | open | 5 | 14 | EXEC.E001, EXEC.E002, EXEC.E003, EXEC.E005 |
+| MAP.12 | MID reference | open | 5 | 14 | EXEC.E001, EXEC.E002, EXEC.E003, EXEC.E005, EXEC.E006 |
 | MAP.16 | REC interacting | open | 5 | 14 | See native records |
 | MAP.21 | SLR | open | 5 | 13 | See native records |
 | MAP.24 | COSMO/PCV | open | 5 | 1 | See native records |
 | MAP.13 | MID reference | open | 6 | 13 | See native records |
 | MAP.18 | REC interacting | open | 6 | 13 | See native records |
 | MAP.25 | Meeting point | open | 7 | 12 | EXEC.E004, EXEC.E005 |
-| MAP.26 | Meeting point | open | 8 | 11 | EXEC.E004, EXEC.E005 |
+| MAP.26 | Meeting point | open | 8 | 11 | EXEC.E004, EXEC.E005, EXEC.E006 |
 | MAP.27 | Meeting point | open | 9 | 9 | See native records |
 | MAP.35 | SM matching | open | 9 | 7 | See native records |
 | MAP.33 | GR matching | open | 10 | 4 | See native records |

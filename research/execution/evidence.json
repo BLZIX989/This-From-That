@@ -81,5 +81,23 @@
       "manuscripts/execution/TFT_EXEC_001A_Exact_Certificates.tex"
     ],
     "limit": "A dense finite checker is not an all-mesh proof; its supplied bases and matrix enclosures must be independently justified."
+  },
+  {
+    "id": "EXEC.E006",
+    "packages": [
+      "MAP.01",
+      "MAP.06",
+      "MAP.12",
+      "MAP.26"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "Six EXEC-001A Lean 4.19 scalar identities compiled and audited in GitHub Actions",
+    "quantified_domain": "Real scalar Schur pivot identities, zero-pivot witness, bracket-doubling step; explicit hypotheses",
+    "artifacts": [
+      "formal/lean-4.19/execution-001a/ExactCertificate.lean",
+      "research/execution/lean-axioms.log",
+      "research/execution/verification-result.json"
+    ],
+    "limit": "Not a formalization of the full matrix induction, all-size operator convergence, or continuum mass gap."
   }
 ]
