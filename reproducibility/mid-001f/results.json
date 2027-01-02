@@ -1,0 +1,62 @@
+{
+  "1": {
+    "cells": 64,
+    "directed_symmetry_checks": 1536,
+    "integer_product_bound_below": 9007199254740992,
+    "negative_columns": 1,
+    "quotient_dimension": 64,
+    "residual_plus_rounding_below": "3/1000",
+    "standard_top_complex_rank": 4,
+    "threshold": "3103/1000"
+  },
+  "2": {
+    "cells": 512,
+    "directed_symmetry_checks": 12288,
+    "integer_product_bound_below": 9007199254740992,
+    "negative_columns": 1,
+    "quotient_dimension": 512,
+    "residual_plus_rounding_below": "3/1000",
+    "standard_top_complex_rank": 4,
+    "threshold": "3383/1000"
+  },
+  "3": {
+    "cells": 1728,
+    "directed_symmetry_checks": 41472,
+    "integer_product_bound_below": 9007199254740992,
+    "negative_columns": 1,
+    "quotient_dimension": 1728,
+    "residual_plus_rounding_below": "3/1000",
+    "standard_top_complex_rank": 4,
+    "threshold": "683/200"
+  },
+  "4": {
+    "cells": 4096,
+    "directed_symmetry_checks": 98304,
+    "integer_product_bound_below": 9007199254740992,
+    "negative_columns": 1,
+    "quotient_dimension": 4096,
+    "residual_plus_rounding_below": "3/1000",
+    "standard_top_complex_rank": 4,
+    "threshold": "3427/1000"
+  },
+  "5": {
+    "cells": 8000,
+    "directed_symmetry_checks": 192000,
+    "integer_product_bound_below": 9007199254740992,
+    "negative_columns": 1,
+    "quotient_dimension": 8000,
+    "residual_plus_rounding_below": "3/1000",
+    "standard_top_complex_rank": 4,
+    "threshold": "3431/1000"
+  },
+  "6": {
+    "cells": 13824,
+    "directed_symmetry_checks": 331776,
+    "integer_product_bound_below": 9007199254740992,
+    "negative_columns": 1,
+    "quotient_dimension": 13824,
+    "residual_plus_rounding_below": "3/1000",
+    "standard_top_complex_rank": 4,
+    "threshold": "3433/1000"
+  }
+}

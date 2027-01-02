@@ -1,0 +1,7 @@
+source,role
+sources/latex/finite-microscopic/TFT_Finite_Canonical_Equations.tex,unchanged original FM.16–18 Hamiltonian
+docs/gauge-holonomy/README.md,original CAL.524 quaternion transport
+manuscripts/refinement/TFT_REC_002E_Mesh_Vanishing.tex,ordered refinement
+reproducibility/mid-001c/replay.py,exact chambers and interval quaternion flag arithmetic
+reproducibility/mid-001d/replay.py,closed mesh and integer Rayleigh verifier
+manuscripts/refinement/TFT_MID_001E_Certified_Limiting_Spectral_Selection_and_Coherence.tex,limiting selection and marginal atomic quantization

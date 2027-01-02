@@ -1,0 +1,12 @@
+source,role
+sources/latex/finite-microscopic/TFT_Finite_Canonical_Equations.tex,original FM.16–18 Hamiltonian
+docs/gauge-holonomy/README.md,archived CAL.524 and original regular geometry holonomy
+manuscripts/refinement/TFT_REC_002E_Mesh_Vanishing.tex,closed ordered refinement and terminal clusters
+reproducibility/rec-002e/replay.py,canonical 16-cell topology and ordered barycentric keys
+research/REC/002F/README.md,neutral one-fermion reducing block
+research/REC/002S/README.md,candidate quadratic scaling
+manuscripts/refinement/TFT_MID_001_Microscopic_Physical_Sector_Selection.tex,flag isotype source projectors
+manuscripts/refinement/TFT_MID_001B_Intrinsic_Spin_Transport_and_Holonomy.tex,triangle and local sign-adjoint selection
+manuscripts/refinement/TFT_MID_001C_Global_Holonomy_and_Relative_Spectral_Selection.tex,new analytical and certified finite results
+manuscripts/refinement/TFT_MID_001D_Refinement_Stable_Spectral_Selection_and_Source_Survival.tex,new analytical limit and projector theorems and certified finite refinement
+manuscripts/refinement/TFT_MID_001E_Certified_Limiting_Spectral_Selection_and_Coherence.tex,new uniform limiting selection and conditional coherence theorems
