@@ -204,5 +204,73 @@
       "research/frontier/002/verification-result.json"
     ],
     "limit": "No formal proof of the full operator, continuum or physical mass-gap theorem is asserted."
+  },
+  {
+    "id": "EXEC.E013",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "finite-exact",
+    "statement": "Balanced alternating-coordinate separator upper bound over all nine tangent parameter strata, 41606 signed ring matrices and adaptive rational cover",
+    "quantified_domain": "Complete clipped limiting reference templates restricted to balanced separator, both orientation signs",
+    "artifacts": [
+      "reproducibility/mid-001j/separator_replay.py",
+      "reproducibility/mid-001j/results.json",
+      "registers/mid/001j-equation-register.csv"
+    ],
+    "limit": "Exact local tangent matrices and cover, not finite physical spectra; compactness and operator theorem in analytical companion."
+  },
+  {
+    "id": "EXEC.E014",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12",
+      "MAP.13"
+    ],
+    "scope": "analytical",
+    "statement": "All-mesh normalized top-two reference gap tends to zero by separator localization and eight-mode Clifford trial spaces",
+    "quantified_domain": "Unchanged CAL.524 radial-affine regular 16-cell one-standard-copy reference; eigenvalues with multiplicity; MID-D/E/F/H prerequisites",
+    "artifacts": [
+      "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex",
+      "research/MID/001J/dependency-register.csv",
+      "research/MID/001J/README.md"
+    ],
+    "limit": "No eventual rank or first distinct-level gap at higher ground rank, actual interacting mass gap, physical clock or fixed positive-window source survival established."
+  },
+  {
+    "id": "EXEC.E015",
+    "packages": [
+      "MAP.11",
+      "MAP.12",
+      "MAP.13"
+    ],
+    "scope": "analytical-conditional",
+    "statement": "Fixed cyclic-odd separator source has complete positive-energy soft mass and fixed-time Euclidean correlation tending to one at rank four",
+    "quantified_domain": "Unbounded rank-four reference subsequence; fixed Lipschitz sign-invariant separator multiplier, specified quadratic clock",
+    "artifacts": [
+      "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex",
+      "registers/mid/001j-equation-register.csv"
+    ],
+    "limit": "Not the fixed linear coordinate sources or actual interacting source dictionary; not proven at higher rank."
+  },
+  {
+    "id": "EXEC.E016",
+    "packages": [
+      "MAP.06",
+      "MAP.11",
+      "MAP.12"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "Eleven kernel-verified scalar and quantified closure lemmas for separator interpolation, localization contraction, no positive floor and soft source bounds",
+    "quantified_domain": "Real/rational inequalities, scalar recursion and quantified epsilon-tail closure under explicit hypotheses",
+    "artifacts": [
+      "formal/lean-4.19/mid-001j/SeparatorObstruction.lean",
+      "research/MID/001J/lean-axioms.log",
+      "research/MID/001J/verification-result.json"
+    ],
+    "limit": "Does not formalize geometric template coverage, finite matrix certificates, spatial symmetries or the full operator/min-max/continuum theorem in Lean."
   }
 ]

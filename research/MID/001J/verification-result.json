@@ -1,0 +1,28 @@
+{
+  "checkpoint": "MID-001J",
+  "base": "FRONTIER-002, remote 094c8bdd9be2eaac013fa0e4eb5270077e962427",
+  "exact_local": "passed: all 9 separator strata, 41606 signed ring matrices, exact adaptive cover and independently replayed Bloch lower witness",
+  "analytical": "all-mesh top-two obstruction for specified reference family; no actual distinct-level or interacting mass gap claim",
+  "lean": "11 scoped scalar and quantified closure declarations Lean 4.19 kernel-verified; standard propext, Classical.choice, Quot.sound only",
+  "pdf": "compiled locally and rendered for inspection, 6 pages",
+  "open": [
+    "eventual reduced simplicity",
+    "distinct-level gap above full ground space",
+    "soft cluster source weights and rank stability",
+    "actual interacting source transfer",
+    "physical clock and continuum existence"
+  ],
+  "github_initial_exact": {
+    "run": 53305022111,
+    "job": 165079192453,
+    "commit": "cbee4d39ada6701ad1fddaef35c887aa1d1dd848",
+    "conclusion": "success; separator replay unchanged"
+  },
+  "source_corollary": "analytical, conditional on unbounded rank-four reference subsequence: fixed separator source has soft spectral measure tending to unit zero atom",
+  "github_verified_commit": "2ad1c28555560d48ce718f087b82d5bd68a116fb",
+  "github_workflow_run": 53305336310,
+  "github_job_conclusions": {
+    "lean": "success",
+    "separator": "success"
+  }
+}

@@ -265,6 +265,93 @@
         "research/frontier/002/lean-axioms.log": "fd4c2deeff7faddfd483b4b2107f3ac45d334086ae02bf4494a01d9c00380ad3",
         "research/frontier/002/verification-result.json": "fe4455591f2dfa308ae873775a9cfb0c7c1b7efe8c4118a5ef0445cd788426dc"
       }
+    },
+    {
+      "id": "EXEC.E013",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12"
+      ],
+      "scope": "finite-exact",
+      "statement": "Balanced alternating-coordinate separator upper bound over all nine tangent parameter strata, 41606 signed ring matrices and adaptive rational cover",
+      "quantified_domain": "Complete clipped limiting reference templates restricted to balanced separator, both orientation signs",
+      "artifacts": [
+        "reproducibility/mid-001j/separator_replay.py",
+        "reproducibility/mid-001j/results.json",
+        "registers/mid/001j-equation-register.csv"
+      ],
+      "limit": "Exact local tangent matrices and cover, not finite physical spectra; compactness and operator theorem in analytical companion.",
+      "sha256": {
+        "reproducibility/mid-001j/separator_replay.py": "f93cb2b91d2648c21fb16cd0b7e0db86e6bdbef7b7ff4cf20b90bb327ff0c6e2",
+        "reproducibility/mid-001j/results.json": "c7293e91f227f05ca0943ddec91fb9d013d2f72ec90812a3027fc1b6af31e4b3",
+        "registers/mid/001j-equation-register.csv": "5750b165fb522065dd6be792187c30a87e8a3851a724618068013fec49d73e1b"
+      }
+    },
+    {
+      "id": "EXEC.E014",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12",
+        "MAP.13"
+      ],
+      "scope": "analytical",
+      "statement": "All-mesh normalized top-two reference gap tends to zero by separator localization and eight-mode Clifford trial spaces",
+      "quantified_domain": "Unchanged CAL.524 radial-affine regular 16-cell one-standard-copy reference; eigenvalues with multiplicity; MID-D/E/F/H prerequisites",
+      "artifacts": [
+        "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex",
+        "research/MID/001J/dependency-register.csv",
+        "research/MID/001J/README.md"
+      ],
+      "limit": "No eventual rank or first distinct-level gap at higher ground rank, actual interacting mass gap, physical clock or fixed positive-window source survival established.",
+      "sha256": {
+        "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex": "6697faba00564bdc77611696bb23706b7074d4ee98f3e7fc611d134df5b72c2c",
+        "research/MID/001J/dependency-register.csv": "38f97b2981d3553fa986764c9ffffcaece28d6ab6cfaec13039874a0495021dc",
+        "research/MID/001J/README.md": "b699ea05e9bb0a64876eddd555ddb30b72f42482fb4a24fbeb101577197db332"
+      }
+    },
+    {
+      "id": "EXEC.E015",
+      "packages": [
+        "MAP.11",
+        "MAP.12",
+        "MAP.13"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Fixed cyclic-odd separator source has complete positive-energy soft mass and fixed-time Euclidean correlation tending to one at rank four",
+      "quantified_domain": "Unbounded rank-four reference subsequence; fixed Lipschitz sign-invariant separator multiplier, specified quadratic clock",
+      "artifacts": [
+        "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex",
+        "registers/mid/001j-equation-register.csv"
+      ],
+      "limit": "Not the fixed linear coordinate sources or actual interacting source dictionary; not proven at higher rank.",
+      "sha256": {
+        "manuscripts/refinement/TFT_MID_001J_Separator_Obstruction.tex": "6697faba00564bdc77611696bb23706b7074d4ee98f3e7fc611d134df5b72c2c",
+        "registers/mid/001j-equation-register.csv": "5750b165fb522065dd6be792187c30a87e8a3851a724618068013fec49d73e1b"
+      }
+    },
+    {
+      "id": "EXEC.E016",
+      "packages": [
+        "MAP.06",
+        "MAP.11",
+        "MAP.12"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "Eleven kernel-verified scalar and quantified closure lemmas for separator interpolation, localization contraction, no positive floor and soft source bounds",
+      "quantified_domain": "Real/rational inequalities, scalar recursion and quantified epsilon-tail closure under explicit hypotheses",
+      "artifacts": [
+        "formal/lean-4.19/mid-001j/SeparatorObstruction.lean",
+        "research/MID/001J/lean-axioms.log",
+        "research/MID/001J/verification-result.json"
+      ],
+      "limit": "Does not formalize geometric template coverage, finite matrix certificates, spatial symmetries or the full operator/min-max/continuum theorem in Lean.",
+      "sha256": {
+        "formal/lean-4.19/mid-001j/SeparatorObstruction.lean": "ecd10027e921efdf304fe6736071b22b39542f8dda0ada748039072e4633e2a7",
+        "research/MID/001J/lean-axioms.log": "e6f206438d5e7149ba98936ac9d8c8e65f7eea1af14f9cde4bb688f48fb65e54",
+        "research/MID/001J/verification-result.json": "9c4ca78d3216f29cc18f13f74131a9745473c0b12d0ec2501e0f349fae6b0a57"
+      }
     }
   ]
 }

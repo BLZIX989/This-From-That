@@ -79,7 +79,7 @@ def main():
         elif ns=='REC-dependency':
             step=r['source'].split('/')[2][-1]
             route={'A':'02;05','B':'05','C':'05','D':'05;06','E':'05;06','F':'13;14','G':'14','H':'17;18','I':'17','J':'17;18','K':'14;16','L':'14','M':'15','N':'15;17','O':'17','P':'16;18','Q':'16','R':'14','S':'17;18','T':'18'}[step]
-        elif ns=='MID-dependency': route='06;11;12;13' if '/001I/' in r['source'] else '11;12;13' if '/001F/' in r['source'] or '/001G/' in r['source'] or '/001H/' in r['source'] else '05;11;13'
+        elif ns=='MID-dependency': route='06;11;12;13' if '/001I/' in r['source'] or '/001J/' in r['source'] else '11;12;13' if '/001F/' in r['source'] or '/001G/' in r['source'] or '/001H/' in r['source'] else '05;11;13'
         else: raise ValueError(ns)
         r['candidate_packages']=';'.join('MAP.'+x for x in route.split(';'))
         assert all(x in ids for x in r['candidate_packages'].split(';'))
