@@ -1,0 +1,10 @@
+identifier,formula,dependencies,hypotheses,evidence
+EXEC.001A.01,"xT A x = p(x0+cT y/p)^2+yT S y; S=B-ccT/p",Schur complement,p>0 and real symmetric block,analytical and scoped Lean scalar identity
+EXEC.001A.02,"A PSD iff S PSD; rank A=1+rank S",EXEC.001A.01,p>0,analytic congruence and exact replay
+EXEC.001A.03,"x0=-cT y/p lifts negative Schur witness",EXEC.001A.01,p>0 and yT S y<0,analytical and scoped Lean scalar identity
+EXEC.001A.04,"v_i=-(a_jj+1)/(2a_ij); v_j=1 implies vT A v=-1",zero-pivot block,a_ii=0 and a_ij nonzero,analytical and scoped Lean scalar identity
+EXEC.001A.05,"z* H z = (x,y)T [[R,-I],[I,R]] (x,y)",Hermitian realification,H=R+iI with symmetric R and skew I,analytical and exact replay
+EXEC.001A.06,"HU=0; U^T V=0; V^T H V >= g V^T V",EXEC.001A.01; MID.001H.18,independent complete complementary bases and g>0,analytic finite certificate and exact replay
+EXEC.001A.07,"(1-x/n)^n <= exp(-x) <= (1+x/n)^(-n)",elementary exponential tangent bound,n integer greater than x>=0,analytical rational enclosure
+EXEC.001A.08,"L G0 + eps I - Gt PSD certifies; U G0 + eps I - Gt not PSD refutes",EXEC.001A.07; MID.001H.19,PSD Grams and nonnegative justified eps,analytical three-way test and exact replay
+EXEC.001A.09,"(1+-u/2)^2=1+-u+u^2/4",elementary square expansion,n>x>=0 for bracket doubling,analytical and scoped Lean scalar inequalities

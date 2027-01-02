@@ -11,3 +11,5 @@ This is an active research repository. Changes should identify the original equa
 Before submitting changes, run `python3 scripts/check_repository.py` from the root. This check verifies archived material, not the truth of a physical identification. For fresh formal checks, follow the [Lean instructions](formal/README.md).
 
 Retained originals are organized by proof family; their migration and exclusion dispositions are recorded in [the archive manifest](docs/archive-import-manifest.csv). Historical repository paths remain available in Git history. Submit documents that advance a stated theorem, certificate, dependency, correction, or falsification—not speculative synthesis alone. No license is selected by these guidelines.
+
+For new investigations, select a work package from the [executable frontier](docs/execution/README.md), document a falsifier and quantitative stopping condition, register scoped evidence in [EXEC–001](research/execution/README.md), then run `python scripts/research_frontier.py` and `python scripts/research_frontier.py --check`. Do not treat a passing finite or scalar certificate as continuum closure.
