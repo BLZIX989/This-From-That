@@ -239,6 +239,32 @@
         "computational/frontier-kernels/results.json": "9b74d0814f19e5414cd1d93dc09b3cf799f777ffa5ea68ba4be627fbc50ecb8f",
         "registers/rev/quotient-equation-register.csv": "98ba4909a9175e21f514741fb6d0ae14fca74693246f6185bdf37dab5c37e198"
       }
+    },
+    {
+      "id": "EXEC.E012",
+      "packages": [
+        "MAP.02",
+        "MAP.03",
+        "MAP.06",
+        "MAP.12",
+        "MAP.25",
+        "MAP.28",
+        "MAP.29"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "Nine Lean 4.19 kernel-verified residual, transfer, normalization, gauge descent, Ward lift, splitting and dressing scalar identities or inequalities",
+      "quantified_domain": "Real scalar algebra under the stated explicit hypotheses; standard Lean axioms only",
+      "artifacts": [
+        "formal/lean-4.19/frontier-002/FrontierKernels.lean",
+        "research/frontier/002/lean-axioms.log",
+        "research/frontier/002/verification-result.json"
+      ],
+      "limit": "No formal proof of the full operator, continuum or physical mass-gap theorem is asserted.",
+      "sha256": {
+        "formal/lean-4.19/frontier-002/FrontierKernels.lean": "550f435a335e777ac21f5dd33fc564505b1d1e1772ad86a9223c69c8decb2aa0",
+        "research/frontier/002/lean-axioms.log": "fd4c2deeff7faddfd483b4b2107f3ac45d334086ae02bf4494a01d9c00380ad3",
+        "research/frontier/002/verification-result.json": "fe4455591f2dfa308ae873775a9cfb0c7c1b7efe8c4118a5ef0445cd788426dc"
+      }
     }
   ]
 }

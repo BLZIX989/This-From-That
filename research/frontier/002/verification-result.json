@@ -3,7 +3,7 @@
   "local_finite_proposal_certificates": "passed; exact m=6,7,8 pinned replay matched all rational results byte-for-byte",
   "local_DYN": "passed exact integer replay; 12870 kinematic, 3270 physical, atomic 49",
   "local_Schur": "343 exact inertia comparisons and 6 tests passed",
-  "lean": "9 scoped scalar declarations; remote check pending",
+  "lean": "9 scoped scalar declarations kernel-verified; standard propext, Classical.choice, Quot.sound only",
   "open": [
     "uniform reference gap",
     "actual discrete master-action equivalence",
@@ -11,5 +11,14 @@
     "physical Hessian source matching",
     "continuum existence and mass gap"
   ],
-  "local_pdf": "compiled and inspected 5 pages"
+  "local_pdf": "compiled and inspected 5 pages",
+  "github_verified_commit": "f2c06dda72c469dacf9d4aeae7724d87005800a8",
+  "github_workflow_run": 53249702438,
+  "github_job_conclusions": {
+    "lean": "success",
+    "exact": "success",
+    "mesh (6)": "success",
+    "mesh (7)": "success",
+    "mesh (8)": "success"
+  }
 }

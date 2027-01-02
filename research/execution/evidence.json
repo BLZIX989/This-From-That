@@ -183,5 +183,26 @@
       "registers/rev/quotient-equation-register.csv"
     ],
     "limit": "Actual continuum SM/GR source dictionary and anomaly/positivity identities not inferred."
+  },
+  {
+    "id": "EXEC.E012",
+    "packages": [
+      "MAP.02",
+      "MAP.03",
+      "MAP.06",
+      "MAP.12",
+      "MAP.25",
+      "MAP.28",
+      "MAP.29"
+    ],
+    "scope": "kernel-scalar",
+    "statement": "Nine Lean 4.19 kernel-verified residual, transfer, normalization, gauge descent, Ward lift, splitting and dressing scalar identities or inequalities",
+    "quantified_domain": "Real scalar algebra under the stated explicit hypotheses; standard Lean axioms only",
+    "artifacts": [
+      "formal/lean-4.19/frontier-002/FrontierKernels.lean",
+      "research/frontier/002/lean-axioms.log",
+      "research/frontier/002/verification-result.json"
+    ],
+    "limit": "No formal proof of the full operator, continuum or physical mass-gap theorem is asserted."
   }
 ]
