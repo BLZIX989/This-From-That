@@ -1,5 +1,7 @@
 # Current research frontier
 
+**2 January 2027 — [CONT–008](../research/CONT/008/README.md):** separate Schur/metric truncation, improved band eigenvalue bound; next actual original-core tangent matching, not closed.
+
 **2 January 2027 — [CONT–007](../research/CONT/007/README.md):** direct transport compatibility, finite original-ground metric defect, and conditional derived-band spectral/source comparisons. Next asymptotic original core matching.
 
 **2 January 2027 — [CONT–006](../research/CONT/006/README.md):** full strong-port complementary elimination, exact Schur reconstruction, and conditional bounded-band dynamics. Next original coarse-generator and source matching.

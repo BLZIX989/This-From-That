@@ -958,6 +958,84 @@
         "manuscripts/refinement/TFT_CONT_007_Coarse_Transport_and_Sources.tex": "8c7aeb9338709bc701dac51a517b3302871e7855f0c0e055b24ea77f55c93179",
         "registers/cont/007-equation-register.csv": "f2f3eeece97f12c3ef2de4d82a31a324e3ffda5cea74af3cbd6cc9e8cc660f7d"
       }
+    },
+    {
+      "id": "EXEC.E047",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "kernel-scalar",
+      "statement": "CONT-007 sixteen scoped declarations and exact replay independently verified",
+      "quantified_domain": "push 53345448608",
+      "artifacts": [
+        "research/CONT/007/lean-axioms.log",
+        "research/CONT/007/verification-result.json"
+      ],
+      "limit": "Not complete operator proof in Lean.",
+      "sha256": {
+        "research/CONT/007/lean-axioms.log": "d32f6e7bc1d436f4bfbb6d7ef55f264de3c8c6b01a0530d8ecd990f77f87987d",
+        "research/CONT/007/verification-result.json": "aee375dda0f950a2b415b31de6c4f8aee944229380cd1d64aa062b846caf7fef"
+      }
+    },
+    {
+      "id": "EXEC.E048",
+      "packages": [
+        "MAP.05",
+        "MAP.06",
+        "MAP.11",
+        "MAP.12"
+      ],
+      "scope": "analytical-conditional",
+      "statement": "Separate self-energy and metric floors, Chebyshev path truncation and sharper 40 E²/A derived-band eigenvalue enclosure",
+      "quantified_domain": "strong-port complementary window; positive clocks A>=40M for band",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_008_Self_Energy_and_Metric.tex",
+        "registers/cont/008-equation-register.csv"
+      ],
+      "limit": "Not convergence of tangent coefficients, operator projector error or original coarse matching.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_008_Self_Energy_and_Metric.tex": "a3a8359dae1aadf45f7f0075a08bff840313cca2d631d6344004014ef54dfbe5",
+        "registers/cont/008-equation-register.csv": "aedbfebce17b3a14408eb9633c474130c8a97fb33fe19e3f290a897c02be92a2"
+      }
+    },
+    {
+      "id": "EXEC.E049",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "analytical",
+      "statement": "Exact metric-adapted original core residual and ground-core equivalence",
+      "quantified_domain": "canonical coarse-to-strong identification; selected original spectral core",
+      "artifacts": [
+        "manuscripts/refinement/TFT_CONT_008_Self_Energy_and_Metric.tex",
+        "registers/cont/008-equation-register.csv"
+      ],
+      "limit": "No proof residual vanishes.",
+      "sha256": {
+        "manuscripts/refinement/TFT_CONT_008_Self_Energy_and_Metric.tex": "a3a8359dae1aadf45f7f0075a08bff840313cca2d631d6344004014ef54dfbe5",
+        "registers/cont/008-equation-register.csv": "aedbfebce17b3a14408eb9633c474130c8a97fb33fe19e3f290a897c02be92a2"
+      }
+    },
+    {
+      "id": "EXEC.E050",
+      "packages": [
+        "MAP.05",
+        "MAP.06"
+      ],
+      "scope": "finite-exact",
+      "statement": "Actual mesh 1→2 and 2→4 separate original ground-core response; generalized Rayleigh >0.58 and >0.50",
+      "quantified_domain": "finite standard spin/flag reference; exact rational residual",
+      "artifacts": [
+        "reproducibility/cont-008/replay.py",
+        "research/CONT/008/results.json"
+      ],
+      "limit": "No uniform lower bound or general lift obstruction.",
+      "sha256": {
+        "reproducibility/cont-008/replay.py": "9bcf790aafea7ef1381e0373931f9372daaefaf4b8b5a16981eb43aadef975c5",
+        "research/CONT/008/results.json": "6037c154cfdc72fcb33fb6ccd16efaa45096c152aef2e091d660edc49c0ef05b"
+      }
     }
   ]
 }

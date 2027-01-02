@@ -1,0 +1,111 @@
+{
+  "baseline_faults_rejected": 0,
+  "cases": [
+    {
+      "claim": "pencil_sign",
+      "fault": "-16795376537/18328401000",
+      "fault_accepted_basic": true,
+      "fault_rejected_gated": true,
+      "repair": "-15836143/11637080",
+      "repair_passes": true,
+      "valid_accepted_basic": true,
+      "valid_accepted_gated": true
+    },
+    {
+      "claim": "metric_derivative",
+      "fault": "491096/11025",
+      "fault_accepted_basic": true,
+      "fault_rejected_gated": true,
+      "repair": "502121/11025",
+      "repair_passes": true,
+      "valid_accepted_basic": true,
+      "valid_accepted_gated": true
+    },
+    {
+      "claim": "self_energy_floor",
+      "fault": "1/2",
+      "fault_accepted_basic": true,
+      "fault_rejected_gated": true,
+      "repair": "3/8",
+      "repair_passes": true,
+      "valid_accepted_basic": true,
+      "valid_accepted_gated": true
+    },
+    {
+      "claim": "metric_floor",
+      "fault": "2",
+      "fault_accepted_basic": true,
+      "fault_rejected_gated": true,
+      "repair": "67/64",
+      "repair_passes": true,
+      "valid_accepted_basic": true,
+      "valid_accepted_gated": true
+    },
+    {
+      "claim": "curvature_bound",
+      "fault": "1/80",
+      "fault_accepted_basic": true,
+      "fault_rejected_gated": true,
+      "repair": "1/40",
+      "repair_passes": true,
+      "valid_accepted_basic": true,
+      "valid_accepted_gated": true
+    },
+    {
+      "claim": "ground_metric_rayleigh",
+      "fault": "-321/70",
+      "fault_accepted_basic": true,
+      "fault_rejected_gated": true,
+      "repair": "-101115/1004242",
+      "repair_passes": true,
+      "valid_accepted_basic": true,
+      "valid_accepted_gated": true
+    },
+    {
+      "claim": "finite_to_infinite_scope",
+      "fault": "all meshes and continuum",
+      "fault_accepted_basic": true,
+      "fault_rejected_gated": true,
+      "repair": "actual mesh 1 and 2",
+      "repair_passes": true,
+      "valid_accepted_basic": true,
+      "valid_accepted_gated": true
+    },
+    {
+      "claim": "clock_scope",
+      "fault": "relativistic physical clock selected",
+      "fault_accepted_basic": true,
+      "fault_rejected_gated": true,
+      "repair": "A is a reference clock, not physically selected",
+      "repair_passes": true,
+      "valid_accepted_basic": true,
+      "valid_accepted_gated": true
+    },
+    {
+      "claim": "projector_scope",
+      "fault": "unconditional projector convergence",
+      "fault_accepted_basic": true,
+      "fault_rejected_gated": true,
+      "repair": "an independently certified cutoff gap is required",
+      "repair_passes": true,
+      "valid_accepted_basic": true,
+      "valid_accepted_gated": true
+    },
+    {
+      "claim": "physical_scope",
+      "fault": "physical mass gap closed",
+      "fault_accepted_basic": true,
+      "fault_rejected_gated": true,
+      "repair": "interacting Gauss-law refinement remains open",
+      "repair_passes": true,
+      "valid_accepted_basic": true,
+      "valid_accepted_gated": true
+    }
+  ],
+  "faults": 10,
+  "gated_faults_rejected": 10,
+  "repairs_passed": 10,
+  "scope": "deterministic predeclared mutation and repair fixtures; not LLM effectiveness or full-CI comparison",
+  "valid": 10,
+  "valid_accepted": 10
+}

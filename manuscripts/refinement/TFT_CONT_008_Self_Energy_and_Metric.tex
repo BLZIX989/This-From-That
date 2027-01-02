@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\Sg}{\Sigma}
+\title{TFT--CONT--008: Separate induced self-energy and metric normalization}
+\author{This From That research program}
+\date{2 January 2027}
+\begin{document}
+\maketitle
+\paragraph{Scope.} Unchanged CAL.524 standard spin--flag reference, radial-affine REC--E dyadic family. Use the strong-port reduction of CONT--006 and the canonical midpoint-label/common radial-frame identification of CONT--007. No physical clock, interacting Gauss-law lift, complete low-energy projector convergence or continuum mass gap is assumed. All asymptotic statements below are conditional on the stated reference hypotheses.
+
+\section{Two independent operator contributions}
+Write $B_f=\left(\begin{smallmatrix}P&F^*\\F&D\end{smallmatrix}\right)$ where $P$ is the strong exterior matching, $F^*F=3I$, $-4I\preceq D\preceq (67/20)I$. All bounds are inherited from CONT--006. For $z\in[17/5,4]$, set
+\[
+ R_z=(zI-D)^{-1},\quad \Sigma_z=F^*R_zF,\quad
+ S_z=zI-P-\Sigma_z,\quad G_z=I+F^*R_z^2F.
+\]
+The spectral theorem gives $I/8\preceq R_z\preceq20I$, hence
+\[
+ 3I/8\preceq \Sigma_z\preceq60I,\qquad
+ (67/64)I\preceq G_z\preceq1201I.
+\]
+In particular both effects remain order one in dimensionless operator norm:
+$\|\Sigma_z\|\ge3/8$ and $\|G_z-I\|\ge3/64$. Neither may be dropped just because exterior links converge. Moreover
+\[
+ \Sigma_z/(z+4)\preceq G_z-I\preceq\Sigma_z/(z-67/20),
+ \qquad S'_z=G_z,\quad \Sigma'_z=-(G_z-I).
+\]
+For $z,z'\in[17/5,4]$, the resolvent identity and differentiation give
+$\|\Sigma_z-\Sigma_{z'}\|\le1200|z-z'|$,
+$\|G_z-G_{z'}\|\le48000|z-z'|$.
+These are uniform in mesh and apply separately to the spectral-parameter variation.
+
+\section{Localized polynomial approximation}
+Let $X=zI-D$, $a=z-67/20$, $b=z+4$, and $r_n(x)=T_n((a+b-2x)/(b-a))/T_n((a+b)/(b-a))$ with $T_n$ Chebyshev of the first kind. Since $r_n(0)=1$, $p_{n-1}(x)=(1-r_n(x))/x$ is a polynomial. On $[a,b]$, $|T_n|\le1$ in the numerator; for $k=b/a>1$ the denominator is $(q^{-n}+q^n)/2$ with $q=(\sqrt k-1)/(\sqrt k+1)$. The ratio $k$ is decreasing in $z$, with maximum $148<169$. Thus $q<6/7$. Denote $u=(6/7)^n$. Functional calculus yields
+\[
+ \|R_z-p_{n-1}(X)\|\le40u,
+ \quad \|\Sigma_z-\widetilde\Sigma_z\|\le120u,
+ \quad \|G_z-\widetilde G_z\|\le4800(u+u^2),
+\]
+where $\widetilde\Sigma_z=F^*p_{n-1}(X)F$ and $\widetilde G_z=I+F^*p_{n-1}(X)^2F$. The last follows by $\|p\|\le20+40u$ and the difference of squares. Both $G_z,\widetilde G_z\succeq I$. The stronger relative metric bound for $2u\le1$ is
+\[
+ (1-2u)^2(G_z-I)\preceq\widetilde G_z-I
+ \preceq(1+2u)^2(G_z-I).
+\]
+Indeed $p(X)=R_z(I-r_n(X))$, commuting functions of $X$, with $\|r_n(X)\|\le2u$. The polynomial self-energy involves graph paths of at most $n+1$ edges and the metric at most $2n$ edges, including the two $F$ edges. At mesh size $O(1/m)$, a choice $n=\lceil(k+1)\log m/\log(7/6)\rceil$ makes both errors $O(m^{-k-1})$ (for $m\ge2$); their path diameter tends to zero. This controls truncation, not the convergence of the local tangent coefficients.
+
+Let $K_c=A G_z^{-1/2}S_zG_z^{-1/2}$ at $z=\beta_f$ and define $\widetilde K_c$ by replacing the two functions with their polynomial forms. Since $\|S_z\|\le4+1+60=65$, a Sylvester equation for the difference of the two positive square roots (integrate $e^{-tG^{1/2}}(G-\widetilde G)e^{-t\widetilde G^{1/2}}$ over $t\ge0$) gives $\|G^{-1/2}-\widetilde G^{-1/2}\|\le\|G-\widetilde G\|/2$. Therefore
+\[
+ \|K_c-\widetilde K_c\|\le A(120u+65\cdot4800(u+u^2)).
+\]
+For any polynomial clock $A=O(m^k)$, this tends to zero. This statement does not assert finite range of the inverse square root. Exact rational thresholds for the polynomial residual (not measured physical errors):
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Absolute tolerance & $n$ for self-energy & $n$ for metric\\\midrule
+$10^{-2}$ & 61&85\\
+$10^{-4}$ &91&115\\
+$10^{-6}$ &121&145\\\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Sharper complete-band spectral estimate}
+Freeze at the fine edge $\beta=\beta_f\ge17/5$ and take $t=E/A$, $0\le t<g_0=1/20$. Resolvent expansion (commuting functions of $D$) gives
+\[
+ R_{\beta-t}=R_\beta+tR_\beta^2+t^2 R_\beta^2 R_{\beta-t},
+ \quad S_{\beta-t}=S_\beta-tG_\beta-t^2F^*R_\beta^2R_{\beta-t}F.
+\]
+Since $R_{\beta-t}\preceq(g_0-t)^{-1}I$ and
+$G_\beta^{-1/2}F^*R_\beta^2F G_\beta^{-1/2}=I-G_\beta^{-1}\preceq I$,
+\[
+ A G_\beta^{-1/2}S_{\beta-t}G_\beta^{-1/2}
+ =K_c-EI-\mathcal R_E,\qquad
+ 0\preceq\mathcal R_E\preceq d(E)I,\quad
+ d(E)=\frac{E^2}{A(g_0-E/A)}.
+\]
+For $E\le M$ and $A\ge40M$ (with $A>0$), $d(E)\le40E^2/A$. By block triangular congruence, the nonpositive inertia of $(\beta-t)I-B_f$ equals that of $S_{\beta-t}$ because the eliminated block is positive definite. Hence, counting all multiplicities and endpoints,
+\[
+ N_{K_c}(E)\le N_{K_f}(E)\le N_{K_c}(E+d(E)).
+\]
+For each fine eigenvalue $E_j\le M$, $E_j\le\lambda_j(K_c)\le E_j+d(E_j)$. To prove the lower bound evaluate the first count inequality at $E<E_j$ and pass to the endpoint; the second count inequality at $E_j$ proves the upper. The retained dimension suffices by the positive complement. This improves the CONT--007 eigenvalue error coefficient $14000$ to $40$ (factor 350) under its same $A\ge40M$ condition; it is not a 350-fold improvement in its operator/projector error. In particular the MID--001K collapsing soft cluster survives in the derived comparator, with error quadratic in the individual collapsing energy. No original coarse equivalence is inferred.
+
+\section{Original-generator discrepancy on a chosen core}
+Use the unitary canonical coarse-to-strong identification, suppress it in notation, and decompose original adjacency $B_o=E_o+T_o$ into exterior matching and internal tetrahedron terms. With $S_o=\beta_oI-B_o$, define
+\[
+ \Delta=S_\beta-S_o=(\beta-\beta_o)I+(E_o-P)+T_o-\Sigma_\beta.
+\]
+The $E_o-P$ term is bounded by $38/m$ from CONT--007, but this is not enough to prove $A\Delta\to0$. Let $P_o$ be any coarse spectral-band projector (its range is the domain), $H_o=A_o S_o|_{\mathrm{ran}P_o}$, $G_o=P_oG P_o|_{\mathrm{ran}P_o}$, $G=G_\beta$. The metric-adapted isometry $U=G^{1/2}P_oG_o^{-1/2}$ obeys the exact identity
+\[
+ K_cU-UH_o=G^{-1/2}\mathcal D G_o^{-1/2},
+\quad
+ \mathcal D=A\Delta P_o+(A/A_o)P_o H_o-G P_oG_o^{-1/2}H_oG_o^{1/2}.
+\]
+This follows by multiplication on the left by $G^{1/2}$ and right by $G_o^{1/2}$. Since $67/64\le G,G_o\le1201$ in form order,
+\[
+ \norm{\mathcal D}/1201\le\norm{K_cU-UH_o}
+ \le (64/67)\norm{\mathcal D}.
+\]
+On the original ground space $H_o=0$, convergence for this isometry is equivalent to $A\|\Delta P_o\|\to0$. This is a specific metric-adapted map, not every possible dynamical lift. On a nonzero-energy band the additional metric term must be tested independently.
+
+\section{Actual reference replay and pilot}
+For $m=1,2$, original top eigenvector proposals are rounded to rational vectors and projected to the true ground space using the independently certified MID--001H next distinct eigenvalue bound. In the common frame $x$ is the resulting unit coarse ground vector on strong ports. Solve $(\beta I-D)y=Fx$ with a rounded sparse proposal. For rounding norm $e=32/10^7$, approximate vector errors $\delta_x$, edge error $\delta_\beta$ and residual $r$ of the rounded solve, the exact residual estimate is
+\[
+ \|y-\hat y\|\le20(r+2\delta_x+e\|\hat x\|+
+ (e+\delta_\beta)\|\hat y\|).
+\]
+Thus $x^*\Sigma x=\langle Fx,y\rangle$ and $x^*Gx=1+\|y\|^2$ have rational interval bounds. The original ground value $x^*S_ox=0$ gives $x^*\Delta x=x^*S_\beta x$. The quotient $q=x^*S_\beta x/(x^*Gx)$ is the Rayleigh value of $K_c/A$ at the normalized $G^{1/2}x$, not the canonical identification $x$ itself. Conservative strictly enclosing rational intervals:
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Term & $m=1\to2$ & $m=2\to4$\\\midrule
+$\beta-\beta_o$ & $(.061,.063)$ & $(.016,.018)$\\
+$x^*T_ox$ & $(2.420,2.430)$ & $(2.420,2.450)$\\
+$x^*(E_o-P)x$ & $(-.020,-.017)$ & $(-.010,.002)$\\
+$x^*\Sigma x$ & $(1.070,1.110)$ & $(.990,1.180)$\\
+$x^*Gx$ & $(2.300,2.330)$ & $(2.290,2.510)$\\
+$x^*S_\beta x$ & $(1.360,1.400)$ & $(1.250,1.480)$\\
+$q$ & $(.580,.610)$ & $(.500,.650)$\\\bottomrule
+\end{tabular}
+\end{center}
+All intervals are finite; no asymptotic discrepancy floor follows. The metric-adapted ground transfer still has nonzero defect in both tests. At most, this diagnoses the need to match internal kinetic response with induced self-energy on the entire asymptotic core.
+
+\paragraph{Methodology.} Motivated by Seth Robins, \emph{Recursive Prompting: A Mechanical Framework for Reliable Model Steering}, v2.0 (2026), \href{https://github.com/r3crsvint3llgnz/recursive-prompting/blob/main/complete_whitepaper.md}{whitepaper on GitHub}. TFT-RP-001 adapts the feedback-loop methodology with external exact evidence gates. Its deterministic mutation pilot rejects ten deliberately incorrect records, accepts ten correct records, and verifies ten specified repairs. This is a schema-vs-oracle engineering regression test, not a controlled model performance study or proof of the author's performance estimates. The original methodological adaptation and attribution are recorded in research/methodology/README.md.
+
+\paragraph{Remaining obligation.} Establish or refute the vanishing of the scaled original-core residual above using complete low-energy projectors and tangent-limit coefficients, then test interacting gauge-compatible state transfer and a single physically selected clock. FM.18, CAL.524 and GCI status remain unchanged.
+\end{document}

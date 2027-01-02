@@ -1,0 +1,29 @@
+result,depends_on,scope
+CONT.008.01,CONT.006.11; CONT.006.14,"uniform z in [17/5,4]"
+CONT.008.02,CONT.008.01; CONT.006.10,"z in [17/5,4]; D>=-4I"
+CONT.008.03,CONT.008.02; CONT.006.03,uniform all mesh reference
+CONT.008.04,CONT.008.02; CONT.006.03,uniform all mesh reference
+CONT.008.05,CONT.008.01; CONT.008.02,spectral order
+CONT.008.06,CONT.008.01,energy dependent Schur pencil
+CONT.008.07,CONT.008.02; CONT.008.06,both spectral parameters in allowed window
+CONT.008.08,CONT.008.02,"Chebyshev residual polynomial a=z-67/20,b=z+4"
+CONT.008.09,CONT.008.08,b/a<=148
+CONT.008.10,CONT.008.08; CONT.008.09,n>=1
+CONT.008.11,CONT.008.10,G_tilde=I+F*p²F
+CONT.008.12,CONT.008.08; CONT.008.09,2u<=1
+CONT.008.13,CONT.008.10; CONT.008.11,n logarithmic for polynomial clock k>=0
+CONT.008.14,CONT.008.04; CONT.008.11,both metrics >=I; Sylvester
+CONT.008.15,CONT.008.10; CONT.008.11; CONT.008.14,z=beta_f; ||S||<=65
+CONT.008.16,CONT.008.02,t=E/A<1/20
+CONT.008.17,CONT.008.16; CONT.008.06,exact Schur expansion
+CONT.008.18,CONT.008.17; CONT.008.04,metric normalized; t<1/20
+CONT.008.19,CONT.008.18,block congruence nonpositive inertia; multiplicities
+CONT.008.20,CONT.008.19; CONT.007.19,"A>=40M>0; fine E_j<=M; derived, not original"
+CONT.008.21,CONT.007.03; CONT.007.07; CONT.008.01,canonical common frame
+CONT.008.22,CONT.008.04,G_o compression on original core
+CONT.008.23,CONT.008.21; CONT.008.22,original band H_o on range P_o
+CONT.008.24,CONT.008.23,exact metric-adapted residual
+CONT.008.25,CONT.008.24; CONT.008.04,uniform norm equivalence
+CONT.008.26,CONT.008.25,original ground space; only chosen metric-adapted U
+CONT.008.27,CONT.007.10; CONT.008.02,rounded rational residual; inherited distinct ground gap
+CONT.008.28,CONT.008.27; CONT.008.21,finite actual original-ground probes under normalized metric-adapted U

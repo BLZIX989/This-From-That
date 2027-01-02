@@ -1,0 +1,90 @@
+{
+  "ground_decomposition": [
+    {
+      "fine_mesh": 2,
+      "mesh": 1,
+      "strict_rational_enclosures": {
+        "coarse_internal": [
+          "121/50",
+          "243/100"
+        ],
+        "edge_shift": [
+          "61/1000",
+          "63/1000"
+        ],
+        "exterior_difference": [
+          "-1/50",
+          "-17/1000"
+        ],
+        "generalized_rayleigh": [
+          "29/50",
+          "61/100"
+        ],
+        "metric": [
+          "23/10",
+          "233/100"
+        ],
+        "raw_schur": [
+          "34/25",
+          "7/5"
+        ],
+        "self_energy": [
+          "107/100",
+          "111/100"
+        ]
+      }
+    },
+    {
+      "fine_mesh": 4,
+      "mesh": 2,
+      "strict_rational_enclosures": {
+        "coarse_internal": [
+          "121/50",
+          "49/20"
+        ],
+        "edge_shift": [
+          "2/125",
+          "9/500"
+        ],
+        "exterior_difference": [
+          "-1/100",
+          "1/500"
+        ],
+        "generalized_rayleigh": [
+          "1/2",
+          "13/20"
+        ],
+        "metric": [
+          "229/100",
+          "251/100"
+        ],
+        "raw_schur": [
+          "5/4",
+          "37/25"
+        ],
+        "self_energy": [
+          "99/100",
+          "59/50"
+        ]
+      }
+    }
+  ],
+  "scope": "actual CAL.524 standard-copy original ground v, canonical strong-port alignment; generalized Rayleigh on G^(1/2)x; finite only",
+  "tail_depths": [
+    {
+      "metric_degree_plus_one": 85,
+      "self_energy_degree_plus_one": 61,
+      "tolerance": "1/100"
+    },
+    {
+      "metric_degree_plus_one": 115,
+      "self_energy_degree_plus_one": 91,
+      "tolerance": "1/10000"
+    },
+    {
+      "metric_degree_plus_one": 145,
+      "self_energy_degree_plus_one": 121,
+      "tolerance": "1/1000000"
+    }
+  ]
+}
